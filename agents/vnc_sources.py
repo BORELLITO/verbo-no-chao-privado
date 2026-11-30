@@ -90,7 +90,9 @@ def coverr_resolve(page_html, slug):
 def commons_entries(api_json, min_w=1280):
     """Resposta da API do Commons -> so videos com licenca sem atribuicao (CC0/PD) e largura >= min_w."""
     out = []
-    for p in (api_json.get("query", {}).get("pages", {}) or {}).values():
+    q = api_json.get("query") if isinstance(api_json, dict) else None
+    pages = q.get("pages") if isinstance(q, dict) else None   # a API devolve lista vazia quando nao ha resultado
+    for p in (pages.values() if isinstance(pages, dict) else []):
         ii = (p.get("imageinfo") or [{}])[0]; lic = (ii.get("extmetadata", {}).get("LicenseShortName", {}).get("value") or "").strip().lower()
         if lic not in CC0_OK or (ii.get("width") or 0) < min_w or not ii.get("url"):
             continue
@@ -212,14 +214,15 @@ def _discover(source, kw, ctx):
             return []   # consulta de paisagem terrestre nao vai a NASA
         try:
             j = json.loads(get("https://images-api.nasa.gov/search?media_type=video&page_size=40&q=" + urllib.parse.quote(kw.replace("-", " ")), False))
-            ents = nasa_entries(j)[:12]; res = []
+            ents = nasa_entries(j)[:12]; res = []; falhas = 0
             for e in ents:
                 try:
                     prev, hd = nasa_pick(json.loads(get(urllib.parse.quote(e["asset"], safe=":/~"), False)))
-                except Exception:  # noqa
-                    continue
+                except Exception as ex:  # noqa
+                    falhas += 1; last = repr(ex)[:60]; continue
                 if prev and hd:
                     res.append(dict(e, preview=prev.replace(" ", "%20"), hd=hd.replace(" ", "%20")))
+            print("VNC_CURATE_NASA", kw, "itens", len((j.get("collection", {}) or {}).get("items") or []), "aceitos", len(ents), "resolvidos", len(res), "falhas", falhas, last if falhas else "")
             return res
         except Exception as e:  # noqa
             print("VNC_CURATE_WARN nasa", kw, repr(e)[:50]); return []
