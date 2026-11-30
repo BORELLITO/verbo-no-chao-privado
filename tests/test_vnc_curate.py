@@ -116,3 +116,34 @@ class MoneyVeto(unittest.TestCase):
         for t in ("Tower of 100 dollars being burned with a flame", "Coins falling on a table", "Cash in a wallet"):
             self.assertFalse(C.title_ok(t)[0], t)
         self.assertTrue(C.title_ok("Misty mountains at sunrise")[0])
+
+
+def test_get_repete_429_com_backoff(monkeypatch):
+    import io, urllib.error
+    from agents import vnc_curate as C
+    calls = {"n": 0}
+    class R(io.BytesIO):
+        def __enter__(self): return self
+        def __exit__(self, *a): return False
+    def fake(req, timeout=0):
+        calls["n"] += 1
+        if calls["n"] < 3:
+            raise urllib.error.HTTPError("u", 429, "Too Many Requests", {"Retry-After": "1"}, None)
+        return R(b"ok")
+    monkeypatch.setattr(C.urllib.request, "urlopen", fake)
+    monkeypatch.setattr(C.time, "sleep", lambda s: None)
+    assert C.get("http://x", True) == b"ok" and calls["n"] == 3
+
+
+def test_hd_url_nao_vira_inacessivel_com_429(monkeypatch):
+    import io, urllib.error
+    from agents import vnc_curate as C
+    calls = {"n": 0}
+    def fake(req, timeout=0):
+        calls["n"] += 1
+        if calls["n"] == 1:
+            raise urllib.error.HTTPError("u", 429, "x", {}, None)
+        return io.BytesIO(b"")
+    monkeypatch.setattr(C.urllib.request, "urlopen", fake)
+    monkeypatch.setattr(C.time, "sleep", lambda s: None)
+    assert C.hd_url("123").endswith("123-1080.mp4")

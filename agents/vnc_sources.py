@@ -139,6 +139,8 @@ def _discover(source, kw, ctx):
         from agents.vnc_curate import parse_listing
         out = []
         for page in (1, 2):
+            if page > 1:
+                ctx.get("sleep", __import__("time").sleep)(1.0)
             try:
                 out += [dict(e, source="mixkit", license=LICENSES["mixkit"]) for e in parse_listing(get(f"https://mixkit.co/free-stock-video/{slug}/" + (f"?page={page}" if page > 1 else ""), False))]
             except Exception as e:  # noqa

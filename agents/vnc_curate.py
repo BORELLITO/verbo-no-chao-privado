@@ -24,7 +24,17 @@ HAND_OK = {"hand", "hands"}
 MOODS = {"dark": (35, 105), "mid": (70, 150), "bright": (115, 210)}  # faixa de brilho medio (0-255) aceita por clima
 
 
-def get(url, binary=True, timeout=60, limit=25_000_000, retries=2):
+def _espera(e, i):
+    """Espera antes de repetir apos 429/503: respeita Retry-After; senao backoff exponencial com jitter (8, 16, 32, 64 s)."""
+    import random
+    try:
+        ra = float((e.headers or {}).get("Retry-After", ""))
+    except (TypeError, ValueError):
+        ra = 0.0
+    return min(max(ra, 8 * (2 ** i)) + random.uniform(0, 3), 90)
+
+
+def get(url, binary=True, timeout=60, limit=25_000_000, retries=4):
     for i in range(retries + 1):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
@@ -33,7 +43,7 @@ def get(url, binary=True, timeout=60, limit=25_000_000, retries=2):
         except urllib.error.HTTPError as e:
             if e.code not in (429, 503) or i == retries:
                 raise
-            time.sleep(6 * (2 ** i))  # backoff: 6, 12 s
+            time.sleep(_espera(e, i))
     if len(data) > limit:
         raise RuntimeError("too_large")
     return data if binary else data.decode("utf8", "ignore")
@@ -188,6 +198,7 @@ def analyse(entry, work):
 # ---------- cache persistente (so medidas; sem midia) ----------
 CACHE = ROOT / "data" / "curadoria_cache.json"
 LIST_TTL = 14 * 86400
+POOL_SECS = int(os.environ.get("VNC_POOL_SECS", "1500"))  # teto de tempo para listar queries (era 900 fixo)
 
 
 def cache_load():
@@ -206,12 +217,18 @@ def license_check(page_html):
 
 
 def hd_url(vid):
+    """URL HD do Mixkit (1080, senao 720). Repete com backoff em 429/503 (antes um 429 virava 'HD inacessivel')."""
     for q in ("1080", "720"):
         u = f"https://assets.mixkit.co/videos/{vid}/{vid}-{q}.mp4"
-        try:
-            req = urllib.request.Request(u, headers=dict(UA, Range="bytes=0-1")); urllib.request.urlopen(req, timeout=30).close(); return u
-        except Exception:  # noqa
-            continue
+        for i in range(5):
+            try:
+                req = urllib.request.Request(u, headers=dict(UA, Range="bytes=0-1")); urllib.request.urlopen(req, timeout=30).close(); return u
+            except urllib.error.HTTPError as e:
+                if e.code in (429, 503) and i < 4:
+                    time.sleep(_espera(e, i)); continue
+                break
+            except Exception:  # noqa
+                break
     return None
 
 
@@ -368,7 +385,8 @@ def run(ep, mode=None):
     def pool_for(unit, extra_q=()):
         pool = {}
         for k in list(unit["queries"]) + list(extra_q):
-            if time.time() - t0 > 900:
+            if time.time() - t0 > POOL_SECS:
+                print("VNC_CURATE_WARN pool cortado por tempo", POOL_SECS, "s")
                 break
             for src in sources:
                 if src == "wikimedia" and cfg.get("sem_wikimedia"): continue   # episodio pede so Mixkit (Wikimedia traz satelite/animacao, nao paisagem filmada)
@@ -389,7 +407,7 @@ def run(ep, mode=None):
         need = unit["min_seconds"]; mood = unit["mood"]
         rejected, cands = [], []
         unit_themes = SEL.themes_of(list(unit['queries']) + list(unit['prefer']))
-        with ThreadPoolExecutor(8) as ex:
+        with ThreadPoolExecutor(4) as ex:
             res = list(ex.map(lambda e: (cache["metrics"].get(mkey(e)) if "phashes" in (cache["metrics"].get(mkey(e)) or {}) else None) or analyse(e, work), top))
         for e, a in zip(top, res):
             tag = f"{e['source']}:{e['id']}"
