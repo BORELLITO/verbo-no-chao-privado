@@ -46,7 +46,9 @@
      "overcast sky clouds slow",
      "dark gray clouds",
      "foggy mountains",
-     "night clouds timelapse"
+     "night clouds timelapse",
+     "night sky stars timelapse",
+     "fog forest morning"
     ],
     "prefer": [
      "gray",
@@ -132,7 +134,11 @@
      "gloomy lake water",
      "moody lake fog",
      "mountain lake reflection",
-     "clouds timelapse mountains"
+     "clouds timelapse mountains",
+     "river through forest",
+     "waterfall forest",
+     "tree canopy sunlight",
+     "green hills wind"
     ],
     "prefer": [
      "lake",
@@ -218,7 +224,11 @@
      "fog mountain slow",
      "clouds drifting mountain",
      "mountain lake reflection",
-     "clouds timelapse mountains"
+     "clouds timelapse mountains",
+     "river through forest",
+     "waterfall forest",
+     "tree canopy sunlight",
+     "green hills wind"
     ],
     "prefer": [
      "mist",
@@ -295,20 +305,24 @@
    "block": "connection",
    "text": "Salmo 42, dos filhos de Corá, de alguém com saudade da casa de Deus.",
    "visual": {
-    "meaning": "colinas ao anoitecer",
-    "meaning_en": "hills at dusk",
+    "meaning": "colinas com luz suave",
+    "meaning_en": "soft light hills",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "hills at dusk",
-     "dusk hills clouds",
-     "twilight hills",
+     "green hills sunrise",
+     "soft light hills clouds",
+     "hills morning mist",
      "mountain lake reflection",
-     "clouds timelapse mountains"
+     "clouds timelapse mountains",
+     "river through forest",
+     "waterfall forest",
+     "tree canopy sunlight",
+     "green hills wind"
     ],
     "prefer": [
      "hills",
-     "dusk"
+     "light"
     ],
     "avoid": [
      "airplane",
@@ -390,7 +404,11 @@
      "waterfall slow motion forest",
      "mountain waterfall",
      "mountain lake reflection",
-     "clouds timelapse mountains"
+     "clouds timelapse mountains",
+     "river through forest",
+     "waterfall forest",
+     "tree canopy sunlight",
+     "green hills wind"
     ],
     "prefer": [
      "waterfall",
@@ -476,7 +494,11 @@
      "stream through valley",
      "river slow forest",
      "mountain lake reflection",
-     "clouds timelapse mountains"
+     "clouds timelapse mountains",
+     "river through forest",
+     "waterfall forest",
+     "tree canopy sunlight",
+     "green hills wind"
     ],
     "prefer": [
      "river",
@@ -562,7 +584,11 @@
      "light rays fog forest",
      "sunbeams mist",
      "mountain lake reflection",
-     "clouds timelapse mountains"
+     "clouds timelapse mountains",
+     "river through forest",
+     "waterfall forest",
+     "tree canopy sunlight",
+     "green hills wind"
     ],
     "prefer": [
      "rays",
@@ -648,7 +674,11 @@
      "sky opening clouds",
      "sunlight breaking clouds",
      "mountain lake reflection",
-     "clouds timelapse mountains"
+     "clouds timelapse mountains",
+     "river through forest",
+     "waterfall forest",
+     "tree canopy sunlight",
+     "green hills wind"
     ],
     "prefer": [
      "clouds",
@@ -734,7 +764,11 @@
      "grass swaying slow",
      "meadow breeze hills",
      "mountain lake reflection",
-     "clouds timelapse mountains"
+     "clouds timelapse mountains",
+     "river through forest",
+     "waterfall forest",
+     "tree canopy sunlight",
+     "green hills wind"
     ],
     "prefer": [
      "field",
@@ -820,7 +854,11 @@
      "sunset meadow slow",
      "warm sunset hills",
      "mountain lake reflection",
-     "clouds timelapse mountains"
+     "clouds timelapse mountains",
+     "river through forest",
+     "waterfall forest",
+     "tree canopy sunlight",
+     "green hills wind"
     ],
     "prefer": [
      "golden",
@@ -906,7 +944,9 @@
      "dawn mountains mist",
      "morning light mountains",
      "sunrise timelapse",
-     "golden hour meadow"
+     "golden hour meadow",
+     "sunset clouds timelapse",
+     "sun rays forest"
     ],
     "prefer": [
      "sunrise",
@@ -992,7 +1032,9 @@
      "first light horizon",
      "dawn sky glow",
      "sunrise timelapse",
-     "golden hour meadow"
+     "golden hour meadow",
+     "sunset clouds timelapse",
+     "sun rays forest"
     ],
     "prefer": [
      "sunrise",
