@@ -15,8 +15,11 @@ O **id interno** (`E01`…) é só a chave estável de arquivos, hashes e regist
 | DORES DA VIDA 5 | DESCANSO PRA QUEM ESTÁ CANSADO | Mateus 11:28–30 | E04 |
 | DORES DA VIDA 6 | MESMO SEM COLHEITA | Habacuque 3:17–19 | E10 |
 | DORES DA VIDA 7 | O VALE QUE VOCÊ ATRAVESSA | Salmos 23:4 | E11 |
+| DORES DA VIDA 8 | QUANDO O CORAÇÃO SE QUEBRA | Salmos 34:18 | E13 |
+| DORES DA VIDA 9 | FALE COM A SUA ALMA | Salmos 42:5 | E14 |
+| DORES DA VIDA 10 | FORÇA PARA QUEM ESTÁ CANSADO | Isaías 40:29-31 | E15 |
 
-Próximo: DORES DA VIDA 8 (horário fixo 12:00 BRT)
+Próximo: DORES DA VIDA 11 (horário fixo 12:00 BRT)
 
 ## QUADRO - FORA DO CONTEXTO
 
@@ -27,8 +30,11 @@ Próximo: DORES DA VIDA 8 (horário fixo 12:00 BRT)
 | FORA DO CONTEXTO 3 | NÃO JULGUEIS | Mateus 7:1–5 | E08 |
 | FORA DO CONTEXTO 4 | DOIS OU TRÊS | Mateus 18:15–20 | E09 |
 | FORA DO CONTEXTO 5 | PARA O SEU BEM | Romanos 8:28 | E12 |
+| FORA DO CONTEXTO 6 | O POVO E A TERRA | 2 Crônicas 7:14 | E16 |
+| FORA DO CONTEXTO 7 | A VERDADE LIBERTA | João 8:32 | E17 |
+| FORA DO CONTEXTO 8 | PEDI, BUSCAI | Mateus 7:7 | E18 |
 
-Próximo: FORA DO CONTEXTO 6 (horário fixo 19:00 BRT)
+Próximo: FORA DO CONTEXTO 9 (horário fixo 19:00 BRT)
 
 ## Padrão de nomes no Drive
 
