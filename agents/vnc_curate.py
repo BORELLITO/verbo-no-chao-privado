@@ -34,10 +34,14 @@ def _espera(e, i):
     return min(max(ra, 8 * (2 ** i)) + random.uniform(0, 3), 90)
 
 
+UA_WIKI = {"User-Agent": "VerboNoChaoBot/1.0 (https://github.com/BORELLITO/verbo-no-chao-privado; curadoria de paisagens CC0)"}
+
+
 def get(url, binary=True, timeout=60, limit=25_000_000, retries=4):
+    hdr = UA_WIKI if "wikimedia.org" in url else UA   # etiqueta da Wikimedia exige User-Agent identificado
     for i in range(retries + 1):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=hdr), timeout=timeout) as r:
                 data = r.read(limit + 1)
             break
         except urllib.error.HTTPError as e:
