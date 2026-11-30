@@ -1,0 +1,143 @@
+{
+ "episode": "E14",
+ "referencia": "Salmos 42:5",
+ "pesquisado_em": "2026-11-30",
+ "revisor": "agente-teologico (Claude); comentario conferido na web em 2026-11-30; texto biblico conferido pelo validador; revisao independente em arquivo proprio",
+ "parecer": "APROVADO",
+ "posicoes_adotadas": {
+  "limite": "O salmo nomeia o abatimento e fala a alma; nao promete que a tristeza passa logo."
+ },
+ "autoria_consenso": [],
+ "alegacoes": [
+  {
+   "id": "F01",
+   "cenas": [
+    "S02",
+    "S03",
+    "S05",
+    "S06"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Sl 42:5: o salmista pergunta a propria alma por que esta abatida e perturbada.",
+   "versiculos": [
+    "Salmos 42:5"
+   ],
+   "palavras_chave_no_texto": [
+    "alma",
+    "abatida"
+   ],
+   "fontes": [
+    {
+     "titulo": "Enduring Word (Guzik), Salmo 42",
+     "url": "https://enduringword.com/bible-commentary/psalm-42/",
+     "tipo": "comentario",
+     "nota": "atribuido aos filhos de Core; saudade da casa/presenca de Deus longe de Jerusalem; v.5 fala a propria alma; 'ainda' aponta louvor futuro"
+    }
+   ],
+   "risco": "baixo: citacao conferida.",
+   "mitigacao": ""
+  },
+  {
+   "id": "F02",
+   "cenas": [
+    "S04"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Salmo dos filhos de Core, voz de quem tem saudade da casa de Deus.",
+   "versiculos": [
+    "Salmos 42:1",
+    "Salmos 42:4"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Enduring Word (Guzik), Salmo 42",
+     "url": "https://enduringword.com/bible-commentary/psalm-42/",
+     "tipo": "comentario",
+     "nota": "atribuido aos filhos de Core; saudade da casa/presenca de Deus longe de Jerusalem; v.5 fala a propria alma; 'ainda' aponta louvor futuro"
+    }
+   ],
+   "risco": "baixo: atribuicao do titulo, dita com 'dos filhos de Core'.",
+   "mitigacao": ""
+  },
+  {
+   "id": "F03",
+   "cenas": [
+    "S07",
+    "S08"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "O salmista responde: espera em Deus, pois ainda o louvarei; 'ainda' aponta louvor futuro.",
+   "versiculos": [
+    "Salmos 42:5"
+   ],
+   "palavras_chave_no_texto": [
+    "espera",
+    "louvarei"
+   ],
+   "fontes": [
+    {
+     "titulo": "Enduring Word (Guzik), Salmo 42",
+     "url": "https://enduringword.com/bible-commentary/psalm-42/",
+     "tipo": "comentario",
+     "nota": "atribuido aos filhos de Core; saudade da casa/presenca de Deus longe de Jerusalem; v.5 fala a propria alma; 'ainda' aponta louvor futuro"
+    }
+   ],
+   "risco": "baixo: o proprio comentario diz que o louvor e futuro.",
+   "mitigacao": ""
+  },
+  {
+   "id": "F04",
+   "cenas": [
+    "S09",
+    "S12"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "O salmo nao apaga a tristeza; ensina a nao ficar sozinho com ela.",
+   "versiculos": [
+    "Salmos 42:5"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Enduring Word (Guzik), Salmo 42",
+     "url": "https://enduringword.com/bible-commentary/psalm-42/",
+     "tipo": "comentario",
+     "nota": "atribuido aos filhos de Core; saudade da casa/presenca de Deus longe de Jerusalem; v.5 fala a propria alma; 'ainda' aponta louvor futuro"
+    }
+   ],
+   "risco": "medio: 'nao ficar sozinho' e leitura de aplicacao.",
+   "mitigacao": "Marcado como aplicacao; S11 recomenda profissional de saude se durar semanas."
+  }
+ ],
+ "omissoes_de_contexto": [
+  {
+   "item": "Sl 42:11 (refrao repetido)",
+   "decisao": "aceitavel",
+   "justificativa": "A ref. do episodio e 42:5; o refrao do v.11 diz o mesmo e nao muda o sentido."
+  },
+  {
+   "item": "Depressao clinica",
+   "decisao": "ressalvar",
+   "justificativa": "S11 indica conversa com profissional de saude, sem diagnosticar."
+  }
+ ],
+ "cenas_hash": {
+  "S01": "ed6a1d0a17a13fcd",
+  "S02": "6eeb2803aa9281a9",
+  "S03": "832c56df0bc9c552",
+  "S04": "bab6b3d7ac4052d9",
+  "S05": "0e86683eb25a553d",
+  "S06": "ec0393e24dfc6b7b",
+  "S07": "2a9c62d25519689c",
+  "S08": "3dfd372cca037d6f",
+  "S09": "7ee37955358ce2ad",
+  "S10": "f1b2c0fe0452ae56",
+  "S11": "52426cb6ec8a633c",
+  "S12": "12a5d0e0ed676654"
+ }
+}

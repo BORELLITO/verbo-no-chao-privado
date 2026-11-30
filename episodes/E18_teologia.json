@@ -1,0 +1,140 @@
+{
+ "episode": "E18",
+ "referencia": "Mateus 7:7",
+ "pesquisado_em": "2026-11-30",
+ "revisor": "agente-teologico (Claude); comentario conferido na web em 2026-11-30; texto biblico conferido pelo validador; revisao independente em arquivo proprio",
+ "parecer": "APROVADO",
+ "posicoes_adotadas": {
+  "limite": "Texto convida a pedir com confianca num Pai bom; nao e cheque em branco."
+ },
+ "autoria_consenso": [],
+ "alegacoes": [
+  {
+   "id": "F01",
+   "cenas": [
+    "S02",
+    "S03"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Mt 7:7: pedi, buscai, batei; e muito citado como cheque em branco.",
+   "versiculos": [
+    "Mateus 7:7"
+   ],
+   "palavras_chave_no_texto": [
+    "pedi",
+    "buscai",
+    "batei"
+   ],
+   "fontes": [
+    {
+     "titulo": "Enduring Word (Guzik), Mateus 7",
+     "url": "https://enduringword.com/bible-commentary/matthew-7/",
+     "tipo": "comentario",
+     "nota": "7:7-8 pedir/buscar/bater apos o trecho sobre julgar (7:1-5); 7:9-11 quanto mais o Pai; nao e cheque em branco: Deus da coisas boas"
+    }
+   ],
+   "risco": "medio: 'cheque em branco' descreve um mau uso comum; texto ARA conferido pelo revisor.",
+   "mitigacao": "Roteiro apresenta o uso comum e depois o contexto (Sermao do Monte), sem condenar quem cita."
+  },
+  {
+   "id": "F02",
+   "cenas": [
+    "S04",
+    "S05"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Mt 7:7 esta no Sermao do Monte (cap. 7), depois do ensino de nao julgar (7:1-5).",
+   "versiculos": [
+    "Mateus 7:1",
+    "Mateus 7:7"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Enduring Word (Guzik), Mateus 7",
+     "url": "https://enduringword.com/bible-commentary/matthew-7/",
+     "tipo": "comentario",
+     "nota": "7:7-8 pedir/buscar/bater apos o trecho sobre julgar (7:1-5); 7:9-11 quanto mais o Pai; nao e cheque em branco: Deus da coisas boas"
+    }
+   ],
+   "risco": "baixo: contexto no proprio capitulo.",
+   "mitigacao": ""
+  },
+  {
+   "id": "F03",
+   "cenas": [
+    "S06",
+    "S07"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Mt 7:9-11: um pai bom da coisas boas; quanto mais o Pai celestial.",
+   "versiculos": [
+    "Mateus 7:9",
+    "Mateus 7:11"
+   ],
+   "palavras_chave_no_texto": [
+    "pai"
+   ],
+   "fontes": [
+    {
+     "titulo": "Enduring Word (Guzik), Mateus 7",
+     "url": "https://enduringword.com/bible-commentary/matthew-7/",
+     "tipo": "comentario",
+     "nota": "7:7-8 pedir/buscar/bater apos o trecho sobre julgar (7:1-5); 7:9-11 quanto mais o Pai; nao e cheque em branco: Deus da coisas boas"
+    }
+   ],
+   "risco": "baixo.",
+   "mitigacao": ""
+  },
+  {
+   "id": "F04",
+   "cenas": [
+    "S08",
+    "S09",
+    "S10",
+    "S12"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Pedir, buscar e bater sao verbos de confianca; o texto promete um Pai que da o que e bom, nao necessariamente tudo do nosso jeito.",
+   "versiculos": [
+    "Mateus 7:11"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Enduring Word (Guzik), Mateus 7",
+     "url": "https://enduringword.com/bible-commentary/matthew-7/",
+     "tipo": "comentario",
+     "nota": "7:7-8 pedir/buscar/bater apos o trecho sobre julgar (7:1-5); 7:9-11 quanto mais o Pai; nao e cheque em branco: Deus da coisas boas"
+    }
+   ],
+   "risco": "medio: aplicacao.",
+   "mitigacao": "Roteiro diz 'promete um Pai que da o que e bom, nao necessariamente tudo do nosso jeito' (cobre o v.8); comentario: Deus da coisas boas."
+  }
+ ],
+ "omissoes_de_contexto": [
+  {
+   "item": "Mt 7:8 (todo o que pede recebe)",
+   "decisao": "ressalvar",
+   "justificativa": "Roteiro cita o 7:7 com seu contexto e reforca que Deus da boas dadivas, nao tudo o pedido."
+  }
+ ],
+ "cenas_hash": {
+  "S01": "7f1d277d9143522d",
+  "S02": "f016f99b2ca09090",
+  "S03": "c1d45350212260d3",
+  "S04": "8a70d6a8c22ea7b8",
+  "S05": "951edb038cdd9ef9",
+  "S06": "71d8319a8bba70af",
+  "S07": "4e1bf75940c50fb3",
+  "S08": "e1c0b6a0611efd86",
+  "S09": "382e6d3ca8dadfda",
+  "S10": "47504c87c401b5a0",
+  "S11": "45f3b92f19fd5abc",
+  "S12": "d46c9ad62356e4db"
+ }
+}

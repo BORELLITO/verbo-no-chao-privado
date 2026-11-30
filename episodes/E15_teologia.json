@@ -1,0 +1,145 @@
+{
+ "episode": "E15",
+ "referencia": "Isaías 40:29-31",
+ "pesquisado_em": "2026-11-30",
+ "revisor": "agente-teologico (Claude); comentario conferido na web em 2026-11-30; texto biblico conferido pelo validador; revisao independente em arquivo proprio",
+ "parecer": "APROVADO",
+ "posicoes_adotadas": {
+  "limite": "Texto fala a Israel que duvidava de que Deus visse; nao afirma que o cansaco some logo; 'esperar' nao e passivo."
+ },
+ "autoria_consenso": [],
+ "alegacoes": [
+  {
+   "id": "F01",
+   "cenas": [
+    "S02",
+    "S03",
+    "S04"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Is 40:27: Israel duvida que Deus veja o seu caminho; o capitulo responde falando da forca de Deus.",
+   "versiculos": [
+    "Isaías 40:27"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Enduring Word (Guzik), Isaias 40",
+     "url": "https://enduringword.com/bible-commentary/isaiah-40/",
+     "tipo": "comentario",
+     "nota": "v.27 Israel duvida que Deus veja; v.28-31 Deus nao se cansa, da forca, ate jovens se cansam, quem espera renova forcas; esperar nao e passivo"
+    }
+   ],
+   "risco": "medio: exilio na Babilonia vem do cap. 39, nao do v.27.",
+   "mitigacao": "Roteiro diz so 'Israel que duvidava de que Deus visse o seu caminho', sem afirmar exilio explicito."
+  },
+  {
+   "id": "F02",
+   "cenas": [
+    "S05",
+    "S06",
+    "S07"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Is 40:28-30: Deus nao se cansa, da forca ao cansado; ate os jovens se cansam.",
+   "versiculos": [
+    "Isaías 40:28",
+    "Isaías 40:29",
+    "Isaías 40:30"
+   ],
+   "palavras_chave_no_texto": [
+    "cansa",
+    "jovens"
+   ],
+   "fontes": [
+    {
+     "titulo": "Enduring Word (Guzik), Isaias 40",
+     "url": "https://enduringword.com/bible-commentary/isaiah-40/",
+     "tipo": "comentario",
+     "nota": "v.27 Israel duvida que Deus veja; v.28-31 Deus nao se cansa, da forca, ate jovens se cansam, quem espera renova forcas; esperar nao e passivo"
+    }
+   ],
+   "risco": "baixo: citacao conferida.",
+   "mitigacao": ""
+  },
+  {
+   "id": "F03",
+   "cenas": [
+    "S08",
+    "S09"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Is 40:31: os que esperam no Senhor renovam as forcas; esperar nao e ficar parado.",
+   "versiculos": [
+    "Isaías 40:31"
+   ],
+   "palavras_chave_no_texto": [
+    "esperam",
+    "forcas"
+   ],
+   "fontes": [
+    {
+     "titulo": "Enduring Word (Guzik), Isaias 40",
+     "url": "https://enduringword.com/bible-commentary/isaiah-40/",
+     "tipo": "comentario",
+     "nota": "v.27 Israel duvida que Deus veja; v.28-31 Deus nao se cansa, da forca, ate jovens se cansam, quem espera renova forcas; esperar nao e passivo"
+    }
+   ],
+   "risco": "baixo: comentario confirma que esperar nao e passivo.",
+   "mitigacao": ""
+  },
+  {
+   "id": "F04",
+   "cenas": [
+    "S12"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Quem esta cansado nao esta fora da vista de Deus: o texto responde a duvida do v.27.",
+   "versiculos": [
+    "Isaías 40:27",
+    "Isaías 40:28"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Enduring Word (Guzik), Isaias 40",
+     "url": "https://enduringword.com/bible-commentary/isaiah-40/",
+     "tipo": "comentario",
+     "nota": "v.27 Israel duvida que Deus veja; v.28-31 Deus nao se cansa, da forca, ate jovens se cansam, quem espera renova forcas; esperar nao e passivo"
+    }
+   ],
+   "risco": "medio: aplicacao pastoral de uma resposta a Israel.",
+   "mitigacao": "Marcado como aplicacao; nao promete fim do cansaco."
+  }
+ ],
+ "omissoes_de_contexto": [
+  {
+   "item": "Aguia/asas do v.31",
+   "decisao": "aceitavel",
+   "justificativa": "Roteiro usa 'caminhar sem se fatigar' e 'passo lento pode contar', sem prometer vigor sobrenatural."
+  },
+  {
+   "item": "Cansaco clinico",
+   "decisao": "ressalvar",
+   "justificativa": "S11 manda procurar um medico se o cansaco nao passa."
+  }
+ ],
+ "cenas_hash": {
+  "S01": "7798c43b05e78b2c",
+  "S02": "e644d4c579108c99",
+  "S03": "2be35eced0ba5045",
+  "S04": "a95a82458a3acf88",
+  "S05": "b638304cb5e08bd7",
+  "S06": "79bfe39d5e02532f",
+  "S07": "f7af8b7be1d579a0",
+  "S08": "02975dd50187d2ca",
+  "S09": "ace35a9cd6298cbb",
+  "S10": "9190c0d2d3707f3e",
+  "S11": "5488ace1e7b22dda",
+  "S12": "13942f828e50d14a"
+ }
+}

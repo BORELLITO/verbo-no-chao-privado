@@ -1,0 +1,122 @@
+{
+ "episode": "E16",
+ "referencia": "2 Crônicas 7:14",
+ "pesquisado_em": "2026-11-30",
+ "revisor": "agente-teologico (Claude); comentario conferido na web em 2026-11-30; texto biblico conferido pelo validador; revisao independente em arquivo proprio",
+ "parecer": "APROVADO",
+ "posicoes_adotadas": {
+  "limite": "Promessa dada a Israel na sua terra; hoje o convite a humildade e oracao permanece, sem ser contrato com uma nacao."
+ },
+ "autoria_consenso": [
+  "Salomão"
+ ],
+ "alegacoes": [
+  {
+   "id": "F01",
+   "cenas": [
+    "S02",
+    "S03"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "2Cr 7:14 e muito citado como promessa para um pais; o versiculo e dito por inteiro (ARA).",
+   "versiculos": [
+    "2 Crônicas 7:14"
+   ],
+   "palavras_chave_no_texto": [
+    "humilhar",
+    "terra"
+   ],
+   "fontes": [
+    {
+     "titulo": "Enduring Word (Guzik), 2 Cronicas 7",
+     "url": "https://enduringword.com/bible-commentary/2-chronicles-7/",
+     "tipo": "comentario",
+     "nota": "7:12-16 Deus aparece a Salomao apos a dedicacao; v.13 seca, gafanhotos, peste; promessa primeiro a Israel na sua terra; Deus ainda responde ao povo humilde que ora; 2Cr 6:32-33"
+    }
+   ],
+   "risco": "baixo: texto ARA conferido apenas em parte (inicio); restante conferido pelo revisor independente.",
+   "mitigacao": ""
+  },
+  {
+   "id": "F02",
+   "cenas": [
+    "S04",
+    "S05",
+    "S06",
+    "S07"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Deus fala a Salomao apos a dedicacao do templo (7:5,12); fala de seca, gafanhotos e peste (7:13); o povo e a terra sao Israel.",
+   "versiculos": [
+    "2 Crônicas 7:12",
+    "2 Crônicas 7:13"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Enduring Word (Guzik), 2 Cronicas 7",
+     "url": "https://enduringword.com/bible-commentary/2-chronicles-7/",
+     "tipo": "comentario",
+     "nota": "7:12-16 Deus aparece a Salomao apos a dedicacao; v.13 seca, gafanhotos, peste; promessa primeiro a Israel na sua terra; Deus ainda responde ao povo humilde que ora; 2Cr 6:32-33"
+    }
+   ],
+   "risco": "baixo: contexto no proprio capitulo.",
+   "mitigacao": ""
+  },
+  {
+   "id": "F03",
+   "cenas": [
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Hoje o convite a humildade e a oracao pode valer a cada um, sem ser contrato com uma nacao.",
+   "versiculos": [
+    "2 Crônicas 7:14"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Enduring Word (Guzik), 2 Cronicas 7",
+     "url": "https://enduringword.com/bible-commentary/2-chronicles-7/",
+     "tipo": "comentario",
+     "nota": "7:12-16 Deus aparece a Salomao apos a dedicacao; v.13 seca, gafanhotos, peste; promessa primeiro a Israel na sua terra; Deus ainda responde ao povo humilde que ora; 2Cr 6:32-33"
+    }
+   ],
+   "risco": "medio: aplicacao a cristaos/paises e debatida.",
+   "mitigacao": "Roteiro diz 'pode convidar' e 'nao e contrato com a sua nacao'; sem promessa automatica a pais algum."
+  }
+ ],
+ "omissoes_de_contexto": [
+  {
+   "item": "Aplicacao a nacoes modernas",
+   "decisao": "ressalvar",
+   "justificativa": "Ha leituras diferentes; o roteiro nao nomeia pais nem partido e nega promessa automatica."
+  },
+  {
+   "item": "2Cr 6:32-33 (estrangeiro que ora)",
+   "decisao": "aceitavel",
+   "justificativa": "Nao incluido por tempo; nao contradiz o roteiro, que fala do convite pessoal."
+  }
+ ],
+ "cenas_hash": {
+  "S01": "dbde1a1bd7d0fffb",
+  "S02": "386ab6215a220a56",
+  "S03": "b733823be4f5f6bb",
+  "S04": "bb293464e7ec389f",
+  "S05": "2243ae22d7121f97",
+  "S06": "97290db47ae89c4f",
+  "S07": "f7af187eb702d3a9",
+  "S08": "9f805ff31beffff4",
+  "S09": "8cc1395182e4c30e",
+  "S10": "3719b49ca2a02538",
+  "S11": "05dfb7ab6e7d992b",
+  "S12": "444e1660e2f40086"
+ }
+}

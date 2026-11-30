@@ -1,0 +1,118 @@
+{
+ "episode": "E13",
+ "referencia": "Salmos 34:18",
+ "pesquisado_em": "2026-11-30",
+ "revisor": "agente-teologico (Claude); comentario conferido na web em 2026-11-30; texto biblico conferido pelo validador; revisao independente em arquivo proprio",
+ "parecer": "APROVADO",
+ "posicoes_adotadas": {
+  "autoria": "S04 diz 'Atribuido a Davi' (titulo do salmo, 1Sm 21:10-15); nao afirma autoria como fato.",
+  "limite": "Deus perto nao e promessa de fim rapido da dor; v.19 nao e usado."
+ },
+ "autoria_consenso": [],
+ "alegacoes": [
+  {
+   "id": "F01",
+   "cenas": [
+    "S02",
+    "S03",
+    "S04"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "O Salmo 34 e atribuido a Davi, ligado a fuga diante de um rei filisteu.",
+   "versiculos": [
+    "1 Samuel 21:10"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Enduring Word (Guzik), Salmo 34",
+     "url": "https://enduringword.com/bible-commentary/psalm-34/",
+     "tipo": "comentario",
+     "nota": "v.1 titulo: Davi fingindo loucura diante de Abimeleque/Aquis (1Sm 21:10); v.18 Deus especialmente perto dos quebrantados; v.19 nao e promessa de ausencia de sofrimento"
+    }
+   ],
+   "risco": "baixo: titulo do salmo e relato de 1Sm 21.",
+   "mitigacao": ""
+  },
+  {
+   "id": "F02",
+   "cenas": [
+    "S05",
+    "S06",
+    "S07"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Sl 34:18: perto esta o Senhor dos que tem o coracao quebrantado e salva os de espirito oprimido.",
+   "versiculos": [
+    "Salmos 34:18"
+   ],
+   "palavras_chave_no_texto": [
+    "perto",
+    "quebrantado"
+   ],
+   "fontes": [
+    {
+     "titulo": "Enduring Word (Guzik), Salmo 34",
+     "url": "https://enduringword.com/bible-commentary/psalm-34/",
+     "tipo": "comentario",
+     "nota": "v.1 titulo: Davi fingindo loucura diante de Abimeleque/Aquis (1Sm 21:10); v.18 Deus especialmente perto dos quebrantados; v.19 nao e promessa de ausencia de sofrimento"
+    }
+   ],
+   "risco": "baixo: citacao conferida no texto biblico.",
+   "mitigacao": ""
+  },
+  {
+   "id": "F03",
+   "cenas": [
+    "S08",
+    "S09",
+    "S12"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "O salmo fala de presenca de Deus junto de quem sofre, sem prometer que a dor passe logo.",
+   "versiculos": [
+    "Salmos 34:18"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Enduring Word (Guzik), Salmo 34",
+     "url": "https://enduringword.com/bible-commentary/psalm-34/",
+     "tipo": "comentario",
+     "nota": "v.1 titulo: Davi fingindo loucura diante de Abimeleque/Aquis (1Sm 21:10); v.18 Deus especialmente perto dos quebrantados; v.19 nao e promessa de ausencia de sofrimento"
+    }
+   ],
+   "risco": "medio: 'Deus perto' pode soar como promessa de alivio.",
+   "mitigacao": "Roteiro diz 'nao promete que a dor some logo' e nao cita Sl 34:19 como promessa de livramento."
+  }
+ ],
+ "omissoes_de_contexto": [
+  {
+   "item": "Sl 34:19 (muitas aflicoes do justo)",
+   "decisao": "aceitavel",
+   "justificativa": "Nao incluido para nao virar promessa de livramento; o roteiro ja diz que o salmo nao promete fim rapido da dor."
+  },
+  {
+   "item": "Quadro clinico (luto/depressao)",
+   "decisao": "ressalvar",
+   "justificativa": "S11 indica ajuda profissional e o CVV; o numero 188 fica na legenda, a conferir no site oficial."
+  }
+ ],
+ "cenas_hash": {
+  "S01": "1f9bcbcab045a321",
+  "S02": "472a8b8f31017d0e",
+  "S03": "ef5a7d05e7f66740",
+  "S04": "3df4817fe11b86c2",
+  "S05": "ab9850cc71a3f573",
+  "S06": "c6299d8a6c959b7f",
+  "S07": "a5e5b2f44ff450cd",
+  "S08": "867b59b068eb30fb",
+  "S09": "3c072486c2e67367",
+  "S10": "6ba6a9a64453e632",
+  "S11": "83ad2aac48c1bab4",
+  "S12": "4097ef1e5f539fb3"
+ }
+}
