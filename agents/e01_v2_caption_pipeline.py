@@ -301,6 +301,13 @@ def _split(raw: list[str]) -> tuple[float, list[str]] | None:
             pen += 35
         if best is None or pen < best[0]:
             best = (pen, [left, right])
+    # Fallback (regra de largura intacta): se TODA quebra em 2 linhas deixa uma
+    # palavra funcional pendurada, mas a legenda curta (ate ONE_LINE_MAX_WORDS+1
+    # palavras) cabe inteira em 1 linha, usa 1 linha em vez de violar a regra.
+    if ((best is None or best[0] >= 1000)
+            and len(raw) <= ONE_LINE_MAX_WORDS + 1
+            and text_width(one) <= MAX_LINE_PX):
+        return 0.0, [one]
     return best
 
 
