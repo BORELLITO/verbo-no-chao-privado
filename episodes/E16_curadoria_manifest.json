@@ -1,6 +1,6 @@
 {
  "episode": "E16",
- "run_id": "46518130648",
+ "run_id": "46520911717",
  "engine_version": "vnc-curadoria-2.0",
  "dry_run": false,
  "status": "BLOQUEADO",
@@ -334,24 +334,24 @@
    "emotion": "arco_padrao",
    "mood": "mid",
    "queries": [
-    "hills at dusk",
-    "dusk hills clouds",
-    "twilight hills",
+    "hills sunlight clouds",
+    "rolling hills clouds",
+    "green hills wind",
+    "meadow hills breeze",
+    "misty hills morning",
     "mountain lake reflection",
     "clouds timelapse mountains",
-    "river through forest",
-    "waterfall forest",
     "tree canopy sunlight",
-    "green hills wind",
     "candle",
     "candles",
     "fire",
     "fireplace",
-    "flame"
+    "flame",
+    "campfire"
    ],
    "prefer": [
     "hills",
-    "dusk",
+    "clouds",
     "candle",
     "flame",
     "fire"
@@ -1973,16 +1973,44 @@
      "curto (7.0s < 8.0s)"
     ],
     [
-     "mixkit:5005",
-     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=10); visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=9); visual_suspeito_de_mixkit:9779@E08(inconclusivo,d=8)"
+     "mixkit:30257",
+     "brilho 11.2 fora do clima mid"
     ],
     [
-     "wikimedia:commons-165953011",
-     "brilho 35.0 fora do clima mid"
+     "mixkit:11291",
+     "antirrepeticao: id_ja_usado_em_E02; id_confirmed_em_E02"
     ],
     [
-     "wikimedia:commons-186331198",
-     "sem correspondencia narrativa minima (tema 'None' fora de ['candle', 'cloud', 'fire', 'flame', 'forest', 'hill', 'lake', 'mountain', 'reflection', 'river', 'sun', 'tree', 'waterfall'])"
+     "mixkit:44647",
+     "curto (7.5s < 8.0s)"
+    ],
+    [
+     "mixkit:14274",
+     "antirrepeticao: visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=10)"
+    ],
+    [
+     "mixkit:47716",
+     "antirrepeticao: id_ja_usado_em_E15; id_reserved_em_E15"
+    ],
+    [
+     "mixkit:46033",
+     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
+    ],
+    [
+     "mixkit:48819",
+     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
+    ],
+    [
+     "mixkit:50136",
+     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
+    ],
+    [
+     "mixkit:46188",
+     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=9); visual_igual_a_mixkit:46898@E11(d=6)"
+    ],
+    [
+     "mixkit:4695",
+     "antirrepeticao: id_ja_usado_em_E10"
     ],
     [
      "mixkit:3458",
@@ -2053,40 +2081,8 @@
      "movimento frenetico"
     ],
     [
-     "mixkit:3758",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:22730",
-     "brilho 53.0 fora do clima mid"
-    ],
-    [
-     "mixkit:25027",
-     "brilho 20.0 fora do clima mid"
-    ],
-    [
-     "mixkit:30252",
-     "brilho 39.9 fora do clima mid"
-    ],
-    [
-     "mixkit:17158",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:42781",
-     "brilho 45.9 fora do clima mid"
-    ],
-    [
-     "mixkit:52285",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:52297",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:52303",
-     "brilho 18.4 fora do clima mid"
+     "wikimedia:commons-165950358",
+     "estatico (parece foto)"
     ],
     [
      "mixkit:17426",
@@ -2095,6 +2091,10 @@
     [
      "wikimedia:commons-173935900",
      "visual: classe vetada 'indoor' (0.87 > 0.8)"
+    ],
+    [
+     "wikimedia:commons-165910069",
+     "visual: classe vetada 'indoor' (0.93 > 0.8)"
     ],
     [
      "mixkit:48919",
@@ -2129,16 +2129,40 @@
      "brilho 9.8 fora do clima mid"
     ],
     [
-     "mixkit:5005",
-     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=10); visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=9); visual_suspeito_de_mixkit:9779@E08(inconclusivo,d=8)"
+     "mixkit:11291",
+     "antirrepeticao: id_ja_usado_em_E02; id_confirmed_em_E02"
     ],
     [
-     "wikimedia:commons-165953011",
-     "brilho 35.0 fora do clima mid"
+     "mixkit:44647",
+     "curto (7.5s < 8.0s)"
     ],
     [
-     "wikimedia:commons-186331198",
-     "sem correspondencia narrativa minima (tema 'None' fora de ['candle', 'cloud', 'fire', 'flame', 'forest', 'hill', 'lake', 'mountain', 'reflection', 'river', 'sun', 'tree', 'waterfall'])"
+     "mixkit:14274",
+     "antirrepeticao: visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=10)"
+    ],
+    [
+     "mixkit:47716",
+     "antirrepeticao: id_ja_usado_em_E15; id_reserved_em_E15"
+    ],
+    [
+     "mixkit:46033",
+     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
+    ],
+    [
+     "mixkit:48819",
+     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
+    ],
+    [
+     "mixkit:50136",
+     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
+    ],
+    [
+     "mixkit:46188",
+     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=9); visual_igual_a_mixkit:46898@E11(d=6)"
+    ],
+    [
+     "mixkit:4695",
+     "antirrepeticao: id_ja_usado_em_E10"
     ],
     [
      "mixkit:3458",
@@ -2261,48 +2285,20 @@
      "vertical (padrao e paisagem)"
     ],
     [
-     "mixkit:3764",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:52314",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:3449",
-     "brilho 22.5 fora do clima mid"
-    ],
-    [
-     "mixkit:47818",
-     "brilho 24.1 fora do clima mid"
-    ],
-    [
-     "mixkit:31352",
-     "brilho 37.0 fora do clima mid"
-    ],
-    [
-     "mixkit:22799",
-     "brilho 13.7 fora do clima mid"
-    ],
-    [
-     "mixkit:51633",
-     "brilho 48.6 fora do clima mid"
-    ],
-    [
-     "mixkit:47311",
-     "brilho 22.9 fora do clima mid"
-    ],
-    [
      "wikimedia:commons-165950358",
      "estatico (parece foto)"
     ],
     [
-     "wikimedia:commons-187540382",
-     "sem correspondencia narrativa minima (tema 'None' fora de ['candle', 'cloud', 'fire', 'flame', 'forest', 'hill', 'lake', 'mountain', 'reflection', 'river', 'sun', 'tree', 'waterfall'])"
+     "wikimedia:commons-111159649",
+     "sem correspondencia narrativa minima (tema 'None' fora de ['candle', 'cloud', 'fire', 'flame', 'hill', 'lake', 'meadow', 'mist', 'mountain', 'reflection', 'sun', 'tree'])"
     ],
     [
-     "wikimedia:commons-187540381",
-     "sem correspondencia narrativa minima (tema 'None' fora de ['candle', 'cloud', 'fire', 'flame', 'forest', 'hill', 'lake', 'mountain', 'reflection', 'river', 'sun', 'tree', 'waterfall'])"
+     "wikimedia:commons-202332635",
+     "brilho 51.6 fora do clima mid"
+    ],
+    [
+     "wikimedia:commons-21473974",
+     "sem correspondencia narrativa minima (tema 'None' fora de ['candle', 'cloud', 'fire', 'flame', 'hill', 'lake', 'meadow', 'mist', 'mountain', 'reflection', 'sun', 'tree'])"
     ],
     [
      "mixkit:17426",
@@ -2311,6 +2307,10 @@
     [
      "wikimedia:commons-173935900",
      "visual: classe vetada 'indoor' (0.87 > 0.8)"
+    ],
+    [
+     "wikimedia:commons-165910069",
+     "visual: classe vetada 'indoor' (0.93 > 0.8)"
     ]
    ],
    "S05": [
