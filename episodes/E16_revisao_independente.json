@@ -1,12 +1,13 @@
 {
  "episode": "E16",
- "roteiro_sha": "f9dae301fcce7177",
+ "roteiro_sha": "228eccef7faae9e2",
  "veredito": "APROVADO",
- "revisor_independente": "subagente de revisao editorial-teologica (nao escreveu o roteiro), parecer de 2026-11-30: APROVADO_COM_AJUSTES; ajustes obrigatorios aplicados e roteiro revalidado. Ressalva: o revisor conferiu os versos ARA de memoria, sem busca na web (verso_ara_conferido parcial para E15-E18); Jo 8:32 conferido na fonte por mim.",
+ "revisor_independente": "subagente revisor editorial-teologico independente (nao escreveu o roteiro), parecer de 2026-11-30 autorizado pelo dono, sobre a troca mas->porem em S11: APROVADO. Parecer anterior (hash f9dae301fcce7177) mantido como base. Ressalva anterior persiste: versos ARA nao conferidos em fonte externa por este revisor.",
  "ajustes_aplicados": [
   "S05 sujeito esclarecido",
   "S01 gancho mais sobrio",
-  "auditoria final 30/11: coerencia gancho-corpo, resumo, perguntas, queries ampliadas"
+  "auditoria final 30/11: coerencia gancho-corpo, resumo, perguntas, queries ampliadas",
+  "S11 'bom, mas nao e promessa automatica' -> 'bom, porem nao e promessa automatica' (quebra de legenda): sentido e teologia preservados (oracao e boa, sem promessa automatica), tom sobrio, sem promessa milagrosa, gramatica pt-BR correta, evita repeticao de 'Mas' (S04, S09); roteiro coerente. APROVADO"
  ],
  "sugestoes_opcionais_nao_aplicadas": [
   "E13 S11: citar 188 na narracao (mantido so na legenda)",
