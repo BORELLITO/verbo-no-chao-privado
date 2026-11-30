@@ -28,6 +28,7 @@
  },
  "cover_number": 9,
  "_instrucoes": "Roteiro E14 escrito pelo Claude em 2026-11-30 (receita V2), lote de 6. RASCUNHO: texto ainda NAO aprovado pelo dono; sem voz, sem video.",
+ "sem_wikimedia": true,
  "selection": "contracts/e14_scene_clip_selection.json",
  "audio_link_file": "run/audio_link_E14.txt",
  "scenes": [
@@ -45,9 +46,7 @@
      "overcast sky clouds slow",
      "dark gray clouds",
      "foggy mountains",
-     "dark forest mist",
-     "night clouds timelapse",
-     "stormy ocean waves"
+     "night clouds timelapse"
     ],
     "prefer": [
      "gray",
@@ -88,6 +87,7 @@
      "ice",
      "indoor",
      "lights",
+     "ocean",
      "party",
      "path",
      "people",
@@ -110,6 +110,7 @@
      "trail",
      "urban",
      "wave",
+     "waves",
      "window",
      "wire",
      "young"
@@ -131,9 +132,7 @@
      "gloomy lake water",
      "moody lake fog",
      "foggy mountains",
-     "dark forest mist",
-     "night clouds timelapse",
-     "stormy ocean waves"
+     "night clouds timelapse"
     ],
     "prefer": [
      "lake",
@@ -174,6 +173,7 @@
      "ice",
      "indoor",
      "lights",
+     "ocean",
      "party",
      "path",
      "people",
@@ -196,6 +196,7 @@
      "trail",
      "urban",
      "wave",
+     "waves",
      "window",
      "wire",
      "young"
@@ -217,9 +218,7 @@
      "fog mountain slow",
      "clouds drifting mountain",
      "foggy mountains",
-     "dark forest mist",
-     "night clouds timelapse",
-     "stormy ocean waves"
+     "night clouds timelapse"
     ],
     "prefer": [
      "mist",
@@ -260,6 +259,7 @@
      "ice",
      "indoor",
      "lights",
+     "ocean",
      "party",
      "path",
      "people",
@@ -282,6 +282,7 @@
      "trail",
      "urban",
      "wave",
+     "waves",
      "window",
      "wire",
      "young"
@@ -303,9 +304,7 @@
      "dusk hills clouds",
      "twilight hills",
      "foggy mountains",
-     "dark forest mist",
-     "night clouds timelapse",
-     "stormy ocean waves"
+     "night clouds timelapse"
     ],
     "prefer": [
      "hills",
@@ -346,6 +345,7 @@
      "ice",
      "indoor",
      "lights",
+     "ocean",
      "party",
      "path",
      "people",
@@ -368,6 +368,7 @@
      "trail",
      "urban",
      "wave",
+     "waves",
      "window",
      "wire",
      "young"
@@ -389,9 +390,7 @@
      "waterfall slow motion forest",
      "mountain waterfall",
      "foggy mountains",
-     "dark forest mist",
-     "night clouds timelapse",
-     "stormy ocean waves"
+     "night clouds timelapse"
     ],
     "prefer": [
      "waterfall",
@@ -432,6 +431,7 @@
      "ice",
      "indoor",
      "lights",
+     "ocean",
      "party",
      "path",
      "people",
@@ -454,6 +454,7 @@
      "trail",
      "urban",
      "wave",
+     "waves",
      "window",
      "wire",
      "young"
@@ -475,9 +476,7 @@
      "stream through valley",
      "river slow forest",
      "mountain lake reflection",
-     "river through forest",
-     "clouds timelapse mountains",
-     "forest waterfall"
+     "clouds timelapse mountains"
     ],
     "prefer": [
      "river",
@@ -563,9 +562,7 @@
      "light rays fog forest",
      "sunbeams mist",
      "mountain lake reflection",
-     "river through forest",
-     "clouds timelapse mountains",
-     "forest waterfall"
+     "clouds timelapse mountains"
     ],
     "prefer": [
      "rays",
@@ -651,9 +648,7 @@
      "sky opening clouds",
      "sunlight breaking clouds",
      "mountain lake reflection",
-     "river through forest",
-     "clouds timelapse mountains",
-     "forest waterfall"
+     "clouds timelapse mountains"
     ],
     "prefer": [
      "clouds",
@@ -739,9 +734,7 @@
      "grass swaying slow",
      "meadow breeze hills",
      "mountain lake reflection",
-     "river through forest",
-     "clouds timelapse mountains",
-     "forest waterfall"
+     "clouds timelapse mountains"
     ],
     "prefer": [
      "field",
@@ -827,9 +820,7 @@
      "sunset meadow slow",
      "warm sunset hills",
      "sunrise timelapse",
-     "sunset clouds timelapse",
-     "golden hour meadow",
-     "sun rays forest"
+     "golden hour meadow"
     ],
     "prefer": [
      "golden",
@@ -915,9 +906,7 @@
      "dawn mountains mist",
      "morning light mountains",
      "sunrise timelapse",
-     "sunset clouds timelapse",
-     "golden hour meadow",
-     "sun rays forest"
+     "golden hour meadow"
     ],
     "prefer": [
      "sunrise",
@@ -1003,9 +992,7 @@
      "first light horizon",
      "dawn sky glow",
      "sunrise timelapse",
-     "sunset clouds timelapse",
-     "golden hour meadow",
-     "sun rays forest"
+     "golden hour meadow"
     ],
     "prefer": [
      "sunrise",
