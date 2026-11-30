@@ -6,8 +6,20 @@ SLUGS = ["raindrops-on-the-window-amlapwfzyf", "a-retro-car-in-the-rain-nfstov1q
 
 class Sources(unittest.TestCase):
     def test_only_mixkit_and_wikimedia_even_with_keys(self):   # Pexels/Pixabay/Coverr descartados pelo dono (21/11)
-        self.assertEqual(S.enabled({}), ["mixkit", "wikimedia"])
-        self.assertEqual(S.enabled({"PEXELS_API_KEY": "k", "PIXABAY_API_KEY": "k", "COVERR_API_KEY": "k"}), ["mixkit", "wikimedia"])
+        self.assertEqual(S.enabled({}), ["mixkit", "wikimedia", "nasa"])
+        self.assertEqual(S.enabled({"PEXELS_API_KEY": "k", "PIXABAY_API_KEY": "k", "COVERR_API_KEY": "k"}), ["mixkit", "wikimedia", "nasa"])
+
+    def test_nasa_entries_e_pick(self):
+        j = {"collection": {"items": [
+            {"href": "https://images-assets.nasa.gov/video/A b/collection.json", "data": [{"nasa_id": "A b", "title": "Earth Views from the International Space Station", "description": "camera externa"}], "links": []},
+            {"href": "https://x/collection.json", "data": [{"nasa_id": "C", "title": "Earth animation of the mission", "description": ""}], "links": []},
+            {"href": "https://y/collection.json", "data": [{"nasa_id": "D", "title": "Astronaut interview", "description": ""}], "links": []}]}}
+        es = S.nasa_entries(j)
+        self.assertEqual([e["id"] for e in es], ["A b"])
+        prev, hd = S.nasa_pick(["a~thumb.jpg", "a~orig.mp4", "a~medium.mp4", "a~large.mp4", "a.srt"])
+        self.assertTrue(hd.endswith("~orig.mp4") and prev.endswith("~medium.mp4"))
+        self.assertEqual(S.nasa_pick(["a.srt"]), (None, None))
+        self.assertEqual(S.discover("nasa", "foggy mountains", {"get": None, "cache": {}}), [])
 
     def test_slug_words_strips_hash_only_when_hash(self):
         self.assertEqual(S.slug_words("raindrops-on-the-window-amlapwfzyf", True), ["raindrops", "window"])

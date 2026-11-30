@@ -61,12 +61,17 @@
      "foggy mountains",
      "night clouds timelapse",
      "night sky stars timelapse",
-     "fog forest morning"
+     "fog forest morning",
+     "night sky stars",
+     "milky way stars",
+     "aurora borealis"
     ],
     "prefer": [
      "dark",
      "storm",
-     "clouds"
+     "clouds",
+     "stars",
+     "night"
     ],
     "avoid": [
      "airplane",
@@ -1050,11 +1055,16 @@
      "river through forest",
      "waterfall forest",
      "tree canopy sunlight",
-     "green hills wind"
+     "green hills wind",
+     "earth from space",
+     "earth from orbit",
+     "earth from iss"
     ],
     "prefer": [
      "dawn",
-     "sky"
+     "sky",
+     "earth",
+     "space"
     ],
     "avoid": [
      "airplane",

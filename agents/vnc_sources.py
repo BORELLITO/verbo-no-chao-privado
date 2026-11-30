@@ -7,7 +7,7 @@ Regras editoriais: nada de IA/premium/animacao; Coverr so aceita id legado 'cove
 import json, os, re, time, urllib.parse, urllib.request
 from pathlib import Path
 
-LICENSES = {"mixkit": "Mixkit Stock Video Free License", "coverr": "Coverr License (royalty-free, uso comercial)", "pexels": "Pexels License", "pixabay": "Pixabay Content License", "wikimedia": "CC0/Dominio publico (Wikimedia Commons)"}
+LICENSES = {"mixkit": "Mixkit Stock Video Free License", "coverr": "Coverr License (royalty-free, uso comercial)", "pexels": "Pexels License", "pixabay": "Pixabay Content License", "wikimedia": "CC0/Dominio publico (Wikimedia Commons)", "nasa": "NASA Image and Video Library (midia NASA sem copyright; credito NASA)"}
 COVERR_SITEMAP = "https://coverr.co/sitemap/sitemap_videos.xml"
 COVERR_ID = re.compile(r"cdn\.coverr\.co/videos/(coverr-[a-z0-9-]+-\d+)/")
 COVERR_DENY = ("user-ai", "ai-generation", "-temp-", "coverr-temp", "premium", "sponsored", "mp4-")   # sonda: paginas de IA tem player 'user-ai-generation-*' ou 'coverr-temp-*mp4-N'; 'premium' = Coverr+ (preview com marca d'agua)
@@ -18,8 +18,41 @@ CC0_OK = {"cc0", "cc0 1.0", "public domain", "pd", "pdm"}
 
 def enabled(env=None):
     env = os.environ if env is None else env
-    out = ["mixkit", "wikimedia"]   # Coverr DESATIVADO (decisao do dono 2026-11-21: canal monetizado; termos da API gratuita vetam uso comercial). Codigo mantido so p/ protecao antirrepeticao dos clipes legados do E01
+    out = ["mixkit", "wikimedia", "nasa"]   # NASA liberada pelo dono em 2026-11-30 SO para noite estrelada/Terra vista do espaco (consultas espaciais; ver NASA_KW). # Coverr DESATIVADO (decisao do dono 2026-11-21: canal monetizado; termos da API gratuita vetam uso comercial). Codigo mantido so p/ protecao antirrepeticao dos clipes legados do E01
     return out   # Pexels e Pixabay DESCARTADOS pelo dono (2026-11-21): nao ativar mesmo que haja chave; codigo mantido so como legado
+
+
+NASA_KW = ("earth", "space", "orbit", "aurora", "star", "stars", "starry", "milky", "galaxy", "planet", "moon", "iss")   # so estas consultas vao a NASA
+NASA_DENY = ("animation", "animated", "visualization", "simulation", "illustration", "artist", "concept", "rendering", "cgi", "graphic", "overview", "mission", "launch", "interview", "briefing", "press", "conference", "astronaut", "scientist", "crew", "talk", "lecture", "tour", "explained", "explainer", "podcast", "webcast", "live", "news", "ceremony", "logo", "model")
+
+
+def nasa_ok(title, desc=""):
+    t = (title + " " + (desc or "")).lower()
+    return not any(re.search(r"\b" + d, t) for d in NASA_DENY)
+
+
+def nasa_entries(api_json):
+    """Itens da busca da NASA (so filmagem real: titulo/descricao sem animacao, explicador, pessoas). hd/preview sao resolvidos depois por nasa_pick."""
+    out = []
+    for it in (api_json.get("collection", {}).get("items") or []):
+        d = (it.get("data") or [{}])[0]; nid = d.get("nasa_id")
+        if not nid or not it.get("href") or not nasa_ok(d.get("title", ""), d.get("description", "")):
+            continue
+        out.append({"source": "nasa", "id": nid, "title": d.get("title", "").lower(), "page": "https://images.nasa.gov/details/" + urllib.parse.quote(nid), "asset": it["href"], "license": LICENSES["nasa"]})
+    return out
+
+
+def nasa_pick(urls):
+    """(preview, hd) a partir da lista de arquivos do item: prefere ~orig/~large para HD e ~medium/~mobile/~small para a previa; so .mp4."""
+    mp4 = [u for u in urls if u.lower().endswith(".mp4")]
+    def find(tags):
+        for t in tags:
+            for u in mp4:
+                if t in u:
+                    return u
+    hd = find(("~orig", "~large", "~medium")) or (mp4[0] if mp4 else None)
+    prev = find(("~medium", "~mobile", "~small", "~preview")) or hd
+    return (prev, hd) if hd else (None, None)
 
 
 # ---------- funcoes puras (testaveis com fixtures) ----------
@@ -174,6 +207,22 @@ def _discover(source, kw, ctx):
             return [e for e in commons_entries(j) if (e.get("size") or 0) <= 24_000_000]
         except Exception as e:  # noqa
             print("VNC_CURATE_WARN wikimedia", kw, repr(e)[:50]); return []
+    if source == "nasa":
+        if not any(w in kw.lower().replace("-", " ").split() for w in NASA_KW):
+            return []   # consulta de paisagem terrestre nao vai a NASA
+        try:
+            j = json.loads(get("https://images-api.nasa.gov/search?media_type=video&page_size=40&q=" + urllib.parse.quote(kw.replace("-", " ")), False))
+            ents = nasa_entries(j)[:12]; res = []
+            for e in ents:
+                try:
+                    prev, hd = nasa_pick(json.loads(get(urllib.parse.quote(e["asset"], safe=":/~"), False)))
+                except Exception:  # noqa
+                    continue
+                if prev and hd:
+                    res.append(dict(e, preview=prev.replace(" ", "%20"), hd=hd.replace(" ", "%20")))
+            return res
+        except Exception as e:  # noqa
+            print("VNC_CURATE_WARN nasa", kw, repr(e)[:50]); return []
     if source == "pexels":
         req = urllib.request.Request(f"https://api.pexels.com/v1/videos/search?orientation=landscape&size=medium&per_page=40&query={urllib.parse.quote(kw.replace('-', ' '))}", headers={"Authorization": env["PEXELS_API_KEY"], "User-Agent": "vnc-curadoria"})
         if ctx["budget"].get("pexels", 0) <= 0:
@@ -204,6 +253,9 @@ def rights(entry, ctx):
             from agents.vnc_curate import license_check, hd_url
             ok, ev = license_check(get(entry["page"], False)); hd = hd_url(entry["id"]) if ok else None
             return ok and bool(hd), ev + ("" if hd else "; HD inacessivel"), hd
+        if s == "nasa":
+            req = urllib.request.Request(entry["hd"], headers=dict(ctx.get("ua", {}), Range="bytes=0-1")); urllib.request.urlopen(req, timeout=30).close()
+            return True, "NASA Image and Video Library: midia NASA sem copyright (credito NASA; sem sugerir endosso)", entry["hd"]
         if s == "coverr":
             html = get(entry["page"], False, limit=6_000_000)
             own = coverr_resolve(html, entry["page"].rsplit("/", 1)[-1]) == entry["id"]

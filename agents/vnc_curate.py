@@ -400,7 +400,7 @@ def run(ep, mode=None):
                     if ok and pk not in pool:
                         pool[pk] = dict(e, kw_hit=sum(w in e["title"] for w in unit["prefer"]))
         return pool
-    CAP = {"mixkit": 30, "coverr": 24, "wikimedia": 6, "pexels": 24, "pixabay": 24}
+    CAP = {"mixkit": 30, "coverr": 24, "wikimedia": 6, "nasa": 8, "pexels": 24, "pixabay": 24}
     def mkey(e):
         return e["id"] if e["source"] == "mixkit" else f"{e['source']}:{e['id']}"
     def evaluate(unit, pool, n):

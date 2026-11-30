@@ -30,7 +30,7 @@ def hamming(a, b):
 
 
 THEMES = ("rain", "drop", "storm", "thunder", "sea", "wave", "ocean", "beach", "fog", "mist", "forest", "tree", "mountain", "hill", "cloud", "sky", "sun", "dawn", "lake", "river", "valley",
-          "snow", "candle", "flame", "fire", "hand", "trail", "path", "road", "field", "meadow", "night", "star", "reflection", "waterfall", "dark")
+          "snow", "candle", "flame", "fire", "hand", "trail", "path", "road", "field", "meadow", "night", "star", "reflection", "waterfall", "dark", "earth", "aurora", "galaxy", "space")
 
 
 def themes_of(words):

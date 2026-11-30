@@ -10,8 +10,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REGISTRY = ROOT / "contracts" / "vnc_clip_registry_v1.json"
-ALLOWED_SOURCES = {"coverr", "mixkit", "pexels", "pixabay", "wikimedia"}
-NEW_EPISODE_SOURCES = {"mixkit", "wikimedia"}   # E03 em diante (decisao do dono 21/11: sem Coverr/Pexels/Pixabay)
+ALLOWED_SOURCES = {"coverr", "mixkit", "pexels", "pixabay", "wikimedia", "nasa"}
+NEW_EPISODE_SOURCES = {"mixkit", "wikimedia", "nasa"}   # E03 em diante (decisao do dono 21/11: sem Coverr/Pexels/Pixabay)
 SCENES = [f"S{i:02d}" for i in range(1, 13)]
 
 

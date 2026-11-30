@@ -48,6 +48,12 @@ def fetch_clip(c, dest):
         import urllib.parse as _up
         fn = _up.unquote(c["page"].split("/wiki/File:", 1)[1])
         urls = ["https://commons.wikimedia.org/wiki/Special:FilePath/" + _up.quote(fn.replace(" ", "_"))]
+    elif s == "nasa":   # item da NASA: arquivos listados no collection.json do asset
+        import json as _j, urllib.parse as _up
+        from agents.vnc_sources import nasa_pick
+        coll = f"https://images-assets.nasa.gov/video/{_up.quote(i)}/collection.json"
+        urls = [nasa_pick(_j.loads(get(coll, False)))[1]]
+        urls = [_up.quote(u, safe=":/~%") for u in urls if u]
     else:
         raise RuntimeError("unknown_source")
     last = None
