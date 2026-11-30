@@ -1,0 +1,40 @@
+{
+ "episode": "E13",
+ "status": "APROVADO_AUTOMATICO",
+ "issues": [],
+ "avisos": [],
+ "checks": {
+  "cenas": 12,
+  "duracao_estimada_s": 68.2,
+  "palavras": 146,
+  "duracao_final_estimada_s": 69.4,
+  "gancho": "E quando o seu coração quebra sem que ninguém perceba?",
+  "cautela_presente": true,
+  "referencia": "Salmos 34:18",
+  "texto_biblico_verificado": true,
+  "sobreposicao_lexical_biblia": 0.47,
+  "roteiro_sha": "133280cf562e3cd2",
+  "similaridade_E01": 0.09,
+  "similaridade_E02": 0.07,
+  "similaridade_E03": 0.08,
+  "similaridade_E04": 0.09,
+  "similaridade_E05": 0.1,
+  "similaridade_E06": 0.1,
+  "similaridade_E07": 0.09,
+  "similaridade_E08": 0.07,
+  "similaridade_E09": 0.04,
+  "similaridade_E10": 0.08,
+  "similaridade_E11": 0.16,
+  "similaridade_E12": 0.09,
+  "similaridade_E14": 0.09,
+  "similaridade_E15": 0.14,
+  "similaridade_E16": 0.06,
+  "similaridade_E17": 0.07,
+  "similaridade_E18": 0.08
+ },
+ "limitacoes": [
+  "validacao AUTOMATICA de regras do canal + vinculo lexical com o texto biblico; NAO e revisao teologica independente",
+  "parafrase fiel exige leitura humana/teologica: o agente so detecta ausencia de vinculo, promessas, tom e repeticao",
+  "voz e publicacao seguem dependendo do pedido/autorizacao do dono"
+ ]
+}
