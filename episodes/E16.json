@@ -16,7 +16,7 @@
  "posting": {
   "hook": "Já te contaram para quem esse versículo foi escrito?",
   "resumo": "2 Crônicas 7:14 costuma ser citado como promessa para um país inteiro. No texto, Deus fala a Salomão, depois da dedicação do templo, ao povo de Israel. O convite à humildade e à oração continua, sem virar contrato.",
-  "pergunta": "Você já ouviu esse versículo usado fora do contexto?",
+  "pergunta": "Que versículo você já ouviu citado fora do contexto?",
   "hashtags": [
    "#fé",
    "#palavradedeus",
@@ -57,7 +57,11 @@
     "queries": [
      "dark storm clouds",
      "stormy sky",
-     "heavy clouds sky"
+     "heavy clouds sky",
+     "foggy mountains",
+     "dark forest mist",
+     "night clouds timelapse",
+     "stormy ocean waves"
     ],
     "prefer": [
      "dark",
@@ -99,7 +103,6 @@
      "ice",
      "indoor",
      "lights",
-     "ocean",
      "party",
      "path",
      "people",
@@ -122,7 +125,6 @@
      "trail",
      "urban",
      "wave",
-     "waves",
      "window",
      "wire",
      "young"
@@ -142,7 +144,11 @@
     "queries": [
      "open field overcast",
      "grey plains clouds",
-     "wide field dark sky"
+     "wide field dark sky",
+     "foggy mountains",
+     "dark forest mist",
+     "night clouds timelapse",
+     "stormy ocean waves"
     ],
     "prefer": [
      "field",
@@ -183,7 +189,6 @@
      "ice",
      "indoor",
      "lights",
-     "ocean",
      "party",
      "path",
      "people",
@@ -206,7 +211,6 @@
      "trail",
      "urban",
      "wave",
-     "waves",
      "window",
      "wire",
      "young"
@@ -226,7 +230,11 @@
     "queries": [
      "mist over hills",
      "fog rolling hills",
-     "foggy hills moving"
+     "foggy hills moving",
+     "foggy mountains",
+     "dark forest mist",
+     "night clouds timelapse",
+     "stormy ocean waves"
     ],
     "prefer": [
      "mist",
@@ -267,7 +275,6 @@
      "ice",
      "indoor",
      "lights",
-     "ocean",
      "party",
      "path",
      "people",
@@ -290,7 +297,6 @@
      "trail",
      "urban",
      "wave",
-     "waves",
      "window",
      "wire",
      "young"
@@ -310,7 +316,11 @@
     "queries": [
      "hills at dusk",
      "dusk hills clouds",
-     "twilight hills"
+     "twilight hills",
+     "mountain lake reflection",
+     "river through forest",
+     "clouds timelapse mountains",
+     "forest waterfall"
     ],
     "prefer": [
      "hills",
@@ -394,7 +404,11 @@
     "queries": [
      "dry hills sunlight",
      "arid hills slow",
-     "rocky hills sun"
+     "rocky hills sun",
+     "mountain lake reflection",
+     "river through forest",
+     "clouds timelapse mountains",
+     "forest waterfall"
     ],
     "prefer": [
      "hills",
@@ -478,7 +492,11 @@
     "queries": [
      "wheat field wind",
      "grain field breeze",
-     "golden field slow"
+     "golden field slow",
+     "mountain lake reflection",
+     "river through forest",
+     "clouds timelapse mountains",
+     "forest waterfall"
     ],
     "prefer": [
      "wheat",
@@ -562,7 +580,11 @@
     "queries": [
      "dry cracked earth",
      "drought land",
-     "parched ground"
+     "parched ground",
+     "mountain lake reflection",
+     "river through forest",
+     "clouds timelapse mountains",
+     "forest waterfall"
     ],
     "prefer": [
      "dry",
@@ -646,7 +668,11 @@
     "queries": [
      "light rays clouds",
      "sun rays through clouds",
-     "sunbeams breaking clouds"
+     "sunbeams breaking clouds",
+     "mountain lake reflection",
+     "river through forest",
+     "clouds timelapse mountains",
+     "forest waterfall"
     ],
     "prefer": [
      "rays",
@@ -730,7 +756,11 @@
     "queries": [
      "clouds parting valley",
      "sunlight breaking clouds",
-     "clouds moving valley"
+     "clouds moving valley",
+     "mountain lake reflection",
+     "river through forest",
+     "clouds timelapse mountains",
+     "forest waterfall"
     ],
     "prefer": [
      "clouds",
@@ -814,7 +844,11 @@
     "queries": [
      "golden light hills",
      "sunset hills slow",
-     "warm light valley"
+     "warm light valley",
+     "sunrise timelapse",
+     "sunset clouds timelapse",
+     "golden hour meadow",
+     "sun rays forest"
     ],
     "prefer": [
      "golden",
@@ -898,7 +932,11 @@
     "queries": [
      "sunrise mountains mist",
      "dawn light mountains",
-     "sunrise hills fog"
+     "sunrise hills fog",
+     "sunrise timelapse",
+     "sunset clouds timelapse",
+     "golden hour meadow",
+     "sun rays forest"
     ],
     "prefer": [
      "sunrise",
@@ -982,7 +1020,11 @@
     "queries": [
      "dawn sky glow",
      "first light horizon",
-     "sunrise clouds timelapse"
+     "sunrise clouds timelapse",
+     "sunrise timelapse",
+     "sunset clouds timelapse",
+     "golden hour meadow",
+     "sun rays forest"
     ],
     "prefer": [
      "dawn",

@@ -14,7 +14,7 @@
   "E você, já se sentiu assim?\\NConte nos comentários."
  ],
  "posting": {
-  "hook": "Nunca deu vontade de perguntar à sua própria tristeza por que veio?",
+  "hook": "Nunca falou com a sua alma como se ela fosse outra pessoa?",
   "resumo": "Salmo 42:5: o salmista pergunta à própria alma por que está abatida e responde a si mesmo com esperança em Deus. O texto dá nome ao abatimento, sem prometer que ele passa logo.",
   "pergunta": "O que a sua alma precisaria ouvir hoje?",
   "hashtags": [
@@ -34,7 +34,7 @@
   {
    "id": "S01",
    "block": "opening",
-   "text": "Nunca deu vontade de perguntar à sua própria tristeza por que veio?",
+   "text": "Nunca falou com a sua alma como se ela fosse outra pessoa?",
    "visual": {
     "meaning": "céu cinzento pesado",
     "meaning_en": "heavy gray sky",
@@ -43,7 +43,11 @@
     "queries": [
      "heavy gray sky",
      "overcast sky clouds slow",
-     "dark gray clouds"
+     "dark gray clouds",
+     "foggy mountains",
+     "dark forest mist",
+     "night clouds timelapse",
+     "stormy ocean waves"
     ],
     "prefer": [
      "gray",
@@ -84,7 +88,6 @@
      "ice",
      "indoor",
      "lights",
-     "ocean",
      "party",
      "path",
      "people",
@@ -107,7 +110,6 @@
      "trail",
      "urban",
      "wave",
-     "waves",
      "window",
      "wire",
      "young"
@@ -127,7 +129,11 @@
     "queries": [
      "dark still lake",
      "gloomy lake water",
-     "moody lake fog"
+     "moody lake fog",
+     "foggy mountains",
+     "dark forest mist",
+     "night clouds timelapse",
+     "stormy ocean waves"
     ],
     "prefer": [
      "lake",
@@ -168,7 +174,6 @@
      "ice",
      "indoor",
      "lights",
-     "ocean",
      "party",
      "path",
      "people",
@@ -191,7 +196,6 @@
      "trail",
      "urban",
      "wave",
-     "waves",
      "window",
      "wire",
      "young"
@@ -211,7 +215,11 @@
     "queries": [
      "mist rising mountain",
      "fog mountain slow",
-     "clouds drifting mountain"
+     "clouds drifting mountain",
+     "foggy mountains",
+     "dark forest mist",
+     "night clouds timelapse",
+     "stormy ocean waves"
     ],
     "prefer": [
      "mist",
@@ -252,7 +260,6 @@
      "ice",
      "indoor",
      "lights",
-     "ocean",
      "party",
      "path",
      "people",
@@ -275,7 +282,6 @@
      "trail",
      "urban",
      "wave",
-     "waves",
      "window",
      "wire",
      "young"
@@ -295,7 +301,11 @@
     "queries": [
      "hills at dusk",
      "dusk hills clouds",
-     "twilight hills"
+     "twilight hills",
+     "foggy mountains",
+     "dark forest mist",
+     "night clouds timelapse",
+     "stormy ocean waves"
     ],
     "prefer": [
      "hills",
@@ -336,7 +346,6 @@
      "ice",
      "indoor",
      "lights",
-     "ocean",
      "party",
      "path",
      "people",
@@ -359,7 +368,6 @@
      "trail",
      "urban",
      "wave",
-     "waves",
      "window",
      "wire",
      "young"
@@ -379,7 +387,11 @@
     "queries": [
      "waterfall rocks mist",
      "waterfall slow motion forest",
-     "mountain waterfall"
+     "mountain waterfall",
+     "foggy mountains",
+     "dark forest mist",
+     "night clouds timelapse",
+     "stormy ocean waves"
     ],
     "prefer": [
      "waterfall",
@@ -420,7 +432,6 @@
      "ice",
      "indoor",
      "lights",
-     "ocean",
      "party",
      "path",
      "people",
@@ -443,7 +454,6 @@
      "trail",
      "urban",
      "wave",
-     "waves",
      "window",
      "wire",
      "young"
@@ -463,7 +473,11 @@
     "queries": [
      "river flowing valley",
      "stream through valley",
-     "river slow forest"
+     "river slow forest",
+     "mountain lake reflection",
+     "river through forest",
+     "clouds timelapse mountains",
+     "forest waterfall"
     ],
     "prefer": [
      "river",
@@ -547,7 +561,11 @@
     "queries": [
      "sun rays through fog",
      "light rays fog forest",
-     "sunbeams mist"
+     "sunbeams mist",
+     "mountain lake reflection",
+     "river through forest",
+     "clouds timelapse mountains",
+     "forest waterfall"
     ],
     "prefer": [
      "rays",
@@ -631,7 +649,11 @@
     "queries": [
      "clouds parting sunlight",
      "sky opening clouds",
-     "sunlight breaking clouds"
+     "sunlight breaking clouds",
+     "mountain lake reflection",
+     "river through forest",
+     "clouds timelapse mountains",
+     "forest waterfall"
     ],
     "prefer": [
      "clouds",
@@ -715,7 +737,11 @@
     "queries": [
      "green field wind",
      "grass swaying slow",
-     "meadow breeze hills"
+     "meadow breeze hills",
+     "mountain lake reflection",
+     "river through forest",
+     "clouds timelapse mountains",
+     "forest waterfall"
     ],
     "prefer": [
      "field",
@@ -799,7 +825,11 @@
     "queries": [
      "golden light field",
      "sunset meadow slow",
-     "warm sunset hills"
+     "warm sunset hills",
+     "sunrise timelapse",
+     "sunset clouds timelapse",
+     "golden hour meadow",
+     "sun rays forest"
     ],
     "prefer": [
      "golden",
@@ -883,7 +913,11 @@
     "queries": [
      "sunrise over mountains",
      "dawn mountains mist",
-     "morning light mountains"
+     "morning light mountains",
+     "sunrise timelapse",
+     "sunset clouds timelapse",
+     "golden hour meadow",
+     "sun rays forest"
     ],
     "prefer": [
      "sunrise",
@@ -967,7 +1001,11 @@
     "queries": [
      "sunrise horizon glow",
      "first light horizon",
-     "dawn sky glow"
+     "dawn sky glow",
+     "sunrise timelapse",
+     "sunset clouds timelapse",
+     "golden hour meadow",
+     "sun rays forest"
     ],
     "prefer": [
      "sunrise",

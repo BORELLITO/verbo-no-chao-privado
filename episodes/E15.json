@@ -15,7 +15,7 @@
  ],
  "posting": {
   "hook": "Quanto tempo faz que você acorda já cansado?",
-  "resumo": "Isaías 40:29-31 foi dirigido a exilados que se sentiam esquecidos. O texto diz que Deus dá força ao cansado e fala de esperar no Senhor, sem prometer que o cansaço some logo.",
+  "resumo": "Isaías 40:29-31 fala a Israel, que duvidava de que Deus visse o seu caminho. O texto diz que Deus dá força ao cansado e fala de esperar no Senhor, sem prometer que o cansaço some logo.",
   "pergunta": "O que mais tem cansado você nesta semana?",
   "hashtags": [
    "#fé",
@@ -43,7 +43,11 @@
     "queries": [
      "gray dawn clouds",
      "overcast morning sky",
-     "cloudy sunrise dull"
+     "cloudy sunrise dull",
+     "foggy mountains",
+     "dark forest mist",
+     "night clouds timelapse",
+     "stormy ocean waves"
     ],
     "prefer": [
      "gray",
@@ -84,7 +88,6 @@
      "ice",
      "indoor",
      "lights",
-     "ocean",
      "party",
      "path",
      "people",
@@ -107,7 +110,6 @@
      "trail",
      "urban",
      "wave",
-     "waves",
      "window",
      "wire",
      "young"
@@ -118,7 +120,7 @@
   {
    "id": "S02",
    "block": "connection",
-   "text": "Há um texto escrito para quem estava exausto de verdade.",
+   "text": "Há um texto que fala com quem está exausto de verdade.",
    "visual": {
     "meaning": "colinas sob neblina",
     "meaning_en": "hills under fog",
@@ -127,7 +129,11 @@
     "queries": [
      "hills under fog",
      "foggy hills slow",
-     "misty hills morning"
+     "misty hills morning",
+     "foggy mountains",
+     "dark forest mist",
+     "night clouds timelapse",
+     "stormy ocean waves"
     ],
     "prefer": [
      "hills",
@@ -168,7 +174,6 @@
      "ice",
      "indoor",
      "lights",
-     "ocean",
      "party",
      "path",
      "people",
@@ -191,7 +196,6 @@
      "trail",
      "urban",
      "wave",
-     "waves",
      "window",
      "wire",
      "young"
@@ -211,7 +215,11 @@
     "queries": [
      "mountain among clouds",
      "clouds over mountain peak",
-     "mountain clouds timelapse"
+     "mountain clouds timelapse",
+     "foggy mountains",
+     "dark forest mist",
+     "night clouds timelapse",
+     "stormy ocean waves"
     ],
     "prefer": [
      "mountain",
@@ -252,7 +260,6 @@
      "ice",
      "indoor",
      "lights",
-     "ocean",
      "party",
      "path",
      "people",
@@ -275,7 +282,6 @@
      "trail",
      "urban",
      "wave",
-     "waves",
      "window",
      "wire",
      "young"
@@ -295,7 +301,11 @@
     "queries": [
      "open plain twilight",
      "vast plain dusk",
-     "empty plain sky"
+     "empty plain sky",
+     "foggy mountains",
+     "dark forest mist",
+     "night clouds timelapse",
+     "stormy ocean waves"
     ],
     "prefer": [
      "plain",
@@ -336,7 +346,6 @@
      "ice",
      "indoor",
      "lights",
-     "ocean",
      "party",
      "path",
      "people",
@@ -359,7 +368,6 @@
      "trail",
      "urban",
      "wave",
-     "waves",
      "window",
      "wire",
      "young"
@@ -379,7 +387,11 @@
     "queries": [
      "starry sky timelapse",
      "night sky stars slow",
-     "milky way timelapse"
+     "milky way timelapse",
+     "mountain lake reflection",
+     "river through forest",
+     "clouds timelapse mountains",
+     "forest waterfall"
     ],
     "prefer": [
      "stars",
@@ -463,7 +475,11 @@
     "queries": [
      "light rays clouds",
      "sun rays through clouds",
-     "sunbeams breaking clouds"
+     "sunbeams breaking clouds",
+     "mountain lake reflection",
+     "river through forest",
+     "clouds timelapse mountains",
+     "forest waterfall"
     ],
     "prefer": [
      "rays",
@@ -547,7 +563,11 @@
     "queries": [
      "calm river hills",
      "slow river valley",
-     "river bend morning"
+     "river bend morning",
+     "mountain lake reflection",
+     "river through forest",
+     "clouds timelapse mountains",
+     "forest waterfall"
     ],
     "prefer": [
      "river",
@@ -631,7 +651,11 @@
     "queries": [
      "field gentle wind",
      "grass swaying slow",
-     "meadow breeze"
+     "meadow breeze",
+     "mountain lake reflection",
+     "river through forest",
+     "clouds timelapse mountains",
+     "forest waterfall"
     ],
     "prefer": [
      "field",
@@ -715,7 +739,11 @@
     "queries": [
      "valley sunrise",
      "sunrise valley mist",
-     "morning valley light"
+     "morning valley light",
+     "mountain lake reflection",
+     "river through forest",
+     "clouds timelapse mountains",
+     "forest waterfall"
     ],
     "prefer": [
      "valley",
@@ -799,7 +827,11 @@
     "queries": [
      "golden light hills",
      "sunset hills slow",
-     "warm light valley"
+     "warm light valley",
+     "sunrise timelapse",
+     "sunset clouds timelapse",
+     "golden hour meadow",
+     "sun rays forest"
     ],
     "prefer": [
      "golden",
@@ -883,7 +915,11 @@
     "queries": [
      "sunrise over mountains",
      "dawn mountains mist",
-     "morning light mountains"
+     "morning light mountains",
+     "sunrise timelapse",
+     "sunset clouds timelapse",
+     "golden hour meadow",
+     "sun rays forest"
     ],
     "prefer": [
      "sunrise",
@@ -967,7 +1003,11 @@
     "queries": [
      "open sky sunrise",
      "sunrise clouds timelapse",
-     "dawn sky glow"
+     "dawn sky glow",
+     "sunrise timelapse",
+     "sunset clouds timelapse",
+     "golden hour meadow",
+     "sun rays forest"
     ],
     "prefer": [
      "sunrise",
