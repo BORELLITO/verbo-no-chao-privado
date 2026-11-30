@@ -39,11 +39,17 @@ def _urls(cid):
 
 def frame(slug, t):
     data = None
-    for u in _urls(slug):
+    c = _selection_clip(slug)
+    if (c or {}).get("source") in ("wikimedia", "nasa"):   # fontes novas: reusa o downloader do build (UA identificado, backoff, nasa_pick)
+        from agents.vnc_master_build import fetch_clip
+        fetch_clip(c, Path("/tmp/c.mp4"))
+        data = Path("/tmp/c.mp4").read_bytes()
+    for u in ([] if data else _urls(slug)):
         try:
             data = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=180).read()
             if len(data) > 100_000: break
         except Exception: pass
+    if not data: raise RuntimeError(f"cover_clip_indisponivel:{slug}")
     Path("/tmp/c.mp4").write_bytes(data)
     png = subprocess.run([FF, "-v", "error", "-ss", str(t), "-i", "/tmp/c.mp4", "-frames:v", "1", "-f", "image2pipe", "-vcodec", "png", "-"], capture_output=True).stdout
     return Image.open(io.BytesIO(png)).convert("RGB")
