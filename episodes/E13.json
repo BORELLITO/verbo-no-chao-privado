@@ -296,20 +296,20 @@
    "block": "connection",
    "text": "Atribuído a Davi, depois de fugir com medo diante de um rei estrangeiro.",
    "visual": {
-    "meaning": "colinas sob céu fechado",
-    "meaning_en": "overcast hills",
+    "meaning": "nuvens escuras sobre montanhas",
+    "meaning_en": "dark clouds over mountains",
     "emotion": "",
     "mood": "dark",
     "queries": [
-     "overcast hills",
-     "dark sky hills",
-     "gloomy hills clouds",
+     "dark clouds over mountains",
+     "storm clouds timelapse",
+     "night mountains clouds",
      "foggy mountains",
      "night clouds timelapse"
     ],
     "prefer": [
-     "hills",
-     "overcast"
+     "clouds",
+     "mountains"
     ],
     "avoid": [
      "airplane",
@@ -812,20 +812,21 @@
    "block": "application",
    "text": "Dizer a alguém de confiança como você está pode ser um primeiro passo.",
    "visual": {
-    "meaning": "luz dourada nas colinas",
-    "meaning_en": "golden light hills",
+    "meaning": "céu ao nascer do sol",
+    "meaning_en": "sunrise sky clouds",
     "emotion": "",
     "mood": "bright",
     "queries": [
-     "golden light hills",
-     "sunset hills slow",
-     "warm light valley",
+     "sunrise sky clouds",
+     "sunlight through trees forest",
+     "golden sunset sky",
+     "sun rays meadow",
      "sunrise timelapse",
      "golden hour meadow"
     ],
     "prefer": [
-     "golden",
-     "hills"
+     "sunrise",
+     "sky"
     ],
     "avoid": [
      "airplane",
