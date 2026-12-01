@@ -1,9 +1,9 @@
 {
  "episode": "E18",
- "run_id": "46553119373",
+ "run_id": "46554967644",
  "engine_version": "vnc-curadoria-2.0",
  "dry_run": false,
- "status": "BLOQUEADO",
+ "status": "OK",
  "segments": [
   {
    "scene": "S01",
@@ -118,18 +118,18 @@
    "end": 10.08,
    "duration": 5.23,
    "duration_source": "estimativa_palavras",
-   "meaning": "campo aberto sob céu fechado",
+   "meaning": "campo aberto ou vale sob céu nublado",
    "emotion": "arco_padrao",
    "mood": "mid",
    "queries": [
     "open field overcast",
-    "grey plains clouds",
-    "wide field dark sky",
-    "mountain lake reflection",
+    "cloudy meadow",
+    "wide valley clouds",
+    "grassy plain wind",
+    "mountain valley cloudy",
+    "lake overcast mountains",
     "clouds timelapse mountains",
     "river through forest",
-    "waterfall forest",
-    "tree canopy sunlight",
     "green hills wind",
     "storm",
     "thunderstorm",
@@ -1237,8 +1237,661 @@
    "interpretation": "claude"
   }
  ],
- "clips": [],
- "reservation_state": "none",
+ "clips": [
+  {
+   "scene": "S01",
+   "source": "mixkit",
+   "id": "30018",
+   "title": "night sky covered with stars and galaxies",
+   "page": "https://mixkit.co/free-stock-video/night-sky-covered-with-stars-and-galaxies-30018/",
+   "preview_url": "https://assets.mixkit.co/videos/30018/30018-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/30018/30018-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "pagina cita 'Stock Video Free License'",
+   "interval": [
+    0,
+    9.0
+   ],
+   "clip_seconds": 12.3,
+   "sha256": "916d9f1b9271b25f123f715dce7463af091728903ac8868ca5dd4ecc4876c236",
+   "phashes": [
+    16628641029468511480,
+    14178717889849912568,
+    13900057733253229800
+   ],
+   "segment": {
+    "start": 0.0,
+    "end": 4.85,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima dark (brilho 41.9), movimento 3.1, palavras-chave 2, interpretacao=claude",
+   "scores": {
+    "unary": 2.445,
+    "clip_sem": 0.0275
+   },
+   "vision": {
+    "sem": 0.0275,
+    "neg": {
+     "people": 0.0671,
+     "city": 0.0014,
+     "indoor": 0.5626,
+     "text": 0.0044,
+     "cgi": 0.3369
+    }
+   },
+   "metrics": {
+    "brightness": 41.9,
+    "cut_ratio": 0.99,
+    "motion": 3.1,
+    "saturation": 236.6,
+    "sharp": 5.37
+   },
+   "alternatives": []
+  },
+  {
+   "scene": "S02",
+   "source": "mixkit",
+   "id": "9610",
+   "title": "alpine meadows and clouds",
+   "page": "https://mixkit.co/free-stock-video/alpine-meadows-and-clouds-9610/",
+   "preview_url": "https://assets.mixkit.co/videos/9610/9610-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/9610/9610-720.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "pagina cita 'Stock Video Free License'",
+   "interval": [
+    0,
+    8.0
+   ],
+   "clip_seconds": 51.7,
+   "sha256": "6fed10bb9bfc496c583fc212947be3f60fd48953062a365257a41e3f18f15300",
+   "phashes": [
+    13835059163602944273,
+    13835059167780999200,
+    13835058055315986488
+   ],
+   "segment": {
+    "start": 4.85,
+    "end": 10.08,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 106.2), movimento 3.12, palavras-chave 1, interpretacao=claude",
+   "scores": {
+    "unary": 3.063,
+    "clip_sem": 0.0135
+   },
+   "vision": {
+    "sem": 0.0135,
+    "neg": {
+     "people": 0.2658,
+     "city": 0.0101,
+     "indoor": 0.4253,
+     "text": 0.0006,
+     "cgi": 0.2847
+    }
+   },
+   "metrics": {
+    "brightness": 106.2,
+    "saturation": 82.3,
+    "motion": 3.12,
+    "cut_ratio": 1.01,
+    "sharp": 8.79
+   },
+   "alternatives": [
+    "mixkit:34983"
+   ]
+  },
+  {
+   "scene": "S03",
+   "source": "mixkit",
+   "id": "44408",
+   "title": "aerial shot of a natural environment covered with trees",
+   "page": "https://mixkit.co/free-stock-video/aerial-shot-of-a-natural-environment-covered-with-trees-44408/",
+   "preview_url": "https://assets.mixkit.co/videos/44408/44408-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/44408/44408-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "pagina cita 'Stock Video Free License'",
+   "interval": [
+    0,
+    9.0
+   ],
+   "clip_seconds": 10.0,
+   "sha256": "cfbbe68d69c3b4bd4c8823d4d84cf34fcb2c7542be9aec3bcb90762aa3622a20",
+   "phashes": [
+    1096388135141713691,
+    1095262235234873123,
+    518766298559613735
+   ],
+   "segment": {
+    "start": 10.08,
+    "end": 16.85,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 78.4), movimento 5.35, palavras-chave 0, interpretacao=claude",
+   "scores": {
+    "unary": 3.18,
+    "clip_sem": 0.1773
+   },
+   "vision": {
+    "sem": 0.1773,
+    "neg": {
+     "people": 0.1677,
+     "city": 0.0494,
+     "indoor": 0.0525,
+     "text": 0.0074,
+     "cgi": 0.5459
+    }
+   },
+   "metrics": {
+    "brightness": 78.4,
+    "cut_ratio": 0.95,
+    "motion": 5.35,
+    "saturation": 81.9,
+    "sharp": 12.27
+   },
+   "alternatives": [
+    "mixkit:44263",
+    "mixkit:4266",
+    "mixkit:44270",
+    "mixkit:49743"
+   ]
+  },
+  {
+   "scene": "S04",
+   "source": "wikimedia",
+   "id": "commons-184158012",
+   "title": "cow island area of the upper missouri river breaks national monument (52294177378)",
+   "page": "https://commons.wikimedia.org/wiki/File:Cow_Island_area_of_the_Upper_Missouri_River_Breaks_National_Monument_(52294177378).webm",
+   "preview_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Cow_Island_area_of_the_Upper_Missouri_River_Breaks_National_Monument_%2852294177378%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "hd_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Cow_Island_area_of_the_Upper_Missouri_River_Breaks_National_Monument_%2852294177378%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC0/Dominio publico (Wikimedia Commons)",
+   "license_ok": true,
+   "license_evidence": "extmetadata do Commons: public domain",
+   "interval": [
+    0,
+    8.0
+   ],
+   "clip_seconds": 8.9,
+   "sha256": "35a92b81413ada6d31d4d61936aa8146a719924da8508ccd747fd54166d7a9ef",
+   "phashes": [
+    11079950017883046595,
+    9863415168262785730,
+    9863415184637346375
+   ],
+   "segment": {
+    "start": 16.85,
+    "end": 22.85,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 135.9), movimento 5.28, palavras-chave 0, interpretacao=claude",
+   "scores": {
+    "unary": 3.155,
+    "clip_sem": 0.1209
+   },
+   "vision": {
+    "sem": 0.1209,
+    "neg": {
+     "people": 0.7525,
+     "city": 0.0255,
+     "indoor": 0.0765,
+     "text": 0.0008,
+     "cgi": 0.0237
+    }
+   },
+   "metrics": {
+    "brightness": 135.9,
+    "cut_ratio": 1.18,
+    "motion": 5.28,
+    "saturation": 79.9,
+    "sharp": 12.54
+   },
+   "alternatives": []
+  },
+  {
+   "scene": "S05",
+   "source": "mixkit",
+   "id": "34856",
+   "title": "fog covering an autumnal forest time lapse",
+   "page": "https://mixkit.co/free-stock-video/fog-covering-an-autumnal-forest-time-lapse-34856/",
+   "preview_url": "https://assets.mixkit.co/videos/34856/34856-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/34856/34856-720.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "pagina cita 'Stock Video Free License'",
+   "interval": [
+    0,
+    9.0
+   ],
+   "clip_seconds": 20.1,
+   "sha256": "d333b7805f20359202ec642f0f05519bf4a5e35f4aaf26c55cef6b9fb1ab1659",
+   "phashes": [
+    4307957412735100912,
+    7263427106058940400,
+    5687167215004428272
+   ],
+   "segment": {
+    "start": 22.85,
+    "end": 29.23,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 139.5), movimento 11.04, palavras-chave 1, interpretacao=claude",
+   "scores": {
+    "unary": 2.784,
+    "clip_sem": 0.0064
+   },
+   "vision": {
+    "sem": 0.0064,
+    "neg": {
+     "people": 0.068,
+     "city": 0.0323,
+     "indoor": 0.5993,
+     "text": 0.0009,
+     "cgi": 0.293
+    }
+   },
+   "metrics": {
+    "brightness": 139.5,
+    "cut_ratio": 3.13,
+    "motion": 11.04,
+    "saturation": 81.0,
+    "sharp": 13.43
+   },
+   "alternatives": []
+  },
+  {
+   "scene": "S06",
+   "source": "mixkit",
+   "id": "1497",
+   "title": "a dog with its owner in a forest",
+   "page": "https://mixkit.co/free-stock-video/a-dog-with-its-owner-in-a-forest-1497/",
+   "preview_url": "https://assets.mixkit.co/videos/1497/1497-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/1497/1497-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "pagina cita 'Stock Video Free License'",
+   "interval": [
+    0,
+    9.0
+   ],
+   "clip_seconds": 10.0,
+   "sha256": "e8137f14648609b800e195f5410a59ba09c1b288d14b50d5a494935030fe0c0e",
+   "phashes": [
+    16349171531729973393,
+    16629415977374292361,
+    16665231547423740369
+   ],
+   "segment": {
+    "start": 29.23,
+    "end": 34.85,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 72.8), movimento 10.52, palavras-chave 1, interpretacao=claude",
+   "scores": {
+    "unary": 2.904,
+    "clip_sem": 0.039
+   },
+   "vision": {
+    "sem": 0.039,
+    "neg": {
+     "people": 0.516,
+     "city": 0.0124,
+     "indoor": 0.0306,
+     "text": 0.0012,
+     "cgi": 0.4007
+    }
+   },
+   "metrics": {
+    "brightness": 72.8,
+    "cut_ratio": 2.68,
+    "motion": 10.52,
+    "saturation": 41.1,
+    "sharp": 15.05
+   },
+   "alternatives": [
+    "mixkit:34856",
+    "mixkit:2185",
+    "mixkit:22374",
+    "mixkit:529"
+   ]
+  },
+  {
+   "scene": "S07",
+   "source": "mixkit",
+   "id": "4132",
+   "title": "mountainous area in the alps",
+   "page": "https://mixkit.co/free-stock-video/mountainous-area-in-the-alps-4132/",
+   "preview_url": "https://assets.mixkit.co/videos/4132/4132-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/4132/4132-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "pagina cita 'Stock Video Free License'",
+   "interval": [
+    0,
+    10.0
+   ],
+   "clip_seconds": 15.8,
+   "sha256": "a7d5811f8a818e811d592eff25dc070a445a431ebe24af69b4371a10ab71e149",
+   "phashes": [
+    2371367038496104929,
+    14739311054401874732,
+    13144736811550490550
+   ],
+   "segment": {
+    "start": 34.85,
+    "end": 40.47,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 63.4), movimento 16.64, palavras-chave 1, interpretacao=claude",
+   "scores": {
+    "unary": 2.606,
+    "clip_sem": 0.0042
+   },
+   "vision": {
+    "sem": 0.0042,
+    "neg": {
+     "people": 0.1004,
+     "city": 0.01,
+     "indoor": 0.6763,
+     "text": 0.0003,
+     "cgi": 0.2088
+    }
+   },
+   "metrics": {
+    "brightness": 63.4,
+    "cut_ratio": 1.18,
+    "motion": 16.64,
+    "saturation": 117.7,
+    "sharp": 13.86
+   },
+   "alternatives": []
+  },
+  {
+   "scene": "S08",
+   "source": "mixkit",
+   "id": "27034",
+   "title": "small waterfall in a river in nature slow motion",
+   "page": "https://mixkit.co/free-stock-video/small-waterfall-in-a-river-in-nature-slow-motion-27034/",
+   "preview_url": "https://assets.mixkit.co/videos/27034/27034-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/27034/27034-720.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "pagina cita 'Stock Video Free License'",
+   "interval": [
+    0,
+    9.0
+   ],
+   "clip_seconds": 30.0,
+   "sha256": "0eaff5201533a5059262e3c71e6f160bcff9541a8640bc6fcdf8086c3f681483",
+   "phashes": [
+    16348278413819178086,
+    16348278413550709862,
+    16348278413819669606
+   ],
+   "segment": {
+    "start": 40.47,
+    "end": 47.62,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 94.7), movimento 7.58, palavras-chave 1, interpretacao=claude",
+   "scores": {
+    "unary": 2.837,
+    "clip_sem": 0.0416
+   },
+   "vision": {
+    "sem": 0.0416,
+    "neg": {
+     "people": 0.1912,
+     "city": 0.0894,
+     "indoor": 0.6052,
+     "text": 0.0003,
+     "cgi": 0.0723
+    }
+   },
+   "metrics": {
+    "brightness": 94.7,
+    "cut_ratio": 1.01,
+    "motion": 7.58,
+    "saturation": 59.6,
+    "sharp": 24.68
+   },
+   "alternatives": [
+    "wikimedia:commons-165924294",
+    "mixkit:22374",
+    "mixkit:43608"
+   ]
+  },
+  {
+   "scene": "S09",
+   "source": "mixkit",
+   "id": "529",
+   "title": "forest stream in the sunlight",
+   "page": "https://mixkit.co/free-stock-video/forest-stream-in-the-sunlight-529/",
+   "preview_url": "https://assets.mixkit.co/videos/529/529-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/529/529-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "pagina cita 'Stock Video Free License'",
+   "interval": [
+    0,
+    8.1
+   ],
+   "clip_seconds": 36.3,
+   "sha256": "7a63685036651020e93c20e8518f319778f811649dcc497d0a3b144a018770c6",
+   "phashes": [
+    17218652196775899856,
+    17219215151007461872,
+    7272452413824643441
+   ],
+   "segment": {
+    "start": 47.62,
+    "end": 55.16,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 63.7), movimento 14.65, palavras-chave 2, interpretacao=claude",
+   "scores": {
+    "unary": 2.81,
+    "clip_sem": 0.0152
+   },
+   "vision": {
+    "sem": 0.0152,
+    "neg": {
+     "people": 0.216,
+     "city": 0.0295,
+     "indoor": 0.3537,
+     "text": 0.0009,
+     "cgi": 0.3847
+    }
+   },
+   "metrics": {
+    "brightness": 63.7,
+    "cut_ratio": 1.99,
+    "motion": 14.65,
+    "saturation": 82.6,
+    "sharp": 28.29
+   },
+   "alternatives": [
+    "mixkit:9962"
+   ]
+  },
+  {
+   "scene": "S10",
+   "source": "mixkit",
+   "id": "20533",
+   "title": "base of a forest waterfall",
+   "page": "https://mixkit.co/free-stock-video/base-of-a-forest-waterfall-20533/",
+   "preview_url": "https://assets.mixkit.co/videos/20533/20533-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/20533/20533-720.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "pagina cita 'Stock Video Free License'",
+   "interval": [
+    0,
+    9.0
+   ],
+   "clip_seconds": 13.4,
+   "sha256": "c416d0f0b6b2af3350570a8cafb0be7eddff3971ce2892939c0b4303d276af88",
+   "phashes": [
+    6981537519904219376,
+    6982663162908893408,
+    6981537538962092272
+   ],
+   "segment": {
+    "start": 55.16,
+    "end": 60.01,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 76.2), movimento 10.5, palavras-chave 1, interpretacao=claude",
+   "scores": {
+    "unary": 2.884,
+    "clip_sem": 0.0024
+   },
+   "vision": {
+    "sem": 0.0024,
+    "neg": {
+     "people": 0.2396,
+     "city": 0.1077,
+     "indoor": 0.5236,
+     "text": 0.0002,
+     "cgi": 0.1264
+    }
+   },
+   "metrics": {
+    "brightness": 76.2,
+    "cut_ratio": 1.05,
+    "motion": 10.5,
+    "saturation": 49.9,
+    "sharp": 15.93
+   },
+   "alternatives": [
+    "mixkit:2179",
+    "mixkit:48006",
+    "mixkit:2185"
+   ]
+  },
+  {
+   "scene": "S11",
+   "source": "mixkit",
+   "id": "25162",
+   "title": "misty morning in the top of the hill",
+   "page": "https://mixkit.co/free-stock-video/misty-morning-in-the-top-of-the-hill-25162/",
+   "preview_url": "https://assets.mixkit.co/videos/25162/25162-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/25162/25162-720.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "pagina cita 'Stock Video Free License'",
+   "interval": [
+    0,
+    8.0
+   ],
+   "clip_seconds": 19.0,
+   "sha256": "f42cc93e9bc8588b345da87edf5267c20dec783521d36daac69057b1a9375b1a",
+   "phashes": [
+    540029120,
+    147376224,
+    2229727896
+   ],
+   "segment": {
+    "start": 60.01,
+    "end": 66.78,
+    "emotion": "espera",
+    "interpretation": "claude"
+   },
+   "justification": "clima bright (brilho 180.2), movimento 9.33, palavras-chave 1, interpretacao=claude",
+   "scores": {
+    "unary": 3.197,
+    "clip_sem": 0.0005
+   },
+   "vision": {
+    "sem": 0.0005,
+    "neg": {
+     "people": 0.053,
+     "city": 0.0017,
+     "indoor": 0.7854,
+     "text": 0.0004,
+     "cgi": 0.1589
+    }
+   },
+   "metrics": {
+    "brightness": 180.2,
+    "cut_ratio": 1.07,
+    "motion": 9.33,
+    "saturation": 44.9,
+    "sharp": 9.44
+   },
+   "alternatives": [
+    "mixkit:47767",
+    "mixkit:30897"
+   ]
+  },
+  {
+   "scene": "S12",
+   "source": "mixkit",
+   "id": "47399",
+   "title": "the international space station hovering high above earth below",
+   "page": "https://mixkit.co/free-stock-video/the-international-space-station-hovering-high-above-earth-below-47399/",
+   "preview_url": "https://assets.mixkit.co/videos/47399/47399-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/47399/47399-720.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "pagina cita 'Stock Video Free License'",
+   "interval": [
+    0,
+    14.0
+   ],
+   "clip_seconds": 18.0,
+   "sha256": "5e4d712e30fb944fe445298d146e9645fdffc274ec23420bc2a1de3fd83a0b40",
+   "phashes": [
+    5484571484433465536,
+    5624466746848362736,
+    9659885655934821616
+   ],
+   "segment": {
+    "start": 66.78,
+    "end": 70.47,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 130.0), movimento 17.73, palavras-chave 2, interpretacao=claude",
+   "scores": {
+    "unary": 2.979,
+    "clip_sem": 0.0104
+   },
+   "vision": {
+    "sem": 0.0104,
+    "neg": {
+     "people": 0.2934,
+     "city": 0.0054,
+     "indoor": 0.1162,
+     "text": 0.0048,
+     "cgi": 0.5698
+    }
+   },
+   "metrics": {
+    "brightness": 130.0,
+    "cut_ratio": 1.08,
+    "motion": 17.73,
+    "saturation": 59.5,
+    "sharp": 29.26
+   },
+   "alternatives": [
+    "mixkit:47401",
+    "mixkit:45036"
+   ]
+  }
+ ],
+ "reservation_state": "reserved",
  "qa": {
   "diagnostico": [],
   "limitacoes_pt": [
@@ -1283,3224 +1936,40 @@
     "revisao_independente": "ok"
    }
   },
-  "bloqueio": "S02: sem candidato valido",
-  "rejeicoes": {
-   "S01": [
-    [
-     "mixkit:9606",
-     "antirrepeticao: id_ja_usado_em_E04; visual_suspeito_de_mixkit:8335@E04(inconclusivo,d=7); id_reserved_em_E04"
-    ],
-    [
-     "mixkit:32278",
-     "brilho 142.3 fora do clima dark"
-    ],
-    [
-     "mixkit:18736",
-     "brilho 139.4 fora do clima dark"
-    ],
-    [
-     "mixkit:32524",
-     "brilho 139.5 fora do clima dark"
-    ],
-    [
-     "mixkit:9704",
-     "antirrepeticao: visual_suspeito_de_mixkit:4303@E16(inconclusivo,d=9)"
-    ],
-    [
-     "mixkit:47998",
-     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=8); visual_suspeito_de_mixkit:30063@E16(inconclusivo,d=9); visual_suspeito_de_mixkit:9606@E04(inconclusivo,d=8); visual_suspeito_de_mixkit:9779@E08(inconclusivo,d=8)"
-    ],
-    [
-     "mixkit:16199",
-     "curto (7.5s < 9.0s)"
-    ],
-    [
-     "mixkit:21171",
-     "antirrepeticao: id_ja_usado_em_E12; id_reserved_em_E12"
-    ],
-    [
-     "mixkit:20233",
-     "brilho 124.7 fora do clima dark"
-    ],
-    [
-     "mixkit:20230",
-     "antirrepeticao: id_ja_usado_em_E03; id_reserved_em_E03"
-    ],
-    [
-     "mixkit:9624",
-     "antirrepeticao: id_ja_usado_em_E06; id_reserved_em_E06"
-    ],
-    [
-     "mixkit:25004",
-     "estatico (parece foto)"
-    ],
-    [
-     "mixkit:20552",
-     "antirrepeticao: id_ja_usado_em_E08"
-    ],
-    [
-     "mixkit:4422",
-     "brilho 18.5 fora do clima dark"
-    ],
-    [
-     "mixkit:47698",
-     "tem cortes/saltos"
-    ],
-    [
-     "mixkit:12025",
-     "antirrepeticao: id_ja_usado_em_E08"
-    ],
-    [
-     "mixkit:9581",
-     "curto (6.3s < 9.0s)"
-    ],
-    [
-     "mixkit:47813",
-     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=8); visual_suspeito_de_mixkit:27196@E02(inconclusivo,d=8); visual_suspeito_de_mixkit:34999@E05(inconclusivo,d=8); visual_suspeito_de_mixkit:35532@E03(inconclusivo,d=9); visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=7)"
-    ],
-    [
-     "mixkit:46203",
-     "antirrepeticao: visual_suspeito_de_mixkit:34999@E05(inconclusivo,d=9); visual_suspeito_de_mixkit:35532@E03(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:48000",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "wikimedia:commons-165952891",
-     "antirrepeticao: id_ja_usado_em_E17; id_reserved_em_E17"
-    ],
-    [
-     "mixkit:46102",
-     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
-    ],
-    [
-     "mixkit:4124",
-     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=7); visual_suspeito_de_mixkit:30063@E16(inconclusivo,d=9); visual_suspeito_de_mixkit:31627@E17(inconclusivo,d=9); visual_igual_a_mixkit:9779@E08(d=6)"
-    ],
-    [
-     "mixkit:45669",
-     "antirrepeticao: visual_suspeito_de_coverr:coverr-raindrops-on-the-window-7102@E01(inconclusivo,d=9); visual_suspeito_de_mixkit:20761@E15(inconclusivo,d=9); visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=7); visual_suspeito_de_mixkit:27196@E02(inconclusivo,d=10); visual_suspeito_de_mixkit:34999@E05(inconclusivo,d=7); visual_suspeito_de_mixkit:35532@E03(inconclusivo,d=10); visual_igual_a_mixkit:46898@E11(d=6)"
-    ],
-    [
-     "mixkit:30063",
-     "antirrepeticao: id_ja_usado_em_E16; id_reserved_em_E16"
-    ],
-    [
-     "mixkit:39770",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:39768",
-     "brilho 2.4 fora do clima dark"
-    ],
-    [
-     "wikimedia:commons-181285639",
-     "tem cortes/saltos"
-    ],
-    [
-     "wikimedia:commons-165953172",
-     "curto (5.6s < 9.0s)"
-    ],
-    [
-     "nasa:JPL-20250415-MARSf-0001-What_You_See_at_Night_on_Mars_2160cc",
-     "antirrepeticao: visual_suspeito_de_coverr:coverr-raindrops-on-the-window-7102@E01(inconclusivo,d=10)"
-    ],
-    [
-     "wikimedia:commons-20601914",
-     "antirrepeticao: visual_suspeito_de_coverr:coverr-raindrops-on-the-window-7102@E01(inconclusivo,d=7); visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=8); visual_suspeito_de_mixkit:27196@E02(inconclusivo,d=7); visual_suspeito_de_mixkit:28342@E10(inconclusivo,d=9); visual_igual_a_mixkit:30976@E15(d=4); visual_suspeito_de_mixkit:3871@E08(inconclusivo,d=10); visual_igual_a_mixkit:46898@E11(d=5); visual_suspeito_de_mixkit:9779@E08(inconclusivo,d=10)"
-    ],
-    [
-     "wikimedia:commons-173367376",
-     "brilho 12.6 fora do clima dark"
-    ],
-    [
-     "wikimedia:commons-173367369",
-     "brilho 11.2 fora do clima dark"
-    ],
-    [
-     "nasa:JPL-20210701-WHATSUf-0001-Whats-Up-July-2021",
-     "erro/inacessivel"
-    ],
-    [
-     "nasa:JPL-20210801-WHATSUf-0001-Whats-Up-August-2021",
-     "erro/inacessivel"
-    ],
-    [
-     "nasa:JPL-20200801-WHATSUf-0001-Whats_Up_August_2020",
-     "erro/inacessivel"
-    ],
-    [
-     "nasa:JPL-20200701-WHATSUf-0001-Whats Up July 2020",
-     "erro/inacessivel"
-    ],
-    [
-     "nasa:JPL-20210601-WHATSUf-0001-Whats-Up-June-2021-1080",
-     "erro/inacessivel"
-    ],
-    [
-     "nasa:JPL-20260930-WHATSUf-0001-Whats_Up_October_2026",
-     "erro/inacessivel"
-    ],
-    [
-     "nasa:JPL-20220601-WHATSUf-0001-Whats_Up_June_2022",
-     "erro/inacessivel"
-    ],
-    [
-     "mixkit:1704",
-     "visual: classe vetada 'people' (0.87 > 0.7)"
-    ],
-    [
-     "mixkit:20739",
-     "visual: classe vetada 'indoor' (0.86 > 0.8)"
-    ],
-    [
-     "mixkit:5591",
-     "visual: classe vetada 'indoor' (0.88 > 0.8)"
-    ],
-    [
-     "mixkit:9606",
-     "antirrepeticao: id_ja_usado_em_E04; visual_suspeito_de_mixkit:8335@E04(inconclusivo,d=7); id_reserved_em_E04"
-    ],
-    [
-     "mixkit:32278",
-     "brilho 142.3 fora do clima dark"
-    ],
-    [
-     "mixkit:18736",
-     "brilho 139.4 fora do clima dark"
-    ],
-    [
-     "mixkit:32524",
-     "brilho 139.5 fora do clima dark"
-    ],
-    [
-     "mixkit:9704",
-     "antirrepeticao: visual_suspeito_de_mixkit:4303@E16(inconclusivo,d=9)"
-    ],
-    [
-     "mixkit:47998",
-     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=8); visual_suspeito_de_mixkit:30063@E16(inconclusivo,d=9); visual_suspeito_de_mixkit:9606@E04(inconclusivo,d=8); visual_suspeito_de_mixkit:9779@E08(inconclusivo,d=8)"
-    ],
-    [
-     "mixkit:16199",
-     "curto (7.5s < 9.0s)"
-    ],
-    [
-     "mixkit:21171",
-     "antirrepeticao: id_ja_usado_em_E12; id_reserved_em_E12"
-    ],
-    [
-     "mixkit:20233",
-     "brilho 124.7 fora do clima dark"
-    ],
-    [
-     "mixkit:20230",
-     "antirrepeticao: id_ja_usado_em_E03; id_reserved_em_E03"
-    ],
-    [
-     "mixkit:9624",
-     "antirrepeticao: id_ja_usado_em_E06; id_reserved_em_E06"
-    ],
-    [
-     "mixkit:25004",
-     "estatico (parece foto)"
-    ],
-    [
-     "mixkit:20552",
-     "antirrepeticao: id_ja_usado_em_E08"
-    ],
-    [
-     "mixkit:4422",
-     "brilho 18.5 fora do clima dark"
-    ],
-    [
-     "mixkit:47698",
-     "tem cortes/saltos"
-    ],
-    [
-     "mixkit:12025",
-     "antirrepeticao: id_ja_usado_em_E08"
-    ],
-    [
-     "mixkit:9581",
-     "curto (6.3s < 9.0s)"
-    ],
-    [
-     "mixkit:47813",
-     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=8); visual_suspeito_de_mixkit:27196@E02(inconclusivo,d=8); visual_suspeito_de_mixkit:34999@E05(inconclusivo,d=8); visual_suspeito_de_mixkit:35532@E03(inconclusivo,d=9); visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=7)"
-    ],
-    [
-     "mixkit:46203",
-     "antirrepeticao: visual_suspeito_de_mixkit:34999@E05(inconclusivo,d=9); visual_suspeito_de_mixkit:35532@E03(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:48000",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "wikimedia:commons-165952891",
-     "antirrepeticao: id_ja_usado_em_E17; id_reserved_em_E17"
-    ],
-    [
-     "mixkit:46102",
-     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
-    ],
-    [
-     "mixkit:4124",
-     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=7); visual_suspeito_de_mixkit:30063@E16(inconclusivo,d=9); visual_suspeito_de_mixkit:31627@E17(inconclusivo,d=9); visual_igual_a_mixkit:9779@E08(d=6)"
-    ],
-    [
-     "mixkit:45669",
-     "antirrepeticao: visual_suspeito_de_coverr:coverr-raindrops-on-the-window-7102@E01(inconclusivo,d=9); visual_suspeito_de_mixkit:20761@E15(inconclusivo,d=9); visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=7); visual_suspeito_de_mixkit:27196@E02(inconclusivo,d=10); visual_suspeito_de_mixkit:34999@E05(inconclusivo,d=7); visual_suspeito_de_mixkit:35532@E03(inconclusivo,d=10); visual_igual_a_mixkit:46898@E11(d=6)"
-    ],
-    [
-     "mixkit:30063",
-     "antirrepeticao: id_ja_usado_em_E16; id_reserved_em_E16"
-    ],
-    [
-     "mixkit:39770",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:39768",
-     "brilho 2.4 fora do clima dark"
-    ],
-    [
-     "mixkit:9623",
-     "curto (7.6s < 9.0s)"
-    ],
-    [
-     "mixkit:46099",
-     "antirrepeticao: visual_suspeito_de_coverr:coverr-raindrops-on-the-window-7102@E01(inconclusivo,d=7); visual_suspeito_de_mixkit:20761@E15(inconclusivo,d=9); visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=8); visual_suspeito_de_mixkit:27196@E02(inconclusivo,d=8); visual_suspeito_de_mixkit:28342@E10(inconclusivo,d=9); visual_suspeito_de_mixkit:30976@E15(inconclusivo,d=8); visual_suspeito_de_mixkit:46102@E14(inconclusivo,d=9); visual_igual_a_mixkit:46898@E11(d=2); visual_igual_a_mixkit:9779@E08(d=6)"
-    ],
-    [
-     "mixkit:10149",
-     "antirrepeticao: visual_suspeito_de_mixkit:27196@E02(inconclusivo,d=7); visual_suspeito_de_mixkit:34745@E15(inconclusivo,d=7); visual_suspeito_de_mixkit:34999@E05(inconclusivo,d=8); visual_suspeito_de_mixkit:35532@E03(inconclusivo,d=7); visual_suspeito_de_mixkit:46102@E14(inconclusivo,d=9); visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=7)"
-    ],
-    [
-     "mixkit:39769",
-     "brilho 3.6 fora do clima dark"
-    ],
-    [
-     "mixkit:47299",
-     "brilho 3.4 fora do clima dark"
-    ],
-    [
-     "mixkit:32592",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:18229",
-     "antirrepeticao: id_ja_usado_em_E07"
-    ],
-    [
-     "mixkit:21148",
-     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
-    ],
-    [
-     "mixkit:20761",
-     "antirrepeticao: id_ja_usado_em_E15; id_reserved_em_E15"
-    ],
-    [
-     "mixkit:21106",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:20231",
-     "brilho 119.6 fora do clima dark"
-    ],
-    [
-     "mixkit:20576",
-     "movimento frenetico"
-    ],
-    [
-     "wikimedia:commons-181285639",
-     "tem cortes/saltos"
-    ],
-    [
-     "wikimedia:commons-165953172",
-     "curto (5.6s < 9.0s)"
-    ],
-    [
-     "nasa:JPL-20250415-MARSf-0001-What_You_See_at_Night_on_Mars_2160cc",
-     "antirrepeticao: visual_suspeito_de_coverr:coverr-raindrops-on-the-window-7102@E01(inconclusivo,d=10)"
-    ],
-    [
-     "wikimedia:commons-20601914",
-     "antirrepeticao: visual_suspeito_de_coverr:coverr-raindrops-on-the-window-7102@E01(inconclusivo,d=7); visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=8); visual_suspeito_de_mixkit:27196@E02(inconclusivo,d=7); visual_suspeito_de_mixkit:28342@E10(inconclusivo,d=9); visual_igual_a_mixkit:30976@E15(d=4); visual_suspeito_de_mixkit:3871@E08(inconclusivo,d=10); visual_igual_a_mixkit:46898@E11(d=5); visual_suspeito_de_mixkit:9779@E08(inconclusivo,d=10)"
-    ],
-    [
-     "wikimedia:commons-173367376",
-     "brilho 12.6 fora do clima dark"
-    ],
-    [
-     "wikimedia:commons-173367369",
-     "brilho 11.2 fora do clima dark"
-    ],
-    [
-     "wikimedia:commons-173367360",
-     "brilho 9.1 fora do clima dark"
-    ],
-    [
-     "wikimedia:commons-164483647",
-     "curto (3.5s < 9.0s)"
-    ],
-    [
-     "wikimedia:commons-164617987",
-     "curto (3.5s < 9.0s)"
-    ],
-    [
-     "nasa:JPL-20210701-WHATSUf-0001-Whats-Up-July-2021",
-     "erro/inacessivel"
-    ],
-    [
-     "nasa:JPL-20210801-WHATSUf-0001-Whats-Up-August-2021",
-     "erro/inacessivel"
-    ],
-    [
-     "nasa:JPL-20200801-WHATSUf-0001-Whats_Up_August_2020",
-     "erro/inacessivel"
-    ],
-    [
-     "nasa:JPL-20200701-WHATSUf-0001-Whats Up July 2020",
-     "erro/inacessivel"
-    ],
-    [
-     "nasa:JPL-20210601-WHATSUf-0001-Whats-Up-June-2021-1080",
-     "erro/inacessivel"
-    ],
-    [
-     "nasa:JPL-20260930-WHATSUf-0001-Whats_Up_October_2026",
-     "erro/inacessivel"
-    ],
-    [
-     "nasa:JPL-20220601-WHATSUf-0001-Whats_Up_June_2022",
-     "erro/inacessivel"
-    ],
-    [
-     "nasa:JPL-20220901-WHATSUf-0001-Whats_Up_September_2022",
-     "erro/inacessivel"
-    ],
-    [
-     "nasa:GSFC_20190701_HST_m13244_Eta_Carinae",
-     "erro/inacessivel"
-    ],
-    [
-     "nasa:JPL-20260326-WHATSUf-0001-Whats_Up_April_2026",
-     "erro/inacessivel"
-    ],
-    [
-     "nasa:ksc_061404_t-nebula",
-     "sem correspondencia narrativa minima (tema 'None' fora de ['aurora', 'cloud', 'dark', 'drop', 'fog', 'forest', 'mountain', 'night', 'rain', 'sky', 'star', 'storm'])"
-    ],
-    [
-     "mixkit:1704",
-     "visual: classe vetada 'people' (0.87 > 0.7)"
-    ],
-    [
-     "mixkit:9706",
-     "visual: classe vetada 'indoor' (0.91 > 0.8)"
-    ],
-    [
-     "mixkit:27134",
-     "visual: classe vetada 'indoor' (0.85 > 0.8)"
-    ],
-    [
-     "mixkit:20229",
-     "visual: classe vetada 'indoor' (0.87 > 0.8)"
-    ],
-    [
-     "mixkit:20739",
-     "visual: classe vetada 'indoor' (0.86 > 0.8)"
-    ],
-    [
-     "mixkit:5591",
-     "visual: classe vetada 'indoor' (0.88 > 0.8)"
-    ]
-   ],
-   "S02": [
-    [
-     "mixkit:9704",
-     "antirrepeticao: visual_suspeito_de_mixkit:4303@E16(inconclusivo,d=9)"
-    ],
-    [
-     "mixkit:18736",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "mixkit:9606",
-     "antirrepeticao: id_ja_usado_em_E04; visual_suspeito_de_mixkit:8335@E04(inconclusivo,d=7); id_reserved_em_E04"
-    ],
-    [
-     "mixkit:32278",
-     "antirrepeticao: visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=8)"
-    ],
-    [
-     "mixkit:9624",
-     "antirrepeticao: id_ja_usado_em_E06; id_reserved_em_E06"
-    ],
-    [
-     "mixkit:47698",
-     "tem cortes/saltos"
-    ],
-    [
-     "mixkit:9810",
-     "antirrepeticao: id_ja_usado_em_E02; id_confirmed_em_E02"
-    ],
-    [
-     "mixkit:9590",
-     "antirrepeticao: id_ja_usado_em_E05; id_reserved_em_E05"
-    ],
-    [
-     "mixkit:48918",
-     "curto (6.9s < 8.0s)"
-    ],
-    [
-     "mixkit:16199",
-     "curto (7.5s < 8.0s)"
-    ],
-    [
-     "mixkit:20233",
-     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
-    ],
-    [
-     "mixkit:21185",
-     "brilho 53.5 fora do clima mid"
-    ],
-    [
-     "mixkit:32463",
-     "antirrepeticao: id_ja_usado_em_E10"
-    ],
-    [
-     "wikimedia:commons-151121306",
-     "antirrepeticao: visual_suspeito_de_mixkit:20761@E15(inconclusivo,d=10); visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=8); visual_suspeito_de_mixkit:28342@E10(inconclusivo,d=10); visual_igual_a_mixkit:46898@E11(d=6); visual_suspeito_de_mixkit:9779@E08(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:47299",
-     "brilho 3.4 fora do clima mid"
-    ],
-    [
-     "mixkit:32592",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:18229",
-     "brilho 26.4 fora do clima mid"
-    ],
-    [
-     "mixkit:21148",
-     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
-    ],
-    [
-     "mixkit:20230",
-     "antirrepeticao: id_ja_usado_em_E03; id_reserved_em_E03"
-    ],
-    [
-     "mixkit:20761",
-     "brilho 36.0 fora do clima mid"
-    ],
-    [
-     "mixkit:21106",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:20576",
-     "movimento frenetico"
-    ],
-    [
-     "wikimedia:commons-164622836",
-     "curto (4.2s < 8.0s)"
-    ],
-    [
-     "wikimedia:commons-171968662",
-     "movimento frenetico"
-    ],
-    [
-     "wikimedia:commons-82362515",
-     "movimento frenetico"
-    ],
-    [
-     "wikimedia:commons-171080061",
-     "curto (6.9s < 8.0s)"
-    ],
-    [
-     "mixkit:9706",
-     "visual: classe vetada 'indoor' (0.91 > 0.8)"
-    ],
-    [
-     "mixkit:20229",
-     "visual: classe vetada 'indoor' (0.87 > 0.8)"
-    ],
-    [
-     "mixkit:20742",
-     "visual: classe vetada 'indoor' (0.85 > 0.8)"
-    ],
-    [
-     "mixkit:20739",
-     "visual: classe vetada 'indoor' (0.86 > 0.8)"
-    ],
-    [
-     "mixkit:9311",
-     "visual: classe vetada 'indoor' (0.90 > 0.8)"
-    ],
-    [
-     "mixkit:20231",
-     "visual: classe vetada 'indoor' (0.82 > 0.8)"
-    ],
-    [
-     "mixkit:27134",
-     "visual: classe vetada 'indoor' (0.85 > 0.8)"
-    ],
-    [
-     "mixkit:5591",
-     "visual: classe vetada 'indoor' (0.88 > 0.8)"
-    ],
-    [
-     "wikimedia:commons-165910069",
-     "visual: classe vetada 'indoor' (0.93 > 0.8)"
-    ],
-    [
-     "mixkit:32524",
-     "visual: classe vetada 'indoor' (0.82 > 0.8)"
-    ],
-    [
-     "mixkit:9704",
-     "antirrepeticao: visual_suspeito_de_mixkit:4303@E16(inconclusivo,d=9)"
-    ],
-    [
-     "mixkit:18736",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "mixkit:9606",
-     "antirrepeticao: id_ja_usado_em_E04; visual_suspeito_de_mixkit:8335@E04(inconclusivo,d=7); id_reserved_em_E04"
-    ],
-    [
-     "mixkit:32278",
-     "antirrepeticao: visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=8)"
-    ],
-    [
-     "mixkit:9624",
-     "antirrepeticao: id_ja_usado_em_E06; id_reserved_em_E06"
-    ],
-    [
-     "mixkit:47698",
-     "tem cortes/saltos"
-    ],
-    [
-     "mixkit:9810",
-     "antirrepeticao: id_ja_usado_em_E02; id_confirmed_em_E02"
-    ],
-    [
-     "mixkit:9590",
-     "antirrepeticao: id_ja_usado_em_E05; id_reserved_em_E05"
-    ],
-    [
-     "mixkit:48918",
-     "curto (6.9s < 8.0s)"
-    ],
-    [
-     "mixkit:16199",
-     "curto (7.5s < 8.0s)"
-    ],
-    [
-     "mixkit:20233",
-     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
-    ],
-    [
-     "mixkit:21185",
-     "brilho 53.5 fora do clima mid"
-    ],
-    [
-     "mixkit:32463",
-     "antirrepeticao: id_ja_usado_em_E10"
-    ],
-    [
-     "wikimedia:commons-151121306",
-     "antirrepeticao: visual_suspeito_de_mixkit:20761@E15(inconclusivo,d=10); visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=8); visual_suspeito_de_mixkit:28342@E10(inconclusivo,d=10); visual_igual_a_mixkit:46898@E11(d=6); visual_suspeito_de_mixkit:9779@E08(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:47299",
-     "brilho 3.4 fora do clima mid"
-    ],
-    [
-     "mixkit:32592",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:18229",
-     "brilho 26.4 fora do clima mid"
-    ],
-    [
-     "mixkit:21148",
-     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
-    ],
-    [
-     "mixkit:20230",
-     "antirrepeticao: id_ja_usado_em_E03; id_reserved_em_E03"
-    ],
-    [
-     "mixkit:20761",
-     "brilho 36.0 fora do clima mid"
-    ],
-    [
-     "mixkit:21106",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:20576",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:17145",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:20552",
-     "antirrepeticao: id_ja_usado_em_E08"
-    ],
-    [
-     "mixkit:14274",
-     "antirrepeticao: visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:47716",
-     "antirrepeticao: id_ja_usado_em_E15; id_reserved_em_E15"
-    ],
-    [
-     "mixkit:46033",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "mixkit:48819",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "mixkit:50136",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "mixkit:46188",
-     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=9); visual_igual_a_mixkit:46898@E11(d=6)"
-    ],
-    [
-     "mixkit:4695",
-     "antirrepeticao: id_ja_usado_em_E10"
-    ],
-    [
-     "mixkit:4423",
-     "brilho 25.7 fora do clima mid"
-    ],
-    [
-     "mixkit:25069",
-     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
-    ],
-    [
-     "mixkit:9681",
-     "antirrepeticao: visual_igual_a_mixkit:9590@E05(d=6)"
-    ],
-    [
-     "mixkit:48854",
-     "antirrepeticao: id_ja_usado_em_E16; id_reserved_em_E16"
-    ],
-    [
-     "mixkit:4422",
-     "brilho 18.5 fora do clima mid"
-    ],
-    [
-     "mixkit:25004",
-     "estatico (parece foto)"
-    ],
-    [
-     "wikimedia:commons-164622836",
-     "curto (4.2s < 8.0s)"
-    ],
-    [
-     "wikimedia:commons-171968662",
-     "movimento frenetico"
-    ],
-    [
-     "wikimedia:commons-82362515",
-     "movimento frenetico"
-    ],
-    [
-     "wikimedia:commons-171080061",
-     "curto (6.9s < 8.0s)"
-    ],
-    [
-     "wikimedia:commons-144795482",
-     "brilho 39.2 fora do clima mid"
-    ],
-    [
-     "wikimedia:commons-164463886",
-     "movimento frenetico"
-    ],
-    [
-     "wikimedia:commons-169682372",
-     "curto (2.3s < 8.0s)"
-    ],
-    [
-     "mixkit:9706",
-     "visual: classe vetada 'indoor' (0.91 > 0.8)"
-    ],
-    [
-     "mixkit:20229",
-     "visual: classe vetada 'indoor' (0.87 > 0.8)"
-    ],
-    [
-     "mixkit:20742",
-     "visual: classe vetada 'indoor' (0.85 > 0.8)"
-    ],
-    [
-     "mixkit:20739",
-     "visual: classe vetada 'indoor' (0.86 > 0.8)"
-    ],
-    [
-     "mixkit:9311",
-     "visual: classe vetada 'indoor' (0.90 > 0.8)"
-    ],
-    [
-     "mixkit:20231",
-     "visual: classe vetada 'indoor' (0.82 > 0.8)"
-    ],
-    [
-     "mixkit:27134",
-     "visual: classe vetada 'indoor' (0.85 > 0.8)"
-    ],
-    [
-     "mixkit:5591",
-     "visual: classe vetada 'indoor' (0.88 > 0.8)"
-    ],
-    [
-     "wikimedia:commons-165910069",
-     "visual: classe vetada 'indoor' (0.93 > 0.8)"
-    ],
-    [
-     "mixkit:32524",
-     "visual: classe vetada 'indoor' (0.82 > 0.8)"
-    ]
-   ],
-   "S03": [
-    [
-     "mixkit:5044",
-     "antirrepeticao: id_ja_usado_em_E05; id_reserved_em_E05"
-    ],
-    [
-     "mixkit:16951",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "mixkit:11291",
-     "antirrepeticao: id_ja_usado_em_E02; id_confirmed_em_E02"
-    ],
-    [
-     "mixkit:44272",
-     "antirrepeticao: id_ja_usado_em_E17; id_reserved_em_E17"
-    ],
-    [
-     "mixkit:44268",
-     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
-    ],
-    [
-     "mixkit:44647",
-     "curto (7.5s < 9.0s)"
-    ],
-    [
-     "mixkit:5046",
-     "antirrepeticao: id_ja_usado_em_E16; id_reserved_em_E16"
-    ],
-    [
-     "mixkit:1082",
-     "antirrepeticao: id_ja_usado_em_E03; id_reserved_em_E03"
-    ],
-    [
-     "mixkit:1183",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:3100",
-     "antirrepeticao: visual_igual_a_mixkit:2362@E03(d=6); visual_suspeito_de_mixkit:30063@E16(inconclusivo,d=9); visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=9); visual_suspeito_de_mixkit:9779@E08(inconclusivo,d=8)"
-    ],
-    [
-     "mixkit:1926",
-     "antirrepeticao: id_ja_usado_em_E10"
-    ],
-    [
-     "mixkit:15209",
-     "antirrepeticao: visual_igual_a_coverr:coverr-raindrops-on-the-window-7102@E01(d=6); visual_suspeito_de_mixkit:20761@E15(inconclusivo,d=9); visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=7); visual_suspeito_de_mixkit:27196@E02(inconclusivo,d=10); visual_suspeito_de_mixkit:28342@E10(inconclusivo,d=8); visual_suspeito_de_mixkit:30976@E15(inconclusivo,d=7); visual_suspeito_de_mixkit:3976@E08(inconclusivo,d=10); visual_suspeito_de_mixkit:46102@E14(inconclusivo,d=9); visual_igual_a_mixkit:46898@E11(d=2); visual_suspeito_de_mixkit:51433@E03(inconclusivo,d=10); visual_suspeito_de_mixkit:9779@E08(inconclusivo,d=7)"
-    ],
-    [
-     "mixkit:3385",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:3414",
-     "brilho 170.2 fora do clima mid"
-    ],
-    [
-     "mixkit:44269",
-     "brilho 162.9 fora do clima mid"
-    ],
-    [
-     "mixkit:3400",
-     "brilho 176.7 fora do clima mid"
-    ],
-    [
-     "mixkit:4998",
-     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
-    ],
-    [
-     "mixkit:3394",
-     "antirrepeticao: visual_igual_a_mixkit:2362@E03(d=6); visual_igual_a_mixkit:9779@E08(d=6)"
-    ],
-    [
-     "mixkit:14274",
-     "antirrepeticao: visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:47716",
-     "antirrepeticao: id_ja_usado_em_E15; id_reserved_em_E15"
-    ],
-    [
-     "mixkit:46033",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "wikimedia:commons-165929362",
-     "movimento frenetico"
-    ],
-    [
-     "wikimedia:commons-184158012",
-     "curto (8.9s < 9.0s)"
-    ],
-    [
-     "wikimedia:commons-184158071",
-     "brilho 42.9 fora do clima mid"
-    ],
-    [
-     "wikimedia:commons-165917140",
-     "antirrepeticao: titulo_equivalente_a_wikimedia:commons-165917353@E17(inconclusivo)"
-    ],
-    [
-     "wikimedia:commons-165917353",
-     "antirrepeticao: id_ja_usado_em_E17; id_reserved_em_E17"
-    ],
-    [
-     "mixkit:27532",
-     "visual: classe vetada 'indoor' (0.88 > 0.8)"
-    ],
-    [
-     "mixkit:44275",
-     "visual: classe vetada 'people' (0.87 > 0.7)"
-    ],
-    [
-     "wikimedia:commons-165910069",
-     "visual: classe vetada 'indoor' (0.93 > 0.8)"
-    ]
-   ],
-   "S04": [
-    [
-     "mixkit:48919",
-     "brilho 23.6 fora do clima mid"
-    ],
-    [
-     "mixkit:3438",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:6925",
-     "brilho 20.1 fora do clima mid"
-    ],
-    [
-     "wikimedia:commons-126263576",
-     "brilho 23.3 fora do clima mid"
-    ],
-    [
-     "wikimedia:commons-126263575",
-     "curto (7.0s < 8.0s)"
-    ],
-    [
-     "mixkit:49753",
-     "antirrepeticao: id_ja_usado_em_E16; id_reserved_em_E16"
-    ],
-    [
-     "mixkit:3458",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:41741",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:3461",
-     "brilho 12.6 fora do clima mid"
-    ],
-    [
-     "mixkit:34203",
-     "brilho 24.0 fora do clima mid"
-    ],
-    [
-     "mixkit:48498",
-     "brilho 12.4 fora do clima mid"
-    ],
-    [
-     "mixkit:34467",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:3453",
-     "brilho 13.2 fora do clima mid"
-    ],
-    [
-     "wikimedia:commons-91718248",
-     "brilho 5.1 fora do clima mid"
-    ],
-    [
-     "mixkit:52284",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:52304",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:2709",
-     "brilho 55.7 fora do clima mid"
-    ],
-    [
-     "mixkit:52312",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:3767",
-     "brilho 34.9 fora do clima mid"
-    ],
-    [
-     "mixkit:4064",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:1242",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:3759",
-     "brilho 8.6 fora do clima mid"
-    ],
-    [
-     "mixkit:684",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:3758",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:22730",
-     "brilho 53.0 fora do clima mid"
-    ],
-    [
-     "mixkit:25027",
-     "brilho 20.0 fora do clima mid"
-    ],
-    [
-     "mixkit:30252",
-     "brilho 39.9 fora do clima mid"
-    ],
-    [
-     "mixkit:17158",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:42781",
-     "brilho 45.9 fora do clima mid"
-    ],
-    [
-     "mixkit:52285",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:52297",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:52303",
-     "brilho 18.4 fora do clima mid"
-    ],
-    [
-     "wikimedia:commons-165929362",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:17426",
-     "visual: classe vetada 'indoor' (0.95 > 0.8)"
-    ],
-    [
-     "wikimedia:commons-173935900",
-     "visual: classe vetada 'indoor' (0.86 > 0.8)"
-    ],
-    [
-     "wikimedia:commons-165910069",
-     "visual: classe vetada 'indoor' (0.93 > 0.8)"
-    ],
-    [
-     "mixkit:48919",
-     "brilho 23.6 fora do clima mid"
-    ],
-    [
-     "mixkit:3438",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:6925",
-     "brilho 20.1 fora do clima mid"
-    ],
-    [
-     "wikimedia:commons-126263576",
-     "brilho 23.3 fora do clima mid"
-    ],
-    [
-     "wikimedia:commons-126263575",
-     "curto (7.0s < 8.0s)"
-    ],
-    [
-     "mixkit:30257",
-     "brilho 11.2 fora do clima mid"
-    ],
-    [
-     "mixkit:7091",
-     "brilho 21.2 fora do clima mid"
-    ],
-    [
-     "mixkit:7149",
-     "brilho 9.8 fora do clima mid"
-    ],
-    [
-     "mixkit:49753",
-     "antirrepeticao: id_ja_usado_em_E16; id_reserved_em_E16"
-    ],
-    [
-     "mixkit:3458",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:41741",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:3461",
-     "brilho 12.6 fora do clima mid"
-    ],
-    [
-     "mixkit:34203",
-     "brilho 24.0 fora do clima mid"
-    ],
-    [
-     "mixkit:48498",
-     "brilho 12.4 fora do clima mid"
-    ],
-    [
-     "mixkit:34467",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:3453",
-     "brilho 13.2 fora do clima mid"
-    ],
-    [
-     "wikimedia:commons-91718248",
-     "brilho 5.1 fora do clima mid"
-    ],
-    [
-     "mixkit:52284",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:52304",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:2709",
-     "brilho 55.7 fora do clima mid"
-    ],
-    [
-     "mixkit:52312",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:3767",
-     "brilho 34.9 fora do clima mid"
-    ],
-    [
-     "mixkit:4064",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:1242",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:3759",
-     "brilho 8.6 fora do clima mid"
-    ],
-    [
-     "mixkit:684",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:3758",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:22730",
-     "brilho 53.0 fora do clima mid"
-    ],
-    [
-     "mixkit:25027",
-     "brilho 20.0 fora do clima mid"
-    ],
-    [
-     "mixkit:30252",
-     "brilho 39.9 fora do clima mid"
-    ],
-    [
-     "mixkit:17158",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:42781",
-     "brilho 45.9 fora do clima mid"
-    ],
-    [
-     "mixkit:52285",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:52297",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:52303",
-     "brilho 18.4 fora do clima mid"
-    ],
-    [
-     "mixkit:17776",
-     "brilho 3.7 fora do clima mid"
-    ],
-    [
-     "mixkit:52287",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:52290",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:52289",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:3764",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:52314",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:3449",
-     "brilho 22.5 fora do clima mid"
-    ],
-    [
-     "mixkit:47818",
-     "brilho 24.1 fora do clima mid"
-    ],
-    [
-     "mixkit:31352",
-     "brilho 37.0 fora do clima mid"
-    ],
-    [
-     "mixkit:22799",
-     "brilho 13.7 fora do clima mid"
-    ],
-    [
-     "mixkit:51633",
-     "brilho 48.6 fora do clima mid"
-    ],
-    [
-     "mixkit:47311",
-     "brilho 22.9 fora do clima mid"
-    ],
-    [
-     "wikimedia:commons-165950358",
-     "estatico (parece foto)"
-    ],
-    [
-     "wikimedia:commons-165929362",
-     "movimento frenetico"
-    ],
-    [
-     "wikimedia:commons-184158071",
-     "brilho 42.9 fora do clima mid"
-    ],
-    [
-     "mixkit:17426",
-     "visual: classe vetada 'indoor' (0.95 > 0.8)"
-    ],
-    [
-     "wikimedia:commons-173935900",
-     "visual: classe vetada 'indoor' (0.86 > 0.8)"
-    ],
-    [
-     "wikimedia:commons-165910069",
-     "visual: classe vetada 'indoor' (0.93 > 0.8)"
-    ]
-   ],
-   "S05": [
-    [
-     "mixkit:34841",
-     "antirrepeticao: visual_suspeito_de_coverr:coverr-raindrops-on-the-window-7102@E01(inconclusivo,d=8); visual_suspeito_de_mixkit:20761@E15(inconclusivo,d=9); visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=9); visual_igual_a_mixkit:46898@E11(d=6); visual_suspeito_de_mixkit:51433@E03(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:50871",
-     "antirrepeticao: visual_suspeito_de_mixkit:3350@E07(inconclusivo,d=9)"
-    ],
-    [
-     "wikimedia:commons-147217308",
-     "antirrepeticao: id_ja_usado_em_E17; id_reserved_em_E17"
-    ],
-    [
-     "mixkit:4998",
-     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
-    ],
-    [
-     "mixkit:50943",
-     "brilho 194.1 fora do clima mid"
-    ],
-    [
-     "mixkit:28342",
-     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
-    ],
-    [
-     "mixkit:22728",
-     "brilho 33.8 fora do clima mid"
-    ],
-    [
-     "mixkit:35013",
-     "antirrepeticao: id_ja_usado_em_E07; id_reserved_em_E07"
-    ],
-    [
-     "mixkit:22729",
-     "antirrepeticao: id_ja_usado_em_E05; id_reserved_em_E05"
-    ],
-    [
-     "mixkit:50936",
-     "curto (8.6s < 9.0s)"
-    ],
-    [
-     "mixkit:50957",
-     "curto (5.8s < 9.0s)"
-    ],
-    [
-     "mixkit:50944",
-     "curto (8.6s < 9.0s)"
-    ],
-    [
-     "mixkit:47655",
-     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
-    ],
-    [
-     "mixkit:50861",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:50942",
-     "brilho 198.3 fora do clima mid"
-    ],
-    [
-     "mixkit:50863",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:28343",
-     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
-    ],
-    [
-     "mixkit:50938",
-     "brilho 196.7 fora do clima mid"
-    ],
-    [
-     "mixkit:35513",
-     "antirrepeticao: id_ja_usado_em_E05; id_reserved_em_E05"
-    ],
-    [
-     "mixkit:50864",
-     "antirrepeticao: id_ja_usado_em_E09; id_reserved_em_E09"
-    ],
-    [
-     "mixkit:11291",
-     "antirrepeticao: id_ja_usado_em_E02; id_confirmed_em_E02"
-    ],
-    [
-     "mixkit:50939",
-     "curto (7.9s < 9.0s)"
-    ],
-    [
-     "mixkit:28816",
-     "antirrepeticao: id_ja_usado_em_E07"
-    ],
-    [
-     "mixkit:50865",
-     "curto (7.6s < 9.0s)"
-    ],
-    [
-     "wikimedia:commons-164559725",
-     "curto (3.1s < 9.0s)"
-    ],
-    [
-     "wikimedia:commons-164559743",
-     "curto (3.1s < 9.0s)"
-    ],
-    [
-     "wikimedia:commons-164302327",
-     "curto (4.3s < 9.0s)"
-    ],
-    [
-     "wikimedia:commons-164228739",
-     "curto (4.3s < 9.0s)"
-    ],
-    [
-     "wikimedia:commons-164500274",
-     "brilho 24.3 fora do clima mid"
-    ],
-    [
-     "mixkit:28339",
-     "antirrepeticao: id_ja_usado_em_E08; id_reserved_em_E08"
-    ],
-    [
-     "mixkit:50867",
-     "antirrepeticao: id_ja_usado_em_E06"
-    ],
-    [
-     "mixkit:44616",
-     "antirrepeticao: id_ja_usado_em_E06; id_reserved_em_E06"
-    ],
-    [
-     "mixkit:28338",
-     "antirrepeticao: id_ja_usado_em_E09; id_reserved_em_E09"
-    ],
-    [
-     "mixkit:28340",
-     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
-    ],
-    [
-     "mixkit:28336",
-     "antirrepeticao: id_ja_usado_em_E12; id_reserved_em_E12"
-    ],
-    [
-     "mixkit:34841",
-     "antirrepeticao: visual_suspeito_de_coverr:coverr-raindrops-on-the-window-7102@E01(inconclusivo,d=8); visual_suspeito_de_mixkit:20761@E15(inconclusivo,d=9); visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=9); visual_igual_a_mixkit:46898@E11(d=6); visual_suspeito_de_mixkit:51433@E03(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:50871",
-     "antirrepeticao: visual_suspeito_de_mixkit:3350@E07(inconclusivo,d=9)"
-    ],
-    [
-     "wikimedia:commons-147217308",
-     "antirrepeticao: id_ja_usado_em_E17; id_reserved_em_E17"
-    ],
-    [
-     "mixkit:4998",
-     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
-    ],
-    [
-     "mixkit:50943",
-     "brilho 194.1 fora do clima mid"
-    ],
-    [
-     "mixkit:28342",
-     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
-    ],
-    [
-     "mixkit:22728",
-     "brilho 33.8 fora do clima mid"
-    ],
-    [
-     "mixkit:35013",
-     "antirrepeticao: id_ja_usado_em_E07; id_reserved_em_E07"
-    ],
-    [
-     "mixkit:22729",
-     "antirrepeticao: id_ja_usado_em_E05; id_reserved_em_E05"
-    ],
-    [
-     "mixkit:50936",
-     "curto (8.6s < 9.0s)"
-    ],
-    [
-     "mixkit:50957",
-     "curto (5.8s < 9.0s)"
-    ],
-    [
-     "mixkit:50944",
-     "curto (8.6s < 9.0s)"
-    ],
-    [
-     "mixkit:47655",
-     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
-    ],
-    [
-     "mixkit:50861",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:50942",
-     "brilho 198.3 fora do clima mid"
-    ],
-    [
-     "mixkit:50863",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:28343",
-     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
-    ],
-    [
-     "mixkit:50938",
-     "brilho 196.7 fora do clima mid"
-    ],
-    [
-     "mixkit:35513",
-     "antirrepeticao: id_ja_usado_em_E05; id_reserved_em_E05"
-    ],
-    [
-     "mixkit:50864",
-     "antirrepeticao: id_ja_usado_em_E09; id_reserved_em_E09"
-    ],
-    [
-     "mixkit:11291",
-     "antirrepeticao: id_ja_usado_em_E02; id_confirmed_em_E02"
-    ],
-    [
-     "mixkit:50939",
-     "curto (7.9s < 9.0s)"
-    ],
-    [
-     "mixkit:28816",
-     "antirrepeticao: id_ja_usado_em_E07"
-    ],
-    [
-     "mixkit:50865",
-     "curto (7.6s < 9.0s)"
-    ],
-    [
-     "wikimedia:commons-164559725",
-     "curto (3.1s < 9.0s)"
-    ],
-    [
-     "wikimedia:commons-164559743",
-     "curto (3.1s < 9.0s)"
-    ],
-    [
-     "wikimedia:commons-164302327",
-     "curto (4.3s < 9.0s)"
-    ],
-    [
-     "wikimedia:commons-164228739",
-     "curto (4.3s < 9.0s)"
-    ],
-    [
-     "wikimedia:commons-164500274",
-     "brilho 24.3 fora do clima mid"
-    ],
-    [
-     "wikimedia:commons-164500235",
-     "brilho 18.6 fora do clima mid"
-    ],
-    [
-     "wikimedia:commons-164493912",
-     "curto (3.9s < 9.0s)"
-    ],
-    [
-     "wikimedia:commons-164493957",
-     "curto (3.9s < 9.0s)"
-    ],
-    [
-     "mixkit:28339",
-     "antirrepeticao: id_ja_usado_em_E08; id_reserved_em_E08"
-    ],
-    [
-     "mixkit:50867",
-     "antirrepeticao: id_ja_usado_em_E06"
-    ],
-    [
-     "mixkit:44616",
-     "antirrepeticao: id_ja_usado_em_E06; id_reserved_em_E06"
-    ],
-    [
-     "mixkit:28338",
-     "antirrepeticao: id_ja_usado_em_E09; id_reserved_em_E09"
-    ],
-    [
-     "mixkit:28340",
-     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
-    ],
-    [
-     "mixkit:28336",
-     "antirrepeticao: id_ja_usado_em_E12; id_reserved_em_E12"
-    ],
-    [
-     "mixkit:3414",
-     "brilho 170.2 fora do clima mid"
-    ],
-    [
-     "mixkit:2221",
-     "antirrepeticao: id_ja_usado_em_E11; id_reserved_em_E11"
-    ],
-    [
-     "mixkit:5005",
-     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=10); visual_suspeito_de_mixkit:30063@E16(inconclusivo,d=9); visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=9); visual_suspeito_de_mixkit:9779@E08(inconclusivo,d=8)"
-    ],
-    [
-     "mixkit:35040",
-     "brilho 168.0 fora do clima mid"
-    ],
-    [
-     "mixkit:2362",
-     "antirrepeticao: id_ja_usado_em_E03; id_reserved_em_E03"
-    ],
-    [
-     "mixkit:35532",
-     "antirrepeticao: id_ja_usado_em_E03; id_reserved_em_E03"
-    ],
-    [
-     "mixkit:34893",
-     "antirrepeticao: id_ja_usado_em_E15; id_reserved_em_E15"
-    ],
-    [
-     "mixkit:19470",
-     "brilho 168.3 fora do clima mid"
-    ],
-    [
-     "mixkit:2187",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:44610",
-     "brilho 163.9 fora do clima mid"
-    ],
-    [
-     "mixkit:49742",
-     "brilho 170.9 fora do clima mid"
-    ],
-    [
-     "mixkit:30910",
-     "antirrepeticao: id_ja_usado_em_E02; id_confirmed_em_E02"
-    ],
-    [
-     "mixkit:14222",
-     "brilho 163.3 fora do clima mid"
-    ],
-    [
-     "mixkit:1704",
-     "visual: classe vetada 'people' (0.82 > 0.7)"
-    ],
-    [
-     "mixkit:35078",
-     "visual: classe vetada 'indoor' (0.88 > 0.8)"
-    ]
-   ],
-   "S06": [
-    [
-     "mixkit:8582",
-     "brilho 179.3 fora do clima mid"
-    ],
-    [
-     "mixkit:47816",
-     "antirrepeticao: id_ja_usado_em_E12; id_reserved_em_E12"
-    ],
-    [
-     "mixkit:7860",
-     "antirrepeticao: id_ja_usado_em_E16; id_reserved_em_E16"
-    ],
-    [
-     "mixkit:28342",
-     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
-    ],
-    [
-     "mixkit:28339",
-     "antirrepeticao: id_ja_usado_em_E08; id_reserved_em_E08"
-    ],
-    [
-     "mixkit:50867",
-     "antirrepeticao: id_ja_usado_em_E06"
-    ],
-    [
-     "mixkit:50861",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:35013",
-     "antirrepeticao: id_ja_usado_em_E07; id_reserved_em_E07"
-    ],
-    [
-     "mixkit:34841",
-     "antirrepeticao: visual_suspeito_de_coverr:coverr-raindrops-on-the-window-7102@E01(inconclusivo,d=8); visual_suspeito_de_mixkit:20761@E15(inconclusivo,d=9); visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=9); visual_igual_a_mixkit:46898@E11(d=6); visual_suspeito_de_mixkit:51433@E03(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:47655",
-     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
-    ],
-    [
-     "mixkit:50871",
-     "antirrepeticao: visual_suspeito_de_mixkit:3350@E07(inconclusivo,d=9)"
-    ],
-    [
-     "mixkit:28343",
-     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
-    ],
-    [
-     "mixkit:50864",
-     "antirrepeticao: id_ja_usado_em_E09; id_reserved_em_E09"
-    ],
-    [
-     "mixkit:11291",
-     "antirrepeticao: id_ja_usado_em_E02; id_confirmed_em_E02"
-    ],
-    [
-     "mixkit:3394",
-     "antirrepeticao: visual_igual_a_mixkit:2362@E03(d=6); visual_igual_a_mixkit:9779@E08(d=6)"
-    ],
-    [
-     "mixkit:43146",
-     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
-    ],
-    [
-     "mixkit:4374",
-     "antirrepeticao: id_ja_usado_em_E15; id_legacy_em_E15"
-    ],
-    [
-     "mixkit:1612",
-     "antirrepeticao: id_ja_usado_em_E16; id_reserved_em_E16"
-    ],
-    [
-     "mixkit:8619",
-     "antirrepeticao: visual_suspeito_de_mixkit:27196@E02(inconclusivo,d=8); visual_suspeito_de_mixkit:34999@E05(inconclusivo,d=9); visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:34165",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:8625",
-     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
-    ],
-    [
-     "mixkit:14204",
-     "antirrepeticao: id_ja_usado_em_E15; id_reserved_em_E15"
-    ],
-    [
-     "mixkit:34161",
-     "brilho 44.2 fora do clima mid"
-    ],
-    [
-     "mixkit:12989",
-     "movimento frenetico"
-    ],
-    [
-     "wikimedia:commons-164559725",
-     "curto (3.1s < 9.0s)"
-    ],
-    [
-     "wikimedia:commons-164559743",
-     "curto (3.1s < 9.0s)"
-    ],
-    [
-     "wikimedia:commons-164302327",
-     "curto (4.3s < 9.0s)"
-    ],
-    [
-     "wikimedia:commons-164228739",
-     "curto (4.3s < 9.0s)"
-    ],
-    [
-     "wikimedia:commons-147217308",
-     "antirrepeticao: id_ja_usado_em_E17; id_reserved_em_E17"
-    ],
-    [
-     "wikimedia:commons-164500274",
-     "brilho 24.3 fora do clima mid"
-    ]
-   ],
-   "S07": [
-    [
-     "mixkit:47532",
-     "brilho 42.3 fora do clima mid"
-    ],
-    [
-     "mixkit:14274",
-     "antirrepeticao: visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:47716",
-     "antirrepeticao: id_ja_usado_em_E15; id_reserved_em_E15"
-    ],
-    [
-     "mixkit:46033",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "mixkit:48819",
-     "curto (9.8s < 10.0s)"
-    ],
-    [
-     "mixkit:4695",
-     "antirrepeticao: id_ja_usado_em_E10"
-    ],
-    [
-     "mixkit:4131",
-     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
-    ],
-    [
-     "mixkit:50136",
-     "curto (8.3s < 10.0s)"
-    ],
-    [
-     "mixkit:46188",
-     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=9); visual_igual_a_mixkit:46898@E11(d=6)"
-    ],
-    [
-     "mixkit:281",
-     "antirrepeticao: visual_suspeito_de_mixkit:11185@E16(inconclusivo,d=10); visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=10); visual_suspeito_de_mixkit:30063@E16(inconclusivo,d=9); visual_igual_a_mixkit:4410@E11(d=6); visual_suspeito_de_mixkit:8335@E04(inconclusivo,d=8); visual_suspeito_de_mixkit:9606@E04(inconclusivo,d=7); visual_suspeito_de_mixkit:9779@E08(inconclusivo,d=8)"
-    ],
-    [
-     "mixkit:18713",
-     "antirrepeticao: id_ja_usado_em_E15; id_reserved_em_E15"
-    ],
-    [
-     "mixkit:19434",
-     "antirrepeticao: visual_suspeito_de_mixkit:31746@E06(inconclusivo,d=7)"
-    ],
-    [
-     "mixkit:3128",
-     "antirrepeticao: titulo_equivalente_a_mixkit:3143@E17(inconclusivo); visual_suspeito_de_mixkit:8335@E04(inconclusivo,d=7)"
-    ],
-    [
-     "mixkit:34745",
-     "curto (10.0s < 10.0s)"
-    ],
-    [
-     "mixkit:4423",
-     "brilho 25.7 fora do clima mid"
-    ],
-    [
-     "mixkit:34165",
-     "curto (9.0s < 10.0s)"
-    ],
-    [
-     "mixkit:51791",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:4366",
-     "antirrepeticao: id_ja_usado_em_E06; id_reserved_em_E06"
-    ],
-    [
-     "mixkit:41545",
-     "antirrepeticao: id_ja_usado_em_E04; id_reserved_em_E04"
-    ],
-    [
-     "mixkit:4281",
-     "curto (4.4s < 10.0s)"
-    ],
-    [
-     "wikimedia:commons-181450395",
-     "curto (4.4s < 10.0s)"
-    ],
-    [
-     "wikimedia:commons-181450411",
-     "curto (4.4s < 10.0s)"
-    ],
-    [
-     "mixkit:3354",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:3378",
-     "antirrepeticao: id_ja_usado_em_E11; id_reserved_em_E11"
-    ],
-    [
-     "mixkit:3385",
-     "movimento frenetico"
-    ],
-    [
-     "wikimedia:commons-151169467",
-     "brilho 15.1 fora do clima mid"
-    ],
-    [
-     "wikimedia:commons-163599560",
-     "brilho 15.2 fora do clima mid"
-    ],
-    [
-     "wikimedia:commons-144642933",
-     "brilho 9.5 fora do clima mid"
-    ],
-    [
-     "mixkit:4998",
-     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
-    ],
-    [
-     "mixkit:3394",
-     "antirrepeticao: visual_igual_a_mixkit:2362@E03(d=6); visual_igual_a_mixkit:9779@E08(d=6)"
-    ],
-    [
-     "mixkit:1905",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "mixkit:4113",
-     "visual: classe vetada 'indoor' (0.83 > 0.8)"
-    ],
-    [
-     "mixkit:19480",
-     "visual: classe vetada 'indoor' (0.91 > 0.8)"
-    ],
-    [
-     "wikimedia:commons-165910069",
-     "visual: classe vetada 'indoor' (0.93 > 0.8)"
-    ],
-    [
-     "mixkit:4164",
-     "visual: classe vetada 'indoor' (0.86 > 0.8)"
-    ],
-    [
-     "mixkit:47532",
-     "brilho 42.3 fora do clima mid"
-    ],
-    [
-     "mixkit:14274",
-     "antirrepeticao: visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:47716",
-     "antirrepeticao: id_ja_usado_em_E15; id_reserved_em_E15"
-    ],
-    [
-     "mixkit:46033",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "mixkit:48819",
-     "curto (9.8s < 10.0s)"
-    ],
-    [
-     "mixkit:4695",
-     "antirrepeticao: id_ja_usado_em_E10"
-    ],
-    [
-     "mixkit:44610",
-     "brilho 163.9 fora do clima mid"
-    ],
-    [
-     "mixkit:4131",
-     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
-    ],
-    [
-     "mixkit:50136",
-     "curto (8.3s < 10.0s)"
-    ],
-    [
-     "mixkit:46188",
-     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=9); visual_igual_a_mixkit:46898@E11(d=6)"
-    ],
-    [
-     "mixkit:281",
-     "antirrepeticao: visual_suspeito_de_mixkit:11185@E16(inconclusivo,d=10); visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=10); visual_suspeito_de_mixkit:30063@E16(inconclusivo,d=9); visual_igual_a_mixkit:4410@E11(d=6); visual_suspeito_de_mixkit:8335@E04(inconclusivo,d=8); visual_suspeito_de_mixkit:9606@E04(inconclusivo,d=7); visual_suspeito_de_mixkit:9779@E08(inconclusivo,d=8)"
-    ],
-    [
-     "mixkit:18713",
-     "antirrepeticao: id_ja_usado_em_E15; id_reserved_em_E15"
-    ],
-    [
-     "mixkit:19434",
-     "antirrepeticao: visual_suspeito_de_mixkit:31746@E06(inconclusivo,d=7)"
-    ],
-    [
-     "mixkit:3128",
-     "antirrepeticao: titulo_equivalente_a_mixkit:3143@E17(inconclusivo); visual_suspeito_de_mixkit:8335@E04(inconclusivo,d=7)"
-    ],
-    [
-     "mixkit:34745",
-     "curto (10.0s < 10.0s)"
-    ],
-    [
-     "mixkit:4423",
-     "brilho 25.7 fora do clima mid"
-    ],
-    [
-     "mixkit:34165",
-     "curto (9.0s < 10.0s)"
-    ],
-    [
-     "mixkit:51791",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:4366",
-     "antirrepeticao: id_ja_usado_em_E06; id_reserved_em_E06"
-    ],
-    [
-     "mixkit:41545",
-     "antirrepeticao: id_ja_usado_em_E04; id_reserved_em_E04"
-    ],
-    [
-     "mixkit:4281",
-     "curto (4.4s < 10.0s)"
-    ],
-    [
-     "wikimedia:commons-181450395",
-     "curto (4.4s < 10.0s)"
-    ],
-    [
-     "wikimedia:commons-181450411",
-     "curto (4.4s < 10.0s)"
-    ],
-    [
-     "mixkit:3354",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:3378",
-     "antirrepeticao: id_ja_usado_em_E11; id_reserved_em_E11"
-    ],
-    [
-     "mixkit:3385",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:35513",
-     "antirrepeticao: id_ja_usado_em_E05; id_reserved_em_E05"
-    ],
-    [
-     "mixkit:11193",
-     "antirrepeticao: id_ja_usado_em_E11; id_reserved_em_E11"
-    ],
-    [
-     "mixkit:28816",
-     "antirrepeticao: id_ja_usado_em_E07"
-    ],
-    [
-     "mixkit:44616",
-     "antirrepeticao: id_ja_usado_em_E06; id_reserved_em_E06"
-    ],
-    [
-     "mixkit:3387",
-     "antirrepeticao: id_ja_usado_em_E12; id_reserved_em_E12"
-    ],
-    [
-     "mixkit:51105",
-     "curto (5.6s < 10.0s)"
-    ],
-    [
-     "mixkit:51102",
-     "curto (8.6s < 10.0s)"
-    ],
-    [
-     "mixkit:26112",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:2408",
-     "antirrepeticao: id_ja_usado_em_E10"
-    ],
-    [
-     "mixkit:26108",
-     "curto (9.1s < 10.0s)"
-    ],
-    [
-     "mixkit:4303",
-     "antirrepeticao: id_ja_usado_em_E16; id_reserved_em_E16"
-    ],
-    [
-     "wikimedia:commons-151121306",
-     "antirrepeticao: visual_suspeito_de_mixkit:20761@E15(inconclusivo,d=10); visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=8); visual_suspeito_de_mixkit:28342@E10(inconclusivo,d=10); visual_igual_a_mixkit:46898@E11(d=6); visual_suspeito_de_mixkit:9779@E08(inconclusivo,d=10)"
-    ],
-    [
-     "wikimedia:commons-151121286",
-     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=10); visual_suspeito_de_mixkit:30976@E15(inconclusivo,d=8); visual_suspeito_de_mixkit:3871@E08(inconclusivo,d=8); visual_igual_a_mixkit:46898@E11(d=5)"
-    ],
-    [
-     "wikimedia:commons-151121256",
-     "antirrepeticao: id_ja_usado_em_E17; id_reserved_em_E17"
-    ],
-    [
-     "wikimedia:commons-151121263",
-     "brilho 171.9 fora do clima mid"
-    ],
-    [
-     "wikimedia:commons-151169467",
-     "brilho 15.1 fora do clima mid"
-    ],
-    [
-     "wikimedia:commons-163599560",
-     "brilho 15.2 fora do clima mid"
-    ],
-    [
-     "mixkit:4998",
-     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
-    ],
-    [
-     "mixkit:3394",
-     "antirrepeticao: visual_igual_a_mixkit:2362@E03(d=6); visual_igual_a_mixkit:9779@E08(d=6)"
-    ],
-    [
-     "mixkit:1905",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "mixkit:43146",
-     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
-    ],
-    [
-     "mixkit:4033",
-     "brilho 46.9 fora do clima mid"
-    ],
-    [
-     "mixkit:4113",
-     "visual: classe vetada 'indoor' (0.83 > 0.8)"
-    ],
-    [
-     "mixkit:19480",
-     "visual: classe vetada 'indoor' (0.91 > 0.8)"
-    ],
-    [
-     "wikimedia:commons-165910069",
-     "visual: classe vetada 'indoor' (0.93 > 0.8)"
-    ],
-    [
-     "mixkit:4164",
-     "visual: classe vetada 'indoor' (0.86 > 0.8)"
-    ],
-    [
-     "mixkit:4205",
-     "visual: classe vetada 'indoor' (0.83 > 0.8)"
-    ]
-   ],
-   "S08": [
-    [
-     "mixkit:3296",
-     "antirrepeticao: id_ja_usado_em_E16; id_reserved_em_E16"
-    ],
-    [
-     "mixkit:50136",
-     "curto (8.3s < 9.0s)"
-    ],
-    [
-     "mixkit:51105",
-     "curto (5.6s < 9.0s)"
-    ],
-    [
-     "mixkit:51102",
-     "curto (8.6s < 9.0s)"
-    ],
-    [
-     "mixkit:26112",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:2408",
-     "antirrepeticao: id_ja_usado_em_E10"
-    ],
-    [
-     "mixkit:26108",
-     "movimento frenetico"
-    ],
-    [
-     "wikimedia:commons-165924279",
-     "curto (8.8s < 9.0s)"
-    ],
-    [
-     "mixkit:10117",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:524",
-     "antirrepeticao: id_ja_usado_em_E17; id_reserved_em_E17"
-    ],
-    [
-     "mixkit:43605",
-     "brilho 54.2 fora do clima mid"
-    ],
-    [
-     "mixkit:560",
-     "brilho 49.7 fora do clima mid"
-    ],
-    [
-     "wikimedia:commons-165940724",
-     "curto (8.1s < 9.0s)"
-    ],
-    [
-     "mixkit:14274",
-     "antirrepeticao: visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:47716",
-     "antirrepeticao: id_ja_usado_em_E15; id_reserved_em_E15"
-    ],
-    [
-     "mixkit:46033",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "mixkit:48819",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "mixkit:1905",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "mixkit:46188",
-     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=9); visual_igual_a_mixkit:46898@E11(d=6)"
-    ],
-    [
-     "mixkit:18713",
-     "antirrepeticao: id_ja_usado_em_E15; id_reserved_em_E15"
-    ],
-    [
-     "mixkit:4695",
-     "antirrepeticao: id_ja_usado_em_E10"
-    ],
-    [
-     "mixkit:49336",
-     "brilho 53.5 fora do clima mid"
-    ],
-    [
-     "mixkit:4374",
-     "antirrepeticao: id_ja_usado_em_E15; id_legacy_em_E15"
-    ],
-    [
-     "mixkit:1612",
-     "antirrepeticao: id_ja_usado_em_E16; id_reserved_em_E16"
-    ],
-    [
-     "mixkit:8619",
-     "antirrepeticao: visual_suspeito_de_mixkit:27196@E02(inconclusivo,d=8); visual_suspeito_de_mixkit:34999@E05(inconclusivo,d=9); visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:34165",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:31528",
-     "antirrepeticao: visual_suspeito_de_coverr:coverr-raindrops-on-the-window-7102@E01(inconclusivo,d=7); visual_igual_a_mixkit:27196@E02(d=6); visual_suspeito_de_mixkit:34999@E05(inconclusivo,d=8); visual_igual_a_mixkit:46898@E11(d=5)"
-    ],
-    [
-     "wikimedia:commons-165929362",
-     "movimento frenetico"
-    ],
-    [
-     "wikimedia:commons-184158012",
-     "curto (8.9s < 9.0s)"
-    ],
-    [
-     "mixkit:10127",
-     "visual: classe vetada 'people' (0.81 > 0.7)"
-    ],
-    [
-     "mixkit:3393",
-     "visual: classe vetada 'indoor' (0.81 > 0.8)"
-    ],
-    [
-     "wikimedia:commons-165910069",
-     "visual: classe vetada 'indoor' (0.93 > 0.8)"
-    ]
-   ],
-   "S09": [
-    [
-     "mixkit:26532",
-     "antirrepeticao: visual_igual_a_mixkit:5044@E05(d=3); visual_suspeito_de_mixkit:7444@E09(inconclusivo,d=9); visual_suspeito_de_mixkit:8335@E04(inconclusivo,d=8)"
-    ],
-    [
-     "mixkit:27028",
-     "antirrepeticao: id_ja_usado_em_E17; id_reserved_em_E17"
-    ],
-    [
-     "mixkit:10266",
-     "antirrepeticao: id_ja_usado_em_E06; id_reserved_em_E06"
-    ],
-    [
-     "mixkit:3296",
-     "antirrepeticao: id_ja_usado_em_E16; id_reserved_em_E16"
-    ],
-    [
-     "mixkit:20425",
-     "antirrepeticao: visual_suspeito_de_coverr:coverr-raindrops-on-the-window-7102@E01(inconclusivo,d=8); visual_igual_a_mixkit:46898@E11(d=5)"
-    ],
-    [
-     "mixkit:21168",
-     "brilho 52.0 fora do clima mid"
-    ],
-    [
-     "mixkit:31629",
-     "antirrepeticao: visual_suspeito_de_mixkit:34999@E05(inconclusivo,d=9)"
-    ],
-    [
-     "mixkit:30976",
-     "antirrepeticao: id_ja_usado_em_E15; id_reserved_em_E15"
-    ],
-    [
-     "mixkit:17547",
-     "antirrepeticao: id_ja_usado_em_E03; id_reserved_em_E03"
-    ],
-    [
-     "wikimedia:commons-164624669",
-     "curto (3.7s < 8.1s)"
-    ],
-    [
-     "wikimedia:commons-164526404",
-     "curto (3.7s < 8.1s)"
-    ],
-    [
-     "wikimedia:commons-164168595",
-     "curto (3.0s < 8.1s)"
-    ],
-    [
-     "wikimedia:commons-164129515",
-     "curto (3.0s < 8.1s)"
-    ],
-    [
-     "wikimedia:commons-164585567",
-     "curto (5.0s < 8.1s)"
-    ],
-    [
-     "wikimedia:commons-164636042",
-     "curto (5.0s < 8.1s)"
-    ],
-    [
-     "mixkit:1944",
-     "antirrepeticao: visual_suspeito_de_mixkit:27196@E02(inconclusivo,d=9)"
-    ],
-    [
-     "mixkit:28339",
-     "antirrepeticao: id_ja_usado_em_E08; id_reserved_em_E08"
-    ],
-    [
-     "mixkit:1709",
-     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=10); visual_suspeito_de_mixkit:46102@E14(inconclusivo,d=10); visual_igual_a_mixkit:9779@E08(d=6)"
-    ],
-    [
-     "mixkit:31793",
-     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=9); visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:48494",
-     "curto (6.0s < 8.1s)"
-    ],
-    [
-     "mixkit:3969",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:18191",
-     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=8); visual_suspeito_de_mixkit:30063@E16(inconclusivo,d=7); visual_suspeito_de_mixkit:34999@E05(inconclusivo,d=9); visual_igual_a_mixkit:46898@E11(d=6); visual_igual_a_mixkit:9779@E08(d=6)"
-    ],
-    [
-     "mixkit:14574",
-     "antirrepeticao: visual_suspeito_de_mixkit:20761@E15(inconclusivo,d=10); visual_suspeito_de_mixkit:27196@E02(inconclusivo,d=8); visual_suspeito_de_mixkit:34999@E05(inconclusivo,d=9); visual_suspeito_de_mixkit:35532@E03(inconclusivo,d=9); visual_igual_a_mixkit:3871@E08(d=6); visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=7)"
-    ],
-    [
-     "mixkit:3871",
-     "antirrepeticao: id_ja_usado_em_E08; id_reserved_em_E08"
-    ],
-    [
-     "mixkit:34371",
-     "curto (7.0s < 8.1s)"
-    ],
-    [
-     "mixkit:16399",
-     "antirrepeticao: id_ja_usado_em_E07; id_reserved_em_E07"
-    ],
-    [
-     "mixkit:8335",
-     "antirrepeticao: id_ja_usado_em_E04; id_reserved_em_E04; visual_suspeito_de_mixkit:9606@E04(inconclusivo,d=7)"
-    ],
-    [
-     "mixkit:47532",
-     "brilho 42.3 fora do clima mid"
-    ],
-    [
-     "mixkit:13001",
-     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
-    ],
-    [
-     "mixkit:8617",
-     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=10); visual_suspeito_de_mixkit:9779@E08(inconclusivo,d=8)"
-    ],
-    [
-     "mixkit:4028",
-     "antirrepeticao: id_ja_usado_em_E07; id_reserved_em_E07"
-    ],
-    [
-     "mixkit:4998",
-     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
-    ],
-    [
-     "mixkit:3394",
-     "antirrepeticao: visual_igual_a_mixkit:2362@E03(d=6); visual_igual_a_mixkit:9779@E08(d=6)"
-    ],
-    [
-     "mixkit:14274",
-     "antirrepeticao: visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:26532",
-     "antirrepeticao: visual_igual_a_mixkit:5044@E05(d=3); visual_suspeito_de_mixkit:7444@E09(inconclusivo,d=9); visual_suspeito_de_mixkit:8335@E04(inconclusivo,d=8)"
-    ],
-    [
-     "mixkit:27028",
-     "antirrepeticao: id_ja_usado_em_E17; id_reserved_em_E17"
-    ],
-    [
-     "mixkit:10266",
-     "antirrepeticao: id_ja_usado_em_E06; id_reserved_em_E06"
-    ],
-    [
-     "mixkit:3296",
-     "antirrepeticao: id_ja_usado_em_E16; id_reserved_em_E16"
-    ],
-    [
-     "mixkit:20425",
-     "antirrepeticao: visual_suspeito_de_coverr:coverr-raindrops-on-the-window-7102@E01(inconclusivo,d=8); visual_igual_a_mixkit:46898@E11(d=5)"
-    ],
-    [
-     "mixkit:21168",
-     "brilho 52.0 fora do clima mid"
-    ],
-    [
-     "mixkit:31629",
-     "antirrepeticao: visual_suspeito_de_mixkit:34999@E05(inconclusivo,d=9)"
-    ],
-    [
-     "mixkit:30976",
-     "antirrepeticao: id_ja_usado_em_E15; id_reserved_em_E15"
-    ],
-    [
-     "mixkit:17547",
-     "antirrepeticao: id_ja_usado_em_E03; id_reserved_em_E03"
-    ],
-    [
-     "wikimedia:commons-164624669",
-     "curto (3.7s < 8.1s)"
-    ],
-    [
-     "wikimedia:commons-164526404",
-     "curto (3.7s < 8.1s)"
-    ],
-    [
-     "wikimedia:commons-164168595",
-     "curto (3.0s < 8.1s)"
-    ],
-    [
-     "wikimedia:commons-164129515",
-     "curto (3.0s < 8.1s)"
-    ],
-    [
-     "wikimedia:commons-164585567",
-     "curto (5.0s < 8.1s)"
-    ],
-    [
-     "wikimedia:commons-164636042",
-     "curto (5.0s < 8.1s)"
-    ],
-    [
-     "mixkit:1944",
-     "antirrepeticao: visual_suspeito_de_mixkit:27196@E02(inconclusivo,d=9)"
-    ],
-    [
-     "mixkit:28339",
-     "antirrepeticao: id_ja_usado_em_E08; id_reserved_em_E08"
-    ],
-    [
-     "wikimedia:commons-105031175",
-     "antirrepeticao: id_ja_usado_em_E16; id_reserved_em_E16"
-    ],
-    [
-     "mixkit:1709",
-     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=10); visual_suspeito_de_mixkit:46102@E14(inconclusivo,d=10); visual_igual_a_mixkit:9779@E08(d=6)"
-    ],
-    [
-     "mixkit:31793",
-     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=9); visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:48494",
-     "curto (6.0s < 8.1s)"
-    ],
-    [
-     "mixkit:3969",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:18191",
-     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=8); visual_suspeito_de_mixkit:30063@E16(inconclusivo,d=7); visual_suspeito_de_mixkit:34999@E05(inconclusivo,d=9); visual_igual_a_mixkit:46898@E11(d=6); visual_igual_a_mixkit:9779@E08(d=6)"
-    ],
-    [
-     "mixkit:14574",
-     "antirrepeticao: visual_suspeito_de_mixkit:20761@E15(inconclusivo,d=10); visual_suspeito_de_mixkit:27196@E02(inconclusivo,d=8); visual_suspeito_de_mixkit:34999@E05(inconclusivo,d=9); visual_suspeito_de_mixkit:35532@E03(inconclusivo,d=9); visual_igual_a_mixkit:3871@E08(d=6); visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=7)"
-    ],
-    [
-     "mixkit:3871",
-     "antirrepeticao: id_ja_usado_em_E08; id_reserved_em_E08"
-    ],
-    [
-     "mixkit:34371",
-     "curto (7.0s < 8.1s)"
-    ],
-    [
-     "mixkit:16399",
-     "antirrepeticao: id_ja_usado_em_E07; id_reserved_em_E07"
-    ],
-    [
-     "mixkit:8335",
-     "antirrepeticao: id_ja_usado_em_E04; id_reserved_em_E04; visual_suspeito_de_mixkit:9606@E04(inconclusivo,d=7)"
-    ],
-    [
-     "mixkit:47532",
-     "brilho 42.3 fora do clima mid"
-    ],
-    [
-     "mixkit:13001",
-     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
-    ],
-    [
-     "mixkit:8617",
-     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=10); visual_suspeito_de_mixkit:9779@E08(inconclusivo,d=8)"
-    ],
-    [
-     "wikimedia:commons-164556598",
-     "curto (2.9s < 8.1s)"
-    ],
-    [
-     "wikimedia:commons-164556931",
-     "curto (2.9s < 8.1s)"
-    ],
-    [
-     "mixkit:7444",
-     "antirrepeticao: id_ja_usado_em_E09; id_reserved_em_E09"
-    ],
-    [
-     "mixkit:35513",
-     "antirrepeticao: id_ja_usado_em_E05; id_reserved_em_E05"
-    ],
-    [
-     "mixkit:28816",
-     "antirrepeticao: id_ja_usado_em_E07"
-    ],
-    [
-     "mixkit:28335",
-     "antirrepeticao: id_ja_usado_em_E15; id_reserved_em_E15"
-    ],
-    [
-     "mixkit:28340",
-     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
-    ],
-    [
-     "mixkit:4028",
-     "antirrepeticao: id_ja_usado_em_E07; id_reserved_em_E07"
-    ],
-    [
-     "mixkit:4998",
-     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
-    ],
-    [
-     "mixkit:3394",
-     "antirrepeticao: visual_igual_a_mixkit:2362@E03(d=6); visual_igual_a_mixkit:9779@E08(d=6)"
-    ],
-    [
-     "mixkit:14274",
-     "antirrepeticao: visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:47716",
-     "antirrepeticao: id_ja_usado_em_E15; id_reserved_em_E15"
-    ],
-    [
-     "mixkit:46033",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "mixkit:48819",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "mixkit:50136",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "mixkit:46188",
-     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=9); visual_igual_a_mixkit:46898@E11(d=6)"
-    ],
-    [
-     "mixkit:3128",
-     "antirrepeticao: titulo_equivalente_a_mixkit:3143@E17(inconclusivo); visual_suspeito_de_mixkit:8335@E04(inconclusivo,d=7)"
-    ],
-    [
-     "mixkit:4695",
-     "antirrepeticao: id_ja_usado_em_E10"
-    ],
-    [
-     "mixkit:8619",
-     "antirrepeticao: visual_suspeito_de_mixkit:27196@E02(inconclusivo,d=8); visual_suspeito_de_mixkit:34999@E05(inconclusivo,d=9); visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:9673",
-     "visual: classe vetada 'indoor' (0.83 > 0.8)"
-    ],
-    [
-     "mixkit:4205",
-     "visual: classe vetada 'indoor' (0.83 > 0.8)"
-    ]
-   ],
-   "S10": [
-    [
-     "mixkit:1346",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:8864",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:30012",
-     "curto (7.4s < 9.0s)"
-    ],
-    [
-     "mixkit:51081",
-     "curto (8.2s < 9.0s)"
-    ],
-    [
-     "mixkit:1183",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:1612",
-     "antirrepeticao: id_ja_usado_em_E16; id_reserved_em_E16"
-    ],
-    [
-     "mixkit:2213",
-     "antirrepeticao: id_ja_usado_em_E10"
-    ],
-    [
-     "mixkit:10993",
-     "antirrepeticao: id_ja_usado_em_E05; id_reserved_em_E05"
-    ],
-    [
-     "mixkit:538",
-     "antirrepeticao: id_ja_usado_em_E15; id_reserved_em_E15"
-    ],
-    [
-     "mixkit:50561",
-     "brilho 44.0 fora do clima mid"
-    ],
-    [
-     "mixkit:25069",
-     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
-    ],
-    [
-     "mixkit:14663",
-     "brilho 10.0 fora do clima mid"
-    ],
-    [
-     "mixkit:15311",
-     "brilho 56.0 fora do clima mid"
-    ],
-    [
-     "mixkit:19481",
-     "antirrepeticao: id_ja_usado_em_E17; id_reserved_em_E17"
-    ],
-    [
-     "mixkit:14701",
-     "brilho 30.2 fora do clima mid"
-    ],
-    [
-     "mixkit:30480",
-     "movimento frenetico"
-    ],
-    [
-     "wikimedia:commons-184162220",
-     "antirrepeticao: id_ja_usado_em_E16; id_reserved_em_E16"
-    ],
-    [
-     "mixkit:46762",
-     "movimento frenetico"
-    ],
-    [
-     "wikimedia:commons-147570557",
-     "sem correspondencia narrativa minima (tema 'None' fora de ['cloud', 'forest', 'hand', 'hill', 'lake', 'mountain', 'reflection', 'river', 'sun', 'tree', 'valley', 'waterfall'])"
-    ],
-    [
-     "wikimedia:commons-62305786",
-     "curto (3.9s < 9.0s)"
-    ],
-    [
-     "wikimedia:commons-195820085",
-     "brilho 28.2 fora do clima mid"
-    ],
-    [
-     "mixkit:4998",
-     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
-    ],
-    [
-     "mixkit:3394",
-     "antirrepeticao: visual_igual_a_mixkit:2362@E03(d=6); visual_igual_a_mixkit:9779@E08(d=6)"
-    ],
-    [
-     "mixkit:14274",
-     "antirrepeticao: visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:47716",
-     "antirrepeticao: id_ja_usado_em_E15; id_reserved_em_E15"
-    ],
-    [
-     "mixkit:46033",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "mixkit:48819",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "mixkit:4131",
-     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
-    ],
-    [
-     "mixkit:50136",
-     "curto (8.3s < 9.0s)"
-    ],
-    [
-     "wikimedia:commons-165929362",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:28035",
-     "visual: classe vetada 'indoor' (0.84 > 0.8)"
-    ],
-    [
-     "wikimedia:commons-165910069",
-     "visual: classe vetada 'indoor' (0.93 > 0.8)"
-    ]
-   ],
-   "S11": [
-    [
-     "mixkit:2081",
-     "antirrepeticao: visual_suspeito_de_mixkit:31746@E06(inconclusivo,d=7)"
-    ],
-    [
-     "mixkit:26979",
-     "antirrepeticao: visual_igual_a_coverr:coverr-raindrops-on-the-window-7102@E01(d=6); visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=9); visual_igual_a_mixkit:46898@E11(d=4); visual_suspeito_de_mixkit:9779@E08(inconclusivo,d=9)"
-    ],
-    [
-     "mixkit:28339",
-     "antirrepeticao: id_ja_usado_em_E08; id_reserved_em_E08"
-    ],
-    [
-     "mixkit:19446",
-     "brilho 94.1 fora do clima bright"
-    ],
-    [
-     "mixkit:15971",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "mixkit:27697",
-     "brilho 44.0 fora do clima bright"
-    ],
-    [
-     "mixkit:4695",
-     "brilho 81.0 fora do clima bright"
-    ],
-    [
-     "mixkit:28340",
-     "brilho 96.9 fora do clima bright"
-    ],
-    [
-     "mixkit:28335",
-     "antirrepeticao: id_ja_usado_em_E15; id_reserved_em_E15"
-    ],
-    [
-     "mixkit:2122",
-     "brilho 79.9 fora do clima bright"
-    ],
-    [
-     "mixkit:3871",
-     "antirrepeticao: id_ja_usado_em_E08; id_reserved_em_E08"
-    ],
-    [
-     "mixkit:34746",
-     "antirrepeticao: id_ja_usado_em_E09; id_legacy_em_E09"
-    ],
-    [
-     "mixkit:31629",
-     "brilho 83.1 fora do clima bright"
-    ],
-    [
-     "mixkit:20341",
-     "brilho 94.0 fora do clima bright"
-    ],
-    [
-     "mixkit:34765",
-     "antirrepeticao: visual_suspeito_de_coverr:coverr-raindrops-on-the-window-7102@E01(inconclusivo,d=9); visual_igual_a_mixkit:46898@E11(d=4)"
-    ],
-    [
-     "wikimedia:commons-187134990",
-     "estatico (parece foto)"
-    ],
-    [
-     "wikimedia:commons-166002491",
-     "brilho 10.3 fora do clima bright"
-    ],
-    [
-     "mixkit:50160",
-     "antirrepeticao: visual_suspeito_de_mixkit:27196@E02(inconclusivo,d=9)"
-    ],
-    [
-     "mixkit:3143",
-     "antirrepeticao: id_ja_usado_em_E17; id_reserved_em_E17"
-    ],
-    [
-     "mixkit:3129",
-     "brilho 100.8 fora do clima bright"
-    ],
-    [
-     "mixkit:3128",
-     "antirrepeticao: titulo_equivalente_a_mixkit:3143@E17(inconclusivo); visual_suspeito_de_mixkit:8335@E04(inconclusivo,d=7)"
-    ],
-    [
-     "mixkit:47813",
-     "brilho 52.9 fora do clima bright"
-    ],
-    [
-     "mixkit:46189",
-     "movimento frenetico"
-    ],
-    [
-     "wikimedia:commons-105031175",
-     "antirrepeticao: id_ja_usado_em_E16; id_reserved_em_E16"
-    ],
-    [
-     "mixkit:3980",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:25096",
-     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
-    ],
-    [
-     "mixkit:51791",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:27198",
-     "antirrepeticao: id_ja_usado_em_E07; id_reserved_em_E07"
-    ],
-    [
-     "mixkit:1764",
-     "antirrepeticao: id_ja_usado_em_E11; id_reserved_em_E11"
-    ],
-    [
-     "mixkit:17547",
-     "antirrepeticao: id_ja_usado_em_E03; id_reserved_em_E03"
-    ],
-    [
-     "wikimedia:commons-165951294",
-     "brilho 99.2 fora do clima bright"
-    ],
-    [
-     "wikimedia:commons-165950611",
-     "sem correspondencia narrativa minima (tema 'None' fora de ['cloud', 'dawn', 'field', 'fog', 'forest', 'hill', 'meadow', 'mist', 'mountain', 'path', 'road', 'sun', 'trail'])"
-    ],
-    [
-     "mixkit:15937",
-     "visual: classe vetada 'indoor' (0.93 > 0.8)"
-    ],
-    [
-     "wikimedia:commons-165910069",
-     "visual: classe vetada 'indoor' (0.93 > 0.8)"
-    ],
-    [
-     "mixkit:2081",
-     "antirrepeticao: visual_suspeito_de_mixkit:31746@E06(inconclusivo,d=7)"
-    ],
-    [
-     "mixkit:26979",
-     "antirrepeticao: visual_igual_a_coverr:coverr-raindrops-on-the-window-7102@E01(d=6); visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=9); visual_igual_a_mixkit:46898@E11(d=4); visual_suspeito_de_mixkit:9779@E08(inconclusivo,d=9)"
-    ],
-    [
-     "mixkit:28339",
-     "antirrepeticao: id_ja_usado_em_E08; id_reserved_em_E08"
-    ],
-    [
-     "mixkit:19446",
-     "brilho 94.1 fora do clima bright"
-    ],
-    [
-     "mixkit:15971",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "mixkit:27697",
-     "brilho 44.0 fora do clima bright"
-    ],
-    [
-     "mixkit:4695",
-     "brilho 81.0 fora do clima bright"
-    ],
-    [
-     "mixkit:11291",
-     "antirrepeticao: id_ja_usado_em_E02; id_confirmed_em_E02"
-    ],
-    [
-     "mixkit:28340",
-     "brilho 96.9 fora do clima bright"
-    ],
-    [
-     "mixkit:28335",
-     "antirrepeticao: id_ja_usado_em_E15; id_reserved_em_E15"
-    ],
-    [
-     "mixkit:2122",
-     "brilho 79.9 fora do clima bright"
-    ],
-    [
-     "mixkit:3871",
-     "antirrepeticao: id_ja_usado_em_E08; id_reserved_em_E08"
-    ],
-    [
-     "mixkit:34746",
-     "antirrepeticao: id_ja_usado_em_E09; id_legacy_em_E09"
-    ],
-    [
-     "mixkit:31629",
-     "brilho 83.1 fora do clima bright"
-    ],
-    [
-     "mixkit:20341",
-     "brilho 94.0 fora do clima bright"
-    ],
-    [
-     "mixkit:34765",
-     "antirrepeticao: visual_suspeito_de_coverr:coverr-raindrops-on-the-window-7102@E01(inconclusivo,d=9); visual_igual_a_mixkit:46898@E11(d=4)"
-    ],
-    [
-     "wikimedia:commons-187134990",
-     "estatico (parece foto)"
-    ],
-    [
-     "wikimedia:commons-166002491",
-     "brilho 10.3 fora do clima bright"
-    ],
-    [
-     "mixkit:50160",
-     "antirrepeticao: visual_suspeito_de_mixkit:27196@E02(inconclusivo,d=9)"
-    ],
-    [
-     "mixkit:3143",
-     "antirrepeticao: id_ja_usado_em_E17; id_reserved_em_E17"
-    ],
-    [
-     "mixkit:3129",
-     "brilho 100.8 fora do clima bright"
-    ],
-    [
-     "mixkit:3128",
-     "antirrepeticao: titulo_equivalente_a_mixkit:3143@E17(inconclusivo); visual_suspeito_de_mixkit:8335@E04(inconclusivo,d=7)"
-    ],
-    [
-     "mixkit:47813",
-     "brilho 52.9 fora do clima bright"
-    ],
-    [
-     "mixkit:46189",
-     "movimento frenetico"
-    ],
-    [
-     "wikimedia:commons-105031175",
-     "antirrepeticao: id_ja_usado_em_E16; id_reserved_em_E16"
-    ],
-    [
-     "mixkit:3980",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:25096",
-     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
-    ],
-    [
-     "mixkit:51791",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:27198",
-     "antirrepeticao: id_ja_usado_em_E07; id_reserved_em_E07"
-    ],
-    [
-     "mixkit:1764",
-     "antirrepeticao: id_ja_usado_em_E11; id_reserved_em_E11"
-    ],
-    [
-     "mixkit:17547",
-     "antirrepeticao: id_ja_usado_em_E03; id_reserved_em_E03"
-    ],
-    [
-     "mixkit:26108",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:41545",
-     "antirrepeticao: id_ja_usado_em_E04; id_reserved_em_E04"
-    ],
-    [
-     "mixkit:42491",
-     "brilho 79.9 fora do clima bright"
-    ],
-    [
-     "mixkit:42490",
-     "antirrepeticao: visual_igual_a_mixkit:2066@E13(d=6)"
-    ],
-    [
-     "mixkit:9810",
-     "antirrepeticao: id_ja_usado_em_E02; id_confirmed_em_E02"
-    ],
-    [
-     "mixkit:48484",
-     "brilho 92.2 fora do clima bright"
-    ],
-    [
-     "mixkit:9839",
-     "antirrepeticao: id_ja_usado_em_E05; id_reserved_em_E05"
-    ],
-    [
-     "mixkit:10219",
-     "antirrepeticao: id_reserved_em_E09"
-    ],
-    [
-     "mixkit:48109",
-     "brilho 52.1 fora do clima bright"
-    ],
-    [
-     "mixkit:9969",
-     "antirrepeticao: id_ja_usado_em_E07; id_reserved_em_E07"
-    ],
-    [
-     "mixkit:28336",
-     "antirrepeticao: id_ja_usado_em_E12; id_reserved_em_E12"
-    ],
-    [
-     "mixkit:2128",
-     "brilho 94.2 fora do clima bright"
-    ],
-    [
-     "wikimedia:commons-165951294",
-     "brilho 99.2 fora do clima bright"
-    ],
-    [
-     "wikimedia:commons-165950611",
-     "sem correspondencia narrativa minima (tema 'None' fora de ['cloud', 'dawn', 'field', 'fog', 'forest', 'hill', 'meadow', 'mist', 'mountain', 'path', 'road', 'sun', 'trail'])"
-    ],
-    [
-     "wikimedia:commons-34144011",
-     "sem correspondencia narrativa minima (tema 'None' fora de ['cloud', 'dawn', 'field', 'fog', 'forest', 'hill', 'meadow', 'mist', 'mountain', 'path', 'road', 'sun', 'trail'])"
-    ],
-    [
-     "wikimedia:commons-165940724",
-     "brilho 95.1 fora do clima bright"
-    ],
-    [
-     "wikimedia:commons-182604682",
-     "brilho 1.1 fora do clima bright"
-    ],
-    [
-     "mixkit:15937",
-     "visual: classe vetada 'indoor' (0.93 > 0.8)"
-    ],
-    [
-     "wikimedia:commons-165910069",
-     "visual: classe vetada 'indoor' (0.93 > 0.8)"
-    ],
-    [
-     "mixkit:18818",
-     "visual: classe vetada 'indoor' (0.84 > 0.8)"
-    ]
-   ],
-   "S12": [
-    [
-     "mixkit:9839",
-     "curto (13.8s < 14.0s)"
-    ],
-    [
-     "mixkit:4357",
-     "curto (5.3s < 14.0s)"
-    ],
-    [
-     "mixkit:18713",
-     "antirrepeticao: id_ja_usado_em_E15; id_reserved_em_E15"
-    ],
-    [
-     "mixkit:34314",
-     "curto (6.7s < 14.0s)"
-    ],
-    [
-     "mixkit:47398",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:44888",
-     "antirrepeticao: id_ja_usado_em_E17; id_reserved_em_E17"
-    ],
-    [
-     "mixkit:26739",
-     "brilho 48.6 fora do clima mid"
-    ],
-    [
-     "mixkit:34352",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:44962",
-     "curto (12.5s < 14.0s)"
-    ],
-    [
-     "mixkit:44961",
-     "curto (12.5s < 14.0s)"
-    ],
-    [
-     "mixkit:47400",
-     "brilho 45.1 fora do clima mid"
-    ],
-    [
-     "mixkit:45229",
-     "curto (12.5s < 14.0s)"
-    ],
-    [
-     "mixkit:44965",
-     "antirrepeticao: id_ja_usado_em_E16; id_reserved_em_E16"
-    ],
-    [
-     "wikimedia:commons-142990642",
-     "tem cortes/saltos"
-    ],
-    [
-     "nasa:Earth Views from the International Space Station",
-     "erro/inacessivel"
-    ],
-    [
-     "nasa:jsc2022m000172_Earth_in_4K_Expedition_65_Edition",
-     "erro/inacessivel"
-    ],
-    [
-     "nasa:jsc2021m000225-VF_Russian_Trio_Returns_To_Earth_From_The_International_Space_Station",
-     "erro/inacessivel"
-    ],
-    [
-     "mixkit:1704",
-     "curto (12.1s < 14.0s)"
-    ],
-    [
-     "mixkit:34746",
-     "antirrepeticao: id_ja_usado_em_E09; id_legacy_em_E09"
-    ],
-    [
-     "mixkit:48109",
-     "brilho 52.1 fora do clima mid"
-    ],
-    [
-     "mixkit:9969",
-     "antirrepeticao: id_ja_usado_em_E07; id_reserved_em_E07"
-    ],
-    [
-     "mixkit:18345",
-     "curto (12.7s < 14.0s)"
-    ],
-    [
-     "mixkit:9691",
-     "curto (9.8s < 14.0s)"
-    ],
-    [
-     "mixkit:4998",
-     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
-    ],
-    [
-     "mixkit:14274",
-     "antirrepeticao: visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:47716",
-     "curto (11.7s < 14.0s)"
-    ],
-    [
-     "mixkit:46033",
-     "curto (10.4s < 14.0s)"
-    ],
-    [
-     "mixkit:48819",
-     "curto (9.8s < 14.0s)"
-    ],
-    [
-     "mixkit:4131",
-     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
-    ],
-    [
-     "mixkit:50136",
-     "curto (8.3s < 14.0s)"
-    ],
-    [
-     "wikimedia:commons-187785488",
-     "tem cortes/saltos"
-    ],
-    [
-     "wikimedia:commons-198798100",
-     "antirrepeticao: visual_suspeito_de_mixkit:8335@E04(inconclusivo,d=7)"
-    ],
-    [
-     "nasa:NHQ_2019_0626_Earth Views from the ISS",
-     "erro/inacessivel"
-    ],
-    [
-     "nasa:GSFC_20181022_ICON_m12902_Airglow",
-     "erro/inacessivel"
-    ],
-    [
-     "wikimedia:commons-96292198",
-     "tem cortes/saltos"
-    ],
-    [
-     "nasa:GSFC_20130207_NEO_m11098_OSIRIS_REx",
-     "erro/inacessivel"
-    ],
-    [
-     "wikimedia:commons-170507573",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "nasa:NHQ_2020_1221_Earth Views",
-     "erro/inacessivel"
-    ],
-    [
-     "nasa:ISS_Research_Overview-Adam_Savage",
-     "erro/inacessivel"
-    ],
-    [
-     "mixkit:19446",
-     "visual: classe vetada 'indoor' (0.91 > 0.8)"
-    ],
-    [
-     "wikimedia:commons-165910069",
-     "visual: classe vetada 'indoor' (0.93 > 0.8)"
-    ]
-   ]
+  "vision": "clip-vit-base-patch32 (local, CPU)",
+  "fontes_ativas": [
+   "mixkit",
+   "wikimedia",
+   "nasa"
+  ],
+  "fontes_com_chave_ausente": [
+   "pexels",
+   "pixabay"
+  ],
+  "clips": 12,
+  "distinct": 12,
+  "sources": [
+   "mixkit",
+   "wikimedia"
+  ],
+  "license_all_ok": true,
+  "duracao_total_estimada": 70.47,
+  "aprovacao_estetica_humana": "NAO_VERIFICADA",
+  "manifest_errors": []
+ },
+ "sequence_utility": 30.188,
+ "trace": {
+  "beam": 400,
+  "weights": {
+   "semantic": 1.0,
+   "technical": 0.6,
+   "motion": 0.5,
+   "mood_fit": 0.8,
+   "duration_fit": 0.5,
+   "continuity": 0.7,
+   "variety": 0.9,
+   "clip": 1.2,
+   "originality": 0.3
   }
  }
 }
