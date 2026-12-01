@@ -16,6 +16,9 @@ on:
       seguro:
         description: "1 = enviar so a copia de publicacao (audio seguro) do video"
         required: false
+      legendas:
+        description: "1 = reenviar so o arquivo de LEGENDAS DE POSTAGEM (run_id pode ser qualquer numero)"
+        required: false
 permissions:
   contents: read
   actions: read
@@ -65,4 +68,5 @@ jobs:
           GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
           GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
           VNC_DRIVE_SEGURO: ${{ github.event.inputs.seguro }}
+          VNC_DRIVE_LEGENDAS: ${{ github.event.inputs.legendas }}
         run: python -m agents.vnc_drive "${{ steps.ep.outputs.episode }}" art/build art/cover

@@ -81,6 +81,11 @@ def main(ep, build_dir, cover_dir):
     env = rclone_env(); sent = []
     diag_token(os.environ)
     rc(["mkdir", f"gd:{path}"], env)
+    if os.environ.get("VNC_DRIVE_LEGENDAS") == "1":
+        # so o arquivo de LEGENDAS DE POSTAGEM (texto regenerado do registro vigente); nao toca em video, capa nem .srt
+        tmp = Path("/tmp/posting.txt"); tmp.write_text(posting_text(cfg, p), encoding="utf8")
+        rc(["copyto", str(tmp), f"gd:{path}/{p['files']['posting']}"], env)
+        print("VNC_DRIVE_LEGENDAS_OK", json.dumps({"enviado": p["files"]["posting"], "bytes": tmp.stat().st_size}, ensure_ascii=False)); return 0
     if os.environ.get("VNC_DRIVE_SEGURO") == "1":
         # so a copia de PUBLICACAO (audio estereo, pico limitado), mesma regra do upload_seguro do Cloudinary; nao toca nos demais arquivos
         from agents import vnc_media

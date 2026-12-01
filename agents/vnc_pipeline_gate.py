@@ -73,11 +73,13 @@ def render_posting(cfg):
     # opcionais (so quando o bloco posting traz): ponte = 1 frase que liga o gancho ao versiculo; chamada = convite a enviar/ajuda
     ponte = f"{p['ponte'].strip()}\n\n" if p.get("ponte") else ""
     chamada = f"\n\n{p['chamada'].strip()}" if p.get("chamada") else ""
+    # YouTube: se o resumo ja traz a chamada (ex.: linha do CVV), nao repete na descricao
+    chamada_yt = "" if (p.get("chamada") and p["chamada"].strip() in resumo) else chamada
     return {
         "tiktok": f"{gancho}\n\n{ponte}{pergunta}{chamada}\n\n{' '.join(tags_tt)}",
         "instagram": f"{gancho}\n\n{ponte}{pergunta}{chamada}\n\n{' '.join(tags)}",
         "youtube_titulo": gancho,
-        "youtube_descricao": f"{topo}{resumo}\n\n{ref}\n\n{pergunta}{chamada}\n\nInscreva-se no canal para o próximo episódio.\n\n{' '.join(tags)} #Shorts",
+        "youtube_descricao": f"{topo}{resumo}\n\n{ref}\n\n{pergunta}{chamada_yt}\n\nInscreva-se no canal para o próximo episódio.\n\n{' '.join(tags)} #Shorts",
     }
 
 
