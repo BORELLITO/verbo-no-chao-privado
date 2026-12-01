@@ -42,6 +42,25 @@ def rclone_env(env=None):
     return e
 
 
+def diag_token(env):
+    """Diagnostico SEGURO do token (nao imprime segredo): formato, tamanho e o erro devolvido pelo Google ao trocar o refresh token."""
+    import urllib.parse, urllib.request, urllib.error
+    rt, cid, cs = env["GDRIVE_REFRESH_TOKEN"], env["GDRIVE_CLIENT_ID"], env["GDRIVE_CLIENT_SECRET"]
+    info = {"client_id_inicio": cid[:12], "client_id_fim": cid[-28:], "refresh_len": len(rt), "refresh_comeca_1//": rt.startswith("1//"),
+            "refresh_tem_espaco_ou_quebra": rt != rt.strip() or any(c.isspace() for c in rt), "secret_len": len(cs), "secret_tem_espaco": cs != cs.strip()}
+    try:
+        data = urllib.parse.urlencode({"client_id": cid.strip(), "client_secret": cs.strip(), "refresh_token": rt.strip(), "grant_type": "refresh_token"}).encode()
+        with urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", data=data), timeout=30) as r:
+            info["http"] = r.status; info["resultado"] = "token_ok"
+    except urllib.error.HTTPError as e:
+        try: j = json.loads(e.read().decode("utf8"))
+        except Exception: j = {}  # noqa
+        info.update({"http": e.code, "error": j.get("error"), "error_description": j.get("error_description")})
+    except Exception as e:  # noqa
+        info["falha_rede"] = repr(e)[:120]
+    print("VNC_DRIVE_TOKEN_DIAG", json.dumps(info, ensure_ascii=False))
+
+
 def rc(args, env):
     r = subprocess.run(["rclone"] + args, env=env, capture_output=True, text=True)
     if r.returncode != 0:
@@ -60,6 +79,7 @@ def main(ep, build_dir, cover_dir):
     if not all(os.environ.get(k) for k in ("GDRIVE_CLIENT_ID", "GDRIVE_CLIENT_SECRET", "GDRIVE_REFRESH_TOKEN")):
         print("VNC_DRIVE_NAO_CONFIGURADO: faltam os segredos GDRIVE_*; nada enviado"); return 0
     env = rclone_env(); sent = []
+    diag_token(os.environ)
     rc(["mkdir", f"gd:{path}"], env)
     if os.environ.get("VNC_DRIVE_SEGURO") == "1":
         # so a copia de PUBLICACAO (audio estereo, pico limitado), mesma regra do upload_seguro do Cloudinary; nao toca nos demais arquivos
