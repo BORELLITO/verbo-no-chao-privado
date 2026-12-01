@@ -70,11 +70,14 @@ def render_posting(cfg):
     tags_tt = tags[:2] + tags[3:] if len(tags) == 5 else tags   # TikTok: sem a hashtag do livro biblico (3a), 4 no total
     rot = _rotulo_episodio(cfg)
     topo = f"{rot}.\n\n" if rot else ""
+    # opcionais (so quando o bloco posting traz): ponte = 1 frase que liga o gancho ao versiculo; chamada = convite a enviar/ajuda
+    ponte = f"{p['ponte'].strip()}\n\n" if p.get("ponte") else ""
+    chamada = f"\n\n{p['chamada'].strip()}" if p.get("chamada") else ""
     return {
-        "tiktok": f"{gancho}\n\n{pergunta}\n\n{' '.join(tags_tt)}",
-        "instagram": f"{gancho}\n\n{pergunta}\n\n{' '.join(tags)}",
+        "tiktok": f"{gancho}\n\n{ponte}{pergunta}{chamada}\n\n{' '.join(tags_tt)}",
+        "instagram": f"{gancho}\n\n{ponte}{pergunta}{chamada}\n\n{' '.join(tags)}",
         "youtube_titulo": gancho,
-        "youtube_descricao": f"{topo}{resumo}\n\n{ref}\n\n{pergunta}\n\nInscreva-se no canal para o próximo episódio.\n\n{' '.join(tags)} #Shorts",
+        "youtube_descricao": f"{topo}{resumo}\n\n{ref}\n\n{pergunta}{chamada}\n\nInscreva-se no canal para o próximo episódio.\n\n{' '.join(tags)} #Shorts",
     }
 
 
