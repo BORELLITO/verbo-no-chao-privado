@@ -10,6 +10,9 @@ on:
       run_id:
         description: "ID do run do Runflow (artefatos duram 3 dias)"
         required: true
+      episodio:
+        description: "opcional: episodio do run (ex. E13); sem isso usa run/runflow.json"
+        required: false
       seguro:
         description: "1 = enviar so a copia de publicacao (audio seguro) do video"
         required: false
@@ -38,10 +41,13 @@ jobs:
           python-version: "3.12"
       - name: Episodio do run
         id: ep
+        env:
+          EP_INPUT: ${{ github.event.inputs.episodio }}
         run: |
           python - <<'PY' >> "$GITHUB_OUTPUT"
           import json
-          print("episode=" + json.load(open("run/runflow.json"))["episode"])
+          import os
+          print("episode=" + (os.environ.get("EP_INPUT") or json.load(open("run/runflow.json"))["episode"]))
           PY
       - name: Baixar artefatos do Runflow
         run: |
