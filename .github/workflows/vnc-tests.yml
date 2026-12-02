@@ -1,13 +1,30 @@
 name: VNC Testes (suite completa)
-# Roda TODA a suite a cada push que mexe em codigo, testes, contratos ou workflows. Sem segredos, sem rede de provedores, sem gasto.
+# CI sem segredos, escrita ou publicacao. Sempre reporta nos PRs para main.
 on:
+  pull_request:
+    branches: ["main"]
   push:
     branches: ["main"]
-    paths: ["agents/**", "media/**", ".gitignore", "tests/**", "contracts/**", "episodes/**", ".github/workflows/**", "engine/**"]
+    paths:
+      - "agents/**"
+      - "contracts/**"
+      - "data/**"
+      - "editorial/**"
+      - "engine/**"
+      - "episodes/**"
+      - "media/**"
+      - "orchestrator/**"
+      - "publicacao/**"
+      - "qa/**"
+      - "rights/**"
+      - "tests/**"
+      - "tools/**"
+      - ".github/workflows/**"
+      - ".gitignore"
 permissions:
   contents: read
 concurrency:
-  group: vnc-tests
+  group: vnc-tests-${{ github.event_name }}-${{ github.ref }}
   cancel-in-progress: true
 jobs:
   tests:

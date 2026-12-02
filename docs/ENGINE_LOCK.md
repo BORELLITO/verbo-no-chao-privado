@@ -1,6 +1,10 @@
 # Verbo no Chão — Engine Lock
 
-## Fonte canônica
+## Referência operacional
+
+O Runflow vigente está na `main` deste repositório. Consulte [o fluxo de produção](RUNFLOW_CENTRAL_PRIVADO.md) e a [CI efetiva](../.github/workflows/vnc-tests.yml). As regras e contratos abaixo continuam como referência; o parágrafo de 20/11 é o registro histórico da migração.
+
+## Fonte canônica em 20/11/2026 (histórico)
 
 A branch operacional atual verificada em 20/11/2026 é `verbo-no-chao/e01-stock-curation-gate-v1` (HEAD baseline `db6e1d4acf23e82793f6230535a1716842ba5cd0`). A antiga `verbo-no-chao/bootstrap` é um marco histórico, NÃO a branch operacional vigente. O repositório atual é `BORELLITO/verbo-no-chao-engine`, público, anteriormente acessado pelo nome `corte-fino-engine`. Esta documentação, os contratos em `contracts/`, o validador em `engine/` e os testes em `tests/` são fontes versionadas; decisões humanas posteriores em PRs ainda não integradas devem ser consultadas, mas não tratadas como código já em produção.
 
