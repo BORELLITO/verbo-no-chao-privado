@@ -39,7 +39,8 @@ def public_ids(i, p, capa_bytes):
 
 def legenda(rede, p):
     from agents.vnc_pipeline_gate import convite_redes
-    return f"{p['base']}\n\n{convite_redes(rede)}\n\n{p['hashtags']}"
+    corpo = f"{p['base']}\n\n{convite_redes(rede)}\n\n{p['hashtags']}"
+    return corpo if rede == "youtube" else f"{p['titulo']}\n\n{corpo}"
 
 
 def baixar_video(p, destino):
