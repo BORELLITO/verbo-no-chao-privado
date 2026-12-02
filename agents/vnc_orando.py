@@ -1,5 +1,5 @@
 """VNC -> quadro ORANDO COM O VERBO (isolado dos motores DORES/FORA). Entrada: run/orando.json.
-  {"mode": "check|upload|ig|fb", "id": "O1", "nonce": "...", + conforme o modo}
+  {"mode": "check|upload|ig|fb|drive", "id": "O1", "nonce": "...", + conforme o modo}
   check   confere o mp4 (sha256 aprovado) clonando a branch publica do render; nao envia nada.
   upload  envia mp4 e capa ao Cloudinary (hospedagem; nao publica em rede). public_id estavel por sha.
   ig      publica 1 Reel COM CAPA e rotulo de IA. Exige liberado_pelo_dono=true. "publicar_em" (ISO UTC) como no motor; "dry_run": true so espera/valida.
@@ -140,7 +140,29 @@ def modo_fb(cfg):
     return out
 
 
-MODOS = ("check", "upload", "ig", "fb")
+def modo_drive(i, cfg):
+    """Copia mp4, capa e legendas para Drive/VERBO NO CHAO/POSTADOS/QUADRO - ORANDO COM O VERBO/<pasta> (so o dono ve; nada publicado)."""
+    from agents import vnc_drive as d
+    if cfg.get("liberado_pelo_dono") is not True:
+        raise OrandoError("BLOQUEADO: falta liberado_pelo_dono=true")
+    if not all(os.environ.get(k) for k in ("GDRIVE_CLIENT_ID", "GDRIVE_CLIENT_SECRET", "GDRIVE_REFRESH_TOKEN")):
+        raise OrandoError("segredos GDRIVE_* ausentes")
+    p = pacote(i)
+    pasta = f"{d.ROOT_NAME}/POSTADOS/QUADRO - ORANDO COM O VERBO/{p['pasta']}"
+    env = d.rclone_env()
+    texto = "\n\n".join(f"== {r.upper()} ==\n{p['titulo'] if r != 'tiktok' else ''}\n{legenda(r, p)}".replace("\n\n\n", "\n") for r in ("tiktok", "instagram", "youtube", "facebook"))
+    with tempfile.TemporaryDirectory() as t:
+        arq = baixar_video(p, t + "/r")
+        d.rc(["mkdir", f"gd:{pasta}"], env)
+        d.rc(["copyto", str(arq), f"gd:{pasta}/{p['pasta']}.mp4"], env)
+        d.rc(["copyto", str(ROOT / p["capa"]), f"gd:{pasta}/{p['pasta']} - CAPA.jpg"], env)
+        tx = Path(t) / "leg.txt"; tx.write_text(texto, encoding="utf8")
+        d.rc(["copyto", str(tx), f"gd:{pasta}/{p['pasta']} - LEGENDAS DE POSTAGEM.txt"], env)
+        ids = {x["Name"]: x["ID"] for x in json.loads(d.rc(["lsjson", "--dirs-only", f"gd:{d.ROOT_NAME}/POSTADOS/QUADRO - ORANDO COM O VERBO"], env) or "[]")}
+    return {"id": i, "pasta": pasta, "arquivos": 3, "link": f"https://drive.google.com/drive/folders/{ids.get(p['pasta'])}" if ids.get(p["pasta"]) else "(id nao encontrado)"}
+
+
+MODOS = ("check", "upload", "ig", "fb", "drive")
 
 
 def main(argv=None):
@@ -149,7 +171,7 @@ def main(argv=None):
     if mode not in MODOS:
         print("modo invalido"); return 2
     try:
-        out = modo_check(cfg["id"]) if mode == "check" else modo_upload(cfg["id"]) if mode == "upload" else modo_ig(cfg) if mode == "ig" else modo_fb(cfg)
+        out = modo_check(cfg["id"]) if mode == "check" else modo_upload(cfg["id"]) if mode == "upload" else modo_ig(cfg) if mode == "ig" else modo_fb(cfg) if mode == "fb" else modo_drive(cfg["id"], cfg)
         print("VNC_ORANDO " + json.dumps(out, ensure_ascii=False, indent=1)); return 0
     except (OrandoError, KeyError, subprocess.CalledProcessError) as e:
         print("VNC_ORANDO_ERRO", repr(e)[:400]); return 1
