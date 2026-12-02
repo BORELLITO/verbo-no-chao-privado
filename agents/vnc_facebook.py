@@ -87,7 +87,7 @@ def legenda(ep):
     pac = json.load(open(ROOT / "publicacao/pacote_v1.json", encoding="utf8"))
     for e in pac["episodios"]:
         if e["id"] == ep:
-            return e["legendas"]["instagram"], e["rotulo"], e["titulo"]
+            return e["legendas"].get("facebook") or e["legendas"]["instagram"], e["rotulo"], e["titulo"]
     raise FBError(f"episodio {ep} sem pacote")
 
 

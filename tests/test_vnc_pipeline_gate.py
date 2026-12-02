@@ -102,3 +102,22 @@ class HyphenWord(unittest.TestCase):
         self.assertEqual(P.display("enfrentá-lo", last=True), "enfrentá-lo")
         for bad in ("-", "—", "a-", "-a"):
             with self.assertRaises(Exception): P.display(bad)
+
+
+class ConviteRedes(unittest.TestCase):
+    def _cfg(self, flag):
+        cfg = {"posting": {"hook": "Oi", "resumo": "x", "pergunta": "Pergunta? Conte nos comentários.", "hashtags": ["#a", "#b", "#c", "#d", "#e"], "emoji": "🙏"}, "reference": "Sl 1"}
+        if flag is not None: cfg["posting"]["convite_redes"] = flag
+        return cfg
+
+    def test_sem_bandeira_nada_muda(self):
+        t = G.render_posting(self._cfg(None))
+        self.assertNotIn("Siga a gente", " ".join(t.values())); self.assertNotIn("facebook", t)
+
+    def test_cada_rede_convida_as_outras_tres(self):
+        t = G.render_posting(self._cfg(True))
+        for rede, chave in (("tiktok", "tiktok"), ("instagram", "instagram"), ("youtube", "youtube_descricao"), ("facebook", "facebook")):
+            txt = t[chave]; self.assertIn("Siga a gente também", txt)
+            for outra in ("Instagram", "TikTok", "YouTube", "Facebook"):
+                self.assertEqual(outra.lower() in txt.split("Siga a gente")[1].split("\n")[0].lower(), outra.lower() != rede)
+        self.assertNotIn("Siga", t["youtube_titulo"])

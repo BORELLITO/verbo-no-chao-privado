@@ -36,7 +36,7 @@ def main():
             "id": e["id"], "rotulo": f"{num['quadros'][e['quadro']]['curto'].upper()} {e['numero']}", "quadro": nome, "numero": e["numero"], "titulo": e["titulo"],
             "referencia": e["referencia"], "hook": p["hook"], "resumo": p["resumo"],
             "pergunta": p["pergunta"], "hashtags": p["hashtags"],
-            "legendas": {"tiktok": leg["tiktok"], "instagram": leg["instagram"], "youtube_titulo": leg["youtube_titulo"], "youtube_descricao": leg["youtube_descricao"]},
+            "legendas": {"tiktok": leg["tiktok"], "instagram": leg["instagram"], "youtube_titulo": leg["youtube_titulo"], "youtube_descricao": leg["youtube_descricao"], **({"facebook": leg["facebook"]} if "facebook" in leg else {})},
             "arquivos": "NAO VERIFICADO: link da pasta no Drive nao registrado aqui (esta no indice do Drive)",
             "sugestao_horario_brt": f"{d.isoformat()} {hh}",
             "plataformas": {x: {"estado": pub.get(e["id"], {}).get(x, "nao_agendado"), "link": None} for x in PLAT},

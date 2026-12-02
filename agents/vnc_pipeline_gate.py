@@ -58,6 +58,18 @@ def _emoji(p):
     return f" {e}" if e else ""
 
 
+# Convite para seguir as OUTRAS redes (pedido do dono em 2026-12-02). Vale so p/ episodios com posting.convite_redes=true (novos agendamentos);
+# os ja agendados ficam como estao. Instagram/TikTok/YouTube = @verbonochao; Facebook = Pagina "VERBO NO CHÃO" (sem @ de usuario definido).
+_CONTA = {"instagram": "Instagram (@verbonochao)", "tiktok": "TikTok (@verbonochao)", "youtube": "YouTube (@verbonochao)", "facebook": "Facebook (VERBO NO CHÃO)"}
+_ORDEM = {"tiktok": ("instagram", "youtube", "facebook"), "youtube": ("tiktok", "instagram", "facebook"),
+          "facebook": ("instagram", "tiktok", "youtube"), "instagram": ("tiktok", "youtube", "facebook")}
+
+
+def convite_redes(rede):
+    a, b, c = (_CONTA[x] for x in _ORDEM[rede])
+    return f"Siga a gente também no {a}, no {b} e no {c}."
+
+
 def render_posting(cfg):
     """Modelo de legendas aprovado pelo dono em 2026-11-23: TikTok/Instagram curtos (gancho+emoji, pergunta, hashtags);
     YouTube completo (titulo = GANCHO em maiusculas + emoji; nome do episodio so na descricao). Linhas em branco entre blocos, sem frases repetidas."""
@@ -75,12 +87,16 @@ def render_posting(cfg):
     chamada = f"\n\n{p['chamada'].strip()}" if p.get("chamada") else ""
     # YouTube: se o resumo ja traz a chamada (ex.: linha do CVV), nao repete na descricao
     chamada_yt = "" if (p.get("chamada") and p["chamada"].strip() in resumo) else chamada
-    return {
-        "tiktok": f"{gancho}\n\n{ponte}{pergunta}{chamada}\n\n{' '.join(tags_tt)}",
-        "instagram": f"{gancho}\n\n{ponte}{pergunta}{chamada}\n\n{' '.join(tags)}",
+    cv = {r: (f"\n\n{convite_redes(r)}" if p.get("convite_redes") is True else "") for r in _ORDEM}
+    out = {
+        "tiktok": f"{gancho}\n\n{ponte}{pergunta}{chamada}{cv['tiktok']}\n\n{' '.join(tags_tt)}",
+        "instagram": f"{gancho}\n\n{ponte}{pergunta}{chamada}{cv['instagram']}\n\n{' '.join(tags)}",
         "youtube_titulo": gancho,
-        "youtube_descricao": f"{topo}{resumo}\n\n{ref}\n\n{pergunta}{chamada_yt}\n\nInscreva-se no canal para o próximo episódio.\n\n{' '.join(tags)} #Shorts",
+        "youtube_descricao": f"{topo}{resumo}\n\n{ref}\n\n{pergunta}{chamada_yt}\n\nInscreva-se no canal para o próximo episódio.{cv['youtube']}\n\n{' '.join(tags)} #Shorts",
     }
+    if p.get("convite_redes") is True:   # Facebook tem legenda propria (nao reaproveita a do Instagram, que convida o Facebook)
+        out["facebook"] = f"{gancho}\n\n{ponte}{pergunta}{chamada}{cv['facebook']}\n\n{' '.join(tags)}"
+    return out
 
 
 def render_posting_file(ep, cfg):
