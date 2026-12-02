@@ -1,0 +1,28 @@
+name: VNC Orando (quadro ORANDO COM O VERBO; publica/agenda so com liberacao do dono)
+# Entrada: run/orando.json {"mode":"check|upload|ig|fb","id":"O1","nonce":"..."}. Isolado dos motores DORES/FORA. Sem cron.
+on:
+  push:
+    branches: ["main"]
+    paths: ["run/orando.json"]
+permissions:
+  contents: read
+concurrency:
+  group: vnc-orando
+  cancel-in-progress: false
+jobs:
+  orando:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 375
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --disable-pip-version-check -q requests
+      - name: Orando
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          CLOUDINARY_CLOUD_NAME: ${{ secrets.CLOUDINARY_CLOUD_NAME }}
+          CLOUDINARY_API_KEY: ${{ secrets.CLOUDINARY_API_KEY }}
+          CLOUDINARY_API_SECRET: ${{ secrets.CLOUDINARY_API_SECRET }}
+        run: python3 -m agents.vnc_orando
