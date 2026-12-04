@@ -39,5 +39,5 @@ jobs:
             git config user.name "vnc-voice"; git config user.email "vnc-voice@users.noreply.github.com"
             git add "assets/voice/${EP}.mp3" "episodes/${EP}.json"
             git commit -q -m "voz ${EP} gerada (Johnes Bittar) e persistida"
-            for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+            bash tools/vnc_persist_main.sh
           fi

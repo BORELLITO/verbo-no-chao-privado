@@ -4,6 +4,7 @@ name: VNC Envio ao Drive (privado)
 on:
   workflow_run:
     workflows: ["VNC Runflow central (privado)"]
+    branches: ["main"]
     types: [completed]
   workflow_dispatch:
     inputs:
