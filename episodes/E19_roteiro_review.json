@@ -1,0 +1,68 @@
+{
+ "episode": "E19",
+ "status": "REPROVADO",
+ "issues": [
+  {
+   "code": "ESTRUTURA",
+   "cena": null,
+   "msg": "blocos ausentes ou fora da ordem (opening, connection, biblical_reference, reflection, application, conclusion)"
+  },
+  {
+   "code": "GANCHO",
+   "cena": "S01",
+   "msg": "gancho abre igual ao de E01 ('voce ja...'): varie a abertura"
+  },
+  {
+   "code": "GANCHO",
+   "cena": "S01",
+   "msg": "gancho abre igual ao de E02 ('voce ja...'): varie a abertura"
+  },
+  {
+   "code": "BIBLIA",
+   "cena": null,
+   "msg": "referencia invalida: Salmo 13"
+  },
+  {
+   "code": "ANCORA",
+   "cena": null,
+   "msg": "o versiculo-ancora nao e dito por inteiro no roteiro: 'Até quando te esquecerás de mim, ó Senhor? Para sempre? Até quando esconderás de mim o teu rosto?'"
+  }
+ ],
+ "avisos": [],
+ "checks": {
+  "cenas": 12,
+  "duracao_estimada_s": 68.5,
+  "palavras": 147,
+  "duracao_final_estimada_s": 69.8,
+  "gancho": "Você já orou e a resposta não veio?",
+  "cautela_presente": true,
+  "referencia": "Salmo 13",
+  "ancora_texto_conferido": false,
+  "ancora_nota": "NAO VERIFICADO: referencia fora de contracts/versiculos_ancora.json (conferir na fonte biblica antes de aprovar)",
+  "ancora_citada_nos_3_primeiros": false,
+  "roteiro_sha": "2056eb5cb505d59f",
+  "similaridade_E01": 0.08,
+  "similaridade_E02": 0.12,
+  "similaridade_E03": 0.08,
+  "similaridade_E04": 0.07,
+  "similaridade_E05": 0.07,
+  "similaridade_E06": 0.05,
+  "similaridade_E07": 0.08,
+  "similaridade_E08": 0.06,
+  "similaridade_E09": 0.08,
+  "similaridade_E10": 0.08,
+  "similaridade_E11": 0.12,
+  "similaridade_E12": 0.06,
+  "similaridade_E13": 0.12,
+  "similaridade_E14": 0.08,
+  "similaridade_E15": 0.12,
+  "similaridade_E16": 0.07,
+  "similaridade_E17": 0.02,
+  "similaridade_E18": 0.09
+ },
+ "limitacoes": [
+  "validacao AUTOMATICA de regras do canal + vinculo lexical com o texto biblico; NAO e revisao teologica independente",
+  "parafrase fiel exige leitura humana/teologica: o agente so detecta ausencia de vinculo, promessas, tom e repeticao",
+  "voz e publicacao seguem dependendo do pedido/autorizacao do dono"
+ ]
+}
