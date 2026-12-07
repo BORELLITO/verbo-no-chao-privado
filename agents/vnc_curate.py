@@ -299,6 +299,9 @@ def run(ep, mode=None):
     if mode == "probe_coverr":
         from agents import vnc_probe_sources as PR
         return PR.coverr_deep()
+    if mode == "bank":   # mede o banco: livres por tag do Mixkit e por termo da Wikimedia (so leitura; grava data/vnc_banco_medido.json)
+        from agents import vnc_bank as BK
+        return BK.main()
     if mode == "visualqa":   # calibracao/QA: mede o detector de pessoas em clipes do episodio (e fixtures de controle) sem selecionar nem reservar nada
         return visualqa(ep)
     if mode == "music":   # resolve o id da trilha da pagina Mixkit do episodio e a registra (antirrepeticao de trilha); nao baixa nem gasta
@@ -471,6 +474,13 @@ def run(ep, mode=None):
         cands, rej = evaluate(unit, pool, 30)
         if len(cands) < 3:  # reformulacao automatica: consultas do arco padrao + clima, mais candidatos (1 rodada)
             fb = [q for s in tpl if s["id"] == sid for q in s["queries"]] + [q for t in PLAN.LEX if True for q in t[1] if t[3] == unit["mood"]]
+            try:   # tags reais do Mixkit JA MEDIDAS (modo bank) com clipes livres, antes das consultas genericas do clima; sem medicao nao muda nada
+                from agents import vnc_bank as BK
+                _sg = BK.sugestoes(list(unit["queries"]) + list(unit["prefer"]), BK.carregar_medido(), json.loads(BK.FONTES.read_text(encoding="utf8")).get("mapa_temas"), ja={BK.slug(q) for q in unit["queries"]})
+                if _sg:
+                    print("VNC_CURATE_SUGESTAO_BANCO", sid, _sg); fb = _sg + fb
+            except Exception as _e:  # noqa
+                print("VNC_CURATE_WARN sugestao_banco", repr(_e)[:60])
             pool2 = pool_for(unit, fb[:10]); c2, r2 = evaluate(unit, pool2, 45); cands = c2; rej += r2
             print("VNC_CURATE_REFORMULA", sid, "candidatos agora", len(cands))
             if not cands and len(fb) > 10:   # 2a rodada so se ainda ZERO: consultas mais amplas do clima, em vez de bloquear e custar outra rodada de CI (~15 min)

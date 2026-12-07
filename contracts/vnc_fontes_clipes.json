@@ -1,0 +1,27 @@
+{
+ "versao": 1,
+ "nota_pt": "Fontes e tags de clipes. mixkit_tags_oficiais = categorias de natureza listadas na pagina oficial https://mixkit.co/free-stock-video/ (lidas em 2026-12-06). mixkit_tags_candidatas e wikimedia_termos sao HIPOTESES: so valem depois de medidas pelo modo bank (status ok + livres). Fonte nova so entra com prova oficial (ver candidatas).",
+ "max_tags_dos_episodios": 80,
+ "mixkit_tags_oficiais": ["nature", "sky", "sea", "beach", "water", "snow", "rain", "forest", "sunset", "sun", "night", "space", "earth", "cloud", "flower", "fire", "smoke"],
+ "mixkit_tags_candidatas": ["clouds", "fog", "mist", "foggy", "mountains", "mountain", "river", "lake", "waterfall", "ocean", "waves", "field", "meadow", "grass", "trees", "hills", "valley", "sunrise", "dawn", "aurora", "desert", "wind", "storm", "lightning", "stars", "milky-way", "countryside", "leaves", "autumn", "landscape", "island", "cliff", "canyon", "rocks", "horizon", "timelapse", "time-lapse", "aerial"],
+ "wikimedia_termos": ["landscape", "mountain", "river", "sea waves", "clouds", "sunrise", "sunset", "forest", "fog", "waterfall", "lake", "valley", "timelapse clouds", "night sky", "stars", "field", "desert", "storm clouds"],
+ "mapa_temas": {
+  "fog": ["fog", "mist", "foggy", "clouds", "mountains"], "mist": ["mist", "fog", "foggy", "hills"], "foggy": ["fog", "mist", "foggy"], "mountain": ["mountains", "mountain", "hills", "valley", "cliff"], "mountains": ["mountains", "mountain", "hills", "valley"],
+  "hill": ["hills", "valley", "countryside", "meadow"], "hills": ["hills", "valley", "countryside"], "valley": ["valley", "hills", "mountains", "river"], "river": ["river", "water", "waterfall", "lake"], "lake": ["lake", "water", "river"],
+  "sea": ["sea", "ocean", "waves", "beach"], "ocean": ["ocean", "sea", "waves"], "waves": ["waves", "sea", "ocean", "beach"], "beach": ["beach", "sea", "waves"], "shore": ["beach", "sea", "waves"],
+  "cloud": ["cloud", "clouds", "sky", "timelapse"], "clouds": ["clouds", "cloud", "sky", "timelapse"], "sky": ["sky", "clouds", "cloud", "sunrise"], "storm": ["storm", "clouds", "rain", "lightning"],
+  "rain": ["rain", "storm", "water", "clouds"], "sun": ["sun", "sunrise", "sunset", "sky"], "sunrise": ["sunrise", "dawn", "sun", "sky"], "sunset": ["sunset", "sun", "sky"], "dawn": ["dawn", "sunrise", "sun"],
+  "forest": ["forest", "trees", "leaves", "nature"], "trees": ["trees", "forest", "leaves"], "path": ["forest", "trees", "countryside", "meadow"], "trail": ["forest", "trees", "countryside"],
+  "field": ["field", "meadow", "grass", "countryside"], "meadow": ["meadow", "field", "grass", "countryside"], "grass": ["grass", "field", "meadow", "wind"], "wheat": ["field", "grass", "countryside"], "wind": ["wind", "grass", "field", "trees"],
+  "night": ["night", "stars", "sky", "milky-way"], "stars": ["stars", "night", "milky-way", "space"], "star": ["stars", "night", "milky-way"], "desert": ["desert", "canyon", "rocks"], "waterfall": ["waterfall", "water", "river"],
+  "light": ["sun", "sunrise", "clouds", "sky"], "rays": ["sun", "sunrise", "clouds", "forest"], "snow": ["snow", "mountains"], "autumn": ["autumn", "leaves", "forest"], "leaves": ["leaves", "trees", "autumn"]
+ },
+ "candidatas": {
+  "life-of-vids": {"dominio": "lifeofvids.com", "status": "BLOQUEADA", "motivo_pt": "Licenca oficial NAO lida: o site impede leitura automatica (robots.txt inacessivel em 2026-12-07); so ha blogs de terceiros dizendo 'sem atribuicao' e 'so natureza'. Hipotese, nao fato.", "prova": {}},
+  "dareful": {"dominio": "dareful.com", "status": "BLOQUEADA", "motivo_pt": "Fontes de terceiros divergem (CC 3.0 com credito x CC 4.0 x se e ex-Mazwai). A pagina oficial do Mazwai redireciona para o Magnific sem termos de video gratis (2026-12-07). Sem licenca oficial lida, fica fora.", "prova": {}},
+  "mazwai": {"dominio": "mazwai.com", "status": "BLOQUEADA", "motivo_pt": "Redireciona para magnific.com; licenca 'Mazwai License' nao comprovavel hoje. Mesmo antes, CC 3.0 exige credito e clipes com pessoas/propriedade exigem autorizacao.", "prova": {}},
+  "videezy": {"dominio": "videezy.com", "status": "BLOQUEADA", "motivo_pt": "Exige atribuicao no plano gratis (padrao do projeto: sem credito, igual nas 4 redes).", "prova": {}},
+  "vidsplay": {"dominio": "vidsplay.com", "status": "BLOQUEADA", "motivo_pt": "Exige credito ao site.", "prova": {}},
+  "videvo": {"dominio": "videvo.net", "status": "BLOQUEADA", "motivo_pt": "Tres licencas por clipe, incluindo atribuicao e somente-editorial; exigiria trava por clipe.", "prova": {}}
+ }
+}

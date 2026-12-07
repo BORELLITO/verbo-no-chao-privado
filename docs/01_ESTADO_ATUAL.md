@@ -33,6 +33,9 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 ## Auditoria do motor (07/12)
 - Ver `docs/08_AUDITORIA_MOTOR_20261207.md`: motor único confirmado, correções aplicadas, legado listado, causa dos ~80 min do FORA 9.
 
+## Banco de clipes (07/12)
+- Medicao implementada e testada (467 testes): modo `bank` (`agents/vnc_bank.py`), tags em `contracts/vnc_fontes_clipes.json`, sugestoes medidas na reformulacao, fontes candidatas BLOQUEADAS por trava. Resultado da 1a medicao: ver `data/vnc_banco_medido.json` (NAO VERIFICADO ate rodar na CI). Validacao no proximo episodio: menos rodadas de curadoria (meta <=2).
+
 ## Pendências em ordem
 1. Dono assistir e aprovar FORA 9 (única decisão dele agora).
 2. Confirmar ORANDO 2 nas redes e neutralizar `orando.json`.

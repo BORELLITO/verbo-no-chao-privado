@@ -182,6 +182,8 @@ def _discover(source, kw, ctx):
                 out += [dict(e, source="mixkit", license=LICENSES["mixkit"]) for e in parse_listing(get(f"https://mixkit.co/free-stock-video/{slug}/" + (f"?page={page}" if page > 1 else ""), False))]
             except Exception as e:  # noqa
                 print("VNC_CURATE_WARN mixkit", slug, page, repr(e)[:50])
+                if page == 1 and getattr(e, "code", None) == 404:
+                    break   # tag inexistente: falha cedo (sem pausa nem pagina 2)
         return out
     if source == "coverr":
         idx = cache.setdefault("coverr_index", {})

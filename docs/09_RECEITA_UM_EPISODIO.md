@@ -15,7 +15,7 @@ Objetivo: sair do roteiro ao Drive sem refazer etapas. Cada rodada de CI custa t
 | 9 | Fechar: docs/01 (3-6 linhas), memoria/instrucoes se houve regra nova, `python tools/vnc_neutralizar.py`, push, `python tools/vnc_inicio.py --fim` | local | 1 min | FIM_OK |
 
 Meta: ~25-30 min de CI no total (curadoria 1x, voz 1x, runflow 1x). Em 07/12 o DORES 12 levou ~95 min: curadoria 4 rodadas (~50 min: 2 cenas bloqueadas, 1 bug Wikimedia, 1 veto visual), voz falhou 1x por Pillow (7), runflow 2x (16, capa larga). Os tres ultimos viraram travas; REFORMULA2 e o fix Wikimedia atacam as rodadas de curadoria. NAO VERIFICADO ate o proximo episodio: confirmar se a curadoria fecha em 1-2 rodadas.
-Falhas conhecidas e onde ficaram travadas: Pillow na voz (teste), capa larga (capa_check), cover sem build (regra), banco de clipes curto (REFORMULA2; ampliar consultas por cena e registrar nova fonte livre se necessario).
+Falhas conhecidas e onde ficaram travadas: Pillow na voz (teste), capa larga (capa_check), cover sem build (regra), banco de clipes curto (modo `bank` mede livres por tag; reformulacao usa so tags medidas; fonte nova so com prova oficial: docs/02).
 
 Piso medido (nao encurta sem mexer no motor): curadoria ~8 min (listagens 96 s + avaliacao por cena), build ~7,4 min (cenas 46 s, concat 31 s, master 107 s, ending ~3 min, mais ~45 s imprimindo o video no log). Preset final `medium` crf21: trocar por `fast` economizaria ~1 min, mas muda qualidade: so com decisao do dono.
 
