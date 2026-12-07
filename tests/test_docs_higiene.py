@@ -46,3 +46,17 @@ def test_protocolo_de_inicio_e_hook():
     s = json.loads((ROOT / ".claude/settings.json").read_text(encoding="utf8"))
     cmd = json.dumps(s["hooks"]["SessionStart"])
     assert "docs/00_LEIA_PRIMEIRO.md" in cmd and "docs/01_ESTADO_ATUAL.md" in cmd
+
+
+def test_registro_de_trilhas_sem_conflito_e_completo():
+    """Trava: nenhuma trilha em dois episodios e todo episodio numerado tem trilha registrada."""
+    import json
+    reg = json.loads((ROOT / "contracts/vnc_clip_registry_v1.json").read_text(encoding="utf8"))
+    por_trilha = {}
+    for m in reg["music_used"]:
+        por_trilha.setdefault(str(m.get("id") or m.get("mixkit_id")), set()).add(m["episode"])
+    assert {k: v for k, v in por_trilha.items() if len(v) > 1} == {}
+    num = json.loads((ROOT / "contracts/vnc_numeracao_v1.json").read_text(encoding="utf8"))
+    com_trilha = {m["episode"] for m in reg["music_used"]}
+    faltando = [e["id"] for e in num["episodios"] if e["id"] not in com_trilha]
+    assert not faltando, faltando
