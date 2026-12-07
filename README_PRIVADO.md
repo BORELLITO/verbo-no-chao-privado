@@ -1,1 +1,1 @@
-README: repositório PRIVADO do VERBO NO CHÃO. Montagem do master com mídia de direitos pendentes; nunca tornar público.
+ATENÇÃO (corrigido em 07/12/2026): este repositório é PÚBLICO desde 25/11/2026 (decisão do dono, para o GitHub Actions funcionar). Nunca commitar segredo, token, dado pessoal ou mídia com direitos pendentes; segredos ficam no cofre do GitHub e a mídia no Drive/Cloudinary. O nome "privado" é só histórico. Entrada: docs/00_LEIA_PRIMEIRO.md.

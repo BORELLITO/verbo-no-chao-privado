@@ -1,0 +1,26 @@
+# FLUXO DE PRODUÇÃO — "traz o EP N" (um vídeo por vez)
+
+Tudo roda no GitHub por push em `main`. O Claude escreve o roteiro no chat, dispara e acompanha. Custo de token baixo: esperar com `gh run watch`, ler só o log do job necessário. Rodar `gh` DENTRO do clone; `gh repo view` não funciona (GraphQL bloqueado): usar `gh api repos/BORELLITO/verbo-no-chao-privado/...`. A sessão não apaga branch/repo pela API.
+
+## Sequência (ordem importa: nada de gastar voz antes de provar que a linha fecha)
+1. **Roteiro** `episodes/<EP>.json` (12 cenas, `posting`, `cta` com 2 textos, `cover`), registrar em `contracts/vnc_numeracao_v1.json` (+ `python -m agents.vnc_naming doc --write`) e versículo-âncora em `contracts/versiculos_ancora.json`.
+2. **Dossiê teológico** `episodes/<EP>_teologia.json` (alegações, fontes, omissões) → `python -m agents.vnc_theology_gate seal <EP>`.
+3. **Revisão automática** `python -m agents.vnc_script_review <EP>` (gancho ≤12 palavras com "você", 62–72 s ≈ 0,41 s/palavra + 9,5 s de final, sem hedge, sem repetir abertura/fecho).
+4. **Revisão independente** (subagente que não viu a produção) → `episodes/<EP>_revisao_independente.json` com `roteiro_sha` do texto FINAL e veredito APROVADO. Nunca escrever esse arquivo antes do revisor aprovar.
+5. **Clipes** `run/curate.json` (select) → `contracts/eNN_scene_clip_selection.json` (Mixkit/Wikimedia; ledger anti-repetição). Ao refazer só o texto, reaproveitar a seleção.
+6. **CHECKLIST ANTES DE GERAR VOZ** (cada geração ≈ 833 créditos; quatro já foram gastas no DORES 11):
+   a) `python -m agents.vnc_script_review <EP>` e COMMITAR `episodes/<EP>_roteiro_review.json` (árvore limpa; o workflow de voz falha ao persistir se estiver suja);
+   b) simular a tipografia com `agents.e01_v2_caption_pipeline.make_cues` e tempos fictícios (limite: ≤2 legendas com violação; o build aborta acima disso);
+   c) sem frases repetidas no fim (o alinhamento falha com >3 palavras de borda);
+   d) revisão independente com o sha do texto final;
+   e) `run/voice.json` `check` primeiro. `generate` só se `assets/voice/<EP>.mp3` não existir e o dono tiver autorizado (autorização permanente só para DORES e FORA; não regenerar sem OK explícito).
+7. **Voz** `run/voice.json` {"episode","mode":"generate"} → mp3 + `audio_sha256` persistidos por commit.
+8. **Runflow** `run/runflow.json` {"episode","selection","music","stages":["gates","build","cover"],"nonce"} → ~8–18 min. O Drive (`vnc-drive`) roda sozinho depois e sobe mp4, srt, CAPA e LEGENDAS DE POSTAGEM para `ESTOQUE/QUADRO - …/<QUADRO> <n> - <TÍTULO>/` (re-subida substitui o arquivo de mesmo nome, não duplica).
+9. **QA obrigatório antes de dizer "pronto"** (regra do dono, 07/12): extrair a folha de contato do log do build (linhas `VNC_MASTER_SHEETB64 <n> <b64>`, juntar em ordem, decodificar JPG 1440x1281), LER a imagem, conferir 12 cenas de paisagem real sem rosto/texto/marca, legenda legível, logo, cartão final e CTA (sem urgência falsa); enviar a folha ao dono. Áudio: `VNC_AUDIO_QA` (−19 a −12 LUFS, TP ≤ −0,5, silêncio ≤ 1,6 s) e relatório de alinhamento (0 interpoladas). Registrar "verificado por amostra / por máquina", nunca "assistido/ouvido".
+10. **Aprovação final = do dono, assistindo.** Só depois, com liberação específica: hospedagem (`run/media.json` upload_seguro e upload_capa com `runs`), `publicacao/midia_v1.json`, agendamento nas 4 redes.
+
+## Publicação (só com liberação do dono)
+- Títulos TODOS EM MAIÚSCULAS com emoji, descrição normal; mesma capa e rótulo de IA nas 4 redes; ordem igual nas 4.
+- Instagram: `run/instagram.json` (publish, `publicar_em` UTC até 5h30 antes). Facebook: `run/facebook.json` (agendar) + rótulo de IA pela web logo depois. YouTube e TikTok: navegador embutido (fetch do Cloudinary + DataTransfer no input de arquivo; TikTok Studio logado; nunca CAPTCHA).
+- Depois de usar, voltar gatilhos a probe/listar/check.
+- Quem posta e agenda é o Claude; ao dono só o que for decisão ou login.
