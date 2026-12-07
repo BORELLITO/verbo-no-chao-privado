@@ -52,3 +52,5 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 
 ## ORANDO COM O VERBO 3 (07/12)
 - Prévia pronta (41,6 s, voz Johnes Bittar 1 geração, 10 clips Mixkit com licença conferida por página, música drawing-the-sky), pacote O3 em publicacao/orando.json + capa_3.jpg. NÃO aprovado pelo dono, NÃO publicado. Revisão teológica independente: pendente. Verificação de licença por clip: oracao/licenca_mixkit.py (repo render, workflow oracao3-licenca) descarta "Restricted License".
+
+- (07/12) ORANDO COM O VERBO 3 APROVADO pelo dono assistindo; versao congelada na branch oracao3-previa-aprovada-v1 (repo render); no Drive ESTOQUE/QUADRO - ORANDO COM O VERBO/ORANDO COM O VERBO 3 - SAUDADE DE QUEM ESTA LONGE. Nao publicado nem agendado (aguarda liberacao especifica). Revisao teologica: texto parafraseia Numeros 6:24-26 e Salmo 121, sem promessa milagrosa. Regra: vnc_orando drive grava em ESTOQUE (destino POSTADOS so depois de publicado).
