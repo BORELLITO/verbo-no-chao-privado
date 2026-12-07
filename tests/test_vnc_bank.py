@@ -44,6 +44,18 @@ class Banco(unittest.TestCase):
         velho = dict(prev, gerado_em=T.strftime("%Y-%m-%dT%H:%M:%SZ", T.gmtime(agora - 9 * 86400)))
         self.assertEqual(B.reaproveitar(velho, set(), agora=agora), {})
 
+    def test_tags_vazias_so_da_medicao_recente(self):
+        import time as T
+        agora = T.time(); iso = lambda d: T.strftime("%Y-%m-%dT%H:%M:%SZ", T.gmtime(agora - d))
+        med = {"gerado_em": iso(3600), "mixkit": {"a": {"status": "vazia"}, "b": {"status": "ok"}, "c": {"status": "erro:429"}}}
+        self.assertEqual(B.tags_vazias(med, agora), {"a"})
+        self.assertEqual(B.tags_vazias(dict(med, gerado_em=iso(20 * 86400)), agora), set())
+        self.assertEqual(B.tags_vazias({}, agora), set())
+
+    def test_curate_pula_tag_vazia_e_usa_sugestoes(self):
+        src = open("agents/vnc_curate.py", encoding="utf8").read()
+        self.assertIn("BK.tags_vazias(BK.carregar_medido())", src); self.assertIn("VNC_CURATE_SUGESTAO_BANCO", src); self.assertIn("usados_mk=BK.usados(reg)[0]", src)
+
     def test_tag_inexistente_falha_cedo(self):
         chamadas = []
 

@@ -133,6 +133,18 @@ def resumo(mixkit, wiki, uso):
             "wikimedia_com_estoque": sorted([(t, m["livres"]) for t, m in wiki.items() if m["livres"] > 0], key=lambda x: -x[1])}
 
 
+def tags_vazias(medido, agora=None, validade=14 * 86400):
+    """Slugs que a medicao recente mostrou SEM nenhum clipe parseavel (mesmo parser da curadoria): listar de novo so gasta ~4 s de pausa/rede por consulta."""
+    agora = agora or time.time()
+    try:
+        t = time.mktime(time.strptime((medido or {}).get("gerado_em", ""), "%Y-%m-%dT%H:%M:%SZ")) - time.timezone
+    except Exception:  # noqa
+        return set()
+    if agora - t > validade:
+        return set()
+    return {t for t, m in ((medido or {}).get("mixkit") or {}).items() if m.get("status") == "vazia"}
+
+
 def carregar_medido(path=SAIDA):
     try:
         return json.loads(Path(path).read_text(encoding="utf8"))

@@ -385,7 +385,16 @@ def run(ep, mode=None):
     sources = SRC.enabled()
     print("VNC_CURATE_FONTES", sources, "(pexels/pixabay so com segredo; ausentes = desativadas)")
     ctx = {"get": get, "cache": cache, "env": os.environ, "ua": UA, "sleep": time.sleep, "budget": {"coverr": 160, "pexels": 60, "pixabay": 40}}
+    try:
+        from agents import vnc_bank as BK
+        vazias = BK.tags_vazias(BK.carregar_medido())
+    except Exception:  # noqa
+        vazias = set()
+    if vazias:
+        print("VNC_CURATE_TAGS_VAZIAS (medidas, puladas no Mixkit)", len(vazias))
     def list_kw(src, kw):
+        if src == "mixkit" and re.sub(r"[^a-z0-9]+", "-", kw.lower()).strip("-") in vazias:
+            return []   # tag sem clipes na ultima medicao (modo bank): mesmo resultado da listagem, sem rede nem pausa
         key = f"{src}:{re.sub(r'[^a-z0-9]+', '-', kw.lower()).strip('-')}"
         hit = cache["listing"].get(key) or (cache["listing"].get(key.split(":", 1)[1]) if src == "mixkit" else None)  # compat com cache antigo (so mixkit)
         if hit and time.time() - hit["ts"] < LIST_TTL:

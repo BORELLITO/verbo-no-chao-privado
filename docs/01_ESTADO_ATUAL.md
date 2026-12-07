@@ -34,7 +34,11 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 - Ver `docs/08_AUDITORIA_MOTOR_20261207.md`: motor único confirmado, correções aplicadas, legado listado, causa dos ~80 min do FORA 9.
 
 ## Banco de clipes (07/12)
-- Medicao implementada e testada (467 testes): modo `bank` (`agents/vnc_bank.py`), tags em `contracts/vnc_fontes_clipes.json`, sugestoes medidas na reformulacao, fontes candidatas BLOQUEADAS por trava. Resultado da 1a medicao: ver `data/vnc_banco_medido.json` (NAO VERIFICADO ate rodar na CI). Validacao no proximo episodio: menos rodadas de curadoria (meta <=2).
+- Modo `bank` (`agents/vnc_bank.py`, tags em `contracts/vnc_fontes_clipes.json`, resultado em `data/vnc_banco_medido.json`), incremental (ids guardados; estoque recalculado sem rede; 429 e tags por tempo sao medidas de novo). Testes: 471 ok.
+- MEDIDO na CI (2 rodadas, 07/12): 130 de 135 tags medidas (5 com 429 e 4 por tempo: completam na proxima rodada `bank`). Estoque BRUTO do Mixkit: ~2.240 clipes distintos livres (nao usados) vistos nas tags; 53 tags com >=40 livres. Brutos = ainda sem o filtro de pessoas/urbano/tema da curadoria (esse filtro reduz; falta medir o rendimento aprovado).
+- CAUSA-RAIZ do aperto: 12 consultas de episodios (ex.: golden-hour-meadow, fog-rolling-hills, sunlight-breaking-clouds, tree-canopy-sunlight, lagoon) NAO existem como tag no Mixkit (listagem vazia) e gastavam rede e pausa sem candidato; as tags amplas de uma palavra (storm, clouds, meadow, grass, wind, horizon, island...) tem 50-75 livres cada. Wikimedia (CC0/PD >=1280 px): so ~54 livres no total (storm clouds 11, fog 9, sunrise 7, night sky 7): complemento, nao solucao.
+- Aplicado: a curadoria PULA tags medidas como vazias (`VNC_CURATE_TAGS_VAZIAS`) e, na reformulacao (<3 candidatos), tenta PRIMEIRO tags reais medidas com >=3 livres (`VNC_CURATE_SUGESTAO_BANCO`); falha cedo em tag 404. NAO VERIFICADO ate um episodio real: menos rodadas de curadoria (meta <=2).
+- Fontes novas (Life of Vids, Dareful, Mazwai, Videezy, Vidsplay, Videvo): BLOQUEADAS por trava testada (`candidata_liberada`); licenca oficial nao comprovada (Life of Vids bloqueia leitor automatico; Mazwai redireciona para magnific.com).
 
 ## Pendências em ordem
 1. Dono assistir e aprovar FORA 9 (única decisão dele agora).
