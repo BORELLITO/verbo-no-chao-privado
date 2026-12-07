@@ -73,3 +73,12 @@ class Contratos(unittest.TestCase):
     def test_pixabay_large_empty_falls_back_to_medium(self):
         e = S.pixabay_entries({"hits": [{"id": 1, "type": "film", "tags": "a", "pageURL": "p", "videos": {"large": {"url": ""}, "medium": {"url": "m"}, "tiny": {"url": "t"}}}]})
         self.assertEqual((e[0]["preview"], e[0]["hd"]), ("t", "m"))
+
+
+def test_commons_extmetadata_lista_vazia_nao_derruba_consulta():
+    j = {"query": {"pages": {
+        "1": {"pageid": 1, "title": "File:a.webm", "imageinfo": [{"url": "https://x/a.webm", "width": 1920, "extmetadata": []}]},
+        "2": {"pageid": 2, "title": "File:b.webm", "imageinfo": [{"url": "https://x/b.webm", "width": 1920, "size": 5, "descriptionurl": "https://x/b",
+              "extmetadata": {"LicenseShortName": {"value": "CC0"}}}]}}}}
+    got = S.commons_entries(j)
+    assert [e["id"] for e in got] == ["commons-2"]

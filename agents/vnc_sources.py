@@ -93,7 +93,9 @@ def commons_entries(api_json, min_w=1280):
     q = api_json.get("query") if isinstance(api_json, dict) else None
     pages = q.get("pages") if isinstance(q, dict) else None   # a API devolve lista vazia quando nao ha resultado
     for p in (pages.values() if isinstance(pages, dict) else []):
-        ii = (p.get("imageinfo") or [{}])[0]; lic = (ii.get("extmetadata", {}).get("LicenseShortName", {}).get("value") or "").strip().lower()
+        ii = (p.get("imageinfo") or [{}])[0]
+        em = ii.get("extmetadata"); em = em if isinstance(em, dict) else {}   # a API devolve [] (lista) quando nao ha metadados: antes isso derrubava a consulta inteira
+        lsn = em.get("LicenseShortName"); lic = ((lsn.get("value") if isinstance(lsn, dict) else "") or "").strip().lower()
         if lic not in CC0_OK or (ii.get("width") or 0) < min_w or not ii.get("url"):
             continue
         t = re.sub(r"^File:|\.(webm|ogv|ogg|mp4)$", "", p["title"], flags=re.I)
