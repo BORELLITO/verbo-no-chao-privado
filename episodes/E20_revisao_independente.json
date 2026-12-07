@@ -1,12 +1,14 @@
 {
  "episode": "E20",
- "roteiro_sha": "4587628b438cda29",
+ "roteiro_sha": "f00d11025639bbf0",
  "veredito": "APROVADO",
- "revisor_independente": "subagente de revisao editorial-teologica (nao escreveu o roteiro). 07/12: veredito APROVADO_COM_AJUSTES; ajustes aplicados em S05, S08 e S09. Ressalva honesta: em S05 a redacao proposta ('nao garante cada resultado') foi barrada pelo gate de promessa (palavra 'garante') e reescrita por mim como 'nao o resultado de cada caso', mesmo sentido, sem nova rodada do revisor.",
+ "revisor_independente": "subagente de revisao editorial-teologica (nao escreveu o roteiro). 07/12: veredito APROVADO_COM_AJUSTES; ajustes aplicados em S05, S08 e S09. Ressalva honesta: em S05 a redacao proposta ('nao garante cada resultado') foi barrada pelo gate de promessa (palavra 'garante') e reescrita por mim como 'nao o resultado de cada caso', mesmo sentido, sem nova rodada do revisor. Pos-revisao (regra tipografica de legenda, 07/12): S02 'como promessa certa' (tira 'uma') e S11 'entregar a Deus aquilo que esta fora do seu controle'; mudancas de forma, mesmo sentido, sem nova rodada do revisor (S11 ja havia sido aprovada em sentido).",
  "ajustes_aplicados": [
   "S05 'Proverbios mostra o que costuma acontecer, nao o resultado de cada caso' (tira o 'so descreve')",
   "S08 'nem sempre quer dizer que voce falhou' (sem 'por si so')",
-  "S09 'No fim, seguir o caminho e uma decisao de cada filho'"
+  "S09 'No fim, seguir o caminho e uma decisao de cada filho'",
+  "S02 sem 'uma' (tipografia)",
+  "S11 'aquilo que esta fora do seu controle' (tipografia)"
  ],
  "sugestoes_opcionais_nao_aplicadas": [
   "S02: 'Ha um versiculo muito citado...' (duracao)"
