@@ -1,0 +1,48 @@
+{
+ "episode": "E21",
+ "protocolo": "v2",
+ "roteiro_sha": "2c2936a1c8bb307d",
+ "cenas_sha": {
+  "S01": "2eeb77adafb7",
+  "S02": "a1dd607be91f",
+  "S03": "0d0adc16a1ab",
+  "S04": "45787f6fc80d",
+  "S05": "0a87f47b4f34",
+  "S06": "69f9c8bc6a7a",
+  "S07": "d202e4fb633f",
+  "S08": "61d5b9160743",
+  "S09": "225cd31c522f",
+  "S10": "485f09271162",
+  "S11": "95619be95ad7",
+  "S12": "1c56b71bee31"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "subagente de revisao independente (nao escreveu o roteiro); 1a rodada REPROVADO por nao abrir a ARA; 2a rodada APROVADO_COM_AJUSTES sem ajuste obrigatorio (S05 e parafrase falada, sem aspas); ressalva: ARA identificada pela URL ara+asv+niv e coincidencia literal com o contrato, sem pagina unica rotulada ARA",
+ "ara": {
+  "ref": "Filipenses 4:6-7",
+  "texto": "Não andeis ansiosos de coisa alguma; em tudo, porém, sejam conhecidas, diante de Deus, as vossas petições, pela oração e pela súplica, com ações de graças. E a paz de Deus, que excede todo o entendimento, guardará o vosso coração e a vossa mente em Cristo Jesus.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara+asv+niv/fp/4/6,7",
+   "https://dailyverses.net/pt/filipenses/4/ara"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S05",
+   "texto": "Em cada situação, apresente seus pedidos a Deus, com oração, súplica e gratidão.",
+   "conferida": true
+  },
+  {
+   "cena": "S09",
+   "texto": "Orar não é fórmula para a ansiedade desaparecer. É levar a Deus o que você sente.",
+   "conferida": true
+  },
+  {
+   "cena": "S11",
+   "texto": "Se a ansiedade pesa muito, procurar ajuda profissional também é cuidar de si.",
+   "conferida": true
+  }
+ ],
+ "nota": ""
+}
