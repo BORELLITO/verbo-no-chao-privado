@@ -650,18 +650,20 @@
    "block": "reflection",
    "text": "Se um filho se afastou, isso nem sempre quer dizer que você falhou.",
    "visual": {
-    "meaning": "lago calmo sob céu nublado",
-    "meaning_en": "calm lake under overcast sky",
+    "meaning": "campo verde ao vento sob nuvens",
+    "meaning_en": "green meadow grass moving in wind under clouds",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "calm lake overcast",
-     "lake reflection clouds",
-     "still lake mountains"
+     "meadow grass wind",
+     "green hills clouds",
+     "grass field breeze",
+     "rolling hills landscape"
     ],
     "prefer": [
-     "lake",
-     "calm"
+     "meadow",
+     "grass",
+     "hills"
     ],
     "avoid": [
      "airplane",
