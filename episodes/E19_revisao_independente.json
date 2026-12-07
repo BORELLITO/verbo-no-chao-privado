@@ -1,11 +1,17 @@
 {
  "episode": "E19",
- "roteiro_sha": "26f4626e558c82f8",
+ "roteiro_sha": "ca6c0ca450811ebe",
  "veredito": "APROVADO",
- "revisor_independente": "subagente de revisao teologica (nao escreveu o roteiro), parecer de 06/12: APROVADO com ressalvas leves; ajustes sugeridos (S09 e S12) aplicados e roteiro revalidado offline. Ressalva: versos do Salmo 13 conferidos de memoria pelo revisor e por resumo da pagina ARA (bibliaonline), sem transcricao literal.",
+ "revisor_independente": "subagente de revisao editorial-teologica (nao escreveu o roteiro). 07/12: 1a revisao REPROVADO por ajustes pequenos; ajustes aplicados; 2a revisao do texto final APROVADO (com 2 ressalvas opcionais nao aplicadas). Ressalva: o revisor conferiu o Salmo 13 so de memoria (consultas web dele falharam); conferido na web por mim (Bible.com ARA/NVI, BibleServer NVI).",
  "ajustes_aplicados": [
-  "S09: 'A confianca convive com o problema.'",
-  "S12: removido 'Hoje' (evita urgencia)"
+  "S05 acrescenta 'ilumine seus olhos' (v.3)",
+  "S07 'Deus tem sido bom com ele'",
+  "repeticao de 'pergunta a Deus' reduzida (S08, S09, S11, S12)",
+  "S10 sem 'formula'"
+ ],
+ "sugestoes_opcionais_nao_aplicadas": [
+  "S10: tirar 'um dia de cada vez' (mantido para a duracao)",
+  "S11: tirar 'e isso importa' (mantido para a duracao)"
  ],
  "verso_ara_conferido": "parcial"
 }
