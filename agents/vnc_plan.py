@@ -73,14 +73,31 @@ def build_plan(cfg, arc_template, scene_seconds=None):
         unit = {"scene": sc["id"], "block": sc.get("block"), "text": text, "start": round(t, 2), "end": round(t + dur, 2), "duration": round(dur, 2), "duration_source": src,
                 "meaning": v.get("meaning"), "emotion": v.get("emotion") or lex["emotion"], "mood": v.get("mood") or lex["mood"],
                 "queries": list(dict.fromkeys((v.get("queries") or []) + base.get("queries", []) + lex["queries"]))[:14],   # Claude > arco padrao vetado > lexico
-                "prefer": list(dict.fromkeys((v.get("prefer") or []) + base.get("prefer", []) + lex["prefer"])),
-                "avoid": v.get("avoid", []), "allow": base.get("allow", []) + v.get("allow", []), "shot": v.get("shot"),
+                "prefer": scene_prefer(v, base, lex),
+                "avoid": scene_avoid(v), "allow": base.get("allow", []) + v.get("allow", []), "shot": v.get("shot"),
                 "min_seconds": float(v.get("min_seconds") or max(base.get("min_seconds", 8), round(dur + 0.6, 1))),
                 "interpretation": "claude" if v else lex["interpretation"]}
         plan.append(unit); t += dur
     if plan and len(plan) >= MIN_CLIPS and (t / len(plan)) < MIN_AVG_S:
         diag.append(f"INCOMPATIVEL: media {t / len(plan):.1f}s/unidade < {MIN_AVG_S}s (12 clipes fragmentariam o ritmo)")
     return plan, diag
+
+
+GLOBAL_AVOID = ["satellite", "cira", "labels", "casserole", "cooking", "campfire", "kitchen", "trawler", "fishing", "diving", "drone-footage-of-a-city"]   # licoes do DORES 13: satelite rotulado, panela em fogueira, traineira
+
+
+def scene_prefer(v, base, lex):
+    """Preferencia POR CENA: as proprias tags da cena (o prefer do arco era igual nas 12 cenas e fazia o motor avaliar os mesmos 30 clipes em todas)."""
+    own = list(v.get("prefer") or []) or list(v.get("queries") or [])
+    if own:
+        return list(dict.fromkeys(own))
+    return list(dict.fromkeys(base.get("prefer", []) + lex["prefer"]))
+
+
+def scene_avoid(v):
+    """avoid da cena + lista global, SEM palavras que a propria cena busca (colisao query x avoid zerava a oferta)."""
+    want = {w.lower() for w in (v.get("queries") or []) + (v.get("prefer") or [])}
+    return [w for w in dict.fromkeys(list(v.get("avoid", [])) + GLOBAL_AVOID) if w.lower() not in want]
 
 
 def load_episode(ep):

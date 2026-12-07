@@ -29,3 +29,8 @@ Piso medido (nao encurta sem mexer no motor): curadoria ~8 min (listagens 96 s +
 2. O passo de candidatos escolhe ids livres do banco medido (sem reuso: registro do privado + oracao/usados_orando.json), confere a licença em cada página (descarta "Restricted") e amostra quadros. Teste 07/12: 30 escolhidos, 29 com licença ok.
 3. Ver as folhas, escolher ~10 (noite -> amanhecer, sem pessoas/cidade/objetos), montar run/oracaoN_previa.json (música Mixkit ainda não usada: contracts/vnc_music_candidates.json), conferir folha + áudio (LUFS/pico/alinhamento), capa, pacote em publicacao/orando.json.
 4. Workflows com nome único (nomes duplicados dão startup_failure). Atualizar oracao/usados_orando.json com os ids escolhidos.
+
+## Licoes da curadoria do DORES 13 (E22): 8 selects, ~2 h (07/12/2026)
+- Causas: (1) prefer identico nas 12 cenas (o motor avaliava os mesmos 30 clipes em todas) -> agora prefer = tags da propria cena (vnc_plan.scene_prefer); (2) tag da cena dentro do proprio avoid (neve, praia) zerava a oferta -> scene_avoid remove a colisao e soma GLOBAL_AVOID (satelite rotulado, panela/fogueira, traineira); (3) frases livres em queries -> so tags medidas do banco; (4) clima dark e escasso (1 candidato para 4 cenas) -> usar mid; (5) Wikimedia traz satelite: sem_wikimedia=true nos DORES/FORA.
+- Antes do select: `python tools/vnc_preflight.py <EP>` (0 min de CI). Depois do select: conferir TITULOS dos clipes (veto em run/curate.json) e `python tools/vnc_preflight.py <EP> --capa` (capa topo mais escuro, base mais clara: portao tristeza->luz).
+- Whisper com o roteiro como dica (asr_prompt, padrao ligado) resolve palavras raras (inexprimiveis) sem mexer nos portoes.
