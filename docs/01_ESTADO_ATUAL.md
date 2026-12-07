@@ -55,7 +55,7 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 
 - (07/12) ORANDO COM O VERBO 3 APROVADO pelo dono assistindo; versao congelada na branch oracao3-previa-aprovada-v1 (repo render); no Drive ESTOQUE/QUADRO - ORANDO COM O VERBO/ORANDO COM O VERBO 3 - SAUDADE DE QUEM ESTA LONGE. Nao publicado nem agendado (aguarda liberacao especifica). Revisao teologica: texto parafraseia Numeros 6:24-26 e Salmo 121, sem promessa milagrosa. Regra: vnc_orando drive grava em ESTOQUE (destino POSTADOS so depois de publicado).
 
-## DORES 13 (E22) - QUANDO NAO HA PALAVRAS (Romanos 8:26-27) - 07/12/2026
+## DORES 13 (E22) - QUANDO NÃO HÁ PALAVRAS (Romanos 8:26-27) - 07/12/2026
 - Estado: PRODUZIDO + TESTADO (gates, audio QA aprovado LUFS -17,1, capa OK) + no Drive ESTOQUE. NAO aprovado pelo dono, NAO publicado/agendado.
 - Selecao: run 47935199823 (parcial cenas 1 e 3); build run 47935872488; musica 594 River Flow; voz 1 geracao.
 - Diagnostico de tempo: inicio 20:19Z; 8 selects completos (~9-26 min) por causas de config (prefer igual nas cenas, tag em avoid, dark escasso, satelite Wikimedia), 1 select parcial (3,5 min). Motor corrigido: docs/09 (licoes), tools/vnc_preflight.py, select parcial, pre-filtro por cache.
