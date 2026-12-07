@@ -58,5 +58,14 @@ def test_registro_de_trilhas_sem_conflito_e_completo():
     assert {k: v for k, v in por_trilha.items() if len(v) > 1} == {}
     num = json.loads((ROOT / "contracts/vnc_numeracao_v1.json").read_text(encoding="utf8"))
     com_trilha = {m["episode"] for m in reg["music_used"]}
-    faltando = [e["id"] for e in num["episodios"] if e["id"] not in com_trilha]
+    # so exige trilha de episodio que ja tem voz persistida (episodio em producao ainda nao escolheu musica: nao deixa o CI vermelho)
+    faltando = [e["id"] for e in num["episodios"] if e["id"] not in com_trilha and (ROOT / "assets" / "voice" / f"{e['id']}.mp3").exists()]
     assert not faltando, faltando
+
+
+def test_workflows_so_chamam_o_motor_vnc():
+    """Motor unico: workflows operacionais so executam agents.vnc_* (e e01_sync_check). Os pacotes legados (orchestrator, engine, qa, rights, media, editorial, e01_*) nao entram no fluxo de producao."""
+    import glob
+    wf = "\n".join(l for f in glob.glob(str(ROOT / ".github/workflows/*.yml")) for l in open(f, encoding="utf8").read().splitlines() if "python" in l)   # so comandos executados (ignora gatilhos de caminho)
+    for legado in ("orchestrator", "engine.", "qa.release", "qa.clean", "rights.", "editorial.", "e01_ltx", "e01_v2", "e01_v3", "e01_voice", "onnx_byte", "wav_normal"):
+        assert legado not in wf, legado

@@ -20,9 +20,12 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 
 ## Gatilhos `run/*.json` (só disparam se alterados por push; deixar neutros)
 - `voice.json` = check (E20), neutro. `instagram.json` e `facebook.json` = probe. `drive.json` = listar.
-- `runflow.json` aponta E20 (nonce fora9-2) e `curate.json` = probe: NÃO reescrever sem querer rodar de novo; mexer em runflow reenvia ao Drive.
+- `runflow.json` aponta E20 (nonce fora9-2) e `curate.json` = probe (dry_run, com episode): NÃO reescrever sem querer rodar de novo; mexer em runflow reenvia ao Drive.
 - `orando.json` ainda armado (mode ig, O2, publicar_em 2026-12-05T00:00:00Z): voltar a `{"mode":"check","id":"O1"}` após confirmar a publicação do ORANDO 2.
 - `media.json` = upload_capa do lote 6 (antigo, inofensivo).
+
+## Auditoria do motor (07/12)
+- Ver `docs/08_AUDITORIA_MOTOR_20261207.md`: motor único confirmado, correções aplicadas, legado listado, causa dos ~80 min do FORA 9.
 
 ## Pendências em ordem
 1. Dono assistir e aprovar FORA 9 (única decisão dele agora).

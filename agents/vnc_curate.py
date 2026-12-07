@@ -179,7 +179,7 @@ def sample_frames(path, w=160, h=90, max_frames=24):
 
 def thumb(path, dur):
     from PIL import Image
-    png = subprocess.run([_ffmpeg(), "-v", "error", "-ss", f"{dur / 2:.2f}", "-i", str(path), "-frames:v", "1", "-vf", "scale=240:135", "-f", "image2pipe", "-vcodec", "png", "-"], capture_output=True).stdout
+    png = subprocess.run([_ffmpeg(), "-v", "error", "-ss", f"{dur / 2:.2f}", "-i", str(path), "-frames:v", "1", "-vf", "scale=400:225", "-f", "image2pipe", "-vcodec", "png", "-"], capture_output=True).stdout
     return Image.open(io.BytesIO(png)).convert("RGB")
 
 
@@ -343,11 +343,15 @@ def run(ep, mode=None):
     if mode == "release":
         print("VNC_MEMORY_RELEASED", MEM.release(ep, os.environ.get("VNC_RELEASE_RUN", ""))); return 0
     cfg, tpl = PLAN.load_episode(ep)
+    try:   # veto manual por QA visual da folha da curadoria: run/curate.json {"veto": ["mixkit:123", "wikimedia:commons-456"]} (forca nova selecao sem esses clipes)
+        veto = {str(x) for x in json.loads((ROOT / "run" / "curate.json").read_text(encoding="utf8")).get("veto", [])}
+    except Exception:  # noqa
+        veto = set()
     led, reg = MEM.load(), json.loads((ROOT / "contracts" / "vnc_clip_registry_v1.json").read_text(encoding="utf8"))
     mf_path = ROOT / "episodes" / f"{as_ep}_curadoria_manifest.json"
     # idempotencia: mesma selecao ja reservada/confirmada para este episodio -> reutiliza
     own = [e for e in led["entries"].values() if e["episode"] == as_ep and e["state"] in MEM.ACTIVE]
-    if not dry and mf_path.exists() and len(own) >= PLAN.MIN_CLIPS and os.environ.get("VNC_FORCE_RESELECT") != "1":
+    if not dry and mf_path.exists() and len(own) >= PLAN.MIN_CLIPS and os.environ.get("VNC_FORCE_RESELECT") != "1" and not veto:
         m = json.loads(mf_path.read_text(encoding="utf8"))
         if m.get("status") == "OK" and {(c["source"], str(c["id"])) for c in m["clips"]} <= {(e["source"], e["id"]) for e in own}:
             print("VNC_CURATE_IDEMPOTENT reutilizando selecao reservada", as_ep); return 0
@@ -397,6 +401,7 @@ def run(ep, mode=None):
                 for e in list_kw(src, k):
                     ok, hit = title_ok(e["title"], unit.get("allow", ()), unit.get("avoid", ()))
                     pk = f"{e['source']}:{e['id']}"
+                    if pk in veto: continue
                     if ok and pk not in pool:
                         pool[pk] = dict(e, kw_hit=sum(w in e["title"] for w in unit["prefer"]))
         return pool
@@ -454,6 +459,9 @@ def run(ep, mode=None):
             cands = kept
         return pick_top([dict(c, score=SEL.unary(c, unit, SEL.weights())) for c in cands], 8), rejected
     backfill(led, reg, cache, work, dry)
+    with ThreadPoolExecutor(3) as ex:   # listagens (rede + pausas de cortesia) em paralelo: enche o cache; a avaliacao segue sequencial (memoria/ledger)
+        list(ex.map(lambda u: pool_for(u), plan))
+    print("VNC_TIME listagens", round(time.time() - t0), "s", flush=True)
     by_scene, rej_all, extra = {}, {}, {}
     for unit in plan:
         sid = unit["scene"]
@@ -464,6 +472,7 @@ def run(ep, mode=None):
             pool2 = pool_for(unit, fb[:10]); c2, r2 = evaluate(unit, pool2, 45); cands = c2; rej += r2
             print("VNC_CURATE_REFORMULA", sid, "candidatos agora", len(cands))
         by_scene[sid] = cands; rej_all[sid] = rej
+        print("VNC_TIME cena", sid, round(time.time() - t0), "s", flush=True)
         print("VNC_CURATE_SCENE", sid, unit["mood"], unit["interpretation"], "pool", len(pool), "candidatos", len(cands), [c["id"] for c in cands[:6]], "rej", rej[:3], flush=True)
     cache_save(cache)  # so medidas (sem midia): util tambem em dry-run
     # selecao global + direitos + reserva (com recuperacao: remove so o invalido e reseleciona)
@@ -526,8 +535,8 @@ def _finish(manifest, mf_path, chosen, dry, code):
     print("VNC_CURATE_STATUS", manifest["status"], "clips", len(manifest["clips"]), "dry" if dry else "persistido", "bloqueio:", manifest["qa"].get("bloqueio") or manifest["qa"]["diagnostico"])
     if chosen:
         from PIL import Image, ImageDraw
-        tw, th = 240, 135; cols = 6
-        sheet = Image.new("RGB", (cols * tw, 2 * th), (12, 12, 14)); d = ImageDraw.Draw(sheet)
+        tw, th = 400, 225; cols = 4   # folha 4x3 em 400x225: pessoas pequenas (turistas) ficam visiveis; VER ANTES de musica/voz/build
+        sheet = Image.new("RGB", (cols * tw, 3 * th), (12, 12, 14)); d = ImageDraw.Draw(sheet)
         for i, c in enumerate(chosen):
             try:
                 f = Path("/tmp/curate") / f"{c['source']}_{c['id']}.mp4"

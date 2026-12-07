@@ -165,6 +165,9 @@ def make_logo_layers(adur, T, t0, outdir):
     return n
 
 
+_T0 = time.time()
+
+
 def main(ep=None):
     ep = ep or os.environ.get("VNC_EPISODE", "E01"); cfg = load_cfg(ep)
     mode = os.environ.get("VNC_TIMING_OVERRIDE") or cfg["timing"]  # override = autoteste de regressao (so muda o metodo de tempo)
@@ -190,6 +193,7 @@ def main(ep=None):
         build_captions(caps); ass_path = caps / "e01-v3-johnes-karaoke-qa.ass"; srt = caps / "e01-v3-johnes-captions.srt"; CAP_LEAD = CAP_LEAD_CONTRACT
     else:
         refit, ass_path, srt, CAP_LEAD = build_whisper_timing(cfg, adur, caps, report)
+        print("VNC_TIME whisper_pronto", round(time.time() - _T0), "s", flush=True)
     segs = []
     XF = 0.5  # dissolve entre cenas, centrada na fronteira da narração
     for i, c in enumerate(sel):
@@ -214,6 +218,7 @@ def main(ep=None):
         report["scenes"].append(r)
     if report["errors"]:
         print("VNC_MASTER_ABORT scenes_failed", report["errors"]); print("VNC_MASTER_REPORT", json.dumps(report, ensure_ascii=False)); sys.exit(3)
+    print("VNC_TIME cenas_renderizadas", round(time.time() - _T0), "s", flush=True)
     lens = [probe(p)["dur"] for p in segs]
     ins = []; fcx = []; Lc = lens[0]; prev = "[0:v]"
     for k, p in enumerate(segs): ins += ["-i", str(p)]
@@ -221,9 +226,11 @@ def main(ep=None):
         lab = f"[x{k}]"; fcx.append(f"{prev}[{k}:v]xfade=transition=fade:duration={XF}:offset={Lc - XF:.3f}{lab}"); prev = lab; Lc += lens[k] - XF
     subprocess.run([FF, "-v", "error", "-y"] + ins + ["-filter_complex", ";".join(fcx), "-map", prev, "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-pix_fmt", "yuv420p", str(WORK / "video.mp4")], check=True)
     report["video_seconds"] = round(probe(WORK / "video.mp4")["dur"], 2)
+    print("VNC_TIME concat_video", round(time.time() - _T0), "s", flush=True)
     final = WORK / "master.mp4"
     T = adur + TAIL_HOLD + TAIL_BLACK
     music = fetch_music(WORK / "music.mp3", cfg["music_page"]); mp = probe(WORK / "music.mp3"); music["seconds"] = round(mp["dur"], 2); report["music"] = music
+    print("VNC_TIME musica baixada", round(time.time() - _T0), "s", flush=True)
     if mp["dur"] < T + 0.5: print("VNC_MASTER_ABORT music_too_short", mp["dur"]); sys.exit(5)
     at = ass_path.read_text(encoding="utf8")
     at = ST.finalize_ass(at, adur, T, cfg["reference"], cfg["cta"], CAP_LEAD, os.environ.get("VNC_FINAL") == "1")
@@ -246,6 +253,7 @@ def main(ep=None):
     report["ending"] = {"variant": "A"}
     forced = os.environ.get("VNC_ENDING_FORCE", "")   # ENSAIO: forca a variante num episodio legado para provar o caminho completo; o gate bloqueia forcado em E03+
     variant = forced or EN.choose(ep)
+    print("VNC_TIME master_final_A", round(time.time() - _T0), "s", flush=True)
     if variant != "A":   # E03+: familia de finais aprovada (C/D/E); o master com final A acima ja passou pelo style lock e fica como base do audio
         try:
             report["ending"] = apply_ending(ep, variant, adur, T, final, at, report); report["ending"]["forced"] = bool(forced)
