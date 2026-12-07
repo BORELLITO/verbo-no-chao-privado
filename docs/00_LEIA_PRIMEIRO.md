@@ -8,7 +8,7 @@ Antes de agir: (1) ler memória e instruções do projeto; (2) ler este arquivo,
 ## Ordem de leitura (economiza tokens: pare quando tiver o que precisa)
 1. Este arquivo.
 2. `docs/01_ESTADO_ATUAL.md` — o que está pronto, pendente e NÃO VERIFICADO agora.
-3. Só se for produzir: `docs/02_FLUXO_DE_PRODUCAO.md` (passo a passo + checklists).
+3. Só se for produzir: `docs/09_RECEITA_UM_EPISODIO.md` (ordem única, tempos) e `docs/02_FLUXO_DE_PRODUCAO.md` (checklists, travas, lições).
 4. Só se for mexer em código/segurança: `docs/03_AGENTES_E_PAPEIS.md`, `docs/04_TRAVAS_E_SEGURANCA.md`.
 5. `docs/05_REGRAS_DO_DONO.md` — regras permanentes (comunicação, estilo, publicação).
 6. `docs/06_MEMORIA_E_ECONOMIA_DE_TOKENS.md` — onde cada coisa vive e como gastar pouco.

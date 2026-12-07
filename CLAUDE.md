@@ -7,7 +7,7 @@ ANTES de qualquer ação, nesta ordem, sem pular:
 3. `git pull` e revalidar o estado real (`main`, runs recentes) antes de agir.
 4. Só então executar. Se a memória, as instruções e o repositório divergirem, parar e expor o conflito.
 Ao terminar qualquer produção ou decisão: atualizar `docs/01_ESTADO_ATUAL.md` no `main` e, se houver regra nova do dono, a memória.
-O resto (`docs/02`–`04`, `06`, `07`, índice) só sob demanda.
+Para produzir: `docs/09_RECEITA_UM_EPISODIO.md`. O resto (`docs/02`–`04`, `06`, `07`, índice) só sob demanda.
 
 Resumo inegociável: só este projeto; repositório PÚBLICO (nunca segredo/dado pessoal); produção por push em `run/*.json`; publicar/agendar/gastar/merge/apagar só com liberação específica do dono; voz só após o checklist de `docs/02_FLUXO_DE_PRODUCAO.md`; frames (folha de contato) e áudio (máquina) conferidos antes de dizer "pronto"; mídia não vista = NÃO VERIFICADO; mostrar ao dono QUADRO + número + título; fechar com um único próximo passo prioritário.
 
