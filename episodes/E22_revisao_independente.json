@@ -1,0 +1,43 @@
+{
+ "episode": "E22",
+ "protocolo": "v2",
+ "roteiro_sha": "8e5e3c2b2f1057aa",
+ "cenas_sha": {
+  "S01": "899118fbb801",
+  "S02": "68f0629a3840",
+  "S03": "ce8d9976c45d",
+  "S04": "1b3994ca216c",
+  "S05": "367f4835ec44",
+  "S06": "7782707be88d",
+  "S07": "7e81f04e6ffe",
+  "S08": "63ff3d60a2b4",
+  "S09": "456bd8093ebd",
+  "S10": "23a8e95dfe0c",
+  "S11": "0fa2f47cab3e",
+  "S12": "139949e216b0"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "agente revisor independente (subagente, sessao propria)",
+ "ara": {
+  "ref": "Romanos 8:26-27",
+  "texto": "Também o Espírito, semelhantemente, nos assiste em nossa fraqueza; porque não sabemos orar como convém, mas o mesmo Espírito intercede por nós sobremaneira, com gemidos inexprimíveis. E aquele que sonda os corações sabe qual é a mente do Espírito, porque segundo a vontade de Deus é que ele intercede pelos santos.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.biblia.com/bible/bb-sbb-ra/romanos/8/26-27",
+   "https://www.bibliaonline.com.br/ara/rm/8/27"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S04",
+   "texto": "Ele reconhece: não sabemos orar como convém.",
+   "conferida": true
+  },
+  {
+   "cena": "S09",
+   "texto": "Paulo não promete que a dor passa depressa, nem que orar será fácil.",
+   "conferida": true
+  }
+ ],
+ "nota": "Ajustes opcionais do revisor (S08 sonda se citacao; S09 nao diz) nao aplicados: S08 e parafrase, S09 aceitavel; roteiro mantido para nao invalidar o hash."
+}
