@@ -3,17 +3,21 @@
 Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICADO" = não conferi de fato.
 
 ## Episódios dos Shorts (fonte: `EPISODIOS.md` e `contracts/vnc_numeracao_v1.json`)
-- DORES DA VIDA 1–11 e FORA DO CONTEXTO 1–9 existem. Próximo: DORES 12 (12:00); FORA 10 depois.
+- DORES DA VIDA 1–12 e FORA DO CONTEXTO 1–9 existem. Próximo: FORA 10 (19:00) e DORES 13 (12:00).
 - Postados/agendados nas 4 redes até o lote de 6 (DORES 8–10, FORA 6–8) conforme combinado em 30/11–01/12: o estado real por rede NÃO foi reverificado nesta auditoria.
 - DORES DA VIDA 11 – ATÉ QUANDO, SENHOR? (id interno E19, Salmos 13:1-6): APROVADO pelo dono em 07/12 (assistindo). No ESTOQUE do Drive; não agendado, não publicado (publicar/agendar só com liberação).
   - Texto v3: 143 palavras, sha 51b1ebf74bd01f80; revisão independente APROVADA; dossiê teológico lacrado.
   - Voz Johnes Bittar 58,04 s, persistida em `assets/voice/E19.mp3` (4ª geração; as anteriores em `assets/voice_descartadas/`).
   - Última montagem: Runflow 47809792523 (CTA sem "hoje") + Drive 47811229229, ambos sucesso. 67,5 s, 1080x1920, áudio por máquina APROVADO (−17,5 LUFS, TP −0,9 dB, sem silêncio longo).
   - Quadros vistos pela folha de contato (12 cenas + final): legenda legível, cartão final correto. Áudio NÃO ouvido (só máquina). Texto literal do Salmo 13 em ARA completa: NÃO VERIFICADO (revisor conferiu de memória).
-- FORA DO CONTEXTO 9 – ENSINA A CRIANÇA (id interno E20, Provérbios 22:6): PRONTO NO ESTOQUE do Drive, aguardando o dono assistir. Não agendado, não publicado.
+- FORA DO CONTEXTO 9 – ENSINA A CRIANÇA (id interno E20, Provérbios 22:6): APROVADO pelo dono em 07/12; no ESTOQUE do Drive, não agendado/publicado. Não agendado, não publicado.
   - Texto final 146 palavras, sha f00d11025639bbf0; revisão independente APROVADA com ajustes (S05/S08/S09 aplicados; S02/S11 ajustados depois só em forma, sem nova rodada do revisor); dossiê teológico lacrado. Texto literal ARA de Pv 22:6: conferido em fonte aberta; pontuação da ARA NÃO VERIFICADA no site oficial.
   - Voz Johnes Bittar 57,3 s (1 geração, 873 créditos), `assets/voice/E20.mp3`. Música Mixkit 797 "Forever in My Heart".
   - Montagem: Runflow 47828396650 (2ª; a 1ª mostrava turistas na cena 9 e foi descartada). 66,8 s, 1080x1920, sha 7496d882…; áudio por máquina APROVADO (−17,1 LUFS, TP −0,9 dB, sem silêncio); alinhamento 2 palavras interpoladas (1 de borda, dentro do limite 3). Frames vistos pela folha de contato (12 cenas + final, sem rosto/texto); áudio NÃO ouvido.
+- DORES DA VIDA 12 – QUANDO A ANSIEDADE APERTA (id interno E21, Filipenses 4:6-7): PRODUZIDO (07/12), aguardando o dono assistir. Não agendado, não publicado.
+  - Texto 139 palavras; dossiê teológico lacrado; revisão independente protocolo v2 APROVADA (rodada 1 reprovada por não abrir a ARA; rodada 2 aprovada com ARA conferida).
+  - Curadoria: 12 clipes (run 47860268351, após 2 vetos pela folha). Voz Johnes Bittar 54,67 s (1 geração, 830 créditos), `assets/voice/E21.mp3`. Música Mixkit 18 "Singing Bowl Meditation".
+  - Montagem: Runflow 47865751827 (capa falhou por título largo) e refeito com título em 3 linhas: Runflow 47868140308 + Drive 47869829950 (mp4, srt, capa, legendas), sucesso. 64,17 s, 1080x1920; áudio por máquina APROVADO (−17,8 LUFS, TP −0,9 dB, sem silêncio). Quadros vistos pela folha (só paisagem, sem pessoas/marca-d'água). Ponto de atenção: quadro 10 mostra um pote de barro em riacho (objeto, não só paisagem). Áudio NÃO ouvido.
 - ORANDO COM O VERBO 1 e 2: agendados em 02/12 (a cada 2 dias, 21:00). Resultado de publicação por rede (IG run 47399457340; YouTube, TikTok, Facebook): NÃO VERIFICADO nesta auditoria.
 - HISTÓRIA NO CHÃO EP1 (Sodoma): vídeo final aprovado pelo dono em 02/12, não publicado nesta base (ver docs do projeto Claude).
 - Drive ESTOQUE ainda guarda pastas já postadas (DORES 8–10, FORA 6–8): mover para POSTADOS exige liberação do dono.
