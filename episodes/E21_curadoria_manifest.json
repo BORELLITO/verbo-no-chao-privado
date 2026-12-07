@@ -1,6 +1,6 @@
 {
  "episode": "E21",
- "run_id": "47850994527",
+ "run_id": "47854374545",
  "engine_version": "vnc-curadoria-2.0",
  "dry_run": false,
  "status": "BLOQUEADO",
@@ -109,14 +109,15 @@
    "end": 10.08,
    "duration": 5.23,
    "duration_source": "estimativa_palavras",
-   "meaning": "névoa densa na floresta",
+   "meaning": "nuvens densas sobre o vale",
    "emotion": "arco_padrao",
    "mood": "dark",
    "queries": [
-    "foggy forest",
-    "fog trees",
-    "misty forest morning",
-    "fog valley",
+    "clouds over valley timelapse",
+    "dark clouds mountains",
+    "storm clouds mountains",
+    "cloudy sky timelapse",
+    "low clouds hills",
     "storm",
     "thunderstorm",
     "clouds",
@@ -923,7 +924,7 @@
   {
    "scene": "S11",
    "block": "application",
-   "text": "Se a ansiedade pesa demais, procurar ajuda profissional também é cuidar de si.",
+   "text": "Se a ansiedade pesa muito, procurar ajuda profissional também é cuidar de si.",
    "start": 55.0,
    "end": 61.0,
    "duration": 6.0,
@@ -1129,7 +1130,7 @@
     "referencia": "Filipenses 4:6-7",
     "texto_biblico_verificado": true,
     "sobreposicao_lexical_biblia": 0.34,
-    "roteiro_sha": "e12715490ccb63e1",
+    "roteiro_sha": "2c2936a1c8bb307d",
     "similaridade_E01": 0.07,
     "similaridade_E02": 0.06,
     "similaridade_E03": 0.05,
@@ -1142,7 +1143,7 @@
     "similaridade_E10": 0.04,
     "similaridade_E11": 0.07,
     "similaridade_E12": 0.07,
-    "similaridade_E13": 0.11,
+    "similaridade_E13": 0.1,
     "similaridade_E14": 0.06,
     "similaridade_E15": 0.06,
     "similaridade_E16": 0.07,
@@ -1152,7 +1153,7 @@
     "similaridade_E20": 0.06
    }
   },
-  "bloqueio": "S02: sem candidato valido",
+  "bloqueio": "S04: sem candidato valido",
   "rejeicoes": {
    "S01": [
     [
@@ -1306,6 +1307,10 @@
      "brilho 142.3 fora do clima dark"
     ],
     [
+     "mixkit:31627",
+     "brilho 152.0 fora do clima dark"
+    ],
+    [
      "mixkit:9624",
      "antirrepeticao: id_ja_usado_em_E06; id_reserved_em_E06"
     ],
@@ -1342,12 +1347,28 @@
      "movimento frenetico"
     ],
     [
-     "mixkit:31627",
-     "brilho 152.0 fora do clima dark"
-    ],
-    [
      "mixkit:20552",
      "antirrepeticao: id_ja_usado_em_E08"
+    ],
+    [
+     "mixkit:25955",
+     "antirrepeticao: visual_suspeito_de_coverr:coverr-mountains-in-lake-tekapo-new-zealand-5006@E01(inconclusivo,d=10)"
+    ],
+    [
+     "mixkit:20978",
+     "curto (7.0s < 8.0s)"
+    ],
+    [
+     "mixkit:4423",
+     "antirrepeticao: id_ja_usado_em_E19; id_reserved_em_E19"
+    ],
+    [
+     "mixkit:21576",
+     "antirrepeticao: id_ja_usado_em_E08; id_reserved_em_E08"
+    ],
+    [
+     "mixkit:45293",
+     "movimento frenetico"
     ],
     [
      "mixkit:25081",
@@ -1360,34 +1381,6 @@
     [
      "mixkit:21585",
      "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:4423",
-     "antirrepeticao: id_ja_usado_em_E19; id_reserved_em_E19"
-    ],
-    [
-     "mixkit:9590",
-     "antirrepeticao: id_ja_usado_em_E05; id_reserved_em_E05"
-    ],
-    [
-     "mixkit:21576",
-     "antirrepeticao: id_ja_usado_em_E08; id_reserved_em_E08"
-    ],
-    [
-     "mixkit:21584",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:47949",
-     "brilho 22.3 fora do clima dark"
-    ],
-    [
-     "mixkit:16199",
-     "curto (7.5s < 8.0s)"
-    ],
-    [
-     "mixkit:32463",
-     "brilho 136.6 fora do clima dark"
     ],
     [
      "wikimedia:commons-144795482",
@@ -1406,20 +1399,24 @@
      "curto (1.5s < 8.0s)"
     ],
     [
-     "wikimedia:commons-164368886",
-     "tem cortes/saltos"
+     "wikimedia:commons-165910069",
+     "brilho 124.4 fora do clima dark"
     ],
     [
-     "wikimedia:commons-164368992",
-     "tem cortes/saltos"
+     "wikimedia:commons-164622836",
+     "curto (4.2s < 8.0s)"
+    ],
+    [
+     "mixkit:3136",
+     "visual: classe vetada 'indoor' (0.82 > 0.8)"
     ],
     [
      "mixkit:9706",
-     "visual: classe vetada 'indoor' (0.91 > 0.8)"
+     "visual: classe vetada 'indoor' (0.92 > 0.8)"
     ],
     [
-     "mixkit:21185",
-     "visual: classe vetada 'indoor' (0.89 > 0.8)"
+     "mixkit:1900",
+     "visual: classe vetada 'indoor' (0.91 > 0.8)"
     ],
     [
      "mixkit:48328",
@@ -1450,6 +1447,10 @@
      "brilho 142.3 fora do clima dark"
     ],
     [
+     "mixkit:31627",
+     "brilho 152.0 fora do clima dark"
+    ],
+    [
      "mixkit:9624",
      "antirrepeticao: id_ja_usado_em_E06; id_reserved_em_E06"
     ],
@@ -1486,12 +1487,28 @@
      "movimento frenetico"
     ],
     [
-     "mixkit:31627",
-     "brilho 152.0 fora do clima dark"
-    ],
-    [
      "mixkit:20552",
      "antirrepeticao: id_ja_usado_em_E08"
+    ],
+    [
+     "mixkit:25955",
+     "antirrepeticao: visual_suspeito_de_coverr:coverr-mountains-in-lake-tekapo-new-zealand-5006@E01(inconclusivo,d=10)"
+    ],
+    [
+     "mixkit:20978",
+     "curto (7.0s < 8.0s)"
+    ],
+    [
+     "mixkit:4423",
+     "antirrepeticao: id_ja_usado_em_E19; id_reserved_em_E19"
+    ],
+    [
+     "mixkit:21576",
+     "antirrepeticao: id_ja_usado_em_E08; id_reserved_em_E08"
+    ],
+    [
+     "mixkit:45293",
+     "movimento frenetico"
     ],
     [
      "mixkit:25081",
@@ -1506,16 +1523,8 @@
      "vertical (padrao e paisagem)"
     ],
     [
-     "mixkit:4423",
-     "antirrepeticao: id_ja_usado_em_E19; id_reserved_em_E19"
-    ],
-    [
      "mixkit:9590",
      "antirrepeticao: id_ja_usado_em_E05; id_reserved_em_E05"
-    ],
-    [
-     "mixkit:21576",
-     "antirrepeticao: id_ja_usado_em_E08; id_reserved_em_E08"
     ],
     [
      "mixkit:21584",
@@ -1570,32 +1579,8 @@
      "antirrepeticao: id_ja_usado_em_E10"
     ],
     [
-     "mixkit:2408",
-     "brilho 142.3 fora do clima dark"
-    ],
-    [
-     "mixkit:26108",
-     "movimento frenetico"
-    ],
-    [
      "wikimedia:commons-151121306",
      "brilho 158.2 fora do clima dark"
-    ],
-    [
-     "mixkit:20233",
-     "brilho 124.7 fora do clima dark"
-    ],
-    [
-     "mixkit:32592",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:21148",
-     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
-    ],
-    [
-     "mixkit:20761",
-     "antirrepeticao: id_ja_usado_em_E15; id_reserved_em_E15"
     ],
     [
      "wikimedia:commons-164622746",
@@ -1606,12 +1591,8 @@
      "curto (1.5s < 8.0s)"
     ],
     [
-     "wikimedia:commons-164368886",
-     "tem cortes/saltos"
-    ],
-    [
-     "wikimedia:commons-164368992",
-     "tem cortes/saltos"
+     "wikimedia:commons-165910069",
+     "brilho 124.4 fora do clima dark"
     ],
     [
      "wikimedia:commons-164622836",
@@ -1626,7 +1607,19 @@
      "movimento frenetico"
     ],
     [
+     "wikimedia:commons-171080061",
+     "curto (6.9s < 8.0s)"
+    ],
+    [
+     "mixkit:3136",
+     "visual: classe vetada 'indoor' (0.82 > 0.8)"
+    ],
+    [
      "mixkit:9706",
+     "visual: classe vetada 'indoor' (0.92 > 0.8)"
+    ],
+    [
+     "mixkit:1900",
      "visual: classe vetada 'indoor' (0.91 > 0.8)"
     ],
     [
@@ -3998,8 +3991,12 @@
      "antirrepeticao: id_ja_usado_em_E19; id_reserved_em_E19"
     ],
     [
-     "wikimedia:commons-150031575",
-     "curto (5.3s < 14.0s)"
+     "wikimedia:commons-96292067",
+     "brilho 67.9 fora do clima bright"
+    ],
+    [
+     "wikimedia:commons-96290919",
+     "brilho 24.0 fora do clima bright"
     ],
     [
      "mixkit:18818",
@@ -4192,6 +4189,22 @@
     [
      "wikimedia:commons-165926184",
      "antirrepeticao: id_ja_usado_em_E19; id_reserved_em_E19"
+    ],
+    [
+     "wikimedia:commons-96292067",
+     "brilho 67.9 fora do clima bright"
+    ],
+    [
+     "wikimedia:commons-96290919",
+     "brilho 24.0 fora do clima bright"
+    ],
+    [
+     "wikimedia:commons-73419945",
+     "brilho 42.5 fora do clima bright"
+    ],
+    [
+     "wikimedia:commons-96296760",
+     "brilho 42.5 fora do clima bright"
     ],
     [
      "wikimedia:commons-150031575",
