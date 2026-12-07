@@ -1,3 +1,5 @@
+# PASSO 0 (sempre, antes de tudo): ler memória e instruções do projeto (ficam fora do repo) e rodar `python tools/vnc_inicio.py`. No fim de toda produção: atualizar docs/01 + memória/instruções (se houver regra nova), `python tools/vnc_neutralizar.py`, push e `python tools/vnc_inicio.py --fim` (deve dar FIM_OK). Nunca deixar estado, instruções ou memória desatualizados.
+
 # VERBO NO CHÃO — ponteiro para o Claude
 
 ## PROTOCOLO OBRIGATÓRIO DE INÍCIO (autorizado pelo dono em 07/12/2026; vale para toda sessão, sempre)

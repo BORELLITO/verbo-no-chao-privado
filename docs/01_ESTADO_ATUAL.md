@@ -19,7 +19,7 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
   - Texto 139 palavras; dossiê teológico lacrado; revisão independente protocolo v2 APROVADA (rodada 1 reprovada por não abrir a ARA; rodada 2 aprovada com ARA conferida).
   - Curadoria: 12 clipes (run 47860268351, após 2 vetos pela folha). Voz Johnes Bittar 54,67 s (1 geração, 830 créditos), `assets/voice/E21.mp3`. Música Mixkit 18 "Singing Bowl Meditation".
   - Montagem: Runflow 47865751827 (capa falhou por título largo) e refeito com título em 3 linhas: Runflow 47868140308 + Drive 47869829950 (mp4, srt, capa, legendas), sucesso. 64,17 s, 1080x1920; áudio por máquina APROVADO (−17,8 LUFS, TP −0,9 dB, sem silêncio). Quadros vistos pela folha (só paisagem, sem pessoas/marca-d'água). Ponto de atenção: quadro 10 mostra um pote de barro em riacho (objeto, não só paisagem). Áudio NÃO ouvido.
-- ORANDO COM O VERBO 1 e 2: agendados em 02/12 (a cada 2 dias, 21:00). Resultado de publicação por rede (IG run 47399457340; YouTube, TikTok, Facebook): NÃO VERIFICADO nesta auditoria.
+- ORANDO COM O VERBO 1 e 2: publicados nas 4 redes, confirmado pelo dono em 07/12 (palavra do dono; não reverificado por mim). `run/orando.json` neutro.
 - HISTÓRIA NO CHÃO EP1 (Sodoma): vídeo final aprovado pelo dono em 02/12, não publicado nesta base (ver docs do projeto Claude).
 - Drive ESTOQUE ainda guarda pastas já postadas (DORES 8–10, FORA 6–8): mover para POSTADOS exige liberação do dono.
 
