@@ -160,12 +160,12 @@ def decode_mono16k(audio_path):
     return np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768.0, 16000
 
 
-def transcribe(audio_path, model_size):
+def transcribe(audio_path, model_size, initial_prompt=None):
     """Somente no runner (faster-whisper + ffmpeg do imageio)."""
     import subprocess, numpy as np, imageio_ffmpeg
     from faster_whisper import WhisperModel
     raw = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-v", "error", "-i", str(audio_path), "-f", "f32le", "-ac", "1", "-ar", "16000", "-"], capture_output=True, check=True).stdout
     audio = np.frombuffer(raw, dtype=np.float32)
     m = WhisperModel(model_size, device="cpu", compute_type="int8")
-    segs, _ = m.transcribe(audio, language="pt", word_timestamps=True, vad_filter=False, beam_size=5)
+    segs, _ = m.transcribe(audio, language="pt", word_timestamps=True, vad_filter=False, beam_size=5, initial_prompt=initial_prompt)
     return [{"text": w.word.strip(), "key": norm(w.word), "start": float(w.start), "end": float(w.end), "confidence": float(w.probability)} for s in segs for w in s.words if norm(w.word)]

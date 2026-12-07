@@ -307,7 +307,8 @@ def build_whisper_timing(cfg, adur, caps, report):
     """Episodios novos: tempo das palavras = Whisper small (+ conferencia com base) alinhado ao roteiro das 12 cenas."""
     from agents.e01_v2_caption_pipeline import make_cues, export_ass, export_srt
     canon, first = vnc_align.words_from_scenes(cfg["scenes"])
-    strict_m = cfg.get("asr_strict_model", "small"); small = vnc_align.transcribe(WORK / "voice.mp3", strict_m); base = vnc_align.transcribe(WORK / "voice.mp3", "small" if strict_m != "small" else "base")  # asr_strict_model opcional (ex.: medium) so reforca o ASR do portao
+    ip = " ".join(sc["text"] for sc in cfg["scenes"]) if cfg.get("asr_prompt") else None  # asr_prompt opcional: roteiro como dica ao Whisper (palavras raras, ex.: inexprimiveis); portoes inalterados
+    small = vnc_align.transcribe(WORK / "voice.mp3", "small", ip); base = vnc_align.transcribe(WORK / "voice.mp3", "base", ip)
     ws, sm = vnc_align.align(canon, small, adur); wb, _ = vnc_align.align(canon, base, adur, strict=False)
     report["align"] = {**sm, "cross_check": vnc_align.cross_check(ws, wb)}
     if sm.get("trailing_interpolated"):   # final omitido pelo ASR: tempo MEDIDO na energia da voz, nao estimado
