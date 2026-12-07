@@ -37,3 +37,12 @@ def test_docs_sem_segredos():
 def test_entrada_unica_aponta_para_estado():
     t = (ROOT / "docs/00_LEIA_PRIMEIRO.md").read_text(encoding="utf8")
     assert "01_ESTADO_ATUAL.md" in t and "PÚBLICO" in t
+
+
+def test_protocolo_de_inicio_e_hook():
+    import json
+    c = (ROOT / "CLAUDE.md").read_text(encoding="utf8")
+    assert "PROTOCOLO OBRIGAT" in c and "MEM" in c and "git pull" in c
+    s = json.loads((ROOT / ".claude/settings.json").read_text(encoding="utf8"))
+    cmd = json.dumps(s["hooks"]["SessionStart"])
+    assert "docs/00_LEIA_PRIMEIRO.md" in cmd and "docs/01_ESTADO_ATUAL.md" in cmd

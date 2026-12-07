@@ -2,6 +2,9 @@
 
 Atualizado: 07/12/2026. Repositório BORELLITO/verbo-no-chao-privado, branch `main`. **O repositório é PÚBLICO** (decisão do dono em 25/11, para o GitHub Actions voltar): nunca commitar segredo, token, dado pessoal ou mídia com direitos pendentes. O nome "privado" é só histórico.
 
+## PROTOCOLO DE INÍCIO (obrigatório, autorizado pelo dono em 07/12)
+Antes de agir: (1) ler memória e instruções do projeto; (2) ler este arquivo, `01_ESTADO_ATUAL.md` e `05_REGRAS_DO_DONO.md`; (3) `git pull` e revalidar o estado real; (4) só então executar. Divergência entre memória, instruções e repo = parar e expor. Ao fim: atualizar `01` no `main`. Nunca se perder: o `main` é a fonte única.
+
 ## Ordem de leitura (economiza tokens: pare quando tiver o que precisa)
 1. Este arquivo.
 2. `docs/01_ESTADO_ATUAL.md` — o que está pronto, pendente e NÃO VERIFICADO agora.
