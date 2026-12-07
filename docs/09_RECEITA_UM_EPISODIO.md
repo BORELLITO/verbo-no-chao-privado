@@ -23,3 +23,9 @@ Piso medido (nao encurta sem mexer no motor): curadoria ~8 min (listagens 96 s +
 - Custo real de uma producao: `python tools/vnc_inicio.py --tempo <AAAA-MM-DDTHH:MM em UTC do inicio>` (baseline DORES 12: ~86 min, 4 selecoes de curadoria). Meta: <= 2 selecoes e ~30 min.
 - Drive: o upload agora FALHA (`VNC_DRIVE_ALERTA_INCOMPLETO`, exit 6) se a pasta do episodio nao tiver video, srt, capa e legendas de postagem.
 - Fora de escopo ate decisao do dono: preset final `fast` (muda qualidade); curadoria incremental por cena (mexe no coracao do motor, risco de regressao).
+
+## ORANDO COM O VERBO: receita rápida (07/12, medida: ORANDO 3 em ~31 min)
+1. Roteiro + voz (1 geração, autônoma) -> run/oracaoN.json no repo historia-no-chao-render com `voz_url` e `mixkit_auto: {"tags": [...], "n": 30}` (NÃO usar `queries`/Commons: rendeu 0 clipes aproveitáveis).
+2. O passo de candidatos escolhe ids livres do banco medido (sem reuso: registro do privado + oracao/usados_orando.json), confere a licença em cada página (descarta "Restricted") e amostra quadros. Teste 07/12: 30 escolhidos, 29 com licença ok.
+3. Ver as folhas, escolher ~10 (noite -> amanhecer, sem pessoas/cidade/objetos), montar run/oracaoN_previa.json (música Mixkit ainda não usada: contracts/vnc_music_candidates.json), conferir folha + áudio (LUFS/pico/alinhamento), capa, pacote em publicacao/orando.json.
+4. Workflows com nome único (nomes duplicados dão startup_failure). Atualizar oracao/usados_orando.json com os ids escolhidos.
