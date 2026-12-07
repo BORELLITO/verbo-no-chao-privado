@@ -1,0 +1,345 @@
+{
+ "episode": "E21",
+ "referencia": "Filipenses 4:6-7",
+ "pesquisado_em": "2026-12-07",
+ "revisor": "agente-teologico (Claude); texto biblico (ARA e NVI) conferido na web em 2026-12-07 (bibliaonline.com.br, bible.com); comentarios Enduring Word, Bible.org, 1517.org, CCEF consultados; revisao independente em arquivo proprio (E21_revisao_independente.json)",
+ "parecer": "APROVADO",
+ "posicoes_adotadas": {
+  "limite": "Paulo escreve preso e liga oracao a uma paz que guarda coracao e mente; o roteiro nao promete que o problema some nem que a ansiedade acaba, e recomenda procurar ajuda profissional quando pesa demais."
+ },
+ "autoria_consenso": [
+  "Paulo"
+ ],
+ "alegacoes": [
+  {
+   "id": "F01",
+   "cenas": [
+    "S02"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Ansiedade pode atrapalhar o sono e o pensamento: observacao de experiencia humana, nao afirmacao biblica.",
+   "versiculos": [],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Corona Church, Filipenses 4:6-7",
+     "url": "https://pt.coronachur.ch/cast-all-your-anxiety-him-philippians-4",
+     "tipo": "comentario",
+     "nota": "Reconhece que parte da ansiedade e fisiologica e pode exigir tratamento medico."
+    }
+   ],
+   "risco": "baixo: generalizacao de experiencia comum.",
+   "mitigacao": "Roteiro usa 'pode' e nao afirma causa nem diagnostico; nao ha promessa nem conselho medico."
+  },
+  {
+   "id": "F02",
+   "cenas": [
+    "S03"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Paulo escreveu a carta aos filipenses estando preso (Fp 1:7,13).",
+   "versiculos": [
+    "Filipenses 1:13"
+   ],
+   "palavras_chave_no_texto": [
+    "cristo"
+   ],
+   "fontes": [
+    {
+     "titulo": "Interesting Literature, Filipenses 4:6-7",
+     "url": "https://interestingliterature.com/2023/07/philippians-4-6-7-meaning-peace-which-passes-understanding/",
+     "tipo": "comentario",
+     "nota": "Paulo escreveu a carta preso; cita suas 'cadeias' em Fp 1:13."
+    }
+   ],
+   "risco": "baixo: prisao de Paulo consta na propria carta; local nao afirmado no roteiro.",
+   "mitigacao": ""
+  },
+  {
+   "id": "F03",
+   "cenas": [
+    "S04"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Fp 4:6a: 'Nao andeis ansiosos de coisa alguma' (ARA).",
+   "versiculos": [
+    "Filipenses 4:6"
+   ],
+   "palavras_chave_no_texto": [
+    "coisa alguma"
+   ],
+   "fontes": [
+    {
+     "titulo": "Biblia Online, Filipenses 4:6-7 (ARA, SBB)",
+     "url": "https://www.bibliaonline.com.br/ara+asv+niv/fp/4/6,7",
+     "tipo": "texto_biblico",
+     "nota": "ARA 4:6 'Nao andeis ansiosos de coisa alguma; em tudo, porem, sejam conhecidas, diante de Deus, as vossas peticoes, pela oracao e pela suplica, com acoes de gracas.' 4:7 'E a paz de Deus, que excede todo o entendimento, guardara o vosso coracao e a vossa mente em Cristo Jesus.'"
+    }
+   ],
+   "risco": "baixo: texto direto; capitulo 4 citado na cena.",
+   "mitigacao": ""
+  },
+  {
+   "id": "F04",
+   "cenas": [
+    "S05"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Fp 4:6b: em cada situacao, apresentar pedidos a Deus com oracao, suplica e acao de gracas.",
+   "versiculos": [
+    "Filipenses 4:6"
+   ],
+   "palavras_chave_no_texto": [
+    "oracao"
+   ],
+   "fontes": [
+    {
+     "titulo": "Biblia Online, Filipenses 4:6-7 (ARA, SBB)",
+     "url": "https://www.bibliaonline.com.br/ara+asv+niv/fp/4/6,7",
+     "tipo": "texto_biblico",
+     "nota": "ARA 4:6 'Nao andeis ansiosos de coisa alguma; em tudo, porem, sejam conhecidas, diante de Deus, as vossas peticoes, pela oracao e pela suplica, com acoes de gracas.' 4:7 'E a paz de Deus, que excede todo o entendimento, guardara o vosso coracao e a vossa mente em Cristo Jesus.'"
+    },
+    {
+     "titulo": "Bible.com, Filipenses 4:6 (NVI)",
+     "url": "https://bible.com/bible/129/php.4.6.NVI",
+     "tipo": "texto_biblico",
+     "nota": "NVI: 'Nao andem ansiosos por coisa alguma, mas em tudo, por meio da oracao e da suplica, com acao de gracas, apresentem os seus pedidos a Deus.'"
+    }
+   ],
+   "risco": "baixo: parafrase fiel (ARA/NVI).",
+   "mitigacao": ""
+  },
+  {
+   "id": "F05",
+   "cenas": [
+    "S06"
+   ],
+   "tipo": "interpretativa",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "O texto liga oracao e paz, mas nao promete que o problema desaparece nem que o medo deixa de existir.",
+   "versiculos": [
+    "Filipenses 4:6",
+    "Filipenses 4:7"
+   ],
+   "palavras_chave_no_texto": [
+    "paz"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.org, Licao 24: A solucao para a ansiedade (Fp 4:6-7)",
+     "url": "https://bible.org/node/25617",
+     "tipo": "comentario",
+     "nota": "O texto nao e simples formula do tipo 'esta ansioso? experimente orar; funciona'."
+    },
+    {
+     "titulo": "Enduring Word, comentario a Filipenses 4",
+     "url": "https://enduringword.com/bible-commentary/philippians-4",
+     "tipo": "comentario",
+     "nota": "Secao 'Be anxious for nothing, pray about everything'; v.7 e a promessa de paz que excede o entendimento; acao de gracas."
+    }
+   ],
+   "risco": "medio: v.7 e lido por alguns como promessa; o texto fala de paz que guarda, nao de remocao do problema.",
+   "mitigacao": "Roteiro nega expressamente a promessa de que o problema some; mantem o que o texto diz (a paz guarda coracao e mente)."
+  },
+  {
+   "id": "F06",
+   "cenas": [
+    "S07"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Fp 4:7: a paz de Deus excede todo o entendimento.",
+   "versiculos": [
+    "Filipenses 4:7"
+   ],
+   "palavras_chave_no_texto": [
+    "entendimento"
+   ],
+   "fontes": [
+    {
+     "titulo": "Biblia Online, Filipenses 4:6-7 (ARA, SBB)",
+     "url": "https://www.bibliaonline.com.br/ara+asv+niv/fp/4/6,7",
+     "tipo": "texto_biblico",
+     "nota": "ARA 4:6 'Nao andeis ansiosos de coisa alguma; em tudo, porem, sejam conhecidas, diante de Deus, as vossas peticoes, pela oracao e pela suplica, com acoes de gracas.' 4:7 'E a paz de Deus, que excede todo o entendimento, guardara o vosso coracao e a vossa mente em Cristo Jesus.'"
+    }
+   ],
+   "risco": "baixo: citacao direta da ARA (ACF/Almeida traz o mesmo sentido).",
+   "mitigacao": ""
+  },
+  {
+   "id": "F07",
+   "cenas": [
+    "S08"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Fp 4:7: a paz guarda o coracao e a mente em Cristo Jesus.",
+   "versiculos": [
+    "Filipenses 4:7"
+   ],
+   "palavras_chave_no_texto": [
+    "paz",
+    "cristo"
+   ],
+   "fontes": [
+    {
+     "titulo": "Biblia Online, Filipenses 4:6-7 (ARA, SBB)",
+     "url": "https://www.bibliaonline.com.br/ara+asv+niv/fp/4/6,7",
+     "tipo": "texto_biblico",
+     "nota": "ARA 4:6 'Nao andeis ansiosos de coisa alguma; em tudo, porem, sejam conhecidas, diante de Deus, as vossas peticoes, pela oracao e pela suplica, com acoes de gracas.' 4:7 'E a paz de Deus, que excede todo o entendimento, guardara o vosso coracao e a vossa mente em Cristo Jesus.'"
+    },
+    {
+     "titulo": "1517.org, Filipenses 4:4-7",
+     "url": "https://www.1517.org/articles/epistle-philippians-44-7-advent-3-series-c-1",
+     "tipo": "comentario",
+     "nota": "Verbo phroureo (v.7): guardar como sentinela; a paz de Deus guarda coracao e pensamentos."
+    }
+   ],
+   "risco": "baixo: 'guarda' (phroureo) = guardar como sentinela.",
+   "mitigacao": ""
+  },
+  {
+   "id": "F08",
+   "cenas": [
+    "S09"
+   ],
+   "tipo": "interpretativa",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Orar nao e formula para a ansiedade sumir; e levar a Deus o que se sente (Fp 4:6).",
+   "versiculos": [
+    "Filipenses 4:6"
+   ],
+   "palavras_chave_no_texto": [
+    "oracao"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.org, Licao 24: A solucao para a ansiedade (Fp 4:6-7)",
+     "url": "https://bible.org/node/25617",
+     "tipo": "comentario",
+     "nota": "O texto nao e simples formula do tipo 'esta ansioso? experimente orar; funciona'."
+    },
+    {
+     "titulo": "Enduring Word, comentario a Filipenses 4",
+     "url": "https://enduringword.com/bible-commentary/philippians-4",
+     "tipo": "comentario",
+     "nota": "Secao 'Be anxious for nothing, pray about everything'; v.7 e a promessa de paz que excede o entendimento; acao de gracas."
+    }
+   ],
+   "risco": "medio: leitura pastoral comum, nao afirmacao literal do texto.",
+   "mitigacao": "Roteiro nao promete resultado: diz levar a Deus o que se sente, sem garantir alivio imediato."
+  },
+  {
+   "id": "F09",
+   "cenas": [
+    "S10"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO",
+   "texto": "Entregar a Deus o que pesa, uma preocupacao por vez (aplicacao de Fp 4:6).",
+   "versiculos": [
+    "Filipenses 4:6"
+   ],
+   "palavras_chave_no_texto": [
+    "oracao"
+   ],
+   "fontes": [
+    {
+     "titulo": "Enduring Word, comentario a Filipenses 4",
+     "url": "https://enduringword.com/bible-commentary/philippians-4",
+     "tipo": "comentario",
+     "nota": "Secao 'Be anxious for nothing, pray about everything'; v.7 e a promessa de paz que excede o entendimento; acao de gracas."
+    }
+   ],
+   "risco": "baixo: aplicacao pratica; 'uma por vez' e do roteiro, nao do texto.",
+   "mitigacao": ""
+  },
+  {
+   "id": "F10",
+   "cenas": [
+    "S11"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO",
+   "texto": "Procurar ajuda profissional tambem e cuidado: parte da ansiedade pode exigir tratamento.",
+   "versiculos": [],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Corona Church, Filipenses 4:6-7",
+     "url": "https://pt.coronachur.ch/cast-all-your-anxiety-him-philippians-4",
+     "tipo": "comentario",
+     "nota": "Reconhece que parte da ansiedade e fisiologica e pode exigir tratamento medico."
+    }
+   ],
+   "risco": "baixo: orientacao responsavel; nao contradiz o texto.",
+   "mitigacao": ""
+  },
+  {
+   "id": "F11",
+   "cenas": [
+    "S12"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO",
+   "texto": "Entregar a Deus o que pesa (aplicacao de Fp 4:6).",
+   "versiculos": [
+    "Filipenses 4:6"
+   ],
+   "palavras_chave_no_texto": [
+    "oracao"
+   ],
+   "fontes": [
+    {
+     "titulo": "Enduring Word, comentario a Filipenses 4",
+     "url": "https://enduringword.com/bible-commentary/philippians-4",
+     "tipo": "comentario",
+     "nota": "Secao 'Be anxious for nothing, pray about everything'; v.7 e a promessa de paz que excede o entendimento; acao de gracas."
+    },
+    {
+     "titulo": "CCEF, a paz de Deus ou o Deus de paz (Fp 4:6-7)",
+     "url": "https://ccef.org/the-peace-of-god-or-the-god-of-peace",
+     "tipo": "comentario",
+     "nota": "Em meio a conflito e ansiedade, a paz guarda coracao e mente em Cristo; foco na presenca do Deus de paz."
+    }
+   ],
+   "risco": "baixo: aplicacao do texto.",
+   "mitigacao": ""
+  }
+ ],
+ "omissoes_de_contexto": [
+  {
+   "item": "Fp 4:5 'perto esta o Senhor' e 4:8-9 (pensar no que e verdadeiro; o Deus de paz estara convosco)",
+   "decisao": "aceitavel",
+   "justificativa": "O roteiro foca em 4:6-7 (referencia do episodio); os versiculos vizinhos aprofundam, mas nao alteram o sentido do trecho citado."
+  },
+  {
+   "item": "Condicao 'pela oracao... a paz guardara' lida como promessa automatica",
+   "decisao": "ressalvar",
+   "justificativa": "S06 e S09 dizem que o texto nao promete o fim do problema nem e formula; a paz e apresentada como guarda do coracao e da mente."
+  },
+  {
+   "item": "Conflito na igreja de Filipos (Fp 4:2-3)",
+   "decisao": "aceitavel",
+   "justificativa": "Contexto de ansiedade comunitaria nao e necessario para a mensagem de 60 segundos; nenhum trecho do roteiro o contradiz."
+  }
+ ],
+ "cenas_hash": {
+  "S01": "2eeb77adafb7de76",
+  "S02": "a1dd607be91f5577",
+  "S03": "0d0adc16a1abb132",
+  "S04": "45787f6fc80dc7f7",
+  "S05": "0a87f47b4f3483eb",
+  "S06": "69f9c8bc6a7ae3de",
+  "S07": "d202e4fb633f813c",
+  "S08": "61d5b91607436ebb",
+  "S09": "225cd31c522f3bb4",
+  "S10": "485f09271162a736",
+  "S11": "3f2ea3a416744b9b",
+  "S12": "1c56b71bee3171c4"
+ }
+}
