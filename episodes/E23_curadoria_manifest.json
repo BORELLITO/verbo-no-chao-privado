@@ -1,6 +1,6 @@
 {
  "episode": "E23",
- "run_id": "47944869478",
+ "run_id": "47945638248",
  "engine_version": "vnc-curadoria-2.0",
  "dry_run": false,
  "status": "OK",
@@ -1091,7 +1091,7 @@
    "mood": "bright",
    "queries": [
     "lake",
-    "reflection",
+    "mountains",
     "valley",
     "trail",
     "path",
@@ -1104,17 +1104,20 @@
    ],
    "prefer": [
     "lake",
-    "reflection",
+    "mountains",
     "valley"
    ],
    "avoid": [
     "airplane",
+    "animal",
     "antenna",
     "barbed",
+    "bay",
     "beach",
     "bicycle",
     "bike",
     "boat",
+    "boats",
     "bridge",
     "building",
     "buildings",
@@ -1124,6 +1127,7 @@
     "city",
     "countryside",
     "couple",
+    "cow",
     "cyclist",
     "desert",
     "dust",
@@ -1135,13 +1139,18 @@
     "frozen",
     "group",
     "guardrail",
+    "gulf",
     "hand",
     "hands",
+    "harbor",
     "highway",
+    "horse",
+    "horses",
     "house",
     "houses",
     "ice",
     "indoor",
+    "island",
     "lights",
     "man",
     "party",
@@ -1149,11 +1158,13 @@
     "people",
     "person",
     "pole",
+    "port",
     "pyramid",
     "road",
     "ruins",
     "sand",
     "seagull",
+    "sheep",
     "ship",
     "skyline",
     "smoke",
@@ -1164,6 +1175,7 @@
     "swans",
     "temple",
     "tower",
+    "town",
     "traffic",
     "trail",
     "urban",
@@ -1201,8 +1213,8 @@
    "mood": "bright",
    "queries": [
     "sunset",
-    "horizon",
-    "sun",
+    "mountains",
+    "clouds",
     "lake",
     "valley",
     "river",
@@ -1212,17 +1224,20 @@
    ],
    "prefer": [
     "sunset",
-    "horizon",
-    "sun"
+    "mountains",
+    "clouds"
    ],
    "avoid": [
     "airplane",
+    "animal",
     "antenna",
     "barbed",
+    "bay",
     "beach",
     "bicycle",
     "bike",
     "boat",
+    "boats",
     "bridge",
     "building",
     "buildings",
@@ -1232,6 +1247,7 @@
     "city",
     "countryside",
     "couple",
+    "cow",
     "cyclist",
     "desert",
     "dust",
@@ -1243,13 +1259,18 @@
     "frozen",
     "group",
     "guardrail",
+    "gulf",
     "hand",
     "hands",
+    "harbor",
     "highway",
+    "horse",
+    "horses",
     "house",
     "houses",
     "ice",
     "indoor",
+    "island",
     "lights",
     "man",
     "party",
@@ -1257,11 +1278,13 @@
     "people",
     "person",
     "pole",
+    "port",
     "pyramid",
     "road",
     "ruins",
     "sand",
     "seagull",
+    "sheep",
     "ship",
     "skyline",
     "smoke",
@@ -1272,6 +1295,7 @@
     "swans",
     "temple",
     "tower",
+    "town",
     "traffic",
     "trail",
     "urban",
@@ -1329,7 +1353,7 @@
    "justification": "clima mid (brilho 106.3), movimento 9.31, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.753,
-    "clip_sem": 0.0079
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0079,
@@ -1348,12 +1372,7 @@
     "saturation": 112.5,
     "sharp": 16.38
    },
-   "alternatives": [
-    "mixkit:34846",
-    "mixkit:2844",
-    "mixkit:18345",
-    "mixkit:2716"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S02",
@@ -1490,7 +1509,7 @@
    "justification": "clima mid (brilho 96.2), movimento 14.96, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.77,
-    "clip_sem": 0.0101
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0101,
@@ -1591,10 +1610,10 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima mid (brilho 79.7), movimento 12.02, palavras-chave 2, interpretacao=claude",
+   "justification": "clima mid (brilho 79.7), movimento 12.02, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 3.158,
-    "clip_sem": 0.0824
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0824,
@@ -1613,12 +1632,7 @@
     "saturation": 37.9,
     "sharp": 18.04
    },
-   "alternatives": [
-    "mixkit:51599",
-    "mixkit:8129",
-    "mixkit:51590",
-    "mixkit:51600"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S07",
@@ -1703,7 +1717,7 @@
    "justification": "clima mid (brilho 156.5), movimento 11.91, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.711,
-    "clip_sem": 0.0109
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0109,
@@ -1722,10 +1736,7 @@
     "saturation": 50.4,
     "sharp": 11.79
    },
-   "alternatives": [
-    "mixkit:2716",
-    "mixkit:6782"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S09",
@@ -1834,11 +1845,11 @@
   {
    "scene": "S11",
    "source": "mixkit",
-   "id": "17789",
-   "title": "brown horse on a wildflower meadow",
-   "page": "https://mixkit.co/free-stock-video/brown-horse-on-a-wildflower-meadow-17789/",
-   "preview_url": "https://assets.mixkit.co/videos/17789/17789-360.mp4",
-   "hd_url": "https://assets.mixkit.co/videos/17789/17789-720.mp4",
+   "id": "34997",
+   "title": "cloudy afternoon over the meadow",
+   "page": "https://mixkit.co/free-stock-video/cloudy-afternoon-over-the-meadow-34997/",
+   "preview_url": "https://assets.mixkit.co/videos/34997/34997-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/34997/34997-720.mp4",
    "license": "Mixkit Stock Video Free License",
    "license_ok": true,
    "license_evidence": "pagina cita 'Stock Video Free License'",
@@ -1847,11 +1858,11 @@
     8.0
    ],
    "clip_seconds": 30.0,
-   "sha256": "0f1751d2c52be4b7a5a7a4ce694c83d86f7d4f2a7a3e05d19e0e58543f8b01c8",
+   "sha256": "588ac1f2b5464f00b716e7385f626e0d74653e4340a2ac3a82abbd5f5ede980f",
    "phashes": [
-    17940221161361960163,
-    17940221161361960675,
-    17940221161361960675
+    4371498592339031536,
+    18353926595878909424,
+    8084106359137957360
    ],
    "segment": {
     "start": 61.56,
@@ -1859,27 +1870,27 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima bright (brilho 139.6), movimento 1.78, palavras-chave 0, interpretacao=claude",
+   "justification": "clima bright (brilho 152.2), movimento 12.35, palavras-chave 0, interpretacao=claude",
    "scores": {
-    "unary": 2.763,
-    "clip_sem": 0.0
+    "unary": 2.585,
+    "clip_sem": 0.0045
    },
    "vision": {
-    "sem": 0.0064,
+    "sem": 0.0045,
     "neg": {
-     "people": 0.0807,
-     "city": 0.0285,
-     "indoor": 0.1189,
-     "text": 0.0029,
-     "cgi": 0.7626
+     "people": 0.0995,
+     "city": 0.0235,
+     "indoor": 0.432,
+     "text": 0.0004,
+     "cgi": 0.4401
     }
    },
    "metrics": {
-    "brightness": 139.6,
-    "cut_ratio": 1.65,
-    "motion": 1.78,
-    "saturation": 107.7,
-    "sharp": 29.74
+    "brightness": 152.2,
+    "cut_ratio": 1.42,
+    "motion": 12.35,
+    "saturation": 87.7,
+    "sharp": 14.16
    },
    "alternatives": [
     "mixkit:3414",
@@ -1891,11 +1902,11 @@
   {
    "scene": "S12",
    "source": "mixkit",
-   "id": "5372",
-   "title": "sunset on a small gulf from above",
-   "page": "https://mixkit.co/free-stock-video/sunset-on-a-small-gulf-from-above-5372/",
-   "preview_url": "https://assets.mixkit.co/videos/5372/5372-360.mp4",
-   "hd_url": "https://assets.mixkit.co/videos/5372/5372-1080.mp4",
+   "id": "3414",
+   "title": "pine forests and a lake in canada in winter",
+   "page": "https://mixkit.co/free-stock-video/pine-forests-and-a-lake-in-canada-in-winter-3414/",
+   "preview_url": "https://assets.mixkit.co/videos/3414/3414-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/3414/3414-1080.mp4",
    "license": "Mixkit Stock Video Free License",
    "license_ok": true,
    "license_evidence": "pagina cita 'Stock Video Free License'",
@@ -1903,12 +1914,12 @@
     0,
     14.0
    ],
-   "clip_seconds": 15.6,
-   "sha256": "e66e74b5af24a8b770f06362c55a274f11a8e49ad7e66ca472a47e400bbed47a",
+   "clip_seconds": 15.2,
+   "sha256": "d97af3be6cad4976b8fc3eed2845bed518fc23b0c2194b572673bff2a3fb01d5",
    "phashes": [
-    9243270663029960880,
-    9280849986184032304,
-    39514677861965920
+    10489325061521611165,
+    13898355706262788377,
+    13889313322903290948
    ],
    "segment": {
     "start": 66.41,
@@ -1916,32 +1927,30 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima bright (brilho 172.1), movimento 3.32, palavras-chave 2, interpretacao=claude",
+   "justification": "clima bright (brilho 170.2), movimento 17.72, palavras-chave 0, interpretacao=claude",
    "scores": {
-    "unary": 3.268,
-    "clip_sem": 0.0186
+    "unary": 2.586,
+    "clip_sem": 0.0267
    },
    "vision": {
-    "sem": 0.0186,
+    "sem": 0.0267,
     "neg": {
-     "people": 0.2908,
-     "city": 0.0138,
-     "indoor": 0.6286,
+     "people": 0.0756,
+     "city": 0.0071,
+     "indoor": 0.5845,
      "text": 0.0002,
-     "cgi": 0.0479
+     "cgi": 0.3059
     }
    },
    "metrics": {
-    "brightness": 172.1,
-    "cut_ratio": 1.08,
-    "motion": 3.32,
-    "saturation": 42.8,
-    "sharp": 8.16
+    "brightness": 170.2,
+    "cut_ratio": 2.02,
+    "motion": 17.72,
+    "saturation": 15.8,
+    "sharp": 18.92
    },
    "alternatives": [
     "mixkit:52009",
-    "mixkit:5378",
-    "mixkit:3414",
     "mixkit:34833"
    ]
   }
@@ -2015,7 +2024,7 @@
   "aprovacao_estetica_humana": "NAO_VERIFICADA",
   "manifest_errors": []
  },
- "sequence_utility": 35.89,
+ "sequence_utility": 36.126,
  "trace": {
   "beam": 400,
   "weights": {
