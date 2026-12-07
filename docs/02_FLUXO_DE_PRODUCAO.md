@@ -35,3 +35,5 @@ Tudo roda no GitHub por push em `main`. O Claude escreve o roteiro no chat, disp
 - Revisor: `python -m agents.vnc_prevoice prompt <EP>` imprime o prompt fixo (ARA em fonte aberta COM pontuacao, 2 frases sensiveis conferidas). Registro: `review-write <EP> --revisor T --veredito APROVADO --ara-texto "..." --pontuacao sim --fonte URL --sensiveis S03,S08`; recusa se o ARA difere do contrato, se a pontuacao nao foi conferida ou se faltam 2 frases.
 - Hash por cena: mudou qualquer texto depois da aprovacao, o gate exige NOVA revisao (nunca "so mudou a forma"). Sem acesso a fonte aberta = reprova, nao aprova "parcial".
 - Episodios com voz ja gerada (E20 e anteriores) seguem no formato legado; sem voz exigem protocolo v2.
+
+- Fim de toda producao: `python tools/vnc_neutralizar.py` (+ `--check`) deixa curate/voice/runflow/orando/media/instagram/facebook/drive neutros (regra permanente do dono).

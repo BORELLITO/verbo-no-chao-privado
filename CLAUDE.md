@@ -10,3 +10,6 @@ Ao terminar qualquer produção ou decisão: atualizar `docs/01_ESTADO_ATUAL.md`
 O resto (`docs/02`–`04`, `06`, `07`, índice) só sob demanda.
 
 Resumo inegociável: só este projeto; repositório PÚBLICO (nunca segredo/dado pessoal); produção por push em `run/*.json`; publicar/agendar/gastar/merge/apagar só com liberação específica do dono; voz só após o checklist de `docs/02_FLUXO_DE_PRODUCAO.md`; frames (folha de contato) e áudio (máquina) conferidos antes de dizer "pronto"; mídia não vista = NÃO VERIFICADO; mostrar ao dono QUADRO + número + título; fechar com um único próximo passo prioritário.
+
+## Gatilhos neutros (regra permanente, dono 07/12/2026)
+Ao concluir QUALQUER producao de video (e antes da resposta final), rodar `python tools/vnc_neutralizar.py` e dar push; confirmar com `--check` (exit 0). Nenhum gatilho run/*.json fica armado depois da conclusao.
