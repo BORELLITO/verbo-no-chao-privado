@@ -37,3 +37,10 @@ Tudo roda no GitHub por push em `main`. O Claude escreve o roteiro no chat, disp
 - Episodios com voz ja gerada (E20 e anteriores) seguem no formato legado; sem voz exigem protocolo v2.
 
 - Fim de toda producao: `python tools/vnc_neutralizar.py` (+ `--check`) deixa curate/voice/runflow/orando/media/instagram/facebook/drive neutros (regra permanente do dono).
+
+## Licoes do DORES 12 (07/12/2026), agora travas ou regras
+- Pre-voz agora tambem mede o titulo da capa (`capa_check`: linha <= 950 px na fonte oficial, `cover` definido). Titulo em linhas curtas (ex.: "Quando a / ansiedade / aperta"); a referencia aparece separada na capa, nao entra em `title_lines`.
+- O hash do roteiro inclui `title_lines`: mudar a quebra do titulo DEPOIS da revisao invalida o selo. Definir o titulo final ANTES de pedir a revisao independente. Reescrever o hash a mao e proibido (so o revisor re-sela).
+- Runflow para entrega: sempre `stages: ["gates","build","cover"]` juntos. Rodar so `cover` faz o Drive enviar capa e legendas sem o video (aconteceu no E21).
+- Workflow de voz precisa de Pillow (o pre-voz simula legendas por pixel); teste `test_workflow_voz_instala_pillow` guarda isso.
+- Curadoria: cada selecao leva 13-18 min no CI e o banco de clipes esta ficando curto; consultar a folha de contato e usar `veto` numa unica passada.

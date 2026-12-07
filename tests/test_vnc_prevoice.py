@@ -71,3 +71,10 @@ def test_workflow_voz_instala_pillow():
     from pathlib import Path
     y = (Path(__file__).resolve().parents[1] / ".github/workflows/vnc-voice.yml").read_text(encoding="utf-8")
     assert "pillow" in y.lower()
+
+
+def test_capa_check_pega_titulo_largo():
+    from agents import vnc_prevoice as P
+    assert P.capa_check({"title_lines": ["Quando a ansiedade", "aperta"], "cover": {"top": ["1", 3.0]}})
+    assert not P.capa_check({"title_lines": ["Quando a", "ansiedade", "aperta"], "cover": {"top": ["1", 3.0]}})
+    assert P.capa_check({"title_lines": ["a"]})  # sem cover

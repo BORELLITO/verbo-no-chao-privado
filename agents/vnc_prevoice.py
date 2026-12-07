@@ -47,6 +47,19 @@ def music_check(ep, cfg, root=ROOT):
     return [f"MUSICA: trilha {sorted(ids)} ja usada em {o.get('episode')}" for o in outros]
 
 
+def capa_check(cfg, root=ROOT, ts=124, max_px=950):
+    """Mesma regra da capa (vnc_cover): linha do titulo na fonte oficial nao passa de 950 px. Pega antes da voz, nao no CI."""
+    try:
+        from PIL import ImageFont, Image, ImageDraw
+    except ImportError:
+        return ["CAPA: Pillow ausente (pip install pillow)"]
+    f = ImageFont.truetype(str(Path(root) / "assets/fonts/AtkinsonHyperlegibleNext-Bold.ttf"), ts)
+    d = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    if not cfg.get("cover"): return ["CAPA: 'cover' (top/bottom) nao definido no episodio"]
+    return [f"CAPA: linha do titulo '{ln}' tem {int(d.textlength(ln, font=f))}px > {max_px}px (quebre em linhas curtas)"
+            for ln in cfg.get("title_lines", []) if d.textlength(ln, font=f) > max_px]
+
+
 def gate(ep, root=ROOT, review=None, verses=None):
     """Lista de falhas ('' = tudo fecha). Reusa o pre_voice do motor (roteiro, postagem, nomes, teologia, 12 clipes) e soma o que era manual."""
     from agents import vnc_pipeline_gate as G, vnc_script_review as R
@@ -57,6 +70,7 @@ def gate(ep, root=ROOT, review=None, verses=None):
     bad = simular_legendas(cfg)
     if len(bad) > 2: errs.append(f"LEGENDAS: {len(bad)} cues com regra tipografica violada (build aborta com >2): " + " | ".join(" / ".join(b[0]) for b in bad[:4]))
     errs += music_check(ep, cfg, root)
+    errs += capa_check(cfg, root)
     return errs, {"legendas_com_violacao": len(bad), "sha_roteiro": R.sha_roteiro(cfg)}
 
 
