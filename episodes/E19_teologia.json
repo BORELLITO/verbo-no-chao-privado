@@ -1,0 +1,171 @@
+{
+ "episode": "E19",
+ "referencia": "Salmos 13:1-6",
+ "pesquisado_em": "2026-12-07",
+ "revisor": "agente-teologico (Claude); texto biblico conferido na web em 2026-12-07 (Bible.com ARA/NVI, BibleServer NVI) e pelo validador; comentario Enduring Word consultado; revisao independente em arquivo proprio (E19_revisao_independente.json)",
+ "parecer": "APROVADO",
+ "posicoes_adotadas": {
+  "limite": "O salmo e um lamento que termina em confianca e canto; nao promete resposta imediata, cura nem fim da dor. O roteiro diz isso expressamente (S10)."
+ },
+ "autoria_consenso": [
+  "Davi"
+ ],
+ "alegacoes": [
+  {
+   "id": "F01",
+   "cenas": [
+    "S02",
+    "S03",
+    "S04"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Sl 13:1-2: 'Até quando' repetido; pergunta se Deus o esqueceu e esconde o rosto; tristeza no coração dia após dia.",
+   "versiculos": [
+    "Salmos 13:1",
+    "Salmos 13:2"
+   ],
+   "palavras_chave_no_texto": [
+    "rosto",
+    "tristeza",
+    "coracao"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.com, Salmos 13:1-6 (ARA e NVI, comparativo)",
+     "url": "https://www.bible.com/pt/bible/compare/PSA.13.1-6",
+     "tipo": "texto_biblico",
+     "nota": "ARA: 'Até quando, SENHOR? Esquecer-te-ás de mim...', tristeza no coração cada dia, 'Atenta para mim, responde-me', 'confio na tua graça', 'Cantarei ao SENHOR'. Traduções variam em graça/misericórdia/amor."
+    },
+    {
+     "titulo": "BibleServer, Salmo 13 (NVI)",
+     "url": "https://www.bibleserver.com/NVIP.ESV/Salmo13",
+     "tipo": "texto_biblico",
+     "nota": "NVI: 'Olha para mim e responde, SENHOR'; 'Eu, porém, confio em teu amor'; 'Quero cantar ao SENHOR pelo bem que me tem feito'."
+    }
+   ],
+   "risco": "baixo: texto direto. Autoria davídica consta no título do salmo.",
+   "mitigacao": ""
+  },
+  {
+   "id": "F02",
+   "cenas": [
+    "S05"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Sl 13:3: pede que Deus olhe/atenda e responda; ilumine os olhos.",
+   "versiculos": [
+    "Salmos 13:3"
+   ],
+   "palavras_chave_no_texto": [
+    "ilumina"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.com, Salmos 13:1-6 (ARA e NVI, comparativo)",
+     "url": "https://www.bible.com/pt/bible/compare/PSA.13.1-6",
+     "tipo": "texto_biblico",
+     "nota": "ARA: 'Até quando, SENHOR? Esquecer-te-ás de mim...', tristeza no coração cada dia, 'Atenta para mim, responde-me', 'confio na tua graça', 'Cantarei ao SENHOR'. Traduções variam em graça/misericórdia/amor."
+    },
+    {
+     "titulo": "BibleServer, Salmo 13 (NVI)",
+     "url": "https://www.bibleserver.com/NVIP.ESV/Salmo13",
+     "tipo": "texto_biblico",
+     "nota": "NVI: 'Olha para mim e responde, SENHOR'; 'Eu, porém, confio em teu amor'; 'Quero cantar ao SENHOR pelo bem que me tem feito'."
+    }
+   ],
+   "risco": "medio: 'olhe e responda' segue ARA/NVI; ACF diz 'atende-me, ouve-me'. Verbos variam por traducao.",
+   "mitigacao": "Roteiro usa 'olhe e responda', formulacao comum a ARA e NVI; nenhuma promessa de que a resposta virá."
+  },
+  {
+   "id": "F03",
+   "cenas": [
+    "S06",
+    "S07"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Sl 13:5-6: confia na misericordia/graca/amor de Deus; promete cantar porque Deus lhe fez bem.",
+   "versiculos": [
+    "Salmos 13:5",
+    "Salmos 13:6"
+   ],
+   "palavras_chave_no_texto": [
+    "confio",
+    "cantarei",
+    "bem"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.com, Salmos 13:1-6 (ARA e NVI, comparativo)",
+     "url": "https://www.bible.com/pt/bible/compare/PSA.13.1-6",
+     "tipo": "texto_biblico",
+     "nota": "ARA: 'Até quando, SENHOR? Esquecer-te-ás de mim...', tristeza no coração cada dia, 'Atenta para mim, responde-me', 'confio na tua graça', 'Cantarei ao SENHOR'. Traduções variam em graça/misericórdia/amor."
+    },
+    {
+     "titulo": "BibleServer, Salmo 13 (NVI)",
+     "url": "https://www.bibleserver.com/NVIP.ESV/Salmo13",
+     "tipo": "texto_biblico",
+     "nota": "NVI: 'Olha para mim e responde, SENHOR'; 'Eu, porém, confio em teu amor'; 'Quero cantar ao SENHOR pelo bem que me tem feito'."
+    }
+   ],
+   "risco": "medio: 'misericordia' (Darby, O Livro) vs 'graca' (ARA) vs 'amor' (NVI) vs 'benignidade' (ACF).",
+   "mitigacao": "Roteiro usa 'misericórdia', traducao atestada; sentido comum a todas e nao ha afirmacao doutrinaria sobre o termo."
+  },
+  {
+   "id": "F04",
+   "cenas": [
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Levar a pergunta a Deus e oracao; a confianca convive com o problema; o salmo nao e formula nem promete que a dor some.",
+   "versiculos": [
+    "Salmos 13:1",
+    "Salmos 13:5"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Enduring Word (Guzik), Salmo 13",
+     "url": "https://enduringword.com/bible-commentary/psalm-13/",
+     "tipo": "comentario",
+     "nota": "Estrutura lamento (1-2), petição (3-4), confiança (5-6); 'até quando' nasce da duração do sofrimento; sentimento de esquecimento não era fato; o salmo não promete resposta imediata nem cura, a mudança descrita é de perspectiva e confiança."
+    }
+   ],
+   "risco": "medio: aplicacao a leitor que ainda nao tem resposta.",
+   "mitigacao": "S10 nega formula e promessa de alivio imediato; S11 diz que a pergunta sem resposta nao exclui da oracao; sem culpa, sem urgencia, sem promessa de cura (comentario: o salmo nao promete resposta imediata nem cura)."
+  }
+ ],
+ "omissoes_de_contexto": [
+  {
+   "item": "Inimigo (Sl 13:2 e 13:4)",
+   "decisao": "aceitavel",
+   "justificativa": "O roteiro foca no lamento de espera e no esquecimento; o inimigo nao altera o sentido do trecho citado e nao se afirma que o salmo o ignora."
+  },
+  {
+   "item": "'sono da morte' (Sl 13:3)",
+   "decisao": "aceitavel",
+   "justificativa": "Omitido por brevidade e tom sobrio; citar o texto inteiro nao e necessario para a mensagem sobre levar a pergunta a Deus."
+  }
+ ],
+ "cenas_hash": {
+  "S01": "3a7242d95185bd35",
+  "S02": "c59d5303d445695e",
+  "S03": "c63254686d85510a",
+  "S04": "d5c11c20916f6d27",
+  "S05": "eb74b8aaffc5cc87",
+  "S06": "a250a3e20a9a1a62",
+  "S07": "cdddd158ffe21d6e",
+  "S08": "75f0f538ca536c30",
+  "S09": "56931ca2d2e4aa42",
+  "S10": "1a5976565098a8e5",
+  "S11": "c53686d41fe0f356",
+  "S12": "70cff5427f92547f"
+ }
+}
