@@ -35,3 +35,4 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 5. Estoque novo (DORES 12, FORA 10…) só quando o dono pedir; um vídeo por vez.
 
 - 07/12 11:35: pontuacao ARA de Provérbios 22:6 (FORA 9) CONFERIDA em bibliaonline.com.br/ara+jps (SBB): igual ao contrato. Pendencia fechada.
+- 07/12 11:40: dono confirmou ORANDO 1 e 2 publicados nas 4 redes (confirmacao do dono, nao verificada por mim na plataforma). run/orando.json neutro (mode check). PR #1 fechada sem merge a pedido do dono.
