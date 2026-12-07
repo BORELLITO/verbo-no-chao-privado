@@ -32,3 +32,7 @@ Já na main: `CLAUDE.md` (PROTOCOLO OBRIGATÓRIO) + hook SessionStart que imprim
 
 ## 6. Próxima medição
 Na próxima produção ler os `VNC_TIME` do build e atacar o maior bloco (suspeitas: Whisper small+base na CPU e zoompan 4K da cena 12).
+
+## 7. Agente de QA visual (upgrade 07/12)
+- Tentativa 1 (CLIP por blocos) REPROVADA na calibração: paisagem vazia pontuava mais que o clipe com turistas.
+- Versão final: detector torchvision (COCO 'person') nos clipes escolhidos; calibrado no CI (turistas 0,99; 12 clipes bons = 0). Integrado na recuperação da curadoria; cache em data/curadoria_cache.json; modo `visualqa` para medir/calibrar. Limite: só pessoas; texto, marca, neve e interior continuam por olho na folha 4x3.
