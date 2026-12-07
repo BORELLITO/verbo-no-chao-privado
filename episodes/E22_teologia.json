@@ -1,0 +1,348 @@
+{
+ "episode": "E22",
+ "referencia": "Romanos 8:26-27",
+ "pesquisado_em": "2026-12-07",
+ "revisor": "agente-teologico (Claude); texto biblico ARA/SBB conferido em biblia.com em 2026-12-07; comentarios Ellicott, Piper (Desiring God), Ligonier, Working Preacher, Matthew Henry consultados; revisao independente em arquivo proprio (E22_revisao_independente.json)",
+ "parecer": "APROVADO",
+ "posicoes_adotadas": {
+  "limite": "Paulo admite que nao sabemos orar como convem e liga isso ao Espirito que intercede com gemidos inexprimiveis; o roteiro nao promete que a dor passa depressa nem que orar sera facil, e recomenda amigo ou profissional quando pesa demais."
+ },
+ "autoria_consenso": [
+  "Paulo"
+ ],
+ "alegacoes": [
+  {
+   "id": "F01",
+   "cenas": [
+    "S01",
+    "S02"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "A dor intensa pode deixar a pessoa sem palavras para orar: observacao de experiencia humana, nao afirmacao biblica.",
+   "versiculos": [],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Ellicott (via BibleHub), Romanos 8:26",
+     "url": "https://biblehub.com/commentaries/romans/8-26.htm",
+     "tipo": "comentario",
+     "nota": "Quando as oracoes sao fundas demais para palavras, mais suspiro do coracao que fala formal, o Espirito as inspira."
+    },
+    {
+     "titulo": "Working Preacher, comentario a Romanos 8:22-27",
+     "url": "https://www.workingpreacher.org/?p=55756",
+     "tipo": "comentario",
+     "nota": "Nao ficamos sozinhos na espera e na luta; o Espirito intercede com gemidos inarticulados."
+    }
+   ],
+   "risco": "baixo: generalizacao de experiencia comum.",
+   "mitigacao": "Roteiro usa pergunta e 'quando a dor e tanta'; nao afirma causa nem diagnostico."
+  },
+  {
+   "id": "F02",
+   "cenas": [
+    "S03"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Paulo escreveu a carta aos romanos; o trecho esta no capitulo 8.",
+   "versiculos": [
+    "Romanos 8:26"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Biblia SBB (Almeida Revista e Atualizada), Romanos 8:26-27",
+     "url": "https://biblia.com/bible/bb-sbb-ra/romanos/8/26-27",
+     "tipo": "biblia",
+     "nota": "Texto de Rm 8:26: 'nos assiste em nossa fraqueza; porque nao sabemos orar como convem... gemidos inexprimiveis'."
+    }
+   ],
+   "risco": "baixo: autoria paulina de Romanos e consenso.",
+   "mitigacao": ""
+  },
+  {
+   "id": "F03",
+   "cenas": [
+    "S04"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Rm 8:26: 'nao sabemos orar como convem' (ARA).",
+   "versiculos": [
+    "Romanos 8:26"
+   ],
+   "palavras_chave_no_texto": [
+    "como convem"
+   ],
+   "fontes": [
+    {
+     "titulo": "Biblia SBB (Almeida Revista e Atualizada), Romanos 8:26-27",
+     "url": "https://biblia.com/bible/bb-sbb-ra/romanos/8/26-27",
+     "tipo": "biblia",
+     "nota": "Texto de Rm 8:26: 'nos assiste em nossa fraqueza; porque nao sabemos orar como convem... gemidos inexprimiveis'."
+    }
+   ],
+   "risco": "baixo: citacao direta.",
+   "mitigacao": ""
+  },
+  {
+   "id": "F04",
+   "cenas": [
+    "S05"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Rm 8:26: o Espirito nos assiste em nossa fraqueza.",
+   "versiculos": [
+    "Romanos 8:26"
+   ],
+   "palavras_chave_no_texto": [
+    "espirito",
+    "fraqueza"
+   ],
+   "fontes": [
+    {
+     "titulo": "Biblia SBB (Almeida Revista e Atualizada), Romanos 8:26-27",
+     "url": "https://biblia.com/bible/bb-sbb-ra/romanos/8/26-27",
+     "tipo": "biblia",
+     "nota": "Texto de Rm 8:26: 'nos assiste em nossa fraqueza; porque nao sabemos orar como convem... gemidos inexprimiveis'."
+    }
+   ],
+   "risco": "baixo: citacao direta.",
+   "mitigacao": ""
+  },
+  {
+   "id": "F05",
+   "cenas": [
+    "S06"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Rm 8:26: o mesmo Espirito intercede por nos com gemidos inexprimiveis.",
+   "versiculos": [
+    "Romanos 8:26"
+   ],
+   "palavras_chave_no_texto": [
+    "intercede",
+    "gemidos inexprimiveis"
+   ],
+   "fontes": [
+    {
+     "titulo": "Biblia SBB (Almeida Revista e Atualizada), Romanos 8:26-27",
+     "url": "https://biblia.com/bible/bb-sbb-ra/romanos/8/26-27",
+     "tipo": "biblia",
+     "nota": "Texto de Rm 8:26: 'nos assiste em nossa fraqueza; porque nao sabemos orar como convem... gemidos inexprimiveis'."
+    }
+   ],
+   "risco": "baixo: citacao direta.",
+   "mitigacao": ""
+  },
+  {
+   "id": "F06",
+   "cenas": [
+    "S07"
+   ],
+   "tipo": "interpretativa",
+   "veredito": "SUPORTADO",
+   "texto": "'Inexprimiveis' = que nao cabem em palavras (literalmente, gemidos sem palavras).",
+   "versiculos": [
+    "Romanos 8:26"
+   ],
+   "palavras_chave_no_texto": [
+    "inexprimiveis"
+   ],
+   "fontes": [
+    {
+     "titulo": "John Piper, Desiring God: O Espirito nos ajuda na fraqueza",
+     "url": "https://www.desiringgod.org/messages/the-spirit-helps-us-in-our-weakness-part-2",
+     "tipo": "comentario",
+     "nota": "'Gemidos sem palavras'; v.27: quem sonda os coracoes sabe a mente do Espirito."
+    },
+    {
+     "titulo": "Ellicott (via BibleHub), Romanos 8:26",
+     "url": "https://biblehub.com/commentaries/romans/8-26.htm",
+     "tipo": "comentario",
+     "nota": "Quando as oracoes sao fundas demais para palavras, mais suspiro do coracao que fala formal, o Espirito as inspira."
+    }
+   ],
+   "risco": "baixo: leitura comum do termo.",
+   "mitigacao": ""
+  },
+  {
+   "id": "F07",
+   "cenas": [
+    "S08"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Rm 8:27: aquele que examina os coracoes sabe qual e a mente do Espirito.",
+   "versiculos": [
+    "Romanos 8:27"
+   ],
+   "palavras_chave_no_texto": [
+    "examina",
+    "coracoes",
+    "espirito"
+   ],
+   "fontes": [
+    {
+     "titulo": "Biblia SBB (Almeida Revista e Atualizada), Romanos 8:26-27",
+     "url": "https://biblia.com/bible/bb-sbb-ra/romanos/8/26-27",
+     "tipo": "biblia",
+     "nota": "Texto de Rm 8:26: 'nos assiste em nossa fraqueza; porque nao sabemos orar como convem... gemidos inexprimiveis'."
+    }
+   ],
+   "risco": "baixo: citacao direta.",
+   "mitigacao": ""
+  },
+  {
+   "id": "F08",
+   "cenas": [
+    "S09"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Paulo nao promete que a dor passa depressa nem que orar sera facil; ele fala de espera com paciencia e de fraqueza (Rm 8:25-26).",
+   "versiculos": [
+    "Romanos 8:25",
+    "Romanos 8:26"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Ligonier, A intercessao do Espirito",
+     "url": "https://learn.ligonier.org/devotionals/spirits-intercession",
+     "tipo": "comentario",
+     "nota": "Rm 8:26-27 da animo para as circunstancias presentes; o Espirito intercede com gemidos fundos demais para palavras."
+    },
+    {
+     "titulo": "Working Preacher, comentario a Romanos 8:22-27",
+     "url": "https://www.workingpreacher.org/?p=55756",
+     "tipo": "comentario",
+     "nota": "Nao ficamos sozinhos na espera e na luta; o Espirito intercede com gemidos inarticulados."
+    }
+   ],
+   "risco": "medio: leitor pode esperar alivio imediato.",
+   "mitigacao": "Cena afirma explicitamente que o texto nao promete alivio rapido nem facilidade."
+  },
+  {
+   "id": "F09",
+   "cenas": [
+    "S10"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Mesmo no silencio a pessoa nao esta sozinha diante de Deus: aplicacao de Rm 8:26-27 (o Espirito intercede; Deus conhece o coracao).",
+   "versiculos": [
+    "Romanos 8:26",
+    "Romanos 8:27"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Ligonier, A intercessao do Espirito",
+     "url": "https://learn.ligonier.org/devotionals/spirits-intercession",
+     "tipo": "comentario",
+     "nota": "Rm 8:26-27 da animo para as circunstancias presentes; o Espirito intercede com gemidos fundos demais para palavras."
+    },
+    {
+     "titulo": "Matthew Henry (Christianity.com), Romanos 8:26-27",
+     "url": "https://www.christianity.com/bible/esv/romans/8-26-27",
+     "tipo": "comentario",
+     "nota": "Embora as fraquezas dos cristaos sejam muitas, o Espirito os sustenta."
+    }
+   ],
+   "risco": "baixo: aplicacao direta do texto.",
+   "mitigacao": "Redacao 'nao esta sozinho diante de Deus' sem prometer fim da dor."
+  },
+  {
+   "id": "F10",
+   "cenas": [
+    "S11"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Procurar um amigo ou profissional tambem e cuidar de si: prudencia pratica, nao afirmacao biblica.",
+   "versiculos": [],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Corona Church, Filipenses 4:6-7",
+     "url": "https://pt.coronachur.ch/cast-all-your-anxiety-him-philippians-4",
+     "tipo": "comentario",
+     "nota": "Reconhece que parte do sofrimento emocional pode exigir tratamento e ajuda alem da oracao."
+    },
+    {
+     "titulo": "Working Preacher, comentario a Romanos 8:22-27",
+     "url": "https://www.workingpreacher.org/?p=55756",
+     "tipo": "comentario",
+     "nota": "Nao ficamos sozinhos na espera e na luta; o Espirito intercede com gemidos inarticulados."
+    }
+   ],
+   "risco": "baixo: conselho prudencial.",
+   "mitigacao": "Apresentado como complemento, nao substituto, da fe; sem diagnostico."
+  },
+  {
+   "id": "F11",
+   "cenas": [
+    "S12"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO",
+   "texto": "Dizer a Deus 'eu nao sei orar' e aplicacao de Rm 8:26a (reconhecer o limite da oracao).",
+   "versiculos": [
+    "Romanos 8:26"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Ligonier, A intercessao do Espirito",
+     "url": "https://learn.ligonier.org/devotionals/spirits-intercession",
+     "tipo": "comentario",
+     "nota": "Rm 8:26-27 da animo para as circunstancias presentes; o Espirito intercede com gemidos fundos demais para palavras."
+    },
+    {
+     "titulo": "John Piper, Desiring God: O Espirito nos ajuda na fraqueza",
+     "url": "https://www.desiringgod.org/messages/the-spirit-helps-us-in-our-weakness-part-2",
+     "tipo": "comentario",
+     "nota": "'Gemidos sem palavras'; v.27: quem sonda os coracoes sabe a mente do Espirito."
+    }
+   ],
+   "risco": "baixo: aplicacao do texto.",
+   "mitigacao": ""
+  }
+ ],
+ "omissoes_de_contexto": [
+  {
+   "item": "Rm 8:28 ('todas as coisas cooperam para o bem') e o contexto de sofrimento e esperanca de 8:18-25",
+   "decisao": "aceitavel",
+   "justificativa": "O roteiro foca em 8:26-27; 8:28 tem episodio proprio (FORA DO CONTEXTO) e nao muda o sentido do trecho citado."
+  },
+  {
+   "item": "Debate sobre se os gemidos sao do Espirito ou dos crentes (Piper: o Espirito os registra em nossos coracoes)",
+   "decisao": "aceitavel",
+   "justificativa": "A cena 7 so diz que inexprimiveis nao cabem em palavras; nao toma posicao no debate."
+  },
+  {
+   "item": "Leitura de 8:26 como promessa de alivio da dor",
+   "decisao": "ressalvar",
+   "justificativa": "S09 afirma que Paulo nao promete que a dor passa depressa; S11 acrescenta ajuda humana e profissional."
+  }
+ ],
+ "cenas_hash": {
+  "S01": "899118fbb801dfca",
+  "S02": "68f0629a38409f17",
+  "S03": "ce8d9976c45d8ea9",
+  "S04": "1b3994ca216cac34",
+  "S05": "367f4835ec449d12",
+  "S06": "7782707be88db8e3",
+  "S07": "7e81f04e6ffe0788",
+  "S08": "63ff3d60a2b4b22b",
+  "S09": "456bd8093ebd3ba4",
+  "S10": "23a8e95dfe0cf9ba",
+  "S11": "0fa2f47cab3e4143",
+  "S12": "139949e216b0acd2"
+ }
+}
