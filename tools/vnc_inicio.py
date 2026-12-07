@@ -1,6 +1,7 @@
 """Inicio e fim de sessao em UM comando (economiza tokens; garante que estado, instrucoes e memoria nao fiquem velhos).
   python tools/vnc_inicio.py          painel: estado, gatilhos, pendencias, proximos numeros, musicas livres
   python tools/vnc_inicio.py --fim    confere o fechamento (exit 1 se algo ficou desatualizado)
+  python tools/vnc_inicio.py --tempo 2026-12-07T15:00   rodadas e minutos de CI desde um instante UTC (mede se a meta foi cumprida)
 REGRA: antes de qualquer coisa, ler memoria e instrucoes do projeto (ficam FORA do repo); depois rodar este painel.
 No fim de toda producao: atualizar docs/01, memoria/instrucoes se houve regra nova, neutralizar, rodar --fim."""
 import json, subprocess, sys
@@ -43,6 +44,22 @@ def fim():
     return 1 if prob else 0
 
 
+def tempo(desde=None, n=40):
+    """Mede o custo de CI de uma producao: rodadas e minutos por workflow (gh). Uso: --tempo [AAAA-MM-DDTHH:MM em UTC]. Meta: <= 2 curadorias, ~30 min no total."""
+    from collections import defaultdict
+    out = sh("gh", "run", "list", "--limit", str(n), "--json", "name,createdAt,updatedAt,conclusion")
+    rodadas = json.loads(out or "[]"); ag = defaultdict(lambda: [0, 0.0, 0]); from datetime import datetime as D; sel = 0
+    f = lambda s: D.fromisoformat(s.replace("Z", "+00:00"))
+    for r in rodadas:
+        if desde and r["createdAt"] < desde or r["name"].startswith("VNC Testes"): continue
+        mn = (f(r["updatedAt"]) - f(r["createdAt"])).total_seconds() / 60; a = ag[r["name"]]; a[0] += 1; a[1] += mn; a[2] += r["conclusion"] == "failure"
+        if r["name"].startswith("VNC Curadoria") and mn >= 4: sel += 1
+    tot = 0
+    for k, (c, m, fl) in sorted(ag.items()): print(f"{c:2d}x {m:5.1f} min ({fl} falhas)  {k}"); tot += m
+    print(f"TOTAL CI ~{tot:.0f} min (meta ~30). Selecoes de curadoria (rodadas >= 4 min): {sel} (meta <= 2)")
+    return 0
+
+
 def painel():
     print("== LEIA PRIMEIRO: memoria e instrucoes do projeto (fora do repo), depois este painel ==")
     print("ultimos commits:\n" + sh("git", "log", "--oneline", "-3"))
@@ -57,4 +74,6 @@ def painel():
 
 
 if __name__ == "__main__":
+    if "--tempo" in sys.argv:
+        i = sys.argv.index("--tempo"); sys.exit(tempo(sys.argv[i + 1] if len(sys.argv) > i + 1 else None))
     sys.exit(fim() if "--fim" in sys.argv else painel())

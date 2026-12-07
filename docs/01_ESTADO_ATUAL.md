@@ -15,6 +15,7 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
   - Voz Johnes Bittar 57,3 s (1 geração, 873 créditos), `assets/voice/E20.mp3`. Música Mixkit 797 "Forever in My Heart".
   - Montagem: Runflow 47828396650 (2ª; a 1ª mostrava turistas na cena 9 e foi descartada). 66,8 s, 1080x1920, sha 7496d882…; áudio por máquina APROVADO (−17,1 LUFS, TP −0,9 dB, sem silêncio); alinhamento 2 palavras interpoladas (1 de borda, dentro do limite 3). Frames vistos pela folha de contato (12 cenas + final, sem rosto/texto); áudio NÃO ouvido.
 - DORES DA VIDA 12 – QUANDO A ANSIEDADE APERTA (id interno E21, Filipenses 4:6-7): PRODUZIDO (07/12), aguardando o dono assistir. Não agendado, não publicado.
+  - Custo de CI medido: ~86 min (4 seleções de curadoria); novas travas: título da capa, Pillow na voz, Drive exige pasta completa, `vnc_inicio --tempo`.
   - PENDÊNCIA: `episodes/E21_revisao_independente.json` ficou com hash antigo (só mudou a quebra do título da capa depois da revisão); o gate de pré-voz acusa isso. Decisão do dono: nova rodada do revisor ou aceitar como forma.
   - Texto 139 palavras; dossiê teológico lacrado; revisão independente protocolo v2 APROVADA (rodada 1 reprovada por não abrir a ARA; rodada 2 aprovada com ARA conferida).
   - Curadoria: 12 clipes (run 47860268351, após 2 vetos pela folha). Voz Johnes Bittar 54,67 s (1 geração, 830 créditos), `assets/voice/E21.mp3`. Música Mixkit 18 "Singing Bowl Meditation".

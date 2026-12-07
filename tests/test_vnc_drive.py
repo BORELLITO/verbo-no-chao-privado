@@ -28,3 +28,10 @@ class Plan(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_faltando_detecta_pasta_sem_video():
+    from agents import vnc_drive as D
+    p = {"files": {"video": "a.mp4", "srt": "a.srt", "cover": "a - CAPA.jpg", "posting": "a - LEGENDAS.txt"}}
+    assert D.faltando(["a - CAPA.jpg", "a - LEGENDAS.txt"], p) == ["a.mp4", "a.srt"]
+    assert D.faltando(["a.mp4", "a.srt", "a - CAPA.jpg", "a - LEGENDAS.txt"], p) == []

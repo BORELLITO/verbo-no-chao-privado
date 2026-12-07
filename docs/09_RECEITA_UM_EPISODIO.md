@@ -18,3 +18,8 @@ Meta: ~25-30 min de CI no total (curadoria 1x, voz 1x, runflow 1x). Em 07/12 o D
 Falhas conhecidas e onde ficaram travadas: Pillow na voz (teste), capa larga (capa_check), cover sem build (regra), banco de clipes curto (REFORMULA2; ampliar consultas por cena e registrar nova fonte livre se necessario).
 
 Piso medido (nao encurta sem mexer no motor): curadoria ~8 min (listagens 96 s + avaliacao por cena), build ~7,4 min (cenas 46 s, concat 31 s, master 107 s, ending ~3 min, mais ~45 s imprimindo o video no log). Preset final `medium` crf21: trocar por `fast` economizaria ~1 min, mas muda qualidade: so com decisao do dono.
+
+## Medir e travar (upgrades de 07/12)
+- Custo real de uma producao: `python tools/vnc_inicio.py --tempo <AAAA-MM-DDTHH:MM em UTC do inicio>` (baseline DORES 12: ~86 min, 4 selecoes de curadoria). Meta: <= 2 selecoes e ~30 min.
+- Drive: o upload agora FALHA (`VNC_DRIVE_ALERTA_INCOMPLETO`, exit 6) se a pasta do episodio nao tiver video, srt, capa e legendas de postagem.
+- Fora de escopo ate decisao do dono: preset final `fast` (muda qualidade); curadoria incremental por cena (mexe no coracao do motor, risco de regressao).

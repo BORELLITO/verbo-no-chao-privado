@@ -68,6 +68,11 @@ def rc(args, env):
     return r.stdout
 
 
+def faltando(nomes, p):
+    """Arquivos obrigatorios do episodio que NAO estao na pasta do Drive (video, srt, capa, legendas de postagem)."""
+    return [p["files"][k] for k in ("video", "srt", "cover", "posting") if p["files"][k] not in set(nomes)]
+
+
 def main(ep, build_dir, cover_dir):
     cfg = json.loads(Path(f"episodes/{ep}.json").read_text(encoding="utf8"))
     p = plan(cfg)
@@ -105,6 +110,13 @@ def main(ep, build_dir, cover_dir):
     ids = {d["Name"]: d["ID"] for d in json.loads(rc(["lsjson", "--dirs-only", parent], env) or "[]")}
     fid = ids.get(p["folder"])
     print("VNC_DRIVE_OK", json.dumps({"enviados": sent}, ensure_ascii=False))
+    try:   # trava: a pasta so e entrega se tiver TUDO (aconteceu no DORES 12: Runflow so de capa enviou capa e legendas sem o video)
+        nomes = [d["Name"] for d in json.loads(rc(["lsjson", f"gd:{path}"], env) or "[]")]
+        falta = faltando(nomes, p)
+        if falta:
+            print("VNC_DRIVE_ALERTA_INCOMPLETO", json.dumps(falta, ensure_ascii=False), "- rode o Runflow com gates+build+cover juntos"); return 6
+    except Exception as e:  # noqa
+        print("VNC_DRIVE_AVISO nao consegui listar a pasta para conferir:", repr(e)[:120])
     print("VNC_DRIVE_LINK", f"https://drive.google.com/drive/folders/{fid}" if fid else "(pasta criada; id nao encontrado)")
     return 0
 
