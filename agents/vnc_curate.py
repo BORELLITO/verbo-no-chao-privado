@@ -352,11 +352,15 @@ def run(ep, mode=None):
         veto = {str(x) for x in json.loads((ROOT / "run" / "curate.json").read_text(encoding="utf8")).get("veto", [])}
     except Exception:  # noqa
         veto = set()
+    try:   # select parcial: run/curate.json {"scenes": ["S01","S04"]} refaz SO essas cenas (+ as que tiverem clipe vetado) e mantem as demais do manifesto anterior (iteracao de ~1-3 min em vez de ~10)
+        only_scenes = set(json.loads((ROOT / "run" / "curate.json").read_text(encoding="utf8")).get("scenes", []))
+    except Exception:  # noqa
+        only_scenes = set()
     led, reg = MEM.load(), json.loads((ROOT / "contracts" / "vnc_clip_registry_v1.json").read_text(encoding="utf8"))
     mf_path = ROOT / "episodes" / f"{as_ep}_curadoria_manifest.json"
     # idempotencia: mesma selecao ja reservada/confirmada para este episodio -> reutiliza
     own = [e for e in led["entries"].values() if e["episode"] == as_ep and e["state"] in MEM.ACTIVE]
-    if not dry and mf_path.exists() and len(own) >= PLAN.MIN_CLIPS and os.environ.get("VNC_FORCE_RESELECT") != "1" and not veto:
+    if not dry and mf_path.exists() and len(own) >= PLAN.MIN_CLIPS and os.environ.get("VNC_FORCE_RESELECT") != "1" and not veto and not only_scenes:
         m = json.loads(mf_path.read_text(encoding="utf8"))
         if m.get("status") == "OK" and {(c["source"], str(c["id"])) for c in m["clips"]} <= {(e["source"], e["id"]) for e in own}:
             print("VNC_CURATE_IDEMPOTENT reutilizando selecao reservada", as_ep); return 0
@@ -492,8 +496,23 @@ def run(ep, mode=None):
         list(ex.map(lambda u: pool_for(u), plan))
     print("VNC_TIME listagens", round(time.time() - t0), "s", flush=True)
     by_scene, rej_all, extra = {}, {}, {}
+    prev_clips = {}
+    if only_scenes and mf_path.exists():
+        try:
+            pm = json.loads(mf_path.read_text(encoding="utf8"))
+            if pm.get("status") == "OK":
+                prev_clips = {c["scene"]: c for c in pm["clips"]}
+                only_scenes |= {sc for sc, c in prev_clips.items() if f"{c['source']}:{c['id']}" in veto}
+        except Exception:  # noqa
+            prev_clips = {}
     for unit in plan:
         sid = unit["scene"]
+        if only_scenes and prev_clips.get(sid) and sid not in only_scenes:   # cena mantida: o clipe anterior vira o unico candidato (mesma selecao, sem custo)
+            pc = prev_clips[sid]
+            by_scene[sid] = [{"id": pc["id"], "source": pc["source"], "title": pc["title"], "page": pc["page"], "dur": pc["clip_seconds"], "m": pc["metrics"], "phash": pc["phashes"][0] if pc.get("phashes") else 0,
+                              "phashes": pc["phashes"], "sha256": pc["sha256"], "kw_hit": 1, "mood_range": MOODS[unit["mood"]], "mood_ok": True, "preview": pc["preview_url"], "vision": pc.get("vision"),
+                              "entry": {"source": pc["source"], "id": pc["id"], "title": pc["title"], "page": pc["page"], "preview": pc["preview_url"]}, "score": (pc.get("scores") or {}).get("unary", 1.0)}]
+            rej_all[sid] = []; print("VNC_CURATE_MANTIDA", sid, pc["source"], pc["id"], flush=True); continue
         pool = pool_for(unit)
         cands, rej = evaluate(unit, pool, 30)
         if len(cands) < 3:  # reformulacao automatica: consultas do arco padrao + clima, mais candidatos (1 rodada)
