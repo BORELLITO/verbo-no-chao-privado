@@ -1,0 +1,154 @@
+{
+ "episode": "E23",
+ "referencia": "1 Coríntios 10:13",
+ "pesquisado_em": "2026-12-07",
+ "revisor": "agente-teologico (Claude); comentários Crossway e Enduring Word consultados em 07/12/2026; revisão independente em arquivo próprio",
+ "parecer": "APROVADO",
+ "posicoes_adotadas": {
+  "limite": "1Co 10:13 trata de tentação. O roteiro não diz que o sofrimento é sempre suportável, não culpa quem está no limite e orienta a pedir ajuda."
+ },
+ "autoria_consenso": [
+  "Paulo"
+ ],
+ "alegacoes": [
+  {
+   "id": "F01",
+   "cenas": [
+    "S02",
+    "S03",
+    "S04"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "1Co 10:13 fala de tentação e é citado como se falasse de qualquer fardo.",
+   "versiculos": [
+    "1 Coríntios 10:13"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Bíblia Online (SBB), ARA",
+     "url": "https://www.bibliaonline.com.br/ara+asv+niv/1co/10/13",
+     "tipo": "texto biblico",
+     "nota": "Texto de 1Co 10:13."
+    }
+   ],
+   "risco": "baixo: texto literal",
+   "mitigacao": ""
+  },
+  {
+   "id": "F02",
+   "cenas": [
+    "S04",
+    "S05",
+    "S06"
+   ],
+   "tipo": "interpretativa",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "O contexto é a queda de Israel no deserto; a saída é para suportar a tentação sem cair.",
+   "versiculos": [
+    "1 Coríntios 10:1-13"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Crossway, What does 1 Corinthians 10:13 mean?",
+     "url": "https://crossway.org/articles/what-does-1-corinthians-1013-mean",
+     "tipo": "comentario",
+     "nota": "O versículo trata de fidelidade de Deus na tentação, não de sofrimento em geral; saída é perseverar; contexto de Israel no deserto."
+    },
+    {
+     "titulo": "Enduring Word (Guzik), 1 Corinthians 10",
+     "url": "https://enduringword.com/?p=2356",
+     "tipo": "comentario",
+     "nota": "10:1-13 alerta contra a autoconfiança com o exemplo de Israel; a saída não é fugir de toda tentação, é poder suportá-la."
+    }
+   ],
+   "risco": "medio: há quem aplique o versículo também a provações (a palavra grega admite 'prova').",
+   "mitigacao": "O roteiro afirma o foco do parágrafo (tentação) sem negar que Deus ajude na dor, e não discute o grego."
+  },
+  {
+   "id": "F03",
+   "cenas": [
+    "S07",
+    "S09"
+   ],
+   "tipo": "interpretativa",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Em 2Co 1:8-9 Paulo conta tribulação acima das suas forças e que isso o levou a não confiar em si, mas em Deus.",
+   "versiculos": [
+    "2 Coríntios 1:8",
+    "2 Coríntios 1:9"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Bíblia Online, 2Co 1:8",
+     "url": "https://www.bibliaonline.com.br/ara/2co/1/8",
+     "tipo": "texto biblico",
+     "nota": "2Co 1:8-9"
+    },
+    {
+     "titulo": "Enduring Word, 2 Corinthians 1",
+     "url": "https://enduringword.com/bible-commentary/2-corinthians-1/",
+     "tipo": "comentario",
+     "nota": "Paulo foi pressionado além das forças para confiar em Deus."
+    }
+   ],
+   "risco": "baixo",
+   "mitigacao": "Cita a experiência de Paulo sem prometer que toda dor tem a mesma lição imediata."
+  },
+  {
+   "id": "F04",
+   "cenas": [
+    "S08",
+    "S10",
+    "S11",
+    "S12"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Sentir o peso grande demais não prova fé pequena; pedir ajuda e levar as cargas uns dos outros (Gl 6:2).",
+   "versiculos": [
+    "Gálatas 6:2"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Bíblia Online, Gl 6:2",
+     "url": "https://www.bibliaonline.com.br/ara/gl/6/2",
+     "tipo": "texto biblico",
+     "nota": "Gl 6:2"
+    }
+   ],
+   "risco": "medio: público pode estar em sofrimento sério.",
+   "mitigacao": "Não culpa, não promete alívio, orienta procurar alguém de confiança e a legenda informa o CVV 188."
+  }
+ ],
+ "omissoes_de_contexto": [
+  {
+   "item": "Questão da carne sacrificada a ídolos (1Co 8-10)",
+   "decisao": "aceitavel",
+   "justificativa": "O roteiro cita o alerta com Israel; detalhar os ídolos excederia 70 s e não muda a conclusão."
+  },
+  {
+   "item": "Palavra grega para tentação também significa provação",
+   "decisao": "aceitavel",
+   "justificativa": "O parágrafo trata de cair no erro; o roteiro não nega a ajuda de Deus nas provações da vida."
+  }
+ ],
+ "cenas_hash": {
+  "S01": "80380aff9f6ab5a1",
+  "S02": "dbda90d8233eb0e9",
+  "S03": "67fd93e7cb109329",
+  "S04": "f16934a4dca88d3d",
+  "S05": "d4d515e2a8c4a909",
+  "S06": "5f9c5ccd06f58b2b",
+  "S07": "8628a66b2ccca6f5",
+  "S08": "87063681b7d89adb",
+  "S09": "0845e28f329e2bb0",
+  "S10": "45d1c40dbfbccfed",
+  "S11": "67735399cc12ba12",
+  "S12": "ff36e191a15a6b34"
+ }
+}

@@ -37,8 +37,9 @@ Próximo: DORES DA VIDA 14 (horário fixo 12:00 BRT)
 | FORA DO CONTEXTO 7 | A VERDADE LIBERTA | João 8:32 | E17 |
 | FORA DO CONTEXTO 8 | PEDI, BUSCAI | Mateus 7:7 | E18 |
 | FORA DO CONTEXTO 9 | ENSINA A CRIANÇA | Provérbios 22:6 | E20 |
+| FORA DO CONTEXTO 10 | ALÉM DAS FORÇAS | 1 Coríntios 10:13 | E23 |
 
-Próximo: FORA DO CONTEXTO 10 (horário fixo 19:00 BRT)
+Próximo: FORA DO CONTEXTO 11 (horário fixo 19:00 BRT)
 
 ## Padrão de nomes no Drive
 
