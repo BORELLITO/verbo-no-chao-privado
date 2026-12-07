@@ -33,3 +33,5 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 3. Revalidar o estado real das 4 redes (títulos em MAIÚSCULAS com emoji; rótulo de IA) — só leitura.
 4. Mover pastas já postadas do ESTOQUE para POSTADOS (com liberação).
 5. Estoque novo (DORES 12, FORA 10…) só quando o dono pedir; um vídeo por vez.
+
+- 07/12 11:35: pontuacao ARA de Provérbios 22:6 (FORA 9) CONFERIDA em bibliaonline.com.br/ara+jps (SBB): igual ao contrato. Pendencia fechada.
