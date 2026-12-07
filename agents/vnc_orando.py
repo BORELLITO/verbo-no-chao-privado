@@ -142,15 +142,19 @@ def modo_fb(cfg):
 
 
 def modo_drive(i, cfg):
-    """Copia mp4, capa e legendas para Drive/VERBO NO CHAO/POSTADOS/QUADRO - ORANDO COM O VERBO/<pasta> (so o dono ve; nada publicado)."""
+    """Copia mp4, capa e legendas para Drive/VERBO NO CHAO/ESTOQUE/QUADRO - ORANDO COM O VERBO/<pasta> (episodio novo nasce em ESTOQUE; "destino":"POSTADOS" so depois de publicado nas 4 redes). "corrigir_postados": true move do POSTADOS para o ESTOQUE uma pasta gravada errada."""
     from agents import vnc_drive as d
     if cfg.get("liberado_pelo_dono") is not True:
         raise OrandoError("BLOQUEADO: falta liberado_pelo_dono=true")
     if not all(os.environ.get(k) for k in ("GDRIVE_CLIENT_ID", "GDRIVE_CLIENT_SECRET", "GDRIVE_REFRESH_TOKEN")):
         raise OrandoError("segredos GDRIVE_* ausentes")
     p = pacote(i)
-    pasta = f"{d.ROOT_NAME}/POSTADOS/QUADRO - ORANDO COM O VERBO/{p['pasta']}"
+    dest = "POSTADOS" if cfg.get("destino") == "POSTADOS" else d.ESTOQUE
+    pasta = f"{d.ROOT_NAME}/{dest}/QUADRO - ORANDO COM O VERBO/{p['pasta']}"
     env = d.rclone_env()
+    if cfg.get("corrigir_postados") and dest == d.ESTOQUE:
+        d.rc(["mkdir", f"gd:{d.ROOT_NAME}/{d.ESTOQUE}/QUADRO - ORANDO COM O VERBO"], env)
+        d.rc(["moveto", f"gd:{d.ROOT_NAME}/POSTADOS/QUADRO - ORANDO COM O VERBO/{p['pasta']}", f"gd:{pasta}"], env)
     texto = "\n\n".join(f"== {r.upper()} ==\n{p['titulo'] if r != 'tiktok' else ''}\n{legenda(r, p)}".replace("\n\n\n", "\n") for r in ("tiktok", "instagram", "youtube", "facebook"))
     with tempfile.TemporaryDirectory() as t:
         arq = baixar_video(p, t + "/r")
@@ -159,7 +163,7 @@ def modo_drive(i, cfg):
         d.rc(["copyto", str(ROOT / p["capa"]), f"gd:{pasta}/{p['pasta']} - CAPA.jpg"], env)
         tx = Path(t) / "leg.txt"; tx.write_text(texto, encoding="utf8")
         d.rc(["copyto", str(tx), f"gd:{pasta}/{p['pasta']} - LEGENDAS DE POSTAGEM.txt"], env)
-        ids = {x["Name"]: x["ID"] for x in json.loads(d.rc(["lsjson", "--dirs-only", f"gd:{d.ROOT_NAME}/POSTADOS/QUADRO - ORANDO COM O VERBO"], env) or "[]")}
+        ids = {x["Name"]: x["ID"] for x in json.loads(d.rc(["lsjson", "--dirs-only", f"gd:{d.ROOT_NAME}/{dest}/QUADRO - ORANDO COM O VERBO"], env) or "[]")}
     return {"id": i, "pasta": pasta, "arquivos": 3, "link": f"https://drive.google.com/drive/folders/{ids.get(p['pasta'])}" if ids.get(p["pasta"]) else "(id nao encontrado)"}
 
 
