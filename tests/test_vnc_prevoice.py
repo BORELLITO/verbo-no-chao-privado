@@ -64,3 +64,10 @@ def test_prompt_traz_checklist_e_ara():
 
 def test_gate_completo_e20_fecha():
     errs, info = PV.gate("E20"); assert errs == [], errs
+
+
+def test_workflow_voz_instala_pillow():
+    # o pre-voz simula legendas por pixel e exige Pillow no runner da voz
+    from pathlib import Path
+    y = (Path(__file__).resolve().parents[1] / ".github/workflows/vnc-voice.yml").read_text(encoding="utf-8")
+    assert "pillow" in y.lower()
