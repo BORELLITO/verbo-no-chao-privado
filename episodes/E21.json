@@ -757,14 +757,17 @@
    "block": "reflection",
    "text": "É entregar a Deus o que pesa, uma preocupação por vez.",
    "visual": {
-    "meaning": "gotas de orvalho em folhas",
-    "meaning_en": "dew on leaves",
+    "meaning": "cachoeira suave na floresta",
+    "meaning_en": "small waterfall forest",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "dew on leaves",
-     "water drops leaf",
-     "morning dew grass"
+     "waterfall forest",
+     "small waterfall",
+     "stream rocks",
+     "river rapids forest",
+     "waterfall rocks",
+     "creek forest"
     ],
     "prefer": [
      "clouds",
@@ -922,7 +925,11 @@
     "queries": [
      "sunrise over mountains",
      "dawn mountains timelapse",
-     "sun rays clouds"
+     "sun rays clouds",
+     "sunrise sky clouds",
+     "golden hour mountains",
+     "sun over clouds",
+     "sunrise horizon"
     ],
     "prefer": [
      "clouds",

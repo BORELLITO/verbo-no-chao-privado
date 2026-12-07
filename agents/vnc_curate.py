@@ -473,6 +473,9 @@ def run(ep, mode=None):
             fb = [q for s in tpl if s["id"] == sid for q in s["queries"]] + [q for t in PLAN.LEX if True for q in t[1] if t[3] == unit["mood"]]
             pool2 = pool_for(unit, fb[:10]); c2, r2 = evaluate(unit, pool2, 45); cands = c2; rej += r2
             print("VNC_CURATE_REFORMULA", sid, "candidatos agora", len(cands))
+            if not cands and len(fb) > 10:   # 2a rodada so se ainda ZERO: consultas mais amplas do clima, em vez de bloquear e custar outra rodada de CI (~15 min)
+                pool3 = pool_for(unit, fb[10:26]); c3, r3 = evaluate(unit, pool3, 45); cands = c3; rej += r3
+                print("VNC_CURATE_REFORMULA2", sid, "candidatos agora", len(cands))
         by_scene[sid] = cands; rej_all[sid] = rej
         print("VNC_TIME cena", sid, round(time.time() - t0), "s", flush=True)
         print("VNC_CURATE_SCENE", sid, unit["mood"], unit["interpretation"], "pool", len(pool), "candidatos", len(cands), [c["id"] for c in cands[:6]], "rej", rej[:3], flush=True)
