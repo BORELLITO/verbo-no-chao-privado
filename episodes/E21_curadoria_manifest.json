@@ -1,6 +1,6 @@
 {
  "episode": "E21",
- "run_id": "47857241249",
+ "run_id": "47860268351",
  "engine_version": "vnc-curadoria-2.0",
  "dry_run": false,
  "status": "OK",
@@ -841,13 +841,16 @@
    "end": 55.0,
    "duration": 5.23,
    "duration_source": "estimativa_palavras",
-   "meaning": "gotas de orvalho em folhas",
+   "meaning": "cachoeira suave na floresta",
    "emotion": "arco_padrao",
    "mood": "mid",
    "queries": [
-    "dew on leaves",
-    "water drops leaf",
-    "morning dew grass",
+    "waterfall forest",
+    "small waterfall",
+    "stream rocks",
+    "river rapids forest",
+    "waterfall rocks",
+    "creek forest",
     "hands",
     "hand",
     "praying",
@@ -1036,6 +1039,10 @@
     "sunrise over mountains",
     "dawn mountains timelapse",
     "sun rays clouds",
+    "sunrise sky clouds",
+    "golden hour mountains",
+    "sun over clouds",
+    "sunrise horizon",
     "lake",
     "valley",
     "river",
@@ -1117,25 +1124,25 @@
  "clips": [
   {
    "scene": "S01",
-   "source": "wikimedia",
-   "id": "commons-149441262",
-   "title": "20240616 raindrops roof basilica panewniki",
-   "page": "https://commons.wikimedia.org/wiki/File:20240616_Raindrops_roof_basilica_Panewniki.webm",
-   "preview_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/20240616_Raindrops_roof_basilica_Panewniki.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "hd_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/20240616_Raindrops_roof_basilica_Panewniki.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "license": "CC0/Dominio publico (Wikimedia Commons)",
+   "source": "mixkit",
+   "id": "7098",
+   "title": "raindrops on a leaf",
+   "page": "https://mixkit.co/free-stock-video/raindrops-on-a-leaf-7098/",
+   "preview_url": "https://assets.mixkit.co/videos/7098/7098-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/7098/7098-720.mp4",
+   "license": "Mixkit Stock Video Free License",
    "license_ok": true,
-   "license_evidence": "extmetadata do Commons: cc0",
+   "license_evidence": "pagina cita 'Stock Video Free License'",
    "interval": [
     0,
     9.0
    ],
-   "clip_seconds": 15.8,
-   "sha256": "7b782c29aea63d6578072093720b5705bb26becb8edd96839ec1fa9d99e19ab1",
+   "clip_seconds": 18.0,
+   "sha256": "60c23951ba40829b4c1775c36a2fa04c95728c2e1a9e1c6ce0d38fdc2c001ceb",
    "phashes": [
-    17146596893717468539,
-    17148848692994282875,
-    17146596893113464187
+    16701476832570058278,
+    16701476832572155430,
+    16701547201297458726
    ],
    "segment": {
     "start": 0.0,
@@ -1143,30 +1150,29 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima dark (brilho 94.9), movimento 2.55, palavras-chave 2, interpretacao=claude",
+   "justification": "clima dark (brilho 58.4), movimento 6.32, palavras-chave 2, interpretacao=claude",
    "scores": {
-    "unary": 3.273,
-    "clip_sem": 0.0059
+    "unary": 2.957,
+    "clip_sem": 0.0015
    },
    "vision": {
-    "sem": 0.0059,
+    "sem": 0.0015,
     "neg": {
-     "people": 0.0762,
-     "city": 0.0262,
-     "indoor": 0.7752,
-     "text": 0.0003,
-     "cgi": 0.1163
+     "people": 0.0279,
+     "city": 0.0319,
+     "indoor": 0.548,
+     "text": 0.0021,
+     "cgi": 0.3886
     }
    },
    "metrics": {
-    "brightness": 94.9,
-    "cut_ratio": 2.15,
-    "motion": 2.55,
-    "saturation": 80.2,
-    "sharp": 15.49
+    "brightness": 58.4,
+    "cut_ratio": 1.72,
+    "motion": 6.32,
+    "saturation": 175.8,
+    "sharp": 9.03
    },
    "alternatives": [
-    "mixkit:7098",
     "wikimedia:commons-69509923"
    ]
   },
@@ -1321,9 +1327,9 @@
    },
    "metrics": {
     "brightness": 72.9,
-    "saturation": 43.9,
-    "motion": 1.06,
     "cut_ratio": 0.85,
+    "motion": 1.06,
+    "saturation": 43.9,
     "sharp": 18.65
    },
    "alternatives": [
@@ -1388,11 +1394,11 @@
   {
    "scene": "S06",
    "source": "mixkit",
-   "id": "9957",
-   "title": "dry leaves fall into the stream in autumn forest",
-   "page": "https://mixkit.co/free-stock-video/dry-leaves-fall-into-the-stream-in-autumn-forest-9957/",
-   "preview_url": "https://assets.mixkit.co/videos/9957/9957-360.mp4",
-   "hd_url": "https://assets.mixkit.co/videos/9957/9957-720.mp4",
+   "id": "15286",
+   "title": "natural stream through a forest",
+   "page": "https://mixkit.co/free-stock-video/natural-stream-through-a-forest-15286/",
+   "preview_url": "https://assets.mixkit.co/videos/15286/15286-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/15286/15286-720.mp4",
    "license": "Mixkit Stock Video Free License",
    "license_ok": true,
    "license_evidence": "pagina cita 'Stock Video Free License'",
@@ -1400,12 +1406,12 @@
     0,
     9.0
    ],
-   "clip_seconds": 16.0,
-   "sha256": "375e6507fa988ccbeee10a61cff61e4668ee92b67e6950d6b677cb71700cea72",
+   "clip_seconds": 16.3,
+   "sha256": "7ae87cd2fd0036bcdb1e34bb59609e4a309627e263bdacc60fa658f8250f6da7",
    "phashes": [
-    11687460415414563128,
-    11687460415414563128,
-    11705474813924045112
+    13329560304978654856,
+    13329560304978654344,
+    13311545906469172872
    ],
    "segment": {
     "start": 24.62,
@@ -1413,30 +1419,30 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima mid (brilho 107.7), movimento 3.67, palavras-chave 1, interpretacao=claude",
+   "justification": "clima mid (brilho 92.2), movimento 4.18, palavras-chave 1, interpretacao=claude",
    "scores": {
-    "unary": 3.354,
-    "clip_sem": 0.0018
+    "unary": 3.319,
+    "clip_sem": 0.0325
    },
    "vision": {
-    "sem": 0.0018,
+    "sem": 0.0325,
     "neg": {
-     "people": 0.0284,
-     "city": 0.0443,
-     "indoor": 0.5945,
+     "people": 0.0753,
+     "city": 0.2826,
+     "indoor": 0.4214,
      "text": 0.0001,
-     "cgi": 0.3309
+     "cgi": 0.1881
     }
    },
    "metrics": {
-    "brightness": 107.7,
-    "cut_ratio": 1.36,
-    "motion": 3.67,
-    "saturation": 60.6,
-    "sharp": 43.69
+    "brightness": 92.2,
+    "cut_ratio": 1.54,
+    "motion": 4.18,
+    "saturation": 83.2,
+    "sharp": 41.01
    },
    "alternatives": [
-    "mixkit:15286",
+    "mixkit:9957",
     "mixkit:26989",
     "mixkit:8623",
     "mixkit:9855"
@@ -1445,11 +1451,11 @@
   {
    "scene": "S07",
    "source": "mixkit",
-   "id": "3357",
-   "title": "canadian mountain peak environment",
-   "page": "https://mixkit.co/free-stock-video/canadian-mountain-peak-environment-3357/",
-   "preview_url": "https://assets.mixkit.co/videos/3357/3357-360.mp4",
-   "hd_url": "https://assets.mixkit.co/videos/3357/3357-1080.mp4",
+   "id": "19510",
+   "title": "white clouds in motion in a blue sky",
+   "page": "https://mixkit.co/free-stock-video/white-clouds-in-motion-in-a-blue-sky-19510/",
+   "preview_url": "https://assets.mixkit.co/videos/19510/19510-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/19510/19510-720.mp4",
    "license": "Mixkit Stock Video Free License",
    "license_ok": true,
    "license_evidence": "pagina cita 'Stock Video Free License'",
@@ -1457,12 +1463,12 @@
     0,
     10.0
    ],
-   "clip_seconds": 12.8,
-   "sha256": "28d769e967af2b141b817178e082147f60f55f2cf68bf72092cf053a66a93a5a",
+   "clip_seconds": 14.2,
+   "sha256": "d3e71ae37b6408f1ac5855ce34f028d2e18eb3ec6ef30c617633c7a6a87b1699",
    "phashes": [
-    11870557249340728364,
-    11870557249340728428,
-    11870522064968639532
+    14678481196653251075,
+    6465040828897168171,
+    4817858401655885211
    ],
    "segment": {
     "start": 31.0,
@@ -1470,30 +1476,29 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima bright (brilho 132.9), movimento 0.64, palavras-chave 2, interpretacao=claude",
+   "justification": "clima bright (brilho 153.1), movimento 9.33, palavras-chave 2, interpretacao=claude",
    "scores": {
-    "unary": 3.253,
-    "clip_sem": 0.001
+    "unary": 3.263,
+    "clip_sem": 0.0006
    },
    "vision": {
-    "sem": 0.001,
+    "sem": 0.0006,
     "neg": {
-     "people": 0.0293,
-     "city": 0.0023,
-     "indoor": 0.4139,
-     "text": 0.0023,
-     "cgi": 0.5512
+     "people": 0.115,
+     "city": 0.076,
+     "indoor": 0.6569,
+     "text": 0.0004,
+     "cgi": 0.1512
     }
    },
    "metrics": {
-    "brightness": 132.9,
-    "cut_ratio": 1.05,
-    "motion": 0.64,
-    "saturation": 30.9,
-    "sharp": 43.19
+    "brightness": 153.1,
+    "cut_ratio": 1.09,
+    "motion": 9.33,
+    "saturation": 115.7,
+    "sharp": 10.35
    },
    "alternatives": [
-    "mixkit:19510",
     "mixkit:3142",
     "mixkit:32600"
    ]
@@ -1608,11 +1613,11 @@
   {
    "scene": "S10",
    "source": "mixkit",
-   "id": "51031",
-   "title": "drops of water falling from the leaf of a flower",
-   "page": "https://mixkit.co/free-stock-video/drops-of-water-falling-from-the-leaf-of-a-flower-51031/",
-   "preview_url": "https://assets.mixkit.co/videos/51031/51031-360.mp4",
-   "hd_url": "https://assets.mixkit.co/videos/51031/51031-1080.mp4",
+   "id": "27149",
+   "title": "crock pot atop a small rock waterfall",
+   "page": "https://mixkit.co/free-stock-video/crock-pot-atop-a-small-rock-waterfall-27149/",
+   "preview_url": "https://assets.mixkit.co/videos/27149/27149-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/27149/27149-720.mp4",
    "license": "Mixkit Stock Video Free License",
    "license_ok": true,
    "license_evidence": "pagina cita 'Stock Video Free License'",
@@ -1620,12 +1625,12 @@
     0,
     9.0
    ],
-   "clip_seconds": 9.6,
-   "sha256": "33a22bfde11598cdb9cd89ec15a421097a8b7ea45ad39cc991a8679c2257bf80",
+   "clip_seconds": 15.5,
+   "sha256": "eae424edb5ff7cc639364e5b3e670eb765fac68d702ed8802ab914a3c6d3b13c",
    "phashes": [
-    12080773542800428681,
-    12369004193846824841,
-    12367913478312070857
+    8332657406873166692,
+    8332657409020650340,
+    8332727775608955748
    ],
    "segment": {
     "start": 49.77,
@@ -1633,29 +1638,34 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima mid (brilho 70.1), movimento 1.44, palavras-chave 1, interpretacao=claude",
+   "justification": "clima mid (brilho 101.7), movimento 7.75, palavras-chave 1, interpretacao=claude",
    "scores": {
-    "unary": 2.319,
-    "clip_sem": 0.0323
+    "unary": 3.178,
+    "clip_sem": 0.0079
    },
    "vision": {
-    "sem": 0.0323,
+    "sem": 0.0079,
     "neg": {
-     "people": 0.1015,
-     "city": 0.0071,
-     "indoor": 0.753,
-     "text": 0.0014,
-     "cgi": 0.1047
+     "people": 0.2921,
+     "city": 0.0369,
+     "indoor": 0.5293,
+     "text": 0.0002,
+     "cgi": 0.1335
     }
    },
    "metrics": {
-    "brightness": 70.1,
-    "cut_ratio": 1.66,
-    "motion": 1.44,
-    "saturation": 164.7,
-    "sharp": 3.85
+    "brightness": 101.7,
+    "saturation": 120.8,
+    "motion": 7.75,
+    "cut_ratio": 1.1,
+    "sharp": 27.41
    },
-   "alternatives": []
+   "alternatives": [
+    "mixkit:16919",
+    "mixkit:15277",
+    "mixkit:19699",
+    "mixkit:18687"
+   ]
   },
   {
    "scene": "S11",
@@ -1715,25 +1725,25 @@
   },
   {
    "scene": "S12",
-   "source": "wikimedia",
-   "id": "commons-187354065",
-   "title": "stone heel overlook view of the grand valley in colorado",
-   "page": "https://commons.wikimedia.org/wiki/File:Stone_Heel_Overlook_view_of_the_Grand_Valley_in_Colorado.webm",
-   "preview_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Stone_Heel_Overlook_view_of_the_Grand_Valley_in_Colorado.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "hd_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Stone_Heel_Overlook_view_of_the_Grand_Valley_in_Colorado.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "license": "CC0/Dominio publico (Wikimedia Commons)",
+   "source": "mixkit",
+   "id": "6741",
+   "title": "afternoon sky with sun and moving clouds",
+   "page": "https://mixkit.co/free-stock-video/afternoon-sky-with-sun-and-moving-clouds-6741/",
+   "preview_url": "https://assets.mixkit.co/videos/6741/6741-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/6741/6741-720.mp4",
+   "license": "Mixkit Stock Video Free License",
    "license_ok": true,
-   "license_evidence": "extmetadata do Commons: public domain",
+   "license_evidence": "pagina cita 'Stock Video Free License'",
    "interval": [
     0,
     14.0
    ],
-   "clip_seconds": 21.3,
-   "sha256": "1a07e8856bba9871df6a66bb8c5ba7de7b9dd1913ea622933db3565fba208bba",
+   "clip_seconds": 20.2,
+   "sha256": "49050cb956b754bd653af10014f24516bb026ee0528af7bc4d2e5796b3563557",
    "phashes": [
-    17361650207694009337,
-    16209001244006982897,
-    9721012068230927239
+    13707946204391993392,
+    17022543336637526200,
+    3631031857210994704
    ],
    "segment": {
     "start": 61.0,
@@ -1741,27 +1751,27 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima bright (brilho 139.7), movimento 12.11, palavras-chave 1, interpretacao=claude",
+   "justification": "clima bright (brilho 128.2), movimento 11.24, palavras-chave 2, interpretacao=claude",
    "scores": {
-    "unary": 2.52,
-    "clip_sem": 0.0416
+    "unary": 2.998,
+    "clip_sem": 0.0113
    },
    "vision": {
-    "sem": 0.0416,
+    "sem": 0.0113,
     "neg": {
-     "people": 0.1651,
-     "city": 0.0309,
-     "indoor": 0.7011,
-     "text": 0.0002,
-     "cgi": 0.061
+     "people": 0.2309,
+     "city": 0.016,
+     "indoor": 0.6757,
+     "text": 0.0012,
+     "cgi": 0.0649
     }
    },
    "metrics": {
-    "brightness": 139.7,
-    "cut_ratio": 1.29,
-    "motion": 12.11,
-    "saturation": 56.2,
-    "sharp": 16.19
+    "brightness": 128.2,
+    "cut_ratio": 1.19,
+    "motion": 11.24,
+    "saturation": 55.7,
+    "sharp": 11.55
    },
    "alternatives": []
   }
@@ -1831,7 +1841,7 @@
   "aprovacao_estetica_humana": "NAO_VERIFICADA",
   "manifest_errors": []
  },
- "sequence_utility": 32.153,
+ "sequence_utility": 31.904,
  "trace": {
   "beam": 400,
   "weights": {
