@@ -415,12 +415,16 @@
     "queries": [
      "desert",
      "dunes",
-     "sand"
+     "sand",
+     "fog",
+     "hills"
     ],
     "prefer": [
      "desert",
      "dunes",
-     "sand"
+     "sand",
+     "fog",
+     "hills"
     ],
     "avoid": [
      "airplane",
@@ -483,6 +487,7 @@
      "village",
      "wildfire",
      "window",
+     "winter",
      "wire",
      "woman",
      "young"
