@@ -1,0 +1,42 @@
+{
+ "episode": "E23",
+ "protocolo": "v2",
+ "roteiro_sha": "05a925bbe7c64fc5",
+ "cenas_sha": {
+  "S01": "80380aff9f6a",
+  "S02": "dbda90d8233e",
+  "S03": "67fd93e7cb10",
+  "S04": "f16934a4dca8",
+  "S05": "d4d515e2a8c4",
+  "S06": "5f9c5ccd06f5",
+  "S07": "8628a66b2ccc",
+  "S08": "84eaf5b396b7",
+  "S09": "0845e28f329e",
+  "S10": "45d1c40dbfbc",
+  "S11": "67735399cc12",
+  "S12": "ff36e191a15a"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "subagente-independente ad2260b2",
+ "ara": {
+  "ref": "1 Coríntios 10:13",
+  "texto": "Não vos sobreveio tentação que não fosse humana; mas Deus é fiel e não permitirá que sejais tentados além das vossas forças; pelo contrário, juntamente com a tentação, vos proverá livramento, de sorte que a possais suportar.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara+asv+niv/1co/10/13"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S03",
+   "texto": "Não vos sobreveio tentação que não fosse humana; mas Deus é fiel e não permitirá que sejais tentados além das vossas forças; pelo contrário, juntamente com a tentação, vos proverá livramento, de sorte que a possais suportar.",
+   "conferida": true
+  },
+  {
+   "cena": "S01",
+   "texto": "Disseram a você que Deus não dá fardo pesado demais?",
+   "conferida": true
+  }
+ ],
+ "nota": ""
+}
