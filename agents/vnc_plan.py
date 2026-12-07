@@ -83,7 +83,7 @@ def build_plan(cfg, arc_template, scene_seconds=None):
     return plan, diag
 
 
-GLOBAL_AVOID = ["satellite", "cira", "labels", "casserole", "cooking", "campfire", "kitchen", "trawler", "fishing", "diving", "drone-footage-of-a-city"]   # licoes do DORES 13: satelite rotulado, panela em fogueira, traineira
+GLOBAL_AVOID = ["satellite", "cira", "labels", "casserole", "cooking", "campfire", "kitchen", "trawler", "fishing"]   # licoes do DORES 13: satelite rotulado, panela em fogueira, traineira
 
 
 def scene_prefer(v, base, lex):

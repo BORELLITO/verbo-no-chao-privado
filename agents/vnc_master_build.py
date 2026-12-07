@@ -307,9 +307,19 @@ def build_whisper_timing(cfg, adur, caps, report):
     """Episodios novos: tempo das palavras = Whisper small (+ conferencia com base) alinhado ao roteiro das 12 cenas."""
     from agents.e01_v2_caption_pipeline import make_cues, export_ass, export_srt
     canon, first = vnc_align.words_from_scenes(cfg["scenes"])
-    ip = " ".join(sc["text"] for sc in cfg["scenes"]) if cfg.get("asr_prompt", True) else None  # asr_prompt opcional: roteiro como dica ao Whisper (palavras raras, ex.: inexprimiveis); portoes inalterados
-    small = vnc_align.transcribe(WORK / "voice.mp3", "small", ip); base = vnc_align.transcribe(WORK / "voice.mp3", "base", ip)
-    ws, sm = vnc_align.align(canon, small, adur); wb, _ = vnc_align.align(canon, base, adur, strict=False)
+    # Whisper SEM dica primeiro (a dica com o roteiro inteiro faria o ASR "confirmar" palavras que a voz nao disse e enfraqueceria o portao). So se o alinhamento estrito falhar,
+    # repete com dica de VOCABULARIO: apenas palavras raras (>=10 letras) do roteiro, e registra no relatorio.
+    small = vnc_align.transcribe(WORK / "voice.mp3", "small"); base = vnc_align.transcribe(WORK / "voice.mp3", "base")
+    try:
+        ws, sm = vnc_align.align(canon, small, adur)
+    except vnc_align.AlignError as err:
+        raras = sorted({w for sc in cfg["scenes"] for w in re.findall(r"[A-Za-zÀ-ÿ]{10,}", sc["text"])})
+        if not raras: raise
+        hint = "Vocabulário: " + ", ".join(raras) + "."
+        print("VNC_ASR_HINT retry com vocabulario raro", raras, "motivo:", str(err)[:120])
+        small = vnc_align.transcribe(WORK / "voice.mp3", "small", hint); base = vnc_align.transcribe(WORK / "voice.mp3", "base", hint)
+        ws, sm = vnc_align.align(canon, small, adur); report["asr_hint"] = raras
+    wb, _ = vnc_align.align(canon, base, adur, strict=False)
     report["align"] = {**sm, "cross_check": vnc_align.cross_check(ws, wb)}
     if sm.get("trailing_interpolated"):   # final omitido pelo ASR: tempo MEDIDO na energia da voz, nao estimado
         smp, sr = vnc_align.decode_mono16k(WORK / "voice.mp3")

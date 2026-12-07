@@ -424,11 +424,26 @@ def run(ep, mode=None):
         return e["id"] if e["source"] == "mixkit" else f"{e['source']}:{e['id']}"
     def evaluate(unit, pool, n):
         ranked = sorted(pool.values(), key=lambda e: -e["kw_hit"]); cnt, top = {}, []
+        pre_rej = []   # pre-filtro GRATIS: clipes ja medidos (cache) e reprovados pelas mesmas regras nao ocupam as vagas do top-N (antes, 30 vagas por cena iam para clipes sabidamente ruins)
+        _th = SEL.themes_of(list(unit["queries"]) + list(unit["prefer"])); keep = []
+        for e in ranked:
+            a0 = cache["metrics"].get(mkey(e))
+            if a0 and "phashes" in a0 and "m" in a0:
+                w0 = reject_reason(a0["m"], unit["mood"], unit["min_seconds"], a0["dur"], a0["w"], a0["h"])
+                if not w0 and not narrative_ok(SEL.title_themes(e["title"]), _th):
+                    w0 = "sem correspondencia narrativa minima"
+                if not w0:
+                    w0 = "; ".join(MEM.conflicts({"source": e["source"], "id": e["id"], "title": e["title"], "sha256": a0["sha256"], "phashes": a0["phashes"]}, as_ep, led, reg)) or None
+                    if w0: w0 = "antirrepeticao: " + w0
+                if w0:
+                    pre_rej.append([f"{e['source']}:{e['id']}", w0]); continue
+            keep.append(e)
+        ranked = keep
         for e in ranked:  # cota por fonte: nenhuma fonte monopoliza nem sobrecarrega o runner
             if cnt.get(e["source"], 0) < CAP[e["source"]] * n // 30 and len(top) < n * 2:
                 top.append(e); cnt[e["source"]] = cnt.get(e["source"], 0) + 1
         need = unit["min_seconds"]; mood = unit["mood"]
-        rejected, cands = [], []
+        rejected, cands = list(pre_rej), []
         unit_themes = SEL.themes_of(list(unit['queries']) + list(unit['prefer']))
         with ThreadPoolExecutor(4) as ex:
             res = list(ex.map(lambda e: (cache["metrics"].get(mkey(e)) if "phashes" in (cache["metrics"].get(mkey(e)) or {}) else None) or analyse(e, work), top))
