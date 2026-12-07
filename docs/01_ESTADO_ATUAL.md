@@ -49,3 +49,6 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 
 - 07/12 11:35: pontuacao ARA de Provérbios 22:6 (FORA 9) CONFERIDA em bibliaonline.com.br/ara+jps (SBB): igual ao contrato. Pendencia fechada.
 - 07/12 11:40: dono confirmou ORANDO 1 e 2 publicados nas 4 redes (confirmacao do dono, nao verificada por mim na plataforma). run/orando.json neutro (mode check). PR #1 fechada sem merge a pedido do dono.
+
+## ORANDO COM O VERBO 3 (07/12)
+- Prévia pronta (41,6 s, voz Johnes Bittar 1 geração, 10 clips Mixkit com licença conferida por página, música drawing-the-sky), pacote O3 em publicacao/orando.json + capa_3.jpg. NÃO aprovado pelo dono, NÃO publicado. Revisão teológica independente: pendente. Verificação de licença por clip: oracao/licenca_mixkit.py (repo render, workflow oracao3-licenca) descarta "Restricted License".
