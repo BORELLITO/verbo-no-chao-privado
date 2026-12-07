@@ -1,0 +1,1342 @@
+{
+ "gerado_em": "2026-12-07T18:10:28Z",
+ "usados_mixkit": 269,
+ "usados_wikimedia": 17,
+ "mixkit": {
+  "nature": {
+   "status": "ok",
+   "total": 54,
+   "livres": 41,
+   "usados": 13
+  },
+  "sky": {
+   "status": "ok",
+   "total": 61,
+   "livres": 50,
+   "usados": 11
+  },
+  "sea": {
+   "status": "ok",
+   "total": 69,
+   "livres": 64,
+   "usados": 5
+  },
+  "beach": {
+   "status": "ok",
+   "total": 72,
+   "livres": 64,
+   "usados": 8
+  },
+  "water": {
+   "status": "ok",
+   "total": 56,
+   "livres": 49,
+   "usados": 7
+  },
+  "snow": {
+   "status": "ok",
+   "total": 71,
+   "livres": 62,
+   "usados": 9
+  },
+  "rain": {
+   "status": "ok",
+   "total": 65,
+   "livres": 56,
+   "usados": 9
+  },
+  "forest": {
+   "status": "ok",
+   "total": 62,
+   "livres": 45,
+   "usados": 17
+  },
+  "sunset": {
+   "status": "ok",
+   "total": 55,
+   "livres": 49,
+   "usados": 6
+  },
+  "sun": {
+   "status": "ok",
+   "total": 44,
+   "livres": 38,
+   "usados": 6
+  },
+  "night": {
+   "status": "ok",
+   "total": 59,
+   "livres": 58,
+   "usados": 1
+  },
+  "space": {
+   "status": "ok",
+   "total": 57,
+   "livres": 55,
+   "usados": 2
+  },
+  "earth": {
+   "status": "ok",
+   "total": 56,
+   "livres": 54,
+   "usados": 2
+  },
+  "cloud": {
+   "status": "ok",
+   "total": 61,
+   "livres": 49,
+   "usados": 12
+  },
+  "flower": {
+   "status": "ok",
+   "total": 52,
+   "livres": 39,
+   "usados": 13
+  },
+  "fire": {
+   "status": "ok",
+   "total": 69,
+   "livres": 64,
+   "usados": 5
+  },
+  "smoke": {
+   "status": "ok",
+   "total": 53,
+   "livres": 53,
+   "usados": 0
+  },
+  "clouds": {
+   "status": "ok",
+   "total": 79,
+   "livres": 67,
+   "usados": 12
+  },
+  "fog": {
+   "status": "ok",
+   "total": 71,
+   "livres": 54,
+   "usados": 17
+  },
+  "mist": {
+   "status": "ok",
+   "total": 70,
+   "livres": 48,
+   "usados": 22
+  },
+  "foggy": {
+   "status": "ok",
+   "total": 24,
+   "livres": 16,
+   "usados": 8
+  },
+  "mountains": {
+   "status": "ok",
+   "total": 67,
+   "livres": 52,
+   "usados": 15
+  },
+  "mountain": {
+   "status": "ok",
+   "total": 67,
+   "livres": 52,
+   "usados": 15
+  },
+  "river": {
+   "status": "ok",
+   "total": 69,
+   "livres": 62,
+   "usados": 7
+  },
+  "lake": {
+   "status": "ok",
+   "total": 30,
+   "livres": 26,
+   "usados": 4
+  },
+  "waterfall": {
+   "status": "ok",
+   "total": 54,
+   "livres": 49,
+   "usados": 5
+  },
+  "ocean": {
+   "status": "ok",
+   "total": 49,
+   "livres": 45,
+   "usados": 4
+  },
+  "waves": {
+   "status": "ok",
+   "total": 68,
+   "livres": 59,
+   "usados": 9
+  },
+  "field": {
+   "status": "ok",
+   "total": 68,
+   "livres": 60,
+   "usados": 8
+  },
+  "meadow": {
+   "status": "ok",
+   "total": 72,
+   "livres": 67,
+   "usados": 5
+  },
+  "grass": {
+   "status": "ok",
+   "total": 70,
+   "livres": 66,
+   "usados": 4
+  },
+  "trees": {
+   "status": "ok",
+   "total": 62,
+   "livres": 48,
+   "usados": 14
+  },
+  "hills": {
+   "status": "ok",
+   "total": 32,
+   "livres": 23,
+   "usados": 9
+  },
+  "valley": {
+   "status": "ok",
+   "total": 71,
+   "livres": 57,
+   "usados": 14
+  },
+  "sunrise": {
+   "status": "ok",
+   "total": 69,
+   "livres": 57,
+   "usados": 12
+  },
+  "dawn": {
+   "status": "ok",
+   "total": 48,
+   "livres": 41,
+   "usados": 7
+  },
+  "aurora": {
+   "status": "ok",
+   "total": 21,
+   "livres": 21,
+   "usados": 0
+  },
+  "desert": {
+   "status": "ok",
+   "total": 44,
+   "livres": 42,
+   "usados": 2
+  },
+  "wind": {
+   "status": "ok",
+   "total": 71,
+   "livres": 65,
+   "usados": 6
+  },
+  "storm": {
+   "status": "ok",
+   "total": 90,
+   "livres": 75,
+   "usados": 15
+  },
+  "lightning": {
+   "status": "ok",
+   "total": 42,
+   "livres": 41,
+   "usados": 1
+  },
+  "stars": {
+   "status": "ok",
+   "total": 61,
+   "livres": 58,
+   "usados": 3
+  },
+  "milky-way": {
+   "status": "ok",
+   "total": 24,
+   "livres": 24,
+   "usados": 0
+  },
+  "countryside": {
+   "status": "ok",
+   "total": 68,
+   "livres": 63,
+   "usados": 5
+  },
+  "leaves": {
+   "status": "ok",
+   "total": 51,
+   "livres": 51,
+   "usados": 0
+  },
+  "autumn": {
+   "status": "ok",
+   "total": 49,
+   "livres": 44,
+   "usados": 5
+  },
+  "landscape": {
+   "status": "ok",
+   "total": 32,
+   "livres": 23,
+   "usados": 9
+  },
+  "island": {
+   "status": "ok",
+   "total": 72,
+   "livres": 72,
+   "usados": 0
+  },
+  "cliff": {
+   "status": "ok",
+   "total": 20,
+   "livres": 19,
+   "usados": 1
+  },
+  "canyon": {
+   "status": "ok",
+   "total": 63,
+   "livres": 63,
+   "usados": 0
+  },
+  "rocks": {
+   "status": "ok",
+   "total": 68,
+   "livres": 66,
+   "usados": 2
+  },
+  "horizon": {
+   "status": "ok",
+   "total": 70,
+   "livres": 69,
+   "usados": 1
+  },
+  "timelapse": {
+   "status": "ok",
+   "total": 68,
+   "livres": 64,
+   "usados": 4
+  },
+  "time-lapse": {
+   "status": "ok",
+   "total": 69,
+   "livres": 64,
+   "usados": 5
+  },
+  "aerial": {
+   "status": "ok",
+   "total": 57,
+   "livres": 44,
+   "usados": 13
+  },
+  "clouds-timelapse-mountains": {
+   "status": "ok",
+   "total": 24,
+   "livres": 12,
+   "usados": 12
+  },
+  "mountain-lake-reflection": {
+   "status": "ok",
+   "total": 2,
+   "livres": 1,
+   "usados": 1
+  },
+  "green-hills-wind": {
+   "status": "ok",
+   "total": 1,
+   "livres": 1,
+   "usados": 0
+  },
+  "waterfall-forest": {
+   "status": "ok",
+   "total": 24,
+   "livres": 18,
+   "usados": 6
+  },
+  "river-through-forest": {
+   "status": "ok",
+   "total": 24,
+   "livres": 18,
+   "usados": 6
+  },
+  "tree-canopy-sunlight": {
+   "status": "vazia",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "dark-clouds": {
+   "status": "ok",
+   "total": 24,
+   "livres": 16,
+   "usados": 8
+  },
+  "foggy-forest": {
+   "status": "erro:429",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "stormy-sky": {
+   "status": "erro:429",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "trail": {
+   "status": "ok",
+   "total": 23,
+   "livres": 22,
+   "usados": 1
+  },
+  "thunderstorm": {
+   "status": "ok",
+   "total": 38,
+   "livres": 34,
+   "usados": 4
+  },
+  "candle": {
+   "status": "ok",
+   "total": 46,
+   "livres": 45,
+   "usados": 1
+  },
+  "candles": {
+   "status": "ok",
+   "total": 46,
+   "livres": 45,
+   "usados": 1
+  },
+  "morning-fog": {
+   "status": "ok",
+   "total": 18,
+   "livres": 11,
+   "usados": 7
+  },
+  "raindrops": {
+   "status": "ok",
+   "total": 19,
+   "livres": 12,
+   "usados": 7
+  },
+  "rainy-day": {
+   "status": "ok",
+   "total": 24,
+   "livres": 21,
+   "usados": 3
+  },
+  "hands": {
+   "status": "ok",
+   "total": 38,
+   "livres": 37,
+   "usados": 1
+  },
+  "hand": {
+   "status": "ok",
+   "total": 38,
+   "livres": 37,
+   "usados": 1
+  },
+  "holding": {
+   "status": "ok",
+   "total": 14,
+   "livres": 14,
+   "usados": 0
+  },
+  "flame": {
+   "status": "ok",
+   "total": 48,
+   "livres": 46,
+   "usados": 2
+  },
+  "sunlight": {
+   "status": "ok",
+   "total": 35,
+   "livres": 29,
+   "usados": 6
+  },
+  "praying": {
+   "status": "ok",
+   "total": 48,
+   "livres": 48,
+   "usados": 0
+  },
+  "path": {
+   "status": "ok",
+   "total": 48,
+   "livres": 43,
+   "usados": 5
+  },
+  "road": {
+   "status": "ok",
+   "total": 43,
+   "livres": 43,
+   "usados": 0
+  },
+  "sun-rays-forest": {
+   "status": "ok",
+   "total": 10,
+   "livres": 8,
+   "usados": 2
+  },
+  "foggy-mountains": {
+   "status": "ok",
+   "total": 22,
+   "livres": 18,
+   "usados": 4
+  },
+  "water-drops": {
+   "status": "ok",
+   "total": 16,
+   "livres": 14,
+   "usados": 2
+  },
+  "sunrise-over-mountains": {
+   "status": "ok",
+   "total": 23,
+   "livres": 16,
+   "usados": 7
+  },
+  "sun-rays-through-clouds": {
+   "status": "ok",
+   "total": 3,
+   "livres": 2,
+   "usados": 1
+  },
+  "rain-on-window": {
+   "status": "ok",
+   "total": 12,
+   "livres": 11,
+   "usados": 1
+  },
+  "fireplace": {
+   "status": "ok",
+   "total": 23,
+   "livres": 22,
+   "usados": 1
+  },
+  "campfire": {
+   "status": "ok",
+   "total": 48,
+   "livres": 42,
+   "usados": 6
+  },
+  "mountain-lake": {
+   "status": "ok",
+   "total": 24,
+   "livres": 16,
+   "usados": 8
+  },
+  "lagoon": {
+   "status": "vazia",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "reflection": {
+   "status": "ok",
+   "total": 4,
+   "livres": 4,
+   "usados": 0
+  },
+  "night-clouds-timelapse": {
+   "status": "ok",
+   "total": 23,
+   "livres": 19,
+   "usados": 4
+  },
+  "bonfire": {
+   "status": "ok",
+   "total": 15,
+   "livres": 13,
+   "usados": 2
+  },
+  "lantern": {
+   "status": "ok",
+   "total": 29,
+   "livres": 29,
+   "usados": 0
+  },
+  "sunbeams": {
+   "status": "ok",
+   "total": 14,
+   "livres": 12,
+   "usados": 2
+  },
+  "wheat-field-wind": {
+   "status": "ok",
+   "total": 4,
+   "livres": 2,
+   "usados": 2
+  },
+  "dawn-sky-glow": {
+   "status": "ok",
+   "total": 1,
+   "livres": 1,
+   "usados": 0
+  },
+  "sunrise-timelapse": {
+   "status": "erro:429",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "golden-hour-meadow": {
+   "status": "erro:429",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "night-sky-stars-timelapse": {
+   "status": "erro:429",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "fog-forest-morning": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "golden-light-hills": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "first-light-horizon": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "heavy-clouds-sky": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "hills-sunlight-clouds": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "river-flowing-valley": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "sunlight-breaking-clouds": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "sunset-hills-slow": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "sunrise-mountains-mist": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "dark-storm-clouds": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "light-rays-clouds": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "sunbeams-breaking-clouds": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "sunrise-clouds-timelapse": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "sunset-clouds-timelapse": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "night-sky-stars": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "milky-way-stars": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "grass-field-wind": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "calm-lake-dawn": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "sun-rays-clouds": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "sunrise-horizon": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "golden-hour-mountains": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "mountain-meadow-clouds": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "stream-through-valley": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "mist-over-hills": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "fog-rolling-hills": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "foggy-hills-moving": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "dawn-light-mountains": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "sunrise-hills-fog": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "warm-light-valley": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "river-flowing": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "light-through-clouds": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "sunrise-mountains": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "calm-lake": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "river-forest": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "calm-lake-reflection": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  },
+  "meadow-breeze": {
+   "status": "nao_medida_tempo",
+   "total": 0,
+   "livres": 0,
+   "usados": 0
+  }
+ },
+ "wikimedia": {
+  "landscape": {
+   "status": "ok",
+   "total": 3,
+   "livres": 3
+  },
+  "mountain": {
+   "status": "ok",
+   "total": 3,
+   "livres": 3
+  },
+  "river": {
+   "status": "vazia",
+   "total": 0,
+   "livres": 0
+  },
+  "sea waves": {
+   "status": "ok",
+   "total": 2,
+   "livres": 2
+  },
+  "clouds": {
+   "status": "ok",
+   "total": 7,
+   "livres": 5
+  },
+  "sunrise": {
+   "status": "ok",
+   "total": 7,
+   "livres": 7
+  },
+  "sunset": {
+   "status": "ok",
+   "total": 2,
+   "livres": 1
+  },
+  "forest": {
+   "status": "vazia",
+   "total": 0,
+   "livres": 0
+  },
+  "fog": {
+   "status": "ok",
+   "total": 10,
+   "livres": 9
+  },
+  "waterfall": {
+   "status": "vazia",
+   "total": 0,
+   "livres": 0
+  },
+  "lake": {
+   "status": "ok",
+   "total": 1,
+   "livres": 1
+  },
+  "valley": {
+   "status": "ok",
+   "total": 1,
+   "livres": 0
+  },
+  "timelapse clouds": {
+   "status": "ok",
+   "total": 1,
+   "livres": 1
+  },
+  "night sky": {
+   "status": "ok",
+   "total": 7,
+   "livres": 7
+  },
+  "stars": {
+   "status": "ok",
+   "total": 3,
+   "livres": 3
+  },
+  "field": {
+   "status": "vazia",
+   "total": 0,
+   "livres": 0
+  },
+  "desert": {
+   "status": "ok",
+   "total": 2,
+   "livres": 2
+  },
+  "storm clouds": {
+   "status": "ok",
+   "total": 12,
+   "livres": 11
+  }
+ },
+ "resumo": {
+  "buracos": [
+   [
+    "tree-canopy-sunlight",
+    0
+   ],
+   [
+    "lagoon",
+    0
+   ],
+   [
+    "mountain-lake-reflection",
+    1
+   ],
+   [
+    "green-hills-wind",
+    1
+   ],
+   [
+    "dawn-sky-glow",
+    1
+   ],
+   [
+    "sun-rays-through-clouds",
+    2
+   ],
+   [
+    "wheat-field-wind",
+    2
+   ]
+  ],
+  "tags_com_estoque": [
+   [
+    "storm",
+    75
+   ],
+   [
+    "island",
+    72
+   ],
+   [
+    "horizon",
+    69
+   ],
+   [
+    "clouds",
+    67
+   ],
+   [
+    "meadow",
+    67
+   ],
+   [
+    "grass",
+    66
+   ],
+   [
+    "rocks",
+    66
+   ],
+   [
+    "wind",
+    65
+   ],
+   [
+    "sea",
+    64
+   ],
+   [
+    "beach",
+    64
+   ],
+   [
+    "fire",
+    64
+   ],
+   [
+    "timelapse",
+    64
+   ],
+   [
+    "time-lapse",
+    64
+   ],
+   [
+    "countryside",
+    63
+   ],
+   [
+    "canyon",
+    63
+   ],
+   [
+    "snow",
+    62
+   ],
+   [
+    "river",
+    62
+   ],
+   [
+    "field",
+    60
+   ],
+   [
+    "waves",
+    59
+   ],
+   [
+    "night",
+    58
+   ],
+   [
+    "stars",
+    58
+   ],
+   [
+    "valley",
+    57
+   ],
+   [
+    "sunrise",
+    57
+   ],
+   [
+    "rain",
+    56
+   ],
+   [
+    "space",
+    55
+   ],
+   [
+    "earth",
+    54
+   ],
+   [
+    "fog",
+    54
+   ],
+   [
+    "smoke",
+    53
+   ],
+   [
+    "mountains",
+    52
+   ],
+   [
+    "mountain",
+    52
+   ],
+   [
+    "leaves",
+    51
+   ],
+   [
+    "sky",
+    50
+   ],
+   [
+    "water",
+    49
+   ],
+   [
+    "sunset",
+    49
+   ],
+   [
+    "cloud",
+    49
+   ],
+   [
+    "waterfall",
+    49
+   ],
+   [
+    "mist",
+    48
+   ],
+   [
+    "trees",
+    48
+   ],
+   [
+    "praying",
+    48
+   ],
+   [
+    "flame",
+    46
+   ],
+   [
+    "forest",
+    45
+   ],
+   [
+    "ocean",
+    45
+   ],
+   [
+    "candle",
+    45
+   ],
+   [
+    "candles",
+    45
+   ],
+   [
+    "autumn",
+    44
+   ],
+   [
+    "aerial",
+    44
+   ],
+   [
+    "path",
+    43
+   ],
+   [
+    "road",
+    43
+   ],
+   [
+    "desert",
+    42
+   ],
+   [
+    "campfire",
+    42
+   ],
+   [
+    "nature",
+    41
+   ],
+   [
+    "dawn",
+    41
+   ],
+   [
+    "lightning",
+    41
+   ],
+   [
+    "flower",
+    39
+   ],
+   [
+    "sun",
+    38
+   ],
+   [
+    "hands",
+    37
+   ],
+   [
+    "hand",
+    37
+   ],
+   [
+    "thunderstorm",
+    34
+   ],
+   [
+    "sunlight",
+    29
+   ],
+   [
+    "lantern",
+    29
+   ],
+   [
+    "lake",
+    26
+   ],
+   [
+    "milky-way",
+    24
+   ],
+   [
+    "hills",
+    23
+   ],
+   [
+    "landscape",
+    23
+   ],
+   [
+    "trail",
+    22
+   ],
+   [
+    "fireplace",
+    22
+   ],
+   [
+    "aurora",
+    21
+   ],
+   [
+    "rainy-day",
+    21
+   ],
+   [
+    "cliff",
+    19
+   ],
+   [
+    "night-clouds-timelapse",
+    19
+   ],
+   [
+    "waterfall-forest",
+    18
+   ],
+   [
+    "river-through-forest",
+    18
+   ],
+   [
+    "foggy-mountains",
+    18
+   ],
+   [
+    "foggy",
+    16
+   ],
+   [
+    "dark-clouds",
+    16
+   ],
+   [
+    "sunrise-over-mountains",
+    16
+   ],
+   [
+    "mountain-lake",
+    16
+   ],
+   [
+    "holding",
+    14
+   ],
+   [
+    "water-drops",
+    14
+   ],
+   [
+    "bonfire",
+    13
+   ],
+   [
+    "clouds-timelapse-mountains",
+    12
+   ],
+   [
+    "raindrops",
+    12
+   ],
+   [
+    "sunbeams",
+    12
+   ],
+   [
+    "morning-fog",
+    11
+   ],
+   [
+    "rain-on-window",
+    11
+   ],
+   [
+    "sun-rays-forest",
+    8
+   ]
+  ],
+  "inexistentes": [],
+  "wikimedia_com_estoque": [
+   [
+    "storm clouds",
+    11
+   ],
+   [
+    "fog",
+    9
+   ],
+   [
+    "sunrise",
+    7
+   ],
+   [
+    "night sky",
+    7
+   ],
+   [
+    "clouds",
+    5
+   ],
+   [
+    "landscape",
+    3
+   ],
+   [
+    "mountain",
+    3
+   ],
+   [
+    "stars",
+    3
+   ],
+   [
+    "sea waves",
+    2
+   ],
+   [
+    "desert",
+    2
+   ],
+   [
+    "sunset",
+    1
+   ],
+   [
+    "lake",
+    1
+   ],
+   [
+    "timelapse clouds",
+    1
+   ]
+  ]
+ }
+}
