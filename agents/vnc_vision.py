@@ -147,17 +147,6 @@ class Annotator:
                 self._t[p] = e
         return [self._t[p] for p in prompts]
 
-    def people_probs(self, key, tiles_fn):
-        """Probabilidade de pessoa por bloco (cache em cache['peoplescan'][key]); tiles_fn() so e chamada sem cache."""
-        store = self.cache_all.setdefault("peoplescan", {})
-        if key not in store:
-            tl = tiles_fn()
-            if not tl:
-                return None
-            land, ppl = self._text(LAND_PROMPTS), {"p": self._text(PEOPLE_PROMPTS)}
-            store[key] = [classify(e, land, ppl)["neg"]["p"] for e in self.b.embed_images(tl)]
-        return store[key]
-
     def annotate(self, c, unit, frames_fn):
         """c: candidato (precisa de c['key']); frames_fn() -> lista de PIL (so chamada se nao ha embedding em cache)."""
         k = c["key"]
@@ -170,35 +159,48 @@ class Annotator:
             self.neg = {c_: self._text(ps) for c_, ps in NEG.items()}
         return classify(self.cache[k], self._text(positives(unit)), self.neg)
 
-# ---- Detector de pessoas por BLOCOS (QA visual): o CLIP global dilui pessoas pequenas (turistas num mirante). Aqui cada quadro e cortado em 3x2 blocos
-# e cada bloco e classificado "pessoa/rosto/grupo" contra "paisagem vazia". Veto se >= PS_MIN blocos passam de PS_TILE.
+# ---- QA visual de PESSOAS com detector de objetos real (torchvision Faster R-CNN MobileNetV3, COCO, CPU, gratis). O CLIP global dilui pessoas pequenas
+# (turistas num mirante) e o CLIP por blocos foi testado e reprovado (paisagem vazia pontuava mais que o clipe com turistas). Roda so nos clipes ESCOLHIDOS.
 import os as _os
-PS_TILE = float(_os.environ.get("VNC_PS_TILE", "0.6"))
-PS_MIN = int(_os.environ.get("VNC_PS_MIN", "2"))
-PEOPLE_PROMPTS = ["a photo of a person", "a group of tourists standing together", "a crowd of people", "small human figures in a landscape", "a close-up of a human face", "a person walking"]
-LAND_PROMPTS = ["an empty natural landscape with no people", "a forest with trees", "mountains and sky", "a green field", "water, rocks and clouds", "an empty valley", "grass and hills", "a rocky cliff"]
+PS_SCORE = float(_os.environ.get("VNC_PS_SCORE", "0.6"))      # deteccao "provavel"
+PS_STRONG = float(_os.environ.get("VNC_PS_STRONG", "0.85"))   # deteccao inequivoca: veta sozinha
+PS_FRAMES = int(_os.environ.get("VNC_PS_FRAMES", "2"))        # quadros com deteccao provavel para vetar
+PS_QS = (0.1, 0.3, 0.5, 0.7, 0.9)
+_DET = {}
 
 
-def tile_frames(path, ffmpeg, dur, qs=(0.15, 0.4, 0.65, 0.9), cols=3, rows=2):
-    """4 quadros (540p) cortados em cols x rows blocos, cada um preenchido ate ficar quadrado (o CLIP faz center-crop: sem preencher, cortaria as bordas)."""
-    from PIL import Image, ImageOps
+def person_frames(path, ffmpeg, dur, qs=PS_QS):
+    from PIL import Image
     out = []
     for q in qs:
-        png = subprocess.run([ffmpeg, "-v", "error", "-ss", f"{max(dur * q - 0.05, 0):.2f}", "-i", str(path), "-frames:v", "1", "-vf", "scale=-2:540", "-f", "image2pipe", "-vcodec", "png", "-"], capture_output=True).stdout
-        if not png:
-            continue
-        im = Image.open(io.BytesIO(png)).convert("RGB"); w, h = im.size
-        for r in range(rows):
-            for c in range(cols):
-                tile = im.crop((c * w // cols, r * h // rows, (c + 1) * w // cols, (r + 1) * h // rows))
-                s = max(tile.size)
-                out.append(ImageOps.pad(tile, (s, s), color=(114, 114, 114)))
+        png = subprocess.run([ffmpeg, "-v", "error", "-ss", f"{max(dur * q - 0.05, 0):.2f}", "-i", str(path), "-frames:v", "1", "-vf", "scale=-2:720", "-f", "image2pipe", "-vcodec", "png", "-"], capture_output=True).stdout
+        if png:
+            out.append(Image.open(io.BytesIO(png)).convert("RGB"))
     return out
 
 
-def people_verdict(ps):
-    """ps: lista de probabilidades de pessoa por bloco. Motivo de eliminacao ou None."""
-    hi = sum(1 for x in ps if x > PS_TILE)
-    if hi >= PS_MIN:
-        return f"visual: pessoas em {hi} blocos (max {max(ps):.2f}; limiar {PS_TILE} x{PS_MIN})"
+def detect_people(frames):
+    """Por quadro: lista [(score, fracao_da_area)] das deteccoes da classe 'person' (COCO id 1) com score >= 0.3."""
+    import torch
+    from torchvision.models.detection import fasterrcnn_mobilenet_v3_large_fpn, FasterRCNN_MobileNet_V3_Large_FPN_Weights as W
+    from torchvision.transforms.functional import to_tensor
+    if "m" not in _DET:
+        _DET["m"] = fasterrcnn_mobilenet_v3_large_fpn(weights=W.DEFAULT, box_score_thresh=0.3).eval()
+    res = []
+    with torch.no_grad():
+        for im in frames:
+            o = _DET["m"]([to_tensor(im)])[0]; a = im.size[0] * im.size[1]; r = []
+            for b, l, s in zip(o["boxes"].tolist(), o["labels"].tolist(), o["scores"].tolist()):
+                if l == 1:
+                    r.append([round(s, 3), round((b[2] - b[0]) * (b[3] - b[1]) / a, 4)])
+            res.append(r)
+    return res
+
+
+def people_verdict(dets):
+    """dets: por quadro, lista [score, area]. Veto: qualquer deteccao inequivoca OU deteccao provavel em >= PS_FRAMES quadros."""
+    strong = max((s for f in dets for s, _ in f), default=0.0)
+    hit = sum(1 for f in dets if any(s >= PS_SCORE for s, _ in f))
+    if strong >= PS_STRONG or hit >= PS_FRAMES:
+        return f"visual: pessoas detectadas (max {strong:.2f}; {hit}/{len(dets)} quadros)"
     return None
