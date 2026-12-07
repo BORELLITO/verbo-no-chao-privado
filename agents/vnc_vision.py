@@ -137,7 +137,7 @@ def mean_vec(vs):
 class Annotator:
     """Anota candidatos com {sem, neg} usando embeddings em cache. Textos embutidos uma vez por conjunto de prompts."""
     def __init__(self, cache, backend_obj=None):
-        self.cache = cache.setdefault("clipemb", {}); self.b = backend_obj or backend(); self._t = {}
+        self.cache_all = cache; self.cache = cache.setdefault("clipemb", {}); self.b = backend_obj or backend(); self._t = {}
         self.neg = None
 
     def _text(self, prompts):
@@ -146,6 +146,17 @@ class Annotator:
             for p, e in zip(miss, self.b.embed_texts(miss)):
                 self._t[p] = e
         return [self._t[p] for p in prompts]
+
+    def people_probs(self, key, tiles_fn):
+        """Probabilidade de pessoa por bloco (cache em cache['peoplescan'][key]); tiles_fn() so e chamada sem cache."""
+        store = self.cache_all.setdefault("peoplescan", {})
+        if key not in store:
+            tl = tiles_fn()
+            if not tl:
+                return None
+            land, ppl = self._text(LAND_PROMPTS), {"p": self._text(PEOPLE_PROMPTS)}
+            store[key] = [classify(e, land, ppl)["neg"]["p"] for e in self.b.embed_images(tl)]
+        return store[key]
 
     def annotate(self, c, unit, frames_fn):
         """c: candidato (precisa de c['key']); frames_fn() -> lista de PIL (so chamada se nao ha embedding em cache)."""
@@ -158,3 +169,36 @@ class Annotator:
         if self.neg is None:
             self.neg = {c_: self._text(ps) for c_, ps in NEG.items()}
         return classify(self.cache[k], self._text(positives(unit)), self.neg)
+
+# ---- Detector de pessoas por BLOCOS (QA visual): o CLIP global dilui pessoas pequenas (turistas num mirante). Aqui cada quadro e cortado em 3x2 blocos
+# e cada bloco e classificado "pessoa/rosto/grupo" contra "paisagem vazia". Veto se >= PS_MIN blocos passam de PS_TILE.
+import os as _os
+PS_TILE = float(_os.environ.get("VNC_PS_TILE", "0.6"))
+PS_MIN = int(_os.environ.get("VNC_PS_MIN", "2"))
+PEOPLE_PROMPTS = ["a photo of a person", "a group of tourists standing together", "a crowd of people", "small human figures in a landscape", "a close-up of a human face", "a person walking"]
+LAND_PROMPTS = ["an empty natural landscape with no people", "a forest with trees", "mountains and sky", "a green field", "water, rocks and clouds", "an empty valley", "grass and hills", "a rocky cliff"]
+
+
+def tile_frames(path, ffmpeg, dur, qs=(0.15, 0.4, 0.65, 0.9), cols=3, rows=2):
+    """4 quadros (540p) cortados em cols x rows blocos, cada um preenchido ate ficar quadrado (o CLIP faz center-crop: sem preencher, cortaria as bordas)."""
+    from PIL import Image, ImageOps
+    out = []
+    for q in qs:
+        png = subprocess.run([ffmpeg, "-v", "error", "-ss", f"{max(dur * q - 0.05, 0):.2f}", "-i", str(path), "-frames:v", "1", "-vf", "scale=-2:540", "-f", "image2pipe", "-vcodec", "png", "-"], capture_output=True).stdout
+        if not png:
+            continue
+        im = Image.open(io.BytesIO(png)).convert("RGB"); w, h = im.size
+        for r in range(rows):
+            for c in range(cols):
+                tile = im.crop((c * w // cols, r * h // rows, (c + 1) * w // cols, (r + 1) * h // rows))
+                s = max(tile.size)
+                out.append(ImageOps.pad(tile, (s, s), color=(114, 114, 114)))
+    return out
+
+
+def people_verdict(ps):
+    """ps: lista de probabilidades de pessoa por bloco. Motivo de eliminacao ou None."""
+    hi = sum(1 for x in ps if x > PS_TILE)
+    if hi >= PS_MIN:
+        return f"visual: pessoas em {hi} blocos (max {max(ps):.2f}; limiar {PS_TILE} x{PS_MIN})"
+    return None

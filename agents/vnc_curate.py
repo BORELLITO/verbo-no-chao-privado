@@ -299,6 +299,8 @@ def run(ep, mode=None):
     if mode == "probe_coverr":
         from agents import vnc_probe_sources as PR
         return PR.coverr_deep()
+    if mode == "visualqa":   # calibracao/QA: mede o detector de pessoas em clipes do episodio (e fixtures de controle) sem selecionar nem reservar nada
+        return visualqa(ep)
     if mode == "music":   # resolve o id da trilha da pagina Mixkit do episodio e a registra (antirrepeticao de trilha); nao baixa nem gasta
         cfg = json.loads((ROOT / "episodes" / f"{ep}.json").read_text(encoding="utf8"))
         page = get(cfg["music_page"], binary=False)
@@ -450,6 +452,13 @@ def run(ep, mode=None):
                     res = None; print("VNC_CURATE_WARN visao", c["id"], repr(e)[:60])
                 if res:
                     why = VIS.verdict(res, allow=("people",) if "hands" in unit.get("allow", []) else ())
+                    if not why and "hands" not in unit.get("allow", []) and os.environ.get("VNC_PEOPLE_SCAN", "1") != "0":   # QA visual por blocos: pega pessoas pequenas que o CLIP global dilui
+                        try:
+                            ps = ann.people_probs(c["key"], lambda f=f, c=c: VIS.tile_frames(f, _ffmpeg(), c["dur"]))
+                            why = VIS.people_verdict(ps) if ps else None
+                            if ps: c["people_scan"] = {"max": round(max(ps), 3), "hi": sum(1 for x in ps if x > VIS.PS_TILE)}
+                        except Exception as e:  # noqa
+                            print("VNC_CURATE_WARN people_scan", c["id"], repr(e)[:60])
                     if why:
                         rejected.append([f"{c['source']}:{c['id']}", why]); continue
                     c["clip_sem"] = res["sem"]; c["vision"] = res
@@ -518,6 +527,30 @@ def run(ep, mode=None):
     if errs:
         manifest["status"] = "BLOQUEADO"
     return _finish(manifest, mf_path, chosen, dry, 0 if not errs else 5)
+
+
+def visualqa(ep):
+    cfgc = json.loads((ROOT / "run" / "curate.json").read_text(encoding="utf8"))
+    items = [(f.get("id"), f["preview_url"]) for f in cfgc.get("fixtures", [])]
+    mp = ROOT / "episodes" / f"{ep}_curadoria_manifest.json"
+    if mp.exists() and not cfgc.get("so_fixtures"):
+        items += [(f"{c['source']}:{c['id']}", c["preview_url"]) for c in json.loads(mp.read_text(encoding="utf8")).get("clips", [])]
+    cache = cache_load(); ann = VIS.Annotator(cache) if VIS.backend() else None
+    if not ann:
+        print("VNC_VQA_ERRO visao indisponivel", VIS.unavailable_reason()); return 4
+    work = Path("/tmp/curate"); work.mkdir(exist_ok=True); bad = 0
+    for cid, url in items:
+        try:
+            f = work / ("vqa_" + re.sub(r"[^A-Za-z0-9]+", "_", str(cid)) + ".mp4"); f.write_bytes(get(url))
+            e = subprocess.run([_ffmpeg(), "-hide_banner", "-i", str(f)], capture_output=True, text=True).stderr
+            m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", e); dur = int(m.group(1)) * 3600 + int(m.group(2)) * 60 + float(m.group(3)) if m else 8.0
+            ps = ann.people_probs("vqa:" + str(cid), lambda f=f, dur=dur: VIS.tile_frames(f, _ffmpeg(), dur))
+            why = VIS.people_verdict(ps); bad += bool(why)
+            print("VNC_VQA", cid, "blocos", len(ps), "max", round(max(ps), 3), "acima", [round(x, 2) for x in sorted(ps, reverse=True)[:6]], "VETO" if why else "ok", flush=True)
+        except Exception as e:  # noqa
+            print("VNC_VQA_ERRO", cid, repr(e)[:100])
+    print("VNC_VQA_RESUMO", len(items), "clipes", bad, "vetados (limiar", VIS.PS_TILE, "x", VIS.PS_MIN, ")")
+    cache_save(cache); return 0
 
 
 def _finish(manifest, mf_path, chosen, dry, code):
