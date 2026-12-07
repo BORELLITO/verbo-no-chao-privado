@@ -476,7 +476,7 @@ def run(ep, mode=None):
             fb = [q for s in tpl if s["id"] == sid for q in s["queries"]] + [q for t in PLAN.LEX if True for q in t[1] if t[3] == unit["mood"]]
             try:   # tags reais do Mixkit JA MEDIDAS (modo bank) com clipes livres, antes das consultas genericas do clima; sem medicao nao muda nada
                 from agents import vnc_bank as BK
-                _sg = BK.sugestoes(list(unit["queries"]) + list(unit["prefer"]), BK.carregar_medido(), json.loads(BK.FONTES.read_text(encoding="utf8")).get("mapa_temas"), ja={BK.slug(q) for q in unit["queries"]})
+                _sg = BK.sugestoes(list(unit["queries"]) + list(unit["prefer"]), BK.carregar_medido(), json.loads(BK.FONTES.read_text(encoding="utf8")).get("mapa_temas"), ja={BK.slug(q) for q in unit["queries"]}, usados_mk=BK.usados(reg)[0])
                 if _sg:
                     print("VNC_CURATE_SUGESTAO_BANCO", sid, _sg); fb = _sg + fb
             except Exception as _e:  # noqa

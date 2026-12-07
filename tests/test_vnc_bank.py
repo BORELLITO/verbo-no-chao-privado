@@ -27,6 +27,23 @@ class Banco(unittest.TestCase):
         self.assertEqual((r["status"], r["total"], r["livres"], r["usados"]), ("ok", 4, 2, 2))
         self.assertEqual(len(chamadas), 3)
 
+    def test_ids_guardados_e_estoque_recalculado_sem_rede(self):
+        r = B.medir_mixkit(["fog"], lambda u, b=False: pagina([1, 2, 3]) if "page" not in u else pagina([]), set(), sleep=lambda s: None)["fog"]
+        self.assertEqual(r["ids"], ["1", "2", "3"])
+        self.assertEqual(B.recalcular(r, {"1", "2"})["livres"], 1)
+        medido = {"mixkit": {"fog": r}}
+        self.assertEqual(B.sugestoes(["fog"], medido, {"fog": ["fog"]}, usados_mk={"1", "2"}), [])        # 1 livre < 3: sai da sugestao hoje
+        self.assertEqual(B.sugestoes(["fog"], medido, {"fog": ["fog"]}, usados_mk=set()), ["fog"])
+
+    def test_reaproveita_so_medida_ok_recente(self):
+        import time as T
+        agora = T.time(); iso = T.strftime("%Y-%m-%dT%H:%M:%SZ", T.gmtime(agora - 3600))
+        prev = {"gerado_em": iso, "mixkit": {"a": {"status": "ok", "ids": ["1", "2"]}, "b": {"status": "erro:429", "total": 0}, "c": {"status": "nao_medida_tempo"}, "d": {"status": "ok"}}}
+        r = B.reaproveitar(prev, {"1"}, agora=agora)
+        self.assertEqual(list(r), ["a"]); self.assertEqual(r["a"]["livres"], 1)
+        velho = dict(prev, gerado_em=T.strftime("%Y-%m-%dT%H:%M:%SZ", T.gmtime(agora - 9 * 86400)))
+        self.assertEqual(B.reaproveitar(velho, set(), agora=agora), {})
+
     def test_tag_inexistente_falha_cedo(self):
         chamadas = []
 
