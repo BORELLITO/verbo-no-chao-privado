@@ -14,7 +14,7 @@ Os 110 docs do projeto Claude NÃO foram copiados para o git (texto longo, em gr
 - Pilotos de oração: `PILOTO_ORACAO_DA_NOITE_*`, `ANALISE_MODELO_ORACAO_TIKTOK` (substituídos por `QUADRO_ORANDO_COM_O_VERBO`).
 - Lotes e leituras: `ESTADO_LOTE6`, `AGENDAMENTO_LOTE6`, `LEITURA_REDES`, `MAPA_AUDITORIA_20261130`, `ADENDO_DORES7_FORA5`, `ROTEIROS_RASCUNHO_DORES7_FORA5`.
 - `PROMPT_MASTER_OPERACIONAL_V2_ORIGINAL.txt`: norma editorial original; referências de status são históricas.
-- `docs/arquivo/`, `docs/checkpoints/`, `docs/PHASE_*`, `docs/PILOT_SALMO_13_*`, `docs/KOKORO_*`, `docs/E01_*`: herança do repo antigo (arquivado `verbo-no-chao-engine`).
+- `docs/arquivo/`, `docs/checkpoints/`, `docs/PHASE_*`, `docs/PILOT_SALMO_13_*`, `docs/KOKORO_*` (agora em docs/arquivo), `docs/E01_*`: herança do repo antigo (arquivado `verbo-no-chao-engine`).
 
 ## Conflitos já resolvidos (vale o mais recente)
 Final sempre igual → rotação C/D/E; karaokê lilás/laranja por quadro; sem `titulo_curto`; agendamento por API/navegador com liberação (não "publicação só do dono"); capa vai às 4 redes; Drive em ESTOQUE/POSTADOS; Coverr/Pexels/Pixabay fora dos Shorts (Pixabay liberado só no longo); repositório é PÚBLICO.

@@ -36,3 +36,8 @@ Na próxima produção ler os `VNC_TIME` do build e atacar o maior bloco (suspei
 ## 7. Agente de QA visual (upgrade 07/12)
 - Tentativa 1 (CLIP por blocos) REPROVADA na calibração: paisagem vazia pontuava mais que o clipe com turistas.
 - Versão final: detector torchvision (COCO 'person') nos clipes escolhidos; calibrado no CI (turistas 0,99; 12 clipes bons = 0). Integrado na recuperação da curadoria; cache em data/curadoria_cache.json; modo `visualqa` para medir/calibrar. Limite: só pessoas; texto, marca, neve e interior continuam por olho na folha 4x3.
+
+## 8. Segunda auditoria (07/12 12:00-12:20)
+Verificado: compilacao e import de todos os modulos OK; 13 workflows com actions fixadas, YAML valido, nenhum gatilho armado (`tools/vnc_neutralizar.py --check`); 20 episodios com 12 cenas, sem clipe reutilizado entre episodios, JSONs validos, nenhum segredo no repo; CI verde; 3 testes pulados sao legitimos (ativos aposentados).
+Corrigido: 2 entradas de musica duplicadas no registro (E11/520, E15/682, mesmo episodio, sem reuso); 7 docs com referencias a arquivos inexistentes movidos para docs/arquivo; 2 contratos opcionais marcados como opcionais; ResourceWarning do teste de higiene.
+Em aberto (organizacao, nao bug): remover os modulos legados e1_* migrando ~25 testes; PR #1 ja fechada.
