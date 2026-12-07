@@ -3,7 +3,7 @@
 Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICADO" = não conferi de fato.
 
 ## Episódios dos Shorts (fonte: `EPISODIOS.md` e `contracts/vnc_numeracao_v1.json`)
-- DORES DA VIDA 1–12 e FORA DO CONTEXTO 1–9 existem. Próximo: FORA 10 (19:00) e DORES 13 (12:00).
+- DORES DA VIDA 1–12 e FORA DO CONTEXTO 1–9 existem. Próximo: FORA 10 e DORES 13 (horários: FORA 12:00 e DORES 19:00 desde 30/11, conforme o dono).
 - Postados/agendados nas 4 redes até o lote de 6 (DORES 8–10, FORA 6–8) conforme combinado em 30/11–01/12: o estado real por rede NÃO foi reverificado nesta auditoria.
 - DORES DA VIDA 11 – ATÉ QUANDO, SENHOR? (id interno E19, Salmos 13:1-6): APROVADO pelo dono em 07/12 (assistindo). No ESTOQUE do Drive; não agendado, não publicado (publicar/agendar só com liberação).
   - Texto v3: 143 palavras, sha 51b1ebf74bd01f80; revisão independente APROVADA; dossiê teológico lacrado.
