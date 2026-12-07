@@ -152,8 +152,58 @@ def anchor_checks(ep, cfg, sc, bad, checks, root=ROOT):
     return {"ref": ref, "traducao": tr}
 
 
+def sha_cena(texto):
+    import hashlib
+    return hashlib.sha256(" ".join(str(texto).split()).encode("utf8")).hexdigest()[:12]
+
+
+def cenas_sha(cfg):
+    return {f"S{i+1:02d}": sha_cena(s.get("text", "")) for i, s in enumerate(cfg.get("scenes", []))}
+
+
+def _ara_contrato(cfg, root=ROOT):
+    """(ref, texto ARA literal do contrato) do versiculo-ancora; None se nao houver."""
+    a = cfg.get("anchor_verse") or {}
+    ref = a.get("ref") or a.get("referencia") or cfg.get("reference")
+    try:
+        d = json.loads((root / "contracts" / "versiculos_ancora.json").read_text(encoding="utf8"))
+    except Exception:  # noqa
+        return ref, None
+    for k, v in d.items():
+        if isinstance(v, dict) and ref and norm(k) == norm(str(ref)): return k, v.get("ARA")
+    return ref, None
+
+
+def protocolo_revisao(ep, cfg, d, root=ROOT):
+    """Protocolo v2 (fixo): ARA conferida em fonte aberta COM pontuacao, >=2 frases sensiveis conferidas literalmente,
+    hash por cena. Qualquer mudanca de texto depois da aprovacao diverge e exige NOVA revisao (nunca 'so mudou a forma')."""
+    erros = []
+    atual = cenas_sha(cfg)
+    ant = d.get("cenas_sha") or {}
+    mud = [k for k in sorted(set(atual) | set(ant)) if atual.get(k) != ant.get(k)]
+    if mud: erros.append("texto mudou depois da revisao nas cenas " + ",".join(mud) + " (nova revisao obrigatoria)")
+    ara = d.get("ara") or {}
+    ref, contrato = _ara_contrato(cfg, root)
+    if contrato is None: erros.append(f"versiculo-ancora {ref!r} sem texto ARA em contracts/versiculos_ancora.json")
+    else:
+        if " ".join(str(ara.get("texto", "")).split()) != " ".join(contrato.split()):
+            erros.append("texto ARA do revisor difere do contrato (pontuacao inclusa)")
+        if ara.get("pontuacao_conferida") is not True: erros.append("pontuacao do ARA NAO conferida em fonte aberta")
+        fontes = [u for u in (ara.get("fontes") or []) if str(u).startswith("https://")]
+        if not fontes: erros.append("ARA sem fonte aberta (https) registrada")
+    sens = d.get("frases_sensiveis") or []
+    if len(sens) < 2: erros.append("menos de 2 frases sensiveis marcadas")
+    for x in sens:
+        i = int(str(x.get("cena", "S0"))[1:] or 0) - 1
+        if not (0 <= i < len(cfg.get("scenes", []))) or " ".join(cfg["scenes"][i].get("text", "").split()) != " ".join(str(x.get("texto", "")).split()):
+            erros.append(f"frase sensivel {x.get('cena')} nao confere com o roteiro atual")
+        if x.get("conferida") is not True: erros.append(f"frase sensivel {x.get('cena')} sem conferencia")
+    return erros
+
+
 def revisao_independente(ep, cfg, root=ROOT):
-    """Segundo olhar: arquivo episodes/<EP>_revisao_independente.json de um revisor que NAO escreveu o roteiro, atrelado ao hash do roteiro."""
+    """Segundo olhar: arquivo episodes/<EP>_revisao_independente.json de um revisor que NAO escreveu o roteiro, atrelado ao hash do roteiro.
+    Episodio SEM voz ainda exige o protocolo v2 (checklist fixo); episodio com voz ja gerada fica no formato antigo (legado)."""
     p = root / "episodes" / f"{ep}_revisao_independente.json"
     if not p.exists(): return False, "ausente"
     try:
@@ -163,6 +213,11 @@ def revisao_independente(ep, cfg, root=ROOT):
     if d.get("roteiro_sha") != sha_roteiro(cfg): return False, "roteiro mudou depois da revisao (hash)"
     if d.get("veredito") != "APROVADO": return False, f"veredito {d.get('veredito')}"
     if not d.get("revisor_independente"): return False, "sem identificacao do revisor independente"
+    if not (root / "assets" / "voice" / f"{ep}.mp3").exists() and d.get("protocolo") != "v2":
+        return False, "protocolo v2 obrigatorio antes da voz (python -m agents.vnc_prevoice prompt <EP>)"
+    if d.get("protocolo") == "v2":
+        er = protocolo_revisao(ep, cfg, d, root)
+        if er: return False, "; ".join(er)
     return True, "ok"
 
 

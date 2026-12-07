@@ -28,6 +28,11 @@ jobs:
         run: |
           EP="$(python3 -c 'import json;print(json.load(open("run/voice.json"))["episode"])')"
           python3 -m agents.vnc_theology_gate theology "$EP"
+      - name: Pre-voz em um comando (roteiro, legendas, revisao independente, musica, clipes)
+        run: |
+          EP="$(python3 -c 'import json;print(json.load(open("run/voice.json"))["episode"])')"
+          MODE="$(python3 -c 'import json;print(json.load(open("run/voice.json")).get("mode","check"))')"
+          if [ "$MODE" = "generate" ]; then python3 -m agents.vnc_prevoice "$EP"; fi
       - name: Voz
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}

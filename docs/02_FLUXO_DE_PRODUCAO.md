@@ -28,3 +28,10 @@ Tudo roda no GitHub por push em `main`. O Claude escreve o roteiro no chat, disp
 - Instagram: `run/instagram.json` (publish, `publicar_em` UTC até 5h30 antes). Facebook: `run/facebook.json` (agendar) + rótulo de IA pela web logo depois. YouTube e TikTok: navegador embutido (fetch do Cloudinary + DataTransfer no input de arquivo; TikTok Studio logado; nunca CAPTCHA).
 - Depois de usar, voltar gatilhos a probe/listar/check.
 - Quem posta e agenda é o Claude; ao dono só o que for decisão ou login.
+
+
+## Pre-voz em um comando e revisor com regras fixas (07/12/2026)
+- `python -m agents.vnc_prevoice <EP>`: roteiro, parecer teologico, revisao independente, simulacao das legendas (build aborta com >2 cues ruins), musica registrada e sem reuso, 12 clipes. Qualquer falha = exit 1. O vnc-voice.yml roda isto em `generate` antes de gastar credito.
+- Revisor: `python -m agents.vnc_prevoice prompt <EP>` imprime o prompt fixo (ARA em fonte aberta COM pontuacao, 2 frases sensiveis conferidas). Registro: `review-write <EP> --revisor T --veredito APROVADO --ara-texto "..." --pontuacao sim --fonte URL --sensiveis S03,S08`; recusa se o ARA difere do contrato, se a pontuacao nao foi conferida ou se faltam 2 frases.
+- Hash por cena: mudou qualquer texto depois da aprovacao, o gate exige NOVA revisao (nunca "so mudou a forma"). Sem acesso a fonte aberta = reprova, nao aprova "parcial".
+- Episodios com voz ja gerada (E20 e anteriores) seguem no formato legado; sem voz exigem protocolo v2.

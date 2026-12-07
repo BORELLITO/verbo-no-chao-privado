@@ -52,7 +52,7 @@ class Anchor(unittest.TestCase):
     def test_independent_review_must_match_hash_and_verdict(self):
         c = cfg(); sha = R.sha_roteiro(c)
         with tempfile.TemporaryDirectory() as d:
-            root = Path(d); (root / "episodes").mkdir()
+            root = Path(d); (root / "episodes").mkdir(); (root / "assets" / "voice").mkdir(parents=True); (root / "assets" / "voice" / "E06.mp3").write_bytes(b"x")  # voz ja gerada = formato legado aceito
             self.assertEqual(R.revisao_independente("E06", c, root)[0], False)
             f = root / "episodes" / "E06_revisao_independente.json"
             f.write_text(json.dumps({"roteiro_sha": sha, "veredito": "APROVADO", "revisor_independente": "subagente"}))
