@@ -142,14 +142,14 @@
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "rain",
-     "storm",
-     "clouds"
+     "dark-clouds",
+     "dark-storm-clouds",
+     "valley"
     ],
     "prefer": [
-     "rain",
-     "storm",
-     "clouds"
+     "dark-clouds",
+     "dark-storm-clouds",
+     "valley"
     ],
     "avoid": [
      "airplane",
@@ -844,13 +844,13 @@
     "emotion": "",
     "mood": "bright",
     "queries": [
-     "sunrise-mountains",
-     "sunrise",
+     "sunrise-mountains-mist",
+     "mist-over-hills",
      "mountains"
     ],
     "prefer": [
-     "sunrise-mountains",
-     "sunrise",
+     "sunrise-mountains-mist",
+     "mist-over-hills",
      "mountains"
     ],
     "avoid": [
@@ -1144,16 +1144,16 @@
     "emotion": "",
     "mood": "bright",
     "queries": [
-     "sunrise",
+     "morning-fog",
+     "light-through-clouds",
      "dawn",
-     "sunrise-over-mountains",
-     "sun"
+     "sunrise"
     ],
     "prefer": [
-     "sunrise",
+     "morning-fog",
+     "light-through-clouds",
      "dawn",
-     "sunrise-over-mountains",
-     "sun"
+     "sunrise"
     ],
     "avoid": [
      "airplane",

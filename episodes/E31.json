@@ -342,14 +342,14 @@
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "lake",
-     "water",
-     "mist"
+     "calm-lake",
+     "mist-over-hills",
+     "waterfall"
     ],
     "prefer": [
-     "lake",
-     "water",
-     "mist"
+     "calm-lake",
+     "mist-over-hills",
+     "waterfall"
     ],
     "avoid": [
      "airplane",
@@ -542,14 +542,14 @@
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "sunset",
-     "sky",
-     "hills"
+     "dark-clouds",
+     "light-through-clouds",
+     "mist-over-hills"
     ],
     "prefer": [
-     "sunset",
-     "sky",
-     "hills"
+     "dark-clouds",
+     "light-through-clouds",
+     "mist-over-hills"
     ],
     "avoid": [
      "airplane",
@@ -1142,14 +1142,16 @@
     "emotion": "",
     "mood": "bright",
     "queries": [
-     "sunrise",
-     "sunrise-over-mountains",
-     "dawn"
+     "morning-fog",
+     "foggy-mountains",
+     "valley",
+     "sunset-clouds-timelapse"
     ],
     "prefer": [
-     "sunrise",
-     "sunrise-over-mountains",
-     "dawn"
+     "morning-fog",
+     "foggy-mountains",
+     "valley",
+     "sunset-clouds-timelapse"
     ],
     "avoid": [
      "airplane",
