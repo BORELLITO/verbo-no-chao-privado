@@ -81,3 +81,10 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 - Causa do invalid_grant a cada 7 dias: app OAuth (projeto Google Cloud "verbo-no-chao", conta vtborelli@gmail.com) estava em modo TESTE. Agora está EM PRODUÇÃO (Branding preenchido: home = repo no GitHub, política = PRIVACIDADE.md na raiz do repo, domínio github.com).
 - Cliente OAuth novo "vnc-drive-2" (redirect OAuth Playground), escopo drive completo; 3 segredos GDRIVE_* renovados pelo dono. Teste: DORES 14 enviado ao ESTOQUE (token_ok); DORES 11 movido para POSTADOS. Cliente antigo "vnc-drive" ainda existe (não apagado).
 - Se voltar invalid_grant: refazer autorização (Playground) com o cliente vnc-drive-2; app em produção não vence em 7 dias.
+
+## 08/12/2026 — Drive padronizado (pedido do dono)
+- Regra nova: pastas e arquivos do Drive começam pelo número: `DORES 11 - TÍTULO`, `FORA 3 - TÍTULO`, `ORANDO 2 - TÍTULO` (fonte: agents/vnc_naming.rotulo_drive). Substitui "DORES DA VIDA N" nos nomes do Drive.
+- Executado via modo `padronizar` (agents/vnc_drive_padronizar.py, API por ID; ensaio `dry_run` antes): pastas duplicadas vazias do quadro ORANDO foram para a lixeira do Drive (recuperáveis); HISTÓRIA NO CHÃO movida para ESTOQUE; DORES 8, 9, 10 movidos para POSTADOS.
+- Árvore: POSTADOS = DORES 1–11, FORA 1–8, ORANDO 1–2. ESTOQUE = DORES 12–14, FORA 9–10, ORANDO 3, HISTÓRIA NO CHÃO.
+- Escopo OAuth do robô agora `drive` (cliente vnc-drive-2). Árvore antiga "02 - PROJETOS ATIVOS/…" e "99 - TRIAGEM" não foi tocada.
+- NÃO VERIFICADO por mim: nomes dos arquivos dentro de ORANDO e HISTÓRIA (a listagem só mostra 2 níveis); renomeação foi planejada e executada sem erro (VNC_DRIVE_PAD_OK).
