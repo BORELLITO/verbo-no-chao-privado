@@ -37,29 +37,23 @@
    "block": "opening",
    "text": "Quantas noites você já atravessou chorando, sem ninguém perceber?",
    "visual": {
-    "meaning": "névoa sobre montanhas ao entardecer",
+    "meaning": "céu fechado ao anoitecer",
     "meaning_en": "serene starry night",
     "emotion": "",
-    "mood": "mid",
+    "mood": "dark",
     "queries": [
-     "mist",
-     "fog",
-     "mountains",
-     "valley",
+     "horizon",
      "clouds",
      "sky",
-     "hills",
-     "lake"
+     "dark-clouds",
+     "storm"
     ],
     "prefer": [
-     "mist",
-     "fog",
-     "mountains",
-     "valley",
+     "horizon",
      "clouds",
      "sky",
-     "hills",
-     "lake"
+     "dark-clouds",
+     "storm"
     ],
     "avoid": [
      "airplane",
