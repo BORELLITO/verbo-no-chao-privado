@@ -1,0 +1,42 @@
+{
+ "episode": "E28",
+ "protocolo": "v2",
+ "roteiro_sha": "ca5ae3f481b4047f",
+ "cenas_sha": {
+  "S01": "2dc73b6548cd",
+  "S02": "f2e2eec141e7",
+  "S03": "c3e4937c9f8c",
+  "S04": "d08e30cf02ca",
+  "S05": "741c28e8f5b6",
+  "S06": "28ef9686867a",
+  "S07": "155ea3a91604",
+  "S08": "ae5427798bcf",
+  "S09": "1f26dd4ee6da",
+  "S10": "4220f9f3679b",
+  "S11": "d7d2e4f27b03",
+  "S12": "b73bd387711a"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "agente-revisor-independente (Sonnet)",
+ "ara": {
+  "ref": "Josué 1:9",
+  "texto": "Não to mandei eu? Sê forte e corajoso; não temas, nem te espantes, porque o SENHOR, teu Deus, é contigo por onde quer que andares",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bible.com/bible/1608/JOS.1.9.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S03",
+   "texto": "Não to mandei eu? Sê forte e corajoso; não temas, nem te espantes, porque o SENHOR, teu Deus, é contigo por onde quer que andares",
+   "conferida": true
+  },
+  {
+   "cena": "S06",
+   "texto": "Antes, Deus já prometera: como estive com o líder anterior, estarei contigo.",
+   "conferida": true
+  }
+ ],
+ "nota": ""
+}

@@ -42,8 +42,9 @@ Próximo: DORES DA VIDA 16 (horário fixo 12:00 BRT)
 | FORA DO CONTEXTO 10 | ALÉM DAS FORÇAS | 1 Coríntios 10:13 | E23 |
 | FORA DO CONTEXTO 11 | AQUIETAI-VOS | Salmos 46:10 | E26 |
 | FORA DO CONTEXTO 12 | TUDO TEM SEU TEMPO | Eclesiastes 3:1 | E27 |
+| FORA DO CONTEXTO 13 | SEJA FORTE E CORAJOSO | Josué 1:9 | E28 |
 
-Próximo: FORA DO CONTEXTO 13 (horário fixo 19:00 BRT)
+Próximo: FORA DO CONTEXTO 14 (horário fixo 19:00 BRT)
 
 ## Padrão de nomes no Drive
 
