@@ -57,12 +57,16 @@
     "queries": [
      "sunrise",
      "dawn",
-     "sky"
+     "sky",
+     "morning-fog",
+     "mist"
     ],
     "prefer": [
      "sunrise",
      "dawn",
-     "sky"
+     "sky",
+     "morning-fog",
+     "mist"
     ],
     "avoid": [
      "airplane",
@@ -211,12 +215,16 @@
     "queries": [
      "light-through-clouds",
      "clouds",
-     "sun"
+     "sun",
+     "sky",
+     "sun-rays-forest"
     ],
     "prefer": [
      "light-through-clouds",
      "clouds",
-     "sun"
+     "sun",
+     "sky",
+     "sun-rays-forest"
     ],
     "avoid": [
      "airplane",
@@ -289,13 +297,15 @@
      "canyon",
      "rocks",
      "mountains",
-     "island"
+     "island",
+     "valley"
     ],
     "prefer": [
      "canyon",
      "rocks",
      "mountains",
-     "island"
+     "island",
+     "valley"
     ],
     "avoid": [
      "airplane",
@@ -754,12 +764,16 @@
     "queries": [
      "horizon",
      "sea",
-     "waves"
+     "waves",
+     "island",
+     "rocks"
     ],
     "prefer": [
      "horizon",
      "sea",
-     "waves"
+     "waves",
+     "island",
+     "rocks"
     ],
     "avoid": [
      "airplane",
@@ -908,12 +922,16 @@
     "queries": [
      "sunrise-mountains",
      "sunrise",
-     "dawn"
+     "dawn",
+     "mountains",
+     "clouds"
     ],
     "prefer": [
      "sunrise-mountains",
      "sunrise",
-     "dawn"
+     "dawn",
+     "mountains",
+     "clouds"
     ],
     "avoid": [
      "airplane",
