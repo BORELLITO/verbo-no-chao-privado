@@ -11,7 +11,7 @@ import json, re, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from agents import vnc_curate as C, vnc_memory as MEM, vnc_plan as PLAN, vnc_bank as BK
+from agents import vnc_curate as C, vnc_memory as MEM, vnc_plan as PLAN, vnc_bank as BK, vnc_select as SEL
 
 MIN_VIAVEIS = 4   # abaixo disso a cena e de risco (o motor ainda perde candidatos no veto visual CLIP)
 
@@ -34,6 +34,7 @@ def viaveis(unit, entries, cache, ep, led, reg):
         a = cache["metrics"].get(str(e["id"]))
         if not a or "phashes" not in a: sem_metrica += 1; continue
         why = C.reject_reason(a["m"], unit["mood"], unit["min_seconds"], a["dur"], a["w"], a["h"])
+        if not why and not C.narrative_ok(SEL.title_themes(e["title"]), SEL.themes_of(list(unit["queries"]) + list(unit["prefer"]))): why = "sem correspondencia narrativa minima"
         if not why:
             why = "; ".join(MEM.conflicts({"source": "mixkit", "id": str(e["id"]), "title": e["title"], "sha256": a["sha256"], "phashes": a["phashes"]}, ep, led, reg)) or None
             why = "antirrepeticao" if why else None

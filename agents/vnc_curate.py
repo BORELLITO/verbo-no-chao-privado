@@ -439,7 +439,7 @@ def run(ep, mode=None):
             a0 = cache["metrics"].get(mkey(e))
             if a0 and "phashes" in a0 and "m" in a0:
                 w0 = reject_reason(a0["m"], unit["mood"], unit["min_seconds"], a0["dur"], a0["w"], a0["h"])
-                if not w0 and not narrative_ok(SEL.title_themes(e["title"]), _th):
+                if not w0 and not unit.get("_pinned") and not narrative_ok(SEL.title_themes(e["title"]), _th):
                     w0 = "sem correspondencia narrativa minima"
                 if not w0:
                     w0 = "; ".join(MEM.conflicts({"source": e["source"], "id": e["id"], "title": e["title"], "sha256": a0["sha256"], "phashes": a0["phashes"]}, as_ep, led, reg)) or None
@@ -463,7 +463,7 @@ def run(ep, mode=None):
             cache["metrics"][mkey(e)] = a
             why = reject_reason(a["m"], mood, need, a["dur"], a["w"], a["h"])
             th = SEL.theme(e["title"])
-            if not why and not narrative_ok(SEL.title_themes(e["title"]), unit_themes):
+            if not why and not unit.get("_pinned") and not narrative_ok(SEL.title_themes(e["title"]), unit_themes):
                 why = f"sem correspondencia narrativa minima (tema '{th}' fora de {sorted(unit_themes)})"
             if not why:
                 why = "; ".join(MEM.conflicts({"source": e["source"], "id": e["id"], "title": e["title"], "sha256": a["sha256"], "phashes": a["phashes"]}, as_ep, led, reg)) or None
@@ -520,6 +520,7 @@ def run(ep, mode=None):
             rej_all[sid] = []; print("VNC_CURATE_MANTIDA", sid, pc["source"], pc["id"], flush=True); continue
         pool = pool_for(unit)
         if sid in pins:
+            unit["_pinned"] = True   # pin = decisao curatorial explicita: so dispensa a correspondencia narrativa por palavras do titulo; todos os outros portoes (clima, vertical, visual CLIP, pessoas, licenca, antirrepeticao) valem
             pool = {k: v for k, v in pool.items() if k == pins[sid]}; print("VNC_CURATE_PIN", sid, pins[sid], "no pool" if pool else "FORA DO POOL (confira o preflight)", flush=True)
         cands, rej = evaluate(unit, pool, 30)
         if len(cands) < 3 and sid not in pins:  # reformulacao automatica: consultas do arco padrao + clima, mais candidatos (1 rodada)
