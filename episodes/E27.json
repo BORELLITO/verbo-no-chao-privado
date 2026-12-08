@@ -57,16 +57,18 @@
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "morning-fog",
      "fog",
      "mist",
-     "hills"
+     "clouds",
+     "hills",
+     "foggy"
     ],
     "prefer": [
-     "morning-fog",
      "fog",
      "mist",
-     "hills"
+     "clouds",
+     "hills",
+     "foggy"
     ],
     "avoid": [
      "airplane",
@@ -603,7 +605,7 @@
   {
    "id": "S08",
    "block": "reflection",
-   "text": "O versículo 11 diz que Deus fez tudo formoso em seu tempo, sem chamar a dor de bela.",
+   "text": "O versículo 11 diz que Deus fez tudo formoso no seu devido tempo, sem chamar a dor de bela.",
    "visual": {
     "meaning": "montanhas com névoa ao nascer do sol",
     "meaning_en": "sunrise mountains mist",

@@ -1,0 +1,48 @@
+{
+ "episode": "E27",
+ "protocolo": "v2",
+ "roteiro_sha": "33b79f5ff7db8607",
+ "cenas_sha": {
+  "S01": "903f879d3716",
+  "S02": "e7af61f90ca0",
+  "S03": "dc489fc33ce8",
+  "S04": "fbb3bdddf48d",
+  "S05": "2f9e6178dcff",
+  "S06": "f36f03983b39",
+  "S07": "573056702be1",
+  "S08": "d9fed4985b45",
+  "S09": "37aba0129b4a",
+  "S10": "8962fb0b9350",
+  "S11": "9fc735370bde",
+  "S12": "cb8bf39bb4ac"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "agente revisor independente (subagente, 2 rodadas; aprovacao condicionada ao ajuste S08 'no seu devido tempo', aplicado)",
+ "ara": {
+  "ref": "Eclesiastes 3:1",
+  "texto": "Tudo tem o seu tempo determinado, e há tempo para todo propósito debaixo do céu",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bible.com/bible/1608/ECC.3.1.ARA",
+   "https://www.bibliaonline.com.br/ara/ec/3/1"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S06",
+   "texto": "Há tempo de chorar e de rir, de estar calado e de falar.",
+   "conferida": true
+  },
+  {
+   "cena": "S07",
+   "texto": "Muitos leem este poema como retrato da vida, não como promessa de alívio rápido.",
+   "conferida": true
+  },
+  {
+   "cena": "S08",
+   "texto": "O versículo 11 diz que Deus fez tudo formoso no seu devido tempo, sem chamar a dor de bela.",
+   "conferida": true
+  }
+ ],
+ "nota": "v.2, v.4, v.7 e v.11 conferidos literalmente em bible.com (ARA); S08 ajustado para 'no seu devido tempo' conforme revisor; S06 lista resumida de v.4 e v.7; sem promessa; tom sobrio"
+}
