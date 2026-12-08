@@ -37,19 +37,19 @@
    "block": "opening",
    "text": "O que você faz quando o coração não encontra paz?",
    "visual": {
-    "meaning": "céu ao amanhecer",
+    "meaning": "floresta silenciosa",
     "meaning_en": "sky at dawn",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "dawn",
-     "sky",
-     "clouds"
+     "sun-rays-forest",
+     "forest",
+     "trees"
     ],
     "prefer": [
-     "dawn",
-     "sky",
-     "clouds"
+     "sun-rays-forest",
+     "forest",
+     "trees"
     ],
     "avoid": [
      "airplane",
@@ -137,19 +137,21 @@
    "block": "connection",
    "text": "Tem dias em que a gente busca paz e só encontra barulho por dentro.",
    "visual": {
-    "meaning": "chuva sobre a paisagem",
+    "meaning": "céu pesado e vento",
     "meaning_en": "rain over landscape",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "rain",
-     "rainy-day",
-     "fog"
+     "clouds",
+     "sky",
+     "horizon",
+     "wind"
     ],
     "prefer": [
-     "rain",
-     "rainy-day",
-     "fog"
+     "clouds",
+     "sky",
+     "horizon",
+     "wind"
     ],
     "avoid": [
      "airplane",
@@ -737,19 +739,21 @@
    "block": "reflection",
    "text": "A paz do mundo costuma depender de a dor passar.",
    "visual": {
-    "meaning": "tempestade ao longe",
+    "meaning": "mar agitado sobre rochas",
     "meaning_en": "distant storm",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "storm",
-     "thunderstorm",
-     "clouds"
+     "waves",
+     "sea",
+     "rocks",
+     "island"
     ],
     "prefer": [
-     "storm",
-     "thunderstorm",
-     "clouds"
+     "waves",
+     "sea",
+     "rocks",
+     "island"
     ],
     "avoid": [
      "airplane",
