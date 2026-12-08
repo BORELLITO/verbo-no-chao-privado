@@ -21,8 +21,9 @@ O **id interno** (`E01`…) é só a chave estável de arquivos, hashes e regist
 | DORES DA VIDA 11 | ATÉ QUANDO, SENHOR? | Salmos 13:1-6 | E19 |
 | DORES DA VIDA 12 | QUANDO A ANSIEDADE APERTA | Filipenses 4:6-7 | E21 |
 | DORES DA VIDA 13 | QUANDO NÃO HÁ PALAVRAS | Romanos 8:26-27 | E22 |
+| DORES DA VIDA 14 | DE ONDE VEM O SOCORRO | Salmos 121:1-3 | E24 |
 
-Próximo: DORES DA VIDA 14 (horário fixo 12:00 BRT)
+Próximo: DORES DA VIDA 15 (horário fixo 12:00 BRT)
 
 ## QUADRO - FORA DO CONTEXTO
 
