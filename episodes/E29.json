@@ -37,19 +37,19 @@
    "block": "opening",
    "text": "Quantas noites você já atravessou chorando, sem ninguém perceber?",
    "visual": {
-    "meaning": "céu fechado ao anoitecer",
+    "meaning": "floresta silenciosa ao amanhecer",
     "meaning_en": "serene starry night",
     "emotion": "",
-    "mood": "dark",
+    "mood": "mid",
     "queries": [
-     "storm",
-     "dark-clouds",
-     "dark-storm-clouds"
+     "sun-rays-forest",
+     "trees",
+     "leaves"
     ],
     "prefer": [
-     "storm",
-     "dark-clouds",
-     "dark-storm-clouds"
+     "sun-rays-forest",
+     "trees",
+     "leaves"
     ],
     "avoid": [
      "airplane",
