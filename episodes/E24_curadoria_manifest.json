@@ -1,6 +1,6 @@
 {
  "episode": "E24",
- "run_id": "47962225100",
+ "run_id": "47963055019",
  "engine_version": "vnc-curadoria-2.0",
  "dry_run": false,
  "status": "BLOQUEADO",
@@ -678,7 +678,8 @@
    "allow": [],
    "shot": "paisagem, movimento lento",
    "min_seconds": 10.0,
-   "interpretation": "claude"
+   "interpretation": "claude",
+   "_pinned": true
   },
   {
    "scene": "S08",
@@ -875,7 +876,8 @@
    "allow": [],
    "shot": "paisagem, movimento lento",
    "min_seconds": 8.0,
-   "interpretation": "claude"
+   "interpretation": "claude",
+   "_pinned": true
   },
   {
    "scene": "S10",
@@ -6629,6 +6631,34 @@
      "sem correspondencia narrativa minima"
     ],
     [
+     "mixkit:29351",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:45020",
+     "curto (8.0s < 9.0s)"
+    ],
+    [
+     "mixkit:32910",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:31497",
+     "movimento frenetico"
+    ],
+    [
+     "mixkit:4080",
+     "curto (4.6s < 9.0s)"
+    ],
+    [
+     "mixkit:18142",
+     "movimento frenetico"
+    ],
+    [
+     "mixkit:30069",
+     "vertical (padrao e paisagem)"
+    ],
+    [
      "mixkit:50943",
      "brilho 194.1 fora do clima dark"
     ],
@@ -6919,34 +6949,6 @@
     [
      "nasa:Our Webb Space Telescope’s New Look at an Exploded Star on This Week @NASA – December 15, 2023",
      "erro/inacessivel"
-    ],
-    [
-     "mixkit:29351",
-     "sem correspondencia narrativa minima (tema 'earth' fora de ['fog', 'forest', 'mist', 'night', 'sky', 'space', 'star'])"
-    ],
-    [
-     "mixkit:45020",
-     "curto (8.0s < 9.0s)"
-    ],
-    [
-     "mixkit:32910",
-     "sem correspondencia narrativa minima (tema 'None' fora de ['fog', 'forest', 'mist', 'night', 'sky', 'space', 'star'])"
-    ],
-    [
-     "mixkit:31497",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:4080",
-     "curto (4.6s < 9.0s)"
-    ],
-    [
-     "mixkit:18142",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:30069",
-     "vertical (padrao e paisagem)"
     ],
     [
      "mixkit:35078",
@@ -7538,7 +7540,7 @@
    "S07": [
     [
      "mixkit:45286",
-     "sem correspondencia narrativa minima"
+     "visual: classe vetada 'indoor' (0.85 > 0.8)"
     ]
    ],
    "S08": [
