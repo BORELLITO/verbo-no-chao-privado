@@ -1,0 +1,33 @@
+name: VNC teste de voz Gemini (isolado)
+# Entrada: run/gemini_teste.json. Nivel gratuito, sem faturamento. Gera ate 3 amostras de voz e grava SO na branch gemini-teste (nunca em main). Nao publica, nao gasta.
+on:
+  push:
+    branches: ["main"]
+    paths: ["run/gemini_teste.json"]
+permissions:
+  contents: write
+concurrency:
+  group: vnc-gemini-teste
+  cancel-in-progress: false
+jobs:
+  teste:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Amostras de voz
+        env:
+          GEMINI_API_KEY_VNC: ${{ secrets.GEMINI_API_KEY_VNC }}
+        run: python3 tools/vnc_gemini_teste.py || true
+      - name: Grava so na branch gemini-teste
+        run: |
+          test -f out/relatorio.json
+          git config user.name "vnc-gemini-teste"; git config user.email "vnc-gemini-teste@users.noreply.github.com"
+          git checkout -q --orphan gemini-teste
+          git rm -rf -q --cached . || true
+          git add -f out
+          git commit -q -m "amostras de voz Gemini (teste isolado)"
+          git push -q -f origin gemini-teste

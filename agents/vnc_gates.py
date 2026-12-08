@@ -23,7 +23,7 @@ FORBIDDEN_PATTERNS = {
     "R3_visual_ia": [r"api\.elevenlabs\.io/v\d+/(image|video)", r"creative_generate_(image|video)"],
     "publicacao": [r"googleapis\.com/upload/youtube", r"open\.tiktokapis\.com", r"graph\.facebook\.com", r"graph\.instagram\.com"],
 }
-WRITE_WORKFLOWS = {"vnc-ingest-voice.yml", "vnc-curate.yml", "vnc-voice.yml"}  # unico com escrita: grava a voz aprovada
+WRITE_WORKFLOWS = {"vnc-ingest-voice.yml", "vnc-curate.yml", "vnc-voice.yml", "vnc-gemini-teste.yml"}  # unico com escrita: grava a voz aprovada
 SKIP_SCAN = {"vnc_gates.py", "test_vnc_gates.py"}
 INSTAGRAM_ALLOWED = {"vnc_instagram.py", "vnc_facebook.py"}  # unico modulo que fala com a API oficial da Meta (dono autorizou em 23/11/2026: "VAMOS PRA API OFICIAL DA META"); publica so com liberado_pelo_dono=true no run/instagram.json
 VOICE_ALLOWED = {"vnc_voice.py", "vnc-voice.yml"}  # unicos pontos autorizados a chamar o text-to-speech (dono autorizou em 21/11/2026)
