@@ -141,13 +141,15 @@
      "clouds",
      "sky",
      "horizon",
-     "timelapse"
+     "calm-sea",
+     "lake"
     ],
     "prefer": [
      "clouds",
      "sky",
      "horizon",
-     "timelapse"
+     "calm-sea",
+     "lake"
     ],
     "avoid": [
      "airplane",
@@ -457,13 +459,17 @@
      "rain",
      "raindrops",
      "water-drops",
-     "forest"
+     "forest",
+     "trees",
+     "leaves"
     ],
     "prefer": [
      "rain",
      "raindrops",
      "water-drops",
-     "forest"
+     "forest",
+     "trees",
+     "leaves"
     ],
     "avoid": [
      "airplane",
@@ -536,13 +542,17 @@
      "valley",
      "mountains",
      "hills",
-     "canyon"
+     "canyon",
+     "rocks",
+     "cliff"
     ],
     "prefer": [
      "valley",
      "mountains",
      "hills",
-     "canyon"
+     "canyon",
+     "rocks",
+     "cliff"
     ],
     "avoid": [
      "airplane",
@@ -615,13 +625,17 @@
      "foggy-mountains",
      "mountain",
      "mist",
-     "sunbeams"
+     "sunbeams",
+     "foggy",
+     "hills"
     ],
     "prefer": [
      "foggy-mountains",
      "mountain",
      "mist",
-     "sunbeams"
+     "sunbeams",
+     "foggy",
+     "hills"
     ],
     "avoid": [
      "airplane",
