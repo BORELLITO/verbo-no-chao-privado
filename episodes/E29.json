@@ -37,19 +37,23 @@
    "block": "opening",
    "text": "Quantas noites você já atravessou chorando, sem ninguém perceber?",
    "visual": {
-    "meaning": "noite estrelada serena",
+    "meaning": "noite sobre montanhas e névoa",
     "meaning_en": "serene starry night",
     "emotion": "",
     "mood": "dark",
     "queries": [
-     "night",
-     "stars",
-     "night-clouds-timelapse"
+     "fog",
+     "mist",
+     "mountains",
+     "valley",
+     "dark-clouds"
     ],
     "prefer": [
-     "night",
-     "stars",
-     "night-clouds-timelapse"
+     "fog",
+     "mist",
+     "mountains",
+     "valley",
+     "dark-clouds"
     ],
     "avoid": [
      "airplane",
@@ -337,19 +341,23 @@
    "block": "biblical_reference",
    "text": "O salmista escreve: Ao anoitecer, pode vir o choro,",
    "visual": {
-    "meaning": "céu escuro com estrelas",
+    "meaning": "entardecer com céu fechado",
     "meaning_en": "dark sky with stars",
     "emotion": "",
     "mood": "dark",
     "queries": [
-     "night-sky-stars-timelapse",
-     "stars",
-     "night"
+     "horizon",
+     "clouds",
+     "sky",
+     "dark-clouds",
+     "storm"
     ],
     "prefer": [
-     "night-sky-stars-timelapse",
-     "stars",
-     "night"
+     "horizon",
+     "clouds",
+     "sky",
+     "dark-clouds",
+     "storm"
     ],
     "avoid": [
      "airplane",
