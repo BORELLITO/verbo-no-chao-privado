@@ -1,0 +1,256 @@
+{
+ "episode": "E31",
+ "referencia": "João 14:27",
+ "pesquisado_em": "2026-12-08",
+ "revisor": "agente-teologico (Claude); ARA conferido em bible.com (SBB, 1608) e BibliaOnline; comentário Enduring Word consultado; revisão independente em arquivo próprio (E31_revisao_independente.json)",
+ "parecer": "APROVADO",
+ "posicoes_adotadas": {
+  "sentido": "Em Jo 14:27 Jesus oferece aos discípulos aflitos a sua própria paz, diferente da paz do mundo; o roteiro não promete fim do problema.",
+  "aplicacao": "Não carregar o peso sozinho; oração simples."
+ },
+ "autoria_consenso": [],
+ "alegacoes": [
+  {
+   "id": "F01",
+   "cenas": [
+    "S01",
+    "S02"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Dias em que o coração não encontra paz são experiência humana comum: observação, não afirmação bíblica.",
+   "versiculos": [],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Bible.com, João 14 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/JHN.14.ARA",
+     "tipo": "biblia",
+     "nota": "ARA conferido em 2026-12-08: v.1 'Não se turbe o vosso coração'; v.27 'Deixo-vos a paz, a minha paz vos dou; não vo-la dou como a dá o mundo. Não se turbe o vosso coração, nem se atemorize.'"
+    }
+   ],
+   "risco": "baixo.",
+   "mitigacao": "O roteiro pergunta e descreve sentimento ('tem dias em que a gente'), sem afirmar causa; a cena seguinte leva ao texto."
+  },
+  {
+   "id": "F02",
+   "cenas": [
+    "S03"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Jesus fala de paz em João 14 (v.27).",
+   "versiculos": [
+    "João 14:27"
+   ],
+   "palavras_chave_no_texto": [
+    "paz"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.com, João 14 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/JHN.14.ARA",
+     "tipo": "biblia",
+     "nota": "ARA conferido em 2026-12-08: v.1 'Não se turbe o vosso coração'; v.27 'Deixo-vos a paz, a minha paz vos dou; não vo-la dou como a dá o mundo. Não se turbe o vosso coração, nem se atemorize.'"
+    }
+   ],
+   "risco": "baixo."
+  },
+  {
+   "id": "F03",
+   "cenas": [
+    "S04",
+    "S05"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Jo 14:27 (ARA): 'Deixo-vos a paz, a minha paz vos dou; não vo-la dou como a dá o mundo. Não se turbe o vosso coração, nem se atemorize.'",
+   "versiculos": [
+    "João 14:27"
+   ],
+   "palavras_chave_no_texto": [
+    "paz",
+    "mundo",
+    "coração"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.com, João 14 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/JHN.14.ARA",
+     "tipo": "biblia",
+     "nota": "ARA conferido em 2026-12-08: v.1 'Não se turbe o vosso coração'; v.27 'Deixo-vos a paz, a minha paz vos dou; não vo-la dou como a dá o mundo. Não se turbe o vosso coração, nem se atemorize.'"
+    },
+    {
+     "titulo": "BíbliaOnline, João 14 (ARA)",
+     "url": "https://www.bibliaonline.com.br/ara+akjv/jo/14",
+     "tipo": "biblia",
+     "nota": "Mesmo texto ARA do v.27: 'Deixo-vos a paz, a minha paz vos dou; não vo-la dou como a dá o mundo. Não se turbe o vosso coração, nem se atemorize.' Conferido em 2026-12-08."
+    }
+   ],
+   "risco": "baixo: citação literal do ARA."
+  },
+  {
+   "id": "F04",
+   "cenas": [
+    "S06"
+   ],
+   "tipo": "interpretativa",
+   "veredito": "SUPORTADO",
+   "texto": "Jesus fala aos discípulos aflitos, prestes a partir (v.1 e a despedida do capítulo).",
+   "versiculos": [
+    "João 14:1",
+    "João 14:28"
+   ],
+   "palavras_chave_no_texto": [
+    "turbe"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.com, João 14 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/JHN.14.ARA",
+     "tipo": "biblia",
+     "nota": "ARA conferido em 2026-12-08: v.1 'Não se turbe o vosso coração'; v.27 'Deixo-vos a paz, a minha paz vos dou; não vo-la dou como a dá o mundo. Não se turbe o vosso coração, nem se atemorize.'"
+    },
+    {
+     "titulo": "Enduring Word, John 14",
+     "url": "https://enduringword.com/bible-commentary/john-14/",
+     "tipo": "comentario",
+     "nota": "Lê o v.27 como fecho do fio aberto em 14:1: Jesus, prestes a partir, dá aos discípulos a sua própria paz, diferente da paz do mundo, que costuma depender de distração ou de evitar o problema."
+    }
+   ],
+   "risco": "baixo."
+  },
+  {
+   "id": "F05",
+   "cenas": [
+    "S07",
+    "S08"
+   ],
+   "tipo": "interpretativa",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Jesus oferece a sua própria paz, que não é como a do mundo; o comentário nota que a paz do mundo costuma depender de distração ou de evitar o problema.",
+   "versiculos": [
+    "João 14:27"
+   ],
+   "palavras_chave_no_texto": [
+    "paz",
+    "mundo"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.com, João 14 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/JHN.14.ARA",
+     "tipo": "biblia",
+     "nota": "ARA conferido em 2026-12-08: v.1 'Não se turbe o vosso coração'; v.27 'Deixo-vos a paz, a minha paz vos dou; não vo-la dou como a dá o mundo. Não se turbe o vosso coração, nem se atemorize.'"
+    },
+    {
+     "titulo": "Enduring Word, John 14",
+     "url": "https://enduringword.com/bible-commentary/john-14/",
+     "tipo": "comentario",
+     "nota": "Lê o v.27 como fecho do fio aberto em 14:1: Jesus, prestes a partir, dá aos discípulos a sua própria paz, diferente da paz do mundo, que costuma depender de distração ou de evitar o problema."
+    }
+   ],
+   "risco": "baixo: leitura que o comentário também faz.",
+   "mitigacao": "O roteiro diz 'costuma depender', sem afirmar regra absoluta."
+  },
+  {
+   "id": "F06",
+   "cenas": [
+    "S09"
+   ],
+   "tipo": "interpretativa",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "O versículo fala de uma paz dada por Jesus, e não do desaparecimento do problema; Jesus mesmo prepara os discípulos para a sua partida.",
+   "versiculos": [
+    "João 14:27"
+   ],
+   "palavras_chave_no_texto": [
+    "paz"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.com, João 14 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/JHN.14.ARA",
+     "tipo": "biblia",
+     "nota": "ARA conferido em 2026-12-08: v.1 'Não se turbe o vosso coração'; v.27 'Deixo-vos a paz, a minha paz vos dou; não vo-la dou como a dá o mundo. Não se turbe o vosso coração, nem se atemorize.'"
+    },
+    {
+     "titulo": "Enduring Word, John 14",
+     "url": "https://enduringword.com/bible-commentary/john-14/",
+     "tipo": "comentario",
+     "nota": "Lê o v.27 como fecho do fio aberto em 14:1: Jesus, prestes a partir, dá aos discípulos a sua própria paz, diferente da paz do mundo, que costuma depender de distração ou de evitar o problema."
+    }
+   ],
+   "risco": "baixo.",
+   "mitigacao": "O roteiro não promete que o problema acabe; fala só da paz que Jesus oferece."
+  },
+  {
+   "id": "F07",
+   "cenas": [
+    "S10",
+    "S11"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Não carregar o peso sozinho e conversar com alguém de confiança são aplicações práticas, não afirmações do texto.",
+   "versiculos": [],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Bible.com, João 14 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/JHN.14.ARA",
+     "tipo": "biblia",
+     "nota": "ARA conferido em 2026-12-08: v.1 'Não se turbe o vosso coração'; v.27 'Deixo-vos a paz, a minha paz vos dou; não vo-la dou como a dá o mundo. Não se turbe o vosso coração, nem se atemorize.'"
+    }
+   ],
+   "risco": "baixo.",
+   "mitigacao": "Apresentadas como possibilidade ('pode incluir') e cuidado, sem substituir ajuda profissional."
+  },
+  {
+   "id": "F08",
+   "cenas": [
+    "S12"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Convite a falar com Deus, expressando o coração turbado e a necessidade da paz que Jesus dá.",
+   "versiculos": [
+    "João 14:27"
+   ],
+   "palavras_chave_no_texto": [
+    "turbe"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.com, João 14 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/JHN.14.ARA",
+     "tipo": "biblia",
+     "nota": "ARA conferido em 2026-12-08: v.1 'Não se turbe o vosso coração'; v.27 'Deixo-vos a paz, a minha paz vos dou; não vo-la dou como a dá o mundo. Não se turbe o vosso coração, nem se atemorize.'"
+    }
+   ],
+   "risco": "baixo.",
+   "mitigacao": "Convite de oração simples, sem prometer resultado."
+  }
+ ],
+ "omissoes_de_contexto": [
+  {
+   "item": "Promessa do Espírito Santo (14:26) e contexto da última ceia",
+   "decisao": "ressalvar",
+   "justificativa": "O roteiro cita só o v.27 e a aflição dos discípulos com a partida de Jesus; não entra na doutrina do Espírito nem afirma que o problema de quem ouve terminará."
+  }
+ ],
+ "cenas_hash": {
+  "S01": "4148b7649c0ed6da",
+  "S02": "42408be54c0b95db",
+  "S03": "1e794be3ccac5cd6",
+  "S04": "8e8e46800bf0abe2",
+  "S05": "e7aeec65174b8679",
+  "S06": "4c3b371c628ce9c5",
+  "S07": "70177fea779b2e7c",
+  "S08": "dc3d437d289a9007",
+  "S09": "fe1f6e73ac4c2cdc",
+  "S10": "6b2774dc0c7efc0e",
+  "S11": "862ffb2b7a1b2fce",
+  "S12": "50835c468755b2a4"
+ }
+}

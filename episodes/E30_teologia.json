@@ -1,0 +1,301 @@
+{
+ "episode": "E30",
+ "referencia": "Salmos 37:4",
+ "pesquisado_em": "2026-12-08",
+ "revisor": "agente-teologico (Claude); ARA conferido em bible.com (SBB, 1608) e BibliaOnline; comentário Enduring Word consultado; revisão independente em arquivo próprio (E30_revisao_independente.json)",
+ "parecer": "APROVADO",
+ "posicoes_adotadas": {
+  "sentido": "Sl 37:4 liga o satisfazer dos desejos ao agradar-se do Senhor, no salmo que manda não invejar os maus que prosperam; o roteiro nega a leitura de promessa ilimitada.",
+  "aplicacao": "Entregar o desejo a Deus; conversar com alguém de confiança."
+ },
+ "autoria_consenso": [],
+ "alegacoes": [
+  {
+   "id": "F01",
+   "cenas": [
+    "S01",
+    "S02"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "O versículo é muito usado em cartaz e frase como promessa de desejo atendido: observação de uso comum, não afirmação bíblica.",
+   "versiculos": [],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Bible.com, Salmos 37 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/PSA.37.ARA",
+     "tipo": "biblia",
+     "nota": "ARA conferido em 2026-12-08: v.1 'Não te indignes... nem tenhas inveja'; v.3 'Confia no SENHOR e faze o bem'; v.4 'Agrada-te do SENHOR, e ele satisfará os desejos do teu coração'; v.5 'Entrega o teu caminho ao SENHOR'."
+    }
+   ],
+   "risco": "baixo: observação de uso comum.",
+   "mitigacao": "O roteiro pergunta ('será que') e descreve o uso popular sem afirmar que todos o entendem assim; a cena seguinte traz o texto."
+  },
+  {
+   "id": "F02",
+   "cenas": [
+    "S03"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Sl 37:4 (ARA): 'Agrada-te do SENHOR, e ele satisfará os desejos do teu coração'.",
+   "versiculos": [
+    "Salmos 37:4"
+   ],
+   "palavras_chave_no_texto": [
+    "Deleita-te",
+    "desejos",
+    "coração"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.com, Salmos 37 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/PSA.37.ARA",
+     "tipo": "biblia",
+     "nota": "ARA conferido em 2026-12-08: v.1 'Não te indignes... nem tenhas inveja'; v.3 'Confia no SENHOR e faze o bem'; v.4 'Agrada-te do SENHOR, e ele satisfará os desejos do teu coração'; v.5 'Entrega o teu caminho ao SENHOR'."
+    },
+    {
+     "titulo": "BíbliaOnline, Salmos 37",
+     "url": "https://www.bibliaonline.com.br/ara+akjv/sl/37",
+     "tipo": "biblia",
+     "nota": "Mesmo texto em português do v.4: 'Agrada-te do Senhor, e ele satisfará os desejos do teu coração.' Conferido em 2026-12-08 (a página não nomeia a tradução; o texto coincide com o ARA do bible.com)."
+    }
+   ],
+   "risco": "baixo: citação literal do ARA."
+  },
+  {
+   "id": "F03",
+   "cenas": [
+    "S04"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "O Sl 37 abre mandando não se indignar com os malfeitores nem invejar os que praticam o mal (v.1).",
+   "versiculos": [
+    "Salmos 37:1"
+   ],
+   "palavras_chave_no_texto": [
+    "indignes",
+    "inveja"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.com, Salmos 37 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/PSA.37.ARA",
+     "tipo": "biblia",
+     "nota": "ARA conferido em 2026-12-08: v.1 'Não te indignes... nem tenhas inveja'; v.3 'Confia no SENHOR e faze o bem'; v.4 'Agrada-te do SENHOR, e ele satisfará os desejos do teu coração'; v.5 'Entrega o teu caminho ao SENHOR'."
+    }
+   ],
+   "risco": "baixo."
+  },
+  {
+   "id": "F04",
+   "cenas": [
+    "S05"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "No mesmo salmo se fala de confiar no Senhor e fazer o bem (v.3).",
+   "versiculos": [
+    "Salmos 37:3"
+   ],
+   "palavras_chave_no_texto": [
+    "confia",
+    "bem"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.com, Salmos 37 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/PSA.37.ARA",
+     "tipo": "biblia",
+     "nota": "ARA conferido em 2026-12-08: v.1 'Não te indignes... nem tenhas inveja'; v.3 'Confia no SENHOR e faze o bem'; v.4 'Agrada-te do SENHOR, e ele satisfará os desejos do teu coração'; v.5 'Entrega o teu caminho ao SENHOR'."
+    }
+   ],
+   "risco": "baixo."
+  },
+  {
+   "id": "F05",
+   "cenas": [
+    "S06",
+    "S07"
+   ],
+   "tipo": "interpretativa",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "O versículo põe o convite antes do desejo: agradar-se do Senhor; uma leitura comum entende que os desejos vão sendo moldados por esse agrado.",
+   "versiculos": [
+    "Salmos 37:4"
+   ],
+   "palavras_chave_no_texto": [
+    "desejos",
+    "coração"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.com, Salmos 37 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/PSA.37.ARA",
+     "tipo": "biblia",
+     "nota": "ARA conferido em 2026-12-08: v.1 'Não te indignes... nem tenhas inveja'; v.3 'Confia no SENHOR e faze o bem'; v.4 'Agrada-te do SENHOR, e ele satisfará os desejos do teu coração'; v.5 'Entrega o teu caminho ao SENHOR'."
+    },
+    {
+     "titulo": "Enduring Word, Psalm 37",
+     "url": "https://enduringword.com/bible-commentary/psalm-37/",
+     "tipo": "comentario",
+     "nota": "Lê o v.4 como convite em que agradar-se do Senhor vai moldando os desejos do coração, e não como garantia de qualquer pedido; o salmo abre mandando não se afligir nem invejar os maus que prosperam."
+    }
+   ],
+   "risco": "baixo: leitura apoiada por comentário.",
+   "mitigacao": "O roteiro diz 'uma leitura comum', sem apresentar como a única possível nem como garantia."
+  },
+  {
+   "id": "F06",
+   "cenas": [
+    "S08"
+   ],
+   "tipo": "interpretativa",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "O texto não afirma que Deus realiza qualquer pedido em qualquer hora; o verso liga o satisfazer dos desejos ao agradar-se do Senhor, no quadro do salmo.",
+   "versiculos": [
+    "Salmos 37:4"
+   ],
+   "palavras_chave_no_texto": [
+    "desejos"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.com, Salmos 37 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/PSA.37.ARA",
+     "tipo": "biblia",
+     "nota": "ARA conferido em 2026-12-08: v.1 'Não te indignes... nem tenhas inveja'; v.3 'Confia no SENHOR e faze o bem'; v.4 'Agrada-te do SENHOR, e ele satisfará os desejos do teu coração'; v.5 'Entrega o teu caminho ao SENHOR'."
+    },
+    {
+     "titulo": "Enduring Word, Psalm 37",
+     "url": "https://enduringword.com/bible-commentary/psalm-37/",
+     "tipo": "comentario",
+     "nota": "Lê o v.4 como convite em que agradar-se do Senhor vai moldando os desejos do coração, e não como garantia de qualquer pedido; o salmo abre mandando não se afligir nem invejar os maus que prosperam."
+    }
+   ],
+   "risco": "baixo: negação de leitura de 'cheque em branco', coerente com o contexto do salmo.",
+   "mitigacao": "O roteiro apenas nega a leitura de promessa ilimitada, sem afirmar resultado a quem ouve."
+  },
+  {
+   "id": "F07",
+   "cenas": [
+    "S09"
+   ],
+   "tipo": "interpretativa",
+   "veredito": "SUPORTADO",
+   "texto": "O salmo é escrito para quem se aflige com maus que parecem prosperar (v.1, v.7).",
+   "versiculos": [
+    "Salmos 37:1",
+    "Salmos 37:7"
+   ],
+   "palavras_chave_no_texto": [
+    "prospera"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.com, Salmos 37 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/PSA.37.ARA",
+     "tipo": "biblia",
+     "nota": "ARA conferido em 2026-12-08: v.1 'Não te indignes... nem tenhas inveja'; v.3 'Confia no SENHOR e faze o bem'; v.4 'Agrada-te do SENHOR, e ele satisfará os desejos do teu coração'; v.5 'Entrega o teu caminho ao SENHOR'."
+    },
+    {
+     "titulo": "Enduring Word, Psalm 37",
+     "url": "https://enduringword.com/bible-commentary/psalm-37/",
+     "tipo": "comentario",
+     "nota": "Lê o v.4 como convite em que agradar-se do Senhor vai moldando os desejos do coração, e não como garantia de qualquer pedido; o salmo abre mandando não se afligir nem invejar os maus que prosperam."
+    }
+   ],
+   "risco": "baixo."
+  },
+  {
+   "id": "F08",
+   "cenas": [
+    "S10"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "A pergunta proposta ao espectador: o que ele deseja e de quem se agrada; é aplicação, não afirmação do texto.",
+   "versiculos": [],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Bible.com, Salmos 37 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/PSA.37.ARA",
+     "tipo": "biblia",
+     "nota": "ARA conferido em 2026-12-08: v.1 'Não te indignes... nem tenhas inveja'; v.3 'Confia no SENHOR e faze o bem'; v.4 'Agrada-te do SENHOR, e ele satisfará os desejos do teu coração'; v.5 'Entrega o teu caminho ao SENHOR'."
+    }
+   ],
+   "risco": "baixo: pergunta reflexiva.",
+   "mitigacao": "Apresentada como pergunta, sem resposta prescrita."
+  },
+  {
+   "id": "F09",
+   "cenas": [
+    "S11"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Conversar com alguém de confiança sobre um desejo que pesa ajuda a enxergá-lo: aplicação prática, não afirmação do texto.",
+   "versiculos": [],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Bible.com, Salmos 37 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/PSA.37.ARA",
+     "tipo": "biblia",
+     "nota": "ARA conferido em 2026-12-08: v.1 'Não te indignes... nem tenhas inveja'; v.3 'Confia no SENHOR e faze o bem'; v.4 'Agrada-te do SENHOR, e ele satisfará os desejos do teu coração'; v.5 'Entrega o teu caminho ao SENHOR'."
+    }
+   ],
+   "risco": "baixo.",
+   "mitigacao": "Apresentada como ajuda possível ('também ajuda'), sem substituir orientação profissional."
+  },
+  {
+   "id": "F10",
+   "cenas": [
+    "S12"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Convite a entregar um desejo a Deus sem exigir resposta específica (cf. Sl 37:5, 'Entrega o teu caminho ao SENHOR').",
+   "versiculos": [
+    "Salmos 37:5"
+   ],
+   "palavras_chave_no_texto": [
+    "Entrega"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.com, Salmos 37 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/PSA.37.ARA",
+     "tipo": "biblia",
+     "nota": "ARA conferido em 2026-12-08: v.1 'Não te indignes... nem tenhas inveja'; v.3 'Confia no SENHOR e faze o bem'; v.4 'Agrada-te do SENHOR, e ele satisfará os desejos do teu coração'; v.5 'Entrega o teu caminho ao SENHOR'."
+    }
+   ],
+   "risco": "baixo.",
+   "mitigacao": "Convite de oração sem prometer resultado."
+  }
+ ],
+ "omissoes_de_contexto": [
+  {
+   "item": "Autoria e contexto histórico do salmo (sabedoria de Davi, linguagem de terra prometida)",
+   "decisao": "ressalvar",
+   "justificativa": "O roteiro não atribui autor nem data e se limita ao movimento do salmo (não invejar os maus, confiar, agradar-se do Senhor); não aplica o verso a resultados prometidos."
+  }
+ ],
+ "cenas_hash": {
+  "S01": "a87567d669418ac3",
+  "S02": "7fe3e68137d50f2d",
+  "S03": "0996da4dc7fb1338",
+  "S04": "fd8582b0e6e5a85e",
+  "S05": "e52b1c7d271dc69d",
+  "S06": "65d2337b6a86a650",
+  "S07": "895adec43ad5655d",
+  "S08": "647db21ab1a1b10f",
+  "S09": "5c9bdab71901037d",
+  "S10": "17851df950657fe8",
+  "S11": "f6034e2cf781a2c0",
+  "S12": "f8ee6e87adf06a6c"
+ }
+}

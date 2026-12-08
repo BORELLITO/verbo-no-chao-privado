@@ -1,0 +1,228 @@
+{
+ "episode": "E29",
+ "referencia": "Salmos 30:5",
+ "pesquisado_em": "2026-12-08",
+ "revisor": "agente-teologico (Claude); ARA do v.5 conferido em bible.com (SBB, 1608) e BibliaOnline; comentário Enduring Word consultado; revisão independente em arquivo próprio (E29_revisao_independente.json)",
+ "parecer": "APROVADO",
+ "posicoes_adotadas": {
+  "sentido": "No Sl 30:5 o choro pode vir ao anoitecer e a alegria vem pela manhã; o roteiro lê a manhã como esperança, sem prazo.",
+  "aplicacao": "Esperar a manhã pode incluir procurar gente de confiança; oração simples."
+ },
+ "autoria_consenso": [],
+ "alegacoes": [
+  {
+   "id": "F01",
+   "cenas": [
+    "S01",
+    "S02"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Noites de choro e a sensação de que a noite não acaba são experiência humana comum: observação, não afirmação bíblica.",
+   "versiculos": [],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Bible.com, Salmos 30 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/PSA.30.ARA",
+     "tipo": "biblia",
+     "nota": "ARA conferido em 2026-12-08: 'Ao anoitecer, pode vir o choro, mas a alegria vem pela manhã.' (v.5, segunda parte)."
+    }
+   ],
+   "risco": "baixo: generalização de experiência humana.",
+   "mitigacao": "O roteiro pergunta e descreve sentimento ('parece', 'a gente se sente'), sem afirmar causa nem resultado; a cena seguinte leva ao texto bíblico."
+  },
+  {
+   "id": "F02",
+   "cenas": [
+    "S03"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "O Salmo 30 fala de choro e de alegria (v.5).",
+   "versiculos": [
+    "Salmos 30:5"
+   ],
+   "palavras_chave_no_texto": [
+    "choro",
+    "alegria"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.com, Salmos 30 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/PSA.30.ARA",
+     "tipo": "biblia",
+     "nota": "ARA conferido em 2026-12-08: 'Ao anoitecer, pode vir o choro, mas a alegria vem pela manhã.' (v.5, segunda parte)."
+    }
+   ],
+   "risco": "baixo."
+  },
+  {
+   "id": "F03",
+   "cenas": [
+    "S04",
+    "S05"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Sl 30:5 (ARA, segunda parte): 'Ao anoitecer, pode vir o choro, mas a alegria vem pela manhã.'",
+   "versiculos": [
+    "Salmos 30:5"
+   ],
+   "palavras_chave_no_texto": [
+    "choro",
+    "alegria",
+    "manhã"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.com, Salmos 30 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/PSA.30.ARA",
+     "tipo": "biblia",
+     "nota": "ARA conferido em 2026-12-08: 'Ao anoitecer, pode vir o choro, mas a alegria vem pela manhã.' (v.5, segunda parte)."
+    },
+    {
+     "titulo": "BíbliaOnline, Salmos 30 (ARA)",
+     "url": "https://www.bibliaonline.com.br/ara+akjv/sl/30",
+     "tipo": "biblia",
+     "nota": "Mesmo texto ARA do v.5: 'Ao anoitecer, pode vir o choro, mas a alegria vem pela manhã.' Conferido em 2026-12-08."
+    }
+   ],
+   "risco": "baixo: citação literal do ARA."
+  },
+  {
+   "id": "F04",
+   "cenas": [
+    "S06",
+    "S07"
+   ],
+   "tipo": "interpretativa",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "O texto reconhece que a noite de choro pode chegar e apresenta a manhã de alegria como esperança, sem marcar um prazo.",
+   "versiculos": [
+    "Salmos 30:5"
+   ],
+   "palavras_chave_no_texto": [
+    "choro",
+    "manhã"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.com, Salmos 30 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/PSA.30.ARA",
+     "tipo": "biblia",
+     "nota": "ARA conferido em 2026-12-08: 'Ao anoitecer, pode vir o choro, mas a alegria vem pela manhã.' (v.5, segunda parte)."
+    },
+    {
+     "titulo": "Enduring Word, Psalm 30",
+     "url": "https://enduringword.com/bible-commentary/psalm-30/",
+     "tipo": "comentario",
+     "nota": "Lê o v.5 como testemunho de noites de choro seguidas de manhãs de alegria e de confiança no favor de Deus; a imagem de noite e manhã não é tratada como calendário literal."
+    }
+   ],
+   "risco": "baixo: leitura que o comentário também faz (imagem de noite e manhã, não calendário literal).",
+   "mitigacao": "O roteiro diz que o salmista 'não diz quando' a manhã vem e fala de esperança, sem prometer resultado ou prazo."
+  },
+  {
+   "id": "F05",
+   "cenas": [
+    "S08",
+    "S09"
+   ],
+   "tipo": "interpretativa",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "A alegria vem 'pela manhã', depois do choro: o verso não nega a noite vivida nem fala de uma dor que não existiu.",
+   "versiculos": [
+    "Salmos 30:5"
+   ],
+   "palavras_chave_no_texto": [
+    "choro",
+    "alegria"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.com, Salmos 30 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/PSA.30.ARA",
+     "tipo": "biblia",
+     "nota": "ARA conferido em 2026-12-08: 'Ao anoitecer, pode vir o choro, mas a alegria vem pela manhã.' (v.5, segunda parte)."
+    },
+    {
+     "titulo": "Enduring Word, Psalm 30",
+     "url": "https://enduringword.com/bible-commentary/psalm-30/",
+     "tipo": "comentario",
+     "nota": "Lê o v.5 como testemunho de noites de choro seguidas de manhãs de alegria e de confiança no favor de Deus; a imagem de noite e manhã não é tratada como calendário literal."
+    }
+   ],
+   "risco": "baixo.",
+   "mitigacao": "O roteiro limita-se ao que o verso diz (choro e depois alegria) e não afirma que a dor passa para quem ouve."
+  },
+  {
+   "id": "F06",
+   "cenas": [
+    "S10",
+    "S11"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Procurar gente de confiança quando a noite pesa é cuidado: aplicação prática, não afirmação do texto.",
+   "versiculos": [],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Bible.com, Salmos 30 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/PSA.30.ARA",
+     "tipo": "biblia",
+     "nota": "ARA conferido em 2026-12-08: 'Ao anoitecer, pode vir o choro, mas a alegria vem pela manhã.' (v.5, segunda parte)."
+    }
+   ],
+   "risco": "baixo: aplicação, sinalizada como cuidado.",
+   "mitigacao": "O roteiro apresenta a conversa com alguém de confiança como parte do cuidado, sem substituir ajuda profissional."
+  },
+  {
+   "id": "F07",
+   "cenas": [
+    "S12"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Convite a falar com Deus com palavras próprias, expressando o choro e a espera pela manhã.",
+   "versiculos": [
+    "Salmos 30:5"
+   ],
+   "palavras_chave_no_texto": [
+    "choro"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.com, Salmos 30 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/PSA.30.ARA",
+     "tipo": "biblia",
+     "nota": "ARA conferido em 2026-12-08: 'Ao anoitecer, pode vir o choro, mas a alegria vem pela manhã.' (v.5, segunda parte)."
+    }
+   ],
+   "risco": "baixo.",
+   "mitigacao": "É um convite de oração simples, sem prometer resposta ou resultado."
+  }
+ ],
+ "omissoes_de_contexto": [
+  {
+   "item": "Contexto original do salmo (ação de graças de quem foi livrado) e autoria do título",
+   "decisao": "ressalvar",
+   "justificativa": "O roteiro cita só o v.5, não atribui autor nem afirma que a dor de quem ouve terminará como a do salmista; fala de esperança sem prazo."
+  }
+ ],
+ "cenas_hash": {
+  "S01": "50a8dfbf8661851b",
+  "S02": "40c1bc79e918f178",
+  "S03": "ffe426336eedce0c",
+  "S04": "8a9bc2c276b2f147",
+  "S05": "7367032d4815a657",
+  "S06": "2a885720ea8f49c8",
+  "S07": "ddb8513d5f219468",
+  "S08": "e3442c788b9f7fa4",
+  "S09": "27264ee04c02cfe1",
+  "S10": "6b61aaf67e57a5a4",
+  "S11": "8f0fe2766cb70388",
+  "S12": "cf73f988be6383d7"
+ }
+}
