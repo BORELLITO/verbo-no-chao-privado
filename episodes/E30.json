@@ -50,23 +50,19 @@
    "block": "opening",
    "text": "Este versículo promete mesmo o que você deseja no coração?",
    "visual": {
-    "meaning": "céu ao amanhecer",
+    "meaning": "floresta ao amanhecer",
     "meaning_en": "sky at dawn",
     "emotion": "",
-    "mood": "bright",
+    "mood": "mid",
     "queries": [
-     "sunrise",
-     "dawn",
-     "sky",
-     "morning-fog",
-     "mist"
+     "sun-rays-forest",
+     "forest",
+     "trees"
     ],
     "prefer": [
-     "sunrise",
-     "dawn",
-     "sky",
-     "morning-fog",
-     "mist"
+     "sun-rays-forest",
+     "forest",
+     "trees"
     ],
     "avoid": [
      "airplane",
@@ -843,14 +839,16 @@
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "forest",
+     "leaves",
      "trees",
-     "sun-rays-forest"
+     "wind",
+     "grass"
     ],
     "prefer": [
-     "forest",
+     "leaves",
      "trees",
-     "sun-rays-forest"
+     "wind",
+     "grass"
     ],
     "avoid": [
      "airplane",
