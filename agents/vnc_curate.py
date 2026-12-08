@@ -487,7 +487,7 @@ def run(ep, mode=None):
                 except Exception as e:  # noqa
                     res = None; print("VNC_CURATE_WARN visao", c["id"], repr(e)[:60])
                 if res:
-                    why = VIS.verdict(res, allow=("people",) if "hands" in unit.get("allow", []) else ())
+                    why = VIS.verdict(res, allow=(("people",) if "hands" in unit.get("allow", []) else ()) + (("indoor",) if unit.get("_pinned") else ()))   # pin: dispensa so a classe "indoor" (falso positivo comum em cachoeira/neblina); pessoas/CGI continuam vetados
                     if why:
                         rejected.append([f"{c['source']}:{c['id']}", why]); continue
                     c["clip_sem"] = res["sem"]; c["vision"] = res
