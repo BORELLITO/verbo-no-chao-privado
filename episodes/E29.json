@@ -42,18 +42,14 @@
     "emotion": "",
     "mood": "dark",
     "queries": [
-     "horizon",
-     "clouds",
-     "sky",
+     "storm",
      "dark-clouds",
-     "storm"
+     "dark-storm-clouds"
     ],
     "prefer": [
-     "horizon",
-     "clouds",
-     "sky",
+     "storm",
      "dark-clouds",
-     "storm"
+     "dark-storm-clouds"
     ],
     "avoid": [
      "airplane",
@@ -348,16 +344,12 @@
     "queries": [
      "horizon",
      "clouds",
-     "sky",
-     "dark-clouds",
-     "storm"
+     "sky"
     ],
     "prefer": [
      "horizon",
      "clouds",
-     "sky",
-     "dark-clouds",
-     "storm"
+     "sky"
     ],
     "avoid": [
      "airplane",
