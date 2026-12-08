@@ -239,19 +239,23 @@
    "block": "biblical_reference",
    "text": "Jesus diz uma frase sobre paz em João 14.",
    "visual": {
-    "meaning": "montanhas com névoa",
+    "meaning": "vale entre rochas",
     "meaning_en": "misty mountains",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "mountains",
-     "mist",
-     "foggy-mountains"
+     "rocks",
+     "canyon",
+     "river",
+     "valley",
+     "mountains"
     ],
     "prefer": [
-     "mountains",
-     "mist",
-     "foggy-mountains"
+     "rocks",
+     "canyon",
+     "river",
+     "valley",
+     "mountains"
     ],
     "avoid": [
      "airplane",
