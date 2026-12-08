@@ -1,6 +1,6 @@
 {
  "episode": "E30",
- "run_id": "48145513858",
+ "run_id": "48149086687",
  "engine_version": "vnc-curadoria-2.0",
  "dry_run": false,
  "status": "BLOQUEADO",
@@ -680,21 +680,22 @@
    "end": 45.32,
    "duration": 5.62,
    "duration_source": "estimativa_palavras",
-   "meaning": "montanhas com névoa",
+   "meaning": "lago sereno sob nuvens",
    "emotion": "arco_padrao",
    "mood": "mid",
    "queries": [
-    "dark-clouds",
-    "light-through-clouds",
-    "valley",
+    "lake",
+    "calm-lake",
+    "mist",
     "clouds",
     "sky",
     "beach"
    ],
    "prefer": [
-    "dark-clouds",
-    "light-through-clouds",
-    "valley"
+    "lake",
+    "calm-lake",
+    "mist",
+    "clouds"
    ],
    "avoid": [
     "airplane",
@@ -1212,7 +1213,7 @@
     "revisao_independente": "ok"
    }
   },
-  "bloqueio": "S08: sem candidato valido",
+  "bloqueio": "S01: sem candidato valido",
   "rejeicoes": {
    "S01": [
     [
@@ -4018,6 +4019,10 @@
    ],
    "S04": [
     [
+     "mixkit:36557",
+     "antirrepeticao: visual_suspeito_de_mixkit:25162@E18(inconclusivo,d=10); visual_igual_a_mixkit:5044@E05(d=3); visual_suspeito_de_mixkit:7444@E09(inconclusivo,d=9)"
+    ],
+    [
      "mixkit:46145",
      "sem correspondencia narrativa minima"
     ],
@@ -4182,6 +4187,14 @@
      "sem correspondencia narrativa minima"
     ],
     [
+     "mixkit:45311",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:2888",
+     "curto (3.9s < 8.0s)"
+    ],
+    [
      "mixkit:2890",
      "curto (5.2s < 8.0s)"
     ],
@@ -4190,8 +4203,44 @@
      "sem correspondencia narrativa minima"
     ],
     [
+     "mixkit:1574",
+     "brilho 178.7 fora do clima mid"
+    ],
+    [
+     "mixkit:34008",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:2883",
+     "brilho 207.8 fora do clima mid"
+    ],
+    [
+     "mixkit:44916",
+     "sem correspondencia narrativa minima"
+    ],
+    [
      "mixkit:1577",
      "brilho 193.1 fora do clima mid"
+    ],
+    [
+     "mixkit:34004",
+     "brilho 171.0 fora do clima mid"
+    ],
+    [
+     "mixkit:5368",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:5377",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:36544",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:22632",
+     "sem correspondencia narrativa minima"
     ],
     [
      "mixkit:45364",
@@ -4199,6 +4248,10 @@
     ],
     [
      "mixkit:31624",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:34768",
      "sem correspondencia narrativa minima"
     ],
     [
@@ -4414,6 +4467,18 @@
      "brilho 38.9 fora do clima mid"
     ],
     [
+     "mixkit:38873",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:7313",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:38859",
+     "sem correspondencia narrativa minima"
+    ],
+    [
      "mixkit:38948",
      "sem correspondencia narrativa minima"
     ],
@@ -4422,11 +4487,59 @@
      "sem correspondencia narrativa minima"
     ],
     [
+     "mixkit:36577",
+     "sem correspondencia narrativa minima"
+    ],
+    [
      "mixkit:38840",
      "sem correspondencia narrativa minima"
     ],
     [
      "mixkit:31683",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:36676",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:38901",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:30985",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:38794",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:36650",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:38849",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:44915",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:36665",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:31747",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:30349",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:36574",
      "sem correspondencia narrativa minima"
     ],
     [
@@ -4676,118 +4789,6 @@
     [
      "mixkit:49473",
      "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:36557",
-     "antirrepeticao: visual_suspeito_de_mixkit:25162@E18(inconclusivo,d=10); visual_igual_a_mixkit:5044@E05(d=3); visual_suspeito_de_mixkit:7444@E09(inconclusivo,d=9)"
-    ],
-    [
-     "mixkit:45311",
-     "sem correspondencia narrativa minima (tema 'None' fora de ['candle', 'fire', 'flame', 'mountain'])"
-    ],
-    [
-     "mixkit:2888",
-     "curto (3.9s < 8.0s)"
-    ],
-    [
-     "mixkit:1574",
-     "brilho 178.7 fora do clima mid"
-    ],
-    [
-     "mixkit:34008",
-     "sem correspondencia narrativa minima (tema 'sea' fora de ['candle', 'fire', 'flame', 'mountain'])"
-    ],
-    [
-     "mixkit:2883",
-     "brilho 207.8 fora do clima mid"
-    ],
-    [
-     "mixkit:44916",
-     "sem correspondencia narrativa minima (tema 'None' fora de ['candle', 'fire', 'flame', 'mountain'])"
-    ],
-    [
-     "mixkit:34004",
-     "brilho 171.0 fora do clima mid"
-    ],
-    [
-     "mixkit:5368",
-     "sem correspondencia narrativa minima (tema 'None' fora de ['candle', 'fire', 'flame', 'mountain'])"
-    ],
-    [
-     "mixkit:5377",
-     "sem correspondencia narrativa minima (tema 'sun' fora de ['candle', 'fire', 'flame', 'mountain'])"
-    ],
-    [
-     "mixkit:36544",
-     "sem correspondencia narrativa minima (tema 'None' fora de ['candle', 'fire', 'flame', 'mountain'])"
-    ],
-    [
-     "mixkit:22632",
-     "sem correspondencia narrativa minima (tema 'None' fora de ['candle', 'fire', 'flame', 'mountain'])"
-    ],
-    [
-     "mixkit:34768",
-     "sem correspondencia narrativa minima (tema 'sun' fora de ['candle', 'fire', 'flame', 'mountain'])"
-    ],
-    [
-     "mixkit:38873",
-     "sem correspondencia narrativa minima (tema 'sun' fora de ['candle', 'fire', 'flame', 'mountain'])"
-    ],
-    [
-     "mixkit:7313",
-     "sem correspondencia narrativa minima (tema 'None' fora de ['candle', 'fire', 'flame', 'mountain'])"
-    ],
-    [
-     "mixkit:38859",
-     "sem correspondencia narrativa minima (tema 'sea' fora de ['candle', 'fire', 'flame', 'mountain'])"
-    ],
-    [
-     "mixkit:36577",
-     "sem correspondencia narrativa minima (tema 'sun' fora de ['candle', 'fire', 'flame', 'mountain'])"
-    ],
-    [
-     "mixkit:36676",
-     "sem correspondencia narrativa minima (tema 'sea' fora de ['candle', 'fire', 'flame', 'mountain'])"
-    ],
-    [
-     "mixkit:38901",
-     "sem correspondencia narrativa minima (tema 'wave' fora de ['candle', 'fire', 'flame', 'mountain'])"
-    ],
-    [
-     "mixkit:30985",
-     "sem correspondencia narrativa minima (tema 'None' fora de ['candle', 'fire', 'flame', 'mountain'])"
-    ],
-    [
-     "mixkit:38794",
-     "sem correspondencia narrativa minima (tema 'sea' fora de ['candle', 'fire', 'flame', 'mountain'])"
-    ],
-    [
-     "mixkit:36650",
-     "sem correspondencia narrativa minima (tema 'None' fora de ['candle', 'fire', 'flame', 'mountain'])"
-    ],
-    [
-     "mixkit:38849",
-     "sem correspondencia narrativa minima (tema 'sea' fora de ['candle', 'fire', 'flame', 'mountain'])"
-    ],
-    [
-     "mixkit:44915",
-     "sem correspondencia narrativa minima (tema 'None' fora de ['candle', 'fire', 'flame', 'mountain'])"
-    ],
-    [
-     "mixkit:36665",
-     "sem correspondencia narrativa minima (tema 'tree' fora de ['candle', 'fire', 'flame', 'mountain'])"
-    ],
-    [
-     "mixkit:31747",
-     "sem correspondencia narrativa minima (tema 'sea' fora de ['candle', 'fire', 'flame', 'mountain'])"
-    ],
-    [
-     "mixkit:30349",
-     "sem correspondencia narrativa minima (tema 'sea' fora de ['candle', 'fire', 'flame', 'mountain'])"
-    ],
-    [
-     "mixkit:36574",
-     "sem correspondencia narrativa minima (tema 'sun' fora de ['candle', 'fire', 'flame', 'mountain'])"
     ],
     [
      "mixkit:17426",
@@ -7026,216 +7027,100 @@
    ],
    "S08": [
     [
-     "mixkit:9810",
-     "antirrepeticao: id_ja_usado_em_E02; id_confirmed_em_E02"
+     "mixkit:5002",
+     "antirrepeticao: visual_suspeito_de_mixkit:31746@E06(inconclusivo,d=7)"
     ],
     [
-     "mixkit:10079",
-     "antirrepeticao: visual_suspeito_de_mixkit:27196@E02(inconclusivo,d=8); visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:34846",
-     "antirrepeticao: id_ja_usado_em_E23; id_reserved_em_E23"
-    ],
-    [
-     "mixkit:9839",
-     "antirrepeticao: id_ja_usado_em_E05; id_reserved_em_E05"
-    ],
-    [
-     "mixkit:18289",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "mixkit:34746",
-     "antirrepeticao: id_ja_usado_em_E09; id_legacy_em_E09"
-    ],
-    [
-     "mixkit:10219",
-     "antirrepeticao: id_reserved_em_E09"
-    ],
-    [
-     "mixkit:48109",
-     "brilho 52.1 fora do clima mid"
-    ],
-    [
-     "mixkit:9980",
-     "antirrepeticao: id_ja_usado_em_E25; id_reserved_em_E25"
-    ],
-    [
-     "mixkit:34833",
-     "antirrepeticao: id_ja_usado_em_E23"
-    ],
-    [
-     "mixkit:10117",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:9969",
+     "mixkit:18312",
      "antirrepeticao: id_ja_usado_em_E07; id_reserved_em_E07"
     ],
     [
-     "mixkit:18345",
-     "antirrepeticao: id_ja_usado_em_E24; id_reserved_em_E24"
+     "mixkit:5030",
+     "antirrepeticao: id_ja_usado_em_E09; id_reserved_em_E09"
     ],
     [
-     "mixkit:9691",
-     "antirrepeticao: id_ja_usado_em_E25"
-    ],
-    [
-     "mixkit:34847",
-     "antirrepeticao: id_ja_usado_em_E04; id_reserved_em_E04"
-    ],
-    [
-     "mixkit:26578",
+     "mixkit:1704",
      "antirrepeticao: id_ja_usado_em_E20; id_reserved_em_E20"
     ],
     [
-     "mixkit:4028",
-     "antirrepeticao: id_ja_usado_em_E07; id_reserved_em_E07"
+     "mixkit:4998",
+     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
     ],
     [
-     "mixkit:20749",
-     "antirrepeticao: id_ja_usado_em_E07; id_reserved_em_E07"
-    ],
-    [
-     "mixkit:20233",
-     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
-    ],
-    [
-     "mixkit:9606",
-     "antirrepeticao: id_ja_usado_em_E04; visual_suspeito_de_mixkit:8335@E04(inconclusivo,d=7); id_reserved_em_E04"
-    ],
-    [
-     "mixkit:9704",
-     "antirrepeticao: visual_suspeito_de_mixkit:4303@E16(inconclusivo,d=9)"
-    ],
-    [
-     "mixkit:47299",
-     "brilho 3.4 fora do clima mid"
-    ],
-    [
-     "mixkit:18736",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "mixkit:32592",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:21148",
-     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
-    ],
-    [
-     "mixkit:20761",
-     "brilho 36.0 fora do clima mid"
-    ],
-    [
-     "mixkit:20230",
+     "mixkit:51433",
      "antirrepeticao: id_ja_usado_em_E03; id_reserved_em_E03"
     ],
     [
-     "mixkit:18229",
-     "brilho 26.4 fora do clima mid"
+     "mixkit:14321",
+     "brilho 22.2 fora do clima mid"
     ],
     [
-     "mixkit:21106",
-     "movimento frenetico"
+     "mixkit:46198",
+     "antirrepeticao: id_ja_usado_em_E07; id_reserved_em_E07"
     ],
     [
-     "mixkit:20576",
-     "movimento frenetico"
+     "mixkit:28878",
+     "estatico (parece foto)"
     ],
     [
-     "mixkit:17145",
-     "movimento frenetico"
+     "mixkit:28994",
+     "antirrepeticao: visual_suspeito_de_coverr:coverr-mountains-in-lake-tekapo-new-zealand-5006@E01(inconclusivo,d=10)"
     ],
     [
-     "mixkit:21583",
-     "vertical (padrao e paisagem)"
+     "mixkit:28339",
+     "antirrepeticao: id_ja_usado_em_E08; id_reserved_em_E08"
     ],
     [
-     "mixkit:45356",
-     "brilho 10.2 fora do clima mid"
+     "mixkit:50867",
+     "antirrepeticao: id_ja_usado_em_E06"
     ],
     [
-     "mixkit:21575",
-     "antirrepeticao: id_ja_usado_em_E02; id_confirmed_em_E02"
+     "mixkit:28342",
+     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
     ],
     [
-     "mixkit:21582",
-     "vertical (padrao e paisagem)"
+     "mixkit:44616",
+     "antirrepeticao: id_ja_usado_em_E06; id_reserved_em_E06"
     ],
     [
-     "mixkit:30099",
-     "vertical (padrao e paisagem)"
+     "mixkit:50943",
+     "brilho 194.1 fora do clima mid"
     ],
     [
-     "mixkit:30019",
-     "brilho 49.9 fora do clima mid"
+     "mixkit:50957",
+     "curto (5.8s < 9.0s)"
     ],
     [
-     "mixkit:4361",
-     "sem correspondencia narrativa minima"
+     "mixkit:50936",
+     "curto (8.6s < 9.0s)"
     ],
     [
-     "mixkit:30073",
-     "vertical (padrao e paisagem)"
+     "mixkit:28343",
+     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
     ],
     [
-     "mixkit:30031",
-     "sem correspondencia narrativa minima"
+     "mixkit:3414",
+     "brilho 170.2 fora do clima mid"
     ],
     [
-     "mixkit:30027",
-     "curto (8.2s < 9.0s)"
-    ],
-    [
-     "mixkit:20510",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:4060",
-     "brilho 41.7 fora do clima mid"
-    ],
-    [
-     "mixkit:5361",
-     "sem correspondencia narrativa minima"
+     "mixkit:50944",
+     "curto (8.6s < 9.0s)"
     ],
     [
      "mixkit:11291",
-     "sem correspondencia narrativa minima"
+     "antirrepeticao: id_ja_usado_em_E02; id_confirmed_em_E02"
     ],
     [
-     "mixkit:48485",
-     "movimento frenetico"
+     "mixkit:3296",
+     "antirrepeticao: id_ja_usado_em_E16; id_reserved_em_E16"
     ],
     [
-     "mixkit:25162",
-     "brilho 180.2 fora do clima mid"
-    ],
-    [
-     "mixkit:10139",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:11327",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:10113",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:28915",
-     "sem correspondencia narrativa minima"
+     "mixkit:5005",
+     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=10); visual_suspeito_de_mixkit:30063@E16(inconclusivo,d=9); visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=9); visual_suspeito_de_mixkit:571@E28(inconclusivo,d=9); visual_suspeito_de_mixkit:9779@E08(inconclusivo,d=8)"
     ],
     [
      "mixkit:51105",
      "curto (5.6s < 9.0s)"
-    ],
-    [
-     "mixkit:4132",
-     "sem correspondencia narrativa minima"
     ],
     [
      "mixkit:26112",
@@ -7246,16 +7131,144 @@
      "curto (8.6s < 9.0s)"
     ],
     [
+     "mixkit:4695",
+     "antirrepeticao: id_ja_usado_em_E10"
+    ],
+    [
+     "mixkit:2408",
+     "antirrepeticao: id_ja_usado_em_E10"
+    ],
+    [
+     "mixkit:26108",
+     "movimento frenetico"
+    ],
+    [
+     "mixkit:1774",
+     "antirrepeticao: visual_igual_a_mixkit:18162@E22(d=5); visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=7); visual_suspeito_de_mixkit:30063@E16(inconclusivo,d=8); visual_suspeito_de_mixkit:31627@E17(inconclusivo,d=9); visual_suspeito_de_mixkit:4410@E11(inconclusivo,d=9); visual_suspeito_de_mixkit:5022@E20(inconclusivo,d=9); visual_suspeito_de_mixkit:571@E28(inconclusivo,d=7); visual_igual_a_mixkit:9779@E08(d=5)"
+    ],
+    [
+     "mixkit:21585",
+     "vertical (padrao e paisagem)"
+    ],
+    [
+     "mixkit:5009",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:568",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:43605",
+     "brilho 54.2 fora do clima mid"
+    ],
+    [
+     "mixkit:5008",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:4999",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:4682",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:5369",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:4040",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:1202",
+     "vertical (padrao e paisagem)"
+    ],
+    [
+     "mixkit:43609",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:45298",
+     "brilho 41.2 fora do clima mid"
+    ],
+    [
+     "mixkit:22729",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:28338",
+     "antirrepeticao: id_ja_usado_em_E09; id_reserved_em_E09"
+    ],
+    [
+     "mixkit:41397",
+     "antirrepeticao: id_ja_usado_em_E20; id_reserved_em_E20"
+    ],
+    [
+     "mixkit:22728",
+     "brilho 33.8 fora do clima mid"
+    ],
+    [
+     "mixkit:28341",
+     "brilho 50.7 fora do clima mid"
+    ],
+    [
+     "mixkit:3311",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:28335",
+     "antirrepeticao: id_ja_usado_em_E15; id_reserved_em_E15"
+    ],
+    [
+     "mixkit:3354",
+     "vertical (padrao e paisagem)"
+    ],
+    [
+     "mixkit:26798",
+     "brilho 21.6 fora do clima mid"
+    ],
+    [
+     "mixkit:3385",
+     "movimento frenetico"
+    ],
+    [
+     "mixkit:28336",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:50950",
+     "movimento frenetico"
+    ],
+    [
+     "mixkit:2221",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:3399",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:3387",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:28340",
+     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
+    ],
+    [
+     "mixkit:4132",
+     "sem correspondencia narrativa minima"
+    ],
+    [
      "mixkit:4205",
      "sem correspondencia narrativa minima"
     ],
     [
      "mixkit:1706",
      "antirrepeticao: visual_igual_a_coverr:coverr-mountains-in-lake-tekapo-new-zealand-5006@E01(d=6); visual_suspeito_de_mixkit:26070@E11(inconclusivo,d=10); visual_suspeito_de_mixkit:50239@E25(inconclusivo,d=9); visual_suspeito_de_mixkit:5044@E05(inconclusivo,d=8)"
-    ],
-    [
-     "mixkit:4695",
-     "antirrepeticao: id_ja_usado_em_E10"
     ],
     [
      "mixkit:4433",
@@ -7266,28 +7279,12 @@
      "sem correspondencia narrativa minima"
     ],
     [
-     "mixkit:2408",
-     "antirrepeticao: id_ja_usado_em_E10"
-    ],
-    [
      "mixkit:4366",
      "sem correspondencia narrativa minima"
     ],
     [
      "mixkit:4075",
      "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:26108",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:4999",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:1704",
-     "antirrepeticao: id_ja_usado_em_E20; id_reserved_em_E20"
     ],
     [
      "mixkit:1178",
@@ -7306,12 +7303,12 @@
      "sem correspondencia narrativa minima"
     ],
     [
-     "mixkit:4033",
-     "brilho 46.9 fora do clima mid"
+     "mixkit:4028",
+     "sem correspondencia narrativa minima"
     ],
     [
-     "mixkit:1774",
-     "sem correspondencia narrativa minima"
+     "mixkit:4033",
+     "brilho 46.9 fora do clima mid"
     ],
     [
      "mixkit:3133",
@@ -7338,10 +7335,6 @@
      "vertical (padrao e paisagem)"
     ],
     [
-     "mixkit:21585",
-     "vertical (padrao e paisagem)"
-    ],
-    [
      "mixkit:1186",
      "vertical (padrao e paisagem)"
     ],
@@ -7360,10 +7353,6 @@
     [
      "mixkit:1173",
      "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:5030",
-     "sem correspondencia narrativa minima"
     ],
     [
      "mixkit:1610",
@@ -7402,10 +7391,6 @@
      "curto (4.4s < 9.0s)"
     ],
     [
-     "mixkit:4998",
-     "sem correspondencia narrativa minima"
-    ],
-    [
      "mixkit:1191",
      "vertical (padrao e paisagem)"
     ],
@@ -7419,10 +7404,6 @@
     ],
     [
      "mixkit:3100",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:5369",
      "sem correspondencia narrativa minima"
     ],
     [
@@ -7498,272 +7479,108 @@
      "curto (6.8s < 9.0s)"
     ],
     [
-     "mixkit:19446",
-     "visual: classe vetada 'indoor' (0.91 > 0.8)"
-    ],
-    [
-     "mixkit:30912",
-     "visual: classe vetada 'indoor' (0.90 > 0.8)"
-    ],
-    [
-     "mixkit:3139",
+     "mixkit:9598",
      "visual: classe vetada 'indoor' (0.82 > 0.8)"
     ],
     [
-     "mixkit:9706",
-     "visual: classe vetada 'indoor' (0.92 > 0.8)"
+     "mixkit:34841",
+     "antirrepeticao: visual_suspeito_de_coverr:coverr-raindrops-on-the-window-7102@E01(inconclusivo,d=8); visual_suspeito_de_mixkit:20761@E15(inconclusivo,d=9); visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=9); visual_igual_a_mixkit:46898@E11(d=6); visual_suspeito_de_mixkit:51433@E03(inconclusivo,d=10)"
     ],
     [
-     "mixkit:20229",
-     "visual: classe vetada 'indoor' (0.87 > 0.8)"
+     "mixkit:5002",
+     "antirrepeticao: visual_suspeito_de_mixkit:31746@E06(inconclusivo,d=7)"
     ],
     [
-     "mixkit:18818",
-     "visual: classe vetada 'indoor' (0.85 > 0.8)"
-    ],
-    [
-     "mixkit:48328",
-     "visual: classe vetada 'indoor' (0.88 > 0.8)"
-    ],
-    [
-     "mixkit:20231",
-     "visual: classe vetada 'indoor' (0.82 > 0.8)"
-    ],
-    [
-     "mixkit:27134",
-     "visual: classe vetada 'indoor' (0.85 > 0.8)"
-    ],
-    [
-     "mixkit:48484",
-     "visual: classe vetada 'indoor' (0.80 > 0.8)"
-    ],
-    [
-     "mixkit:5591",
-     "visual: classe vetada 'indoor' (0.88 > 0.8)"
-    ],
-    [
-     "mixkit:45373",
-     "visual: classe vetada 'indoor' (0.85 > 0.8)"
-    ],
-    [
-     "mixkit:32524",
-     "visual: classe vetada 'indoor' (0.83 > 0.8)"
-    ],
-    [
-     "mixkit:9810",
-     "antirrepeticao: id_ja_usado_em_E02; id_confirmed_em_E02"
-    ],
-    [
-     "mixkit:10079",
-     "antirrepeticao: visual_suspeito_de_mixkit:27196@E02(inconclusivo,d=8); visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:34846",
-     "antirrepeticao: id_ja_usado_em_E23; id_reserved_em_E23"
-    ],
-    [
-     "mixkit:9839",
-     "antirrepeticao: id_ja_usado_em_E05; id_reserved_em_E05"
-    ],
-    [
-     "mixkit:18289",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "mixkit:34746",
-     "antirrepeticao: id_ja_usado_em_E09; id_legacy_em_E09"
-    ],
-    [
-     "mixkit:10219",
-     "antirrepeticao: id_reserved_em_E09"
-    ],
-    [
-     "mixkit:48109",
-     "brilho 52.1 fora do clima mid"
-    ],
-    [
-     "mixkit:9980",
-     "antirrepeticao: id_ja_usado_em_E25; id_reserved_em_E25"
-    ],
-    [
-     "mixkit:34833",
-     "antirrepeticao: id_ja_usado_em_E23"
-    ],
-    [
-     "mixkit:10117",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:9969",
+     "mixkit:18312",
      "antirrepeticao: id_ja_usado_em_E07; id_reserved_em_E07"
     ],
     [
-     "mixkit:18345",
-     "antirrepeticao: id_ja_usado_em_E24; id_reserved_em_E24"
+     "mixkit:5030",
+     "antirrepeticao: id_ja_usado_em_E09; id_reserved_em_E09"
     ],
     [
-     "mixkit:9691",
-     "antirrepeticao: id_ja_usado_em_E25"
-    ],
-    [
-     "mixkit:34847",
-     "antirrepeticao: id_ja_usado_em_E04; id_reserved_em_E04"
-    ],
-    [
-     "mixkit:26578",
+     "mixkit:1704",
      "antirrepeticao: id_ja_usado_em_E20; id_reserved_em_E20"
     ],
     [
-     "mixkit:4028",
-     "antirrepeticao: id_ja_usado_em_E07; id_reserved_em_E07"
+     "mixkit:4998",
+     "antirrepeticao: id_ja_usado_em_E14; id_reserved_em_E14"
     ],
     [
-     "mixkit:27028",
-     "antirrepeticao: id_ja_usado_em_E17; id_reserved_em_E17"
-    ],
-    [
-     "mixkit:20749",
-     "antirrepeticao: id_ja_usado_em_E07; id_reserved_em_E07"
-    ],
-    [
-     "mixkit:20233",
-     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
-    ],
-    [
-     "mixkit:9606",
-     "antirrepeticao: id_ja_usado_em_E04; visual_suspeito_de_mixkit:8335@E04(inconclusivo,d=7); id_reserved_em_E04"
-    ],
-    [
-     "mixkit:9704",
-     "antirrepeticao: visual_suspeito_de_mixkit:4303@E16(inconclusivo,d=9)"
-    ],
-    [
-     "mixkit:47299",
-     "brilho 3.4 fora do clima mid"
-    ],
-    [
-     "mixkit:18736",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "mixkit:32592",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:21148",
-     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
-    ],
-    [
-     "mixkit:20761",
-     "brilho 36.0 fora do clima mid"
-    ],
-    [
-     "mixkit:20230",
+     "mixkit:51433",
      "antirrepeticao: id_ja_usado_em_E03; id_reserved_em_E03"
     ],
     [
-     "mixkit:18229",
-     "brilho 26.4 fora do clima mid"
+     "mixkit:14321",
+     "brilho 22.2 fora do clima mid"
     ],
     [
-     "mixkit:21106",
-     "movimento frenetico"
+     "mixkit:46198",
+     "antirrepeticao: id_ja_usado_em_E07; id_reserved_em_E07"
     ],
     [
-     "mixkit:20576",
-     "movimento frenetico"
+     "mixkit:28878",
+     "estatico (parece foto)"
     ],
     [
-     "mixkit:17145",
-     "movimento frenetico"
+     "mixkit:28994",
+     "antirrepeticao: visual_suspeito_de_coverr:coverr-mountains-in-lake-tekapo-new-zealand-5006@E01(inconclusivo,d=10)"
     ],
     [
-     "mixkit:21583",
-     "vertical (padrao e paisagem)"
+     "mixkit:28339",
+     "antirrepeticao: id_ja_usado_em_E08; id_reserved_em_E08"
     ],
     [
-     "mixkit:45356",
-     "brilho 10.2 fora do clima mid"
+     "mixkit:50867",
+     "antirrepeticao: id_ja_usado_em_E06"
     ],
     [
-     "mixkit:21575",
-     "antirrepeticao: id_ja_usado_em_E02; id_confirmed_em_E02"
+     "mixkit:28342",
+     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
     ],
     [
-     "mixkit:21582",
-     "vertical (padrao e paisagem)"
+     "mixkit:44616",
+     "antirrepeticao: id_ja_usado_em_E06; id_reserved_em_E06"
     ],
     [
-     "mixkit:30099",
-     "vertical (padrao e paisagem)"
+     "mixkit:50943",
+     "brilho 194.1 fora do clima mid"
     ],
     [
-     "mixkit:30019",
-     "brilho 49.9 fora do clima mid"
+     "mixkit:50957",
+     "curto (5.8s < 9.0s)"
     ],
     [
-     "mixkit:4361",
-     "sem correspondencia narrativa minima"
+     "mixkit:50936",
+     "curto (8.6s < 9.0s)"
     ],
     [
-     "mixkit:30073",
-     "vertical (padrao e paisagem)"
+     "mixkit:28343",
+     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
     ],
     [
-     "mixkit:30031",
-     "sem correspondencia narrativa minima"
+     "mixkit:3414",
+     "brilho 170.2 fora do clima mid"
     ],
     [
-     "mixkit:30027",
-     "curto (8.2s < 9.0s)"
-    ],
-    [
-     "mixkit:20510",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:4060",
-     "brilho 41.7 fora do clima mid"
-    ],
-    [
-     "mixkit:5361",
-     "sem correspondencia narrativa minima"
+     "mixkit:50944",
+     "curto (8.6s < 9.0s)"
     ],
     [
      "mixkit:11291",
-     "sem correspondencia narrativa minima"
+     "antirrepeticao: id_ja_usado_em_E02; id_confirmed_em_E02"
     ],
     [
-     "mixkit:48485",
-     "movimento frenetico"
+     "mixkit:3296",
+     "antirrepeticao: id_ja_usado_em_E16; id_reserved_em_E16"
     ],
     [
-     "mixkit:25162",
-     "brilho 180.2 fora do clima mid"
-    ],
-    [
-     "mixkit:10139",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:11327",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:10113",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:28915",
-     "sem correspondencia narrativa minima"
+     "mixkit:5005",
+     "antirrepeticao: visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=10); visual_suspeito_de_mixkit:30063@E16(inconclusivo,d=9); visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=9); visual_suspeito_de_mixkit:571@E28(inconclusivo,d=9); visual_suspeito_de_mixkit:9779@E08(inconclusivo,d=8)"
     ],
     [
      "mixkit:51105",
      "curto (5.6s < 9.0s)"
-    ],
-    [
-     "mixkit:4132",
-     "sem correspondencia narrativa minima"
     ],
     [
      "mixkit:26112",
@@ -7774,16 +7591,176 @@
      "curto (8.6s < 9.0s)"
     ],
     [
+     "mixkit:4695",
+     "antirrepeticao: id_ja_usado_em_E10"
+    ],
+    [
+     "mixkit:2408",
+     "antirrepeticao: id_ja_usado_em_E10"
+    ],
+    [
+     "mixkit:26108",
+     "movimento frenetico"
+    ],
+    [
+     "mixkit:1774",
+     "antirrepeticao: visual_igual_a_mixkit:18162@E22(d=5); visual_suspeito_de_mixkit:2362@E03(inconclusivo,d=7); visual_suspeito_de_mixkit:30063@E16(inconclusivo,d=8); visual_suspeito_de_mixkit:31627@E17(inconclusivo,d=9); visual_suspeito_de_mixkit:4410@E11(inconclusivo,d=9); visual_suspeito_de_mixkit:5022@E20(inconclusivo,d=9); visual_suspeito_de_mixkit:571@E28(inconclusivo,d=7); visual_igual_a_mixkit:9779@E08(d=5)"
+    ],
+    [
+     "mixkit:21585",
+     "vertical (padrao e paisagem)"
+    ],
+    [
+     "mixkit:26532",
+     "antirrepeticao: visual_igual_a_mixkit:5044@E05(d=3); visual_suspeito_de_mixkit:7444@E09(inconclusivo,d=9); visual_suspeito_de_mixkit:8335@E04(inconclusivo,d=8)"
+    ],
+    [
+     "mixkit:3396",
+     "antirrepeticao: visual_suspeito_de_mixkit:35532@E03(inconclusivo,d=8)"
+    ],
+    [
+     "mixkit:50942",
+     "brilho 198.3 fora do clima mid"
+    ],
+    [
+     "mixkit:11193",
+     "antirrepeticao: id_ja_usado_em_E11; id_reserved_em_E11"
+    ],
+    [
+     "mixkit:50938",
+     "brilho 196.7 fora do clima mid"
+    ],
+    [
+     "mixkit:15398",
+     "antirrepeticao: id_ja_usado_em_E02; id_confirmed_em_E02"
+    ],
+    [
+     "mixkit:50939",
+     "curto (7.9s < 9.0s)"
+    ],
+    [
+     "mixkit:50864",
+     "antirrepeticao: id_ja_usado_em_E09; id_reserved_em_E09"
+    ],
+    [
+     "mixkit:5009",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:568",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:43605",
+     "brilho 54.2 fora do clima mid"
+    ],
+    [
+     "mixkit:5008",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:4999",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:4682",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:5369",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:4040",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:1202",
+     "vertical (padrao e paisagem)"
+    ],
+    [
+     "mixkit:43609",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:45298",
+     "brilho 41.2 fora do clima mid"
+    ],
+    [
+     "mixkit:22729",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:28338",
+     "antirrepeticao: id_ja_usado_em_E09; id_reserved_em_E09"
+    ],
+    [
+     "mixkit:41397",
+     "antirrepeticao: id_ja_usado_em_E20; id_reserved_em_E20"
+    ],
+    [
+     "mixkit:22728",
+     "brilho 33.8 fora do clima mid"
+    ],
+    [
+     "mixkit:28341",
+     "brilho 50.7 fora do clima mid"
+    ],
+    [
+     "mixkit:3311",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:28335",
+     "antirrepeticao: id_ja_usado_em_E15; id_reserved_em_E15"
+    ],
+    [
+     "mixkit:3354",
+     "vertical (padrao e paisagem)"
+    ],
+    [
+     "mixkit:26798",
+     "brilho 21.6 fora do clima mid"
+    ],
+    [
+     "mixkit:3385",
+     "movimento frenetico"
+    ],
+    [
+     "mixkit:28336",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:50950",
+     "movimento frenetico"
+    ],
+    [
+     "mixkit:2221",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:3399",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:3387",
+     "sem correspondencia narrativa minima"
+    ],
+    [
+     "mixkit:28340",
+     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
+    ],
+    [
+     "mixkit:4132",
+     "sem correspondencia narrativa minima"
+    ],
+    [
      "mixkit:4205",
      "sem correspondencia narrativa minima"
     ],
     [
      "mixkit:1706",
      "antirrepeticao: visual_igual_a_coverr:coverr-mountains-in-lake-tekapo-new-zealand-5006@E01(d=6); visual_suspeito_de_mixkit:26070@E11(inconclusivo,d=10); visual_suspeito_de_mixkit:50239@E25(inconclusivo,d=9); visual_suspeito_de_mixkit:5044@E05(inconclusivo,d=8)"
-    ],
-    [
-     "mixkit:4695",
-     "antirrepeticao: id_ja_usado_em_E10"
     ],
     [
      "mixkit:4433",
@@ -7794,28 +7771,12 @@
      "sem correspondencia narrativa minima"
     ],
     [
-     "mixkit:2408",
-     "antirrepeticao: id_ja_usado_em_E10"
-    ],
-    [
      "mixkit:4366",
      "sem correspondencia narrativa minima"
     ],
     [
      "mixkit:4075",
      "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:26108",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:4999",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:1704",
-     "antirrepeticao: id_ja_usado_em_E20; id_reserved_em_E20"
     ],
     [
      "mixkit:1178",
@@ -7834,12 +7795,12 @@
      "sem correspondencia narrativa minima"
     ],
     [
-     "mixkit:4033",
-     "brilho 46.9 fora do clima mid"
+     "mixkit:4028",
+     "sem correspondencia narrativa minima"
     ],
     [
-     "mixkit:1774",
-     "sem correspondencia narrativa minima"
+     "mixkit:4033",
+     "brilho 46.9 fora do clima mid"
     ],
     [
      "mixkit:3133",
@@ -7866,10 +7827,6 @@
      "vertical (padrao e paisagem)"
     ],
     [
-     "mixkit:21585",
-     "vertical (padrao e paisagem)"
-    ],
-    [
      "mixkit:1186",
      "vertical (padrao e paisagem)"
     ],
@@ -7888,10 +7845,6 @@
     [
      "mixkit:1173",
      "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:5030",
-     "sem correspondencia narrativa minima"
     ],
     [
      "mixkit:1610",
@@ -7930,10 +7883,6 @@
      "curto (4.4s < 9.0s)"
     ],
     [
-     "mixkit:4998",
-     "sem correspondencia narrativa minima"
-    ],
-    [
      "mixkit:1191",
      "vertical (padrao e paisagem)"
     ],
@@ -7947,10 +7896,6 @@
     ],
     [
      "mixkit:3100",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:5369",
      "sem correspondencia narrativa minima"
     ],
     [
@@ -8054,10 +7999,6 @@
      "curto (7.0s < 9.0s)"
     ],
     [
-     "mixkit:4040",
-     "sem correspondencia narrativa minima"
-    ],
-    [
      "mixkit:4043",
      "movimento frenetico"
     ],
@@ -8146,10 +8087,6 @@
      "brilho 10.2 fora do clima mid"
     ],
     [
-     "mixkit:1202",
-     "vertical (padrao e paisagem)"
-    ],
-    [
      "mixkit:110",
      "brilho 191.4 fora do clima mid"
     ],
@@ -8184,10 +8121,6 @@
     [
      "mixkit:6850",
      "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:26532",
-     "antirrepeticao: visual_igual_a_mixkit:5044@E05(d=3); visual_suspeito_de_mixkit:7444@E09(inconclusivo,d=9); visual_suspeito_de_mixkit:8335@E04(inconclusivo,d=8)"
     ],
     [
      "mixkit:21143",
@@ -8226,11 +8159,11 @@
      "curto (5.3s < 9.0s)"
     ],
     [
-     "mixkit:4166",
+     "mixkit:27028",
      "sem correspondencia narrativa minima"
     ],
     [
-     "mixkit:3396",
+     "mixkit:4166",
      "sem correspondencia narrativa minima"
     ],
     [
@@ -8267,14 +8200,6 @@
     ],
     [
      "mixkit:45315",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:43605",
-     "brilho 54.2 fora do clima mid"
-    ],
-    [
-     "mixkit:4682",
      "sem correspondencia narrativa minima"
     ],
     [
@@ -8318,10 +8243,6 @@
      "sem correspondencia narrativa minima"
     ],
     [
-     "mixkit:43609",
-     "sem correspondencia narrativa minima"
-    ],
-    [
      "mixkit:41401",
      "sem correspondencia narrativa minima"
     ],
@@ -8350,10 +8271,6 @@
      "brilho 38.6 fora do clima mid"
     ],
     [
-     "mixkit:3414",
-     "brilho 170.2 fora do clima mid"
-    ],
-    [
      "mixkit:43612",
      "sem correspondencia narrativa minima"
     ],
@@ -8374,88 +8291,20 @@
      "sem correspondencia narrativa minima"
     ],
     [
-     "mixkit:3399",
-     "sem correspondencia narrativa minima"
-    ],
-    [
      "mixkit:43608",
      "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:51791",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:5008",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:28342",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:5002",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:1944",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:28339",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:52009",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:4124",
-     "brilho 38.9 fora do clima mid"
-    ],
-    [
-     "mixkit:50943",
-     "brilho 194.1 fora do clima mid"
-    ],
-    [
-     "mixkit:22728",
-     "brilho 33.8 fora do clima mid"
     ],
     [
      "mixkit:45600",
      "sem correspondencia narrativa minima"
     ],
     [
-     "mixkit:22729",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:28341",
-     "brilho 50.7 fora do clima mid"
-    ],
-    [
-     "mixkit:50936",
-     "curto (8.6s < 9.0s)"
-    ],
-    [
      "mixkit:35013",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:50944",
-     "curto (8.6s < 9.0s)"
-    ],
-    [
-     "mixkit:34841",
      "sem correspondencia narrativa minima"
     ],
     [
      "mixkit:50861",
      "movimento frenetico"
-    ],
-    [
-     "mixkit:50942",
-     "brilho 198.3 fora do clima mid"
     ],
     [
      "mixkit:47655",
@@ -8466,28 +8315,12 @@
      "sem correspondencia narrativa minima"
     ],
     [
-     "mixkit:50957",
-     "curto (5.8s < 9.0s)"
-    ],
-    [
-     "mixkit:28343",
-     "sem correspondencia narrativa minima"
-    ],
-    [
      "mixkit:50870",
      "sem correspondencia narrativa minima"
     ],
     [
      "mixkit:50871",
      "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:50950",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:11193",
-     "antirrepeticao: id_ja_usado_em_E11; id_reserved_em_E11"
     ],
     [
      "mixkit:50863",
@@ -8498,1192 +8331,20 @@
      "sem correspondencia narrativa minima"
     ],
     [
-     "mixkit:50938",
-     "brilho 196.7 fora do clima mid"
-    ],
-    [
-     "mixkit:15398",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:50939",
-     "curto (7.9s < 9.0s)"
-    ],
-    [
-     "mixkit:50864",
-     "sem correspondencia narrativa minima"
-    ],
-    [
      "mixkit:35513",
      "sem correspondencia narrativa minima"
     ],
     [
      "mixkit:28816",
      "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:19446",
-     "visual: classe vetada 'indoor' (0.91 > 0.8)"
-    ],
-    [
-     "mixkit:30912",
-     "visual: classe vetada 'indoor' (0.90 > 0.8)"
     ],
     [
      "mixkit:4113",
-     "visual: classe vetada 'indoor' (0.83 > 0.8)"
-    ],
-    [
-     "mixkit:3139",
      "visual: classe vetada 'indoor' (0.82 > 0.8)"
     ],
     [
-     "mixkit:9706",
-     "visual: classe vetada 'indoor' (0.92 > 0.8)"
-    ],
-    [
-     "mixkit:20229",
-     "visual: classe vetada 'indoor' (0.87 > 0.8)"
-    ],
-    [
-     "mixkit:18818",
-     "visual: classe vetada 'indoor' (0.85 > 0.8)"
-    ],
-    [
-     "mixkit:48328",
-     "visual: classe vetada 'indoor' (0.88 > 0.8)"
-    ],
-    [
-     "mixkit:20231",
+     "mixkit:9598",
      "visual: classe vetada 'indoor' (0.82 > 0.8)"
-    ],
-    [
-     "mixkit:27134",
-     "visual: classe vetada 'indoor' (0.85 > 0.8)"
-    ],
-    [
-     "mixkit:48484",
-     "visual: classe vetada 'indoor' (0.80 > 0.8)"
-    ],
-    [
-     "mixkit:5591",
-     "visual: classe vetada 'indoor' (0.88 > 0.8)"
-    ],
-    [
-     "mixkit:45373",
-     "visual: classe vetada 'indoor' (0.85 > 0.8)"
-    ],
-    [
-     "mixkit:32524",
-     "visual: classe vetada 'indoor' (0.83 > 0.8)"
-    ],
-    [
-     "mixkit:9810",
-     "antirrepeticao: id_ja_usado_em_E02; id_confirmed_em_E02"
-    ],
-    [
-     "mixkit:10079",
-     "antirrepeticao: visual_suspeito_de_mixkit:27196@E02(inconclusivo,d=8); visual_suspeito_de_mixkit:46898@E11(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:34846",
-     "antirrepeticao: id_ja_usado_em_E23; id_reserved_em_E23"
-    ],
-    [
-     "mixkit:9839",
-     "antirrepeticao: id_ja_usado_em_E05; id_reserved_em_E05"
-    ],
-    [
-     "mixkit:18289",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "mixkit:34746",
-     "antirrepeticao: id_ja_usado_em_E09; id_legacy_em_E09"
-    ],
-    [
-     "mixkit:10219",
-     "antirrepeticao: id_reserved_em_E09"
-    ],
-    [
-     "mixkit:48109",
-     "brilho 52.1 fora do clima mid"
-    ],
-    [
-     "mixkit:9980",
-     "antirrepeticao: id_ja_usado_em_E25; id_reserved_em_E25"
-    ],
-    [
-     "mixkit:34833",
-     "antirrepeticao: id_ja_usado_em_E23"
-    ],
-    [
-     "mixkit:10117",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:9969",
-     "antirrepeticao: id_ja_usado_em_E07; id_reserved_em_E07"
-    ],
-    [
-     "mixkit:18345",
-     "antirrepeticao: id_ja_usado_em_E24; id_reserved_em_E24"
-    ],
-    [
-     "mixkit:9691",
-     "antirrepeticao: id_ja_usado_em_E25"
-    ],
-    [
-     "mixkit:34847",
-     "antirrepeticao: id_ja_usado_em_E04; id_reserved_em_E04"
-    ],
-    [
-     "mixkit:26578",
-     "antirrepeticao: id_ja_usado_em_E20; id_reserved_em_E20"
-    ],
-    [
-     "mixkit:4028",
-     "antirrepeticao: id_ja_usado_em_E07; id_reserved_em_E07"
-    ],
-    [
-     "mixkit:3296",
-     "antirrepeticao: id_ja_usado_em_E16; id_reserved_em_E16"
-    ],
-    [
-     "mixkit:27028",
-     "antirrepeticao: id_ja_usado_em_E17; id_reserved_em_E17"
-    ],
-    [
-     "mixkit:20749",
-     "antirrepeticao: id_ja_usado_em_E07; id_reserved_em_E07"
-    ],
-    [
-     "mixkit:20233",
-     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
-    ],
-    [
-     "mixkit:9606",
-     "antirrepeticao: id_ja_usado_em_E04; visual_suspeito_de_mixkit:8335@E04(inconclusivo,d=7); id_reserved_em_E04"
-    ],
-    [
-     "mixkit:9704",
-     "antirrepeticao: visual_suspeito_de_mixkit:4303@E16(inconclusivo,d=9)"
-    ],
-    [
-     "mixkit:47299",
-     "brilho 3.4 fora do clima mid"
-    ],
-    [
-     "mixkit:18736",
-     "antirrepeticao: id_ja_usado_em_E13; id_reserved_em_E13"
-    ],
-    [
-     "mixkit:32592",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:21148",
-     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
-    ],
-    [
-     "mixkit:20761",
-     "brilho 36.0 fora do clima mid"
-    ],
-    [
-     "mixkit:20230",
-     "antirrepeticao: id_ja_usado_em_E03; id_reserved_em_E03"
-    ],
-    [
-     "mixkit:18229",
-     "brilho 26.4 fora do clima mid"
-    ],
-    [
-     "mixkit:21106",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:20576",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:17145",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:21583",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:45356",
-     "brilho 10.2 fora do clima mid"
-    ],
-    [
-     "mixkit:21575",
-     "antirrepeticao: id_ja_usado_em_E02; id_confirmed_em_E02"
-    ],
-    [
-     "mixkit:21582",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:30099",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:30019",
-     "brilho 49.9 fora do clima mid"
-    ],
-    [
-     "mixkit:4361",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:30073",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:30031",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:30027",
-     "curto (8.2s < 9.0s)"
-    ],
-    [
-     "mixkit:20510",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:4060",
-     "brilho 41.7 fora do clima mid"
-    ],
-    [
-     "mixkit:5361",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:11291",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:48485",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:25162",
-     "brilho 180.2 fora do clima mid"
-    ],
-    [
-     "mixkit:10139",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:11327",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:10113",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:28915",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:51105",
-     "curto (5.6s < 9.0s)"
-    ],
-    [
-     "mixkit:4132",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:26112",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:51102",
-     "curto (8.6s < 9.0s)"
-    ],
-    [
-     "mixkit:4205",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:1706",
-     "antirrepeticao: visual_igual_a_coverr:coverr-mountains-in-lake-tekapo-new-zealand-5006@E01(d=6); visual_suspeito_de_mixkit:26070@E11(inconclusivo,d=10); visual_suspeito_de_mixkit:50239@E25(inconclusivo,d=9); visual_suspeito_de_mixkit:5044@E05(inconclusivo,d=8)"
-    ],
-    [
-     "mixkit:4695",
-     "antirrepeticao: id_ja_usado_em_E10"
-    ],
-    [
-     "mixkit:4433",
-     "brilho 23.7 fora do clima mid"
-    ],
-    [
-     "mixkit:4119",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:2408",
-     "antirrepeticao: id_ja_usado_em_E10"
-    ],
-    [
-     "mixkit:4366",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:4075",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:26108",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:4999",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:1704",
-     "antirrepeticao: id_ja_usado_em_E20; id_reserved_em_E20"
-    ],
-    [
-     "mixkit:1178",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:4059",
-     "brilho 56.3 fora do clima mid"
-    ],
-    [
-     "mixkit:4692",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:4079",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:4033",
-     "brilho 46.9 fora do clima mid"
-    ],
-    [
-     "mixkit:1774",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:3133",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:4423",
-     "brilho 25.7 fora do clima mid"
-    ],
-    [
-     "mixkit:4305",
-     "brilho 4.7 fora do clima mid"
-    ],
-    [
-     "mixkit:118",
-     "antirrepeticao: visual_suspeito_de_mixkit:27196@E02(inconclusivo,d=8); visual_suspeito_de_mixkit:31746@E06(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:2789",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:3981",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:21585",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:1186",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:1187",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:1926",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:4881",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:1173",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:5030",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:1610",
-     "brilho 55.5 fora do clima mid"
-    ],
-    [
-     "mixkit:1168",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:4422",
-     "brilho 18.5 fora do clima mid"
-    ],
-    [
-     "mixkit:1197",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:4148",
-     "brilho 49.3 fora do clima mid"
-    ],
-    [
-     "mixkit:41545",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:4078",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:4064",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:4281",
-     "curto (4.4s < 9.0s)"
-    ],
-    [
-     "mixkit:4998",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:1191",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:51500",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:1170",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:3100",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:5369",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:4645",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:1954",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:1086",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:44370",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:1082",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:44391",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:1568",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:42498",
-     "curto (7.4s < 9.0s)"
-    ],
-    [
-     "mixkit:1183",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:4266",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:36615",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:44373",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:1955",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:44395",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:1925",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:44397",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:1090",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:4465",
-     "curto (6.8s < 9.0s)"
-    ],
-    [
-     "mixkit:28339",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:45298",
-     "brilho 41.2 fora do clima mid"
-    ],
-    [
-     "mixkit:50867",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:22729",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:28342",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:28338",
-     "antirrepeticao: id_ja_usado_em_E09; id_reserved_em_E09"
-    ],
-    [
-     "mixkit:41397",
-     "antirrepeticao: id_ja_usado_em_E20; id_reserved_em_E20"
-    ],
-    [
-     "mixkit:22728",
-     "brilho 33.8 fora do clima mid"
-    ],
-    [
-     "mixkit:28341",
-     "brilho 50.7 fora do clima mid"
-    ],
-    [
-     "mixkit:44616",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:3311",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:50943",
-     "brilho 194.1 fora do clima mid"
-    ],
-    [
-     "mixkit:28335",
-     "antirrepeticao: id_ja_usado_em_E15; id_reserved_em_E15"
-    ],
-    [
-     "mixkit:50957",
-     "curto (5.8s < 9.0s)"
-    ],
-    [
-     "mixkit:3354",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:26798",
-     "brilho 21.6 fora do clima mid"
-    ],
-    [
-     "mixkit:50936",
-     "curto (8.6s < 9.0s)"
-    ],
-    [
-     "mixkit:3385",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:28343",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:28336",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:3414",
-     "brilho 170.2 fora do clima mid"
-    ],
-    [
-     "mixkit:50950",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:50944",
-     "curto (8.6s < 9.0s)"
-    ],
-    [
-     "mixkit:2221",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:3399",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:3387",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:28340",
-     "antirrepeticao: id_ja_usado_em_E10; id_reserved_em_E10"
-    ],
-    [
-     "mixkit:5005",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:47655",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:50871",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:35013",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:35040",
-     "brilho 168.0 fora do clima mid"
-    ],
-    [
-     "mixkit:2362",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:35078",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:19470",
-     "brilho 168.3 fora do clima mid"
-    ],
-    [
-     "mixkit:35532",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:34893",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:2187",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:50870",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:50863",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:44610",
-     "brilho 163.9 fora do clima mid"
-    ],
-    [
-     "mixkit:35513",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:28816",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:30910",
-     "antirrepeticao: id_ja_usado_em_E02; id_confirmed_em_E02"
-    ],
-    [
-     "mixkit:14222",
-     "brilho 163.3 fora do clima mid"
-    ],
-    [
-     "mixkit:49742",
-     "brilho 170.9 fora do clima mid"
-    ],
-    [
-     "mixkit:35055",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:48919",
-     "brilho 23.6 fora do clima mid"
-    ],
-    [
-     "mixkit:3458",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:41741",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:3461",
-     "brilho 12.6 fora do clima mid"
-    ],
-    [
-     "mixkit:34203",
-     "brilho 24.0 fora do clima mid"
-    ],
-    [
-     "mixkit:3438",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:6925",
-     "brilho 20.1 fora do clima mid"
-    ],
-    [
-     "mixkit:3453",
-     "brilho 13.2 fora do clima mid"
-    ],
-    [
-     "mixkit:21612",
-     "brilho 36.5 fora do clima mid"
-    ],
-    [
-     "mixkit:14675",
-     "brilho 23.3 fora do clima mid"
-    ],
-    [
-     "mixkit:48498",
-     "brilho 12.4 fora do clima mid"
-    ],
-    [
-     "mixkit:34467",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:52284",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:52312",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:3767",
-     "brilho 34.9 fora do clima mid"
-    ],
-    [
-     "mixkit:52285",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:52304",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:52297",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:52303",
-     "brilho 18.4 fora do clima mid"
-    ],
-    [
-     "mixkit:3759",
-     "brilho 8.6 fora do clima mid"
-    ],
-    [
-     "mixkit:3758",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:52287",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:52314",
-     "movimento frenetico"
-    ],
-    [
-     "mixkit:30252",
-     "brilho 39.9 fora do clima mid"
-    ],
-    [
-     "mixkit:25027",
-     "brilho 20.0 fora do clima mid"
-    ],
-    [
-     "mixkit:52290",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:3441",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:3764",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:52296",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:31352",
-     "brilho 37.0 fora do clima mid"
-    ],
-    [
-     "mixkit:22834",
-     "brilho 18.1 fora do clima mid"
-    ],
-    [
-     "mixkit:47356",
-     "brilho 1.9 fora do clima mid"
-    ],
-    [
-     "mixkit:39771",
-     "curto (5.8s < 9.0s)"
-    ],
-    [
-     "mixkit:21855",
-     "brilho 35.0 fora do clima mid"
-    ],
-    [
-     "mixkit:41183",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:12171",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:51791",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:41401",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:5008",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:5363",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:5002",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:1944",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:3128",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:4040",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:52009",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:26070",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:4124",
-     "brilho 38.9 fora do clima mid"
-    ],
-    [
-     "mixkit:40657",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:3980",
-     "vertical (padrao e paisagem)"
-    ],
-    [
-     "mixkit:5012",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:25096",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:3378",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:44363",
-     "curto (7.2s < 9.0s)"
-    ],
-    [
-     "mixkit:6734",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:6850",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:26532",
-     "antirrepeticao: visual_igual_a_mixkit:5044@E05(d=3); visual_suspeito_de_mixkit:7444@E09(inconclusivo,d=9); visual_suspeito_de_mixkit:8335@E04(inconclusivo,d=8)"
-    ],
-    [
-     "mixkit:21143",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:20425",
-     "antirrepeticao: visual_suspeito_de_coverr:coverr-raindrops-on-the-window-7102@E01(inconclusivo,d=8); visual_igual_a_mixkit:46898@E11(d=5)"
-    ],
-    [
-     "mixkit:21168",
-     "brilho 52.0 fora do clima mid"
-    ],
-    [
-     "mixkit:30976",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:31746",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:31629",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:3394",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:4357",
-     "curto (5.3s < 9.0s)"
-    ],
-    [
-     "mixkit:4166",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:3396",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:5027",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:5372",
-     "brilho 172.1 fora do clima mid"
-    ],
-    [
-     "mixkit:25078",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:17547",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:26081",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:5378",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:16129",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:4093",
-     "brilho 15.6 fora do clima mid"
-    ],
-    [
-     "mixkit:31463",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:10266",
-     "antirrepeticao: id_ja_usado_em_E06; id_reserved_em_E06"
-    ],
-    [
-     "mixkit:20597",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:14217",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:9962",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:10007",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:34985",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:31604",
-     "antirrepeticao: visual_suspeito_de_mixkit:27196@E02(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:18191",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:11865",
-     "antirrepeticao: visual_igual_a_coverr:coverr-mountains-in-lake-tekapo-new-zealand-5006@E01(d=5); visual_suspeito_de_mixkit:15536@E12(inconclusivo,d=7); visual_suspeito_de_mixkit:16005@E19(inconclusivo,d=10); visual_suspeito_de_mixkit:17718@E23(inconclusivo,d=9); visual_igual_a_mixkit:25162@E18(d=6); visual_suspeito_de_mixkit:26070@E11(inconclusivo,d=9); visual_suspeito_de_mixkit:3876@E22(inconclusivo,d=9); visual_suspeito_de_mixkit:50239@E25(inconclusivo,d=8); visual_suspeito_de_mixkit:5044@E05(inconclusivo,d=9); visual_suspeito_de_mixkit:9610@E18(inconclusivo,d=10)"
-    ],
-    [
-     "mixkit:20598",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:51662",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:2797",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:51594",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:19437",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:31546",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:10331",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:14574",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:31705",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:2795",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:4317",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:3871",
-     "sem correspondencia narrativa minima"
-    ],
-    [
-     "mixkit:19446",
-     "visual: classe vetada 'indoor' (0.91 > 0.8)"
-    ],
-    [
-     "mixkit:17426",
-     "visual: classe vetada 'indoor' (0.95 > 0.8)"
-    ],
-    [
-     "mixkit:30912",
-     "visual: classe vetada 'indoor' (0.90 > 0.8)"
-    ],
-    [
-     "mixkit:3139",
-     "visual: classe vetada 'indoor' (0.82 > 0.8)"
-    ],
-    [
-     "mixkit:9706",
-     "visual: classe vetada 'indoor' (0.92 > 0.8)"
-    ],
-    [
-     "mixkit:20229",
-     "visual: classe vetada 'indoor' (0.87 > 0.8)"
-    ],
-    [
-     "mixkit:18818",
-     "visual: classe vetada 'indoor' (0.85 > 0.8)"
-    ],
-    [
-     "mixkit:48328",
-     "visual: classe vetada 'indoor' (0.88 > 0.8)"
-    ],
-    [
-     "mixkit:20231",
-     "visual: classe vetada 'indoor' (0.82 > 0.8)"
-    ],
-    [
-     "mixkit:27134",
-     "visual: classe vetada 'indoor' (0.85 > 0.8)"
-    ],
-    [
-     "mixkit:48484",
-     "visual: classe vetada 'indoor' (0.80 > 0.8)"
-    ],
-    [
-     "mixkit:5591",
-     "visual: classe vetada 'indoor' (0.88 > 0.8)"
-    ],
-    [
-     "mixkit:45373",
-     "visual: classe vetada 'indoor' (0.85 > 0.8)"
-    ],
-    [
-     "mixkit:32524",
-     "visual: classe vetada 'indoor' (0.83 > 0.8)"
     ]
    ],
    "S09": [
