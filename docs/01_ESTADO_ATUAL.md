@@ -70,3 +70,9 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 - Produzido e testado (roteiro, teologia, revisor independente v2, voz 1 geração, build e capa 1ª tentativa; QA áudio -17,2 LUFS, pico -0,9 dB, 65,7 s). NÃO aprovado pelo dono, NÃO publicado. Drive: envio FALHOU (invalid_grant: token do Drive expirou/revogado; precisa do dono renovar GDRIVE_REFRESH_TOKEN). Vídeo/capa/folha entregues no chat.
 - Decisões do dono (07/12): FORA 10 aprovado; versículos SEMPRE hiper conhecidos; incluir vídeos de espaço/galáxia "bem de leve" (2 cenas por episódio: nebulosa e céu estrelado).
 - Motor: `pin` em run/curate.json ({"pin": {"S07": "mixkit:ID"}}) fixa um clipe medido numa cena (dispensa só o filtro narrativo e a classe CLIP indoor; pessoas/CGI/licença/antirrepetição valem); preflight agora modela o filtro narrativo. Medido: 39 min de CI, 4 selects (meta ≤2: 2 selects perdidos por vetos de Paris/ursos/fotógrafo e 2 por pin barrado pelo CLIP/narrativo), 0 falhas de runflow.
+
+## 07/12/2026 23:20 — DORES DA VIDA 11 (ATÉ QUANDO, SENHOR?) PUBLICADO nas 4 redes (liberação específica do dono, 23:04)
+- Instagram: publicado (reel Dgq5aOHhtAu). YouTube Shorts: publicado (dJk209mgf-c), IA Sim, não infantil. TikTok: publicado (IA ligado, capa própria).
+- Facebook: Reel AGENDADO para 23:21 BRT (a API não publica na hora); duplicado cancelado. Conferir que foi ao ar.
+- Mídia: Cloudinary vnc/dores11-seguro-26b3f8c98b e vnc/dores11-capa-58ca23558f (capa registrada em publicacao/midia_v1.json). Lição: registrar a capa em midia_v1.json antes de disparar Instagram; cancelar Facebook exige o id completo PAGEID_postid.
+- Drive: token expirado (invalid_grant); mover E19 para POSTADOS pendente.
