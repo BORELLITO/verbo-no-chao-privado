@@ -590,21 +590,21 @@
    "block": "reflection",
    "text": "Nestes dois versículos, a confiança não depende de a tempestade passar.",
    "visual": {
-    "meaning": "nuvens escuras se movendo no céu",
-    "meaning_en": "dark clouds moving sky",
+    "meaning": "mar sob nuvens pesadas, calmaria chegando",
+    "meaning_en": "sea under heavy clouds",
     "emotion": "",
-    "mood": "dark",
+    "mood": "mid",
     "queries": [
-     "dark-clouds",
-     "night-clouds-timelapse",
-     "stormy-sky",
-     "clouds"
+     "clouds",
+     "sea",
+     "waves",
+     "horizon"
     ],
     "prefer": [
-     "dark-clouds",
-     "night-clouds-timelapse",
-     "stormy-sky",
-     "clouds"
+     "clouds",
+     "sea",
+     "waves",
+     "horizon"
     ],
     "avoid": [
      "airplane",
