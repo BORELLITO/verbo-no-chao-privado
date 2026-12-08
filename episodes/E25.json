@@ -590,21 +590,21 @@
    "block": "reflection",
    "text": "Nestes dois versículos, a confiança não depende de a tempestade passar.",
    "visual": {
-    "meaning": "tempestade ao longe sobre o mar",
-    "meaning_en": "distant storm over sea",
+    "meaning": "nuvens escuras se movendo no céu",
+    "meaning_en": "dark clouds moving sky",
     "emotion": "",
     "mood": "dark",
     "queries": [
-     "storm",
-     "thunderstorm",
-     "waves",
-     "sea"
+     "dark-clouds",
+     "night-clouds-timelapse",
+     "stormy-sky",
+     "clouds"
     ],
     "prefer": [
-     "storm",
-     "thunderstorm",
-     "waves",
-     "sea"
+     "dark-clouds",
+     "night-clouds-timelapse",
+     "stormy-sky",
+     "clouds"
     ],
     "avoid": [
      "airplane",
