@@ -60,3 +60,8 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 - Selecao: run 47935199823 (parcial cenas 1 e 3); build run 47935872488; musica 594 River Flow; voz 1 geracao.
 - Diagnostico de tempo: inicio 20:19Z; 8 selects completos (~9-26 min) por causas de config (prefer igual nas cenas, tag em avoid, dark escasso, satelite Wikimedia), 1 select parcial (3,5 min). Motor corrigido: docs/09 (licoes), tools/vnc_preflight.py, select parcial, pre-filtro por cache.
 - Pendente do dono: assistir/aprovar; liberar publicacao (nenhuma ate la).
+
+## FORA DO CONTEXTO 10 (E23) - ALÉM DAS FORÇAS (1 Coríntios 10:13) - 08/12/2026
+- Estado: PRODUZIDO + TESTADO (gates, audio QA LUFS -17,3, capa OK nitidez 4,3) + enviado ao Drive ESTOQUE. NAO aprovado pelo dono, NAO publicado/agendado.
+- Build run 47951441477; musica 580; voz 1 geracao (outra sessao); curadoria com select parcial (rodadas 7,8/4,2/2,9/2,4 min).
+- Licao da capa FORA: usa so o clipe do topo e exige nitidez >= 1,5 (metrica sharp do clipe ~>= 20 e pouco movimento); escolher o topo pela metrica sharp do cache, nao por brilho.
