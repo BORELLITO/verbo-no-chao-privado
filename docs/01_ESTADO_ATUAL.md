@@ -125,3 +125,10 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 - YouTube/TikTok/Facebook agendados: DORES 12 (08/12 19:00), FORA 10 e DORES 13 (09/12), FORA 11 e DORES 14 (10/12), FORA 12 e DORES 15 (11/12). Facebook conferido por listar (8 itens).
 - Instagram: armado em sequencia com publicar_em (maximo 5,5 h antes de cada horario), via lembretes; pendente: todos exceto FORA 9.
 - Estoque cobre ate 11/12; 12-13/12 vazios.
+
+## FORA 13 (E28, Josué 1:9) produzido 08/12/2026
+- Roteiro + dossiê teológico selado + revisão independente v2 (revisor aprovou; cauda do v.9 confirmada por mim em bible.com e bibliaonline; revisor só viu o trecho até "é contigo"). Pré-voz OK, voz 1 geração (1ª tentativa cancelada no CI, 2ª OK), música 717 Classical 10, Runflow 48117458782: áudio APROVADO (-17,8 LUFS, 70,1 s), capa OK.
+- Folha vista: 12 paisagens sem pessoas; ressalvas NÃO aprovadas pelo dono: S07 montanha com neve (31387, único clipe viável) e S01 estrada com possível veículo minúsculo. Aprovação final: do dono, assistindo. NÃO publicado, NÃO hospedado.
+- Banco de clipes: curadoria travou 4 vezes por anti-repetição (cenas S02/S04/S07/S08); estoque de clipes é o gargalo para DORES 16 e seguintes.
+- Lição: precapa --fix pode deixar bottom fora da seleção; gate do runflow exige bottom da seleção (FORA: trocar para clipe da seleção). Voz: job pode ser cancelado no CI; refazer só após checar assets/voice (sem gasto se cancelou antes da geração).
+- Teste de naming exigia E27 no calendário legado (19:00 FORA, datas contínuas): ajustado o campo sugerido do pacote (publicação real usa "quando").
