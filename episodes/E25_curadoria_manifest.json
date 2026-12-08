@@ -1,6 +1,6 @@
 {
  "episode": "E25",
- "run_id": "47984111952",
+ "run_id": "47984866959",
  "engine_version": "vnc-curadoria-2.0",
  "dry_run": false,
  "status": "OK",
@@ -108,6 +108,13 @@
     "houses",
     "horse",
     "cow",
+    "port",
+    "container",
+    "containers",
+    "industrial",
+    "crane",
+    "cranes",
+    "factory",
     "satellite",
     "cira",
     "labels",
@@ -220,6 +227,13 @@
     "houses",
     "horse",
     "cow",
+    "port",
+    "container",
+    "containers",
+    "industrial",
+    "crane",
+    "cranes",
+    "factory",
     "satellite",
     "cira",
     "labels",
@@ -331,6 +345,13 @@
     "houses",
     "horse",
     "cow",
+    "port",
+    "container",
+    "containers",
+    "industrial",
+    "crane",
+    "cranes",
+    "factory",
     "satellite",
     "cira",
     "labels",
@@ -449,6 +470,13 @@
     "houses",
     "horse",
     "cow",
+    "port",
+    "container",
+    "containers",
+    "industrial",
+    "crane",
+    "cranes",
+    "factory",
     "satellite",
     "cira",
     "labels",
@@ -563,6 +591,13 @@
     "houses",
     "horse",
     "cow",
+    "port",
+    "container",
+    "containers",
+    "industrial",
+    "crane",
+    "cranes",
+    "factory",
     "satellite",
     "cira",
     "labels",
@@ -674,6 +709,13 @@
     "houses",
     "horse",
     "cow",
+    "port",
+    "container",
+    "containers",
+    "industrial",
+    "crane",
+    "cranes",
+    "factory",
     "satellite",
     "cira",
     "labels",
@@ -792,6 +834,13 @@
     "houses",
     "horse",
     "cow",
+    "port",
+    "container",
+    "containers",
+    "industrial",
+    "crane",
+    "cranes",
+    "factory",
     "satellite",
     "cira",
     "labels",
@@ -905,6 +954,13 @@
     "houses",
     "horse",
     "cow",
+    "port",
+    "container",
+    "containers",
+    "industrial",
+    "crane",
+    "cranes",
+    "factory",
     "satellite",
     "cira",
     "labels",
@@ -1018,6 +1074,13 @@
     "houses",
     "horse",
     "cow",
+    "port",
+    "container",
+    "containers",
+    "industrial",
+    "crane",
+    "cranes",
+    "factory",
     "satellite",
     "cira",
     "labels",
@@ -1130,6 +1193,13 @@
     "houses",
     "horse",
     "cow",
+    "port",
+    "container",
+    "containers",
+    "industrial",
+    "crane",
+    "cranes",
+    "factory",
     "satellite",
     "cira",
     "labels",
@@ -1250,6 +1320,13 @@
     "houses",
     "horse",
     "cow",
+    "port",
+    "container",
+    "containers",
+    "industrial",
+    "crane",
+    "cranes",
+    "factory",
     "satellite",
     "cira",
     "labels",
@@ -1364,6 +1441,13 @@
     "houses",
     "horse",
     "cow",
+    "port",
+    "container",
+    "containers",
+    "industrial",
+    "crane",
+    "cranes",
+    "factory",
     "satellite",
     "cira",
     "labels",
@@ -1412,7 +1496,7 @@
    "justification": "clima mid (brilho 132.2), movimento 9.28, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.908,
-    "clip_sem": 0.0199
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0199,
@@ -1431,11 +1515,7 @@
     "saturation": 90.5,
     "sharp": 17.64
    },
-   "alternatives": [
-    "mixkit:18310",
-    "mixkit:2844",
-    "mixkit:51590"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S02",
@@ -1468,7 +1548,7 @@
    "justification": "clima mid (brilho 126.8), movimento 4.32, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 3.806,
-    "clip_sem": 0.4253
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.4253,
@@ -1487,10 +1567,7 @@
     "saturation": 40.1,
     "sharp": 15.84
    },
-   "alternatives": [
-    "mixkit:2844",
-    "mixkit:17969"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S03",
@@ -1523,7 +1600,7 @@
    "justification": "clima mid (brilho 144.1), movimento 4.67, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 3.125,
-    "clip_sem": 0.0194
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0194,
@@ -1542,21 +1619,16 @@
     "saturation": 61.3,
     "sharp": 20.2
    },
-   "alternatives": [
-    "mixkit:3520",
-    "mixkit:8121",
-    "mixkit:16126",
-    "mixkit:13000"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S04",
    "source": "mixkit",
-   "id": "30117",
-   "title": "container port time lapse on a foggy day",
-   "page": "https://mixkit.co/free-stock-video/container-port-time-lapse-on-a-foggy-day-30117/",
-   "preview_url": "https://assets.mixkit.co/videos/30117/30117-360.mp4",
-   "hd_url": "https://assets.mixkit.co/videos/30117/30117-720.mp4",
+   "id": "9980",
+   "title": "a curvy river through agricultural fields in the valley",
+   "page": "https://mixkit.co/free-stock-video/a-curvy-river-through-agricultural-fields-in-the-valley-9980/",
+   "preview_url": "https://assets.mixkit.co/videos/9980/9980-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/9980/9980-720.mp4",
    "license": "Mixkit Stock Video Free License",
    "license_ok": true,
    "license_evidence": "pagina cita 'Stock Video Free License'",
@@ -1564,12 +1636,12 @@
     0,
     8.0
    ],
-   "clip_seconds": 8.1,
-   "sha256": "5563ff9159fe811ce0116d72b94b795d48c34c8a265a2f4142c57a23e44105e4",
+   "clip_seconds": 48.0,
+   "sha256": "9d3207630d7c36760bdc3639f8081ed08021285a0e4346d2c29f4b62d5286e29",
    "phashes": [
-    16746967016208482536,
-    16748092916182434028,
-    16748092916115325160
+    6241740655627833223,
+    15510185040281044891,
+    15505395641135007271
    ],
    "segment": {
     "start": 14.92,
@@ -1577,33 +1649,33 @@
     "emotion": "libertacao",
     "interpretation": "claude"
    },
-   "justification": "clima mid (brilho 156.2), movimento 2.52, palavras-chave 2, interpretacao=claude",
+   "justification": "clima mid (brilho 121.0), movimento 10.85, palavras-chave 1, interpretacao=claude",
    "scores": {
-    "unary": 3.246,
-    "clip_sem": 0.0078
+    "unary": 3.163,
+    "clip_sem": 0.0014
    },
    "vision": {
-    "sem": 0.0078,
+    "sem": 0.0014,
     "neg": {
-     "people": 0.1423,
-     "city": 0.0273,
-     "indoor": 0.785,
-     "text": 0.0017,
-     "cgi": 0.0358
+     "people": 0.7126,
+     "city": 0.1236,
+     "indoor": 0.0667,
+     "text": 0.0004,
+     "cgi": 0.0954
     }
    },
    "metrics": {
-    "brightness": 156.2,
-    "cut_ratio": 1.69,
-    "motion": 2.52,
-    "saturation": 32.7,
-    "sharp": 18.43
+    "brightness": 121.0,
+    "cut_ratio": 1.06,
+    "motion": 10.85,
+    "saturation": 79.4,
+    "sharp": 13.96
    },
    "alternatives": [
-    "mixkit:9980",
-    "mixkit:30116",
     "mixkit:5029",
-    "mixkit:51600"
+    "mixkit:51600",
+    "mixkit:43612",
+    "mixkit:43607"
    ]
   },
   {
@@ -1634,10 +1706,10 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima dark (brilho 30.8), movimento 4.52, palavras-chave 2, interpretacao=claude",
+   "justification": "clima dark (brilho 30.8), movimento 4.52, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 3.157,
-    "clip_sem": 0.0624
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0624,
@@ -1656,12 +1728,7 @@
     "saturation": 63.4,
     "sharp": 5.95
    },
-   "alternatives": [
-    "mixkit:30021",
-    "mixkit:14151",
-    "mixkit:28341",
-    "mixkit:34744"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S06",
@@ -1694,7 +1761,7 @@
    "justification": "clima mid (brilho 109.0), movimento 8.98, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.799,
-    "clip_sem": 0.0039
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0039,
@@ -1713,12 +1780,7 @@
     "saturation": 98.5,
     "sharp": 17.43
    },
-   "alternatives": [
-    "mixkit:7838",
-    "mixkit:3006",
-    "mixkit:566",
-    "mixkit:825"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S07",
@@ -1751,7 +1813,7 @@
    "justification": "clima mid (brilho 118.1), movimento 2.53, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 3.276,
-    "clip_sem": 0.0704
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0704,
@@ -1770,12 +1832,7 @@
     "saturation": 106.1,
     "sharp": 15.22
    },
-   "alternatives": [
-    "mixkit:26073",
-    "mixkit:43607",
-    "mixkit:51590",
-    "mixkit:43612"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S08",
@@ -1805,10 +1862,10 @@
     "emotion": "angustia",
     "interpretation": "claude"
    },
-   "justification": "clima mid (brilho 138.0), movimento 7.31, palavras-chave 2, interpretacao=claude",
+   "justification": "clima mid (brilho 138.0), movimento 7.31, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.949,
-    "clip_sem": 0.0044
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0044,
@@ -1827,10 +1884,7 @@
     "saturation": 107.0,
     "sharp": 9.5
    },
-   "alternatives": [
-    "mixkit:17969",
-    "mixkit:1076"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S09",
@@ -1863,7 +1917,7 @@
    "justification": "clima mid (brilho 78.4), movimento 3.37, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.603,
-    "clip_sem": 0.0004
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0004,
@@ -1882,12 +1936,7 @@
     "saturation": 101.7,
     "sharp": 4.29
    },
-   "alternatives": [
-    "mixkit:50840",
-    "mixkit:31546",
-    "mixkit:9962",
-    "mixkit:47821"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S10",
@@ -1917,10 +1966,10 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima mid (brilho 83.9), movimento 3.12, palavras-chave 2, interpretacao=claude",
+   "justification": "clima mid (brilho 83.9), movimento 3.12, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 3.118,
-    "clip_sem": 0.0009
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0009,
@@ -1939,12 +1988,7 @@
     "saturation": 168.4,
     "sharp": 35.24
    },
-   "alternatives": [
-    "mixkit:18310",
-    "mixkit:3006",
-    "mixkit:3008",
-    "mixkit:2488"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S11",
@@ -1977,7 +2021,7 @@
    "justification": "clima mid (brilho 110.8), movimento 11.09, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 3.088,
-    "clip_sem": 0.0003
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0003,
@@ -1996,12 +2040,7 @@
     "saturation": 100.6,
     "sharp": 9.48
    },
-   "alternatives": [
-    "mixkit:35096",
-    "mixkit:21577",
-    "mixkit:7838",
-    "mixkit:35854"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S12",
@@ -2034,7 +2073,7 @@
    "justification": "clima bright (brilho 109.5), movimento 3.0, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.512,
-    "clip_sem": 0.0801
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0801,
@@ -2125,7 +2164,7 @@
   "aprovacao_estetica_humana": "NAO_VERIFICADA",
   "manifest_errors": []
  },
- "sequence_utility": 34.325,
+ "sequence_utility": 36.884,
  "trace": {
   "beam": 400,
   "weights": {
