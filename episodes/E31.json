@@ -137,21 +137,21 @@
    "block": "connection",
    "text": "Tem dias em que a gente busca paz e só encontra barulho por dentro.",
    "visual": {
-    "meaning": "céu pesado e vento",
+    "meaning": "lago silencioso",
     "meaning_en": "rain over landscape",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "clouds",
-     "sky",
-     "horizon",
-     "wind"
+     "calm-lake",
+     "lake",
+     "mist-over-hills",
+     "waterfall"
     ],
     "prefer": [
-     "clouds",
-     "sky",
-     "horizon",
-     "wind"
+     "calm-lake",
+     "lake",
+     "mist-over-hills",
+     "waterfall"
     ],
     "avoid": [
      "airplane",
