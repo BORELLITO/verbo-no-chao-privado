@@ -44,7 +44,7 @@
   "traducao": "ARA"
  },
  "_instrucoes": "FORA 12 (Eclesiastes 3:1). Roteiro v1, aguardando revisao independente protocolo v2. SEM voz, SEM clipes, SEM capa.",
- "selection": "contracts/e26_scene_clip_selection.json",
+ "selection": "contracts/e27_scene_clip_selection.json",
  "audio_link_file": "run/audio_link_E27.txt",
  "scenes": [
   {
@@ -1014,5 +1014,15 @@
    }
   }
  ],
- "sem_wikimedia": true
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "51590",
+   3.0
+  ],
+  "bottom": [
+   "51590",
+   4.0
+  ]
+ }
 }
