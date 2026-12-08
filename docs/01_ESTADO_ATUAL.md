@@ -92,4 +92,9 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 ## DORES 15 (E25) — ONDE A ALMA ENCONTRA ABRIGO (Salmos 91:1-2) — 08/12/2026
 - Produzido e enviado ao Drive (ESTOQUE); Runflow 47985694742. Música id 67. QA de máquina: capa OK, áudio APROVADO (−17,4 LUFS, 70,2 s). Aprovação final: do dono, assistindo.
 - Curadoria custou 6 selects (banco curto: mood escuro e nascer do sol escassos). Lição: preflight + veto por título (pessoas, cidade, porto, aldeia, animais, trator, nebulosa CGI).
-- FORA 11 (E26, AQUIETAI-VOS, Sl 46:10): roteiro, teologia e revisão seladas; faltam música, select, capa, voz, runflow.
+
+
+## FORA 11 (E26) — AQUIETAI-VOS (Salmos 46:10) — 08/12/2026
+- Produzido e enviado ao Drive; Runflow 47992067004. Música id 92. QA de máquina: capa OK, áudio APROVADO (−17,6 LUFS, 71,6 s). Aprovação final: do dono, assistindo. Obs.: S03 tem um barquinho minúsculo ao fundo (NÃO VERIFICADO em movimento).
+- Curadoria: 5 selects. Lição: cenas "dark/tempestade" travam; usar mood mid com nuvens/neblina desde o início; gaivotas e cano = veto por título.
+- Estoque (meta do dono até domingo 13/12): 4 DORES (12–15 ok), 4 FORA (9, 10, 11 ok; falta FORA 12), 3 ORANDO (falta produzir/conferir).
