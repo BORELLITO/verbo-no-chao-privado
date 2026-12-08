@@ -1,0 +1,43 @@
+{
+ "episode": "E25",
+ "protocolo": "v2",
+ "roteiro_sha": "950e0d1122d2c051",
+ "cenas_sha": {
+  "S01": "5929a5765246",
+  "S02": "ab5338269707",
+  "S03": "16dd7ca1e88b",
+  "S04": "eb75c2cff5bb",
+  "S05": "fa07edc00d44",
+  "S06": "9731166a1e71",
+  "S07": "27cc7acfd92d",
+  "S08": "014623234534",
+  "S09": "b0dbd9fc60ff",
+  "S10": "736a2d93e087",
+  "S11": "14035820ab69",
+  "S12": "50d1176f3b5c"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "agente revisor independente",
+ "ara": {
+  "ref": "Salmos 91:1-2",
+  "texto": "O que habita no esconderijo do Altíssimo e descansa à sombra do Onipotente diz ao SENHOR: Meu refúgio e meu baluarte, Deus meu, em quem confio.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bible.com/bible/1608/PSA.91.ARA",
+   "https://bible.com/pt/bible/compare/PSA.91.1-2"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S05",
+   "texto": "diz ao Senhor: Meu refúgio e meu baluarte, Deus meu, em quem confio.",
+   "conferida": true
+  },
+  {
+   "cena": "S06",
+   "texto": "Habitar é morar, e não apenas passar de vez em quando.",
+   "conferida": true
+  }
+ ],
+ "nota": "Aprovado com ajustes aplicados (S06, S08, S09, S07, S12 reconfirmados pelo revisor)"
+}

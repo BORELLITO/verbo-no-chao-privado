@@ -1,0 +1,307 @@
+{
+ "episode": "E26",
+ "referencia": "Salmos 46:10",
+ "pesquisado_em": "2026-12-08",
+ "revisor": "agente-teologico (Claude); texto ARA conferido em bible.com (SBB, id 1608) e comparador bible.com em 2026-12-08; comentários Enduring Word, Biblehub (Ellicott, Cambridge, Keil e Delitzsch, Barnes) e Bibliaon consultados; revisão independente em arquivo próprio (E26_revisao_independente.json)",
+ "parecer": "APROVADO",
+ "posicoes_adotadas": {
+  "voz": "O roteiro diz que 'muitos comentaristas' leem o v.10 como a voz de Deus, sem fechar a questão (Benson, Poole e Gill admitem outra leitura).",
+  "sentido": "O roteiro diz que 'aquietar-se' pode soar mais como largar as armas do que ficar calado, o que combina com Barnes, Keil e Delitzsch e Enduring Word, e acrescenta que isso não proíbe chorar, falar ou pedir ajuda."
+ },
+ "autoria_consenso": [],
+ "alegacoes": [
+  {
+   "id": "F01",
+   "cenas": [
+    "S01",
+    "S02"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Muita gente usa essa frase como pedido de silêncio ou de calma: observação de uso comum, confirmada por comentário que nota que o versículo costuma ser lido como convite ao silêncio interior.",
+   "versiculos": [],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Bibliaon, esboço de pregação do Salmo 46",
+     "url": "https://www.bibliaon.com/esboco_de_pregacao_salmo_46/",
+     "tipo": "comentario",
+     "nota": "O versículo costuma ser citado como convite ao silêncio interior, mas no contexto é ordem dirigida às nações em fúria."
+    }
+   ],
+   "risco": "baixo: generalização de uso popular.",
+   "mitigacao": "O roteiro diz 'muita gente' e não afirma que todos o usam assim; a cena seguinte mostra o texto."
+  },
+  {
+   "id": "F02",
+   "cenas": [
+    "S03"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Sl 46:10 (ARA): 'Aquietai-vos e sabei que eu sou Deus; sou exaltado entre as nações, sou exaltado na terra.'",
+   "versiculos": [
+    "Salmos 46:10"
+   ],
+   "palavras_chave_no_texto": [
+    "Aquietai-vos",
+    "sabei",
+    "Deus",
+    "exaltado"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.com, Salmos 46 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/PSA.46.ARA",
+     "tipo": "biblia",
+     "nota": "ARA v.8-11 conferido em 2026-12-08: v.9 'Ele põe termo à guerra até aos confins do mundo, quebra o arco e despedaça a lança; queima os carros no fogo.' v.10 'Aquietai-vos e sabei que eu sou Deus; sou exaltado entre as nações, sou exaltado na terra.'"
+    },
+    {
+     "titulo": "Bible.com, comparador de versões (ARA), Salmos 46:8-10",
+     "url": "https://bible.com/pt/bible/compare/PSA.46.8-10",
+     "tipo": "biblia",
+     "nota": "ARA v.8-10 em comparador (SBB): mesmo texto."
+    }
+   ],
+   "risco": "baixo: citação literal do ARA."
+  },
+  {
+   "id": "F03",
+   "cenas": [
+    "S04"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "O Salmo 46 fala de Deus como refúgio (v.1 e v.11).",
+   "versiculos": [
+    "Salmos 46:1-2"
+   ],
+   "palavras_chave_no_texto": [
+    "refúgio"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.com, Salmos 46 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/PSA.46.ARA",
+     "tipo": "biblia",
+     "nota": "ARA v.8-11 conferido em 2026-12-08: v.9 'Ele põe termo à guerra até aos confins do mundo, quebra o arco e despedaça a lança; queima os carros no fogo.' v.10 'Aquietai-vos e sabei que eu sou Deus; sou exaltado entre as nações, sou exaltado na terra.'"
+    }
+   ],
+   "risco": "baixo: citação do tema do salmo."
+  },
+  {
+   "id": "F04",
+   "cenas": [
+    "S05"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Os versículos anteriores falam de terra tremendo, nações em tumulto e guerra (v.2-3, 6, 9).",
+   "versiculos": [
+    "Salmos 46:2-6",
+    "Salmos 46:9"
+   ],
+   "palavras_chave_no_texto": [
+    "terra",
+    "guerra"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.com, Salmos 46 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/PSA.46.ARA",
+     "tipo": "biblia",
+     "nota": "ARA v.8-11 conferido em 2026-12-08: v.9 'Ele põe termo à guerra até aos confins do mundo, quebra o arco e despedaça a lança; queima os carros no fogo.' v.10 'Aquietai-vos e sabei que eu sou Deus; sou exaltado entre as nações, sou exaltado na terra.'"
+    }
+   ],
+   "risco": "baixo: resumo fiel do cenário do salmo."
+  },
+  {
+   "id": "F05",
+   "cenas": [
+    "S06"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Sl 46:9: Deus põe termo à guerra e quebra o arco (ARA).",
+   "versiculos": [
+    "Salmos 46:9"
+   ],
+   "palavras_chave_no_texto": [
+    "guerra",
+    "arco"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.com, Salmos 46 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/PSA.46.ARA",
+     "tipo": "biblia",
+     "nota": "ARA v.8-11 conferido em 2026-12-08: v.9 'Ele põe termo à guerra até aos confins do mundo, quebra o arco e despedaça a lança; queima os carros no fogo.' v.10 'Aquietai-vos e sabei que eu sou Deus; sou exaltado entre as nações, sou exaltado na terra.'"
+    },
+    {
+     "titulo": "Bible.com, comparador de versões (ARA), Salmos 46:8-10",
+     "url": "https://bible.com/pt/bible/compare/PSA.46.8-10",
+     "tipo": "biblia",
+     "nota": "ARA v.8-10 em comparador (SBB): mesmo texto."
+    }
+   ],
+   "risco": "baixo: citação do ARA."
+  },
+  {
+   "id": "F06",
+   "cenas": [
+    "S07"
+   ],
+   "tipo": "interpretativa",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Muitos comentaristas leem o v.10 como a voz de Deus, falando em meio ao conflito.",
+   "versiculos": [
+    "Salmos 46:10"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Enduring Word, Salmo 46",
+     "url": "https://enduringword.com/bible-commentary/psalm-46/",
+     "tipo": "comentario",
+     "nota": "Quem fala no v.10 é Deus; 'aquietai-vos' é que argumentos e oposição cessem diante de Deus, não convite à quietude contemplativa; v.9 mostra o fim da guerra."
+    },
+    {
+     "titulo": "Biblehub, comentários sobre Salmo 46:10 (Ellicott, Cambridge, Keil e Delitzsch, Barnes)",
+     "url": "https://biblehub.com/commentaries/psalms/46-10.htm",
+     "tipo": "comentario",
+     "nota": "A maioria entende que é o Senhor quem fala, dirigindo-se às nações; Barnes: o verbo hebraico sugere relaxar, não se angustiar; Keil e Delitzsch: cessem a guerra; contexto de guerra e invasão."
+    }
+   ],
+   "risco": "baixo: leitura majoritária, com outra leitura minoritária (exortação aos israelitas).",
+   "mitigacao": "O roteiro diz 'muitos comentaristas' e não 'todos', sem fechar a questão."
+  },
+  {
+   "id": "F07",
+   "cenas": [
+    "S08"
+   ],
+   "tipo": "interpretativa",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Aquietar-se, no v.10, pode soar mais como largar as armas, parar de lutar e confiar do que como ficar calado.",
+   "versiculos": [
+    "Salmos 46:10"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Enduring Word, Salmo 46",
+     "url": "https://enduringword.com/bible-commentary/psalm-46/",
+     "tipo": "comentario",
+     "nota": "Quem fala no v.10 é Deus; 'aquietai-vos' é que argumentos e oposição cessem diante de Deus, não convite à quietude contemplativa; v.9 mostra o fim da guerra."
+    },
+    {
+     "titulo": "Biblehub, comentários sobre Salmo 46:10 (Ellicott, Cambridge, Keil e Delitzsch, Barnes)",
+     "url": "https://biblehub.com/commentaries/psalms/46-10.htm",
+     "tipo": "comentario",
+     "nota": "A maioria entende que é o Senhor quem fala, dirigindo-se às nações; Barnes: o verbo hebraico sugere relaxar, não se angustiar; Keil e Delitzsch: cessem a guerra; contexto de guerra e invasão."
+    }
+   ],
+   "risco": "médio: simplifica leituras que variam entre cessar a guerra e relaxar a angústia.",
+   "mitigacao": "O roteiro usa 'pode soar mais' e não define uma única tradução do verbo."
+  },
+  {
+   "id": "F08",
+   "cenas": [
+    "S09"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Esse sentido não proíbe chorar, falar ou pedir ajuda.",
+   "versiculos": [],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Enduring Word, Salmo 46",
+     "url": "https://enduringword.com/bible-commentary/psalm-46/",
+     "tipo": "comentario",
+     "nota": "Quem fala no v.10 é Deus; 'aquietai-vos' é que argumentos e oposição cessem diante de Deus, não convite à quietude contemplativa; v.9 mostra o fim da guerra."
+    }
+   ],
+   "risco": "baixo: aplicação, não afirmação bíblica.",
+   "mitigacao": "O roteiro apenas nega uma leitura que calaria a dor do outro e não afirma nada novo sobre o texto."
+  },
+  {
+   "id": "F09",
+   "cenas": [
+    "S10",
+    "S11"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Quando a mente não para, parar de lutar sozinho pode ser um primeiro passo; ajuda profissional faz parte do cuidado.",
+   "versiculos": [],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Biblehub, comentários sobre Salmo 46:10 (Ellicott, Cambridge, Keil e Delitzsch, Barnes)",
+     "url": "https://biblehub.com/commentaries/psalms/46-10.htm",
+     "tipo": "comentario",
+     "nota": "A maioria entende que é o Senhor quem fala, dirigindo-se às nações; Barnes: o verbo hebraico sugere relaxar, não se angustiar; Keil e Delitzsch: cessem a guerra; contexto de guerra e invasão."
+    }
+   ],
+   "risco": "baixo: recomendação de cuidado humano.",
+   "mitigacao": "Linguagem de possibilidade ('pode ser', 'também faz parte do cuidado'); não substitui tratamento e não culpa quem sofre."
+  },
+  {
+   "id": "F10",
+   "cenas": [
+    "S12"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Sl 46:1: 'Deus é o nosso refúgio e fortaleza' (ARA).",
+   "versiculos": [
+    "Salmos 46:1-2"
+   ],
+   "palavras_chave_no_texto": [
+    "refúgio",
+    "fortaleza"
+   ],
+   "fontes": [
+    {
+     "titulo": "Bible.com, Salmos 46 (ARA, SBB)",
+     "url": "https://www.bible.com/bible/1608/PSA.46.ARA",
+     "tipo": "biblia",
+     "nota": "ARA v.8-11 conferido em 2026-12-08: v.9 'Ele põe termo à guerra até aos confins do mundo, quebra o arco e despedaça a lança; queima os carros no fogo.' v.10 'Aquietai-vos e sabei que eu sou Deus; sou exaltado entre as nações, sou exaltado na terra.'"
+    }
+   ],
+   "risco": "baixo: citação do v.1."
+  }
+ ],
+ "omissoes_de_contexto": [
+  {
+   "item": "Salmo 46:1-7 e 11 (refúgio, rio, cidade de Deus; 'o Senhor dos Exércitos está conosco')",
+   "decisao": "ressalvar",
+   "justificativa": "O roteiro cita v.1 na conclusão e descreve o cenário dos v.2-9 antes de explicar o v.10; o refrão do v.7 e v.11 aprofunda o mesmo tema de refúgio."
+  },
+  {
+   "item": "Debate sobre quem fala no v.10 (Deus às nações ou exortação aos israelitas) e sobre o contexto histórico (invasão assíria de Senaqueribe)",
+   "decisao": "ressalvar",
+   "justificativa": "S07 diz 'muitos comentaristas', sem cravar única leitura nem fixar o evento histórico, por não haver consenso fechado."
+  },
+  {
+   "item": "Uso devocional legítimo do versículo para buscar calma pessoal",
+   "decisao": "aceitavel",
+   "justificativa": "O roteiro não condena o uso devocional; S09 e S10 reconhecem que o texto não impede chorar, falar ou pedir ajuda e que aquietar-se é confiar, não calar."
+  }
+ ],
+ "cenas_hash": {
+  "S01": "74b6e9d5a8ddf714",
+  "S02": "9f402330c8f10b90",
+  "S03": "4e6cd70a356ac2cc",
+  "S04": "a8af60e3c798cb84",
+  "S05": "51d3c3ef7dbe0967",
+  "S06": "435bca63dcfc67be",
+  "S07": "461cfa790f877363",
+  "S08": "41d2ae88b3c978f6",
+  "S09": "8ee4c7a7bc650cb6",
+  "S10": "1172ee44734576d0",
+  "S11": "372fc89a32a2e0aa",
+  "S12": "7752aaf179ab689c"
+ }
+}

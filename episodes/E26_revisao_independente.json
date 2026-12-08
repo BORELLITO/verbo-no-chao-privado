@@ -1,0 +1,43 @@
+{
+ "episode": "E26",
+ "protocolo": "v2",
+ "roteiro_sha": "1fbaf35f5200a4fe",
+ "cenas_sha": {
+  "S01": "74b6e9d5a8dd",
+  "S02": "9f402330c8f1",
+  "S03": "4e6cd70a356a",
+  "S04": "a8af60e3c798",
+  "S05": "51d3c3ef7dbe",
+  "S06": "435bca63dcfc",
+  "S07": "461cfa790f87",
+  "S08": "41d2ae88b3c9",
+  "S09": "8ee4c7a7bc65",
+  "S10": "1172ee447345",
+  "S11": "372fc89a32a2",
+  "S12": "7752aaf179ab"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "agente revisor independente",
+ "ara": {
+  "ref": "Salmos 46:10",
+  "texto": "Aquietai-vos e sabei que eu sou Deus; sou exaltado entre as nações, sou exaltado na terra.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bible.com/bible/1608/PSA.46.ARA",
+   "https://bible.com/pt/bible/compare/PSA.46.8-10"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S03",
+   "texto": "Aquietai-vos e sabei que eu sou Deus; sou exaltado entre as nações, sou exaltado na terra.",
+   "conferida": true
+  },
+  {
+   "cena": "S04",
+   "texto": "Está no Salmo 46, um cântico sobre Deus como refúgio.",
+   "conferida": true
+  }
+ ],
+ "nota": "Aprovado; ajustes do revisor aplicados (S08 paralelismo, S12 'lembre o inicio do salmo'); v.10 identico em 3 fontes ARA"
+}

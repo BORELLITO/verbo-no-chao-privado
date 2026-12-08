@@ -22,8 +22,9 @@ O **id interno** (`E01`…) é só a chave estável de arquivos, hashes e regist
 | DORES DA VIDA 12 | QUANDO A ANSIEDADE APERTA | Filipenses 4:6-7 | E21 |
 | DORES DA VIDA 13 | QUANDO NÃO HÁ PALAVRAS | Romanos 8:26-27 | E22 |
 | DORES DA VIDA 14 | DE ONDE VEM O SOCORRO | Salmos 121:1-3 | E24 |
+| DORES DA VIDA 15 | ONDE A ALMA ENCONTRA ABRIGO | Salmos 91:1-2 | E25 |
 
-Próximo: DORES DA VIDA 15 (horário fixo 12:00 BRT)
+Próximo: DORES DA VIDA 16 (horário fixo 12:00 BRT)
 
 ## QUADRO - FORA DO CONTEXTO
 
@@ -39,8 +40,9 @@ Próximo: DORES DA VIDA 15 (horário fixo 12:00 BRT)
 | FORA DO CONTEXTO 8 | PEDI, BUSCAI | Mateus 7:7 | E18 |
 | FORA DO CONTEXTO 9 | ENSINA A CRIANÇA | Provérbios 22:6 | E20 |
 | FORA DO CONTEXTO 10 | ALÉM DAS FORÇAS | 1 Coríntios 10:13 | E23 |
+| FORA DO CONTEXTO 11 | AQUIETAI-VOS | Salmos 46:10 | E26 |
 
-Próximo: FORA DO CONTEXTO 11 (horário fixo 19:00 BRT)
+Próximo: FORA DO CONTEXTO 12 (horário fixo 19:00 BRT)
 
 ## Padrão de nomes no Drive
 
