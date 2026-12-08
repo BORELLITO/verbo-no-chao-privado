@@ -516,27 +516,27 @@
    "block": "biblical_reference",
    "text": "A coragem pedida ali não nasce da força de Josué.",
    "visual": {
-    "meaning": "nuvens pesadas sobre a montanha",
-    "meaning_en": "dark clouds",
+    "meaning": "vale e montanhas em silêncio",
+    "meaning_en": "quiet valley mountains",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "dark-clouds",
-     "dark-storm-clouds",
-     "thunderstorm",
-     "storm",
-     "clouds",
+     "mountain",
+     "mountains",
      "sky",
-     "mountains"
+     "peak",
+     "cliff",
+     "canyon",
+     "rocks"
     ],
     "prefer": [
-     "dark-clouds",
-     "dark-storm-clouds",
-     "thunderstorm",
-     "storm",
-     "clouds",
+     "mountain",
+     "mountains",
      "sky",
-     "mountains"
+     "peak",
+     "cliff",
+     "canyon",
+     "rocks"
     ],
     "avoid": [
      "airplane",
