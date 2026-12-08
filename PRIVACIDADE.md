@@ -1,13 +1,10 @@
-# Política de Privacidade — VERBO NO CHÃO
+# Política de Privacidade — VERBO NO CHÃO (automação do Drive)
 
-O VERBO NO CHÃO é um projeto pessoal e sem fins lucrativos que produz vídeos curtos de reflexão cristã.
+Este aplicativo é uma automação pessoal do canal VERBO NO CHÃO. Ele usa o acesso ao Google Drive de uma única conta (a do dono do canal) apenas para guardar nas pastas ESTOQUE e POSTADOS os vídeos, capas e legendas produzidos pelo canal.
 
-**Quem usa este aplicativo:** apenas o próprio dono do projeto, com a própria conta do Google. O aplicativo não é oferecido a outras pessoas.
+- Não coleta, não vende e não compartilha dados pessoais de nenhum usuário.
+- Não é oferecido ao público: só a conta do dono o utiliza.
+- Os arquivos enviados são conteúdo do próprio canal.
+- Para qualquer dúvida ou para pedir a remoção do acesso: vtborelli@gmail.com.
 
-**O que o aplicativo acessa:** somente os arquivos e pastas que ele mesmo cria no Google Drive do dono (permissão `drive.file`), para guardar os vídeos prontos (vídeo, legenda, capa e texto de postagem).
-
-**O que não faz:** não lê outros arquivos do Drive, não coleta dados de terceiros, não vende, compartilha nem divulga dados pessoais, e não usa as informações para publicidade.
-
-**Armazenamento:** as credenciais de acesso ficam em segredos privados do repositório do projeto e não são divulgadas.
-
-**Contato:** vtborelli@gmail.com
+Última atualização: 07/12/2026.
