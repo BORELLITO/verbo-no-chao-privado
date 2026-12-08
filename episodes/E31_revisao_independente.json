@@ -1,0 +1,43 @@
+{
+ "episode": "E31",
+ "protocolo": "v2",
+ "roteiro_sha": "3bc890f6bff86711",
+ "cenas_sha": {
+  "S01": "4148b7649c0e",
+  "S02": "42408be54c0b",
+  "S03": "1e794be3ccac",
+  "S04": "8e8e46800bf0",
+  "S05": "e7aeec65174b",
+  "S06": "4c3b371c628c",
+  "S07": "70177fea779b",
+  "S08": "dc3d437d289a",
+  "S09": "fe1f6e73ac4c",
+  "S10": "6b2774dc0c7e",
+  "S11": "862ffb2b7a1b",
+  "S12": "50835c468755"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "agente-revisor-independente (Sonnet)",
+ "ara": {
+  "ref": "João 14:27",
+  "texto": "Deixo-vos a paz, a minha paz vos dou; não vo-la dou como a dá o mundo. Não se turbe o vosso coração, nem se atemorize.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bible.com/bible/1608/JHN.14.ARA",
+   "https://www.bibliaonline.com.br/ara+akjv/jo/14"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S12",
+   "texto": "Hoje, diga a Deus: meu coração está turbado, e eu preciso da tua paz.",
+   "conferida": true
+  },
+  {
+   "cena": "S01",
+   "texto": "O que você faz quando o coração não encontra paz?",
+   "conferida": true
+  }
+ ],
+ "nota": "Sem ajustes obrigatorios; ARA conferida em 2 fontes (copia armazenada)."
+}

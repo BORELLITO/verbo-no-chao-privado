@@ -1,0 +1,43 @@
+{
+ "episode": "E29",
+ "protocolo": "v2",
+ "roteiro_sha": "b94e7a884125c3a8",
+ "cenas_sha": {
+  "S01": "50a8dfbf8661",
+  "S02": "40c1bc79e918",
+  "S03": "ffe426336eed",
+  "S04": "c90517cb635d",
+  "S05": "7367032d4815",
+  "S06": "2a885720ea8f",
+  "S07": "ddb8513d5f21",
+  "S08": "e3442c788b9f",
+  "S09": "27264ee04c02",
+  "S10": "6b61aaf67e57",
+  "S11": "8f0fe2766cb7",
+  "S12": "cf73f988be63"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "agente-revisor-independente (Sonnet)",
+ "ara": {
+  "ref": "Salmos 30:5",
+  "texto": "Ao anoitecer, pode vir o choro, mas a alegria vem pela manhã.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bible.com/bible/1608/PSA.30.ARA",
+   "https://www.bibliaonline.com.br/ara+akjv/sl/30"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S12",
+   "texto": "Hoje, diga a Deus com suas palavras: eu choro, e espero a manhã.",
+   "conferida": true
+  },
+  {
+   "cena": "S01",
+   "texto": "Quantas noites você já atravessou chorando, sem ninguém perceber?",
+   "conferida": true
+  }
+ ],
+ "nota": "Ajuste da virgula na S04 aplicado; v.5 conferido em 2 fontes (copia armazenada)."
+}

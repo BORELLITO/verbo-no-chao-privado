@@ -1,0 +1,43 @@
+{
+ "episode": "E30",
+ "protocolo": "v2",
+ "roteiro_sha": "8bd959bd3e68aba8",
+ "cenas_sha": {
+  "S01": "a87567d66941",
+  "S02": "7fe3e68137d5",
+  "S03": "0996da4dc7fb",
+  "S04": "7964365fa598",
+  "S05": "e52b1c7d271d",
+  "S06": "65d2337b6a86",
+  "S07": "230c3c25d533",
+  "S08": "647db21ab1a1",
+  "S09": "2eb8c569122c",
+  "S10": "17851df95065",
+  "S11": "f6034e2cf781",
+  "S12": "f8ee6e87adf0"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "agente-revisor-independente (Sonnet)",
+ "ara": {
+  "ref": "Salmos 37:4",
+  "texto": "Agrada-te do SENHOR, e ele satisfará os desejos do teu coração",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bible.com/bible/1608/PSA.37.ARA",
+   "https://www.bibliaonline.com.br/ara+akjv/sl/37"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S03",
+   "texto": "Agrada-te do SENHOR, e ele satisfará os desejos do teu coração",
+   "conferida": true
+  },
+  {
+   "cena": "S08",
+   "texto": "O versículo não diz que Deus realiza qualquer pedido, em qualquer hora.",
+   "conferida": true
+  }
+ ],
+ "nota": "Ajustes S04, S07 e S09 aplicados; SENHOR em caixa alta imita o nome divino da ARA impressa."
+}
