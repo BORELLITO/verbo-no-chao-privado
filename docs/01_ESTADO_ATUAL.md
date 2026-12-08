@@ -136,7 +136,7 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 ## Correcao de sincronia 08/12/2026
 - YouTube: DORES 11 estava em rascunho; publicado. FORA 9 excluido (ordem do dono) e republicado depois do DORES 11 (mesmo video/capa/titulo). Agora YouTube = TikTok = Facebook = Instagram na ordem DORES 11 > FORA 9 > DORES 12 (19:00) > ORANDO 3 (22:00). Instagram: DORES 12 armado 19:00; demais ainda a armar em sequencia.
 
-## FORA 14 e DORES 17 aprovados e agendados 08/12/2026 (liberados pelo dono)
+## FORA 14 e DORES 17 QUANDO O CORAÇÃO NÃO ACHA PAZ aprovados e agendados 08/12/2026 (liberados pelo dono)
 - FORA 14 (Salmos 37:4) 13/12 12:00 e DORES 17 (João 14:27) 13/12 19:00: hospedados (Cloudinary vnc/fora14-* e vnc/dores17-*), agendados em YouTube (tela do Studio "Vídeo programado"), TikTok (lista do Studio, rótulo de IA ligado) e Facebook (API, success). Instagram NÃO armado: armar com publicar_em ≤5,5 h antes (FORA 14 a partir de 06:30 BRT de 13/12; DORES 17 a partir de 13:30).
 - DORES 17: primeira folha tinha S08 (ilha 3D, parecia animação) e S04 (cachoeira roxa); vetados via select parcial. Lição: clipe de "ilha com pôr do sol" do Mixkit pode ser animação; checar na folha antes de aprovar. Não verificado em movimento: S08 nova (entrada de mina à beira-mar).
 - Auditoria 08/12: os 14 últimos ganchos são pergunta retórica em caixa-alta com 📖/🕊️ alternando (risco de "genérico/repetitivo" na política YPP). Proposta ao dono: variar tipo de gancho/título; não aplicada.
