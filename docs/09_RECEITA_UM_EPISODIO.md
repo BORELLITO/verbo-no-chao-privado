@@ -39,3 +39,8 @@ Piso medido (nao encurta sem mexer no motor): curadoria ~8 min (listagens 96 s +
 - Whisper: sem dica; se o alinhamento estrito falhar, retry com vocabulario raro (>=10 letras), registrado em report.asr_hint.
 - Ordem: preflight (`tools/vnc_preflight.py`) -> select -> conferir folha/titulos -> select parcial com veto -> pre-voz -> voz -> runflow.
 - Medicao DORES 13 (E22): 8 selects completos (~9-13 min cada) + 1 parcial (3,5 min); baseline do DORES 12 era 4 selects.
+
+## Pre-portao local da capa (regra 2026-12-07, apos DORES 13 / FORA 10)
+- ANTES de qualquer runflow: `python tools/vnc_precapa.py <EP>` (0 min). Reprova capa fora da selecao, clipe ja usado em capa, nitidez de cache < 20, DORES com topo nao mais escuro que a base (delta >= 25). `--fix` escolhe o melhor par da selecao e grava em episodes/<EP>.json (FORA: so topo, o mais nitido).
+- `vnc_preflight.py <EP> --capa` agora delega para ele. Exit 5 = nao dispare o runflow; troque uma cena (select parcial).
+- Motivo: no DORES 13 e FORA 10 cinco rodadas de runflow (~35 min) falharam por erro de capa que o cache ja mostrava.

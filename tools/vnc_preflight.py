@@ -4,7 +4,7 @@ e as MESMAS regras do motor (titulo/avoid, duracao, vertical, brilho do clima, a
   - se existe atribuicao distinta (1 clipe por cena) para as 12 cenas (casamento bipartido): onde o select vai travar;
   - melhores tags alternativas do banco para cada cena de risco.
 Uso:  python tools/vnc_preflight.py E22            relatorio
-      python tools/vnc_preflight.py E22 --capa     depois do select: capa por contraste medido
+      python tools/vnc_preflight.py E22 --capa     depois do select: delega a tools/vnc_precapa.py --fix (nitidez + contraste + registro)
 Codigo de saida 0 = viavel; 4 = ha cena sem atribuicao possivel (nao rode o select assim).
 """
 import json, re, sys
@@ -86,19 +86,11 @@ def relatorio(ep, sugerir=True):
 
 
 def capa(ep):
-    sel = json.loads((ROOT / "contracts" / f"{ep.lower()}_scene_clip_selection.json").read_text(encoding="utf8"))
-    cache = C.cache_load(); cl = []
-    for c in sel["clips"]:
-        a = cache["metrics"].get(str(c["id"]))
-        if a and c["source"] == "mixkit": cl.append((a["m"]["brightness"], str(c["id"])))
-    cl.sort(); top, bot = cl[0], cl[-1]
-    if bot[0] - top[0] < 25: print("AVISO: contraste da selecao baixo", top, bot, "- o portao tristeza->luz pode barrar; se barrar, troque a cena de topo/base na selecao")
-    p = ROOT / "episodes" / f"{ep}.json"; d = json.loads(p.read_text(encoding="utf8"))
-    d["cover"] = {"top": [top[1], 3.0], "bottom": [bot[1], 4.0]}
-    p.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf8"); print("CAPA topo", top, "base", bot)
+    import subprocess
+    return subprocess.call([sys.executable, str(ROOT / "tools" / "vnc_precapa.py"), ep, "--fix"])
 
 
 if __name__ == "__main__":
     ep = sys.argv[1]
-    if "--capa" in sys.argv: capa(ep)
+    if "--capa" in sys.argv: sys.exit(capa(ep))
     else: sys.exit(relatorio(ep))
