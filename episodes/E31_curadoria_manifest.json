@@ -1,6 +1,6 @@
 {
  "episode": "E31",
- "run_id": "48158028904",
+ "run_id": "48165351548",
  "engine_version": "vnc-curadoria-2.0",
  "dry_run": false,
  "status": "OK",
@@ -123,8 +123,7 @@
    "allow": [],
    "shot": "paisagem, movimento lento",
    "min_seconds": 9.0,
-   "interpretation": "claude",
-   "_pinned": true
+   "interpretation": "claude"
   },
   {
    "scene": "S02",
@@ -244,8 +243,7 @@
    "allow": [],
    "shot": "paisagem, movimento lento",
    "min_seconds": 8.0,
-   "interpretation": "claude",
-   "_pinned": true
+   "interpretation": "claude"
   },
   {
    "scene": "S03",
@@ -1471,7 +1469,7 @@
    "justification": "clima mid (brilho 84.1), movimento 18.7, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.678,
-    "clip_sem": 0.0002
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0002,
@@ -1520,10 +1518,10 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima mid (brilho 78.5), movimento 4.24, palavras-chave 2, interpretacao=claude",
+   "justification": "clima mid (brilho 78.5), movimento 4.24, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 3.157,
-    "clip_sem": 0.0119
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0119,
@@ -1572,10 +1570,10 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima mid (brilho 73.8), movimento 10.7, palavras-chave 2, interpretacao=claude",
+   "justification": "clima mid (brilho 73.8), movimento 10.7, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 3.015,
-    "clip_sem": 0.0103
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0103,
@@ -1594,21 +1592,16 @@
     "saturation": 101.1,
     "sharp": 17.83
    },
-   "alternatives": [
-    "mixkit:43612",
-    "mixkit:43608",
-    "mixkit:1076",
-    "mixkit:48524"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S04",
    "source": "mixkit",
-   "id": "1710",
-   "title": "unfocused waterfall shot in slow motion",
-   "page": "https://mixkit.co/free-stock-video/unfocused-waterfall-shot-in-slow-motion-1710/",
-   "preview_url": "https://assets.mixkit.co/videos/1710/1710-360.mp4",
-   "hd_url": "https://assets.mixkit.co/videos/1710/1710-1080.mp4",
+   "id": "526",
+   "title": "waterfall landing in a small body of water",
+   "page": "https://mixkit.co/free-stock-video/waterfall-landing-in-a-small-body-of-water-526/",
+   "preview_url": "https://assets.mixkit.co/videos/526/526-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/526/526-1080.mp4",
    "license": "Mixkit Stock Video Free License",
    "license_ok": true,
    "license_evidence": "pagina cita 'Stock Video Free License'",
@@ -1616,12 +1609,12 @@
     0,
     8.0
    ],
-   "clip_seconds": 30.2,
-   "sha256": "068b3f1295800f72e5d418d7f3d939d814f2410082486afd64e39f2dc9fb90d3",
+   "clip_seconds": 38.3,
+   "sha256": "6ed0293f3f1cea073c138fc736eddc12bfc2a8b02261c7a771f400e22b49a559",
    "phashes": [
-    11575273251280052420,
-    11575273251816923328,
-    11575273114377961664
+    17358263540023079112,
+    16352704646108690472,
+    16354954522850760744
    ],
    "segment": {
     "start": 15.69,
@@ -1629,33 +1622,33 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima mid (brilho 94.5), movimento 12.36, palavras-chave 1, interpretacao=claude",
+   "justification": "clima mid (brilho 87.5), movimento 11.36, palavras-chave 1, interpretacao=claude",
    "scores": {
-    "unary": 2.821,
-    "clip_sem": 0.0282
+    "unary": 2.819,
+    "clip_sem": 0.0139
    },
    "vision": {
-    "sem": 0.0282,
+    "sem": 0.0139,
     "neg": {
-     "people": 0.0557,
-     "city": 0.0656,
-     "indoor": 0.5991,
-     "text": 0.0002,
-     "cgi": 0.2512
+     "people": 0.2591,
+     "city": 0.1554,
+     "indoor": 0.341,
+     "text": 0.0001,
+     "cgi": 0.2306
     }
    },
    "metrics": {
-    "brightness": 94.5,
-    "cut_ratio": 1.04,
-    "motion": 12.36,
-    "saturation": 79.4,
-    "sharp": 27.5
+    "brightness": 87.5,
+    "cut_ratio": 1.03,
+    "motion": 11.36,
+    "saturation": 84.0,
+    "sharp": 21.64
    },
    "alternatives": [
     "mixkit:14319",
-    "mixkit:526",
     "mixkit:48407",
-    "mixkit:48006"
+    "mixkit:48006",
+    "mixkit:14003"
    ]
   },
   {
@@ -1686,10 +1679,10 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima bright (brilho 168.0), movimento 20.6, palavras-chave 0, interpretacao=claude",
+   "justification": "clima bright (brilho 168.0), movimento 20.6, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.57,
-    "clip_sem": 0.0024
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0024,
@@ -1708,9 +1701,7 @@
     "saturation": 13.2,
     "sharp": 33.67
    },
-   "alternatives": [
-    "mixkit:49742"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S06",
@@ -1740,10 +1731,10 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima mid (brilho 142.6), movimento 3.98, palavras-chave 0, interpretacao=claude",
+   "justification": "clima mid (brilho 142.6), movimento 3.98, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.628,
-    "clip_sem": 0.0161
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0161,
@@ -1762,9 +1753,7 @@
     "saturation": 36.6,
     "sharp": 7.8
    },
-   "alternatives": [
-    "mixkit:28332"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S07",
@@ -1794,10 +1783,10 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima mid (brilho 102.1), movimento 12.03, palavras-chave 2, interpretacao=claude",
+   "justification": "clima mid (brilho 102.1), movimento 12.03, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 3.235,
-    "clip_sem": 0.0228
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0228,
@@ -1816,21 +1805,16 @@
     "saturation": 55.2,
     "sharp": 24.15
    },
-   "alternatives": [
-    "mixkit:44637",
-    "mixkit:28801",
-    "mixkit:16971",
-    "mixkit:15469"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S08",
    "source": "mixkit",
-   "id": "34008",
-   "title": "paradise island in sea during a colorful sunset",
-   "page": "https://mixkit.co/free-stock-video/paradise-island-in-sea-during-a-colorful-sunset-34008/",
-   "preview_url": "https://assets.mixkit.co/videos/34008/34008-360.mp4",
-   "hd_url": "https://assets.mixkit.co/videos/34008/34008-720.mp4",
+   "id": "30349",
+   "title": "entrance to a mine on the seashore in greece",
+   "page": "https://mixkit.co/free-stock-video/entrance-to-a-mine-on-the-seashore-in-greece-30349/",
+   "preview_url": "https://assets.mixkit.co/videos/30349/30349-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/30349/30349-720.mp4",
    "license": "Mixkit Stock Video Free License",
    "license_ok": true,
    "license_evidence": "pagina cita 'Stock Video Free License'",
@@ -1838,12 +1822,12 @@
     0,
     9.0
    ],
-   "clip_seconds": 15.0,
-   "sha256": "ec0c761459de1dca5c0de5028af53f8c619e0e8562b994a3e667f5ce3b49b810",
+   "clip_seconds": 17.6,
+   "sha256": "62c8bf2a8f0c2f5214df7d8665354b727d90dcfb280dabeca5998f34e768892f",
    "phashes": [
-    17361632628480106993,
-    17361631858855534802,
-    17361597465774586008
+    144967365725590276,
+    4829156878088604423,
+    14706560076120792863
    ],
    "segment": {
     "start": 38.92,
@@ -1851,31 +1835,30 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima mid (brilho 79.9), movimento 11.08, palavras-chave 2, interpretacao=claude",
+   "justification": "clima mid (brilho 68.9), movimento 13.0, palavras-chave 1, interpretacao=claude",
    "scores": {
-    "unary": 2.876,
-    "clip_sem": 0.0038
+    "unary": 2.576,
+    "clip_sem": 0.0051
    },
    "vision": {
-    "sem": 0.0038,
+    "sem": 0.0051,
     "neg": {
-     "people": 0.2452,
-     "city": 0.0646,
-     "indoor": 0.3689,
-     "text": 0.0141,
-     "cgi": 0.3034
+     "people": 0.3229,
+     "city": 0.0185,
+     "indoor": 0.5244,
+     "text": 0.0015,
+     "cgi": 0.1278
     }
    },
    "metrics": {
-    "brightness": 79.9,
-    "cut_ratio": 1.44,
-    "motion": 11.08,
-    "saturation": 139.6,
-    "sharp": 12.11
+    "brightness": 68.9,
+    "cut_ratio": 1.19,
+    "motion": 13.0,
+    "saturation": 111.2,
+    "sharp": 13.48
    },
    "alternatives": [
     "mixkit:1076",
-    "mixkit:30349",
     "mixkit:48524"
    ]
   },
@@ -1910,7 +1893,7 @@
    "justification": "clima mid (brilho 72.4), movimento 13.06, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.746,
-    "clip_sem": 0.039
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.039,
@@ -1929,10 +1912,7 @@
     "saturation": 68.9,
     "sharp": 12.68
    },
-   "alternatives": [
-    "mixkit:33321",
-    "mixkit:47821"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S10",
@@ -1962,10 +1942,10 @@
     "emotion": "solidao",
     "interpretation": "claude"
    },
-   "justification": "clima mid (brilho 94.2), movimento 17.81, palavras-chave 0, interpretacao=claude",
+   "justification": "clima mid (brilho 94.2), movimento 17.81, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 1.636,
-    "clip_sem": 0.0105
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0105,
@@ -2014,10 +1994,10 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima mid (brilho 72.1), movimento 16.65, palavras-chave 0, interpretacao=claude",
+   "justification": "clima mid (brilho 72.1), movimento 16.65, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 1.848,
-    "clip_sem": 0.0003
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0003,
@@ -2066,10 +2046,10 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima bright (brilho 162.3), movimento 2.09, palavras-chave 0, interpretacao=claude",
+   "justification": "clima bright (brilho 162.3), movimento 2.09, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.935,
-    "clip_sem": 0.0772
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0772,
@@ -2088,11 +2068,7 @@
     "saturation": 55.4,
     "sharp": 10.5
    },
-   "alternatives": [
-    "mixkit:34955",
-    "mixkit:35519",
-    "mixkit:49742"
-   ]
+   "alternatives": []
   }
  ],
  "reservation_state": "reserved",
@@ -2169,7 +2145,7 @@
   "aprovacao_estetica_humana": "NAO_VERIFICADA",
   "manifest_errors": []
  },
- "sequence_utility": 29.21,
+ "sequence_utility": 33.13,
  "trace": {
   "beam": 400,
   "weights": {
