@@ -591,19 +591,21 @@
    "block": "reflection",
    "text": "O versículo não diz que Deus realiza qualquer pedido, em qualquer hora.",
    "visual": {
-    "meaning": "montanhas com névoa",
+    "meaning": "lago sereno sob nuvens",
     "meaning_en": "misty mountains",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "dark-clouds",
-     "light-through-clouds",
-     "valley"
+     "lake",
+     "calm-lake",
+     "mist",
+     "clouds"
     ],
     "prefer": [
-     "dark-clouds",
-     "light-through-clouds",
-     "valley"
+     "lake",
+     "calm-lake",
+     "mist",
+     "clouds"
     ],
     "avoid": [
      "airplane",
