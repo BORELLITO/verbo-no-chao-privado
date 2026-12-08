@@ -1,6 +1,6 @@
 {
  "episode": "E24",
- "run_id": "47963935930",
+ "run_id": "47964734111",
  "engine_version": "vnc-curadoria-2.0",
  "dry_run": false,
  "status": "OK",
@@ -678,8 +678,7 @@
    "allow": [],
    "shot": "paisagem, movimento lento",
    "min_seconds": 10.0,
-   "interpretation": "claude",
-   "_pinned": true
+   "interpretation": "claude"
   },
   {
    "scene": "S08",
@@ -876,8 +875,7 @@
    "allow": [],
    "shot": "paisagem, movimento lento",
    "min_seconds": 8.0,
-   "interpretation": "claude",
-   "_pinned": true
+   "interpretation": "claude"
   },
   {
    "scene": "S10",
@@ -1207,7 +1205,7 @@
    "justification": "clima mid (brilho 99.7), movimento 8.5, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.859,
-    "clip_sem": 0.0253
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0253,
@@ -1226,11 +1224,7 @@
     "saturation": 91.8,
     "sharp": 5.32
    },
-   "alternatives": [
-    "mixkit:6782",
-    "mixkit:2844",
-    "mixkit:31546"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S02",
@@ -1263,7 +1257,7 @@
    "justification": "clima dark (brilho 88.0), movimento 14.03, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.756,
-    "clip_sem": 0.0305
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0305,
@@ -1282,9 +1276,7 @@
     "saturation": 110.0,
     "sharp": 21.02
    },
-   "alternatives": [
-    "mixkit:22650"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S03",
@@ -1317,7 +1309,7 @@
    "justification": "clima mid (brilho 114.0), movimento 18.46, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.627,
-    "clip_sem": 0.0043
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0043,
@@ -1336,18 +1328,16 @@
     "saturation": 170.2,
     "sharp": 18.15
    },
-   "alternatives": [
-    "mixkit:1076"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S04",
    "source": "mixkit",
-   "id": "10139",
-   "title": "photographer working at the top of a mountain peak",
-   "page": "https://mixkit.co/free-stock-video/photographer-working-at-the-top-of-a-mountain-peak-10139/",
-   "preview_url": "https://assets.mixkit.co/videos/10139/10139-360.mp4",
-   "hd_url": "https://assets.mixkit.co/videos/10139/10139-720.mp4",
+   "id": "35511",
+   "title": "foggy day in a winter environment",
+   "page": "https://mixkit.co/free-stock-video/foggy-day-in-a-winter-environment-35511/",
+   "preview_url": "https://assets.mixkit.co/videos/35511/35511-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/35511/35511-720.mp4",
    "license": "Mixkit Stock Video Free License",
    "license_ok": true,
    "license_evidence": "pagina cita 'Stock Video Free License'",
@@ -1355,12 +1345,12 @@
     0,
     8.0
    ],
-   "clip_seconds": 13.2,
-   "sha256": "3e1066b698f213db689aada5191450b7df3129447c5b58562ff87c260c5e1cb6",
+   "clip_seconds": 27.1,
+   "sha256": "36218e8a28aac6f1ea9f985bfe230ce0e6e38a30b5380a3d99f3f98c898035ac",
    "phashes": [
-    17207514856482595681,
-    17063399668134109767,
-    17063399668122046044
+    18446600171053435124,
+    18408882526747012348,
+    18391922488501519548
    ],
    "segment": {
     "start": 15.31,
@@ -1368,33 +1358,33 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima mid (brilho 101.1), movimento 10.23, palavras-chave 0, interpretacao=claude",
+   "justification": "clima mid (brilho 138.3), movimento 4.65, palavras-chave 0, interpretacao=claude",
    "scores": {
-    "unary": 3.099,
-    "clip_sem": 0.2377
+    "unary": 2.776,
+    "clip_sem": 0.0
    },
    "vision": {
-    "sem": 0.2377,
+    "sem": 0.04,
     "neg": {
-     "people": 0.2404,
-     "city": 0.0459,
-     "indoor": 0.082,
-     "text": 0.0002,
-     "cgi": 0.3939
+     "people": 0.1,
+     "city": 0.0068,
+     "indoor": 0.1056,
+     "text": 0.0,
+     "cgi": 0.7475
     }
    },
    "metrics": {
-    "brightness": 101.1,
-    "cut_ratio": 1.33,
-    "motion": 10.23,
-    "saturation": 82.5,
-    "sharp": 20.6
+    "brightness": 138.3,
+    "cut_ratio": 1.24,
+    "motion": 4.65,
+    "saturation": 73.6,
+    "sharp": 9.73
    },
    "alternatives": [
-    "mixkit:35511",
     "mixkit:9691",
     "mixkit:5361",
-    "mixkit:18345"
+    "mixkit:18345",
+    "mixkit:35091"
    ]
   },
   {
@@ -1428,7 +1418,7 @@
    "justification": "clima dark (brilho 87.7), movimento 11.07, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 3.013,
-    "clip_sem": 0.0603
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0603,
@@ -1447,12 +1437,7 @@
     "saturation": 72.1,
     "sharp": 11.98
    },
-   "alternatives": [
-    "mixkit:1610",
-    "mixkit:14185",
-    "mixkit:31781",
-    "mixkit:30059"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S06",
@@ -1485,7 +1470,7 @@
    "justification": "clima mid (brilho 96.2), movimento 5.41, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 3.274,
-    "clip_sem": 0.0348
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0348,
@@ -1504,12 +1489,7 @@
     "saturation": 75.3,
     "sharp": 14.27
    },
-   "alternatives": [
-    "mixkit:15925",
-    "mixkit:7736",
-    "mixkit:20599",
-    "mixkit:5378"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S07",
@@ -1542,7 +1522,7 @@
    "justification": "clima mid (brilho 135.4), movimento 9.84, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.983,
-    "clip_sem": 0.0043
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0043,
@@ -1594,7 +1574,7 @@
    "justification": "clima dark (brilho 55.5), movimento 4.05, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 3.022,
-    "clip_sem": 0.1138
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.1138,
@@ -1613,12 +1593,7 @@
     "saturation": 40.6,
     "sharp": 12.32
    },
-   "alternatives": [
-    "mixkit:30021",
-    "mixkit:31781",
-    "mixkit:34744",
-    "mixkit:14468"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S09",
@@ -1651,7 +1626,7 @@
    "justification": "clima mid (brilho 71.7), movimento 16.84, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.554,
-    "clip_sem": 0.002
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.002,
@@ -1700,10 +1675,10 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima mid (brilho 92.5), movimento 11.31, palavras-chave 2, interpretacao=claude",
+   "justification": "clima mid (brilho 92.5), movimento 11.31, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 3.237,
-    "clip_sem": 0.0399
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0399,
@@ -1722,12 +1697,7 @@
     "saturation": 60.8,
     "sharp": 21.61
    },
-   "alternatives": [
-    "mixkit:11293",
-    "mixkit:51590",
-    "mixkit:51600",
-    "mixkit:43612"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S11",
@@ -1757,10 +1727,10 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima mid (brilho 114.2), movimento 4.96, palavras-chave 0, interpretacao=claude",
+   "justification": "clima mid (brilho 114.2), movimento 4.96, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.82,
-    "clip_sem": 0.0066
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0066,
@@ -1779,12 +1749,7 @@
     "saturation": 88.8,
     "sharp": 10.86
    },
-   "alternatives": [
-    "mixkit:35096",
-    "mixkit:14562",
-    "mixkit:7838",
-    "mixkit:25111"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S12",
@@ -1817,7 +1782,7 @@
    "justification": "clima bright (brilho 142.5), movimento 2.25, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 3.003,
-    "clip_sem": 0.3836
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.3836,
@@ -1906,7 +1871,7 @@
   "aprovacao_estetica_humana": "NAO_VERIFICADA",
   "manifest_errors": []
  },
- "sequence_utility": 32.297,
+ "sequence_utility": 35.31,
  "trace": {
   "beam": 400,
   "weights": {
