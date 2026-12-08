@@ -132,3 +132,6 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 - Banco de clipes: curadoria travou 4 vezes por anti-repetição (cenas S02/S04/S07/S08); estoque de clipes é o gargalo para DORES 16 e seguintes.
 - Lição: precapa --fix pode deixar bottom fora da seleção; gate do runflow exige bottom da seleção (FORA: trocar para clipe da seleção). Voz: job pode ser cancelado no CI; refazer só após checar assets/voice (sem gasto se cancelou antes da geração).
 - Teste de naming exigia E27 no calendário legado (19:00 FORA, datas contínuas): ajustado o campo sugerido do pacote (publicação real usa "quando").
+
+## Correcao de sincronia 08/12/2026
+- YouTube: DORES 11 estava em rascunho; publicado. FORA 9 excluido (ordem do dono) e republicado depois do DORES 11 (mesmo video/capa/titulo). Agora YouTube = TikTok = Facebook = Instagram na ordem DORES 11 > FORA 9 > DORES 12 (19:00) > ORANDO 3 (22:00). Instagram: DORES 12 armado 19:00; demais ainda a armar em sequencia.
