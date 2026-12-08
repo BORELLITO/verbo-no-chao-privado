@@ -65,3 +65,8 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 - Estado: PRODUZIDO + TESTADO (gates, audio QA LUFS -17,3, capa OK nitidez 4,3) + enviado ao Drive ESTOQUE. NAO aprovado pelo dono, NAO publicado/agendado.
 - Build run 47951441477; musica 580; voz 1 geracao (outra sessao); curadoria com select parcial (rodadas 7,8/4,2/2,9/2,4 min).
 - Licao da capa FORA: usa so o clipe do topo e exige nitidez >= 1,5 (metrica sharp do clipe ~>= 20 e pouco movimento); escolher o topo pela metrica sharp do cache, nao por brilho.
+
+## DORES 14 (E24) — DE ONDE VEM O SOCORRO (Salmos 121:1-3) — 07/12/2026
+- Produzido e testado (roteiro, teologia, revisor independente v2, voz 1 geração, build e capa 1ª tentativa; QA áudio -17,2 LUFS, pico -0,9 dB, 65,7 s). NÃO aprovado pelo dono, NÃO publicado. Drive: envio FALHOU (invalid_grant: token do Drive expirou/revogado; precisa do dono renovar GDRIVE_REFRESH_TOKEN). Vídeo/capa/folha entregues no chat.
+- Decisões do dono (07/12): FORA 10 aprovado; versículos SEMPRE hiper conhecidos; incluir vídeos de espaço/galáxia "bem de leve" (2 cenas por episódio: nebulosa e céu estrelado).
+- Motor: `pin` em run/curate.json ({"pin": {"S07": "mixkit:ID"}}) fixa um clipe medido numa cena (dispensa só o filtro narrativo e a classe CLIP indoor; pessoas/CGI/licença/antirrepetição valem); preflight agora modela o filtro narrativo. Medido: 39 min de CI, 4 selects (meta ≤2: 2 selects perdidos por vetos de Paris/ursos/fotógrafo e 2 por pin barrado pelo CLIP/narrativo), 0 falhas de runflow.

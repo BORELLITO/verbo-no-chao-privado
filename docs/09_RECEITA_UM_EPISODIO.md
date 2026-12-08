@@ -44,3 +44,8 @@ Piso medido (nao encurta sem mexer no motor): curadoria ~8 min (listagens 96 s +
 - ANTES de qualquer runflow: `python tools/vnc_precapa.py <EP>` (0 min). Reprova capa fora da selecao, clipe ja usado em capa, nitidez de cache < 20, DORES com topo nao mais escuro que a base (delta >= 25). `--fix` escolhe o melhor par da selecao e grava em episodes/<EP>.json (FORA: so topo, o mais nitido).
 - `vnc_preflight.py <EP> --capa` agora delega para ele. Exit 5 = nao dispare o runflow; troque uma cena (select parcial).
 - Motivo: no DORES 13 e FORA 10 cinco rodadas de runflow (~35 min) falharam por erro de capa que o cache ja mostrava.
+
+## Regras do dono de 07/12 (DORES 14)
+- Versículo SEMPRE hiper conhecido (ex.: Salmos 121, 23, 91, 46; João 3:16; Josué 1:9; Provérbios 3:5-6); conferir o ARA em 2 fontes abertas.
+- 2 cenas de espaço por episódio, "bem de leve": tags medidas milky-way, stars, night-sky-stars, space, earth.
+- Capa: se o preflight/precapa não achar par, usar `pin` nas cenas certas (escolher no cache: topo escuro, base clara, m.sharp>=20, título coerente com as queries da cena). Vetar pela folha ANTES de pinar: título com city/paris/bear/photographer/person = veto.
