@@ -98,3 +98,8 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 - Produzido e enviado ao Drive; Runflow 47992067004. Música id 92. QA de máquina: capa OK, áudio APROVADO (−17,6 LUFS, 71,6 s). Aprovação final: do dono, assistindo. Obs.: S03 tem um barquinho minúsculo ao fundo (NÃO VERIFICADO em movimento).
 - Curadoria: 5 selects. Lição: cenas "dark/tempestade" travam; usar mood mid com nuvens/neblina desde o início; gaivotas e cano = veto por título.
 - Estoque (meta do dono até domingo 13/12): 4 DORES (12–15 ok), 4 FORA (9, 10, 11 ok; falta FORA 12), 3 ORANDO (falta produzir/conferir).
+
+## TRILHAS EMOCIONAIS (pedido do dono, 08/12/2026)
+- Regra nova: trilha = piano/cordas/harpa emotivos (contracts/vnc_music_candidates.json, faixas "emocional" primeiro). Mix travado atualizado: música -22 LUFS (era -26) e duck suave (ratio 3, release 700); lock vnc_style_lock_v1 refeito a pedido expresso.
+- Piloto: FORA 11 refeita com Wedding 01 (Runflow 47994254722, áudio APROVADO −17,2 LUFS). A versão anterior (Time Out, Runflow 47992067004) NÃO subiu ao Drive como final: o upload ao Drive da FORA 11 foi disparado com ela; reenviar após o dono aprovar a nova.
+- Episódios já prontos (DORES 12–15, FORA 9–10) seguem com a trilha antiga até o dono pedir remix.
