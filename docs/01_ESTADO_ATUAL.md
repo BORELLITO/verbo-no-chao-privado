@@ -76,3 +76,8 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 - Facebook: Reel AGENDADO para 23:21 BRT (a API não publica na hora); duplicado cancelado. Conferir que foi ao ar.
 - Mídia: Cloudinary vnc/dores11-seguro-26b3f8c98b e vnc/dores11-capa-58ca23558f (capa registrada em publicacao/midia_v1.json). Lição: registrar a capa em midia_v1.json antes de disparar Instagram; cancelar Facebook exige o id completo PAGEID_postid.
 - Drive: token expirado (invalid_grant); mover E19 para POSTADOS pendente.
+
+## 07/12/2026 23:50 — DRIVE RESTAURADO e token que não vence mais
+- Causa do invalid_grant a cada 7 dias: app OAuth (projeto Google Cloud "verbo-no-chao", conta vtborelli@gmail.com) estava em modo TESTE. Agora está EM PRODUÇÃO (Branding preenchido: home = repo no GitHub, política = PRIVACIDADE.md na raiz do repo, domínio github.com).
+- Cliente OAuth novo "vnc-drive-2" (redirect OAuth Playground), escopo drive completo; 3 segredos GDRIVE_* renovados pelo dono. Teste: DORES 14 enviado ao ESTOQUE (token_ok); DORES 11 movido para POSTADOS. Cliente antigo "vnc-drive" ainda existe (não apagado).
+- Se voltar invalid_grant: refazer autorização (Playground) com o cliente vnc-drive-2; app em produção não vence em 7 dias.
