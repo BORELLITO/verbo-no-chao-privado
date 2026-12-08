@@ -108,3 +108,9 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 - Remixados com trilha emocional e enviados ao Drive: DORES 12 (Romantic), 13 (Possible Dreams), 14 (Discover), 15 (Classical 3), FORA 9 (Classical 6), FORA 10 (Classical vibes 3), FORA 11 (Wedding 01). Áudio de todos APROVADO pela máquina; o dono aprovou o som pelo piloto da FORA 11 (não ouviu cada remix).
 - Lição: com a trilha em -22 LUFS o pico verdadeiro estourou na FORA 9 (alimiter com auto-level religava o ganho até o limite). Correção travada: alimiter=limit=0.90:level=0 (lock refeito). Remix de episódio já pronto = trocar music_page + registro de trilha + runflow (sem voz); 429 do Mixkit: repetir.
 - Trilhas emocionais livres restantes: 711 Classical 4, 717 Classical 10, 684 Classical vibes 4, 758 Romantic 04, 759 Romantic 05 (FORA 12 e ORANDO).
+
+## FORA 12 (E27) — TUDO TEM SEU TEMPO (Eclesiastes 3:1) — 08/12/2026
+- Produzido e enviado ao Drive; Runflow 48063259725. Música 684 Classical 4 (trilha emocional). QA de máquina: capa OK, áudio APROVADO (−17,7 LUFS, pico −1,2 dB, 68,0 s). Aprovação final: do dono, assistindo.
+- Revisor independente (2 rodadas) aprovou condicionado a "no seu devido tempo" no S08 (aplicado) e a S06 como lista resumida de v.4 e v.7; v.11 lido só em trecho (NÃO VERIFICADO o versículo inteiro).
+- Curadoria: 6 selects. Lições: tag "sunset" dispara classe "indoor" e trava cenas; cena do versículo (S03) passa com tags de montanha; ao criar episódio por script, conferir que "selection" aponta para o próprio episódio (bug: apontava para a seleção da FORA 11).
+- Estoque FORA completo (9–12). Falta o ORANDO (meta 3).
