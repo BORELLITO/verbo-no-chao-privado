@@ -119,3 +119,9 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 - O Claude tem acesso total ao Drive (conector). Em qualquer pergunta ou plano de estoque/agenda, conferir ANTES de responder: ESTOQUE vs POSTADOS, pasta por quadro (DORES/FORA/ORANDO), contando pastas com mp4+capa+legendas. Nunca dizer "não consegui confirmar" nem esperar o dono mandar.
 - Estoque real em 08/12 12:06: ORANDO só o 3 em ESTOQUE (1 e 2 em POSTADOS). Faltam ORANDO 4 e 5 para fechar 3 até domingo 13/12.
 - IDs Drive: ESTOQUE 17t1OP3MwVpBcFcshNqHiDQqLLoZrhskC; POSTADOS 1gpy2MKXCk24DfHwSDRfpDBSm0xg80Rrh; QUADRO ORANDO (estoque) 1xg2dSwWjlvXCzAwBk_7YE7deIh1GAHVJ.
+
+## Agenda 08/12/2026 (liberada pelo dono)
+- Publicado hoje: FORA 9 (YouTube, TikTok, Instagram, Facebook). ORANDO 3: YouTube, TikTok e Facebook agendados 08/12 22:00 (horario fixo do ORANDO a partir de agora).
+- YouTube/TikTok/Facebook agendados: DORES 12 (08/12 19:00), FORA 10 e DORES 13 (09/12), FORA 11 e DORES 14 (10/12), FORA 12 e DORES 15 (11/12). Facebook conferido por listar (8 itens).
+- Instagram: armado em sequencia com publicar_em (maximo 5,5 h antes de cada horario), via lembretes; pendente: todos exceto FORA 9.
+- Estoque cobre ate 11/12; 12-13/12 vazios.
