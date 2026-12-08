@@ -356,6 +356,11 @@ def run(ep, mode=None):
         only_scenes = set(json.loads((ROOT / "run" / "curate.json").read_text(encoding="utf8")).get("scenes", []))
     except Exception:  # noqa
         only_scenes = set()
+    try:   # PIN: run/curate.json {"pin": {"S02": "mixkit:123"}} fixa um clipe JA medido (viavel no preflight) na cena, mantendo todos os portoes; usado para garantir o par da capa (nitido, topo escuro/base clara)
+        pins = {str(k): str(v) for k, v in json.loads((ROOT / "run" / "curate.json").read_text(encoding="utf8")).get("pin", {}).items()}
+    except Exception:  # noqa
+        pins = {}
+    only_scenes |= set(pins)
     led, reg = MEM.load(), json.loads((ROOT / "contracts" / "vnc_clip_registry_v1.json").read_text(encoding="utf8"))
     mf_path = ROOT / "episodes" / f"{as_ep}_curadoria_manifest.json"
     # idempotencia: mesma selecao ja reservada/confirmada para este episodio -> reutiliza
@@ -514,8 +519,10 @@ def run(ep, mode=None):
                               "entry": {"source": pc["source"], "id": pc["id"], "title": pc["title"], "page": pc["page"], "preview": pc["preview_url"]}, "score": (pc.get("scores") or {}).get("unary", 1.0)}]
             rej_all[sid] = []; print("VNC_CURATE_MANTIDA", sid, pc["source"], pc["id"], flush=True); continue
         pool = pool_for(unit)
+        if sid in pins:
+            pool = {k: v for k, v in pool.items() if k == pins[sid]}; print("VNC_CURATE_PIN", sid, pins[sid], "no pool" if pool else "FORA DO POOL (confira o preflight)", flush=True)
         cands, rej = evaluate(unit, pool, 30)
-        if len(cands) < 3:  # reformulacao automatica: consultas do arco padrao + clima, mais candidatos (1 rodada)
+        if len(cands) < 3 and sid not in pins:  # reformulacao automatica: consultas do arco padrao + clima, mais candidatos (1 rodada)
             fb = [q for s in tpl if s["id"] == sid for q in s["queries"]] + [q for t in PLAN.LEX if True for q in t[1] if t[3] == unit["mood"]]
             try:   # tags reais do Mixkit JA MEDIDAS (modo bank) com clipes livres, antes das consultas genericas do clima; sem medicao nao muda nada
                 from agents import vnc_bank as BK
