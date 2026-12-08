@@ -1,6 +1,6 @@
 {
  "episode": "E30",
- "run_id": "48151627620",
+ "run_id": "48155815592",
  "engine_version": "vnc-curadoria-2.0",
  "dry_run": false,
  "status": "OK",
@@ -100,8 +100,7 @@
    "allow": [],
    "shot": "paisagem, movimento lento",
    "min_seconds": 9.0,
-   "interpretation": "claude",
-   "_pinned": true
+   "interpretation": "claude"
   },
   {
    "scene": "S02",
@@ -1204,7 +1203,7 @@
    "justification": "clima mid (brilho 83.7), movimento 17.29, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.776,
-    "clip_sem": 0.0007
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0007,
@@ -1256,7 +1255,7 @@
    "justification": "clima mid (brilho 58.2), movimento 10.54, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.664,
-    "clip_sem": 0.0047
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0047,
@@ -1275,11 +1274,7 @@
     "saturation": 44.5,
     "sharp": 12.76
    },
-   "alternatives": [
-    "mixkit:45319",
-    "mixkit:566",
-    "mixkit:17859"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S03",
@@ -1309,10 +1304,10 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima bright (brilho 196.5), movimento 7.43, palavras-chave 0, interpretacao=claude",
+   "justification": "clima bright (brilho 196.5), movimento 7.43, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.266,
-    "clip_sem": 0.0081
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0081,
@@ -1331,9 +1326,7 @@
     "saturation": 32.0,
     "sharp": 8.2
    },
-   "alternatives": [
-    "mixkit:48527"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S04",
@@ -1366,7 +1359,7 @@
    "justification": "clima mid (brilho 62.9), movimento 1.82, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.757,
-    "clip_sem": 0.0452
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0452,
@@ -1390,11 +1383,11 @@
   {
    "scene": "S05",
    "source": "mixkit",
-   "id": "43607",
-   "title": "aerial shot of a river in nature",
-   "page": "https://mixkit.co/free-stock-video/aerial-shot-of-a-river-in-nature-43607/",
-   "preview_url": "https://assets.mixkit.co/videos/43607/43607-360.mp4",
-   "hd_url": "https://assets.mixkit.co/videos/43607/43607-1080.mp4",
+   "id": "2179",
+   "title": "lush waterfall in forest",
+   "page": "https://mixkit.co/free-stock-video/lush-waterfall-in-forest-2179/",
+   "preview_url": "https://assets.mixkit.co/videos/2179/2179-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/2179/2179-1080.mp4",
    "license": "Mixkit Stock Video Free License",
    "license_ok": true,
    "license_evidence": "pagina cita 'Stock Video Free License'",
@@ -1402,12 +1395,12 @@
     0,
     9.0
    ],
-   "clip_seconds": 10.2,
-   "sha256": "a1f0b9bafafcf922a136e0ce4f2cc2cdee138380257ac8e720903fb9c6631ad2",
+   "clip_seconds": 14.8,
+   "sha256": "3e31b322d0652d7130980bb02294b0728556ddbdd479f381544878730d252fb8",
    "phashes": [
-    14308256122427685040,
-    10133488672806017072,
-    1757466904387967024
+    14820587489935496210,
+    14802573091426014230,
+    14801460166489543702
    ],
    "segment": {
     "start": 20.93,
@@ -1415,31 +1408,30 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima mid (brilho 64.9), movimento 7.55, palavras-chave 1, interpretacao=claude",
+   "justification": "clima mid (brilho 92.6), movimento 11.96, palavras-chave 1, interpretacao=claude",
    "scores": {
-    "unary": 2.753,
-    "clip_sem": 0.0528
+    "unary": 2.903,
+    "clip_sem": 0.0031
    },
    "vision": {
-    "sem": 0.0528,
+    "sem": 0.0031,
     "neg": {
-     "people": 0.1285,
-     "city": 0.024,
-     "indoor": 0.4248,
-     "text": 0.0034,
-     "cgi": 0.3664
+     "people": 0.1166,
+     "city": 0.1621,
+     "indoor": 0.4345,
+     "text": 0.0002,
+     "cgi": 0.2835
     }
    },
    "metrics": {
-    "brightness": 64.9,
-    "cut_ratio": 1.37,
-    "motion": 7.55,
-    "saturation": 80.7,
-    "sharp": 12.3
+    "brightness": 92.6,
+    "cut_ratio": 1.97,
+    "motion": 11.96,
+    "saturation": 85.9,
+    "sharp": 35.2
    },
    "alternatives": [
-    "mixkit:43612",
-    "mixkit:43608"
+    "mixkit:48006"
    ]
   },
   {
@@ -1473,7 +1465,7 @@
    "justification": "clima mid (brilho 81.8), movimento 10.13, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.892,
-    "clip_sem": 0.0423
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0423,
@@ -1492,12 +1484,7 @@
     "saturation": 70.3,
     "sharp": 15.47
    },
-   "alternatives": [
-    "mixkit:14319",
-    "mixkit:1710",
-    "mixkit:526",
-    "mixkit:2179"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S07",
@@ -1527,10 +1514,10 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima mid (brilho 92.8), movimento 2.49, palavras-chave 0, interpretacao=claude",
+   "justification": "clima mid (brilho 92.8), movimento 2.49, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.868,
-    "clip_sem": 0.033
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.033,
@@ -1549,12 +1536,7 @@
     "saturation": 74.1,
     "sharp": 32.49
    },
-   "alternatives": [
-    "mixkit:28801",
-    "mixkit:32327",
-    "mixkit:44637",
-    "mixkit:2488"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S08",
@@ -1587,7 +1569,7 @@
    "justification": "clima mid (brilho 111.5), movimento 3.54, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 3.313,
-    "clip_sem": 0.1463
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.1463,
@@ -1606,9 +1588,7 @@
     "saturation": 52.3,
     "sharp": 7.77
    },
-   "alternatives": [
-    "mixkit:14003"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S09",
@@ -1638,10 +1618,10 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima mid (brilho 78.3), movimento 9.97, palavras-chave 0, interpretacao=claude",
+   "justification": "clima mid (brilho 78.3), movimento 9.97, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.337,
-    "clip_sem": 0.0005
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0005,
@@ -1660,9 +1640,7 @@
     "saturation": 49.5,
     "sharp": 5.17
    },
-   "alternatives": [
-    "mixkit:47821"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S10",
@@ -1695,7 +1673,7 @@
    "justification": "clima mid (brilho 128.9), movimento 10.32, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.928,
-    "clip_sem": 0.003
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.003,
@@ -1714,20 +1692,16 @@
     "saturation": 96.4,
     "sharp": 10.66
    },
-   "alternatives": [
-    "mixkit:34008",
-    "mixkit:30349",
-    "mixkit:48524"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S11",
    "source": "mixkit",
-   "id": "45319",
-   "title": "cows eating grass in a meadow",
-   "page": "https://mixkit.co/free-stock-video/cows-eating-grass-in-a-meadow-45319/",
-   "preview_url": "https://assets.mixkit.co/videos/45319/45319-360.mp4",
-   "hd_url": "https://assets.mixkit.co/videos/45319/45319-720.mp4",
+   "id": "5565",
+   "title": "cinematic aerial view of countryside meadow",
+   "page": "https://mixkit.co/free-stock-video/cinematic-aerial-view-of-countryside-meadow-5565/",
+   "preview_url": "https://assets.mixkit.co/videos/5565/5565-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/5565/5565-720.mp4",
    "license": "Mixkit Stock Video Free License",
    "license_ok": true,
    "license_evidence": "pagina cita 'Stock Video Free License'",
@@ -1735,12 +1709,12 @@
     0,
     8.0
    ],
-   "clip_seconds": 8.7,
-   "sha256": "79001f179584475ff427d5051df2ed73fde19f19cc7ab1f84a5c1a38dbfb0139",
+   "clip_seconds": 20.5,
+   "sha256": "7ff5c09041e88f78f0146a6f57aeca949dce389363d8b03257aaf961cfd0432e",
    "phashes": [
-    15698942854400615468,
-    8536121636329412816,
-    17506179800330459344
+    3531544353601806843,
+    3531544353735507708,
+    3531685125045938425
    ],
    "segment": {
     "start": 56.93,
@@ -1748,33 +1722,33 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima mid (brilho 134.7), movimento 19.99, palavras-chave 1, interpretacao=claude",
+   "justification": "clima mid (brilho 134.7), movimento 8.88, palavras-chave 0, interpretacao=claude",
    "scores": {
-    "unary": 2.728,
-    "clip_sem": 0.0
+    "unary": 2.287,
+    "clip_sem": 0.0019
    },
    "vision": {
-    "sem": 0.0007,
+    "sem": 0.0019,
     "neg": {
-     "people": 0.0467,
-     "city": 0.0028,
-     "indoor": 0.1552,
-     "text": 0.0022,
-     "cgi": 0.7924
+     "people": 0.264,
+     "city": 0.018,
+     "indoor": 0.4539,
+     "text": 0.0002,
+     "cgi": 0.2619
     }
    },
    "metrics": {
     "brightness": 134.7,
-    "cut_ratio": 1.76,
-    "motion": 19.99,
-    "saturation": 121.4,
-    "sharp": 19.66
+    "cut_ratio": 2.11,
+    "motion": 8.88,
+    "saturation": 131.7,
+    "sharp": 15.04
    },
    "alternatives": [
     "mixkit:3874",
     "mixkit:566",
     "mixkit:17859",
-    "mixkit:5565"
+    "mixkit:33321"
    ]
   },
   {
@@ -1805,10 +1779,10 @@
     "emotion": "agitacao",
     "interpretation": "claude"
    },
-   "justification": "clima bright (brilho 192.6), movimento 18.44, palavras-chave 0, interpretacao=claude",
+   "justification": "clima bright (brilho 192.6), movimento 18.44, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.388,
-    "clip_sem": 0.2217
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.2217,
@@ -1827,9 +1801,7 @@
     "saturation": 30.1,
     "sharp": 14.85
    },
-   "alternatives": [
-    "mixkit:7271"
-   ]
+   "alternatives": []
   }
  ],
  "reservation_state": "reserved",
@@ -1909,7 +1881,7 @@
   "aprovacao_estetica_humana": "NAO_VERIFICADA",
   "manifest_errors": []
  },
- "sequence_utility": 30.177,
+ "sequence_utility": 32.695,
  "trace": {
   "beam": 400,
   "weights": {
