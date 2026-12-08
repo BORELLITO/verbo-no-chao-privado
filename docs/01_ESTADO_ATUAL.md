@@ -103,3 +103,8 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 - Regra nova: trilha = piano/cordas/harpa emotivos (contracts/vnc_music_candidates.json, faixas "emocional" primeiro). Mix travado atualizado: música -22 LUFS (era -26) e duck suave (ratio 3, release 700); lock vnc_style_lock_v1 refeito a pedido expresso.
 - Piloto: FORA 11 refeita com Wedding 01 (Runflow 47994254722, áudio APROVADO −17,2 LUFS). A versão anterior (Time Out, Runflow 47992067004) NÃO subiu ao Drive como final: o upload ao Drive da FORA 11 foi disparado com ela; reenviar após o dono aprovar a nova.
 - Episódios já prontos (DORES 12–15, FORA 9–10) seguem com a trilha antiga até o dono pedir remix.
+
+## REMIX EMOCIONAL concluído (08/12/2026) — dono aprovou o som
+- Remixados com trilha emocional e enviados ao Drive: DORES 12 (Romantic), 13 (Possible Dreams), 14 (Discover), 15 (Classical 3), FORA 9 (Classical 6), FORA 10 (Classical vibes 3), FORA 11 (Wedding 01). Áudio de todos APROVADO pela máquina; o dono aprovou o som pelo piloto da FORA 11 (não ouviu cada remix).
+- Lição: com a trilha em -22 LUFS o pico verdadeiro estourou na FORA 9 (alimiter com auto-level religava o ganho até o limite). Correção travada: alimiter=limit=0.90:level=0 (lock refeito). Remix de episódio já pronto = trocar music_page + registro de trilha + runflow (sem voz); 429 do Mixkit: repetir.
+- Trilhas emocionais livres restantes: 711 Classical 4, 717 Classical 10, 684 Classical vibes 4, 758 Romantic 04, 759 Romantic 05 (FORA 12 e ORANDO).
