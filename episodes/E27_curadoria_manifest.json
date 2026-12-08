@@ -1,6 +1,6 @@
 {
  "episode": "E27",
- "run_id": "48061328599",
+ "run_id": "48062483496",
  "engine_version": "vnc-curadoria-2.0",
  "dry_run": false,
  "status": "OK",
@@ -1088,6 +1088,8 @@
     "window",
     "wire",
     "young",
+    "house",
+    "abandoned",
     "satellite",
     "cira",
     "labels",
@@ -1230,10 +1232,10 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima mid (brilho 151.2), movimento 15.01, palavras-chave 0, interpretacao=claude",
+   "justification": "clima mid (brilho 151.2), movimento 15.01, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 1.829,
-    "clip_sem": 0.0142
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0142,
@@ -1282,10 +1284,10 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima mid (brilho 146.7), movimento 5.27, palavras-chave 0, interpretacao=claude",
+   "justification": "clima mid (brilho 146.7), movimento 5.27, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.929,
-    "clip_sem": 0.0752
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0752,
@@ -1304,10 +1306,7 @@
     "saturation": 42.8,
     "sharp": 12.79
    },
-   "alternatives": [
-    "mixkit:20990",
-    "mixkit:30223"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S03",
@@ -1340,7 +1339,7 @@
    "justification": "clima mid (brilho 98.6), movimento 5.31, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 3.128,
-    "clip_sem": 0.0151
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0151,
@@ -1359,12 +1358,7 @@
     "saturation": 139.0,
     "sharp": 16.81
    },
-   "alternatives": [
-    "mixkit:1076",
-    "mixkit:1952",
-    "mixkit:44397",
-    "mixkit:9962"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S04",
@@ -1394,10 +1388,10 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima mid (brilho 80.8), movimento 15.59, palavras-chave 2, interpretacao=claude",
+   "justification": "clima mid (brilho 80.8), movimento 15.59, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 3.014,
-    "clip_sem": 0.0075
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0075,
@@ -1416,12 +1410,7 @@
     "saturation": 84.0,
     "sharp": 24.7
    },
-   "alternatives": [
-    "mixkit:43612",
-    "mixkit:43607",
-    "mixkit:43608",
-    "mixkit:42491"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S05",
@@ -1454,7 +1443,7 @@
    "justification": "clima mid (brilho 70.4), movimento 7.86, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 3.168,
-    "clip_sem": 0.0024
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0024,
@@ -1473,12 +1462,7 @@
     "saturation": 128.4,
     "sharp": 13.83
    },
-   "alternatives": [
-    "mixkit:45636",
-    "mixkit:45620",
-    "mixkit:17746",
-    "mixkit:9962"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S06",
@@ -1511,7 +1495,7 @@
    "justification": "clima mid (brilho 122.5), movimento 15.77, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 3.276,
-    "clip_sem": 0.1329
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.1329,
@@ -1530,12 +1514,7 @@
     "saturation": 65.6,
     "sharp": 24.36
    },
-   "alternatives": [
-    "mixkit:45270",
-    "mixkit:18310",
-    "mixkit:45620",
-    "mixkit:17746"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S07",
@@ -1565,10 +1544,10 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima mid (brilho 109.6), movimento 0.71, palavras-chave 0, interpretacao=claude",
+   "justification": "clima mid (brilho 109.6), movimento 0.71, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.222,
-    "clip_sem": 0.0244
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0244,
@@ -1587,9 +1566,7 @@
     "saturation": 50.5,
     "sharp": 3.28
    },
-   "alternatives": [
-    "mixkit:42491"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S08",
@@ -1622,7 +1599,7 @@
    "justification": "clima mid (brilho 159.0), movimento 2.11, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.891,
-    "clip_sem": 0.0823
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0823,
@@ -1641,11 +1618,7 @@
     "saturation": 35.1,
     "sharp": 16.28
    },
-   "alternatives": [
-    "mixkit:1076",
-    "mixkit:1952",
-    "mixkit:44397"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S09",
@@ -1678,7 +1651,7 @@
    "justification": "clima mid (brilho 78.0), movimento 5.19, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 3.456,
-    "clip_sem": 0.031
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.031,
@@ -1697,12 +1670,7 @@
     "saturation": 46.3,
     "sharp": 10.89
    },
-   "alternatives": [
-    "mixkit:29031",
-    "mixkit:1080",
-    "mixkit:1076",
-    "mixkit:30223"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S10",
@@ -1735,7 +1703,7 @@
    "justification": "clima mid (brilho 91.1), movimento 8.14, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.981,
-    "clip_sem": 0.0025
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.0025,
@@ -1754,21 +1722,16 @@
     "saturation": 51.4,
     "sharp": 19.16
    },
-   "alternatives": [
-    "mixkit:46191",
-    "mixkit:7838",
-    "mixkit:3874",
-    "mixkit:566"
-   ]
+   "alternatives": []
   },
   {
    "scene": "S11",
    "source": "mixkit",
-   "id": "5291",
-   "title": "abandoned and run down house in a beautiful meadow",
-   "page": "https://mixkit.co/free-stock-video/abandoned-and-run-down-house-in-a-beautiful-meadow-5291/",
-   "preview_url": "https://assets.mixkit.co/videos/5291/5291-360.mp4",
-   "hd_url": "https://assets.mixkit.co/videos/5291/5291-1080.mp4",
+   "id": "41385",
+   "title": "flying over a field in a large forest covered with",
+   "page": "https://mixkit.co/free-stock-video/flying-over-a-field-in-a-large-forest-covered-with-41385/",
+   "preview_url": "https://assets.mixkit.co/videos/41385/41385-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/41385/41385-1080.mp4",
    "license": "Mixkit Stock Video Free License",
    "license_ok": true,
    "license_evidence": "pagina cita 'Stock Video Free License'",
@@ -1776,12 +1739,12 @@
     0,
     8.0
    ],
-   "clip_seconds": 26.1,
-   "sha256": "d7f60a2e1e561b960068ea72975088d06a723327592f215b2ecc628762c81d11",
+   "clip_seconds": 24.0,
+   "sha256": "281bd7cbec589390273d16c56a96a0924e17516495fd509eca4c7d846183cf27",
    "phashes": [
-    15599623579851175479,
-    4070388742034980470,
-    8682039232290547430
+    10633786832922777495,
+    10633476158385859789,
+    16695302111297106490
    ],
    "segment": {
     "start": 58.86,
@@ -1789,33 +1752,33 @@
     "emotion": "arco_padrao",
     "interpretation": "claude"
    },
-   "justification": "clima mid (brilho 97.9), movimento 8.15, palavras-chave 1, interpretacao=claude",
+   "justification": "clima mid (brilho 97.1), movimento 14.99, palavras-chave 1, interpretacao=claude",
    "scores": {
-    "unary": 2.773,
-    "clip_sem": 0.0004
+    "unary": 2.768,
+    "clip_sem": 0.0032
    },
    "vision": {
-    "sem": 0.0004,
+    "sem": 0.0032,
     "neg": {
-     "people": 0.2177,
-     "city": 0.0084,
-     "indoor": 0.6353,
-     "text": 0.0031,
-     "cgi": 0.1351
+     "people": 0.2766,
+     "city": 0.0571,
+     "indoor": 0.2644,
+     "text": 0.0057,
+     "cgi": 0.3931
     }
    },
    "metrics": {
-    "brightness": 97.9,
-    "cut_ratio": 2.39,
-    "motion": 8.15,
-    "saturation": 52.4,
-    "sharp": 14.83
+    "brightness": 97.1,
+    "cut_ratio": 1.25,
+    "motion": 14.99,
+    "saturation": 96.3,
+    "sharp": 15.28
    },
    "alternatives": [
     "mixkit:35096",
     "mixkit:7838",
-    "mixkit:41385",
-    "mixkit:3874"
+    "mixkit:3874",
+    "mixkit:45319"
    ]
   },
   {
@@ -1849,7 +1812,7 @@
    "justification": "clima mid (brilho 79.9), movimento 2.81, palavras-chave 1, interpretacao=claude",
    "scores": {
     "unary": 2.792,
-    "clip_sem": 0.005
+    "clip_sem": null
    },
    "vision": {
     "sem": 0.005,
@@ -1868,12 +1831,7 @@
     "saturation": 52.4,
     "sharp": 7.47
    },
-   "alternatives": [
-    "mixkit:43612",
-    "mixkit:48484",
-    "mixkit:42491",
-    "mixkit:25065"
-   ]
+   "alternatives": []
   }
  ],
  "reservation_state": "reserved",
@@ -1949,7 +1907,7 @@
   "aprovacao_estetica_humana": "NAO_VERIFICADA",
   "manifest_errors": []
  },
- "sequence_utility": 31.809,
+ "sequence_utility": 35.596,
  "trace": {
   "beam": 400,
   "weights": {
