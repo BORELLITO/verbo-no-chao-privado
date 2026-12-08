@@ -70,7 +70,7 @@ def final_filter(adur, T, t0, ass_path):
             f"[3:a]aresample=48000,loudnorm=I=-22:TP=-3:LRA=7,aresample=48000,atrim=0:{T:.2f},afade=t=in:st=0:d=2.5,volume='1+1.2*clip((t-{adur:.2f})/2.5,0,1)':eval=frame[m];"
             f"[m][vk]sidechaincompress=threshold=0.02:ratio=3:attack=30:release=700[md];"
             f"[md]afade=t=out:st={T - 3.5:.2f}:d=3.5[mf];"
-            f"[vo][mf]amix=inputs=2:normalize=0:duration=longest,alimiter=limit=0.95[a]")
+            f"[vo][mf]amix=inputs=2:normalize=0:duration=longest,alimiter=limit=0.92[a]")
 
 
 def skeleton(fc, ass_path, adur, T, t0):
