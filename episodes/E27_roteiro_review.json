@@ -1,6 +1,6 @@
 {
  "episode": "E27",
- "status": "PENDENTE_REVISAO_INDEPENDENTE",
+ "status": "APROVADO_AUTOMATICO",
  "issues": [],
  "avisos": [],
  "checks": {
@@ -42,7 +42,7 @@
   "similaridade_E24": 0.16,
   "similaridade_E25": 0.13,
   "similaridade_E26": 0.12,
-  "revisao_independente": "ausente"
+  "revisao_independente": "ok"
  },
  "limitacoes": [
   "validacao AUTOMATICA de regras do canal + vinculo lexical com o texto biblico; NAO e revisao teologica independente",
