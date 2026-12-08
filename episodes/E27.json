@@ -219,16 +219,20 @@
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "sunset-clouds-timelapse",
-     "sunset",
+     "sky",
      "clouds",
-     "sky"
+     "timelapse",
+     "horizon",
+     "hills",
+     "valley"
     ],
     "prefer": [
-     "sunset-clouds-timelapse",
-     "sunset",
+     "sky",
      "clouds",
-     "sky"
+     "timelapse",
+     "horizon",
+     "hills",
+     "valley"
     ],
     "avoid": [
      "airplane",
@@ -863,16 +867,20 @@
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "sunset",
      "hills",
      "landscape",
-     "trees"
+     "trees",
+     "meadow",
+     "field",
+     "sunset"
     ],
     "prefer": [
-     "sunset",
      "hills",
      "landscape",
-     "trees"
+     "trees",
+     "meadow",
+     "field",
+     "sunset"
     ],
     "avoid": [
      "airplane",
