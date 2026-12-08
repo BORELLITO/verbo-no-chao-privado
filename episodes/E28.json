@@ -129,21 +129,17 @@
    "block": "connection",
    "text": "A frase de Josué 1:9 virou cartaz e lema de motivação.",
    "visual": {
-    "meaning": "nuvens lentas no céu aberto",
-    "meaning_en": "clouds",
+    "meaning": "névoa sobre colinas",
+    "meaning_en": "mist over hills",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "clouds",
-     "sky",
-     "horizon",
-     "timelapse"
+     "mist-over-hills",
+     "sunrise-mountains-mist"
     ],
     "prefer": [
-     "clouds",
-     "sky",
-     "horizon",
-     "timelapse"
+     "mist-over-hills",
+     "sunrise-mountains-mist"
     ],
     "avoid": [
      "airplane",
@@ -287,21 +283,17 @@
    "block": "biblical_reference",
    "text": "O texto está em Josué 1, quando o líder do povo acaba de morrer.",
    "visual": {
-    "meaning": "deserto e rochas em silêncio",
-    "meaning_en": "canyon rocks",
+    "meaning": "vale com riacho em silêncio",
+    "meaning_en": "valley stream",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "canyon",
-     "rocks",
-     "cliff",
-     "valley"
+     "valley",
+     "stream-through-valley"
     ],
     "prefer": [
-     "canyon",
-     "rocks",
-     "cliff",
-     "valley"
+     "valley",
+     "stream-through-valley"
     ],
     "avoid": [
      "airplane",
@@ -524,21 +516,19 @@
    "block": "biblical_reference",
    "text": "A coragem pedida ali não nasce da força de Josué.",
    "visual": {
-    "meaning": "montanha alta sob o céu",
-    "meaning_en": "mountain sky",
+    "meaning": "nuvens pesadas sobre a montanha",
+    "meaning_en": "dark clouds",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "mountain",
-     "mountains",
-     "sky",
-     "peak"
+     "dark-clouds",
+     "dark-storm-clouds",
+     "thunderstorm"
     ],
     "prefer": [
-     "mountain",
-     "mountains",
-     "sky",
-     "peak"
+     "dark-clouds",
+     "dark-storm-clouds",
+     "thunderstorm"
     ],
     "avoid": [
      "airplane",
@@ -603,21 +593,17 @@
    "block": "reflection",
    "text": "Ela se apoia numa razão: o Senhor, teu Deus, é contigo.",
    "visual": {
-    "meaning": "raios de sol entre as nuvens",
-    "meaning_en": "sunbeams",
+    "meaning": "luz atravessando as nuvens",
+    "meaning_en": "light through clouds",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "sunbeams",
-     "clouds",
-     "sky",
-     "sunrise"
+     "light-through-clouds",
+     "sunset-clouds-timelapse"
     ],
     "prefer": [
-     "sunbeams",
-     "clouds",
-     "sky",
-     "sunrise"
+     "light-through-clouds",
+     "sunset-clouds-timelapse"
     ],
     "avoid": [
      "airplane",
