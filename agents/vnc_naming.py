@@ -41,8 +41,13 @@ def horario(quadro, root=ROOT):
     return load(root)["quadros"][quadro]["horario"]
 
 
+def rotulo_drive(ep, root=ROOT):
+    """Nome do Drive (decisao do dono 08/12): numero do episodio nas PRIMEIRAS palavras: 'DORES 11', 'FORA 3'."""
+    e = entry(ep, root); return f"{e['quadro']} {e['numero']}"
+
+
 def base(ep, root=ROOT):
-    e = entry(ep, root); return f"{rotulo(ep, root)} - {e['titulo']}"
+    e = entry(ep, root); return f"{rotulo_drive(ep, root)} - {e['titulo']}"
 
 
 def files(ep, root=ROOT):

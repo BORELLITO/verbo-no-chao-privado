@@ -1,5 +1,5 @@
 name: VNC Drive organizar (ESTOQUE e POSTADOS; so com liberacao do dono)
-# Entrada: run/drive.json {"mode":"listar|organizar","estoque":[...],"postados":[...],"liberado_pelo_dono":true,"nonce":"..."}. Move pastas inteiras de episodio; nao apaga nem publica nada. Sem cron.
+# Entrada: run/drive.json {"mode":"listar|organizar|padronizar","estoque":[...],"postados":[...],"liberado_pelo_dono":true,"nonce":"..."}. Move pastas inteiras de episodio; nao apaga nem publica nada. Sem cron.
 on:
   push:
     branches: ["main"]

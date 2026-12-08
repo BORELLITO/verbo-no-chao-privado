@@ -13,7 +13,7 @@ class Numeracao(unittest.TestCase):
     def test_nomes_oficiais(self):
         self.assertEqual(N.label("E05"), "DORES DA VIDA 3 — MEDO E UMA MÃO FIRME")
         self.assertEqual(N.label("E07"), "FORA DO CONTEXTO 2 — PLANO DE PAZ")
-        self.assertEqual(N.files("E04")["cover"], "DORES DA VIDA 5 - DESCANSO PRA QUEM ESTÁ CANSADO - CAPA.jpg")
+        self.assertEqual(N.files("E04")["cover"], "DORES 5 - DESCANSO PRA QUEM ESTÁ CANSADO - CAPA.jpg")
     def test_episodio_fora_do_registro_trava(self):
         self.assertTrue(N.check_episode("E99"))
     def _clone(self):

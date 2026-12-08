@@ -1,6 +1,6 @@
 """VNC -> Google Drive (runner only). Envia os arquivos FINAIS de um episodio para a pasta certa do Drive do dono.
 - Pastas (desde 25/11): VERBO NO CHÃO / ESTOQUE / (QUADRO - DORES DA VIDA | QUADRO - FORA DO CONTEXTO) / EPISÓDIO N - TITULO. Episodio novo nasce em ESTOQUE; vai para POSTADOS so pelo vnc_drive_organizar, depois de publicado nas 4 redes. Cria o que faltar; reenvio sobrescreve pelo nome (sem duplicar).
-- Acesso OAuth restrito (escopo drive.file): o app so enxerga o que ele mesmo criou. Nada e publicado; o link devolvido e privado (so o dono abre).
+- Acesso OAuth escopo drive (desde 08/12/2026, cliente vnc-drive-2): o app enxerga o Drive inteiro; usar so VERBO NO CHAO. Nada e publicado; o link devolvido e privado (so o dono abre).
 - Segredos (GitHub): GDRIVE_CLIENT_ID, GDRIVE_CLIENT_SECRET, GDRIVE_REFRESH_TOKEN. Sem eles: DRIVE_NAO_CONFIGURADO e sai sem erro.
 - DRIVE_DRY_RUN=1: so imprime o plano (nenhuma chamada ao Drive)."""
 import json, os, re, subprocess, sys
@@ -37,7 +37,7 @@ def posting_text(cfg, p):
 def rclone_env(env=None):
     e = dict(os.environ if env is None else env)
     e.update({"RCLONE_CONFIG_GD_TYPE": "drive", "RCLONE_CONFIG_GD_CLIENT_ID": e["GDRIVE_CLIENT_ID"], "RCLONE_CONFIG_GD_CLIENT_SECRET": e["GDRIVE_CLIENT_SECRET"],
-              "RCLONE_CONFIG_GD_SCOPE": "drive.file",
+              "RCLONE_CONFIG_GD_SCOPE": "drive",
               "RCLONE_CONFIG_GD_TOKEN": json.dumps({"access_token": "", "token_type": "Bearer", "refresh_token": e["GDRIVE_REFRESH_TOKEN"], "expiry": "2000-01-01T00:00:00Z"})})
     return e
 

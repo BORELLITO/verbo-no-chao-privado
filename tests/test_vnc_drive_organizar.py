@@ -6,9 +6,9 @@ class DriveOrganizar(unittest.TestCase):
     def test_plano_separa_quadros_e_destinos(self):
         m = O.plano({"estoque": ["E03", "E07"], "postados": ["E01", "E06"]})
         por = {x["ep"]: x for x in m}
-        self.assertEqual(por["E03"]["para"], "VERBO NO CHÃO/ESTOQUE/QUADRO - DORES DA VIDA/DORES DA VIDA 4 - ESPERANÇA ENTRE RUÍNAS")
-        self.assertEqual(por["E07"]["para"], "VERBO NO CHÃO/ESTOQUE/QUADRO - FORA DO CONTEXTO/FORA DO CONTEXTO 2 - PLANO DE PAZ")
-        self.assertTrue(por["E01"]["de"].startswith("VERBO NO CHÃO/QUADRO - DORES DA VIDA/DORES DA VIDA 1"))
+        self.assertEqual(por["E03"]["para"], "VERBO NO CHÃO/ESTOQUE/QUADRO - DORES DA VIDA/DORES 4 - ESPERANÇA ENTRE RUÍNAS")
+        self.assertEqual(por["E07"]["para"], "VERBO NO CHÃO/ESTOQUE/QUADRO - FORA DO CONTEXTO/FORA 2 - PLANO DE PAZ")
+        self.assertTrue(por["E01"]["de"].startswith("VERBO NO CHÃO/QUADRO - DORES DA VIDA/DORES 1"))
         self.assertEqual(por["E06"]["destino"], "POSTADOS")
 
     def test_rejeita_duplicado_vazio_e_desconhecido(self):

@@ -13,7 +13,7 @@ from agents import vnc_naming as N
 
 ROOT = Path(__file__).resolve().parents[1]
 DESTINOS = {"estoque": "ESTOQUE", "postados": "POSTADOS"}
-MODOS = ("listar", "organizar")
+MODOS = ("listar", "organizar", "padronizar")
 
 
 class DriveOrgError(RuntimeError):
@@ -81,6 +81,9 @@ def main(argv=None):
     mode = (argv or sys.argv[1:] or [cfg.get("mode", "listar")])[0]
     if mode not in MODOS:
         print("modo desconhecido"); return 2
+    if mode == "padronizar":
+        from agents.vnc_drive_padronizar import main as _pad
+        return _pad()
     try:
         movs = plano(cfg) if mode == "organizar" else []
         print("VNC_DRIVE_ORG_PLANO", json.dumps(movs, ensure_ascii=False))
