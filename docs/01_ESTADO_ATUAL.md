@@ -114,3 +114,8 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 - Revisor independente (2 rodadas) aprovou condicionado a "no seu devido tempo" no S08 (aplicado) e a S06 como lista resumida de v.4 e v.7; v.11 lido só em trecho (NÃO VERIFICADO o versículo inteiro).
 - Curadoria: 6 selects. Lições: tag "sunset" dispara classe "indoor" e trava cenas; cena do versículo (S03) passa com tags de montanha; ao criar episódio por script, conferir que "selection" aponta para o próprio episódio (bug: apontava para a seleção da FORA 11).
 - Estoque FORA completo (9–12). Falta o ORANDO (meta 3).
+
+## Regra do dono (08/12/2026): checar o Drive sozinho
+- O Claude tem acesso total ao Drive (conector). Em qualquer pergunta ou plano de estoque/agenda, conferir ANTES de responder: ESTOQUE vs POSTADOS, pasta por quadro (DORES/FORA/ORANDO), contando pastas com mp4+capa+legendas. Nunca dizer "não consegui confirmar" nem esperar o dono mandar.
+- Estoque real em 08/12 12:06: ORANDO só o 3 em ESTOQUE (1 e 2 em POSTADOS). Faltam ORANDO 4 e 5 para fechar 3 até domingo 13/12.
+- IDs Drive: ESTOQUE 17t1OP3MwVpBcFcshNqHiDQqLLoZrhskC; POSTADOS 1gpy2MKXCk24DfHwSDRfpDBSm0xg80Rrh; QUADRO ORANDO (estoque) 1xg2dSwWjlvXCzAwBk_7YE7deIh1GAHVJ.
