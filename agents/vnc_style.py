@@ -67,8 +67,8 @@ def final_filter(adur, T, t0, ass_path):
             f"[o1][lq]overlay=eof_action=pass:format=gbrp[ov];"
             f"[ov]ass={ass_path}:original_size={W}x{H}:fontsdir=assets/fonts,fade=t=out:st={T - 1.2:.2f}:d=1.2,format=yuv420p[v];"
             f"[1:a]loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000,apad,atrim=0:{T:.2f},asplit=2[vo][vk];"
-            f"[3:a]aresample=48000,loudnorm=I=-26:TP=-3:LRA=7,aresample=48000,atrim=0:{T:.2f},afade=t=in:st=0:d=2.5,volume='1+1.2*clip((t-{adur:.2f})/2.5,0,1)':eval=frame[m];"
-            f"[m][vk]sidechaincompress=threshold=0.02:ratio=6:attack=15:release=500[md];"
+            f"[3:a]aresample=48000,loudnorm=I=-22:TP=-3:LRA=7,aresample=48000,atrim=0:{T:.2f},afade=t=in:st=0:d=2.5,volume='1+1.2*clip((t-{adur:.2f})/2.5,0,1)':eval=frame[m];"
+            f"[m][vk]sidechaincompress=threshold=0.02:ratio=3:attack=30:release=700[md];"
             f"[md]afade=t=out:st={T - 3.5:.2f}:d=3.5[mf];"
             f"[vo][mf]amix=inputs=2:normalize=0:duration=longest,alimiter=limit=0.95[a]")
 

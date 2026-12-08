@@ -37,7 +37,7 @@ class StyleLock(unittest.TestCase):
         self.assertEqual(chk(a, 76.67, T, 77.17, "/x/a.ass"), []); self.assertEqual(chk(b, 55.0, 64.5, 55.5, "/y/b.ass"), [])
         self.assertTrue(chk(a.replace("loudnorm=I=-16", "loudnorm=I=-14"), 76.67, T, 77.17, "/x/a.ass"))
         self.assertTrue(chk(a.replace("overlay=eof_action=pass:format=gbrp[ov]", "overlay=eof_action=pass[ov]"), 76.67, T, 77.17, "/x/a.ass"))
-        self.assertTrue(chk(a.replace("ratio=6", "ratio=2"), 76.67, T, 77.17, "/x/a.ass"))
+        self.assertTrue(chk(a.replace("ratio=3", "ratio=2"), 76.67, T, 77.17, "/x/a.ass"))
 
     def test_violations_are_caught(self):
         for old, new in ((",2,180,180,576,1", ",2,180,180,500,1"), ("&H00F2B0C4", "&H00FFFFFF"), ("Atkinson Hyperlegible Next,107", "Arial,107"),
