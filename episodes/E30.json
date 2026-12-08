@@ -992,5 +992,15 @@
  ],
  "sem_wikimedia": true,
  "selection": "contracts/e30_scene_clip_selection.json",
- "audio_link_file": "run/audio_link_E30.txt"
+ "audio_link_file": "run/audio_link_E30.txt",
+ "cover": {
+  "top": [
+   "15323",
+   3.0
+  ],
+  "bottom": [
+   "15323",
+   4.0
+  ]
+ }
 }
