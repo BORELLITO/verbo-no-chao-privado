@@ -88,3 +88,8 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 - Árvore: POSTADOS = DORES 1–11, FORA 1–8, ORANDO 1–2. ESTOQUE = DORES 12–14, FORA 9–10, ORANDO 3, HISTÓRIA NO CHÃO.
 - Escopo OAuth do robô agora `drive` (cliente vnc-drive-2). Árvore antiga "02 - PROJETOS ATIVOS/…" e "99 - TRIAGEM" não foi tocada.
 - NÃO VERIFICADO por mim: nomes dos arquivos dentro de ORANDO e HISTÓRIA (a listagem só mostra 2 níveis); renomeação foi planejada e executada sem erro (VNC_DRIVE_PAD_OK).
+
+## DORES 15 (E25) — ONDE A ALMA ENCONTRA ABRIGO (Salmos 91:1-2) — 08/12/2026
+- Produzido e enviado ao Drive (ESTOQUE); Runflow 47985694742. Música id 67. QA de máquina: capa OK, áudio APROVADO (−17,4 LUFS, 70,2 s). Aprovação final: do dono, assistindo.
+- Curadoria custou 6 selects (banco curto: mood escuro e nascer do sol escassos). Lição: preflight + veto por título (pessoas, cidade, porto, aldeia, animais, trator, nebulosa CGI).
+- FORA 11 (E26, AQUIETAI-VOS, Sl 46:10): roteiro, teologia e revisão seladas; faltam música, select, capa, voz, runflow.
