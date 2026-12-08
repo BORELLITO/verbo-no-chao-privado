@@ -219,20 +219,16 @@
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "sky",
-     "clouds",
-     "timelapse",
-     "horizon",
-     "hills",
-     "valley"
+     "mountains",
+     "sunrise-over-mountains",
+     "mountain",
+     "sky"
     ],
     "prefer": [
-     "sky",
-     "clouds",
-     "timelapse",
-     "horizon",
-     "hills",
-     "valley"
+     "mountains",
+     "sunrise-over-mountains",
+     "mountain",
+     "sky"
     ],
     "avoid": [
      "airplane",
@@ -544,7 +540,6 @@
     "mood": "mid",
     "queries": [
      "valley",
-     "mountains",
      "hills",
      "canyon",
      "rocks",
@@ -552,7 +547,6 @@
     ],
     "prefer": [
      "valley",
-     "mountains",
      "hills",
      "canyon",
      "rocks",
@@ -627,7 +621,6 @@
     "mood": "mid",
     "queries": [
      "foggy-mountains",
-     "mountain",
      "mist",
      "sunbeams",
      "foggy",
@@ -635,7 +628,6 @@
     ],
     "prefer": [
      "foggy-mountains",
-     "mountain",
      "mist",
      "sunbeams",
      "foggy",
