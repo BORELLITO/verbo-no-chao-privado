@@ -16,7 +16,11 @@ Criado em 09/12/2026 por pedido do dono: toda regra decidida aqui vale para o v�
 6. Voz do longo: gratuita (Chatterbox); narração aprovada não se regenera por erro visual; ElevenLabs só com ok do dono.
 7. Legenda v4, cartão final 14 s, transições de cinema, sincronia por palavra, 2.5D com profundidade (`docs/…REGRAS_HNC_MOTOR_V1` no projeto).
 8. Zero gasto, zero publicação/agendamento/merge sem liberação específica; aprovação final do vídeo é do dono, assistindo; mídia não vista/ouvida = NÃO VERIFICADO.
-9. Contagens sempre auditáveis: contar só obras UTILIZAVEL no `ep02_obras.json` (obras FLAG ficam de fora até decisão).
+9. ÁUDIO GLOBAL (V2.0 §71/81): música e ambiência numa timeline única; nunca reiniciar nos limites de bloco; conferir junções. (Hoje o motor reinicia por bloco: corrigir antes do render do EP2, ver docs/10 §6b.)
+10. IA declarada (V2.0 §109): voz sintética e imagens animadas 2.5D registradas e declaradas no upload; reconstituição nunca apresentada como gravação real.
+11. Tradução bíblica registrada por episódio (edição, licença); citação literal ≠ paráfrase.
+12. Aprovação vinculada à versão: aprovar = hash do arquivo + data em docs/01; mudou o arquivo, a aprovação caduca.
+13. Contagens sempre auditáveis: contar só obras UTILIZAVEL no `ep02_obras.json` (obras FLAG ficam de fora até decisão).
 
 ## 3. Gates automáticos (implementados e testados; rodam no GitHub sem custo)
 - `voz/qa_longo.py` (imagem única nos shots, ledger, mapa→versículo) · `voz/qa_mapa_obras.py` (mapa de obras: ids, status, licença, crédito, chapa repetida, cena sem obra) · 14 testes em `hnc/tests` · workflow `hnc-qa-longo.yml` (push em main nos arquivos do EP2 ou dos gates; falha = não renderizar).
