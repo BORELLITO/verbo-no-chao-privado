@@ -1,7 +1,7 @@
 """Teste ISOLADO de voz (Gemini TTS, nivel gratuito, sem faturamento). Nao faz parte da producao.
 Gera 3 cenas do roteiro (voz Charon, direcao por cena) e grava em out/ (WAV + relatorio.json). A chave vem so do ambiente
-(GEMINI_API_KEY_VNC) e nunca e gravada. Politica: 1 tentativa por requisicao, no maximo 3 requisicoes, para ao primeiro 429/403."""
-import base64, json, os, sys, urllib.error, urllib.request, wave
+(GEMINI_API_KEY_VNC) e nunca e gravada. Politica: 1 tentativa por requisicao, no maximo 6 requisicoes, para ao primeiro 429/403."""
+import base64, json, os, sys, time, urllib.error, urllib.request, wave
 from pathlib import Path
 
 OUT = Path("out")
@@ -33,7 +33,8 @@ def main():
     if not chave: print("SEM_CHAVE"); return 2
     OUT.mkdir(exist_ok=True)
     rel = {"modelo": MODELO, "voz": VOZ, "amostras": []}
-    for c in CENAS:
+    for k, c in enumerate(CENAS):
+        if k: time.sleep(15)
         prompt = c["direcao"] + " Não leia estas instruções, leia apenas o texto a seguir.\n\n" + c["texto"]
         st, d = chamar(chave, prompt)
         item = {"cena": c["id"], "palavras": c["palavras"], "http": st, "erro": d.get("erro", "")}
