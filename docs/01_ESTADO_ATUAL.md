@@ -148,3 +148,4 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 - YouTube (tela do Studio) e TikTok (lista do Studio, rótulo de IA ligado) conferidos pelo Claude; Facebook agendado por API (success). Rótulo de IA no Facebook: NÃO VERIFICADO.
 - Instagram: armado por 3 lembretes às 18:00 BRT de cada dia (publicar_em 02:00Z do dia seguinte); conferir o permalink de cada um depois. Nenhum publicado ainda.
 - Ao publicar, mover pasta ORANDO 3, 4, 5 de ESTOQUE para POSTADOS (o organizador do Drive não conhece ids ORANDO).
+- (09/12 12:40) Instagram FORA 10: workflow concluído com sucesso, permalink https://www.instagram.com/reel/Dgu2KVhK8ZD/ (visto no log do workflow). Gatilho instagram neutralizado.
