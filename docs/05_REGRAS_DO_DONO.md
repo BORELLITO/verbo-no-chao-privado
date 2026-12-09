@@ -15,10 +15,10 @@
 - Visual: só paisagem filmada real (Mixkit, Wikimedia/PD; NASA ok para criação), sem rosto/texto/marca, sem imagem animada como filmagem, sem repetir clipe nem trilha entre vídeos; final de cinema variado (C/D/E) com luz filmada; logo no topo fixa.
 - Capa a melhor possível, sem repetição, só vertical. Título da postagem: gancho TODO EM MAIÚSCULAS com emoji; descrição normal; convite para seguir as outras redes só nos agendamentos novos.
 - HISTÓRIA NO CHÃO (longo): legenda v4 sem karaokê (Atkinson Hyperlegible Next Bold branca, ≤2 linhas), rostos visíveis, sem repetir imagem, parallax/2.5D, trilha em 3 faixas Mixkit com fade, CTA próprio.
-- ORANDO COM O VERBO: fala direto com Deus, ~40 s, CTA na tela, só clipes de licença livre, a cada 2 dias às 21:00.
+- ORANDO COM O VERBO: fala direto com Deus, ~40 s, CTA na tela, só clipes de licença livre, a cada 2 dias às 23:00 (desde 09/12; antes 21:00 e 22:00).
 
 ## Publicação
-- Mesmo vídeo, capa e rótulo de IA nas 4 redes, na mesma ordem; fora do padrão, não posta. Calendário: DORES 12:00, FORA 19:00 (Brasília).
+- Mesmo vídeo, capa e rótulo de IA nas 4 redes, na mesma ordem; fora do padrão, não posta. Calendário: FORA DO CONTEXTO 12:00 e DORES DA VIDA 19:00 (Brasília), desde 30/11.
 - Aprovação teológica/estética do texto é do Claude com revisor independente; a aprovação final do vídeo é do dono, assistindo.
 - Todo vídeo pronto vai ao Drive ESTOQUE (pasta por quadro) sem ele pedir; ao ser postado vai para POSTADOS (com liberação).
 - Verificar frames (folha de contato) e áudio (máquina) antes de dizer "pronto"; nunca devolver "não vi/ouvi" como pendência.
