@@ -27,6 +27,11 @@ jobs:
           pip install -q edge-tts
           python3 tools/vnc_edge_teste.py || true
           test -f out/relatorio.json || echo "{}" > out/relatorio.json
+      - name: Conferencia por Whisper (gratuito)
+        run: |
+          git fetch -q origin gemini-teste && git checkout -q origin/gemini-teste -- out || true
+          pip install -q faster-whisper
+          python3 tools/vnc_stt_teste.py || true
       - name: Grava so na branch gemini-teste
         run: |
           test -f out/relatorio.json
