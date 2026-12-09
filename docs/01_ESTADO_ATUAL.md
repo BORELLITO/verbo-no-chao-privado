@@ -169,3 +169,6 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 
 ## EP2: CORREÇÃO da contagem de arte (09/12 18:25)
 - As "~74 obras únicas" da rodada 7 estavam infladas por duplicatas entre rodadas. Mapa deduplicado (hnc/ep02_obras.json, repo de render): 50 obras úteis, média 18 s por obra; cenas 1, 2, 5, 9 com poucas obras, cena 6 com sobra. Rodada 8 adicionou Medinet Habu, Lachish (CC0), Qeiyafa, capacete. Meta 60 obras / ~15 s: rodada 9 focada nas cenas pobres. Doc: claude/HNC_EP02_MAPA_OBRAS_E_CORRECAO_20261209.txt. Nada aprovado/publicado.
+
+## EP2 arte rodadas 8 e 9 (09/12 18:55)
+- Mapa deduplicado: 56 obras úteis (média 16,2 s/obra) em hnc/ep02_obras.json (repo de render, commit 5287d0b). Cenas 1, 2, 5, 9 ainda pobres; cena 6 com sobra. Busca em holandês no Rijksmuseum rende mais. Decisões do dono pendentes: nudez e proporção de fotos P&B; recomendação: fechar em 56 obras com planos ~16 s e 2.5D lento. Doc: claude/HNC_EP02_RODADAS_8_E_9_20261209.txt. Nada aprovado/publicado.
