@@ -141,3 +141,10 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 - DORES 17: primeira folha tinha S08 (ilha 3D, parecia animação) e S04 (cachoeira roxa); vetados via select parcial. Lição: clipe de "ilha com pôr do sol" do Mixkit pode ser animação; checar na folha antes de aprovar. Não verificado em movimento: S08 nova (entrada de mina à beira-mar).
 - Auditoria 08/12: os 14 últimos ganchos são pergunta retórica em caixa-alta com 📖/🕊️ alternando (risco de "genérico/repetitivo" na política YPP). Proposta ao dono: variar tipo de gancho/título; não aplicada.
 - Pendente: ORANDO 4 (13/12 22:00) e ORANDO 5 não produzidos; Instagram de todos os episódios exceto FORA 9 e ORANDO 3 (armado 22:00).
+
+## ORANDO 3, 4 e 5 agendados 09/12/2026 (liberação do dono: "sempre com intervalo de 2 dias", "às 23h")
+- Regra nova: horário fixo do ORANDO = 23:00 BRT (antes 22:00), sempre com intervalo de 2 dias. ORANDO 3, 4 e 5 em 11, 13 e 15/12 às 23:00.
+- ORANDO 4 (UMA MÁGOA QUE NÃO PASSA?, Ef 4:32 e Sl 51, música 711 Classical 4) e ORANDO 5 (COM MEDO DO AMANHÃ?, Mt 6:34 e Sl 56:3, música 594 River Flow) aprovados pelo dono assistindo; 5 no Drive ESTOQUE. Músicas 711 e 594 registradas como usadas.
+- YouTube (tela do Studio) e TikTok (lista do Studio, rótulo de IA ligado) conferidos pelo Claude; Facebook agendado por API (success). Rótulo de IA no Facebook: NÃO VERIFICADO.
+- Instagram: armado por 3 lembretes às 18:00 BRT de cada dia (publicar_em 02:00Z do dia seguinte); conferir o permalink de cada um depois. Nenhum publicado ainda.
+- Ao publicar, mover pasta ORANDO 3, 4, 5 de ESTOQUE para POSTADOS (o organizador do Drive não conhece ids ORANDO).
