@@ -1,0 +1,51 @@
+# 10 — HISTÓRIA NO CHÃO (vídeos longos): norma V2.0 adotada com registro de conflitos
+
+Data: 09/12/2026. Escopo: SÓ vídeos longos (quadro HISTÓRIA NO CHÃO). Os Shorts (DORES, FORA, ORANDO) seguem docs/00, 01, 02 e 09 sem mudança.
+Fonte: "VERBO NO CHÃO — MASTER PRODUCTION SYSTEM V2.0" (120 seções), enviada pelo dono em 09/12/2026. O texto integral está no projeto (claude/MASTER_V2_RESUMO_OPERACIONAL_20261209.txt traz o resumo operacional). Este arquivo NÃO duplica a spec: só diz o que vale, o que prevalece e o que está implementado.
+
+## 1. Hierarquia (V2.0 seção 05) aplicada
+1. Segurança e lei. 2. Restrições e autorizações explícitas do dono. 3. Fidelidade bíblica. 4. Decisões já aprovadas. 5. Spec V2.0. 6. Regras antigas. Em conflito, vence o número menor.
+
+## 2. Registro de conflitos (V2.0 x decisões aprovadas) — prevalece o aprovado
+| Tema | V2.0 diz | Decisão vigente (vence) | Origem |
+|---|---|---|---|
+| Voz do longo | preservar "Qwen TTS local" se definido | Chatterbox gratuito, narração EP2 de 15:08 já aprovada; não regenerar por erro visual (V2.0 seção 65 concorda) | dono, 08/12 |
+| Orçamento | zero custo, licenciamento por uso | igual: zero gasto sem liberação específica; ElevenLabs não é usado para verificar | dono |
+| Imagem repetida | monitorar reuso; permite repetição "artisticamente motivada" (seção 64) | NENHUMA imagem repetida; recortes/impressões da mesma chapa contam como a mesma imagem; vinhetas distintas de uma prancha só com ok do dono | dono, 09/12 17:00 ("Não queremos mesma imagem") |
+| Estilo visual EP2 | sistema cinematográfico amplo | gravuras/pinturas de domínio público + parallax 2.5D (como EP1); stock filmado Mixkit é regra dos SHORTS, não do longo | dono |
+| Publicação | entrega e merge "quando autorizado" | nada é publicado, agendado, gasto ou mesclado sem liberação específica (escopo C); produção concluída ≠ autorização | dono |
+| Merge/PR (seção 114) | branch isolada + PR + merge | repos privado e de render trabalham em main com commits pequenos do vnc-bot; merge de PR só com liberação; sem force push | operação atual |
+| Novo episódio | executar episódios | NÃO iniciar episódio novo só porque a spec mudou; EP2 é o único em curso | V2.0 "Ordem imediata" |
+
+## 3. Escopos de autorização (V2.0)
+A engenharia (código, docs, testes, memória): autônoma. B produção (candidatas, render de blocos, QA): autônoma dentro do episódio em curso, sem gasto. C distribuição (publicar, agendar, gastar, merge): só com liberação específica do dono, registrada.
+
+## 4. Regras adotadas para o longo (já eram do motor + V2.0)
+- Cada obra/chapa aparece UMA vez no vídeo; ledger de direitos por obra (licença, autor, ID, URL, crédito exigido, ex.: Wellcome CC BY 4.0 vai na descrição).
+- Rosto visível em plano com figuras; QA de rosto em tamanho cheio ANTES do render.
+- Ver a imagem antes de decidir (folha de contato + Read). Metadado de API não aprova obra.
+- Legenda v4, cartão final 14 s, transições de cinema, sincronia por palavra.
+- Fidelidade bíblica: toda cena mapeada a versículos de 1 Samuel 17 (e contexto 16); revisor independente antes da voz/render.
+- Aprovação final é do dono, assistindo. Mídia não vista = NÃO VERIFICADO.
+
+## 5. Matriz de requisitos x estado (honesta)
+| Requisito V2.0 | Estado | Onde |
+|---|---|---|
+| Memória operacional recuperável (seção 114–116) | IMPLEMENTADO | CLAUDE.md, docs/00, 01, vnc_inicio.py |
+| Hierarquia e conflitos | IMPLEMENTADO (este doc) | docs/10 |
+| Ledger de direitos por obra | IMPLEMENTADO | voz/candidatas.py (ledger_candidatas.json) |
+| Veto de imagem repetida | PLANEJADO como regra; checagem automática NÃO implementada | falta script que compare IDs/chapas do plano |
+| Mapa obra→cena→versículo | PLANEJADO | falta construir após as candidatas |
+| QA de rosto em tamanho cheio | MANUAL (olho) | sem detector automático |
+| Glossário de pronúncia | NÃO VERIFICADO/inexistente como arquivo | criar com os nomes do EP2 |
+| Mapa temporal da narração | PARCIAL (alinhamento por palavra existe no motor) | docs EP1 |
+| Teste de sessão independente (seção 116) | NÃO EXECUTADO | próxima sessão nova deve rodar vnc_inicio.py e conseguir retomar só pelos docs |
+| Validação pós-merge | N/A (sem PR) | — |
+
+## 6. Lacunas que mais pesam (ordem)
+1. Volume: ~30 chapas únicas vistas; faltam ~45–60 para 15 min sem repetir (ou planos mais longos, só com ok do dono).
+2. Checagem automática de repetição no plano (evita regressão do veto).
+3. Glossário de pronúncia e mapa obra→cena→versículo.
+
+## 7. Atualizar sempre
+Este arquivo muda quando houver decisão nova do dono para o longo. Estado de produção do EP2 fica em docs/01.

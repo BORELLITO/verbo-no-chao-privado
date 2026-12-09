@@ -155,3 +155,8 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 - Regra de teste aprovada: de 2 a 3 recortes DIFERENTES por gravura grande (câmera/enquadramento distintos), nunca o mesmo quadro duas vezes e nunca dois recortes seguidos da mesma prancha. Meta 75–90 planos: ~60 por recortes + 15–30 de novas obras (Wellcome, Cleveland, Doré, Hoet, Merian, Luyken). Teste: se o QA de repetição reprovar, voltar a pedir decisão.
 - Próximo: rodada 4 de busca de arte; depois alinhamento por palavra e planos por bloco com QA de rostos. NÃO publicar sem liberação específica.
 - (09/12 17:00) DONO VETOU os recortes múltiplos: "Não queremos mesma imagem". REVOGA a regra de teste de 2–3 recortes por gravura. EP2 (e vídeos longos): cada imagem/chapa aparece UMA vez, sem recortes da mesma obra. Impressões diferentes da mesma chapa contam como a mesma imagem. Vinhetas distintas de uma prancha (ex.: 4 quadros) só com ok do dono. Meta passa a ser ~75–90 obras únicas (ou reduzir o número de planos alongando a duração por plano, só com ok do dono).
+
+
+## V2.0 adotada para vídeos longos (09/12/2026)
+- Spec V2.0 do dono adotada como norma do longo, com registro de conflitos em docs/10_VIDEOS_LONGOS_V2.md: decisões aprovadas e restrições do dono prevalecem (zero gasto, voz Chatterbox gratuita, imagem única, estilo gravura+2.5D, nada publicado sem liberação específica). Shorts inalterados.
+- Implementado: docs/10 + memória. NÃO implementado: checagem automática de imagem repetida, glossário de pronúncia, mapa obra→cena→versículo, teste de sessão independente.
