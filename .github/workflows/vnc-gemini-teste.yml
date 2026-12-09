@@ -22,6 +22,10 @@ jobs:
         env:
           GEMINI_API_KEY_VNC: ${{ secrets.GEMINI_API_KEY_VNC }}
         run: python3 tools/vnc_gemini_teste.py || true
+      - name: Amostras com estilo em metadata (Interactions)
+        env:
+          GEMINI_API_KEY_VNC: ${{ secrets.GEMINI_API_KEY_VNC }}
+        run: python3 tools/vnc_gemini_estilo.py || true
       - name: Amostras Edge TTS (gratuito, sem chave)
         run: |
           pip install -q edge-tts
