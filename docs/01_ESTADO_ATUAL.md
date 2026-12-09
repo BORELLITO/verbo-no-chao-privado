@@ -166,3 +166,6 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 
 ## EP2 arte rodada 7 (09/12, vista)
 - Achado: série Figuer-Bibel (Rijksmuseum, CC0) cobre 1 Sm 17 em sequência (9 utilizáveis; páginas de livro: recortar a gravura). +4 Wellcome (CC BY, crédito), +4 MET (CC0), +5 fotos Matson de pastores. Total ~74 obras únicas vistas (meta 75–90). Pendentes: conferir duplicatas por ID entre rodadas, recortes, mapa obra→cena→versículo, QA de rostos, alinhamento, render; decisão do dono sobre nudez e proporção de fotos. Doc: claude/HNC_EP02_ARTE_RODADA7_VISTA_20261209.txt. Nada aprovado/publicado.
+
+## EP2: CORREÇÃO da contagem de arte (09/12 18:25)
+- As "~74 obras únicas" da rodada 7 estavam infladas por duplicatas entre rodadas. Mapa deduplicado (hnc/ep02_obras.json, repo de render): 50 obras úteis, média 18 s por obra; cenas 1, 2, 5, 9 com poucas obras, cena 6 com sobra. Rodada 8 adicionou Medinet Habu, Lachish (CC0), Qeiyafa, capacete. Meta 60 obras / ~15 s: rodada 9 focada nas cenas pobres. Doc: claude/HNC_EP02_MAPA_OBRAS_E_CORRECAO_20261209.txt. Nada aprovado/publicado.
