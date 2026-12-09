@@ -178,3 +178,4 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 - Spec V2.0 integral agora na main do repo de render (docs/MASTER_PRODUCTION_SYSTEM_V2_0.md) e resumo no projeto; docs/11 = regras universais dos longos; gate automático voz/qa_mapa_obras.py + workflow hnc-qa-longo.yml (CI verde); créditos Wellcome (CC BY 4.0) marcados no mapa. Corrigido docs/00 (horários DORES 19:00, FORA 12:00, ORANDO 23:00) e referência quebrada em docs/10.
 - Achado aberto: main do repo de render tem ~20 artefatos de run na raiz (C*.jpg, FOLHA_1, mp4, logs); limpeza proposta, sem pressa.
 - 09/12 19:00 BRT: DORES 13 publicado no Instagram (job 48356238818, success): https://www.instagram.com/reel/DgvmQYSJbES/ ; gatilho run/instagram.json neutralizado.
+- 09/12 19:18: dono decidiu: obras com nudez (Rubens, MET DP883330) FORA do EP2 (status DESCARTADA). Pendente: limite de fotos P&B Matson (proposta <=8).
