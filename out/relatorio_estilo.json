@@ -1,0 +1,80 @@
+[
+ {
+  "cena": "C1",
+  "modelo": "gemini-3.8-flash-tts",
+  "http": 200,
+  "erro": "",
+  "arquivo": "estilo_C1.wav",
+  "segundos": 39.3
+ },
+ {
+  "cena": "C2",
+  "modelo": "gemini-3.8-flash-tts",
+  "http": 200,
+  "erro": "",
+  "arquivo": "estilo_C2.wav",
+  "segundos": 32.6
+ },
+ {
+  "cena": "C3a",
+  "modelo": "gemini-3.8-flash-tts",
+  "http": 200,
+  "erro": "",
+  "arquivo": "estilo_C3a.wav",
+  "segundos": 53.4
+ },
+ {
+  "cena": "C3b",
+  "modelo": "gemini-3.8-flash-tts",
+  "http": 200,
+  "erro": "",
+  "arquivo": "estilo_C3b.wav",
+  "segundos": 55.9
+ },
+ {
+  "cena": "C4a",
+  "modelo": "gemini-3.8-flash-tts",
+  "http": 200,
+  "erro": "",
+  "arquivo": "estilo_C4a.wav",
+  "segundos": 53.2
+ },
+ {
+  "cena": "C4b",
+  "modelo": "gemini-3.8-flash-tts",
+  "http": 200,
+  "erro": "",
+  "arquivo": "estilo_C4b.wav",
+  "segundos": 53.3
+ },
+ {
+  "cena": "C5a",
+  "modelo": "gemini-3.8-flash-tts",
+  "http": 200,
+  "erro": "",
+  "arquivo": "estilo_C5a.wav",
+  "segundos": 42.9
+ },
+ {
+  "cena": "C5b",
+  "modelo": "gemini-3.8-flash-tts",
+  "http": 200,
+  "erro": "",
+  "arquivo": "estilo_C5b.wav",
+  "segundos": 45.0
+ },
+ {
+  "cena": "C5c",
+  "modelo": "gemini-3.8-flash-tts",
+  "http": 200,
+  "erro": "",
+  "arquivo": "estilo_C5c.wav",
+  "segundos": 34.4
+ },
+ {
+  "cena": "C6a",
+  "modelo": "gemini-3.8-flash-tts",
+  "http": 429,
+  "erro": "Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 22h21m9s or upgrade your tier at https://ai.dev/rate-limit."
+ }
+]
