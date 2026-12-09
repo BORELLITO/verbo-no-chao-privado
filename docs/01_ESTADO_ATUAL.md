@@ -159,4 +159,4 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 
 ## V2.0 adotada para vídeos longos (09/12/2026)
 - Spec V2.0 do dono adotada como norma do longo, com registro de conflitos em docs/10_VIDEOS_LONGOS_V2.md: decisões aprovadas e restrições do dono prevalecem (zero gasto, voz Chatterbox gratuita, imagem única, estilo gravura+2.5D, nada publicado sem liberação específica). Shorts inalterados.
-- Implementado: docs/10 + memória. NÃO implementado: checagem automática de imagem repetida, glossário de pronúncia, mapa obra→cena→versículo, teste de sessão independente.
+- Implementado: docs/10 + memória. Implementado e testado no repo de render (09/12): voz/qa_longo.py (imagem única + direitos + mapa de versículo) e hnc/glossario_pronuncia.json (pronúncia NÃO VERIFICADA). NÃO implementado: mapa obra→cena→versículo do EP2 (depende das candidatas), teste de sessão independente.

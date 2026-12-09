@@ -33,11 +33,11 @@ A engenharia (código, docs, testes, memória): autônoma. B produção (candida
 |---|---|---|
 | Memória operacional recuperável (seção 114–116) | IMPLEMENTADO | CLAUDE.md, docs/00, 01, vnc_inicio.py |
 | Hierarquia e conflitos | IMPLEMENTADO (este doc) | docs/10 |
-| Ledger de direitos por obra | IMPLEMENTADO | voz/candidatas.py (ledger_candidatas.json) |
-| Veto de imagem repetida | PLANEJADO como regra; checagem automática NÃO implementada | falta script que compare IDs/chapas do plano |
-| Mapa obra→cena→versículo | PLANEJADO | falta construir após as candidatas |
+| Ledger de direitos por obra | IMPLEMENTADO; qa_longo --ledger bloqueia chapa sem ledger | voz/candidatas.py, voz/qa_longo.py |
+| Veto de imagem repetida | IMPLEMENTADO e TESTADO (3 testes unitários; rodado nos shots do EP1: acusa 20 repetições legadas, o que valida o detector) | render: voz/qa_longo.py (exit 6 = não renderizar) |
+| Mapa obra→cena→versículo | checagem IMPLEMENTADA (qa_longo --mapa); o mapa em si SÓ após as candidatas | falta construir |
 | QA de rosto em tamanho cheio | MANUAL (olho) | sem detector automático |
-| Glossário de pronúncia | NÃO VERIFICADO/inexistente como arquivo | criar com os nomes do EP2 |
+| Glossário de pronúncia | IMPLEMENTADO como arquivo (9 nomes do EP2), pronúncia NÃO VERIFICADA (falta o dono ouvir) | render: hnc/glossario_pronuncia.json |
 | Mapa temporal da narração | PARCIAL (alinhamento por palavra existe no motor) | docs EP1 |
 | Teste de sessão independente (seção 116) | NÃO EXECUTADO | próxima sessão nova deve rodar vnc_inicio.py e conseguir retomar só pelos docs |
 | Validação pós-merge | N/A (sem PR) | — |
@@ -49,3 +49,6 @@ A engenharia (código, docs, testes, memória): autônoma. B produção (candida
 
 ## 7. Atualizar sempre
 Este arquivo muda quando houver decisão nova do dono para o longo. Estado de produção do EP2 fica em docs/01.
+
+## 8. Uso (render repo)
+`python voz/qa_longo.py [--grupos hnc/grupos_chapa.json] [--ledger ledger.json] [--mapa mapa.json] hnc/shots_<ep>_*.json` antes de qualquer render de bloco do longo. Grupos: id->grupo para impressões da mesma chapa. EP1 legado (blocos já renderizados) não é re-checado como bloqueio.
