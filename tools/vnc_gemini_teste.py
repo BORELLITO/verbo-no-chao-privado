@@ -21,7 +21,7 @@ def chamar(chave, prompt):
         with urllib.request.urlopen(req, timeout=300) as r:
             return r.status, json.loads(r.read())
     except urllib.error.HTTPError as e:
-        try: msg = json.loads(e.read()).get("error", {}).get("message", "")[:240]
+        try: msg = json.loads(e.read()).get("error", {}).get("message", "")[:900]
         except Exception: msg = ""
         return e.code, {"erro": msg}
     except Exception as e:
@@ -34,7 +34,7 @@ def main():
     OUT.mkdir(exist_ok=True)
     rel = {"modelo": MODELO, "voz": VOZ, "amostras": []}
     for k, c in enumerate(CENAS):
-        if k: time.sleep(15)
+        if k: time.sleep(45)
         prompt = c["direcao"] + " Não leia estas instruções, leia apenas o texto a seguir.\n\n" + c["texto"]
         st, d = chamar(chave, prompt)
         item = {"cena": c["id"], "palavras": c["palavras"], "http": st, "erro": d.get("erro", "")}
