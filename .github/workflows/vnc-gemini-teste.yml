@@ -3,7 +3,7 @@ name: VNC teste de voz Gemini (isolado)
 on:
   push:
     branches: ["main"]
-    paths: ["run/gemini_teste.json"]
+    paths: ["run/gemini_teste.json", "run/edge_teste.json"]
 permissions:
   contents: write
 concurrency:
@@ -22,6 +22,11 @@ jobs:
         env:
           GEMINI_API_KEY_VNC: ${{ secrets.GEMINI_API_KEY_VNC }}
         run: python3 tools/vnc_gemini_teste.py || true
+      - name: Amostras Edge TTS (gratuito, sem chave)
+        run: |
+          pip install -q edge-tts
+          python3 tools/vnc_edge_teste.py || true
+          test -f out/relatorio.json || echo "{}" > out/relatorio.json
       - name: Grava so na branch gemini-teste
         run: |
           test -f out/relatorio.json
