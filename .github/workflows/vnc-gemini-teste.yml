@@ -12,7 +12,7 @@ concurrency:
 jobs:
   teste:
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
       - uses: actions/setup-python@v5
@@ -31,6 +31,15 @@ jobs:
           pip install -q edge-tts
           python3 tools/vnc_edge_teste.py || true
           test -f out/relatorio.json || echo "{}" > out/relatorio.json
+      - name: Vozes abertas (Chatterbox e Kokoro, gratuitas)
+        timeout-minutes: 60
+        run: |
+          git fetch -q origin gemini-teste && git show origin/gemini-teste:out/teste_Charon_M2_31prev.wav > /tmp/ref.wav 2>/dev/null || true
+          mkdir -p out && cp -n /tmp/ref.wav out/teste_Charon_M2_31prev.wav || true
+          sudo apt-get install -y -q espeak-ng > /dev/null 2>&1 || true
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu || true
+          pip install -q chatterbox-tts kokoro soundfile || true
+          python3 tools/vnc_chatterbox_teste.py || true
       - name: Conferencia por Whisper (gratuito)
         run: |
           mv out out_novo; git fetch -q origin gemini-teste && git checkout -q origin/gemini-teste -- out || mkdir -p out; cp -rf out_novo/. out/
