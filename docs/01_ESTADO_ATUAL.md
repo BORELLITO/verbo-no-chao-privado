@@ -163,3 +163,6 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 
 ## EP2 arte rodada 6 (09/12, vista)
 - 39 candidatas lidas em 4 folhas; ~22 utilizáveis únicas (Rubens, Rembrandt, Doré, Tissot, Fugel, Hoecke, Israëls, fotos Matson de Belém e Elá). Duplicatas agrupadas (mesma obra = mesma imagem). Total ~52 únicas; meta 75–90. Detalhes: doc do projeto claude/HNC_EP02_ARTE_RODADA6_VISTA_20261209.txt. Próxima: rodada 7 (Figuer-Bibel, Merian, Holbein, Met/Cleveland, LOC). Nada aprovado nem publicado.
+
+## EP2 arte rodada 7 (09/12, vista)
+- Achado: série Figuer-Bibel (Rijksmuseum, CC0) cobre 1 Sm 17 em sequência (9 utilizáveis; páginas de livro: recortar a gravura). +4 Wellcome (CC BY, crédito), +4 MET (CC0), +5 fotos Matson de pastores. Total ~74 obras únicas vistas (meta 75–90). Pendentes: conferir duplicatas por ID entre rodadas, recortes, mapa obra→cena→versículo, QA de rostos, alinhamento, render; decisão do dono sobre nudez e proporção de fotos. Doc: claude/HNC_EP02_ARTE_RODADA7_VISTA_20261209.txt. Nada aprovado/publicado.
