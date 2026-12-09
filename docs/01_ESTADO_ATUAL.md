@@ -175,5 +175,5 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 
 ## AUDITORIA 09/12 (V2.0 universal)
 - CORREÇÃO: as "56 obras" do EP2 incluíam 2 com nudez pendente (Rubens, MET DP883330) e 1 com licença incerta (ARTBIBLE-HARPA-1896, agora fora do mapa). Contagem segura: 53 obras utilizáveis (+2 FLAG), ~17 s/obra. Cenas 1, 2, 5, 9 pobres.
-- Spec V2.0 integral agora na main do repo de render (docs/MASTER_PRODUCTION_SYSTEM_V2_0.md) e no projeto; docs/11 = regras universais dos longos; gate automático voz/qa_mapa_obras.py + workflow hnc-qa-longo.yml (CI verde); créditos Wellcome (CC BY 4.0) marcados no mapa. Corrigido docs/00 (horários DORES 19:00, FORA 12:00, ORANDO 23:00) e referência quebrada em docs/10.
+- Spec V2.0 integral agora na main do repo de render (docs/MASTER_PRODUCTION_SYSTEM_V2_0.md) e resumo no projeto; docs/11 = regras universais dos longos; gate automático voz/qa_mapa_obras.py + workflow hnc-qa-longo.yml (CI verde); créditos Wellcome (CC BY 4.0) marcados no mapa. Corrigido docs/00 (horários DORES 19:00, FORA 12:00, ORANDO 23:00) e referência quebrada em docs/10.
 - Achado aberto: main do repo de render tem ~20 artefatos de run na raiz (C*.jpg, FOLHA_1, mp4, logs); limpeza proposta, sem pressa.

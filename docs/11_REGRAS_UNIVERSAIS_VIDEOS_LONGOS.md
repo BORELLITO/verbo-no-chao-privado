@@ -3,7 +3,7 @@
 Criado em 09/12/2026 por pedido do dono: toda regra decidida aqui vale para o vídeo todo e para os próximos longos, não só para o bloco em edição. Este arquivo é a lista viva; `docs/10` registra conflitos com a V2.0; o texto integral da spec está no repo de render.
 
 ## 1. O modelo universal (V2.0)
-- Texto integral (120 seções, enviado pelo dono em 09/12/2026): `docs/MASTER_PRODUCTION_SYSTEM_V2_0.md` no repo **BORELLITO/historia-no-chao-render** (main) e cópia no projeto Claude (`claude/MASTER_PRODUCTION_SYSTEM_V2_0_COMPLETO.txt`). É o modelo de TODO vídeo longo: a cada episódio ele é ADAPTADO (tema, versículos, época, acervos, trilha), nunca reescrito nem inflado.
+- Texto integral (120 seções, enviado pelo dono em 09/12/2026): `docs/MASTER_PRODUCTION_SYSTEM_V2_0.md` no repo **BORELLITO/historia-no-chao-render** (main) e resumo no projeto Claude (`claude/MASTER_V2_RESUMO_OPERACIONAL_20261209.txt`). É o modelo de TODO vídeo longo: a cada episódio ele é ADAPTADO (tema, versículos, época, acervos, trilha), nunca reescrito nem inflado.
 - Hierarquia: segurança/lei > restrições e autorizações explícitas do dono > fidelidade bíblica > decisões já aprovadas > V2.0 > regras antigas. Conflitos: `docs/10` seção 2.
 - Escopos: A engenharia (autônoma) · B produção do episódio em curso (autônoma, sem gasto) · C distribuição (publicar, agendar, gastar, merge: só com liberação específica do dono).
 

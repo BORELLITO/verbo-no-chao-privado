@@ -1,7 +1,7 @@
 # 10 — HISTÓRIA NO CHÃO (vídeos longos): norma V2.0 adotada com registro de conflitos
 
 Data: 09/12/2026. Escopo: SÓ vídeos longos (quadro HISTÓRIA NO CHÃO). Os Shorts (DORES, FORA, ORANDO) seguem docs/00, 01, 02 e 09 sem mudança.
-Fonte: "VERBO NO CHÃO — MASTER PRODUCTION SYSTEM V2.0" (120 seções), enviada pelo dono em 09/12/2026. O texto integral está em `docs/MASTER_PRODUCTION_SYSTEM_V2_0.md` no repo BORELLITO/historia-no-chao-render (main) e no projeto Claude (`claude/MASTER_PRODUCTION_SYSTEM_V2_0_COMPLETO.txt`). Regras universais atuais: `docs/11_REGRAS_UNIVERSAIS_VIDEOS_LONGOS.md`. Este arquivo NÃO duplica a spec: só diz o que vale, o que prevalece e o que está implementado.
+Fonte: "VERBO NO CHÃO — MASTER PRODUCTION SYSTEM V2.0" (120 seções), enviada pelo dono em 09/12/2026. O texto integral está em `docs/MASTER_PRODUCTION_SYSTEM_V2_0.md` no repo BORELLITO/historia-no-chao-render (main) ; resumo no projeto Claude (`claude/MASTER_V2_RESUMO_OPERACIONAL_20261209.txt`). Regras universais atuais: `docs/11_REGRAS_UNIVERSAIS_VIDEOS_LONGOS.md`. Este arquivo NÃO duplica a spec: só diz o que vale, o que prevalece e o que está implementado.
 
 ## 1. Hierarquia (V2.0 seção 05) aplicada
 1. Segurança e lei. 2. Restrições e autorizações explícitas do dono. 3. Fidelidade bíblica. 4. Decisões já aprovadas. 5. Spec V2.0. 6. Regras antigas. Em conflito, vence o número menor.

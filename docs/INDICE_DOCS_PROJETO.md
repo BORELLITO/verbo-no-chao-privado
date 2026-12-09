@@ -8,7 +8,7 @@ Os 110 docs do projeto Claude NÃO foram copiados para o git (texto longo, em gr
 - Vídeo longo (HISTÓRIA NO CHÃO): `claude/REGRAS_HNC_MOTOR_V1_20261201.txt`, `claude/FLUXO_CONTINUO_HNC_V1_20261201.txt`, `claude/HNC_EP01_VIDEO_FINAL_APROVADO_20261202.txt`, `claude/HNC_EP01_LEGENDA_COMPLETA_V2_20261202.txt`, `claude/APROVACAO_ROTEIRO_V4f_HNC_EP01_20261125.txt`.
 - Repositório: `README.md`, `EPISODIOS.md` (gerado), `PRIVACIDADE.md`, `docs/ENGINE_LOCK.md`, `docs/RUNFLOW_CENTRAL_PRIVADO.md`, `docs/REGRAS_DE_TRABALHO_VNC_V1.md`, `docs/REGRAS_LEGENDA_VNC_V1.md`.
 
-- Vídeo longo, norma atual: `docs/10_VIDEOS_LONGOS_V2.md`, `docs/11_REGRAS_UNIVERSAIS_VIDEOS_LONGOS.md`; spec integral `docs/MASTER_PRODUCTION_SYSTEM_V2_0.md` no repo de render; projeto: `claude/MASTER_PRODUCTION_SYSTEM_V2_0_COMPLETO.txt`.
+- Vídeo longo, norma atual: `docs/10_VIDEOS_LONGOS_V2.md`, `docs/11_REGRAS_UNIVERSAIS_VIDEOS_LONGOS.md`; spec integral `docs/MASTER_PRODUCTION_SYSTEM_V2_0.md` no repo de render; projeto: `claude/MASTER_V2_RESUMO_OPERACIONAL_20261209.txt`.
 
 ## HISTÓRICOS (não usar como estado)
 - Fase E01/E02 e PRs DRAFT: `HANDOFF_COMPLETO_20261120`, `EVIDENCIAS_E_PRs_20261120`, `MAPA_12_CENAS*`, `claude/AUDITORIA_MOTOR_20261120`, `claude/E02_ENTREGA_20261121`, `claude/HISTORICO_E01_CHECKPOINT_20261120`.
