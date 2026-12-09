@@ -149,3 +149,8 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 - Instagram: armado por 3 lembretes às 18:00 BRT de cada dia (publicar_em 02:00Z do dia seguinte); conferir o permalink de cada um depois. Nenhum publicado ainda.
 - Ao publicar, mover pasta ORANDO 3, 4, 5 de ESTOQUE para POSTADOS (o organizador do Drive não conhece ids ORANDO).
 - (09/12 12:40) Instagram FORA 10: workflow concluído com sucesso, permalink https://www.instagram.com/reel/Dgu2KVhK8ZD/ (visto no log do workflow). Gatilho instagram neutralizado.
+
+## HISTÓRIA NO CHÃO EP2 (Davi e Golias): regra de recortes (09/12/2026, dono: "Vamos testar")
+- Estilo = gravuras/pinturas de domínio público com 2.5D (igual ao EP1), narração Chatterbox aprovada (15 min 08 s).
+- Regra de teste aprovada: de 2 a 3 recortes DIFERENTES por gravura grande (câmera/enquadramento distintos), nunca o mesmo quadro duas vezes e nunca dois recortes seguidos da mesma prancha. Meta 75–90 planos: ~60 por recortes + 15–30 de novas obras (Wellcome, Cleveland, Doré, Hoet, Merian, Luyken). Teste: se o QA de repetição reprovar, voltar a pedir decisão.
+- Próximo: rodada 4 de busca de arte; depois alinhamento por palavra e planos por bloco com QA de rostos. NÃO publicar sem liberação específica.
