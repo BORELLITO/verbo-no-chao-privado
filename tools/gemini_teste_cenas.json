@@ -1,26 +1,20 @@
 [
  {
-  "id": "C5_saul",
-  "direcao": "Narre em português do Brasil, voz masculina grave e sóbria, ritmo contínuo e firme de narrador de documentário, fluido, sem arrastar; nas falas citadas, entonação de fala natural. Sem teatralidade.",
-  "texto": "Alguém conta a Saul o que Davi anda dizendo. E o rei o manda chamar. Davi diz ao rei: ninguém desanime por causa desse homem. O teu servo irá, e lutará contra esse filisteu. Saul responde o que qualquer um responderia: você não pode. Você é um rapaz. Ele é guerreiro desde a mocidade. Então Davi conta ao rei a razão que dá para ir. Quando eu apascentava as ovelhas do meu pai, e vinha um leão, ou um urso, e levava uma ovelha do rebanho, eu saía atrás dele, o feria, e livrava a ovelha da boca dele. E, se se levantava contra mim, eu o agarrava pela barba, e o ferindo, o matava. O teu servo matou o leão e o urso. E este filisteu será como um deles. E ele diz por quê. O Senhor, que me livrou da pata do leão e da pata do urso, me livrará da mão deste filisteu. Repare no que Davi faz. Ele não fala de si como herói. Fala do que viveu, e a quem atribui ter sobrevivido. Saul cede: vai, e o Senhor seja contigo. E então Saul faz o que um rei faria. Veste Davi com a sua própria armadura. Capacete de bronze. Couraça. Prende a espada sobre a roupa. Davi tenta andar. Não consegue. O texto diz o motivo: ele nunca tinha experimentado aquilo. Ele tira tudo. O texto dá só o motivo que ele mesmo dá: não estava acostumado. Pega o cajado. Escolhe cinco pedras lisas no ribeiro, e as põe na bolsa de pastor. Com a funda na mão, se aproxima do filisteu. Hoje, a funda parece uma arma de criança. Mas o texto, em outro livro, mostra o contrário. Em Juízes 20, setecentos homens canhotos, de Benjamim, atiravam uma pedra num fio de cabelo e não erravam. A funda era arma de guerra.",
-  "palavras": 309
+  "id": "V1_diga",
+  "prompt": "Diga em português do Brasil, com voz masculina grave, solene e lenta: \"Durante quarenta dias, duas vezes por dia, um homem gritou de um lado do vale. De manhã. E de tarde. Os filisteus acamparam entre Socó e Azeca.\"",
+  "texto": "Durante quarenta dias, duas vezes por dia, um homem gritou de um lado do vale. De manhã. E de tarde. Os filisteus acamparam entre Socó e Azeca.",
+  "palavras": 27
  },
  {
-  "id": "C7_outros_textos",
-  "direcao": "Narre em português do Brasil, voz masculina grave e sóbria, ritmo claro e explicativo, como quem apresenta referências com precisão. Sem teatralidade.",
-  "texto": "O texto de 1 Samuel conta o que aconteceu. Outros textos ajudam a entender. No capítulo anterior, Samuel já tinha ungido Davi, no meio dos irmãos. E o texto diz que, daquele dia em diante, o Espírito do Senhor desceu sobre ele. Isso não é dito de novo no capítulo 17. Muitos leitores ligam as duas cenas. O próprio capítulo 17 não faz essa ligação. O Salmo 144 começa com palavras atribuídas a Davi: bendito seja o Senhor, minha rocha, que ensina as minhas mãos para a peleja, e os meus dedos para a guerra. O salmo não fala de Golias, mas mostra como Davi entendia o que sabia fazer: não era só dele. Em Hebreus 11, Davi aparece numa lista de nomes que, pela fé, venceram reinos. O que une esses nomes, no texto, é a fé, não a força. E o mesmo capítulo lista também quem sofreu, e não viu livramento. E agora, a segunda promessa. Em 2 Samuel 21, o texto diz que Elanã, de Belém, matou Golias, de Gate. Já 1 Crônicas 20 diz que Elanã matou Lami, irmão de Golias. Estudiosos propõem explicações diferentes, e nenhuma é consenso. O texto, por si, não resolve. E eu prefiro te dizer isso a fingir que resolve. Uma última coisa. O texto não promete que todo gigante cai. Ele conta que, naquele dia, em nome do Senhor, naquele vale, Davi venceu. E diz por quê, nas palavras do próprio Davi: para que toda a terra saiba que há Deus em Israel.",
-  "palavras": 253
+  "id": "V2_puro",
+  "prompt": "Durante quarenta dias, duas vezes por dia, um homem gritou de um lado do vale. De manhã. E de tarde. Os filisteus acamparam entre Socó e Azeca.",
+  "texto": "Durante quarenta dias, duas vezes por dia, um homem gritou de um lado do vale. De manhã. E de tarde. Os filisteus acamparam entre Socó e Azeca.",
+  "palavras": 27
  },
  {
-  "id": "C8_onde",
-  "direcao": "Narre em português do Brasil, voz masculina grave e sóbria, ritmo calmo e honesto, como quem admite o que não sabe. Sem teatralidade.",
-  "texto": "O texto situa tudo em lugares com nome: Socó, Azeca, o vale de Elá, em Judá, a sudoeste de Jerusalém. A região é conhecida, e hoje se visita. Mas o ponto exato do encontro, o texto não marca. Prefiro te dizer isso a vender uma certeza.",
-  "palavras": 46
- },
- {
-  "id": "C9_fecho",
-  "direcao": "Narre em português do Brasil, voz masculina grave, sóbria e reflexiva, ritmo lento, com pausa antes da pergunta final e tom de convite sereno no convite à inscrição. Sem teatralidade.",
-  "texto": "Volte à primeira cena. Quarenta dias de um grito, de manhã e de tarde. E um exército inteiro que ouvia, e se calava. Davi não era o que o vale esperava. Era o que, ao ouvir aquele homem, viu nele uma afronta ao Deus vivo. Agora uma pergunta, e ela é para você: qual é a voz que mais tem falado alto na sua vida, ultimamente? E o que você tem respondido? Se quiser, conte nos comentários. Inscreva-se no canal para o próximo episódio.",
-  "palavras": 84
+  "id": "V3_notas",
+  "prompt": "### DIRECTOR'S NOTES\nStyle: deep, solemn and sober male documentary narrator, slow pace, Brazilian Portuguese.\n\n### TRANSCRIPT\nDurante quarenta dias, duas vezes por dia, um homem gritou de um lado do vale. De manhã. E de tarde. Os filisteus acamparam entre Socó e Azeca.",
+  "texto": "Durante quarenta dias, duas vezes por dia, um homem gritou de um lado do vale. De manhã. E de tarde. Os filisteus acamparam entre Socó e Azeca.",
+  "palavras": 27
  }
 ]

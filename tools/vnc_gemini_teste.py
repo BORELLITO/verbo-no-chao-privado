@@ -34,8 +34,8 @@ def main():
     OUT.mkdir(exist_ok=True)
     rel = {"modelo": MODELO, "voz": VOZ, "amostras": []}
     for k, c in enumerate(CENAS):
-        if k: time.sleep(45)
-        prompt = c["direcao"] + " Não leia estas instruções, leia apenas o texto a seguir.\n\n" + c["texto"]
+        if k: time.sleep(30)
+        prompt = c.get("prompt") or (c["direcao"] + " Não leia estas instruções, leia apenas o texto a seguir.\n\n" + c["texto"])
         st, d = chamar(chave, prompt)
         item = {"cena": c["id"], "palavras": c["palavras"], "http": st, "erro": d.get("erro", "")}
         if st == 200:
