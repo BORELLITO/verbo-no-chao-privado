@@ -29,7 +29,7 @@ jobs:
           test -f out/relatorio.json || echo "{}" > out/relatorio.json
       - name: Conferencia por Whisper (gratuito)
         run: |
-          git fetch -q origin gemini-teste && git checkout -q origin/gemini-teste -- out || true
+          mv out out_novo; git fetch -q origin gemini-teste && git checkout -q origin/gemini-teste -- out || mkdir -p out; cp -rf out_novo/. out/
           pip install -q faster-whisper
           python3 tools/vnc_stt_teste.py || true
       - name: Grava so na branch gemini-teste

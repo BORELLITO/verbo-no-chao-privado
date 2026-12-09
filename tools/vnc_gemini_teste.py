@@ -36,8 +36,11 @@ def main():
     for k, c in enumerate(CENAS):
         if k: time.sleep(30)
         prompt = c.get("prompt") or (c["direcao"] + " Não leia estas instruções, leia apenas o texto a seguir.\n\n" + c["texto"])
-        st, d = chamar(chave, prompt, c.get("modelo", MODELO))
-        item = {"cena": c["id"], "modelo": c.get("modelo", MODELO), "palavras": c["palavras"], "http": st, "erro": d.get("erro", "")}
+        mod = c.get("modelo", MODELO)
+        st, d = chamar(chave, prompt, mod)
+        if st == 429 and c.get("modelo_alt"):
+            time.sleep(5); mod = c["modelo_alt"]; st, d = chamar(chave, prompt, mod)
+        item = {"cena": c["id"], "modelo": mod, "palavras": c["palavras"], "http": st, "erro": d.get("erro", "")}
         if st == 200:
             try:
                 parte = d["candidates"][0]["content"]["parts"][0]["inlineData"]
@@ -52,10 +55,11 @@ def main():
                     seg = len(dados) / 2 / 24000
                 item.update({"arquivo": arq.name, "segundos": round(seg, 1), "palavras_por_min": round(c["palavras"] / seg * 60)})
             except Exception as e:
-                item["erro"] = "resposta sem audio: " + type(e).__name__
+                try: fr = d["candidates"][0].get("finishReason", "")
+                except Exception: fr = "?"
+                item["erro"] = "resposta sem audio: " + type(e).__name__ + " finishReason=" + str(fr) + " feedback=" + json.dumps(d.get("promptFeedback", ""), ensure_ascii=False)[:200]
         rel["amostras"].append(item)
-        prox = CENAS[k + 1].get("modelo", MODELO) if k + 1 < len(CENAS) else None
-        if st in (429, 403) and prox == c.get("modelo", MODELO): break
+        if st in (429, 403): break
     (OUT / "relatorio.json").write_text(json.dumps(rel, ensure_ascii=False, indent=1), encoding="utf8")
     print(json.dumps(rel, ensure_ascii=False))
     return 0 if any(a.get("arquivo") for a in rel["amostras"]) else 1
