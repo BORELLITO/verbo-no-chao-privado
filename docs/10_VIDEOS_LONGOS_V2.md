@@ -1,7 +1,7 @@
 # 10 — HISTÓRIA NO CHÃO (vídeos longos): norma V2.0 adotada com registro de conflitos
 
 Data: 09/12/2026. Escopo: SÓ vídeos longos (quadro HISTÓRIA NO CHÃO). Os Shorts (DORES, FORA, ORANDO) seguem docs/00, 01, 02 e 09 sem mudança.
-Fonte: "VERBO NO CHÃO — MASTER PRODUCTION SYSTEM V2.0" (120 seções), enviada pelo dono em 09/12/2026. O texto integral está no projeto (claude/MASTER_V2_RESUMO_OPERACIONAL_20261209.txt traz o resumo operacional). Este arquivo NÃO duplica a spec: só diz o que vale, o que prevalece e o que está implementado.
+Fonte: "VERBO NO CHÃO — MASTER PRODUCTION SYSTEM V2.0" (120 seções), enviada pelo dono em 09/12/2026. O texto integral está em `docs/MASTER_PRODUCTION_SYSTEM_V2_0.md` no repo BORELLITO/historia-no-chao-render (main) e no projeto Claude (`claude/MASTER_PRODUCTION_SYSTEM_V2_0_COMPLETO.txt`). Regras universais atuais: `docs/11_REGRAS_UNIVERSAIS_VIDEOS_LONGOS.md`. Este arquivo NÃO duplica a spec: só diz o que vale, o que prevalece e o que está implementado.
 
 ## 1. Hierarquia (V2.0 seção 05) aplicada
 1. Segurança e lei. 2. Restrições e autorizações explícitas do dono. 3. Fidelidade bíblica. 4. Decisões já aprovadas. 5. Spec V2.0. 6. Regras antigas. Em conflito, vence o número menor.
@@ -35,7 +35,7 @@ A engenharia (código, docs, testes, memória): autônoma. B produção (candida
 | Hierarquia e conflitos | IMPLEMENTADO (este doc) | docs/10 |
 | Ledger de direitos por obra | IMPLEMENTADO; qa_longo --ledger bloqueia chapa sem ledger | voz/candidatas.py, voz/qa_longo.py |
 | Veto de imagem repetida | IMPLEMENTADO e TESTADO (3 testes unitários; rodado nos shots do EP1: acusa 20 repetições legadas, o que valida o detector) | render: voz/qa_longo.py (exit 6 = não renderizar) |
-| Mapa obra→cena→versículo | checagem IMPLEMENTADA (qa_longo --mapa); o mapa em si SÓ após as candidatas | falta construir |
+| Mapa de obras do EP2 (obra→cena→versículo) | IMPLEMENTADO e com gate: `voz/qa_mapa_obras.py` + workflow `hnc-qa-longo.yml` (CI verde); mapa em hnc/ep02_obras.json: 53 obras utilizáveis (+2 com nudez pendente) | render: hnc/ep02_obras.json |
 | QA de rosto em tamanho cheio | MANUAL (olho) | sem detector automático |
 | Glossário de pronúncia | IMPLEMENTADO como arquivo (9 nomes do EP2), pronúncia NÃO VERIFICADA (falta o dono ouvir) | render: hnc/glossario_pronuncia.json |
 | Mapa temporal da narração | PARCIAL (alinhamento por palavra existe no motor) | docs EP1 |
@@ -43,7 +43,7 @@ A engenharia (código, docs, testes, memória): autônoma. B produção (candida
 | Validação pós-merge | N/A (sem PR) | — |
 
 ## 6. Lacunas que mais pesam (ordem)
-1. Volume: ~30 chapas únicas vistas; faltam ~45–60 para 15 min sem repetir (ou planos mais longos, só com ok do dono).
+1. Volume: 53 obras utilizáveis (média ~17 s por obra); cenas 1, 2, 5 e 9 pobres de arte; decisão do dono pendente: nudez (2 obras) e proporção de fotos P&B.
 2. Checagem automática de repetição no plano (evita regressão do veto).
 3. Glossário de pronúncia e mapa obra→cena→versículo.
 

@@ -9,7 +9,7 @@ Antes de agir: (1) ler memória e instruções do projeto; (2) ler este arquivo,
 1. Este arquivo.
 2. `docs/01_ESTADO_ATUAL.md` — o que está pronto, pendente e NÃO VERIFICADO agora.
 3. Só se for produzir: `docs/09_RECEITA_UM_EPISODIO.md` (ordem única, tempos) e `docs/02_FLUXO_DE_PRODUCAO.md` (checklists, travas, lições).
-4. Só se for vídeo LONGO (HISTÓRIA NO CHÃO): `docs/10_VIDEOS_LONGOS_V2.md` (norma V2.0 + conflitos + estado).
+3b. Só se for vídeo LONGO (HISTÓRIA NO CHÃO): `docs/11_REGRAS_UNIVERSAIS_VIDEOS_LONGOS.md` (regras que valem para todo episódio) e `docs/10_VIDEOS_LONGOS_V2.md` (V2.0 + conflitos). Spec integral no repo historia-no-chao-render.
 4. Só se for mexer em código/segurança: `docs/03_AGENTES_E_PAPEIS.md`, `docs/04_TRAVAS_E_SEGURANCA.md`.
 5. `docs/05_REGRAS_DO_DONO.md` — regras permanentes (comunicação, estilo, publicação).
 6. `docs/06_MEMORIA_E_ECONOMIA_DE_TOKENS.md` — onde cada coisa vive e como gastar pouco.
@@ -19,7 +19,7 @@ Não precisa ler os `docs/*.md` antigos (PHASE_*, PILOT_*, E01_* em `docs/arquiv
 
 ## O projeto em 8 linhas
 - Canal cristão de Shorts, 4 redes (YouTube Shorts, Instagram, TikTok, Facebook), mesma capa e rótulo de IA nas 4; se não ficar igual, não posta.
-- Quadros: DORES DA VIDA (12:00 BRT, karaokê lilás) e FORA DO CONTEXTO (19:00 BRT, karaokê laranja); ORANDO COM O VERBO (a cada 2 dias, 21:00); HISTÓRIA NO CHÃO (vídeo longo, 1 por semana, só YouTube).
+- Quadros: DORES DA VIDA (19:00 BRT, karaokê lilás) e FORA DO CONTEXTO (12:00 BRT, karaokê laranja); ORANDO COM O VERBO (a cada 2 dias, 23:00); HISTÓRIA NO CHÃO (vídeo longo, 1 por semana, só YouTube).
 - 12 cenas de paisagem filmada REAL (Mixkit e Wikimedia/PD), 62–72 s, voz Johnes Bittar (ElevenLabs eleven_v4), tom cristão sóbrio, zero promessa milagrosa.
 - Ao dono: sempre QUADRO + número + título (nunca E01…E19). O mapa de ids está em `EPISODIOS.md`.
 - Produção por push de `run/*.json` em `main` (gatilhos), nunca por comando manual no meio.
