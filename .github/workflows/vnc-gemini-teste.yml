@@ -12,7 +12,7 @@ concurrency:
 jobs:
   teste:
     runs-on: ubuntu-24.04
-    timeout-minutes: 120
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
       - uses: actions/setup-python@v5
@@ -45,6 +45,21 @@ jobs:
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu || true
           pip install -q chatterbox-tts kokoro soundfile || true
           python3 tools/vnc_chatterbox_teste.py || true
+      - name: Narracao completa com voz aberta (Chatterbox, sem cota)
+        timeout-minutes: 300
+        run: |
+          python3 -c "import json,sys;c=json.load(open('tools/narracao_aberta.json'));sys.exit(0 if c.get('ativo') else 1)" || exit 0
+          mkdir -p out
+          python3 - <<'PY'
+          import wave
+          w = wave.open("/tmp/prev/out/estilo_E3_cronista.wav", "rb")
+          n = int(w.getframerate() * 12); d = w.readframes(n)
+          o = wave.open("out/ref_cronista.wav", "wb"); o.setparams((w.getnchannels(), w.getsampwidth(), w.getframerate(), 0, "NONE", "not compressed")); o.writeframes(d); o.close()
+          PY
+          sudo apt-get install -y -q espeak-ng > /dev/null 2>&1 || true
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu || true
+          pip install -q chatterbox-tts faster-whisper soundfile || true
+          python3 tools/vnc_narracao_aberta.py || true
       - name: Conferencia por Whisper (gratuito)
         run: |
           mv out out_novo; git fetch -q origin gemini-teste && git checkout -q origin/gemini-teste -- out || mkdir -p out; cp -rf out_novo/. out/
