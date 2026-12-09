@@ -16,7 +16,7 @@ Criado em 09/12/2026 por pedido do dono: toda regra decidida aqui vale para o v�
 6. Voz do longo: gratuita (Chatterbox); narração aprovada não se regenera por erro visual; ElevenLabs só com ok do dono.
 7. Legenda v4, cartão final 14 s, transições de cinema, sincronia por palavra, 2.5D com profundidade (`docs/…REGRAS_HNC_MOTOR_V1` no projeto).
 8. Zero gasto, zero publicação/agendamento/merge sem liberação específica; aprovação final do vídeo é do dono, assistindo; mídia não vista/ouvida = NÃO VERIFICADO.
-9. ÁUDIO GLOBAL (V2.0 §71/81): música e ambiência numa timeline única; nunca reiniciar nos limites de bloco; conferir junções. (Hoje o motor reinicia por bloco: corrigir antes do render do EP2, ver docs/10 §6b.)
+9. ÁUDIO GLOBAL (V2.0 §71/81): música e ambiência numa timeline única; nunca reiniciar nos limites de bloco; conferir junções. (IMPLEMENTADO 09/12: `voz/audio_global.py` no repo de render faz mix único a -16 LUFS e fatia por bloco; falta usá-lo no render do EP2 e ouvir as junções.)
 10. IA declarada (V2.0 §109): voz sintética e imagens animadas 2.5D registradas e declaradas no upload; reconstituição nunca apresentada como gravação real.
 11. Tradução bíblica registrada por episódio (edição, licença); citação literal ≠ paráfrase.
 12. Aprovação vinculada à versão: aprovar = hash do arquivo + data em docs/01; mudou o arquivo, a aprovação caduca.

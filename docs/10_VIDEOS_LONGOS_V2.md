@@ -50,7 +50,7 @@ A engenharia (código, docs, testes, memória): autônoma. B produção (candida
 ## 6b. Lacunas achadas na leitura integral da V2.0 (auditoria 09/12, sem maquiagem)
 | Seção V2.0 | Exigência | Estado real | Ação |
 |---|---|---|---|
-| 71, 81 | trilha/ambiência contínua, sem reiniciar nos limites de bloco | NÃO atende: a trilha reinicia por bloco com offset (REGRAS_HNC §6) | corrigir ANTES de renderizar o EP2: timeline sonora global (loop contínuo com crossfade) |
+| 71, 81 | trilha/ambiência contínua, sem reiniciar nos limites de bloco | MÓDULO PRONTO (voz/audio_global.py, 17 testes, CI verde); scripts audio_proto_bN antigos ainda reiniciam por bloco | corrigir ANTES de renderizar o EP2: timeline sonora global (loop contínuo com crossfade) |
 | 109 | registrar e declarar uso de IA (voz sintética Chatterbox, imagens animadas 2.5D) | NÃO VERIFICADO para o longo; dono ainda não decidiu rótulo | no upload marcar conteúdo alterado/sintético; registrar no ledger |
 | 14, 22, 61 | tradução bíblica aprovada, registrada com edição e licença | NÃO VERIFICADO: não achei registro explícito da tradução do EP2 | confirmar com o dono/roteiro antes de citar versículo na tela |
 | 70 | referência -16 a -14 LUFS, true peak -1 dBTP | mix medido ~-17,7 LUFS (narração) | medir no final e decidir com o dono; spec diz adaptar |
