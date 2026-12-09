@@ -10,8 +10,8 @@ VOZ = "Charon"
 CENAS = json.loads((Path(__file__).parent / "gemini_teste_cenas.json").read_text(encoding="utf8"))
 
 
-def chamar(chave, prompt):
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODELO}:generateContent"
+def chamar(chave, prompt, modelo=MODELO):
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
     corpo = {"contents": [{"parts": [{"text": prompt}]}],
              "generationConfig": {"responseModalities": ["AUDIO"],
                                   "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOZ}}}}}
@@ -36,8 +36,8 @@ def main():
     for k, c in enumerate(CENAS):
         if k: time.sleep(30)
         prompt = c.get("prompt") or (c["direcao"] + " Não leia estas instruções, leia apenas o texto a seguir.\n\n" + c["texto"])
-        st, d = chamar(chave, prompt)
-        item = {"cena": c["id"], "palavras": c["palavras"], "http": st, "erro": d.get("erro", "")}
+        st, d = chamar(chave, prompt, c.get("modelo", MODELO))
+        item = {"cena": c["id"], "modelo": c.get("modelo", MODELO), "palavras": c["palavras"], "http": st, "erro": d.get("erro", "")}
         if st == 200:
             try:
                 parte = d["candidates"][0]["content"]["parts"][0]["inlineData"]
@@ -54,7 +54,8 @@ def main():
             except Exception as e:
                 item["erro"] = "resposta sem audio: " + type(e).__name__
         rel["amostras"].append(item)
-        if st in (429, 403): break
+        prox = CENAS[k + 1].get("modelo", MODELO) if k + 1 < len(CENAS) else None
+        if st in (429, 403) and prox == c.get("modelo", MODELO): break
     (OUT / "relatorio.json").write_text(json.dumps(rel, ensure_ascii=False, indent=1), encoding="utf8")
     print(json.dumps(rel, ensure_ascii=False))
     return 0 if any(a.get("arquivo") for a in rel["amostras"]) else 1

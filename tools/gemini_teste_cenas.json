@@ -1,20 +1,23 @@
 [
  {
-  "id": "V1_diga",
-  "prompt": "Diga em português do Brasil, com voz masculina grave, solene e lenta: \"Durante quarenta dias, duas vezes por dia, um homem gritou de um lado do vale. De manhã. E de tarde. Os filisteus acamparam entre Socó e Azeca.\"",
-  "texto": "Durante quarenta dias, duas vezes por dia, um homem gritou de um lado do vale. De manhã. E de tarde. Os filisteus acamparam entre Socó e Azeca.",
-  "palavras": 27
+  "id": "M1_lite",
+  "modelo": "gemini-3.8-flash-lite-tts",
+  "prompt": "Durante quarenta dias, duas vezes por dia, um homem gritou de um lado do vale. De manhã. E de tarde. Os filisteus acamparam entre Socó e Azeca, no vale de Elá. O gigante de Gate se chamava Golias. Jessé enviou Davi, o filho de Elanã, com pães e queijos para Eliabe.",
+  "texto": "Durante quarenta dias, duas vezes por dia, um homem gritou de um lado do vale. De manhã. E de tarde. Os filisteus acamparam entre Socó e Azeca, no vale de Elá. O gigante de Gate se chamava Golias. Jessé enviou Davi, o filho de Elanã, com pães e queijos para Eliabe.",
+  "palavras": 51
  },
  {
-  "id": "V2_puro",
-  "prompt": "Durante quarenta dias, duas vezes por dia, um homem gritou de um lado do vale. De manhã. E de tarde. Os filisteus acamparam entre Socó e Azeca.",
-  "texto": "Durante quarenta dias, duas vezes por dia, um homem gritou de um lado do vale. De manhã. E de tarde. Os filisteus acamparam entre Socó e Azeca.",
-  "palavras": 27
+  "id": "M2_31prev",
+  "modelo": "gemini-3.1-flash-tts-preview",
+  "prompt": "Durante quarenta dias, duas vezes por dia, um homem gritou de um lado do vale. De manhã. E de tarde. Os filisteus acamparam entre Socó e Azeca, no vale de Elá. O gigante de Gate se chamava Golias. Jessé enviou Davi, o filho de Elanã, com pães e queijos para Eliabe.",
+  "texto": "Durante quarenta dias, duas vezes por dia, um homem gritou de um lado do vale. De manhã. E de tarde. Os filisteus acamparam entre Socó e Azeca, no vale de Elá. O gigante de Gate se chamava Golias. Jessé enviou Davi, o filho de Elanã, com pães e queijos para Eliabe.",
+  "palavras": 51
  },
  {
-  "id": "V3_notas",
-  "prompt": "### DIRECTOR'S NOTES\nStyle: deep, solemn and sober male documentary narrator, slow pace, Brazilian Portuguese.\n\n### TRANSCRIPT\nDurante quarenta dias, duas vezes por dia, um homem gritou de um lado do vale. De manhã. E de tarde. Os filisteus acamparam entre Socó e Azeca.",
-  "texto": "Durante quarenta dias, duas vezes por dia, um homem gritou de um lado do vale. De manhã. E de tarde. Os filisteus acamparam entre Socó e Azeca.",
-  "palavras": 27
+  "id": "M3_25pro",
+  "modelo": "gemini-2.5-pro-preview-tts",
+  "prompt": "Durante quarenta dias, duas vezes por dia, um homem gritou de um lado do vale. De manhã. E de tarde. Os filisteus acamparam entre Socó e Azeca, no vale de Elá. O gigante de Gate se chamava Golias. Jessé enviou Davi, o filho de Elanã, com pães e queijos para Eliabe.",
+  "texto": "Durante quarenta dias, duas vezes por dia, um homem gritou de um lado do vale. De manhã. E de tarde. Os filisteus acamparam entre Socó e Azeca, no vale de Elá. O gigante de Gate se chamava Golias. Jessé enviou Davi, o filho de Elanã, com pães e queijos para Eliabe.",
+  "palavras": 51
  }
 ]
