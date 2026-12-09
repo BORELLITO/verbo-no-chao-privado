@@ -18,6 +18,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Recupera audios anteriores
+        run: |
+          mkdir -p /tmp/prev
+          git fetch -q origin gemini-teste && git archive origin/gemini-teste out | tar -x -C /tmp/prev || true
       - name: Amostras de voz
         env:
           GEMINI_API_KEY_VNC: ${{ secrets.GEMINI_API_KEY_VNC }}
@@ -34,6 +38,7 @@ jobs:
       - name: Vozes abertas (Chatterbox e Kokoro, gratuitas)
         timeout-minutes: 60
         run: |
+          python3 -c "import json,sys;c=json.load(open('tools/vozes_abertas_cenas.json'));sys.exit(0 if c['chatterbox'] or c['kokoro'] else 1)" || exit 0
           git fetch -q origin gemini-teste && git show origin/gemini-teste:out/teste_Charon_M2_31prev.wav > /tmp/ref.wav 2>/dev/null || true
           mkdir -p out && cp -n /tmp/ref.wav out/teste_Charon_M2_31prev.wav || true
           sudo apt-get install -y -q espeak-ng > /dev/null 2>&1 || true

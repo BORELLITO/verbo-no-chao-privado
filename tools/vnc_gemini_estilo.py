@@ -57,8 +57,13 @@ def main():
     if not chave or not CENAS: print("nada a fazer"); return 0
     OUT.mkdir(exist_ok=True)
     rel = []
+    ant = Path("/tmp/prev/out")
+    feitas = 0
     for k, c in enumerate(CENAS):
-        if k: time.sleep(30)
+        if (ant / f"estilo_{c['id']}.wav").exists():
+            rel.append({"cena": c["id"], "pulada": "ja existe na branch"}); continue
+        if feitas: time.sleep(30)
+        feitas += 1
         st, d = chamar(chave, c)
         item = {"cena": c["id"], "modelo": c["modelo"], "http": st, "erro": d.get("erro", "")}
         if st == 200:
