@@ -3,7 +3,7 @@ name: VNC teste de voz Gemini (isolado)
 on:
   push:
     branches: ["main"]
-    paths: ["run/gemini_teste.json", "run/edge_teste.json"]
+    paths: ["run/gemini_teste.json"]
 permissions:
   contents: write
 concurrency:
