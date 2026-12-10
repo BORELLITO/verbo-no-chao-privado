@@ -10,7 +10,7 @@ Criado em 09/12/2026 por pedido do dono: toda regra decidida aqui vale para o v�
 ## 2. Regras universais (todas valem para o vídeo inteiro, todos os blocos, todos os episódios)
 1. IMAGEM ÚNICA: cada chapa/obra aparece uma vez; recorte, enquadramento ou impressão diferente da mesma chapa = mesma imagem; vinhetas de uma prancha só com ok do dono. (Dono, 09/12 17:00.)
 2. VER antes de decidir: folha de contato + Read; metadado de API não aprova obra; rosto/mão em tamanho cheio antes de renderizar.
-3. Rosto visível em plano com figuras (terço superior/médio); sem nudez (obra com nudez = FLAG até decisão do dono). Sem fotos P&B (decisão do dono, 09/12, EP2; vale para os próximos até o dono dizer o contrário): fotos só coloridas; gravura e pintura seguem permitidas.
+3. Rosto visível em plano com figuras (terço superior/médio); sem nudez (obra com nudez = FLAG até decisão do dono). Sem fotos P&B (decisão do dono, 09/12, EP2; vale para os próximos até o dono dizer o contrário): fotos só coloridas; gravura e pintura seguem permitidas. Gravuras renascentistas trazem nudez heroica (torsos nus, figuras nuas ao fundo): inspecionar SEMPRE em tamanho cheio antes de aprovar; recorte obrigatório fica registrado no mapa de obras e vale no render.
 4. Direitos por obra: licença confirmada na página do acervo; licença incerta ("PD?") fica FORA; CC BY exige crédito na descrição (ex.: Wellcome CC BY 4.0).
 5. Fidelidade bíblica: toda cena mapeada a versículos; só entra arte que ilustra o texto narrado; revisor independente antes da voz/render.
 6. Voz do longo: gratuita (Chatterbox); narração aprovada não se regenera por erro visual; ElevenLabs só com ok do dono.
