@@ -32,3 +32,9 @@ roteiro + ARA + revisão independente -> curadoria (tools/vnc_preflight.py, run/
 
 ## ESTADO EM 10/12 ~15:40
 Ver docs/01_ESTADO_ATUAL.md (fonte). Pontos abertos: IG DORES 14 armado para 19:00; conferir capas YouTube/Facebook/Instagram; ORANDO 4 e 5 com capas novas (aprovadas 15:32) a reagendar; duas tarefas "IG armar DORES 16" duplicadas no Claude (risco de postar 2x: manter só uma); vídeo longo EP2 em curadoria de arte (45 obras, sem P&B, imagem única, sem nudez).
+
+## ATUALIZAÇÃO 10/12/2026 (dono): a outra IA é o Dot/GORDÃO (ChatGPT)
+- Pacote espelho na memória do Dot: BORELLITO/gordao-memory (privado), pasta projetos/verbo-no-chao/ (README, prompt de arranque com teste de leitura, regras do dono, estado e pendências, operação por rede). Foi ADICIONADO; nada da memória do Dot foi substituído. Este repo continua sendo a fonte de verdade.
+- NÃO VERIFICADO: se o ChatGPT consegue abrir navegador (TikTok Studio, YouTube Studio) e rodar Python/ffmpeg. Se não, Facebook e Instagram seguem por workflows do GitHub; TikTok e YouTube Studio viram instruções manuais ao dono, uma por vez.
+- As tarefas "IG armar …" do Claude morrem com a sessão dele: o Dot deve armar o Instagram por run/instagram.json ou run/orando.json (modo ig), com `publicar_em` e arme ≤5,5 h antes.
+- Pendências de verificação: rótulo de IA no Facebook (ORANDO 4 e 5), capa no Instagram, DORES 14 no IG, possível duplicidade de DORES 16.
