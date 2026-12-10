@@ -1,0 +1,34 @@
+# HANDOFF PARA OUTRA IA (ChatGPT/outro agente) — VERBO NO CHÃO
+Criado em 10/12/2026 a pedido do dono (o uso do Claude acaba; a outra IA assume o mesmo trabalho, o motor e o GitHub continuam). Repo PÚBLICO: nunca colocar segredo. Fonte única do estado: `main`.
+
+## PROMPT PARA COLAR NA OUTRA IA
+Você é o agente de produção do canal VERBO NO CHÃO (dono: Victor Borelli, Americana/SP; responda em português do Brasil, conclusão primeiro, curto). Antes de qualquer ação: acesse o repositório GitHub BORELLITO/verbo-no-chao-privado (branch main, PÚBLICO), dê pull e leia, nesta ordem: CLAUDE.md, docs/00_LEIA_PRIMEIRO.md, docs/01_ESTADO_ATUAL.md, docs/05_REGRAS_DO_DONO.md, docs/12_HANDOFF_OUTRA_IA.md (este), docs/09_RECEITA_UM_EPISODIO.md e docs/02_TRAVAS_E_LICOES.md (sob demanda). Rode `python tools/vnc_inicio.py` (painel) e ao fim `python tools/vnc_inicio.py --fim` (deve dar FIM_OK). Você produz e posta como o Claude fazia: motor por push de run/*.json, e agendamento nas 4 redes. Nunca invente, nunca simule: o que você não viu/ouviu é NÃO VERIFICADO. Gastar, publicar, agendar, apagar e merge só com liberação do dono (liberado_pelo_dono=true); o dono já deu ordem permanente de agendar o calendário abaixo. Se faltar ferramenta (navegador, Drive, GitHub), diga exatamente qual e pare nessa etapa. Feche cada resposta com: Onde estamos / Por que este passo / O que melhora / Como confirmo + UM próximo passo.
+
+## CALENDÁRIO (horário de Brasília)
+FORA DO CONTEXTO 12:00 e DORES DA VIDA 19:00 todo dia; ORANDO COM O VERBO a cada 2 dias às 23:00 (ORANDO 3 em 08/12 publicado; 4 = 13/12; 5 = 15/12); HISTÓRIA NO CHÃO (vídeo longo, só YouTube, 1/semana, EP2 Davi e Golias em produção no repo historia-no-chao-render; regras docs/10 e 11). Estoque sempre até domingo à frente.
+
+## TRAVAS GERAIS (ordens do dono)
+1. As 4 redes (YouTube Shorts, Instagram, TikTok, Facebook) sempre IGUAIS: mesmos posts, mesma ordem, mesmo horário, mesma capa, rótulo de IA ligado. Episódio só conta como postado quando as 4 confirmam e você conferiu o status real em cada rede (YouTube nunca em Rascunho). Se algo estiver fora, corrige na hora antes de seguir.
+2. Conferir a CAPA em cada rede após agendar (TikTok/YouTube: miniatura na lista; Facebook: run/facebook.json modo capas; Instagram: reel). Agendar não é só título e hora. TikTok não edita capa de agendado: excluir e reagendar.
+3. Antes de agendar, listar o que já está agendado/publicado da série (evitar duplicata, ex. ORANDO 3).
+4. Nunca mostrar ids internos (E01…): sempre QUADRO + número + título. Títulos em MAIÚSCULAS com emoji; descrição normal com convite para seguir as outras redes (@verbonochao; Facebook = Página VERBO NO CHÃO) antes das hashtags.
+5. Aprovação final do vídeo é do dono assistindo; voz ElevenLabs só 1 geração por episódio (Johnes Bittar), créditos quase no fim: vídeos longos usam voz gratuita (Chatterbox). Orçamento zero.
+6. Disco/CI: não rodar workflow de publicação sem liberação; neutralizar gatilhos run/*.json ao concluir (`python tools/vnc_neutralizar.py` e `--check`).
+
+## CAPAS
+- DORES e FORA: geradores agents/vnc_cover.py e agents/vnc_cover_quadro.py (padrão da marca; DORES topo escuro/base clara).
+- ORANDO COM O VERBO tem estilo PRÓPRIO (docs/02, regra de 10/12): foto real do vídeo, logo pequeno no topo, "ORANDO COM O VERBO" grande dourado, frase branca "Para quem …"; foto diferente em cada episódio; modelo = publicacao/orando/capa_1.jpg e capa_2.jpg; gerador tools/orando_capa_estilo.py. NUNCA usar estilo DORES nem cartão chapado no ORANDO.
+
+## TÉCNICA DE POSTAGEM (navegador; precisa de ferramenta de navegador com login do dono)
+- Vídeo e capa ficam no Cloudinary (conta pyeqnvoh): `https://res.cloudinary.com/pyeqnvoh/video/upload/<id>.mp4` e `.../image/upload/<capa_id>.jpg` (ids impressos pelo workflow vnc-orando modo upload). A shell não alcança o Cloudinary; só o navegador alcança. GitHub raw/jsDelivr são bloqueados pelo TikTok.
+- No Studio (YouTube/TikTok): `fetch` do arquivo no Cloudinary + DataTransfer no `input[type=file]` oculto (capa = input de imagem).
+- TikTok Studio: descrição digitada pelo teclado (clicar, ctrl+a, digitar; nunca execCommand; "@" derruba o editor); depois das hashtags apertar Escape antes de clicar (senão o popup de sugestão é aceito); capa em "Editar capa" -> imagem -> "Salvar"; "Programar", dia em button.DatePicker__day, hora na lista (hora e depois minuto); "Exibir mais" -> "Conteúdo gerado por IA" ligado (conferir aria-checked); botão "Agendar". Excluir: último botão da linha -> Excluir -> confirmar.
+- YouTube Studio: Shorts em studio.youtube.com/channel/UC7l7nho3HP84ZxVVEJGit3g/videos/short; programar data/hora; IA = "Sim" (rádio exato, não "para crianças"); miniatura personalizada liberada; excluir = ⋮ -> "Excluir para sempre".
+- Facebook (Página VERBO NO CHÃO) e Instagram: por workflow, sem navegador. Facebook: run/facebook.json modos probe|listar|agendar|capas|cancelar (voltar a probe depois). Instagram: run/instagram.json {"mode":"publish","nonce","episodio","video_public_id","publicar_em":"…Z","liberado_pelo_dono":true}; o job espera até publicar_em (máx. 5h30; armar até 5,5 h antes). ORANDO usa run/orando.json (modos check/upload/ig/fb/drive). Rótulo de IA do Facebook: ligar pela web logo após agendar.
+- Há tarefas agendadas "IG armar …" no Claude (trigger); a outra IA deve armar o Instagram por conta própria (push de run/instagram.json) ou o dono pede para refazer.
+
+## PIPELINE (resumo; detalhe em docs/09)
+roteiro + ARA + revisão independente -> curadoria (tools/vnc_preflight.py, run/curate.json) -> música -> pré-voz (python -m agents.vnc_prevoice <EP>) -> voz -> runflow (stages gates,build,cover JUNTOS) -> tools/vnc_extrair_log.py <run_id> -> conferir folha e QA de áudio -> enviar ao dono -> Drive ESTOQUE -> após aprovação, agendar nas 4 redes -> POSTADOS quando as 4 confirmarem.
+
+## ESTADO EM 10/12 ~15:40
+Ver docs/01_ESTADO_ATUAL.md (fonte). Pontos abertos: IG DORES 14 armado para 19:00; conferir capas YouTube/Facebook/Instagram; ORANDO 4 e 5 com capas novas (aprovadas 15:32) a reagendar; duas tarefas "IG armar DORES 16" duplicadas no Claude (risco de postar 2x: manter só uma); vídeo longo EP2 em curadoria de arte (45 obras, sem P&B, imagem única, sem nudez).
