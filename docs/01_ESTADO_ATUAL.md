@@ -197,3 +197,9 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 - DORES DA VIDA 15 — ONDE A ALMA ENCONTRA ABRIGO: publicado no Instagram, confirmação da API às 20h47 BRT: https://www.instagram.com/reel/Dg08Q8nzvMU/ (run 48900444933).
 - Ambos usaram os vídeos e capas cadastrados e o texto de Instagram do pacote oficial; pedido de rótulo de IA incluído. Exibição da capa, das legendas e do selo no app não reverificada visualmente nesta rodada. YouTube, TikTok e Facebook constavam como agendados; publicação nas três não reverificada aqui. Não marcar o lote como publicado nas quatro redes.
 - Gatilho do Instagram voltou a `probe`. Não reexecutar esses dois envios.
+
+## 12/12/2026 — Reposição no Instagram
+- Autorização específica do dono: repor os dois episódios de 12/12, exclusivamente no Instagram, na ordem 12h → 19h.
+- FORA DO CONTEXTO 13 — SEJA FORTE E CORAJOSO: publicado no Instagram às 20h00 BRT (confirmação da API, run 49037406479): https://www.instagram.com/reel/Dg3bp-ahdhB/. Público antes da reposição: YouTube https://www.youtube.com/shorts/qQwe9ylB-U0, TikTok às 12h https://www.tiktok.com/@verbonochao/video/7716990894850854165, Facebook https://www.facebook.com/reel/1605338681610988/.
+- DORES DA VIDA 16 — A NOITE DE CHORO: publicado no Instagram às 20h02 BRT (confirmação da API, run 49037567769): https://www.instagram.com/reel/Dg3b7A_hWoO/. Público antes da reposição: YouTube https://www.youtube.com/shorts/nPDHnzX-3v4, TikTok às 19h https://www.tiktok.com/@verbonochao/video/7717731762234756373, Facebook https://www.facebook.com/reel/1515957023732367/.
+- Ambos no ar nas quatro redes, na ordem correta; Instagram saiu mais tarde. Horário exato de YouTube/Facebook não reverificado. Capas oficiais enviadas e textos e rótulos de IA verificados diretamente nos dois Reels do Instagram. Gatilho Instagram restaurado para `probe`. Não repetir a reposição.
