@@ -21,3 +21,10 @@ Reprodução comparativa no código anterior. Suíte direcionada: 15 testes, inc
 2. Não neutralizar gatilhos de jobs com autorização pendente. Não rodar workflow de publicação para testar.
 3. Fazer revisão e rodar a suíte na versão de integração. Merge e primeiro teste real exigem as autorizações aplicáveis. Em teste real autorizado, conferir episódio, mídia, horário, link, capa e rótulo.
 4. Se a resposta for ambígua, consultar Studio/perfil e o job. Ausência de link no log não justifica repetir. A trava local não é um registro persistente anti-duplicação entre execuções distintas; não prometer deduplicação global.
+
+## Revisão ampliada
+
+- O teste de assinatura da logo usava um diretório fixo em `/tmp`: dois processos podiam ler uma sequência de quadros parcialmente renderizada ou de outro teste. Reproduzido em execução paralela, sem alteração da logo ou do gate de produção. O teste agora renderiza a referência em pasta temporária exclusiva e confere a alteração em cópia separada.
+- Comparação em checkout local, sem usar nenhuma publicação como teste: 15 casos direcionados passaram; duas verificações adicionais de autorização bloquearam acesso à API. A suíte ampliada, sem o teste lento de pré-voz, teve 488 aprovados, 4 pulados e nenhum erro após isolar a logo. Não interpretar os pulados como aprovados.
+- `tools/vnc_publisher.py` e `publicacao/calendario_v1.csv` ainda geram sugestões históricas de dois horários; não são fonte da grade atual nem da fila real. Não regenerar ou enviar os artefatos resultantes desta auditoria para a `main`.
+- `vnc_inicio.py --fim` sinalizou corretamente o gatilho do Instagram armado na `main`; permanecer pendente é o comportamento esperado para a publicação autorizada em andamento. O resumo do painel também mostrou observações históricas: verificar as seções datadas e o estado remoto antes de tratá-las como pendências vigentes.
