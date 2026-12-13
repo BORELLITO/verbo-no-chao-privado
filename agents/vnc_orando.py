@@ -106,8 +106,7 @@ def modo_ig(cfg):
         time.sleep(10)
     if estado != "FINISHED":
         raise OrandoError(f"container nao ficou pronto: {estado}")
-    mid = ig._call("POST", f"{ig_id}/media_publish", token, {"creation_id": cid})["id"]
-    info = ig._call("GET", mid, token, {"fields": "permalink,media_product_type"})
+    mid, info = ig.confirmar_container(cfg, token, ig_id, cid, sleep=time.sleep)
     return {"id": cfg["id"], "ig_media_id": mid, "permalink": info.get("permalink"), "tipo": info.get("media_product_type")}
 
 

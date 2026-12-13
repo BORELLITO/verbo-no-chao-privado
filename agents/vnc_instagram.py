@@ -7,7 +7,8 @@ Modos (run/instagram.json {"mode": ..., "nonce": ...}):
            (a API do Instagram nao agenda). Comeca ANTECEDENCIA_S antes para o video terminar de processar. Maximo MAX_ESPERA_S.
            Opcional: "dry_run": true = espera e valida mas NAO publica (ensaio).
 O token vem de IG_TOKEN (segredo do repo); nunca e impresso. Nada e publicado sem liberacao explicita."""
-import json, os, sys, time, urllib.parse, urllib.request, urllib.error
+import json, math, os, sys, time, urllib.parse, urllib.request, urllib.error
+from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -111,19 +112,16 @@ def publicar(token, cfg, opener=urllib.request.urlopen, sleep=time.sleep):
         sleep(10)
     if estado != "FINISHED":
         raise IGError(f"container nao ficou pronto: {estado}")
-    pub = _call("POST", f"{ig_id}/media_publish", token, {"creation_id": cid}, opener)
-    mid = pub["id"]
-    info = _call("GET", mid, token, {"fields": "permalink,media_type,media_product_type,thumbnail_url"}, opener)
+    mid, info = confirmar_container(cfg, token, ig_id, cid, opener=opener, sleep=sleep,
+                                    campos="permalink,media_type,media_product_type,thumbnail_url")
     return {"episodio": f"{rotulo}, {titulo}", "ig_media_id": mid, "permalink": info.get("permalink"),
             "tipo": info.get("media_product_type"), "capa_enviada": capa}
 
 
-def espera_s(cfg, agora=None):
-    """Funcao pura: segundos a esperar antes de publicar (0 = agora). Valida o horario alvo de "publicar_em"."""
+def segundos_ate_alvo(cfg, agora=None):
     alvo = cfg.get("publicar_em")
     if not alvo:
-        return 0
-    from datetime import datetime, timezone
+        return None
     try:
         t = datetime.fromisoformat(str(alvo).replace("Z", "+00:00"))
     except ValueError:
@@ -131,12 +129,52 @@ def espera_s(cfg, agora=None):
     if t.tzinfo is None:
         raise IGError("publicar_em precisa de fuso (use ...Z)")
     agora = agora or datetime.now(timezone.utc)
-    falta = (t - agora).total_seconds() - ANTECEDENCIA_S
+    return (t - agora).total_seconds()
+
+
+def espera_s(cfg, agora=None):
+    """Segundos ate o preparo; publicar_em continua sendo a hora real da postagem."""
+    falta = segundos_ate_alvo(cfg, agora)
+    if falta is None:
+        return 0
     if falta < -TOLERANCIA_ATRASO_S:
-        raise IGError(f"publicar_em ja passou ({alvo}); nada publicado")
-    if falta > MAX_ESPERA_S:
-        raise IGError(f"publicar_em muito distante ({alvo}); empurre o arquivo mais perto do horario")
-    return max(0, int(falta))
+        raise IGError("publicar_em ja passou fora da tolerancia; nada publicado")
+    preparo = falta - ANTECEDENCIA_S
+    if preparo > MAX_ESPERA_S:
+        raise IGError("publicar_em muito distante; empurre o arquivo mais perto do horario")
+    return max(0, math.ceil(preparo))
+
+
+def confirmar_container(cfg, token, ig_id, cid, opener=urllib.request.urlopen,
+                         sleep=time.sleep, agora=None, campos="permalink,media_product_type"):
+    """Portao compartilhado: bloqueia adiantamento/atraso, tenta publicar uma vez e le o recibo."""
+    clock = agora if agora is not None else lambda: datetime.now(timezone.utc)
+    while True:
+        falta = segundos_ate_alvo(cfg, clock())
+        if falta is None:
+            break
+        if falta < -TOLERANCIA_ATRASO_S:
+            raise IGError("container pronto depois da janela permitida; nada publicado")
+        if falta <= 0:
+            break
+        if falta > MAX_ESPERA_S + ANTECEDENCIA_S:
+            raise IGError("publicar_em muito distante; nada publicado")
+        sleep(math.ceil(falta))
+
+    try:
+        resposta = _call("POST", f"{ig_id}/media_publish", token, {"creation_id": cid}, opener)
+        mid = resposta.get("id")
+    except IGError:
+        raise IGError(f"PUBLICACAO_NAO_CONFIRMADA container={cid}: conferir Studio e o perfil antes de repetir") from None
+    if not mid:
+        raise IGError(f"PUBLICACAO_NAO_CONFIRMADA container={cid}: resposta sem ID; conferir antes de repetir")
+    try:
+        info = _call("GET", mid, token, {"fields": campos}, opener)
+    except IGError:
+        raise IGError(f"POST_ACEITO_RECIBO_PENDENTE media_id={mid}: conferir antes de repetir") from None
+    if not info.get("permalink"):
+        raise IGError(f"POST_ACEITO_RECIBO_PENDENTE media_id={mid}: permalink ausente; conferir antes de repetir")
+    return mid, info
 
 
 def main(argv=None):
