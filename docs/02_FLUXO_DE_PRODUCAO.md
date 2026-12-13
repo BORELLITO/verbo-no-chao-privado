@@ -1,6 +1,6 @@
 # FLUXO DE PRODUÇÃO — "traz o EP N" (um vídeo por vez)
 
-Tudo roda no GitHub por push em `main`. O Claude escreve o roteiro no chat, dispara e acompanha. Custo de token baixo: esperar com `gh run watch`, ler só o log do job necessário. Rodar `gh` DENTRO do clone; `gh repo view` não funciona (GraphQL bloqueado): usar `gh api repos/BORELLITO/verbo-no-chao-privado/...`. A sessão não apaga branch/repo pela API.
+Este fluxo de motor descreve DORES/FORA, com notas do ORANDO onde indicado. HISTÓRIAS DA BÍBLIA tem fluxo editorial separado em `docs/05_REGRAS_DO_DONO.md` e não usa os gatilhos desses quadros. O motor opera por push em `main`. O Claude escreve o roteiro no chat, dispara e acompanha. Custo de token baixo: esperar com `gh run watch`, ler só o log do job necessário. Rodar `gh` DENTRO do clone; `gh repo view` não funciona (GraphQL bloqueado): usar `gh api repos/BORELLITO/verbo-no-chao-privado/...`. A sessão não apaga branch/repo pela API.
 
 ## Sequência (ordem importa: nada de gastar voz antes de provar que a linha fecha)
 1. **Roteiro** `episodes/<EP>.json` (12 cenas, `posting`, `cta` com 2 textos, `cover`), registrar em `contracts/vnc_numeracao_v1.json` (+ `python -m agents.vnc_naming doc --write`) e versículo-âncora em `contracts/versiculos_ancora.json`.
@@ -16,7 +16,7 @@ Tudo roda no GitHub por push em `main`. O Claude escreve o roteiro no chat, disp
    b) simular a tipografia com `agents.e01_v2_caption_pipeline.make_cues` e tempos fictícios (limite: ≤2 legendas com violação; o build aborta acima disso);
    c) sem frases repetidas no fim (o alinhamento falha com >3 palavras de borda);
    d) revisão independente com o sha do texto final;
-   e) `run/voice.json` `check` primeiro. `generate` só se `assets/voice/<EP>.mp3` não existir e o dono tiver autorizado (autorização permanente só para DORES e FORA; não regenerar sem OK explícito).
+   e) `run/voice.json` `check` primeiro. `generate` só se `assets/voice/<EP>.mp3` não existir e o dono tiver autorizado (não presumir liberação por quadro ou por agenda; não regenerar sem autorização explícita).
 7. **Voz** `run/voice.json` {"episode","mode":"generate"} → mp3 + `audio_sha256` persistidos por commit.
 8. **Runflow** `run/runflow.json` {"episode","selection","music","stages":["gates","build","cover"],"nonce"} → ~8–18 min. O Drive (`vnc-drive`) roda sozinho depois e sobe mp4, srt, CAPA e LEGENDAS DE POSTAGEM para `ESTOQUE/QUADRO - …/<QUADRO> <n> - <TÍTULO>/` (re-subida substitui o arquivo de mesmo nome, não duplica).
 9. **Tempos medidos (FORA 9, 07/12)**: curadoria 6–13 min; voz <1 min; Runflow 8–11 min (build ~9 min; log `VNC_TIME` por etapa); Drive ~1 min. Caminho feliz ≈ 30 min; o resto foi retrabalho. Aguardar com `gh run watch <id>` (ID completo via `--json databaseId`), nunca com polling curto.
@@ -25,7 +25,7 @@ Tudo roda no GitHub por push em `main`. O Claude escreve o roteiro no chat, disp
 
 ## Publicação (só com liberação do dono)
 - Títulos TODOS EM MAIÚSCULAS com emoji, descrição normal; mesma capa e rótulo de IA nas 4 redes; ordem igual nas 4.
-- Instagram: `run/instagram.json` (publish, `publicar_em` UTC até 5h30 antes). Facebook: `run/facebook.json` (agendar) + rótulo de IA pela web logo depois. YouTube e TikTok: navegador embutido (fetch do Cloudinary + DataTransfer no input de arquivo; TikTok Studio logado; nunca CAPTCHA).
+- Instagram: `run/instagram.json` (publish, `publicar_em` UTC até 5h30 antes). Facebook: `run/facebook.json` (agendar) + rótulo de IA pela web logo depois. YouTube e TikTok: seletor de arquivos oficial no painel autorizado, com conferência de vídeo e capa no próprio painel.
 - Depois de usar, voltar gatilhos a probe/listar/check.
 - Quem posta e agenda é o Claude; ao dono só o que for decisão ou login.
 
@@ -36,7 +36,7 @@ Tudo roda no GitHub por push em `main`. O Claude escreve o roteiro no chat, disp
 - Hash por cena: mudou qualquer texto depois da aprovacao, o gate exige NOVA revisao (nunca "so mudou a forma"). Sem acesso a fonte aberta = reprova, nao aprova "parcial".
 - Episodios com voz ja gerada (E20 e anteriores) seguem no formato legado; sem voz exigem protocolo v2.
 
-- Fim de toda producao: `python tools/vnc_neutralizar.py` (+ `--check`) deixa curate/voice/runflow/orando/media/instagram/facebook/drive neutros (regra permanente do dono).
+- Fim de produção: primeiro `python tools/vnc_neutralizar.py --check`, sem escrita. Antes de neutralizar qualquer gatilho, conferir episódio, nonce, job e post real; preservar a programação aprovada de outra etapa. O modo de escrita atua em conjunto e não é ferramenta de cancelamento. Se houver job autorizado em andamento, registrar o fechamento pendente e não forçar `FIM_OK`.
 
 ## Licoes do DORES 12 (07/12/2026), agora travas ou regras
 - Pre-voz agora tambem mede o titulo da capa (`capa_check`: linha <= 950 px na fonte oficial, `cover` definido). Titulo em linhas curtas (ex.: "Quando a / ansiedade / aperta"); a referencia aparece separada na capa, nao entra em `title_lines`.

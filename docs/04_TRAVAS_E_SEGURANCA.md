@@ -14,12 +14,12 @@
 | Anti-repetição | `vnc_memory.py`, `contracts/vnc_media_ledger_v1.json`, `vnc_clip_registry_v1.json` | clipe/trilha nunca repete entre episódios; dúvida = bloqueia; só override humano versionado libera |
 | Capas | `vnc_cover_gate.py`, `vnc_cover_registry_v1.json` | sem repetição; quadros da capa são clipes da seleção |
 | Numeração | `vnc_numeracao_v1.json` | dono só vê QUADRO + número + título |
-| Publicação | `liberado_pelo_dono=true`, `publicar_em` | sem a flag não publica/agenda/move; atraso >600 s ou horário inválido = erro sem publicar |
+| Publicação | `liberado_pelo_dono=true`, `publicar_em` | sem a flag não publica/agenda/move; no Instagram atual, a espera inicial valida a janela, mas não é garantia de hora real: conferir publicação e permalink |
 | Workflows | todos | sem cron, `contents: read`, timeout, concurrency, checkout por SHA, push sem force |
 
 ## Governança (vale para o Claude)
 - Não publicar, agendar, cancelar, gastar, apagar de forma irreversível, mergear PR, reexecutar workflow de publicação, contatar terceiros ou mexer em outros canais sem autorização específica. Autorização para um item não vale para o seguinte.
-- Voz: gasto autorizado só para DORES DA VIDA e FORA DO CONTEXTO; antes de gerar, checklist de `02`; regenerar só com OK explícito do dono (houve reclamação do dono por gasto repetido).
+- Voz: gerar só com autorização aplicável e direitos verificados. Rodar o checklist pré-voz do quadro: `02` em DORES/FORA, `05` em HISTÓRIAS DA BÍBLIA. Regenerar só com autorização específica do dono.
 - Sem vidIQ. Sem CAPTCHA. Sem digitar senha/token. Download pede permissão. Só o assunto VERBO NO CHÃO neste projeto.
 - Mídia que não pude ver/ouvir = NÃO VERIFICADO; nunca declarar "100%/perfeito/concluído" sem prova.
 - O classificador de segurança do ambiente já barrou: forjar registro de revisão, mover a voz para driblar o bloqueio, afrouxar o portão de tipografia, terceira geração de voz sem autorização. Não tentar contornar; perguntar ao dono em uma frase.
