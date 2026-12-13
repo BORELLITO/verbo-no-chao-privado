@@ -28,3 +28,11 @@ Reprodução comparativa no código anterior. Suíte direcionada: 15 testes, inc
 - Comparação em checkout local, sem usar nenhuma publicação como teste: 15 casos direcionados passaram; duas verificações adicionais de autorização bloquearam acesso à API. A suíte ampliada, sem o teste lento de pré-voz, teve 488 aprovados, 4 pulados e nenhum erro após isolar a logo. Não interpretar os pulados como aprovados.
 - `tools/vnc_publisher.py` e `publicacao/calendario_v1.csv` ainda geram sugestões históricas de dois horários; não são fonte da grade atual nem da fila real. Não regenerar ou enviar os artefatos resultantes desta auditoria para a `main`.
 - `vnc_inicio.py --fim` sinalizou corretamente o gatilho do Instagram armado na `main`; permanecer pendente é o comportamento esperado para a publicação autorizada em andamento. O resumo do painel também mostrou observações históricas: verificar as seções datadas e o estado remoto antes de tratá-las como pendências vigentes.
+
+## Resultado final da suíte integral
+
+O teste de integração pré-voz do episódio de Provérbios 22:6 dependia de uma consulta HTTP à fonte bíblica a cada rodada. A espera na conexão foi observada na pilha da execução. O teste agora injeta a redação ARA já versionada no contrato local e confirma que o revisor a utilizou. O motor real, a checagem editorial da fonte e os testes de falha da consulta continuam como estavam.
+
+- Baseline: **479 aprovados, 4 pulados, 5 avisos**, 66 subtestes aprovados.
+- Candidato final: **489 aprovados, 4 pulados, 5 avisos**, 66 subtestes aprovados, 21,32 s neste ambiente. Sem falhas na rodada final. O tempo não é promessa de desempenho em outro ambiente.
+- Nenhuma publicação real, nenhum rerun de workflow e nenhuma alteração de gatilho. A API de publicação só foi exercitada com respostas simuladas.
