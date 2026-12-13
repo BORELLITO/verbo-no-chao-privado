@@ -93,10 +93,18 @@ class Espera(unittest.TestCase):
                 return {"permalink": "https://example.test/reel"}
             self.fail((method, path))
 
-        original = I.confirmar_container
+        publicar = I.confirmar_container
+        sondar = I.esperar_container
+        validar = I.validar_janela_publicacao
 
         def confirmar(cfg, token, ig_id, cid, **kwargs):
-            return original(cfg, token, ig_id, cid, agora=lambda: tempo[0], **kwargs)
+            return publicar(cfg, token, ig_id, cid, agora=lambda: tempo[0], **kwargs)
+
+        def esperar(cfg, token, cid, **kwargs):
+            return sondar(cfg, token, cid, agora=lambda: tempo[0], **kwargs)
+
+        def checar(cfg, agora=None):
+            return validar(cfg, agora if agora is not None else tempo[0])
 
         with patch.dict(O.os.environ, {"IG_TOKEN": "fake"}, clear=True), \
              patch.object(O, "pacote", return_value={}), \
@@ -106,10 +114,40 @@ class Espera(unittest.TestCase):
              patch.object(I, "espera_s", return_value=0), \
              patch.object(I, "achar_conta", return_value=("p", "pagina", "ig", "user")), \
              patch.object(I, "_call", side_effect=meta) as chamada, \
-             patch.object(I, "confirmar_container", side_effect=confirmar):
+             patch.object(I, "confirmar_container", side_effect=confirmar), patch.object(I, "esperar_container", side_effect=esperar), patch.object(I, "validar_janela_publicacao", side_effect=checar):
             retorno = O.modo_ig(cfg)
         self.assertEqual(retorno["ig_media_id"], "mid")
         self.assertEqual([x.args[1] for x in chamada.call_args_list].count("ig/media_publish"), 1)
+
+    def test_container_ja_publicado_nao_gera_segundo_post(self):
+        with patch.object(I, "_call", return_value={"status_code": "PUBLISHED"}) as chamada:
+            with self.assertRaisesRegex(I.IGError, "CONTAINER_JA_PUBLICADO"):
+                I.esperar_container({}, "fake", "cid")
+            self.assertEqual([x.args[0] for x in chamada.call_args_list], ["GET"])
+
+    def test_sondagem_interrompe_se_rede_consumir_a_janela(self):
+        cfg = {"publicar_em": "2026-11-25T14:00:00Z"}
+        tempo = [AGORA + timedelta(seconds=599)]
+
+        def dormir(segundos):
+            tempo[0] += timedelta(seconds=segundos)
+
+        with patch.object(I, "_call", return_value={"status_code": "IN_PROGRESS"}) as chamada:
+            with self.assertRaisesRegex(I.IGError, "janela de publicacao encerrada"):
+                I.esperar_container(cfg, "fake", "cid", sleep=dormir, agora=lambda: tempo[0])
+            chamada.assert_called_once()
+
+    def test_resposta_malformada_preserva_status_ambiguo(self):
+        with patch.object(I, "_call", return_value=[]) as chamada:
+            with self.assertRaisesRegex(I.IGError, "PUBLICACAO_NAO_CONFIRMADA"):
+                I.confirmar_container({}, "fake", "ig", "cid")
+            chamada.assert_called_once()
+
+    def test_recibo_malformado_preserva_id_aceito(self):
+        with patch.object(I, "_call", side_effect=[{"id": "mid"}, []]) as chamada:
+            with self.assertRaisesRegex(I.IGError, "POST_ACEITO_RECIBO_PENDENTE media_id=mid"):
+                I.confirmar_container({}, "fake", "ig", "cid")
+            self.assertEqual([x.args[0] for x in chamada.call_args_list], ["POST", "GET"])
 
 
 if __name__ == "__main__":
