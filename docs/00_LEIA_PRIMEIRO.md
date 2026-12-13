@@ -20,6 +20,7 @@ Não precisa ler os `docs/*.md` antigos (PHASE_*, PILOT_*, E01_* em `docs/arquiv
 ## O projeto em 8 linhas
 - Canal cristão de Shorts, 4 redes (YouTube Shorts, Instagram, TikTok, Facebook), mesma capa e rótulo de IA nas 4; se não ficar igual, não posta.
 - Grade vigente de Shorts: FORA DO CONTEXTO às 13h, DORES DA VIDA às 18h30 e HISTÓRIAS DA BÍBLIA às 22h (Brasília). ORANDO COM O VERBO fica fora da grade diária; agendamentos anteriores só mudam com autorização específica. HISTÓRIA NO CHÃO é o formato longo, separado. A grade não autoriza postagem nem confirma agendamento.
+- Enquanto a correção de planejamento não estiver integrada, **não executar o exportador antigo** `tools/vnc_publisher.py` na cópia operacional, nem usar `publicacao/calendario_v1.csv` como fila. As sugestões antigas não são agendamentos e regenerá-las pode sobrescrever o pacote de publicação. Para planejar, cruzar o estado de cada rede com a grade acima.
 - DORES/FORA: paisagem filmada real, 62–72 s; narração natural e tom cristão sóbrio. HISTÓRIAS DA BÍBLIA usa gravuras/pinturas, 2.5D contínuo e fluxo editorial distinto (`docs/05_REGRAS_DO_DONO.md`).
 - Ao dono: sempre QUADRO + número + título (nunca E01…E19). O mapa de ids está em `EPISODIOS.md`.
 - Produção por push de `run/*.json` em `main` (gatilhos), nunca por comando manual no meio.
