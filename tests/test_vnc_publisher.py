@@ -15,7 +15,9 @@ class Publisher(unittest.TestCase):
         cls.addClassCleanup(cls.temp.cleanup)
         cls.out = Path(cls.temp.name) / "planejamento"
         cls.original = PK.read_bytes()
-        subprocess.run([sys.executable, str(R / "tools/vnc_publisher.py"), "--inicio", START, "--saida", str(cls.out)], check=True, cwd=R, capture_output=True)
+        cls.ver = Path(cls.temp.name) / "verificada.json"
+        cls.ver.write_text(json.dumps({x: {p: "nao_agendado" for p in PLAT} for x in ("E03", "E07")}), encoding="utf8")
+        subprocess.run([sys.executable, str(R / "tools/vnc_publisher.py"), "--inicio", START, "--saida", str(cls.out), "--fila-verificada", str(cls.ver)], check=True, cwd=R, capture_output=True)
         cls.pk = json.loads((cls.out / "pacote_v1.json").read_text(encoding="utf8")); cls.reg = json.loads(REG.read_text(encoding="utf8"))
         cls.num = json.loads(NUM.read_text(encoding="utf8"))
 
@@ -34,7 +36,7 @@ class Publisher(unittest.TestCase):
         for x in self.pk["episodios"]:
             self.assertEqual(x["aprovacao_publicacao"], "PENDENTE_DO_DONO")
             for p in x["plataformas"].values():
-                self.assertIn(p["estado"], ("nao_verificado", "nao_agendado", "agendado", "publicado"))
+                self.assertIn(p["estado"], ("nao_verificado", "nao_agendado", "agendado", "publicado", "conflito_revisar"))
 
     def test_legendas_dentro_dos_limites(self):
         for x in self.pk["episodios"]:
@@ -59,6 +61,7 @@ class Publisher(unittest.TestCase):
 
     def test_grade_vigente_sem_inventar_pacote_historias(self):
         self.assertEqual(self.pk["grade_brasilia"], {"FORA": "13:00", "DORES": "18:30", "HISTORIAS_DA_BIBLIA": "22:00"})
+        self.assertTrue(any(ep["sugestao_horario_brt"] for ep in self.pk["episodios"]))
         for ep in self.pk["episodios"]:
             hora = ep["sugestao_horario_brt"]
             if hora:
@@ -86,6 +89,13 @@ class Publisher(unittest.TestCase):
             self.assertIsNone(ep["sugestao_horario_brt"])
             self.assertEqual(ep["plataformas"]["instagram"]["estado"], "publicado")
             self.assertEqual(ep["plataformas"]["facebook"]["estado"], "nao_verificado")
+
+    def test_sem_readback_nao_sugere_nenhum_horario(self):
+        out = Path(self.temp.name) / "sem_prova"
+        subprocess.run([sys.executable, str(R / "tools/vnc_publisher.py"), "--inicio", START, "--saida", str(out)], check=True, cwd=R, capture_output=True)
+        dados = json.loads((out / "pacote_v1.json").read_text(encoding="utf8"))
+        self.assertTrue(dados["episodios"])
+        self.assertTrue(all(ep["sugestao_horario_brt"] is None for ep in dados["episodios"]))
 
     def test_nao_sugere_horario_que_ja_passou_hoje(self):
         from tools.vnc_publisher import primeiro_dia_slot

@@ -16,6 +16,6 @@ Uso depois de autorizado e integrado:
 
     python tools/vnc_publisher.py --inicio AAAA-MM-DD --saida /tmp/vnc-plano-novo
 
-A saída tem CSV e JSON de planejamento. **Não copie esses arquivos para `publicacao/` nem execute workflow a partir deles.**
+**Sem uma fila verificada**, a saída lista pendências mas não atribui horários. Para propor horas, passe `--fila-verificada /caminho/fila.json`, com mapa de episódio para as quatro redes (`youtube`, `instagram`, `tiktok`, `facebook`) e estados checados. Horário só é sugerido quando todos estão explicitamente `nao_agendado` e não há registro histórico contrário. Conflito vira `conflito_revisar`. A saída tem CSV e JSON de planejamento. **Não copie esses arquivos para `publicacao/` nem execute workflow a partir deles.**
 
-Validação direcionada: 10 testes passaram, incluindo os horários vigentes, a recusa de saída sobre arquivos operacionais, o avanço de um horário já passado para o próximo dia e o tratamento de publicação parcial.
+Validação direcionada: 11 testes passaram, incluindo os horários vigentes, a recusa de saída sobre arquivos operacionais, o avanço de um horário já passado para o próximo dia e o tratamento de publicação parcial.

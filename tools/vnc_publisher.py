@@ -23,6 +23,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--inicio", required=True, type=dt.date.fromisoformat)
     ap.add_argument("--saida", required=True, type=pathlib.Path)
+    ap.add_argument("--fila-verificada", type=pathlib.Path, help="JSON por episódio e rede com estados conferidos")
     a = ap.parse_args()
     dia = a.inicio
     agora = dt.datetime.now(ZoneInfo("America/Sao_Paulo"))
@@ -34,6 +35,19 @@ def main():
     if out.exists() and (not out.is_dir() or any(out.iterdir())):
         ap.error("--saida deve ser nova ou uma pasta vazia")
     num = json.load(open(R / "contracts/vnc_numeracao_v1.json"))
+    verificados = {}
+    if a.fila_verificada:
+        try:
+            verificados = json.loads(a.fila_verificada.read_text(encoding="utf8"))
+        except (OSError, ValueError) as exc:
+            ap.error(f"--fila-verificada inválida: {exc}")
+        validos = {"nao_agendado", "agendado", "publicado", "nao_verificado"}
+        if not isinstance(verificados, dict) or any(
+            not isinstance(estados, dict) or not set(estados) <= set(PLAT)
+            or any(not isinstance(v, str) or v not in validos for v in estados.values())
+            for estados in verificados.values()
+        ):
+            ap.error("--fila-verificada exige um mapa episódio → rede → estado")
     pend, pacote = [], []
     # A grade de três quadros existe; este motor só tem pacotes de Fora/Dores.
     pub = json.load(open(R / "contracts/vnc_publicados_v1.json"))["publicados"]
@@ -42,18 +56,30 @@ def main():
     tem_ou_pub = lambda e: tem(e) or ja(e)
     filas = {q: [e for e in num["episodios"] if e["quadro"] == q and tem_ou_pub(e) and not ja(e)] for q in num["quadros"]}
     ordem = []
+    def estado_por_rede(ep, rede):
+        legado = pub.get(ep, {}).get(rede)
+        observado = verificados.get(ep, {}).get(rede)
+        if legado in {"agendado", "publicado"} and observado == "nao_agendado":
+            return "conflito_revisar"
+        return observado or legado or "nao_verificado"
+
+    def pode_sugerir(ep):
+        estados = verificados.get(ep, {})
+        return all(estados.get(p) == "nao_agendado" for p in PLAT) and not any(
+            pub.get(ep, {}).get(p) in {"agendado", "publicado"} for p in PLAT
+        )
+
     for q in QUADROS_DO_PACOTE:
         for e in filas[q]:
-            if any(pub.get(e["id"], {}).get(x) in {"publicado", "agendado"} for x in PLAT):
-                pend.append(f"{e['id']}: estado parcial registrado; conferir as quatro redes antes de propor horário")
+            if not pode_sugerir(e["id"]):
+                pend.append(f"{e['id']}: não há liberação de planejamento por evidência nas quatro redes")
             ordem.append((q, e))
     for e in num["episodios"]:
         if not tem(e) and not ja(e): pend.append(f"{e['id']} {num['quadros'][e['quadro']]['nome']} {e['numero']}: sem bloco posting")
     proximo_dia = {q: primeiro_dia_slot(dia, GRADE[q], agora) for q in QUADROS_DO_PACOTE}
     for q, e in ordem:
-        parcial = any(pub.get(e["id"], {}).get(x) in {"publicado", "agendado"} for x in PLAT)
         sugestao = None
-        if not parcial:
+        if pode_sugerir(e["id"]):
             sugestao = f"{proximo_dia[q]} {GRADE[q]}"
             proximo_dia[q] += dt.timedelta(days=1)
         cfg = json.load(open(R / f"episodes/{e['id']}.json")); p = cfg.get("posting"); leg = render_posting(cfg)
@@ -65,7 +91,7 @@ def main():
             "legendas": {"tiktok": leg["tiktok"], "instagram": leg["instagram"], "youtube_titulo": leg["youtube_titulo"], "youtube_descricao": leg["youtube_descricao"], **({"facebook": leg["facebook"]} if "facebook" in leg else {})},
             "arquivos": "NAO VERIFICADO: link da pasta no Drive nao registrado aqui (esta no indice do Drive)",
             "sugestao_horario_brt": sugestao,
-            "plataformas": {x: {"estado": pub.get(e["id"], {}).get(x, "nao_verificado"), "link": None} for x in PLAT},
+            "plataformas": {x: {"estado": estado_por_rede(e["id"], x), "link": None} for x in PLAT},
             "aprovacao_publicacao": "PENDENTE_DO_DONO"})
     pacote.sort(key=lambda x: (x["sugestao_horario_brt"] is None, x["sugestao_horario_brt"] or "", x["quadro"], x["numero"]))
     out.mkdir(parents=True, exist_ok=True)
