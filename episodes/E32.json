@@ -826,21 +826,25 @@
    "block": "application",
    "text": "Uma conta apertada não mede o cuidado do Pastor.",
    "visual": {
-    "meaning": "trilha na floresta",
-    "meaning_en": "forest light",
+    "meaning": "rochas em primeiro plano e curso de água distante",
+    "meaning_en": "layered canyon rocks and a quiet river",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "leaves",
-     "trees",
-     "wind",
-     "grass"
+     "canyon",
+     "rocks",
+     "river-flowing",
+     "waterfall",
+     "river",
+     "sun-rays-forest"
     ],
     "prefer": [
-     "leaves",
-     "trees",
-     "wind",
-     "grass"
+     "canyon",
+     "rocks",
+     "river-flowing",
+     "waterfall",
+     "river",
+     "sun-rays-forest"
     ],
     "avoid": [
      "airplane",
