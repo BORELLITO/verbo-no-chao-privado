@@ -664,18 +664,22 @@
    "block": "reflection",
    "text": "É a vida que Jesus veio dar a quem entra por ele.",
    "visual": {
-    "meaning": "colinas ao entardecer",
-    "meaning_en": "hills at dusk",
+    "meaning": "vale entre colinas com profundidade visível",
+    "meaning_en": "rolling valley under a layered sky",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "hills",
-     "sunset",
+     "valley",
+     "mist-over-hills",
+     "mountains",
+     "countryside",
      "landscape"
     ],
     "prefer": [
-     "hills",
-     "sunset",
+     "valley",
+     "mist-over-hills",
+     "mountains",
+     "countryside",
      "landscape"
     ],
     "avoid": [
@@ -901,22 +905,26 @@
    "block": "conclusion",
    "text": "Vida em abundância não começa no que a gente acumula, mas em quem a gente segue.",
    "visual": {
-    "meaning": "nascer do sol",
-    "meaning_en": "sunrise glow",
+    "meaning": "luz natural abrindo sobre o relevo, sem timelapse agressivo",
+    "meaning_en": "slow natural light over distant ridges",
     "emotion": "",
-    "mood": "bright",
+    "mood": "mid",
     "queries": [
-     "sunrise-mountains",
-     "sunrise",
-     "dawn",
+     "sun-rays-forest",
+     "light-through-clouds",
+     "sun-rays-clouds",
      "mountains",
+     "valley",
+     "forest",
      "clouds"
     ],
     "prefer": [
-     "sunrise-mountains",
-     "sunrise",
-     "dawn",
+     "sun-rays-forest",
+     "light-through-clouds",
+     "sun-rays-clouds",
      "mountains",
+     "valley",
+     "forest",
      "clouds"
     ],
     "avoid": [
