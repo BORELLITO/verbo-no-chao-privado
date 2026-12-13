@@ -15,3 +15,10 @@ Quadro curto vertical, distinto do formato longo História no Chão. Reaproveita
 O manifesto privado guarda suas evidências; o verificador checa preenchimento, vínculos e coerência, mas não autentica aprovações ou licenças. Anote motivo de bloqueio sem contornar a etapa. Não instale gatilhos GHA sem decisão específica. A regra dos quatro canais existentes permanece; não assume Kwai como quinto destino de todos os quadros.
 
 Chaves básicas: `episodio` (inteiro ≥1), `titulo`, `passagem`, `roteiro_sha256`. Para pré-voz acrescente `pre_voz:{roteiro_sha256,evidencia}` e `geracao:{roteiro_sha256,autorizacao,direitos_confirmados}`. Para revisão: `video:{sha256,duracao_s,largura,altura,qa,cta_inicio_s,ultima_fala_s,ultima_legenda_s}`, `capa_sha256`, `legenda_post_sha256`. Para publicação: `licencas:{voz,trilha,imagens,efeitos}` (referências verificadas, não cole tokens), `aprovacao:{video_sha256,evidencia}`, `publicacao:{destino,video_sha256,capa_sha256,legenda_post_sha256,autorizacao,verificacao_sem_duplicata}`. Destino explícito único: Kwai, YouTube, Instagram, TikTok ou Facebook.
+
+## Parecer semântico do roteiro curto
+O [protocolo original](../../agents/AUTONOMOUS_REVIEW_PROTOCOL.md) orienta análise de oito pilares; o formato antigo de doze cenas e as durações antigas não se aplicam ao quadro. Para o episódio de seis blocos, consulte as fontes e registre um parecer **interno de IA**, não um recibo de agente independente. Valide o vínculo ao texto exato:
+
+`python3 revisao_semantica.py manifesto.json roteiro.txt parecer.json`
+
+O verificador confere SHA-256 do arquivo e de cada bloco, oito pilares, trecho literal por bloco e fontes em dois domínios. O teste é estrutural, não autentica as fontes nem prova independência. Em seguida rode o `preflight.py` na etapa correspondente; o parecer não substitui pré-voz, licença, autorização de geração, QA de mídia nem liberação de publicação. Não há workflow automático neste quadro.
