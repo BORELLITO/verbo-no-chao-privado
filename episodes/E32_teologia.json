@@ -1,0 +1,166 @@
+{
+ "episode": "E32",
+ "referencia": "João 10:10",
+ "pesquisado_em": "2026-12-13",
+ "revisor": "Pesquisa do orquestrador e revisão independente separada",
+ "parecer": "APROVADO",
+ "posicoes_adotadas": {
+  "limite": "O roteiro não identifica o ladrão com um grupo histórico específico e não reduz a imagem ao dinheiro."
+ },
+ "autoria_consenso": [],
+ "alegacoes": [
+  {
+   "id": "F01",
+   "cenas": [
+    "S02",
+    "S03"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "A citação integral contrapõe o ladrão à vida oferecida por Jesus.",
+   "versiculos": [
+    "João 10:10"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "João — SBB, ARA",
+     "url": "https://www.sbb.org.br/biblia/ARA/JHN.10",
+     "tipo": "biblia",
+     "nota": "Capítulo e contexto lidos em 13/12/2026."
+    },
+    {
+     "titulo": "Bíblia Online — ARA",
+     "url": "https://www.bibliaonline.com.br/ara/jo/10/10",
+     "tipo": "biblia",
+     "nota": "Conferência da citação-âncora."
+    }
+   ],
+   "risco": "Confundir leitura editorial e promessa universal.",
+   "mitigacao": "Distinguir citação literal, interpretação trabalhada e aplicação pastoral."
+  },
+  {
+   "id": "F02",
+   "cenas": [
+    "S04",
+    "S05",
+    "S06"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO",
+   "texto": "Jesus fala da porta, da pastagem e do pastor que dá a vida.",
+   "versiculos": [
+    "João 10:9",
+    "João 10:11"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "João — SBB, ARA",
+     "url": "https://www.sbb.org.br/biblia/ARA/JHN.10",
+     "tipo": "biblia",
+     "nota": "Capítulo e contexto lidos em 13/12/2026."
+    },
+    {
+     "titulo": "Bíblia Online — ARA",
+     "url": "https://www.bibliaonline.com.br/ara/jo/10/10",
+     "tipo": "biblia",
+     "nota": "Conferência da citação-âncora."
+    }
+   ],
+   "risco": "Confundir leitura editorial e promessa universal.",
+   "mitigacao": "Distinguir citação literal, interpretação trabalhada e aplicação pastoral."
+  },
+  {
+   "id": "F03",
+   "cenas": [
+    "S07",
+    "S08",
+    "S09",
+    "S12"
+   ],
+   "tipo": "interpretativa",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "O contraste é entre tirar a vida e o cuidado do pastor; não uma promessa patrimonial.",
+   "versiculos": [
+    "João 10:4",
+    "João 10:9",
+    "João 10:10",
+    "João 10:11"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "João — SBB, ARA",
+     "url": "https://www.sbb.org.br/biblia/ARA/JHN.10",
+     "tipo": "biblia",
+     "nota": "Capítulo e contexto lidos em 13/12/2026."
+    },
+    {
+     "titulo": "Bíblia Online — ARA",
+     "url": "https://www.bibliaonline.com.br/ara/jo/10/10",
+     "tipo": "biblia",
+     "nota": "Conferência da citação-âncora."
+    },
+    {
+     "titulo": "João — Enduring Word",
+     "url": "https://enduringword.com/bible-commentary/john-10/",
+     "tipo": "comentario",
+     "nota": "Leitura de contexto do capítulo, não tratada como texto bíblico."
+    }
+   ],
+   "risco": "Confundir leitura editorial e promessa universal.",
+   "mitigacao": "Distinguir citação literal, interpretação trabalhada e aplicação pastoral."
+  },
+  {
+   "id": "F04",
+   "cenas": [
+    "S01",
+    "S10",
+    "S11"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "A pergunta sobre saldo e o mês apertado são aplicação, e não condição do cuidado.",
+   "versiculos": [],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "João — SBB, ARA",
+     "url": "https://www.sbb.org.br/biblia/ARA/JHN.10",
+     "tipo": "biblia",
+     "nota": "Capítulo e contexto lidos em 13/12/2026."
+    },
+    {
+     "titulo": "Bíblia Online — ARA",
+     "url": "https://www.bibliaonline.com.br/ara/jo/10/10",
+     "tipo": "biblia",
+     "nota": "Conferência da citação-âncora."
+    }
+   ],
+   "risco": "Confundir leitura editorial e promessa universal.",
+   "mitigacao": "Distinguir citação literal, interpretação trabalhada e aplicação pastoral."
+  }
+ ],
+ "omissoes_de_contexto": [
+  {
+   "item": "Recorte do contexto",
+   "decisao": "ressalvar",
+   "justificativa": "O roteiro não identifica o ladrão com um grupo histórico específico e não reduz a imagem ao dinheiro."
+  }
+ ],
+ "cenas_hash": {
+  "S01": "33c3d567b7fd6b66",
+  "S02": "d16932ced29e5034",
+  "S03": "43e081db4771acf4",
+  "S04": "30707e58a7e0f562",
+  "S05": "4fc1a84ae82310de",
+  "S06": "e19f11f0b53ce411",
+  "S07": "132261b26c7c4fe8",
+  "S08": "6a2babe0fe5b12b0",
+  "S09": "460f2bc2d542388d",
+  "S10": "80ac35d8ffba79ae",
+  "S11": "6c3b2a42e0a38e45",
+  "S12": "5a6e2fee1427ebcf"
+ }
+}

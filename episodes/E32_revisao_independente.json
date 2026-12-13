@@ -1,0 +1,43 @@
+{
+ "episode": "E32",
+ "protocolo": "v2",
+ "roteiro_sha": "1111ebb91cb41641",
+ "cenas_sha": {
+  "S01": "33c3d567b7fd",
+  "S02": "d16932ced29e",
+  "S03": "43e081db4771",
+  "S04": "30707e58a7e0",
+  "S05": "4fc1a84ae823",
+  "S06": "e19f11f0b53c",
+  "S07": "132261b26c7c",
+  "S08": "6a2babe0fe5b",
+  "S09": "460f2bc2d542",
+  "S10": "80ac35d8ffba",
+  "S11": "6c3b2a42e0a3",
+  "S12": "5a6e2fee1427"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "Subagente editorial e bíblico independente (15)",
+ "ara": {
+  "ref": "João 10:10",
+  "texto": "O ladrão vem somente para roubar, matar e destruir; eu vim para que tenham vida e a tenham em abundância.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.sbb.org.br/biblia/ARA/JHN.10",
+   "https://www.bibliaonline.com.br/ara/jo/10/10"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S03",
+   "texto": "O ladrão vem somente para roubar, matar e destruir; eu vim para que tenham vida e a tenham em abundância.",
+   "conferida": true
+  },
+  {
+   "cena": "S08",
+   "texto": "Abundância, nessa passagem, não é uma medida do seu saldo.",
+   "conferida": true
+  }
+ ],
+ "nota": "Revisão da versão final depois de ajustes do gancho ou do desfecho. Não é aprovação do dono, voz nem publicação."
+}

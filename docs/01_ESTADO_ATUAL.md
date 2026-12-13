@@ -217,3 +217,10 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 - POSTADOS: 28 curtas dos quadros anteriores, mais HISTÓRIAS DA BÍBLIA 01 — JOSÉ DO EGITO (Kwai; não significa 4/4) e o longo HISTÓRIA NO CHÃO 01 — SODOMA E GOMORRA (YouTube).
 - ESTOQUE: 8 curtas dos quadros anteriores, mais HISTÓRIAS DA BÍBLIA 02 — O NASCIMENTO DE JESUS e 03 — SIMEÃO E ANA, com masters e capas. Os oito não são fila livre: FORA 10/11, DORES 13/14 e ORANDO 3 ainda requerem conciliar a publicação em todas as redes; DORES 17 e ORANDO 5 têm programação registrada; ORANDO 4 foi retirado do horário e preservado. Não repostar nenhum por inferência.
 - Ponto de atenção no Instagram: o código abre o preparo antes da hora e o sucesso do preparo não substitui o horário real nem o permalink. Não alterar nem neutralizar envio autorizado em andamento. Conferir o envio aprovado das 19h e só depois atualizar o estado.
+
+- Ponto de atenção no Instagram: o código abre o preparo antes da hora e o sucesso do preparo não substitui o horário real nem o permalink. Não alterar nem neutralizar envio autorizado em andamento. Conferir o envio aprovado das 19h e só depois atualizar o estado.
+
+## 13/12/2026, noite — preparação para 14/12
+- FORA DO CONTEXTO 15 — VIDA EM ABUNDÂNCIA (João 10:10) e DORES DA VIDA 18 — DEUS CUIDA DE VOCÊ (1 Pedro 5:7): roteiros e fontes revisados em versão exata, numeração validada e pré-voo local com 12/12 cenas atribuíveis em cada. A estimativa de duração não é medição do vídeo.
+- Iniciada a curadoria de FORA 15; DORES 18 aguarda essa rodada para não disputar a fila ou reutilizar clipes. Nenhuma voz, master, aprovação final ou publicação confirmada.
+- Horários de planejamento para 14/12 (Brasília): FORA 15 às 13h e DORES 18 às 18h30, conforme docs/05. O horário legado impresso em EPISODIOS.md não é autorização nem fila ativa.
