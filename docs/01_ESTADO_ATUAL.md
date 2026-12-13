@@ -1,4 +1,4 @@
-# ESTADO ATUAL — 07/12/2026 (substitui o ESTADO_E_CONTINUIDADE de 25/11, arquivado)
+# ESTADO ATUAL — 13/12/2026 (registros anteriores abaixo são históricos)
 
 Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICADO" = não conferi de fato.
 
@@ -211,4 +211,9 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 ## 13/12/2026 — nova grade de Shorts e retirada do Orando 04
 - Decisão vigente do Borelli para próximos posts: três vídeos curtos por dia (America/Sao_Paulo), FORA DO CONTEXTO 13:00, DORES DA VIDA 18:30 e HISTÓRIAS DA BÍBLIA 22:00. A grade é instrução de planejamento, não confirmação de agendamentos recorrentes nem autorização irrestrita para publicar. A programação já confirmada de DORES 17 em 13/12 continua às 19:00. Não mudar outras versões/horários sem verificar o alvo.
 - Pedido específico substituiu a ideia de 00:00: retirado ORANDO COM O VERBO 4 — UMA MÁGOA QUE NÃO PASSA? do horário de 13/12 23:00. YouTube confirmado Privado, sem horário; TikTok retirado da lista de agendados (somente o item O4; o master do Drive não foi excluído); Facebook movido para Rascunhos e não aparece mais no calendário; não havia O4 agendado no Instagram no calendário consultado e run/orando.json segue neutro. ORANDO 05 não alterado. Nenhum novo post deste quadro disparado.
-- HISTÓRIAS DA BÍBLIA 01 (José do Egito) foi solicitado para hoje 22h; nenhuma rede agendada enquanto falta alinhar publicação no Kwai pelo app. Não usar o motor de ORANDO/FORA/DORES para esse episódio.
+- HISTÓRIAS DA BÍBLIA 01 — JOSÉ DO EGITO: o dono relatou publicação manual no Kwai. O endereço público não foi aferido. Para as quatro redes principais, pedido de 22h com rascunhos em preparação; agendamento ainda não comprovado. Capa oficial do YouTube enviada e salva no rascunho após processamento. Não usar os gatilhos de ORANDO/FORA/DORES para este quadro.
+
+## 13/12/2026 — inventário após conciliação do Drive
+- POSTADOS: 28 curtas dos quadros anteriores, mais HISTÓRIAS DA BÍBLIA 01 — JOSÉ DO EGITO (Kwai; não significa 4/4) e o longo HISTÓRIA NO CHÃO 01 — SODOMA E GOMORRA (YouTube).
+- ESTOQUE: 8 curtas dos quadros anteriores, mais HISTÓRIAS DA BÍBLIA 02 — O NASCIMENTO DE JESUS e 03 — SIMEÃO E ANA, com masters e capas. Os oito não são fila livre: FORA 10/11, DORES 13/14 e ORANDO 3 ainda requerem conciliar a publicação em todas as redes; DORES 17 e ORANDO 5 têm programação registrada; ORANDO 4 foi retirado do horário e preservado. Não repostar nenhum por inferência.
+- Ponto de atenção no Instagram: o código abre o preparo antes da hora e o sucesso do preparo não substitui o horário real nem o permalink. Não alterar nem neutralizar envio autorizado em andamento. Conferir o envio aprovado das 19h e só depois atualizar o estado.

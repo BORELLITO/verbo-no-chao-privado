@@ -1,4 +1,4 @@
-# REGRAS PERMANENTES DO DONO (destiladas; as que ainda valem em 07/12/2026)
+# REGRAS PERMANENTES DO DONO (revisão vigente em 13/12/2026)
 
 ## Como trabalhar
 - Executar sozinho tudo que é seguro e reversível; só perguntar o que é decisão do dono (liberar publicar/gastar/apagar, logins). Nunca devolver tarefa que o Claude pode fazer (inclusive postar e agendar nas 4 redes).
@@ -11,16 +11,17 @@
 
 ## Conteúdo e estilo
 - Público majoritariamente idoso: legenda grande, limpa, fora das zonas de ícones; voz natural Johnes Bittar.
-- Roteiro: gancho emocional com "você", frases e versículos que o público conhece, versículo-âncora inteiro, contexto bíblico fiel (Habacuque com injustiça coletiva), zero promessa milagrosa, sem urgência falsa ("hoje"), 62–72 s.
-- Visual: só paisagem filmada real (Mixkit, Wikimedia/PD; NASA ok para criação), sem rosto/texto/marca, sem imagem animada como filmagem, sem repetir clipe nem trilha entre vídeos; final de cinema variado (C/D/E) com luz filmada; logo no topo fixa.
+- DORES/FORA — roteiro: gancho emocional com "você", frases e versículos que o público conhece, versículo-âncora inteiro, contexto bíblico fiel (Habacuque com injustiça coletiva), zero promessa milagrosa, sem urgência falsa ("hoje"), 62–72 s.
+- DORES/FORA — visual: só paisagem filmada real (Mixkit, Wikimedia/PD; NASA ok para criação), sem rosto/texto/marca, sem imagem animada como filmagem, sem repetir clipe nem trilha entre vídeos; final de cinema variado (C/D/E) com luz filmada; logo no topo fixa.
 - Capa a melhor possível, sem repetição, só vertical. Título da postagem: gancho TODO EM MAIÚSCULAS com emoji; descrição normal; convite para seguir as outras redes só nos agendamentos novos.
 - HISTÓRIA NO CHÃO (longo): legenda v4 sem karaokê (Atkinson Hyperlegible Next Bold branca, ≤2 linhas), rostos visíveis, sem repetir imagem, parallax/2.5D, trilha em 3 faixas Mixkit com fade, CTA próprio.
-- ORANDO COM O VERBO: fala direto com Deus, ~40 s, CTA na tela, só clipes de licença livre, a cada 2 dias às 23:00 (desde 09/12; antes 21:00 e 22:00).
+- ORANDO COM O VERBO: fala direto com Deus, ~40 s, CTA na tela e capa própria. Fora da grade diária vigente.
+- HISTÓRIAS DA BÍBLIA (curto, não o longo): antes de produzir, conferir último número, aprovação e fontes no GitHub e no Drive. Revisão bíblica/editorial antes de usar créditos de voz. Gancho com entrega no próprio episódio, desfecho completo e depois CTA separado: comentar a próxima história e se inscrever. Gravuras/pinturas com licença verificada, paralaxe/2.5D e zoom lento contínuos por plano, transições suaves, logo transparente discreto, legenda grande em área segura. Capas originais por episódio. Conferir imagem, narração, legenda, cortes, ortografia e direitos na versão exata antes de enviar ao dono.
 
 ## Publicação
-- Mesmo vídeo, capa e rótulo de IA nas 4 redes, na mesma ordem; fora do padrão, não posta. Calendário: FORA DO CONTEXTO 12:00 e DORES DA VIDA 19:00 (Brasília), desde 30/11.
+- Mesmo vídeo, capa e rótulo de IA nas 4 redes, na mesma ordem; fora do padrão, não posta. Grade: FORA DO CONTEXTO às 13h, DORES DA VIDA às 18h30 e HISTÓRIAS DA BÍBLIA às 22h (Brasília). ORANDO COM O VERBO fica fora da grade diária; agendamentos anteriores só mudam com autorização específica. HISTÓRIA NO CHÃO é o formato longo, separado. Planejamento não é liberação de postagem. Kwai é destino adicional quando explicitamente incluído; registrar o resultado separadamente.
 - Aprovação teológica/estética do texto é do Claude com revisor independente; a aprovação final do vídeo é do dono, assistindo.
-- Todo vídeo pronto vai ao Drive ESTOQUE (pasta por quadro) sem ele pedir; ao ser postado vai para POSTADOS (com liberação).
+- Drive VERBO NO CHÃO: `ESTOQUE/QUADRO - …` para episódios prontos não publicados; `POSTADOS/QUADRO - …` para os já publicados conforme confirmação do escopo aplicável. Vídeo final e capa na pasta do episódio; materiais internos ficam separados. Para HISTÓRIAS DA BÍBLIA, mover a pasta por publicação confirmada ou relatada pelo dono no destino previsto e registrar também quais redes faltam; mover no Drive não prova sincronia. Casos sem evidência não entram no saldo de inéditos prontos.
 - Verificar frames (folha de contato) e áudio (máquina) antes de dizer "pronto"; nunca devolver "não vi/ouvi" como pendência.
 
 ## Limites

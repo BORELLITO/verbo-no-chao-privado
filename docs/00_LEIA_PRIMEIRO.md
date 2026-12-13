@@ -1,6 +1,6 @@
 # VERBO NO CHÃO — LEIA PRIMEIRO (entrada única, ~2 min)
 
-Atualizado: 07/12/2026. Repositório BORELLITO/verbo-no-chao-privado, branch `main`. **O repositório é PÚBLICO** (decisão do dono em 25/11, para o GitHub Actions voltar): nunca commitar segredo, token, dado pessoal ou mídia com direitos pendentes. O nome "privado" é só histórico.
+Atualizado: 13/12/2026. Repositório BORELLITO/verbo-no-chao-privado, branch `main`. **O repositório é PÚBLICO** (decisão do dono em 25/11, para o GitHub Actions voltar): nunca commitar segredo, token, dado pessoal ou mídia com direitos pendentes. O nome "privado" é só histórico.
 
 ## PROTOCOLO DE INÍCIO (obrigatório, autorizado pelo dono em 07/12)
 Antes de agir: (1) ler memória e instruções do projeto; (2) ler este arquivo, `01_ESTADO_ATUAL.md` e `05_REGRAS_DO_DONO.md`; (3) `git pull` e revalidar o estado real; (4) só então executar. Divergência entre memória, instruções e repo = parar e expor. Ao fim: atualizar `01` no `main`. Nunca se perder: o `main` é a fonte única.
@@ -19,8 +19,8 @@ Não precisa ler os `docs/*.md` antigos (PHASE_*, PILOT_*, E01_* em `docs/arquiv
 
 ## O projeto em 8 linhas
 - Canal cristão de Shorts, 4 redes (YouTube Shorts, Instagram, TikTok, Facebook), mesma capa e rótulo de IA nas 4; se não ficar igual, não posta.
-- Quadros: DORES DA VIDA (19:00 BRT, karaokê lilás) e FORA DO CONTEXTO (12:00 BRT, karaokê laranja); ORANDO COM O VERBO (a cada 2 dias, 23:00); HISTÓRIA NO CHÃO (vídeo longo, 1 por semana, só YouTube).
-- 12 cenas de paisagem filmada REAL (Mixkit e Wikimedia/PD), 62–72 s, voz Johnes Bittar (ElevenLabs eleven_v4), tom cristão sóbrio, zero promessa milagrosa.
+- Grade vigente de Shorts: FORA DO CONTEXTO às 13h, DORES DA VIDA às 18h30 e HISTÓRIAS DA BÍBLIA às 22h (Brasília). ORANDO COM O VERBO fica fora da grade diária; agendamentos anteriores só mudam com autorização específica. HISTÓRIA NO CHÃO é o formato longo, separado. A grade não autoriza postagem nem confirma agendamento.
+- DORES/FORA: paisagem filmada real, 62–72 s; narração natural e tom cristão sóbrio. HISTÓRIAS DA BÍBLIA usa gravuras/pinturas, 2.5D contínuo e fluxo editorial distinto (`docs/05_REGRAS_DO_DONO.md`).
 - Ao dono: sempre QUADRO + número + título (nunca E01…E19). O mapa de ids está em `EPISODIOS.md`.
 - Produção por push de `run/*.json` em `main` (gatilhos), nunca por comando manual no meio.
 - Publicar/agendar/gastar/merge/apagar só com liberação específica do dono (`liberado_pelo_dono=true`). Teste, rascunho e prévia não são aprovação.
