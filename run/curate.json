@@ -1,1 +1,36 @@
-{"episode": "E32", "mode": "select", "dry_run": false, "nonce": "fora15-20261213-s03-sol-na-montanha", "pin": {"S03": "mixkit:4113"}, "veto": ["mixkit:1076", "mixkit:30059"]}
+{
+ "episode": "E32",
+ "mode": "select",
+ "dry_run": false,
+ "nonce": "fora15-20261213-curadoria-segura-com-pin",
+ "pin": {
+  "S01": "mixkit:40647",
+  "S02": "mixkit:2509",
+  "S03": "mixkit:4113",
+  "S04": "mixkit:30084",
+  "S05": "mixkit:43608",
+  "S06": "mixkit:5029",
+  "S07": "mixkit:44637",
+  "S08": "wikimedia:commons-165953011",
+  "S09": "mixkit:50580",
+  "S10": "mixkit:1088",
+  "S11": "mixkit:522",
+  "S12": "mixkit:39706"
+ },
+ "commons_exato": {
+  "S08": "commons-165953011"
+ },
+ "veto": [
+  "mixkit:1076",
+  "mixkit:30059",
+  "mixkit:2488",
+  "mixkit:17859",
+  "mixkit:48006",
+  "mixkit:48407",
+  "mixkit:47181",
+  "mixkit:34744",
+  "mixkit:48524",
+  "mixkit:44276",
+  "mixkit:44275"
+ ]
+}

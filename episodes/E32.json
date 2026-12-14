@@ -47,7 +47,8 @@
     "queries": [
      "sun-rays-forest",
      "forest",
-     "trees"
+     "trees",
+     "sunshine"
     ],
     "prefer": [
      "sun-rays-forest",
@@ -124,7 +125,8 @@
     "queries": [
      "field",
      "meadow",
-     "wind"
+     "wind",
+     "sun-over-clouds"
     ],
     "prefer": [
      "field",
@@ -438,7 +440,8 @@
     "queries": [
      "mist-over-hills",
      "waterfall",
-     "sunrise-mountains-mist"
+     "sunrise-mountains-mist",
+     "countryside"
     ],
     "prefer": [
      "mist-over-hills",
@@ -508,8 +511,8 @@
    "block": "reflection",
    "text": "Repara no contraste: o ladrão tira; o Pastor protege as ovelhas.",
    "visual": {
-    "meaning": "folhas ao sol",
-    "meaning_en": "sunlit leaves",
+    "meaning": "detalhe de água correndo sobre pedras",
+    "meaning_en": "flowing river over rocks close-up",
     "emotion": "",
     "mood": "mid",
     "queries": [
@@ -577,7 +580,7 @@
      "wire",
      "young"
     ],
-    "shot": "paisagem, movimento lento"
+    "shot": "detalhe em movimento contínuo, sem recorte brusco"
    }
   },
   {
@@ -588,7 +591,7 @@
     "meaning": "estrelas sobre o horizonte",
     "meaning_en": "real starry night sky",
     "emotion": "",
-    "mood": "mid",
+    "mood": "dark",
     "queries": [
      "night-sky-stars",
      "stars",
@@ -673,7 +676,8 @@
      "mist-over-hills",
      "mountains",
      "countryside",
-     "landscape"
+     "landscape",
+     "mountain-valley"
     ],
     "prefer": [
      "valley",
@@ -745,8 +749,8 @@
    "block": "application",
    "text": "Talvez seu mês esteja apertado e essa leitura tenha pesado em você.",
    "visual": {
-    "meaning": "horizonte sobre o mar",
-    "meaning_en": "sea horizon",
+    "meaning": "ondas chegando às rochas da costa",
+    "meaning_en": "waves meeting a rocky shore",
     "emotion": "",
     "mood": "mid",
     "queries": [
@@ -818,7 +822,7 @@
      "wire",
      "young"
     ],
-    "shot": "paisagem, movimento lento"
+    "shot": "plano aéreo da costa, mantendo a onda e a rocha no corte vertical"
    }
   },
   {
@@ -826,8 +830,8 @@
    "block": "application",
    "text": "Uma conta apertada não mede o cuidado do Pastor.",
    "visual": {
-    "meaning": "rochas em primeiro plano e curso de água distante",
-    "meaning_en": "layered canyon rocks and a quiet river",
+    "meaning": "cascata vista entre paredes de rocha",
+    "meaning_en": "waterfall seen between rocky slopes",
     "emotion": "",
     "mood": "mid",
     "queries": [
@@ -836,7 +840,8 @@
      "river-flowing",
      "waterfall",
      "river",
-     "sun-rays-forest"
+     "sun-rays-forest",
+     "waterfall-rocks"
     ],
     "prefer": [
      "canyon",
@@ -920,7 +925,8 @@
      "mountains",
      "valley",
      "forest",
-     "clouds"
+     "clouds",
+     "mountain-lake"
     ],
     "prefer": [
      "sun-rays-forest",
