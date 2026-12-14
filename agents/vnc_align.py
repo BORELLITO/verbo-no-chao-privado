@@ -38,10 +38,36 @@ def words_from_scenes(scenes):
     return words, first
 
 
-def align(canon, asr, duration, strict=True):
+def _pt_notation_inputs(canon, asr):
+    """Trata grafias equivalentes; não altera texto de exibição ou limiares."""
+    keys = {c["key"] for c in canon}
+    # Algarismos já transcritos pelos modelos, e contração usual no PT-BR.
+    equivalents = {"5": "cinco", "7": "sete", "para": "pra"}
+    normalized = []
+    for word in asr:
+        # Um hífen explícito e os tempos do ASR evidenciam o clítico
+        # separado. Não une tokens distantes ou que não formam um termo real.
+        token = word["text"].strip().casefold()
+        if normalized and token in ("-lo", "-la", "-los", "-las"):
+            prev = normalized[-1]
+            new_key = prev["key"] + norm(token)
+            gap = word["start"] - prev["end"]
+            if new_key in keys and -0.15 <= gap <= 0.18:
+                normalized[-1] = dict(prev, key=new_key,
+                                      end=max(prev["end"], word["end"]),
+                                      notation_join=True)
+                continue
+        normalized.append(dict(word, source_key=word["key"],
+                               key=equivalents.get(word["key"], word["key"])))
+    matching_canon = [dict(c, key=equivalents.get(c["key"], c["key"])) for c in canon]
+    return matching_canon, normalized
+
+
+def align(canon, asr, duration, strict=True, pt_notation=False):
     """canon: palavras do roteiro; asr: [{"text","key","start","end"}]. Retorna (palavras com tempo, resumo)."""
     asr = [dict(w, key=w.get("key") or norm(w["text"])) for w in asr if norm(w["text"])]
-    got = align_once(canon, asr)
+    match_canon, match_asr = _pt_notation_inputs(canon, asr) if pt_notation else (canon, asr)
+    got = align_once(match_canon, match_asr)
     out, missing = [], 0
     for i, c in enumerate(canon):
         g = got[i]
@@ -49,7 +75,11 @@ def align(canon, asr, duration, strict=True):
             missing += 1
             out.append({**c, "index": i, "start": None, "end": None, "alignment": "INTERPOLATED"})
         else:
-            out.append({**c, "index": i, "start": round(max(0.0, g["start"]), 3), "end": round(min(duration, g["end"]), 3), "alignment": g["alignment"]})
+            method = g["alignment"]
+            if pt_notation and (g.get("notation_join") or g.get("source_key", c["key"]) != c["key"]):
+                if method == "EXACT":
+                    method = "PT_ORTHOGRAPHIC_EQUIVALENCE"
+            out.append({**c, "index": i, "start": round(max(0.0, g["start"]), 3), "end": round(min(duration, g["end"]), 3), "alignment": method})
     if not strict:  # modelo de conferencia: palavras nao reconhecidas ficam sem tempo e saem da comparacao
         return out, {"words": len(out), "unmatched": missing}
     if missing > max(2, int(MAX_UNMATCHED_RATIO * len(canon))):

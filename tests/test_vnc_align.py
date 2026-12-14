@@ -124,3 +124,34 @@ class TrailingMeasured(unittest.TestCase):
         s, sr = self._sig(bursts=((0.5, 0.95), (2.0, 2.4)))
         w, _ = A.refine_trailing(self._words(), s, sr, 3.0)
         self.assertGreaterEqual(w[1]["start"], 1.9)
+
+
+class PortugueseNotation(unittest.TestCase):
+    @staticmethod
+    def words(*tokens):
+        return [{"text": t, "key": A.norm(t), "scene": "S01"} for t in tokens]
+
+    @staticmethod
+    def timed(*tokens):
+        return [{"text": t, "start": i * 0.2, "end": (i + 1) * 0.2}
+                for i, t in enumerate(tokens)]
+
+    def test_equivalent_notation_is_opt_in_and_preserves_text(self):
+        canon = self.words("Pra", "cinco,", "sete.", "carregá-la")
+        asr = self.timed("Para", "5", "7", "carregá", "-la")
+        self.assertEqual(A.align(canon, asr, 1.2, strict=False)[1]["unmatched"], 4)
+        timed, report = A.align(canon, asr, 1.2, pt_notation=True)
+        self.assertEqual(report["interpolated"], 0)
+        self.assertEqual(report["aliases"], 4)
+        self.assertEqual([w["text"] for w in timed], [w["text"] for w in canon])
+        self.assertEqual((timed[-1]["start"], timed[-1]["end"]), (0.6, 1.0))
+
+    def test_lexical_differences_and_distant_clitics_remain_unmatched(self):
+        canon = self.words("vossa", "carregá-la", "cinco")
+        asr = [{"text": "voz", "start": 0.1, "end": 0.2},
+               {"text": "carregá", "start": 0.2, "end": 0.4},
+               {"text": "-la", "start": 1.1, "end": 1.2},
+               {"text": "7", "start": 1.3, "end": 1.5}]
+        self.assertEqual(A.align(canon, asr, 2.0, strict=False, pt_notation=True)[1]["unmatched"], 3)
+        with self.assertRaises(A.AlignError):
+            A.align(canon, asr, 2.0, pt_notation=True)
