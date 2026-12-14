@@ -19,6 +19,10 @@ Falhas conhecidas e onde ficaram travadas: Pillow na voz (teste), capa larga (ca
 
 Piso medido (nao encurta sem mexer no motor): curadoria ~8 min (listagens 96 s + avaliacao por cena), build ~7,4 min (cenas 46 s, concat 31 s, master 107 s, ending ~3 min, mais ~45 s imprimindo o video no log). Preset final `medium` crf21: trocar por `fast` economizaria ~1 min, mas muda qualidade: so com decisao do dono.
 
+### Banco manual de paisagem conferida (14/12)
+- Use `data/vnc_banco_clipes_conferidos.json` antes de repetir buscas que retornam clipes restritos. Filtre por assunto, duração e clima; confira o recorte novamente e consulte o registro atual de uso. Os clipes marcados em curadoria não ficam livres para outro episódio.
+- Para uma cena que precise de Wikimedia com a busca ampla desligada, use o procedimento existente de item exato: `pin: {"Sxx":"wikimedia:commons-ID"}` e `commons_exato: {"Sxx":"commons-ID"}` em `run/curate.json`, com somente um item Commons exato por rodada. O seletor ainda exige fonte, direitos, métricas, visão e não reutilização por cena. Não há aprovação automática nem ordem de produção no catálogo.
+
 ## Medir e travar (upgrades de 07/12)
 - Custo real de uma producao: `python tools/vnc_inicio.py --tempo <AAAA-MM-DDTHH:MM em UTC do inicio>` (baseline DORES 12: ~86 min, 4 selecoes de curadoria). Meta: <= 2 selecoes e ~30 min.
 - Drive: o upload agora FALHA (`VNC_DRIVE_ALERTA_INCOMPLETO`, exit 6) se a pasta do episodio nao tiver video, srt, capa e legendas de postagem.
