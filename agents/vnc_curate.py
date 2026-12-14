@@ -325,6 +325,39 @@ def backfill(led, reg, cache, work, dry):
                     L["entries"].setdefault(k, e)
 
 
+
+def commons_scene_constraint(run, cfg, pins, scene_ids, mode, episode):
+    """Opt-in explícito a um clipe em uma cena; não reativa a busca ampla."""
+    if "commons_exato" not in run:
+        return {}
+    bound = run["commons_exato"]
+    if (run.get("episode") != episode or mode != "select" or cfg.get("sem_wikimedia") is not True
+            or not isinstance(bound, dict) or len(bound) != 1):
+        raise ValueError("commons_exato exige um único pin na curadoria do episódio")
+    scene, clip = next(iter(bound.items()))
+    if (scene not in scene_ids or not isinstance(clip, str)
+            or not re.fullmatch(r"commons-[1-9][0-9]{0,11}", clip)
+            or pins.get(scene) != "wikimedia:" + clip):
+        raise ValueError("commons_exato não corresponde à cena e ao pin explícito")
+    return bound
+
+
+def commons_scene_pool(unit, bound, cfg, get):
+    """None indica fluxo normal; vazio bloqueia a cena, sem fallback."""
+    clip = bound.get(unit["scene"])
+    if clip is None:
+        return None
+    if cfg.get("sem_wikimedia") is not True:
+        return {}
+    try:
+        e = SRC.commons_exact(clip, get)
+    except (OSError, ValueError, KeyError, TypeError):
+        return {}
+    if not e or not title_ok(e["title"], unit.get("allow", ()), unit.get("avoid", ()))[0]:
+        return {}
+    return {"wikimedia:" + clip: dict(e, kw_hit=0)}
+
+
 def run(ep, mode=None):
     mode = mode or os.environ.get("VNC_CURATE_MODE", "select")
     dry = os.environ.get("VNC_CURATE_DRY") == "1"
@@ -398,6 +431,13 @@ def run(ep, mode=None):
     except Exception:  # noqa
         pins = {}
     only_scenes |= set(pins)
+    try:
+        controls_path = ROOT / "run" / "curate.json"
+        controls = json.loads(controls_path.read_text(encoding="utf8")) if controls_path.exists() else {}
+        exact_commons = commons_scene_constraint(controls, cfg, pins, {s["id"] for s in cfg["scenes"]}, mode, ep)
+    except (OSError, ValueError, KeyError, TypeError) as exc:
+        print("VNC_CURATE_CONFIG_INVALIDA", str(exc))
+        return 3
     led, reg = MEM.load(), json.loads((ROOT / "contracts" / "vnc_clip_registry_v1.json").read_text(encoding="utf8"))
     mf_path = ROOT / "episodes" / f"{as_ep}_curadoria_manifest.json"
     # idempotencia: mesma selecao ja reservada/confirmada para este episodio -> reutiliza
@@ -450,7 +490,13 @@ def run(ep, mode=None):
             cache["listing"][key] = {"ts": time.time(), "entries": out}
         time.sleep(1.0 if src != "mixkit" else 2.0)
         return out
+    commons_pools = {}
     def pool_for(unit, extra_q=()):
+        sid = unit["scene"]
+        if sid in exact_commons:
+            if sid not in commons_pools:
+                commons_pools[sid] = commons_scene_pool(unit, exact_commons, cfg, get)
+            return commons_pools[sid]
         pool = {}
         for k in list(unit["queries"]) + list(extra_q):
             if time.time() - t0 > POOL_SECS:
@@ -557,7 +603,7 @@ def run(ep, mode=None):
             rej_all[sid] = []; print("VNC_CURATE_MANTIDA", sid, pc["source"], pc["id"], flush=True); continue
         pool = pool_for(unit)
         if sid in pins:
-            unit["_pinned"] = True   # pin = decisao curatorial explicita: so dispensa a correspondencia narrativa por palavras do titulo; todos os outros portoes (clima, vertical, visual CLIP, pessoas, licenca, antirrepeticao) valem
+            unit["_pinned"] = sid not in exact_commons   # pin tradicional: exceções históricas; Commons exato mantém título/tema e visão completos
             pool = {k: v for k, v in pool.items() if k == pins[sid]}; print("VNC_CURATE_PIN", sid, pins[sid], "no pool" if pool else "FORA DO POOL (confira o preflight)", flush=True)
         cands, rej = evaluate(unit, pool, 30)
         if len(cands) < 3 and sid not in pins:  # reformulacao automatica: consultas do arco padrao + clima, mais candidatos (1 rodada)
