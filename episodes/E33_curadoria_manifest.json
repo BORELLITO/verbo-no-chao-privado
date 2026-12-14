@@ -3,7 +3,7 @@
  "run_id": "49302074096",
  "engine_version": "vnc-curadoria-2.0",
  "dry_run": false,
- "status": "BLOQUEADO",
+ "status": "OK",
  "segments": [
   {
    "scene": "S01",
@@ -1392,8 +1392,633 @@
    "_pinned": true
   }
  ],
- "clips": [],
- "reservation_state": "none",
+ "clips": [
+  {
+   "scene": "S01",
+   "source": "mixkit",
+   "id": "2717",
+   "title": "rain in the wild",
+   "page": "https://mixkit.co/free-stock-video/rain-in-the-wild-2717/",
+   "preview_url": "https://assets.mixkit.co/videos/2717/2717-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/2717/2717-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "download do item confirma Mixkit Stock Video Free License comercial",
+   "interval": [
+    0,
+    9.0
+   ],
+   "clip_seconds": 13.3,
+   "sha256": "2c14bef4d917619cf50f99a7e89ac31c3b70f1e0a6263a2bd566ca25442c0e96",
+   "phashes": [
+    11920109806760483786,
+    2696737769905707982,
+    2912910552019491806
+   ],
+   "segment": {
+    "start": 0.0,
+    "end": 4.46,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 67.5), movimento 2.07, palavras-chave 0, interpretacao=claude",
+   "scores": {
+    "unary": 2.576,
+    "clip_sem": 0.0243
+   },
+   "vision": {
+    "sem": 0.0243,
+    "neg": {
+     "people": 0.019,
+     "city": 0.0031,
+     "indoor": 0.8925,
+     "text": 0.0007,
+     "cgi": 0.0604
+    }
+   },
+   "metrics": {
+    "brightness": 67.5,
+    "cut_ratio": 0.93,
+    "motion": 2.07,
+    "saturation": 57.8,
+    "sharp": 8.27
+   },
+   "alternatives": []
+  },
+  {
+   "scene": "S02",
+   "source": "mixkit",
+   "id": "50137",
+   "title": "the crystal clear water moves along the stream with majestic mountains",
+   "page": "https://mixkit.co/free-stock-video/the-crystal-clear-water-moves-along-the-stream-with-majestic-mountains-50137/",
+   "preview_url": "https://assets.mixkit.co/videos/50137/50137-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/50137/50137-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "download do item confirma Mixkit Stock Video Free License comercial",
+   "interval": [
+    0,
+    8.0
+   ],
+   "clip_seconds": 9.0,
+   "sha256": "2b95668e4a775183e497f162df40a4e8fd4032e54dcd5eba356a5ab74878b373",
+   "phashes": [
+    540433214196819821,
+    540433175458809364,
+    540433111034234690
+   ],
+   "segment": {
+    "start": 4.46,
+    "end": 10.08,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 143.8), movimento 11.81, palavras-chave 1, interpretacao=claude",
+   "scores": {
+    "unary": 2.853,
+    "clip_sem": 0.0453
+   },
+   "vision": {
+    "sem": 0.0453,
+    "neg": {
+     "people": 0.3338,
+     "city": 0.0402,
+     "indoor": 0.548,
+     "text": 0.0003,
+     "cgi": 0.0323
+    }
+   },
+   "metrics": {
+    "brightness": 143.8,
+    "cut_ratio": 1.19,
+    "motion": 11.81,
+    "saturation": 32.8,
+    "sharp": 12.88
+   },
+   "alternatives": []
+  },
+  {
+   "scene": "S03",
+   "source": "mixkit",
+   "id": "2212",
+   "title": "waterfall in woods",
+   "page": "https://mixkit.co/free-stock-video/waterfall-in-woods-2212/",
+   "preview_url": "https://assets.mixkit.co/videos/2212/2212-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/2212/2212-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "download do item confirma Mixkit Stock Video Free License comercial",
+   "interval": [
+    0,
+    9.0
+   ],
+   "clip_seconds": 15.1,
+   "sha256": "e13045b5924318eed5b6872ba418aabb075e6d9a707ada5d8f6e0161b58ac6d5",
+   "phashes": [
+    17470204997712015584,
+    7089337485710385312,
+    16420935544082554976
+   ],
+   "segment": {
+    "start": 10.08,
+    "end": 16.46,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 58.3), movimento 11.65, palavras-chave 1, interpretacao=claude",
+   "scores": {
+    "unary": 2.725,
+    "clip_sem": 0.0297
+   },
+   "vision": {
+    "sem": 0.0297,
+    "neg": {
+     "people": 0.1909,
+     "city": 0.1763,
+     "indoor": 0.3927,
+     "text": 0.0001,
+     "cgi": 0.2104
+    }
+   },
+   "metrics": {
+    "brightness": 58.3,
+    "cut_ratio": 1.36,
+    "motion": 11.65,
+    "saturation": 42.3,
+    "sharp": 16.04
+   },
+   "alternatives": []
+  },
+  {
+   "scene": "S04",
+   "source": "wikimedia",
+   "id": "commons-165953027",
+   "title": "night sky timelapse (30549248476)",
+   "page": "https://commons.wikimedia.org/wiki/File:Night_Sky_Timelapse_(30549248476).webm",
+   "preview_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Night_Sky_Timelapse_%2830549248476%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "hd_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Night_Sky_Timelapse_%2830549248476%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC0/Dominio publico (Wikimedia Commons)",
+   "license_ok": true,
+   "license_evidence": "extmetadata do Commons: public domain",
+   "interval": [
+    0,
+    8.0
+   ],
+   "clip_seconds": 9.7,
+   "sha256": "9307463593c0691fa7731082dba3b7d480d6d94f8eb25755b6a99c9c72b6f149",
+   "phashes": [
+    10707528938047327460,
+    11014899613694348484,
+    10707528939126312132
+   ],
+   "segment": {
+    "start": 16.46,
+    "end": 20.54,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima dark (brilho 38.6), movimento 2.67, palavras-chave 0, interpretacao=claude",
+   "scores": {
+    "unary": 2.449,
+    "clip_sem": 0.0031
+   },
+   "vision": {
+    "sem": 0.0031,
+    "neg": {
+     "people": 0.288,
+     "city": 0.008,
+     "indoor": 0.3553,
+     "text": 0.0092,
+     "cgi": 0.3363
+    }
+   },
+   "metrics": {
+    "brightness": 38.6,
+    "cut_ratio": 0.96,
+    "motion": 2.67,
+    "saturation": 135.7,
+    "sharp": 6.95
+   },
+   "alternatives": []
+  },
+  {
+   "scene": "S05",
+   "source": "mixkit",
+   "id": "572",
+   "title": "waterfall landscape",
+   "page": "https://mixkit.co/free-stock-video/waterfall-landscape-572/",
+   "preview_url": "https://assets.mixkit.co/videos/572/572-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/572/572-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "download do item confirma Mixkit Stock Video Free License comercial",
+   "interval": [
+    0,
+    9.0
+   ],
+   "clip_seconds": 35.0,
+   "sha256": "26508a41166fb3354e50e01e2e39f8ed8310768d2ebf0660939253e01f5da5a9",
+   "phashes": [
+    10330796698904097972,
+    16022924415301088437,
+    15921619364746754488
+   ],
+   "segment": {
+    "start": 20.54,
+    "end": 26.54,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima bright (brilho 109.6), movimento 19.87, palavras-chave 1, interpretacao=claude",
+   "scores": {
+    "unary": 2.267,
+    "clip_sem": 0.0255
+   },
+   "vision": {
+    "sem": 0.0255,
+    "neg": {
+     "people": 0.1146,
+     "city": 0.1155,
+     "indoor": 0.5707,
+     "text": 0.0001,
+     "cgi": 0.1735
+    }
+   },
+   "metrics": {
+    "brightness": 109.6,
+    "cut_ratio": 1.08,
+    "motion": 19.87,
+    "saturation": 53.7,
+    "sharp": 21.1
+   },
+   "alternatives": []
+  },
+  {
+   "scene": "S06",
+   "source": "mixkit",
+   "id": "28332",
+   "title": "huge forest seen from the heights during a cloudy day",
+   "page": "https://mixkit.co/free-stock-video/huge-forest-seen-from-the-heights-during-a-cloudy-day-28332/",
+   "preview_url": "https://assets.mixkit.co/videos/28332/28332-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/28332/28332-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "download do item confirma Mixkit Stock Video Free License comercial",
+   "interval": [
+    0,
+    9.0
+   ],
+   "clip_seconds": 15.0,
+   "sha256": "efa35625766c868555413b77d20d5a5cb594f27f508d8b77b8c8cccd89693dac",
+   "phashes": [
+    18302025336619427332,
+    18446180141473620774,
+    18374439198664119715
+   ],
+   "segment": {
+    "start": 26.54,
+    "end": 31.39,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 85.9), movimento 1.82, palavras-chave 0, interpretacao=claude",
+   "scores": {
+    "unary": 2.367,
+    "clip_sem": 0.0
+   },
+   "vision": {
+    "sem": 0.0062,
+    "neg": {
+     "people": 0.077,
+     "city": 0.0619,
+     "indoor": 0.1134,
+     "text": 0.0011,
+     "cgi": 0.7404
+    }
+   },
+   "metrics": {
+    "brightness": 85.9,
+    "cut_ratio": 2.42,
+    "motion": 1.82,
+    "saturation": 44.9,
+    "sharp": 4.52
+   },
+   "alternatives": []
+  },
+  {
+   "scene": "S07",
+   "source": "mixkit",
+   "id": "50575",
+   "title": "a small creek runs down a rocky terrain in the",
+   "page": "https://mixkit.co/free-stock-video/a-small-creek-runs-down-a-rocky-terrain-in-the-50575/",
+   "preview_url": "https://assets.mixkit.co/videos/50575/50575-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/50575/50575-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "download do item confirma Mixkit Stock Video Free License comercial",
+   "interval": [
+    0,
+    10.0
+   ],
+   "clip_seconds": 17.0,
+   "sha256": "8dc5642af16c149a5bd6dbf01289c06d3ab3de6acafd689f456db11fbed219d7",
+   "phashes": [
+    12947278804953837219,
+    12766994081301089891,
+    8641802336940060037
+   ],
+   "segment": {
+    "start": 31.39,
+    "end": 36.24,
+    "emotion": "agitacao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 65.1), movimento 16.67, palavras-chave 0, interpretacao=claude",
+   "scores": {
+    "unary": 2.308,
+    "clip_sem": 0.0065
+   },
+   "vision": {
+    "sem": 0.0065,
+    "neg": {
+     "people": 0.094,
+     "city": 0.0372,
+     "indoor": 0.2985,
+     "text": 0.0002,
+     "cgi": 0.5636
+    }
+   },
+   "metrics": {
+    "brightness": 65.1,
+    "cut_ratio": 1.07,
+    "motion": 16.67,
+    "saturation": 60.7,
+    "sharp": 31.88
+   },
+   "alternatives": []
+  },
+  {
+   "scene": "S08",
+   "source": "mixkit",
+   "id": "3139",
+   "title": "sky darkening with black clouds passing",
+   "page": "https://mixkit.co/free-stock-video/sky-darkening-with-black-clouds-passing-3139/",
+   "preview_url": "https://assets.mixkit.co/videos/3139/3139-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/3139/3139-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "download do item confirma Mixkit Stock Video Free License comercial",
+   "interval": [
+    0,
+    9.0
+   ],
+   "clip_seconds": 16.4,
+   "sha256": "44d8451e8fa45046770a0220648ee9d588caabd09191f0c45a70802191feffa8",
+   "phashes": [
+    108357001446956156,
+    9245902194850303548,
+    6930203165250242364
+   ],
+   "segment": {
+    "start": 36.24,
+    "end": 41.86,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 96.9), movimento 4.19, palavras-chave 0, interpretacao=claude",
+   "scores": {
+    "unary": 2.632,
+    "clip_sem": 0.0008
+   },
+   "vision": {
+    "sem": 0.0008,
+    "neg": {
+     "people": 0.1168,
+     "city": 0.0067,
+     "indoor": 0.8237,
+     "text": 0.001,
+     "cgi": 0.051
+    }
+   },
+   "metrics": {
+    "brightness": 96.9,
+    "cut_ratio": 1.54,
+    "motion": 4.19,
+    "saturation": 68.7,
+    "sharp": 3.38
+   },
+   "alternatives": []
+  },
+  {
+   "scene": "S09",
+   "source": "mixkit",
+   "id": "51665",
+   "title": "a continues flow of water over a smooth stone in",
+   "page": "https://mixkit.co/free-stock-video/a-continues-flow-of-water-over-a-smooth-stone-in-51665/",
+   "preview_url": "https://assets.mixkit.co/videos/51665/51665-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/51665/51665-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "download do item confirma Mixkit Stock Video Free License comercial",
+   "interval": [
+    0,
+    8.0
+   ],
+   "clip_seconds": 9.3,
+   "sha256": "cd81932fdbd30becbb320eea2cbd85ffb5f39c87e80089e138f96b21ff511309",
+   "phashes": [
+    8650895035616267305,
+    4039209223350397997,
+    8659902508674124845
+   ],
+   "segment": {
+    "start": 41.86,
+    "end": 47.09,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 81.9), movimento 10.49, palavras-chave 0, interpretacao=claude",
+   "scores": {
+    "unary": 2.679,
+    "clip_sem": 0.0081
+   },
+   "vision": {
+    "sem": 0.0081,
+    "neg": {
+     "people": 0.3084,
+     "city": 0.0174,
+     "indoor": 0.6313,
+     "text": 0.001,
+     "cgi": 0.0338
+    }
+   },
+   "metrics": {
+    "brightness": 81.9,
+    "cut_ratio": 1.03,
+    "motion": 10.49,
+    "saturation": 41.6,
+    "sharp": 13.36
+   },
+   "alternatives": []
+  },
+  {
+   "scene": "S10",
+   "source": "mixkit",
+   "id": "3004",
+   "title": "grass in the forest",
+   "page": "https://mixkit.co/free-stock-video/grass-in-the-forest-3004/",
+   "preview_url": "https://assets.mixkit.co/videos/3004/3004-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/3004/3004-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "download do item confirma Mixkit Stock Video Free License comercial",
+   "interval": [
+    0,
+    9.0
+   ],
+   "clip_seconds": 11.8,
+   "sha256": "f63e22690f481768f7fea74acf9397361eac61ac9da96a76090770cd425c2c04",
+   "phashes": [
+    16567737766045567244,
+    16531849689367899342,
+    16457539195937025262
+   ],
+   "segment": {
+    "start": 47.09,
+    "end": 51.94,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 88.2), movimento 7.78, palavras-chave 0, interpretacao=claude",
+   "scores": {
+    "unary": 2.881,
+    "clip_sem": 0.0003
+   },
+   "vision": {
+    "sem": 0.0003,
+    "neg": {
+     "people": 0.2338,
+     "city": 0.0293,
+     "indoor": 0.4106,
+     "text": 0.0003,
+     "cgi": 0.3258
+    }
+   },
+   "metrics": {
+    "brightness": 88.2,
+    "cut_ratio": 1.08,
+    "motion": 7.78,
+    "saturation": 32.6,
+    "sharp": 20.54
+   },
+   "alternatives": []
+  },
+  {
+   "scene": "S11",
+   "source": "mixkit",
+   "id": "2130",
+   "title": "mountains and fields",
+   "page": "https://mixkit.co/free-stock-video/mountains-and-fields-2130/",
+   "preview_url": "https://assets.mixkit.co/videos/2130/2130-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/2130/2130-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "download do item confirma Mixkit Stock Video Free License comercial",
+   "interval": [
+    0,
+    8.0
+   ],
+   "clip_seconds": 20.0,
+   "sha256": "120e6ac5bbb9af8fc48012d774ac203198d69e92970a1442a515ad1dbeff5a22",
+   "phashes": [
+    7454441427942437106,
+    7454437029455557352,
+    5148598419362149364
+   ],
+   "segment": {
+    "start": 51.94,
+    "end": 56.4,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 90.3), movimento 1.91, palavras-chave 0, interpretacao=claude",
+   "scores": {
+    "unary": 2.522,
+    "clip_sem": 0.0087
+   },
+   "vision": {
+    "sem": 0.0087,
+    "neg": {
+     "people": 0.4052,
+     "city": 0.0034,
+     "indoor": 0.2726,
+     "text": 0.0004,
+     "cgi": 0.3096
+    }
+   },
+   "metrics": {
+    "brightness": 90.3,
+    "cut_ratio": 1.01,
+    "motion": 1.91,
+    "saturation": 71.4,
+    "sharp": 6.72
+   },
+   "alternatives": []
+  },
+  {
+   "scene": "S12",
+   "source": "mixkit",
+   "id": "49742",
+   "title": "aerial tour over a foggy narwhal landscape",
+   "page": "https://mixkit.co/free-stock-video/aerial-tour-over-a-foggy-narwhal-landscape-49742/",
+   "preview_url": "https://assets.mixkit.co/videos/49742/49742-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/49742/49742-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "download do item confirma Mixkit Stock Video Free License comercial",
+   "interval": [
+    0,
+    14.0
+   ],
+   "clip_seconds": 14.8,
+   "sha256": "6bca2557e8522cab2a072601f603c7684520fd9c7e1be8ae059d8e0683aea205",
+   "phashes": [
+    13898373314540271845,
+    13898375514763622644,
+    13898373324344978646
+   ],
+   "segment": {
+    "start": 56.4,
+    "end": 63.17,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima bright (brilho 170.9), movimento 1.59, palavras-chave 0, interpretacao=claude",
+   "scores": {
+    "unary": 2.412,
+    "clip_sem": 0.0945
+   },
+   "vision": {
+    "sem": 0.0945,
+    "neg": {
+     "people": 0.1379,
+     "city": 0.0177,
+     "indoor": 0.4998,
+     "text": 0.0008,
+     "cgi": 0.2494
+    }
+   },
+   "metrics": {
+    "brightness": 170.9,
+    "cut_ratio": 0.81,
+    "motion": 1.59,
+    "saturation": 53.6,
+    "sharp": 5.23
+   },
+   "alternatives": []
+  }
+ ],
+ "reservation_state": "reserved",
  "qa": {
   "diagnostico": [],
   "limitacoes_pt": [
@@ -1449,20 +2074,40 @@
     "similaridade_E32": 0.02
    }
   },
-  "bloqueio": "S01: sem candidato valido",
-  "rejeicoes": {
-   "S01": [],
-   "S02": [],
-   "S03": [],
-   "S04": [],
-   "S05": [],
-   "S06": [],
-   "S07": [],
-   "S08": [],
-   "S09": [],
-   "S10": [],
-   "S11": [],
-   "S12": []
+  "vision": "clip-vit-base-patch32 (local, CPU)",
+  "fontes_ativas": [
+   "mixkit",
+   "wikimedia",
+   "nasa"
+  ],
+  "fontes_com_chave_ausente": [
+   "pexels",
+   "pixabay"
+  ],
+  "clips": 12,
+  "distinct": 12,
+  "sources": [
+   "mixkit",
+   "wikimedia"
+  ],
+  "license_all_ok": true,
+  "duracao_total_estimada": 63.17,
+  "aprovacao_estetica_humana": "NAO_VERIFICADA",
+  "manifest_errors": []
+ },
+ "sequence_utility": 27.871,
+ "trace": {
+  "beam": 400,
+  "weights": {
+   "semantic": 1.0,
+   "technical": 0.6,
+   "motion": 0.5,
+   "mood_fit": 0.8,
+   "duration_fit": 0.5,
+   "continuity": 0.7,
+   "variety": 0.9,
+   "clip": 1.2,
+   "originality": 0.3
   }
  }
 }
