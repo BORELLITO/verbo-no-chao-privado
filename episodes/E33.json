@@ -342,15 +342,15 @@
    "block": "biblical_reference",
    "text": "Primeira Pedro, capítulo cinco, versículo sete, diz assim:",
    "visual": {
-    "meaning": "Via Láctea filmada acima das montanhas",
-    "meaning_en": "milky way filmed over mountains",
+    "meaning": "céu estrelado filmado entre os galhos de uma árvore",
+    "meaning_en": "night sky with stars behind the branches of a tree",
     "emotion": "",
-    "mood": "mid",
+    "mood": "dark",
     "queries": [
-     "milky-way"
+     "night-sky-stars-timelapse"
     ],
     "prefer": [
-     "milky-way"
+     "night-sky-stars-timelapse"
     ],
     "avoid": [
      "airplane",
@@ -430,7 +430,7 @@
      "cranes",
      "factory"
     ],
-    "shot": "plano aberto do céu; sem composição de imagens"
+    "shot": "plano real de céu estrelado, sem composição de imagens"
    }
   },
   {
@@ -743,10 +743,12 @@
     "emotion": "",
     "mood": "mid",
     "queries": [
+     "light-through-clouds",
      "dark-stormy-sky",
      "mist-over-hills"
     ],
     "prefer": [
+     "light-through-clouds",
      "dark-stormy-sky",
      "mist-over-hills"
     ],
@@ -842,11 +844,13 @@
     "mood": "mid",
     "queries": [
      "forest-creek",
-     "forest-stream"
+     "forest-stream",
+     "stream"
     ],
     "prefer": [
      "forest-creek",
-     "forest-stream"
+     "forest-stream",
+     "stream"
     ],
     "avoid": [
      "airplane",
@@ -1039,11 +1043,15 @@
     "queries": [
      "lake-mist",
      "lake-mist-morning",
-     "valley"
+     "valley",
+     "misty-mountains",
+     "lake"
     ],
     "prefer": [
      "lake-mist",
-     "lake-mist-morning"
+     "lake-mist-morning",
+     "misty-mountains",
+     "lake"
     ],
     "avoid": [
      "airplane",
@@ -1139,13 +1147,15 @@
      "morning-fog",
      "foggy-mountains",
      "valley",
-     "sunset-clouds-timelapse"
+     "sunset-clouds-timelapse",
+     "light-through-clouds"
     ],
     "prefer": [
      "morning-fog",
      "foggy-mountains",
      "valley",
-     "sunset-clouds-timelapse"
+     "sunset-clouds-timelapse",
+     "light-through-clouds"
     ],
     "avoid": [
      "airplane",
