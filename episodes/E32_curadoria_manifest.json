@@ -1,9 +1,9 @@
 {
  "episode": "E32",
- "run_id": "49193654749",
+ "run_id": "49197433217",
  "engine_version": "vnc-curadoria-2.0",
  "dry_run": false,
- "status": "BLOQUEADO",
+ "status": "OK",
  "segments": [
   {
    "scene": "S01",
@@ -417,6 +417,7 @@
     "river",
     "trees",
     "water",
+    "forest-canopy-wind",
     "fog",
     "mist",
     "foggy-forest",
@@ -1196,8 +1197,633 @@
    "_pinned": true
   }
  ],
- "clips": [],
- "reservation_state": "none",
+ "clips": [
+  {
+   "scene": "S01",
+   "source": "mixkit",
+   "id": "40647",
+   "title": "meadow surrounded by trees on a sunny afternoon",
+   "page": "https://mixkit.co/free-stock-video/meadow-surrounded-by-trees-on-a-sunny-afternoon-40647/",
+   "preview_url": "https://assets.mixkit.co/videos/40647/40647-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/40647/40647-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "download do item confirma Mixkit Stock Video Free License comercial",
+   "interval": [
+    0,
+    9.0
+   ],
+   "clip_seconds": 11.4,
+   "sha256": "6fcd90e25e875762346ec0d333f1741db10c225d7a6b558c60b35433f2114011",
+   "phashes": [
+    15816074508544041184,
+    17183899954551251144,
+    16820380519687577824
+   ],
+   "segment": {
+    "start": 0.0,
+    "end": 4.85,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 77.9), movimento 13.53, palavras-chave 1, interpretacao=claude",
+   "scores": {
+    "unary": 2.736,
+    "clip_sem": 0.0001
+   },
+   "vision": {
+    "sem": 0.0001,
+    "neg": {
+     "people": 0.3836,
+     "city": 0.0398,
+     "indoor": 0.4181,
+     "text": 0.0034,
+     "cgi": 0.1549
+    }
+   },
+   "metrics": {
+    "brightness": 77.9,
+    "cut_ratio": 2.93,
+    "motion": 13.53,
+    "saturation": 88.9,
+    "sharp": 20.0
+   },
+   "alternatives": []
+  },
+  {
+   "scene": "S02",
+   "source": "mixkit",
+   "id": "2509",
+   "title": "sunset over a field",
+   "page": "https://mixkit.co/free-stock-video/sunset-over-a-field-2509/",
+   "preview_url": "https://assets.mixkit.co/videos/2509/2509-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/2509/2509-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "download do item confirma Mixkit Stock Video Free License comercial",
+   "interval": [
+    0,
+    8.0
+   ],
+   "clip_seconds": 8.7,
+   "sha256": "d0c7b562a6f43e77380d63936e00facd07e62bee1920730249952fb5180c3f35",
+   "phashes": [
+    9485693481876666489,
+    12007709239112841304,
+    12070758534115981432
+   ],
+   "segment": {
+    "start": 4.85,
+    "end": 10.85,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 147.8), movimento 5.62, palavras-chave 1, interpretacao=claude",
+   "scores": {
+    "unary": 3.169,
+    "clip_sem": 0.0078
+   },
+   "vision": {
+    "sem": 0.0078,
+    "neg": {
+     "people": 0.3466,
+     "city": 0.0099,
+     "indoor": 0.5405,
+     "text": 0.0044,
+     "cgi": 0.0908
+    }
+   },
+   "metrics": {
+    "brightness": 147.8,
+    "cut_ratio": 1.39,
+    "motion": 5.62,
+    "saturation": 65.4,
+    "sharp": 17.54
+   },
+   "alternatives": []
+  },
+  {
+   "scene": "S03",
+   "source": "mixkit",
+   "id": "4113",
+   "title": "sun rays pass through the clouds in the mountains",
+   "page": "https://mixkit.co/free-stock-video/sun-rays-pass-through-the-clouds-in-the-mountains-4113/",
+   "preview_url": "https://assets.mixkit.co/videos/4113/4113-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/4113/4113-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "download do item confirma Mixkit Stock Video Free License comercial",
+   "interval": [
+    0,
+    9.3
+   ],
+   "clip_seconds": 14.5,
+   "sha256": "840e11257bef599c40ad8d31b20cc7ef496c460ed05d4a28d0c6050513f72ac2",
+   "phashes": [
+    6926589967144644816,
+    9519646304254349504,
+    16240174736182669536
+   ],
+   "segment": {
+    "start": 10.85,
+    "end": 19.54,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 98.9), movimento 8.28, palavras-chave 3, interpretacao=claude",
+   "scores": {
+    "unary": 3.287,
+    "clip_sem": 0.0023
+   },
+   "vision": {
+    "sem": 0.0023,
+    "neg": {
+     "people": 0.0769,
+     "city": 0.0092,
+     "indoor": 0.8322,
+     "text": 0.0001,
+     "cgi": 0.0794
+    }
+   },
+   "metrics": {
+    "brightness": 98.9,
+    "cut_ratio": 1.65,
+    "motion": 8.28,
+    "saturation": 82.8,
+    "sharp": 9.26
+   },
+   "alternatives": []
+  },
+  {
+   "scene": "S04",
+   "source": "mixkit",
+   "id": "30084",
+   "title": "copious stars of the milky way seen in the distance",
+   "page": "https://mixkit.co/free-stock-video/copious-stars-of-the-milky-way-seen-in-the-distance-30084/",
+   "preview_url": "https://assets.mixkit.co/videos/30084/30084-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/30084/30084-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "download do item confirma Mixkit Stock Video Free License comercial",
+   "interval": [
+    0,
+    8.0
+   ],
+   "clip_seconds": 8.3,
+   "sha256": "3e1824c48d6afcb7ff4203de7b4a1ed91ee3e62a550fd45f6926c74589d53683",
+   "phashes": [
+    10863389843405201616,
+    12016309834036072640,
+    11854178049501741248
+   ],
+   "segment": {
+    "start": 19.54,
+    "end": 25.16,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 82.6), movimento 9.32, palavras-chave 1, interpretacao=claude",
+   "scores": {
+    "unary": 3.011,
+    "clip_sem": 0.011
+   },
+   "vision": {
+    "sem": 0.011,
+    "neg": {
+     "people": 0.2057,
+     "city": 0.0287,
+     "indoor": 0.4704,
+     "text": 0.0021,
+     "cgi": 0.282
+    }
+   },
+   "metrics": {
+    "brightness": 82.6,
+    "cut_ratio": 0.97,
+    "motion": 9.32,
+    "saturation": 30.6,
+    "sharp": 17.33
+   },
+   "alternatives": []
+  },
+  {
+   "scene": "S05",
+   "source": "mixkit",
+   "id": "51447",
+   "title": "river passing through a forest full of trees",
+   "page": "https://mixkit.co/free-stock-video/river-passing-through-a-forest-full-of-trees-51447/",
+   "preview_url": "https://assets.mixkit.co/videos/51447/51447-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/51447/51447-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "download do item confirma Mixkit Stock Video Free License comercial",
+   "interval": [
+    0,
+    9.0
+   ],
+   "clip_seconds": 18.4,
+   "sha256": "9c27ff5e7aae7d21806da94ace9088a4928870a17ada845f7fd708fb983cfcc6",
+   "phashes": [
+    7451035589325308771,
+    3127300678610208579,
+    3414686498824832583
+   ],
+   "segment": {
+    "start": 25.16,
+    "end": 29.24,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 87.6), movimento 20.42, palavras-chave 2, interpretacao=claude",
+   "scores": {
+    "unary": 2.997,
+    "clip_sem": 0.0386
+   },
+   "vision": {
+    "sem": 0.0386,
+    "neg": {
+     "people": 0.3348,
+     "city": 0.1161,
+     "indoor": 0.2659,
+     "text": 0.0067,
+     "cgi": 0.2379
+    }
+   },
+   "metrics": {
+    "brightness": 87.6,
+    "cut_ratio": 1.03,
+    "motion": 20.42,
+    "saturation": 106.6,
+    "sharp": 28.71
+   },
+   "alternatives": []
+  },
+  {
+   "scene": "S06",
+   "source": "mixkit",
+   "id": "5000",
+   "title": "view from the air of a lake during a sunset",
+   "page": "https://mixkit.co/free-stock-video/view-from-the-air-of-a-lake-during-a-sunset-5000/",
+   "preview_url": "https://assets.mixkit.co/videos/5000/5000-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/5000/5000-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "download do item confirma Mixkit Stock Video Free License comercial",
+   "interval": [
+    0,
+    9.0
+   ],
+   "clip_seconds": 15.0,
+   "sha256": "2efefd86a1bd2aa523e4408d6db2489157312cbb6ba679f911637398d96c1544",
+   "phashes": [
+    18229506807785316496,
+    18229506803757195920,
+    18229506803757195424
+   ],
+   "segment": {
+    "start": 29.24,
+    "end": 34.09,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 68.4), movimento 1.25, palavras-chave 0, interpretacao=claude",
+   "scores": {
+    "unary": 2.472,
+    "clip_sem": 0.4446
+   },
+   "vision": {
+    "sem": 0.4446,
+    "neg": {
+     "people": 0.0868,
+     "city": 0.0118,
+     "indoor": 0.3801,
+     "text": 0.0001,
+     "cgi": 0.0766
+    }
+   },
+   "metrics": {
+    "brightness": 68.4,
+    "cut_ratio": 1.05,
+    "motion": 1.25,
+    "saturation": 47.6,
+    "sharp": 5.01
+   },
+   "alternatives": []
+  },
+  {
+   "scene": "S07",
+   "source": "mixkit",
+   "id": "44637",
+   "title": "close shot of the water of a flowing river",
+   "page": "https://mixkit.co/free-stock-video/close-shot-of-the-water-of-a-flowing-river-44637/",
+   "preview_url": "https://assets.mixkit.co/videos/44637/44637-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/44637/44637-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "download do item confirma Mixkit Stock Video Free License comercial",
+   "interval": [
+    0,
+    10.0
+   ],
+   "clip_seconds": 15.5,
+   "sha256": "b4e644428e04d5483ce9730ef2e9f6831b913697d7990e2225af22ec4d365d5a",
+   "phashes": [
+    2885688634085162297,
+    17643571836826229820,
+    10701282294494989324
+   ],
+   "segment": {
+    "start": 34.09,
+    "end": 39.32,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 99.3), movimento 11.51, palavras-chave 0, interpretacao=claude",
+   "scores": {
+    "unary": 2.718,
+    "clip_sem": 0.0101
+   },
+   "vision": {
+    "sem": 0.0101,
+    "neg": {
+     "people": 0.6137,
+     "city": 0.011,
+     "indoor": 0.3058,
+     "text": 0.0052,
+     "cgi": 0.0543
+    }
+   },
+   "metrics": {
+    "brightness": 99.3,
+    "cut_ratio": 1.05,
+    "motion": 11.51,
+    "saturation": 47.6,
+    "sharp": 11.68
+   },
+   "alternatives": []
+  },
+  {
+   "scene": "S08",
+   "source": "wikimedia",
+   "id": "commons-165953011",
+   "title": "dusk to night at joshua tree (30497809811)",
+   "page": "https://commons.wikimedia.org/wiki/File:Dusk_to_night_at_Joshua_Tree_(30497809811).webm",
+   "preview_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Dusk_to_night_at_Joshua_Tree_%2830497809811%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "hd_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Dusk_to_night_at_Joshua_Tree_%2830497809811%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC0/Dominio publico (Wikimedia Commons)",
+   "license_ok": true,
+   "license_evidence": "extmetadata do Commons: public domain",
+   "interval": [
+    0,
+    9.0
+   ],
+   "clip_seconds": 22.7,
+   "sha256": "2d404443620cf39e36d16835d267188446d42b3a60234d0d6819737d3a645730",
+   "phashes": [
+    9277485876620878154,
+    4629771060637655370,
+    4629770785759748422
+   ],
+   "segment": {
+    "start": 39.32,
+    "end": 44.17,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima dark (brilho 35.0), movimento 0.61, palavras-chave 0, interpretacao=claude",
+   "scores": {
+    "unary": 1.975,
+    "clip_sem": 0.0132
+   },
+   "vision": {
+    "sem": 0.0132,
+    "neg": {
+     "people": 0.3153,
+     "city": 0.0124,
+     "indoor": 0.5811,
+     "text": 0.0009,
+     "cgi": 0.0771
+    }
+   },
+   "metrics": {
+    "brightness": 35.0,
+    "cut_ratio": 10.39,
+    "motion": 0.61,
+    "saturation": 79.6,
+    "sharp": 6.16
+   },
+   "alternatives": []
+  },
+  {
+   "scene": "S09",
+   "source": "mixkit",
+   "id": "50580",
+   "title": "aerial view of a mountain top with a valley in",
+   "page": "https://mixkit.co/free-stock-video/aerial-view-of-a-mountain-top-with-a-valley-in-50580/",
+   "preview_url": "https://assets.mixkit.co/videos/50580/50580-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/50580/50580-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "download do item confirma Mixkit Stock Video Free License comercial",
+   "interval": [
+    0,
+    8.0
+   ],
+   "clip_seconds": 13.5,
+   "sha256": "8d054fa00bd09eec59c967ea681fe29f1dc37a46fdb16065c0a3f34a545979e6",
+   "phashes": [
+    15044398194226114611,
+    10432826928173474418,
+    1209370811093018800
+   ],
+   "segment": {
+    "start": 44.17,
+    "end": 49.79,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 144.4), movimento 16.12, palavras-chave 1, interpretacao=claude",
+   "scores": {
+    "unary": 2.648,
+    "clip_sem": 0.1897
+   },
+   "vision": {
+    "sem": 0.1897,
+    "neg": {
+     "people": 0.2208,
+     "city": 0.0509,
+     "indoor": 0.2843,
+     "text": 0.0004,
+     "cgi": 0.2539
+    }
+   },
+   "metrics": {
+    "brightness": 144.4,
+    "cut_ratio": 1.12,
+    "motion": 16.12,
+    "saturation": 42.8,
+    "sharp": 16.27
+   },
+   "alternatives": []
+  },
+  {
+   "scene": "S10",
+   "source": "mixkit",
+   "id": "1088",
+   "title": "waves crash on a shore with boulders",
+   "page": "https://mixkit.co/free-stock-video/waves-crash-on-a-shore-with-boulders-1088/",
+   "preview_url": "https://assets.mixkit.co/videos/1088/1088-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/1088/1088-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "download do item confirma Mixkit Stock Video Free License comercial",
+   "interval": [
+    0,
+    9.0
+   ],
+   "clip_seconds": 21.6,
+   "sha256": "ebdb1dc5a1e6cf3ebb035c626449e342e18a241c95d1eb301d2064fdd909fe89",
+   "phashes": [
+    5483524658878850280,
+    10101185405270525612,
+    11365425860802974666
+   ],
+   "segment": {
+    "start": 49.79,
+    "end": 55.41,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 71.3), movimento 13.07, palavras-chave 1, interpretacao=claude",
+   "scores": {
+    "unary": 2.596,
+    "clip_sem": 0.0031
+   },
+   "vision": {
+    "sem": 0.0031,
+    "neg": {
+     "people": 0.0633,
+     "city": 0.0168,
+     "indoor": 0.9079,
+     "text": 0.0003,
+     "cgi": 0.0085
+    }
+   },
+   "metrics": {
+    "brightness": 71.3,
+    "cut_ratio": 1.36,
+    "motion": 13.07,
+    "saturation": 35.1,
+    "sharp": 17.32
+   },
+   "alternatives": []
+  },
+  {
+   "scene": "S11",
+   "source": "mixkit",
+   "id": "522",
+   "title": "view of a waterfall over red rocks",
+   "page": "https://mixkit.co/free-stock-video/view-of-a-waterfall-over-red-rocks-522/",
+   "preview_url": "https://assets.mixkit.co/videos/522/522-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/522/522-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "download do item confirma Mixkit Stock Video Free License comercial",
+   "interval": [
+    0,
+    8.0
+   ],
+   "clip_seconds": 35.6,
+   "sha256": "b8436e48dc972e47bbd675a244a4cb35d8f5a2ddbc8231826c96f6cf3d521b1a",
+   "phashes": [
+    17336800969162264720,
+    8131461061318595796,
+    12738963580274398422
+   ],
+   "segment": {
+    "start": 55.41,
+    "end": 59.87,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 70.1), movimento 15.61, palavras-chave 2, interpretacao=claude",
+   "scores": {
+    "unary": 2.548,
+    "clip_sem": 0.0115
+   },
+   "vision": {
+    "sem": 0.0115,
+    "neg": {
+     "people": 0.1461,
+     "city": 0.1475,
+     "indoor": 0.6307,
+     "text": 0.0,
+     "cgi": 0.0641
+    }
+   },
+   "metrics": {
+    "brightness": 70.1,
+    "cut_ratio": 1.05,
+    "motion": 15.61,
+    "saturation": 95.2,
+    "sharp": 20.8
+   },
+   "alternatives": []
+  },
+  {
+   "scene": "S12",
+   "source": "mixkit",
+   "id": "39706",
+   "title": "aerial panorama of a natural relief covered by clouds",
+   "page": "https://mixkit.co/free-stock-video/aerial-panorama-of-a-natural-relief-covered-by-clouds-39706/",
+   "preview_url": "https://assets.mixkit.co/videos/39706/39706-360.mp4",
+   "hd_url": "https://assets.mixkit.co/videos/39706/39706-1080.mp4",
+   "license": "Mixkit Stock Video Free License",
+   "license_ok": true,
+   "license_evidence": "download do item confirma Mixkit Stock Video Free License comercial",
+   "interval": [
+    0,
+    14.0
+   ],
+   "clip_seconds": 24.1,
+   "sha256": "efb5aac13ec55ad28366ff7a00dfba8967db16124b51f23aa4ee9983753b984b",
+   "phashes": [
+    13755613122350047329,
+    8121329063017066553,
+    31741532756253720
+   ],
+   "segment": {
+    "start": 59.87,
+    "end": 67.02,
+    "emotion": "arco_padrao",
+    "interpretation": "claude"
+   },
+   "justification": "clima mid (brilho 76.5), movimento 6.38, palavras-chave 1, interpretacao=claude",
+   "scores": {
+    "unary": 2.745,
+    "clip_sem": 0.0016
+   },
+   "vision": {
+    "sem": 0.0016,
+    "neg": {
+     "people": 0.123,
+     "city": 0.0167,
+     "indoor": 0.6589,
+     "text": 0.0001,
+     "cgi": 0.1997
+    }
+   },
+   "metrics": {
+    "brightness": 76.5,
+    "cut_ratio": 1.05,
+    "motion": 6.38,
+    "saturation": 77.9,
+    "sharp": 6.06
+   },
+   "alternatives": []
+  }
+ ],
+ "reservation_state": "reserved",
  "qa": {
   "diagnostico": [],
   "limitacoes_pt": [
@@ -1256,20 +1882,40 @@
     "revisao_independente": "ok"
    }
   },
-  "bloqueio": "S05: sem candidato valido",
-  "rejeicoes": {
-   "S01": [],
-   "S02": [],
-   "S03": [],
-   "S04": [],
-   "S05": [],
-   "S06": [],
-   "S07": [],
-   "S08": [],
-   "S09": [],
-   "S10": [],
-   "S11": [],
-   "S12": []
+  "vision": "clip-vit-base-patch32 (local, CPU)",
+  "fontes_ativas": [
+   "mixkit",
+   "wikimedia",
+   "nasa"
+  ],
+  "fontes_com_chave_ausente": [
+   "pexels",
+   "pixabay"
+  ],
+  "clips": 12,
+  "distinct": 12,
+  "sources": [
+   "mixkit",
+   "wikimedia"
+  ],
+  "license_all_ok": true,
+  "duracao_total_estimada": 67.02,
+  "aprovacao_estetica_humana": "NAO_VERIFICADA",
+  "manifest_errors": []
+ },
+ "sequence_utility": 30.026,
+ "trace": {
+  "beam": 400,
+  "weights": {
+   "semantic": 1.0,
+   "technical": 0.6,
+   "motion": 0.5,
+   "mood_fit": 0.8,
+   "duration_fit": 0.5,
+   "continuity": 0.7,
+   "variety": 0.9,
+   "clip": 1.2,
+   "originality": 0.3
   }
  }
 }
