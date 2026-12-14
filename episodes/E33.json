@@ -846,19 +846,20 @@
    "block": "application",
    "text": "Você pode começar sua oração com a frase que ninguém ouviu.",
    "visual": {
-    "meaning": "campo ao vento",
-    "meaning_en": "windy field",
+    "meaning": "folhagem baixa movida por brisa suave, plano íntimo",
+    "meaning_en": "low plants swaying gently in a quiet close-up",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "field",
-     "meadow",
-     "grass"
+     "plant",
+     "close-up",
+     "wind",
+     "leaves"
     ],
     "prefer": [
-     "field",
-     "meadow",
-     "grass"
+     "plant",
+     "leaves",
+     "wind"
     ],
     "avoid": [
      "airplane",
@@ -938,7 +939,7 @@
      "cranes",
      "factory"
     ],
-    "shot": "paisagem, movimento lento"
+    "shot": "natureza ao ar livre em plano próximo, câmera firme, movimento natural discreto"
    }
   },
   {
@@ -1046,19 +1047,20 @@
    "block": "application",
    "text": "E, se precisar, fale também com alguém de confiança.",
    "visual": {
-    "meaning": "colinas ao entardecer",
-    "meaning_en": "hills at dusk",
+    "meaning": "lago calmo cercado por colinas ao anoitecer",
+    "meaning_en": "quiet lake bordered by hills at dusk",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "hills",
-     "landscape",
-     "sunset-clouds-timelapse"
+     "dusk",
+     "scenic",
+     "lake",
+     "hills"
     ],
     "prefer": [
-     "hills",
-     "landscape",
-     "sunset-clouds-timelapse"
+     "dusk",
+     "lake",
+     "hills"
     ],
     "avoid": [
      "airplane",
@@ -1138,7 +1140,7 @@
      "cranes",
      "factory"
     ],
-    "shot": "paisagem, movimento lento"
+    "shot": "paisagem em plano médio-aberto, câmera firme, transição do íntimo para o aberto"
    }
   },
   {
