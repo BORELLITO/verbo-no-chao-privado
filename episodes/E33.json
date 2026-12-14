@@ -342,21 +342,15 @@
    "block": "biblical_reference",
    "text": "Primeira Pedro, capítulo cinco, versículo sete, diz assim:",
    "visual": {
-    "meaning": "céu noturno filmado",
-    "meaning_en": "real starry night sky",
+    "meaning": "Via Láctea filmada acima das montanhas",
+    "meaning_en": "milky way filmed over mountains",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "night-sky-stars",
-     "stars",
-     "milky-way",
-     "space"
+     "milky-way"
     ],
     "prefer": [
-     "night-sky-stars",
-     "stars",
-     "milky-way",
-     "space"
+     "milky-way"
     ],
     "avoid": [
      "airplane",
@@ -436,7 +430,7 @@
      "cranes",
      "factory"
     ],
-    "shot": "paisagem, movimento lento"
+    "shot": "plano aberto do céu; sem composição de imagens"
    }
   },
   {
@@ -744,21 +738,17 @@
    "block": "reflection",
    "text": "Pedro dá um motivo pra entregar esse peso: Deus cuida de você.",
    "visual": {
-    "meaning": "estrelas sobre o horizonte",
-    "meaning_en": "real starry night sky",
+    "meaning": "nuvens noturnas acima do relevo",
+    "meaning_en": "night clouds above a dark horizon",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "night-sky-stars",
-     "stars",
-     "milky-way",
-     "space"
+     "dark-stormy-sky",
+     "mist-over-hills"
     ],
     "prefer": [
-     "night-sky-stars",
-     "stars",
-     "milky-way",
-     "space"
+     "dark-stormy-sky",
+     "mist-over-hills"
     ],
     "avoid": [
      "airplane",
@@ -838,7 +828,7 @@
      "cranes",
      "factory"
     ],
-    "shot": "paisagem, movimento lento"
+    "shot": "plano estável do céu e da paisagem, sem simulação"
    }
   },
   {
@@ -846,20 +836,17 @@
    "block": "application",
    "text": "Você pode começar sua oração com a frase que ninguém ouviu.",
    "visual": {
-    "meaning": "folhagem baixa movida por brisa suave, plano íntimo",
-    "meaning_en": "low plants swaying gently in a quiet close-up",
+    "meaning": "água em movimento lento entre musgo e pedras",
+    "meaning_en": "small quiet forest stream through moss and stone",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "plant",
-     "close-up",
-     "wind",
-     "leaves"
+     "forest-creek",
+     "forest-stream"
     ],
     "prefer": [
-     "plant",
-     "leaves",
-     "wind"
+     "forest-creek",
+     "forest-stream"
     ],
     "avoid": [
      "airplane",
@@ -939,7 +926,7 @@
      "cranes",
      "factory"
     ],
-    "shot": "natureza ao ar livre em plano próximo, câmera firme, movimento natural discreto"
+    "shot": "plano próximo, água suave e câmera estável"
    }
   },
   {
@@ -947,19 +934,17 @@
    "block": "application",
    "text": "Deus, eu não estou bem. Me ajuda a atravessar isso.",
    "visual": {
-    "meaning": "folhas ao sol",
-    "meaning_en": "sunlit leaves",
+    "meaning": "luz suave nas árvores e folhas no chão",
+    "meaning_en": "soft light filtering through trees and leaves on the forest floor",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "leaves",
-     "trees",
-     "sunlight"
+     "autumn-forest",
+     "forest-light-trees"
     ],
     "prefer": [
-     "leaves",
-     "trees",
-     "sunlight"
+     "autumn-forest",
+     "forest-light-trees"
     ],
     "avoid": [
      "airplane",
@@ -1039,7 +1024,7 @@
      "cranes",
      "factory"
     ],
-    "shot": "paisagem, movimento lento"
+    "shot": "plano baixo de floresta, respiro sem movimento de câmera abrupto"
    }
   },
   {
@@ -1047,20 +1032,18 @@
    "block": "application",
    "text": "E, se precisar, fale também com alguém de confiança.",
    "visual": {
-    "meaning": "lago calmo cercado por colinas ao anoitecer",
-    "meaning_en": "quiet lake bordered by hills at dusk",
+    "meaning": "bruma abrindo sobre um lago",
+    "meaning_en": "mist clearing over a calm lake",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "dusk",
-     "scenic",
-     "lake",
-     "hills"
+     "lake-mist",
+     "lake-mist-morning",
+     "valley"
     ],
     "prefer": [
-     "dusk",
-     "lake",
-     "hills"
+     "lake-mist",
+     "lake-mist-morning"
     ],
     "avoid": [
      "airplane",
@@ -1140,7 +1123,7 @@
      "cranes",
      "factory"
     ],
-    "shot": "paisagem em plano médio-aberto, câmera firme, transição do íntimo para o aberto"
+    "shot": "plano que abre o campo, ar livre e horizonte sereno"
    }
   },
   {
