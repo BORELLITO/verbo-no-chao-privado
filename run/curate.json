@@ -2,7 +2,7 @@
   "episode": "E33",
   "mode": "select",
   "dry_run": false,
-  "nonce": "dores18-20261214-selecao-sem-colisao-preflight-12",
+  "nonce": "dores18-20261214-ceu-dominio-publico-sem-colisao",
   "veto": [
     "mixkit:46191",
     "mixkit:5029",
@@ -10,6 +10,27 @@
     "mixkit:4205",
     "mixkit:10331",
     "mixkit:32523",
-    "mixkit:30059"
-  ]
+    "mixkit:30059",
+    "mixkit:14422",
+    "mixkit:27532",
+    "mixkit:48328",
+    "mixkit:32524",
+    "mixkit:7307",
+    "mixkit:7207",
+    "mixkit:34955",
+    "mixkit:20464",
+    "mixkit:35519",
+    "mixkit:25184",
+    "mixkit:9855",
+    "mixkit:8623",
+    "mixkit:26989",
+    "mixkit:16971"
+  ],
+  "pin": {
+    "S04": "wikimedia:commons-165953027",
+    "S08": "mixkit:3139"
+  },
+  "commons_exato": {
+    "S04": "commons-165953027"
+  }
 }
