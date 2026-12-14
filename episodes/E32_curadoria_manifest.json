@@ -1,6 +1,6 @@
 {
  "episode": "E32",
- "run_id": "49192400680",
+ "run_id": "49193654749",
  "engine_version": "vnc-curadoria-2.0",
  "dry_run": false,
  "status": "BLOQUEADO",
@@ -513,6 +513,7 @@
     "waterfall",
     "sunrise-mountains-mist",
     "countryside",
+    "lake-at-dusk",
     "forest",
     "trees",
     "fog"
@@ -1255,19 +1256,14 @@
     "revisao_independente": "ok"
    }
   },
-  "bloqueio": "S06: sem candidato valido",
+  "bloqueio": "S05: sem candidato valido",
   "rejeicoes": {
    "S01": [],
    "S02": [],
    "S03": [],
    "S04": [],
    "S05": [],
-   "S06": [
-    [
-     "mixkit:5029",
-     "visual: classe vetada 'people' (0.85 > 0.7)"
-    ]
-   ],
+   "S06": [],
    "S07": [],
    "S08": [],
    "S09": [],
