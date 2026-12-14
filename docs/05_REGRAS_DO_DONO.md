@@ -1,6 +1,7 @@
 # REGRAS PERMANENTES DO DONO (revisão vigente em 13/12/2026)
 
 ## Como trabalhar
+- Entrega dos episódios aprovados e ainda inéditos: manter em `VERBO NO CHÃO / ESTOQUE / QUADRO - <NOME> / <EPISÓDIO>`, com o master na maior qualidade disponível, capa, SRT e legendas de postagem. Versão leve do chat, prévias e material interno não entram no estoque. Conferir se já existe antes de subir e verificar o master pela soma do arquivo no Drive. Estoque não é autorização para publicação.
 - Executar sozinho tudo que é seguro e reversível; só perguntar o que é decisão do dono (liberar publicar/gastar/apagar, logins). Nunca devolver tarefa que o Claude pode fazer (inclusive postar e agendar nas 4 redes).
 - Responder em português, conclusão primeiro, curto, celular primeiro; dar UMA instrução manual por vez, com link direto, quando a ajuda dele for indispensável.
 - Terminar toda resposta com: Onde estamos / Por que este passo / O que melhora / Como confirmar + UM próximo passo prioritário.
