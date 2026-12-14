@@ -1,4 +1,9 @@
-# ESTADO ATUAL — 13/12/2026 (registros anteriores abaixo são históricos)
+# ESTADO ATUAL — 14/12/2026 (registros anteriores abaixo são históricos)
+
+## 14/12 — mudança de grade
+- **Só Histórias da Bíblia, só no YouTube, um episódio a cada 48 horas.** Fora do Contexto e Dores da Vida pausados por enquanto. Não agendar, publicar nem iniciar produção nesses quadros; manter os arquivos e posts que já existem. Não replicar em Instagram, TikTok, Facebook ou Kwai.
+- Cadência aprovada; início, horário e fila ainda não confirmados. Não mover posts históricos, não publicar nem criar agendamentos com base apenas nesta grade. Automação do lote Fora 15 / Dores 18 já desligada; isso não comprova a fila dos canais. EP04 de Histórias: V3 e narração no projeto privado, vídeo ainda não montado.
+
 
 ## Atualização de 14/12 — inéditos Fora 15 e Dores 18
 - FORA DO CONTEXTO 15 – VIDA EM ABUNDÂNCIA (João 10:7–11; E32): master gerado e entregue privadamente, aprovado pelo dono em 14/12. Run 49294111868, 65,07 s, 1080×1920 a 30 fps; capa reaproveitada do run 49289826427 (mesma configuração/seleção). Voz existente preservada. Troca autorizada de seis camadas C/E para fontes comerciais no commit d6f84b72. Não publicado.
