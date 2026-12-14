@@ -2,7 +2,7 @@
 
 ## Atualização de 14/12 — inéditos Fora 15 e Dores 18
 - FORA DO CONTEXTO 15 – VIDA EM ABUNDÂNCIA (João 10:7–11; E32): master gerado e entregue privadamente, aprovado pelo dono em 14/12. Run 49294111868, 65,07 s, 1080×1920 a 30 fps; capa reaproveitada do run 49289826427 (mesma configuração/seleção). Voz existente preservada. Troca autorizada de seis camadas C/E para fontes comerciais no commit d6f84b72. Não publicado.
-- DORES DA VIDA 18 – CUIDADO DIVINO EM MEIO À AFLIÇÃO (1 Pedro 5; E33): roteiro revisado; curadoria ainda não aprovada, sem geração de voz. Seleção 49291224517 não fechou na cena 4 e houve colisão entre as cenas 6/8. Não repetir a seleção sem checar direitos e alternativas distintas.
+- DORES DA VIDA 18 – CUIDADO DIVINO EM MEIO À AFLIÇÃO (1 Pedro 5; E33): montagem e capa concluídas, entregues privadamente em 14/12; aprovação do dono ainda não registrada. Run 49308341072, master 65,07 s, 1080×1920 a 30 fps, SHA256 a9b710085c8307448896cf1a73f8d7adc0432cbae993f1d39b90e2ee06c02c44. Seleção de 12 planos recuperada do CI em d725288, trilha 177, uma voz Johnes Bittar preservada. Equivalências de grafia ativadas somente em E33 (7a6e1c0), sem baixar limites. Versão sem Depth Anything. Não publicado nem movido a ESTOQUE sem aceite.
 
 - **Banco conferido de paisagem (14/12):** `data/vnc_banco_clipes_conferidos.json` traz 11 clipes de domínio público catalogados com origem, autor, duração, clima, checagem do 9:16 e impressões digitais; 10 candidatos livres na checagem e um na curadoria Dores 18. Não são reserva de episódio. Procedimento de uso em `docs/09_RECEITA_UM_EPISODIO.md`, sem mudança nas travas de curadoria.
 
