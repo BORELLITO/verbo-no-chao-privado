@@ -2,7 +2,7 @@
   "episode": "E33",
   "mode": "select",
   "dry_run": false,
-  "nonce": "dores18-20261214-ceu-dominio-publico-sem-colisao",
+  "nonce": "dores18-20261214-12-planos-checados-direitos",
   "veto": [
     "mixkit:46191",
     "mixkit:5029",
@@ -27,8 +27,18 @@
     "mixkit:16971"
   ],
   "pin": {
-    "S04": "wikimedia:commons-165953027",
-    "S08": "mixkit:3139"
+    "S01": "mixkit:2717",
+    "S02": "mixkit:50137",
+    "S03": "mixkit:43608",
+    "S05": "mixkit:572",
+    "S06": "mixkit:28332",
+    "S07": "mixkit:50575",
+    "S08": "mixkit:3139",
+    "S09": "mixkit:51665",
+    "S10": "mixkit:3004",
+    "S11": "mixkit:2130",
+    "S12": "mixkit:49742",
+    "S04": "wikimedia:commons-165953027"
   },
   "commons_exato": {
     "S04": "commons-165953027"
