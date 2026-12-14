@@ -1,9 +1,9 @@
 {
  "episode": "E32",
- "run_id": "49181868746",
+ "run_id": "49192400680",
  "engine_version": "vnc-curadoria-2.0",
  "dry_run": false,
- "status": "OK",
+ "status": "BLOQUEADO",
  "segments": [
   {
    "scene": "S01",
@@ -20,6 +20,7 @@
     "sun-rays-forest",
     "forest",
     "trees",
+    "sunshine",
     "rain",
     "raindrops",
     "rainy-day",
@@ -100,7 +101,8 @@
    "allow": [],
    "shot": "paisagem, movimento lento",
    "min_seconds": 9.0,
-   "interpretation": "claude"
+   "interpretation": "claude",
+   "_pinned": true
   },
   {
    "scene": "S02",
@@ -117,6 +119,7 @@
     "field",
     "meadow",
     "wind",
+    "sun-over-clouds",
     "storm",
     "thunderstorm",
     "clouds",
@@ -195,7 +198,8 @@
    "allow": [],
    "shot": "paisagem, movimento lento",
    "min_seconds": 8.0,
-   "interpretation": "claude"
+   "interpretation": "claude",
+   "_pinned": true
   },
   {
    "scene": "S03",
@@ -395,7 +399,8 @@
    ],
    "shot": "paisagem, movimento lento",
    "min_seconds": 8.0,
-   "interpretation": "claude"
+   "interpretation": "claude",
+   "_pinned": true
   },
   {
    "scene": "S05",
@@ -489,7 +494,8 @@
    "allow": [],
    "shot": "paisagem, movimento lento",
    "min_seconds": 9.0,
-   "interpretation": "claude"
+   "interpretation": "claude",
+   "_pinned": true
   },
   {
    "scene": "S06",
@@ -506,6 +512,7 @@
     "mist-over-hills",
     "waterfall",
     "sunrise-mountains-mist",
+    "countryside",
     "forest",
     "trees",
     "fog"
@@ -582,7 +589,8 @@
    "allow": [],
    "shot": "paisagem, movimento lento",
    "min_seconds": 9.0,
-   "interpretation": "claude"
+   "interpretation": "claude",
+   "_pinned": true
   },
   {
    "scene": "S07",
@@ -592,7 +600,7 @@
    "end": 39.32,
    "duration": 5.23,
    "duration_source": "estimativa_palavras",
-   "meaning": "folhas ao sol",
+   "meaning": "detalhe de água correndo sobre pedras",
    "emotion": "arco_padrao",
    "mood": "mid",
    "queries": [
@@ -673,9 +681,10 @@
     "fishing"
    ],
    "allow": [],
-   "shot": "paisagem, movimento lento",
+   "shot": "detalhe em movimento contínuo, sem recorte brusco",
    "min_seconds": 10.0,
-   "interpretation": "claude"
+   "interpretation": "claude",
+   "_pinned": true
   },
   {
    "scene": "S08",
@@ -687,7 +696,7 @@
    "duration_source": "estimativa_palavras",
    "meaning": "estrelas sobre o horizonte",
    "emotion": "arco_padrao",
-   "mood": "mid",
+   "mood": "dark",
    "queries": [
     "night-sky-stars",
     "stars",
@@ -770,7 +779,8 @@
    "allow": [],
    "shot": "paisagem, movimento lento",
    "min_seconds": 9.0,
-   "interpretation": "claude"
+   "interpretation": "claude",
+   "_pinned": false
   },
   {
    "scene": "S09",
@@ -789,6 +799,7 @@
     "mountains",
     "countryside",
     "landscape",
+    "mountain-valley",
     "sunrise",
     "sunset",
     "sun",
@@ -870,7 +881,8 @@
    "allow": [],
    "shot": "paisagem, movimento lento",
    "min_seconds": 8.0,
-   "interpretation": "claude"
+   "interpretation": "claude",
+   "_pinned": true
   },
   {
    "scene": "S10",
@@ -880,7 +892,7 @@
    "end": 55.41,
    "duration": 5.62,
    "duration_source": "estimativa_palavras",
-   "meaning": "horizonte sobre o mar",
+   "meaning": "ondas chegando às rochas da costa",
    "emotion": "arco_padrao",
    "mood": "mid",
    "queries": [
@@ -968,9 +980,10 @@
    "allow": [
     "hands"
    ],
-   "shot": "paisagem, movimento lento",
+   "shot": "plano aéreo da costa, mantendo a onda e a rocha no corte vertical",
    "min_seconds": 9.0,
-   "interpretation": "claude"
+   "interpretation": "claude",
+   "_pinned": true
   },
   {
    "scene": "S11",
@@ -980,7 +993,7 @@
    "end": 59.87,
    "duration": 4.46,
    "duration_source": "estimativa_palavras",
-   "meaning": "rochas em primeiro plano e curso de água distante",
+   "meaning": "cascata vista entre paredes de rocha",
    "emotion": "arco_padrao",
    "mood": "mid",
    "queries": [
@@ -990,14 +1003,14 @@
     "waterfall",
     "river",
     "sun-rays-forest",
+    "waterfall-rocks",
     "trail",
     "path",
     "hills",
     "road",
     "meadow",
     "field",
-    "nature",
-    "countryside"
+    "nature"
    ],
    "prefer": [
     "canyon",
@@ -1074,7 +1087,8 @@
    "allow": [],
    "shot": "paisagem, movimento lento",
    "min_seconds": 8.0,
-   "interpretation": "claude"
+   "interpretation": "claude",
+   "_pinned": true
   },
   {
    "scene": "S12",
@@ -1095,9 +1109,9 @@
     "valley",
     "forest",
     "clouds",
+    "mountain-lake",
     "lake",
     "river",
-    "mountain-lake",
     "lagoon",
     "reflection"
    ],
@@ -1177,660 +1191,12 @@
    "allow": [],
    "shot": "paisagem, movimento lento",
    "min_seconds": 14.0,
-   "interpretation": "claude"
+   "interpretation": "claude",
+   "_pinned": true
   }
  ],
- "clips": [
-  {
-   "scene": "S01",
-   "source": "mixkit",
-   "id": "2488",
-   "title": "abandoned spot near a forest",
-   "page": "https://mixkit.co/free-stock-video/abandoned-spot-near-a-forest-2488/",
-   "preview_url": "https://assets.mixkit.co/videos/2488/2488-360.mp4",
-   "hd_url": "https://assets.mixkit.co/videos/2488/2488-1080.mp4",
-   "license": "Mixkit Stock Video Free License",
-   "license_ok": true,
-   "license_evidence": "pagina cita 'Stock Video Free License'",
-   "interval": [
-    0,
-    9.0
-   ],
-   "clip_seconds": 19.1,
-   "sha256": "dc5ff4bc05d0d4b6d7eaeb6b46a57c7046c1e80a8e9364a0fb03629ea6fe9fbf",
-   "phashes": [
-    14115387246016960387,
-    11809544236803131271,
-    16420667303129622407
-   ],
-   "segment": {
-    "start": 0.0,
-    "end": 4.85,
-    "emotion": "arco_padrao",
-    "interpretation": "claude"
-   },
-   "justification": "clima mid (brilho 66.2), movimento 3.71, palavras-chave 1, interpretacao=claude",
-   "scores": {
-    "unary": 2.858,
-    "clip_sem": 0.0001
-   },
-   "vision": {
-    "sem": 0.0001,
-    "neg": {
-     "people": 0.3532,
-     "city": 0.0164,
-     "indoor": 0.4689,
-     "text": 0.005,
-     "cgi": 0.1564
-    }
-   },
-   "metrics": {
-    "brightness": 66.2,
-    "cut_ratio": 1.25,
-    "motion": 3.71,
-    "saturation": 42.9,
-    "sharp": 9.62
-   },
-   "alternatives": []
-  },
-  {
-   "scene": "S02",
-   "source": "mixkit",
-   "id": "17859",
-   "title": "a horse grazing in a mountain meadow",
-   "page": "https://mixkit.co/free-stock-video/a-horse-grazing-in-a-mountain-meadow-17859/",
-   "preview_url": "https://assets.mixkit.co/videos/17859/17859-360.mp4",
-   "hd_url": "https://assets.mixkit.co/videos/17859/17859-720.mp4",
-   "license": "Mixkit Stock Video Free License",
-   "license_ok": true,
-   "license_evidence": "pagina cita 'Stock Video Free License'",
-   "interval": [
-    0,
-    8.0
-   ],
-   "clip_seconds": 17.9,
-   "sha256": "eb37c6b6a6ab075b1a53fa5abb4d1bde8b574868b09539a653896e7eda8ad09e",
-   "phashes": [
-    17365879788334078232,
-    17365879650896173336,
-    17365879857053554968
-   ],
-   "segment": {
-    "start": 4.85,
-    "end": 10.85,
-    "emotion": "arco_padrao",
-    "interpretation": "claude"
-   },
-   "justification": "clima mid (brilho 94.0), movimento 1.08, palavras-chave 1, interpretacao=claude",
-   "scores": {
-    "unary": 2.703,
-    "clip_sem": 0.0
-   },
-   "vision": {
-    "sem": 0.001,
-    "neg": {
-     "people": 0.0494,
-     "city": 0.0043,
-     "indoor": 0.0164,
-     "text": 0.0002,
-     "cgi": 0.9288
-    }
-   },
-   "metrics": {
-    "brightness": 94.0,
-    "cut_ratio": 5.35,
-    "motion": 1.08,
-    "saturation": 175.6,
-    "sharp": 16.35
-   },
-   "alternatives": []
-  },
-  {
-   "scene": "S03",
-   "source": "mixkit",
-   "id": "4113",
-   "title": "sun rays pass through the clouds in the mountains",
-   "page": "https://mixkit.co/free-stock-video/sun-rays-pass-through-the-clouds-in-the-mountains-4113/",
-   "preview_url": "https://assets.mixkit.co/videos/4113/4113-360.mp4",
-   "hd_url": "https://assets.mixkit.co/videos/4113/4113-1080.mp4",
-   "license": "Mixkit Stock Video Free License",
-   "license_ok": true,
-   "license_evidence": "pagina cita 'Stock Video Free License'",
-   "interval": [
-    0,
-    9.3
-   ],
-   "clip_seconds": 14.5,
-   "sha256": "840e11257bef599c40ad8d31b20cc7ef496c460ed05d4a28d0c6050513f72ac2",
-   "phashes": [
-    6926589967144644816,
-    9519646304254349504,
-    16240174736182669536
-   ],
-   "segment": {
-    "start": 10.85,
-    "end": 19.54,
-    "emotion": "arco_padrao",
-    "interpretation": "claude"
-   },
-   "justification": "clima mid (brilho 98.9), movimento 8.28, palavras-chave 3, interpretacao=claude",
-   "scores": {
-    "unary": 3.287,
-    "clip_sem": 0.0023
-   },
-   "vision": {
-    "sem": 0.0023,
-    "neg": {
-     "people": 0.0769,
-     "city": 0.0092,
-     "indoor": 0.8322,
-     "text": 0.0001,
-     "cgi": 0.0794
-    }
-   },
-   "metrics": {
-    "brightness": 98.9,
-    "cut_ratio": 1.65,
-    "motion": 8.28,
-    "saturation": 82.8,
-    "sharp": 9.26
-   },
-   "alternatives": []
-  },
-  {
-   "scene": "S04",
-   "source": "mixkit",
-   "id": "30084",
-   "title": "copious stars of the milky way seen in the distance",
-   "page": "https://mixkit.co/free-stock-video/copious-stars-of-the-milky-way-seen-in-the-distance-30084/",
-   "preview_url": "https://assets.mixkit.co/videos/30084/30084-360.mp4",
-   "hd_url": "https://assets.mixkit.co/videos/30084/30084-1080.mp4",
-   "license": "Mixkit Stock Video Free License",
-   "license_ok": true,
-   "license_evidence": "pagina cita 'Stock Video Free License'",
-   "interval": [
-    0,
-    8.0
-   ],
-   "clip_seconds": 8.3,
-   "sha256": "3e1824c48d6afcb7ff4203de7b4a1ed91ee3e62a550fd45f6926c74589d53683",
-   "phashes": [
-    10863389843405201616,
-    12016309834036072640,
-    11854178049501741248
-   ],
-   "segment": {
-    "start": 19.54,
-    "end": 25.16,
-    "emotion": "arco_padrao",
-    "interpretation": "claude"
-   },
-   "justification": "clima mid (brilho 82.6), movimento 9.32, palavras-chave 1, interpretacao=claude",
-   "scores": {
-    "unary": 3.011,
-    "clip_sem": 0.011
-   },
-   "vision": {
-    "sem": 0.011,
-    "neg": {
-     "people": 0.2057,
-     "city": 0.0287,
-     "indoor": 0.4704,
-     "text": 0.0021,
-     "cgi": 0.282
-    }
-   },
-   "metrics": {
-    "brightness": 82.6,
-    "cut_ratio": 0.97,
-    "motion": 9.32,
-    "saturation": 30.6,
-    "sharp": 17.33
-   },
-   "alternatives": [
-    "mixkit:34744"
-   ]
-  },
-  {
-   "scene": "S05",
-   "source": "mixkit",
-   "id": "48006",
-   "title": "hidden waterfall on the forest",
-   "page": "https://mixkit.co/free-stock-video/hidden-waterfall-on-the-forest-48006/",
-   "preview_url": "https://assets.mixkit.co/videos/48006/48006-360.mp4",
-   "hd_url": "https://assets.mixkit.co/videos/48006/48006-720.mp4",
-   "license": "Mixkit Stock Video Free License",
-   "license_ok": true,
-   "license_evidence": "pagina cita 'Stock Video Free License'",
-   "interval": [
-    0,
-    9.0
-   ],
-   "clip_seconds": 11.5,
-   "sha256": "95fc99c13312a9577bb545e5e96c1d6f105c21f48d2d8f9a99fdb1b524546de9",
-   "phashes": [
-    17578660934583116896,
-    17578520197094761568,
-    17578660934583116896
-   ],
-   "segment": {
-    "start": 25.16,
-    "end": 29.24,
-    "emotion": "arco_padrao",
-    "interpretation": "claude"
-   },
-   "justification": "clima mid (brilho 63.9), movimento 1.93, palavras-chave 1, interpretacao=claude",
-   "scores": {
-    "unary": 2.751,
-    "clip_sem": 0.0021
-   },
-   "vision": {
-    "sem": 0.0021,
-    "neg": {
-     "people": 0.056,
-     "city": 0.1968,
-     "indoor": 0.2381,
-     "text": 0.0013,
-     "cgi": 0.5057
-    }
-   },
-   "metrics": {
-    "brightness": 63.9,
-    "cut_ratio": 1.24,
-    "motion": 1.93,
-    "saturation": 150.4,
-    "sharp": 21.45
-   },
-   "alternatives": [
-    "mixkit:43612",
-    "mixkit:43608"
-   ]
-  },
-  {
-   "scene": "S06",
-   "source": "mixkit",
-   "id": "48407",
-   "title": "beautiful powerful waterfall in iceland with rainbow",
-   "page": "https://mixkit.co/free-stock-video/beautiful-powerful-waterfall-in-iceland-with-rainbow-48407/",
-   "preview_url": "https://assets.mixkit.co/videos/48407/48407-360.mp4",
-   "hd_url": "https://assets.mixkit.co/videos/48407/48407-720.mp4",
-   "license": "Mixkit Stock Video Free License",
-   "license_ok": true,
-   "license_evidence": "pagina cita 'Stock Video Free License'",
-   "interval": [
-    0,
-    9.0
-   ],
-   "clip_seconds": 37.0,
-   "sha256": "ad4adceadd2cb5fa647fc9e8c06cf8c60f845eea44894dad91427e676fb7b382",
-   "phashes": [
-    18147904212310936267,
-    18147904212327582411,
-    18147904212327582411
-   ],
-   "segment": {
-    "start": 29.24,
-    "end": 34.09,
-    "emotion": "arco_padrao",
-    "interpretation": "claude"
-   },
-   "justification": "clima mid (brilho 89.9), movimento 3.03, palavras-chave 1, interpretacao=claude",
-   "scores": {
-    "unary": 2.79,
-    "clip_sem": 0.0119
-   },
-   "vision": {
-    "sem": 0.0119,
-    "neg": {
-     "people": 0.3241,
-     "city": 0.5347,
-     "indoor": 0.0496,
-     "text": 0.0001,
-     "cgi": 0.0796
-    }
-   },
-   "metrics": {
-    "brightness": 89.9,
-    "cut_ratio": 0.95,
-    "motion": 3.03,
-    "saturation": 113.5,
-    "sharp": 17.79
-   },
-   "alternatives": [
-    "mixkit:48006",
-    "mixkit:2212",
-    "mixkit:572",
-    "mixkit:44276"
-   ]
-  },
-  {
-   "scene": "S07",
-   "source": "mixkit",
-   "id": "47181",
-   "title": "wind turbine farm in a sunset",
-   "page": "https://mixkit.co/free-stock-video/wind-turbine-farm-in-a-sunset-47181/",
-   "preview_url": "https://assets.mixkit.co/videos/47181/47181-360.mp4",
-   "hd_url": "https://assets.mixkit.co/videos/47181/47181-720.mp4",
-   "license": "Mixkit Stock Video Free License",
-   "license_ok": true,
-   "license_evidence": "pagina cita 'Stock Video Free License'",
-   "interval": [
-    0,
-    10.0
-   ],
-   "clip_seconds": 17.8,
-   "sha256": "73cdb4930d6df9364c1001087a4617426b47825cb372ffc1cf64c3db0e7919c7",
-   "phashes": [
-    1941071610381431161,
-    2385722946678184185,
-    6953254163364528627
-   ],
-   "segment": {
-    "start": 34.09,
-    "end": 39.32,
-    "emotion": "arco_padrao",
-    "interpretation": "claude"
-   },
-   "justification": "clima mid (brilho 84.4), movimento 21.39, palavras-chave 1, interpretacao=claude",
-   "scores": {
-    "unary": 2.497,
-    "clip_sem": 0.001
-   },
-   "vision": {
-    "sem": 0.001,
-    "neg": {
-     "people": 0.1613,
-     "city": 0.0176,
-     "indoor": 0.3869,
-     "text": 0.005,
-     "cgi": 0.4282
-    }
-   },
-   "metrics": {
-    "brightness": 84.4,
-    "cut_ratio": 1.25,
-    "motion": 21.39,
-    "saturation": 146.7,
-    "sharp": 17.31
-   },
-   "alternatives": [
-    "mixkit:28801",
-    "mixkit:44637",
-    "mixkit:15469",
-    "mixkit:15337"
-   ]
-  },
-  {
-   "scene": "S08",
-   "source": "mixkit",
-   "id": "34744",
-   "title": "night landscape of the milky way in the mountains",
-   "page": "https://mixkit.co/free-stock-video/night-landscape-of-the-milky-way-in-the-mountains-34744/",
-   "preview_url": "https://assets.mixkit.co/videos/34744/34744-360.mp4",
-   "hd_url": "https://assets.mixkit.co/videos/34744/34744-720.mp4",
-   "license": "Mixkit Stock Video Free License",
-   "license_ok": true,
-   "license_evidence": "pagina cita 'Stock Video Free License'",
-   "interval": [
-    0,
-    9.0
-   ],
-   "clip_seconds": 28.6,
-   "sha256": "0a399ffdd10635280e7773b326f63753c134cae4eae2be85a8bb25ced53d00c8",
-   "phashes": [
-    17972738009287877495,
-    5905337236655956827,
-    8628035942361555807
-   ],
-   "segment": {
-    "start": 39.32,
-    "end": 44.17,
-    "emotion": "arco_padrao",
-    "interpretation": "claude"
-   },
-   "justification": "clima mid (brilho 59.2), movimento 5.74, palavras-chave 0, interpretacao=claude",
-   "scores": {
-    "unary": 2.269,
-    "clip_sem": 0.0461
-   },
-   "vision": {
-    "sem": 0.0461,
-    "neg": {
-     "people": 0.2655,
-     "city": 0.0061,
-     "indoor": 0.3622,
-     "text": 0.0013,
-     "cgi": 0.3187
-    }
-   },
-   "metrics": {
-    "brightness": 59.2,
-    "cut_ratio": 1.63,
-    "motion": 5.74,
-    "saturation": 112.2,
-    "sharp": 8.19
-   },
-   "alternatives": []
-  },
-  {
-   "scene": "S09",
-   "source": "mixkit",
-   "id": "44276",
-   "title": "sunset from an agave field",
-   "page": "https://mixkit.co/free-stock-video/sunset-from-an-agave-field-44276/",
-   "preview_url": "https://assets.mixkit.co/videos/44276/44276-360.mp4",
-   "hd_url": "https://assets.mixkit.co/videos/44276/44276-1080.mp4",
-   "license": "Mixkit Stock Video Free License",
-   "license_ok": true,
-   "license_evidence": "pagina cita 'Stock Video Free License'",
-   "interval": [
-    0,
-    8.0
-   ],
-   "clip_seconds": 20.7,
-   "sha256": "41a790863b19545f24bbc55ea74c04d4a87bc109ace55203ac177cca9202502c",
-   "phashes": [
-    2041354175067550,
-    1057044411877331,
-    277806995275
-   ],
-   "segment": {
-    "start": 44.17,
-    "end": 49.79,
-    "emotion": "arco_padrao",
-    "interpretation": "claude"
-   },
-   "justification": "clima mid (brilho 68.9), movimento 7.34, palavras-chave 0, interpretacao=claude",
-   "scores": {
-    "unary": 2.54,
-    "clip_sem": 0.0009
-   },
-   "vision": {
-    "sem": 0.0009,
-    "neg": {
-     "people": 0.6973,
-     "city": 0.0051,
-     "indoor": 0.0153,
-     "text": 0.0006,
-     "cgi": 0.2808
-    }
-   },
-   "metrics": {
-    "brightness": 68.9,
-    "cut_ratio": 1.19,
-    "motion": 7.34,
-    "saturation": 32.1,
-    "sharp": 9.19
-   },
-   "alternatives": []
-  },
-  {
-   "scene": "S10",
-   "source": "mixkit",
-   "id": "48524",
-   "title": "aerial view of gigantic waves crashing onto rocks",
-   "page": "https://mixkit.co/free-stock-video/aerial-view-of-gigantic-waves-crashing-onto-rocks-48524/",
-   "preview_url": "https://assets.mixkit.co/videos/48524/48524-360.mp4",
-   "hd_url": "https://assets.mixkit.co/videos/48524/48524-720.mp4",
-   "license": "Mixkit Stock Video Free License",
-   "license_ok": true,
-   "license_evidence": "pagina cita 'Stock Video Free License'",
-   "interval": [
-    0,
-    9.0
-   ],
-   "clip_seconds": 27.3,
-   "sha256": "13a0e8297d646721ecdda8c4952ab67ca207a166e08cdf64adfeb2500b4366f4",
-   "phashes": [
-    1157463619867146746,
-    5779001393880225979,
-    11720176547292433115
-   ],
-   "segment": {
-    "start": 49.79,
-    "end": 55.41,
-    "emotion": "arco_padrao",
-    "interpretation": "claude"
-   },
-   "justification": "clima mid (brilho 147.1), movimento 20.96, palavras-chave 2, interpretacao=claude",
-   "scores": {
-    "unary": 2.574,
-    "clip_sem": 0.018
-   },
-   "vision": {
-    "sem": 0.018,
-    "neg": {
-     "people": 0.1269,
-     "city": 0.1248,
-     "indoor": 0.6411,
-     "text": 0.0005,
-     "cgi": 0.0885
-    }
-   },
-   "metrics": {
-    "brightness": 147.1,
-    "cut_ratio": 1.19,
-    "motion": 20.96,
-    "saturation": 57.0,
-    "sharp": 26.05
-   },
-   "alternatives": []
-  },
-  {
-   "scene": "S11",
-   "source": "mixkit",
-   "id": "44637",
-   "title": "close shot of the water of a flowing river",
-   "page": "https://mixkit.co/free-stock-video/close-shot-of-the-water-of-a-flowing-river-44637/",
-   "preview_url": "https://assets.mixkit.co/videos/44637/44637-360.mp4",
-   "hd_url": "https://assets.mixkit.co/videos/44637/44637-1080.mp4",
-   "license": "Mixkit Stock Video Free License",
-   "license_ok": true,
-   "license_evidence": "pagina cita 'Stock Video Free License'",
-   "interval": [
-    0,
-    8.0
-   ],
-   "clip_seconds": 15.5,
-   "sha256": "b4e644428e04d5483ce9730ef2e9f6831b913697d7990e2225af22ec4d365d5a",
-   "phashes": [
-    2885688634085162297,
-    17643571836826229820,
-    10701282294494989324
-   ],
-   "segment": {
-    "start": 55.41,
-    "end": 59.87,
-    "emotion": "arco_padrao",
-    "interpretation": "claude"
-   },
-   "justification": "clima mid (brilho 99.3), movimento 11.51, palavras-chave 1, interpretacao=claude",
-   "scores": {
-    "unary": 2.98,
-    "clip_sem": 0.1037
-   },
-   "vision": {
-    "sem": 0.1037,
-    "neg": {
-     "people": 0.5557,
-     "city": 0.0099,
-     "indoor": 0.2769,
-     "text": 0.0047,
-     "cgi": 0.0492
-    }
-   },
-   "metrics": {
-    "brightness": 99.3,
-    "cut_ratio": 1.05,
-    "motion": 11.51,
-    "saturation": 47.6,
-    "sharp": 11.68
-   },
-   "alternatives": [
-    "mixkit:15299",
-    "mixkit:28801",
-    "mixkit:8154",
-    "mixkit:15469"
-   ]
-  },
-  {
-   "scene": "S12",
-   "source": "mixkit",
-   "id": "39706",
-   "title": "aerial panorama of a natural relief covered by clouds",
-   "page": "https://mixkit.co/free-stock-video/aerial-panorama-of-a-natural-relief-covered-by-clouds-39706/",
-   "preview_url": "https://assets.mixkit.co/videos/39706/39706-360.mp4",
-   "hd_url": "https://assets.mixkit.co/videos/39706/39706-1080.mp4",
-   "license": "Mixkit Stock Video Free License",
-   "license_ok": true,
-   "license_evidence": "pagina cita 'Stock Video Free License'",
-   "interval": [
-    0,
-    14.0
-   ],
-   "clip_seconds": 24.1,
-   "sha256": "efb5aac13ec55ad28366ff7a00dfba8967db16124b51f23aa4ee9983753b984b",
-   "phashes": [
-    13755613122350047329,
-    8121329063017066553,
-    31741532756253720
-   ],
-   "segment": {
-    "start": 59.87,
-    "end": 67.02,
-    "emotion": "arco_padrao",
-    "interpretation": "claude"
-   },
-   "justification": "clima mid (brilho 76.5), movimento 6.38, palavras-chave 1, interpretacao=claude",
-   "scores": {
-    "unary": 2.745,
-    "clip_sem": 0.0016
-   },
-   "vision": {
-    "sem": 0.0016,
-    "neg": {
-     "people": 0.123,
-     "city": 0.0167,
-     "indoor": 0.6589,
-     "text": 0.0001,
-     "cgi": 0.1997
-    }
-   },
-   "metrics": {
-    "brightness": 76.5,
-    "cut_ratio": 1.05,
-    "motion": 6.38,
-    "saturation": 77.9,
-    "sharp": 6.06
-   },
-   "alternatives": [
-    "mixkit:2488",
-    "mixkit:43612",
-    "mixkit:25065"
-   ]
-  }
- ],
- "reservation_state": "reserved",
+ "clips": [],
+ "reservation_state": "none",
  "qa": {
   "diagnostico": [],
   "limitacoes_pt": [
@@ -1889,39 +1255,25 @@
     "revisao_independente": "ok"
    }
   },
-  "vision": "clip-vit-base-patch32 (local, CPU)",
-  "fontes_ativas": [
-   "mixkit",
-   "wikimedia",
-   "nasa"
-  ],
-  "fontes_com_chave_ausente": [
-   "pexels",
-   "pixabay"
-  ],
-  "clips": 12,
-  "distinct": 12,
-  "sources": [
-   "mixkit"
-  ],
-  "license_all_ok": true,
-  "duracao_total_estimada": 67.02,
-  "aprovacao_estetica_humana": "NAO_VERIFICADA",
-  "manifest_errors": []
- },
- "sequence_utility": 28.496,
- "trace": {
-  "beam": 400,
-  "weights": {
-   "semantic": 1.0,
-   "technical": 0.6,
-   "motion": 0.5,
-   "mood_fit": 0.8,
-   "duration_fit": 0.5,
-   "continuity": 0.7,
-   "variety": 0.9,
-   "clip": 1.2,
-   "originality": 0.3
+  "bloqueio": "S06: sem candidato valido",
+  "rejeicoes": {
+   "S01": [],
+   "S02": [],
+   "S03": [],
+   "S04": [],
+   "S05": [],
+   "S06": [
+    [
+     "mixkit:5029",
+     "visual: classe vetada 'people' (0.85 > 0.7)"
+    ]
+   ],
+   "S07": [],
+   "S08": [],
+   "S09": [],
+   "S10": [],
+   "S11": [],
+   "S12": []
   }
  }
 }
