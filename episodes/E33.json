@@ -36,19 +36,15 @@
    "block": "opening",
    "text": "Pra não preocupar ninguém, você diz que está bem?",
    "visual": {
-    "meaning": "floresta silenciosa",
-    "meaning_en": "sky at dawn",
+    "meaning": "gotas na vegetação baixa, fundo escuro",
+    "meaning_en": "rain droplets on low forest foliage",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "sun-rays-forest",
-     "forest",
-     "trees"
+     "raindrops"
     ],
     "prefer": [
-     "sun-rays-forest",
-     "forest",
-     "trees"
+     "raindrops"
     ],
     "avoid": [
      "airplane",
@@ -136,21 +132,15 @@
    "block": "connection",
    "text": "A conversa acaba, a casa fica quieta, e o peso continua ali.",
    "visual": {
-    "meaning": "lago silencioso",
-    "meaning_en": "rain over landscape",
+    "meaning": "água tranquila com relevo no horizonte",
+    "meaning_en": "calm water and hills on the horizon",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "calm-lake",
-     "lake",
-     "mist-over-hills",
-     "waterfall"
+     "stream"
     ],
     "prefer": [
-     "calm-lake",
-     "lake",
-     "mist-over-hills",
-     "waterfall"
+     "stream"
     ],
     "avoid": [
      "airplane",
@@ -238,23 +228,15 @@
    "block": "connection",
    "text": "Às vezes, o mais difícil é dizer em voz alta o que está doendo.",
    "visual": {
-    "meaning": "vale entre rochas",
-    "meaning_en": "misty mountains",
+    "meaning": "margem de rio vista do alto, sem embarcações",
+    "meaning_en": "empty riverbank seen from above",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "rocks",
-     "canyon",
-     "river",
-     "valley",
-     "mountains"
+     "calm-river-forest"
     ],
     "prefer": [
-     "rocks",
-     "canyon",
-     "river",
-     "valley",
-     "mountains"
+     "calm-river-forest"
     ],
     "avoid": [
      "airplane",
@@ -438,19 +420,15 @@
    "block": "biblical_reference",
    "text": "Lançando sobre ele toda a vossa ansiedade, porque ele tem cuidado de vós.",
    "visual": {
-    "meaning": "luz entre nuvens",
-    "meaning_en": "light through clouds",
+    "meaning": "luz natural em queda d’água alta",
+    "meaning_en": "daylight on a tall waterfall",
     "emotion": "",
     "mood": "bright",
     "queries": [
-     "light-through-clouds",
-     "clouds",
-     "sun"
+     "waterfall"
     ],
     "prefer": [
-     "light-through-clouds",
-     "clouds",
-     "sun"
+     "waterfall"
     ],
     "avoid": [
      "airplane",
@@ -538,19 +516,15 @@
    "block": "reflection",
    "text": "Pedro está falando com gente que também conhecia o sofrimento.",
    "visual": {
-    "meaning": "céu de entardecer",
-    "meaning_en": "dusk sky",
+    "meaning": "floresta ampla sob nuvens baixas",
+    "meaning_en": "wide forest under low clouds",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "dark-clouds",
-     "light-through-clouds",
-     "mist-over-hills"
+     "green-hills-clouds"
     ],
     "prefer": [
-     "dark-clouds",
-     "light-through-clouds",
-     "mist-over-hills"
+     "green-hills-clouds"
     ],
     "avoid": [
      "airplane",
@@ -638,19 +612,15 @@
    "block": "reflection",
    "text": "Ele não pede que escondam o medo para parecerem fortes.",
    "visual": {
-    "meaning": "rio calmo",
-    "meaning_en": "calm river",
+    "meaning": "riacho entre pedras e árvores",
+    "meaning_en": "creek between rocks and trees",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "river",
-     "water",
-     "river-flowing"
+     "forest-creek"
     ],
     "prefer": [
-     "river",
-     "water",
-     "river-flowing"
+     "forest-creek"
     ],
     "avoid": [
      "airplane",
@@ -738,19 +708,15 @@
    "block": "reflection",
    "text": "Pedro dá um motivo pra entregar esse peso: Deus cuida de você.",
    "visual": {
-    "meaning": "nuvens noturnas acima do relevo",
-    "meaning_en": "night clouds above a dark horizon",
+    "meaning": "nuvens densas no começo da noite",
+    "meaning_en": "dense clouds at dusk",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "light-through-clouds",
-     "dark-stormy-sky",
-     "mist-over-hills"
+     "light-through-clouds"
     ],
     "prefer": [
-     "light-through-clouds",
-     "dark-stormy-sky",
-     "mist-over-hills"
+     "light-through-clouds"
     ],
     "avoid": [
      "airplane",
@@ -838,18 +804,14 @@
    "block": "application",
    "text": "Você pode começar sua oração com a frase que ninguém ouviu.",
    "visual": {
-    "meaning": "água em movimento lento entre musgo e pedras",
-    "meaning_en": "small quiet forest stream through moss and stone",
+    "meaning": "água passando devagar sobre pedra lisa",
+    "meaning_en": "slow water flowing over smooth stone",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "forest-creek",
-     "forest-stream",
      "stream"
     ],
     "prefer": [
-     "forest-creek",
-     "forest-stream",
      "stream"
     ],
     "avoid": [
@@ -938,17 +900,15 @@
    "block": "application",
    "text": "Deus, eu não estou bem. Me ajuda a atravessar isso.",
    "visual": {
-    "meaning": "luz suave nas árvores e folhas no chão",
-    "meaning_en": "soft light filtering through trees and leaves on the forest floor",
+    "meaning": "capim e luz suave entre as árvores",
+    "meaning_en": "soft light on grass between trees",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "autumn-forest",
-     "forest-light-trees"
+     "sunlight-through-trees-forest"
     ],
     "prefer": [
-     "autumn-forest",
-     "forest-light-trees"
+     "sunlight-through-trees-forest"
     ],
     "avoid": [
      "airplane",
@@ -1036,22 +996,15 @@
    "block": "application",
    "text": "E, se precisar, fale também com alguém de confiança.",
    "visual": {
-    "meaning": "bruma abrindo sobre um lago",
-    "meaning_en": "mist clearing over a calm lake",
+    "meaning": "vale verde sob céu suave, plano aberto",
+    "meaning_en": "green valley under a soft sky",
     "emotion": "",
     "mood": "mid",
     "queries": [
-     "lake-mist",
-     "lake-mist-morning",
-     "valley",
-     "misty-mountains",
-     "lake"
+     "cloudy-green-field"
     ],
     "prefer": [
-     "lake-mist",
-     "lake-mist-morning",
-     "misty-mountains",
-     "lake"
+     "cloudy-green-field"
     ],
     "avoid": [
      "airplane",
@@ -1139,23 +1092,15 @@
    "block": "conclusion",
    "text": "A dor pode continuar por um tempo, mas você não precisa carregá-la em silêncio.",
    "visual": {
-    "meaning": "nascer do sol",
-    "meaning_en": "sunrise glow",
+    "meaning": "camadas de montanhas claras e névoa",
+    "meaning_en": "bright mountain layers through mist",
     "emotion": "",
     "mood": "bright",
     "queries": [
-     "morning-fog",
-     "foggy-mountains",
-     "valley",
-     "sunset-clouds-timelapse",
-     "light-through-clouds"
+     "foggy-mountains"
     ],
     "prefer": [
-     "morning-fog",
-     "foggy-mountains",
-     "valley",
-     "sunset-clouds-timelapse",
-     "light-through-clouds"
+     "foggy-mountains"
     ],
     "avoid": [
      "airplane",
