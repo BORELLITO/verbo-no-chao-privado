@@ -82,3 +82,30 @@ def test_commons_extmetadata_lista_vazia_nao_derruba_consulta():
               "extmetadata": {"LicenseShortName": {"value": "CC0"}}}]}}}}
     got = S.commons_entries(j)
     assert [e["id"] for e in got] == ["commons-2"]
+
+
+class ExactCommons(unittest.TestCase):
+    def resolve(self, clip_id="commons-773", *, mime="video/webm", size=10_000, lic="Public domain",
+                width=1920, actual=773, url="https://upload.wikimedia.org/wikipedia/commons/7/79/sky.webm"):
+        import json
+        from urllib.parse import urlsplit, parse_qs
+        seen = []
+        def fake(u, binary):
+            seen.append((urlsplit(u), binary))
+            return json.dumps({"query":{"pages":{str(actual):{"ns":6,"pageid":actual,"title":"File:Night sky.webm","imageinfo":[
+                {"mime":mime,"size":size,"width":width,"url":url,
+                 "extmetadata":{"LicenseShortName":{"value":lic}}}]}}}})
+        return S.commons_exact(clip_id, fake), seen
+    def test_exact_proof_one_page(self):
+        e, calls = self.resolve()
+        self.assertEqual((e["id"],e["license_raw"]), ("commons-773","public domain"))
+        self.assertEqual(len(calls), 1)
+        from urllib.parse import parse_qs
+        self.assertEqual((calls[0][0].hostname,parse_qs(calls[0][0].query)["pageids"],calls[0][1]),("commons.wikimedia.org",["773"],False))
+    def test_exact_rejects_unapproved_or_wrong_file(self):
+        for v in (dict(mime="image/jpeg"),dict(size=24_000_001),dict(size=0),dict(lic="CC BY 4.0"),dict(width=720),
+                  dict(actual=774),dict(url="https://example.org/wikipedia/commons/7/79/sky.webm")):
+            with self.subTest(v=v):
+                self.assertIsNone(self.resolve(**v)[0])
+    def test_bad_id_never_contacts_source(self):
+        self.assertEqual(self.resolve("https://example.org/a"), (None, []))

@@ -104,6 +104,31 @@ def commons_entries(api_json, min_w=1280):
     return out
 
 
+
+def commons_exact(clip_id, get):
+    """Resolve só o ID explícito, lendo direitos atuais na API oficial."""
+    match = re.fullmatch(r"commons-([1-9][0-9]{0,11})", clip_id)
+    if not match:
+        return None
+    url = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({
+        "action": "query", "format": "json", "pageids": match[1],
+        "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata",
+        "iiextmetadatafilter": "LicenseShortName",
+    })
+    j = json.loads(get(url, False))
+    for e in commons_entries(j):
+        if e["id"] != clip_id or not 0 < (e.get("size") or 0) <= 24_000_000:
+            continue
+        p = j["query"]["pages"][match[1]]
+        info = p["imageinfo"][0]
+        media = urllib.parse.urlsplit(e["hd"])
+        if (p.get("ns") == 6 and info.get("mime") in {"video/webm", "video/ogg", "video/mp4"}
+                and media.scheme == "https" and media.netloc == "upload.wikimedia.org"
+                and media.path.startswith("/wikipedia/commons/")):
+            return e
+    return None
+
+
 def pexels_entries(api_json):
     out = []
     for v in api_json.get("videos", []):

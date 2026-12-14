@@ -156,3 +156,37 @@ def test_hd_url_nao_vira_inacessivel_com_429(monkeypatch):
     monkeypatch.setattr(C.urllib.request, "urlopen", fake)
     monkeypatch.setattr(C.time, "sleep", lambda s: None)
     assert C.hd_url("123").endswith("123-1080.mp4")
+
+
+class CommonsSceneScope(unittest.TestCase):
+    episodes = {"episode":"E32"}
+    cfg = {"sem_wikimedia":True}
+    bound = {"S08":"commons-773"}
+    pins = {"S08":"wikimedia:commons-773"}
+
+    def test_no_default_override(self):
+        self.assertEqual(C.commons_scene_constraint(self.episodes,self.cfg,{},{"S08"},"select","E32"),{})
+        def no_call(*_):
+            self.fail("unrelated scene must not reach wiki")
+        self.assertIsNone(C.commons_scene_pool({"scene":"S03"},self.bound,self.cfg,no_call))
+    def test_exact_one_explicit_scene_and_pin(self):
+        run = dict(self.episodes,commons_exato=self.bound)
+        self.assertEqual(C.commons_scene_constraint(run,self.cfg,self.pins,{"S08"},"select","E32"),self.bound)
+        for args in [(run,self.cfg,{},{"S08"},"select","E32"),
+                     (run,{},self.pins,{"S08"},"select","E32"),
+                     (run,self.cfg,self.pins,{"S09"},"select","E32"),
+                     (run,self.cfg,self.pins,{"S08"},"select","E33"),
+                     (dict(run,commons_exato=dict(self.bound,S09="commons-774")),self.cfg,self.pins,{"S08","S09"},"select","E32")]:
+            with self.subTest(args=args), self.assertRaises(ValueError):
+                C.commons_scene_constraint(*args)
+    def test_only_exact_never_falls_back_on_failed_lookup(self):
+        from unittest.mock import patch
+        unit = {"scene":"S08","avoid":["city"]}
+        with patch.object(C.SRC,"commons_exact",return_value={"id":"commons-773","title":"night mountain"}) as f:
+            self.assertEqual(list(C.commons_scene_pool(unit,self.bound,self.cfg,None)),["wikimedia:commons-773"])
+            f.assert_called_once_with("commons-773",None)
+        for err in (OSError("timeout"), ValueError("invalid response")):
+            with patch.object(C.SRC,"commons_exact",side_effect=err):
+                self.assertEqual(C.commons_scene_pool(unit,self.bound,self.cfg,None),{})
+        with patch.object(C.SRC,"commons_exact",return_value={"id":"commons-773","title":"city skyline"}):
+            self.assertEqual(C.commons_scene_pool(unit,self.bound,self.cfg,None),{})
