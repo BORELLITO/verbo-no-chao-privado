@@ -1,5 +1,9 @@
 # ESTADO ATUAL — 13/12/2026 (registros anteriores abaixo são históricos)
 
+## Atualização de 14/12 — inéditos Fora 15 e Dores 18
+- FORA DO CONTEXTO 15 – VIDA EM ABUNDÂNCIA (João 10:7–11; E32): master gerado e entregue privadamente, aprovado pelo dono em 14/12. Run 49294111868, 65,07 s, 1080×1920 a 30 fps; capa reaproveitada do run 49289826427 (mesma configuração/seleção). Voz existente preservada. Troca autorizada de seis camadas C/E para fontes comerciais no commit d6f84b72. Não publicado.
+- DORES DA VIDA 18 – CUIDADO DIVINO EM MEIO À AFLIÇÃO (1 Pedro 5; E33): roteiro revisado; curadoria ainda não aprovada, sem geração de voz. Seleção 49291224517 não fechou na cena 4 e houve colisão entre as cenas 6/8. Não repetir a seleção sem checar direitos e alternativas distintas.
+
 Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICADO" = não conferi de fato.
 
 ## Episódios dos Shorts (fonte: `EPISODIOS.md` e `contracts/vnc_numeracao_v1.json`)
