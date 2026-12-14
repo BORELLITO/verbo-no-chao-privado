@@ -2,7 +2,13 @@
  "episode": "E33",
  "status": "APROVADO_AUTOMATICO",
  "issues": [],
- "avisos": [],
+ "avisos": [
+  {
+   "code": "VISUAL",
+   "cena": "S03",
+   "msg": "plano pede pessoa (nao ha banco confiavel)"
+  }
+ ],
  "checks": {
   "cenas": 12,
   "duracao_estimada_s": 62.8,

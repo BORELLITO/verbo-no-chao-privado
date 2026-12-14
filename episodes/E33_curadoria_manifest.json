@@ -1,6 +1,6 @@
 {
  "episode": "E33",
- "run_id": "49300916697",
+ "run_id": "49302074096",
  "engine_version": "vnc-curadoria-2.0",
  "dry_run": false,
  "status": "BLOQUEADO",
@@ -244,17 +244,17 @@
    "end": 16.46,
    "duration": 6.38,
    "duration_source": "estimativa_palavras",
-   "meaning": "margem de rio vista do alto, sem embarcações",
+   "meaning": "queda fina junto à rocha sombreada, sem pessoas",
    "emotion": "arco_padrao",
    "mood": "mid",
    "queries": [
-    "calm-river-forest",
+    "waterfall",
     "waves",
     "sea",
     "ocean"
    ],
    "prefer": [
-    "calm-river-forest"
+    "waterfall"
    ],
    "avoid": [
     "airplane",
@@ -1449,7 +1449,7 @@
     "similaridade_E32": 0.02
    }
   },
-  "bloqueio": "S03: sem candidato valido",
+  "bloqueio": "S01: sem candidato valido",
   "rejeicoes": {
    "S01": [],
    "S02": [],
