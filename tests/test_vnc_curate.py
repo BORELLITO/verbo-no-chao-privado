@@ -87,11 +87,20 @@ class Manifest(unittest.TestCase):
         m = self._m(); m["clips"][1]["id"] = "1"; self.assertIn("clipe repetido", C.validate_manifest(m))
 
     def test_license_check(self):
-        self.assertTrue(C.license_check('<a href="https://mixkit.co/license/#videoFree">Mixkit Stock Video Free License</a>')[0])
+        generic = '<a href="https://mixkit.co/license/#videoFree">Mixkit Stock Video Free License</a>'
+        free = ('<p class="download-video-options__download-copy">Download this free stock video clip '
+                'for commercial or personal use, under the <a data-license="videoFree" '
+                'href="/license/#videoFree">Mixkit Stock Video Free License</a>.</p>')
+        restricted = ('<p class="download-video-options__download-copy">Download for personal use only '
+                      '<a data-license="videoRestricted" href="/license/#videoRestricted">'
+                      'Mixkit Restricted License</a>.</p>')
+        self.assertTrue(C.license_check(free)[0])
+        self.assertFalse(C.license_check(generic)[0])
+        self.assertFalse(C.license_check('<script>{"license":"/license/#videoFree"}</script>' + restricted)[0])
+        self.assertFalse(C.license_check(free + restricted)[0])
+        self.assertFalse(C.license_check('<!--' + free + '-->')[0])
         self.assertFalse(C.license_check("<html>nada</html>")[0])
 
-
-class Vetos(unittest.TestCase):
     def test_plural_and_religious_or_urban_vetos(self):
         for t in ("houston skyscrapers", "burning incenses inside of a pot", "lady praying in front of a large altar", "aerial city skyline"):
             self.assertFalse(C.title_ok(t, allow=["hands"])[0], t)

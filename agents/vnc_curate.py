@@ -10,6 +10,7 @@ Funcoes puras (parse/score/filtros) testadas offline em tests/test_vnc_curate.py
 """
 import base64, hashlib, io, json, os, re, subprocess, sys, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
+from html.parser import HTMLParser
 from pathlib import Path
 from agents import vnc_vision as VIS, vnc_memory as MEM, vnc_plan as PLAN, vnc_select as SEL, vnc_sources as SRC
 
@@ -213,12 +214,48 @@ def cache_save(c):
     CACHE.parent.mkdir(exist_ok=True); CACHE.write_text(json.dumps(c, ensure_ascii=False, sort_keys=True) + "\n", encoding="utf8")
 
 
-def license_check(page_html):
-    """Trava de direitos (Mixkit): pagina do clipe precisa citar a licenca gratuita de video. Retorna (ok, evidencia)."""
-    h = page_html.lower()
-    ok = ("mixkit stock video free license" in h) or ("/license/#videofree" in h) or ("videofree" in h and "license" in h)
-    return ok, ("pagina cita 'Stock Video Free License'" if ok else "licenca gratuita NAO localizada na pagina")
+class _MixkitDownloadRights(HTMLParser):
+    """Somente texto e marcadores da licença dentro do download do item."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.blocks = []
+        self.active = None
 
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "p" and "download-video-options__download-copy" in (attrs.get("class") or "").split():
+            self.active = {"text": [], "licenses": set()}
+        if self.active is not None and tag == "a":
+            marker = (attrs.get("data-license") or "").lower()
+            if marker == "videofree" and (attrs.get("href") or "").lower().endswith("/license/#videofree"):
+                self.active["licenses"].add("free")
+            if marker == "videorestricted":
+                self.active["licenses"].add("restricted")
+
+    def handle_data(self, data):
+        if self.active is not None:
+            self.active["text"].append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "p" and self.active is not None:
+            self.blocks.append(self.active)
+            self.active = None
+
+
+def license_check(page_html):
+    """Exige licença comercial do próprio download e reprova evidência conflitante."""
+    parser = _MixkitDownloadRights()
+    parser.feed(page_html)
+    free = False
+    for block in parser.blocks:
+        txt = " ".join(" ".join(block["text"]).lower().split())
+        if "restricted" in block["licenses"] or "personal use only" in txt or "mixkit restricted license" in txt:
+            return False, "download do item restrito a uso pessoal ou evidência conflitante"
+        if "free" in block["licenses"] and "commercial or personal use" in txt and "mixkit stock video free license" in txt:
+            free = True
+    if not free:
+        return False, "bloco do download sem prova comercial explícita"
+    return True, "download do item confirma Mixkit Stock Video Free License comercial"
 
 def hd_url(vid):
     """URL HD do Mixkit (1080, senao 720). Repete com backoff em 429/503 (antes um 429 virava 'HD inacessivel')."""
