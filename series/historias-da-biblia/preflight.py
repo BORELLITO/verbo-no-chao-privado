@@ -37,6 +37,12 @@ def validate(d, stage):
     if stage in ('revisao', 'publicacao'):
         video = obj('video')
         vhash = video.get('sha256')
+        if stage == 'publicacao':
+            req(video.get('estado') != 'PREVIA_INTERNA', 'prévia interna não é master')
+            req(video.get('perfil') != 'historias-da-biblia/montagem-v3'
+                or (video.get('estado') == 'MASTER_REVISADO'
+                    and nonempty(video.get('qa_completo'))),
+                'V3 exige master separado e evidência de QA integral')
         req(sha(vhash), 'hash do vídeo')
         req(video.get('largura') == 720 and video.get('altura') == 1280 or video.get('largura') == 1080 and video.get('altura') == 1920, 'formato vertical 9:16')
         dur, cta, speech, subtitle = (video.get(k) for k in ('duracao_s','cta_inicio_s','ultima_fala_s','ultima_legenda_s'))
