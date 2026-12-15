@@ -28,3 +28,15 @@ arquivo como autorização de voz, publicação, gasto ou mudança de grade.
 `data | componente | versão anterior → nova | solicitado/aprovado/reprovado |
 escopo | checagem objetiva | estado seguinte`. O registro público não inclui
 identificadores da conversa, links privados, arquivos pessoais ou arte protegida.
+
+## Continuidade narrativa do episódio completo
+
+Aprovar visual por plano não equivale a aprovar o episódio. No primeiro piloto,
+conferir: pergunta que a fonte permite responder, progressão entre os blocos,
+resposta ou ressalva antes de abrir nova curiosidade, contraste antes/depois,
+reação humana após o efeito, fechamento da história antes do CTA. A entrada de
+cada bloco pode mudar de espaço, escala ou tipo de evidência; ela não deve ser
+apenas uma variação do efeito anterior. Quando um lugar voltar, mostre o que a
+nova informação mudou na leitura. Não copiar rótulos nem reproduzir áudio de
+referência. Se a fonte não explica uma motivação, não vender essa explicação no
+gancho. Medir retenção somente depois de haver dados reais, sem promessas.
