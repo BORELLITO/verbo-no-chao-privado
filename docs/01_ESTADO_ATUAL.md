@@ -1,5 +1,13 @@
 # ESTADO ATUAL — 14/12/2026 (registros anteriores abaixo são históricos)
 
+## 21/12 — HISTÓRIA NO CHÃO EP02 (Davi e Golias, vídeo longo): MONTADO, não aprovado, não publicado
+- Dono autorizou "montar tudo" (21/12 17:35): vale até a entrega; NÃO vale para publicar, agendar, gastar ou fazer merge. Arte: 1 rodada extra (49 obras) feita antes.
+- Montagem no repo `BORELLITO/historia-no-chao-render` (público): `voz/ep02_direcao.json` (48 planos, cada obra 1x, QA_LONGO_OK), render run 50898600042 (9 blocos) + montagem run 50903783091. Saída na branch órfã `final-ep02`: 913,37 s, 1080p (1,58 GB em partes) e versão leve 720p (138 MB); -16,3 LUFS, pico -0,5 dBFS, sem silêncio >1,5 s. Capa: `python voz/capa_ep02.py` (FUGEL, 1280x720).
+- Voz: Chatterbox (aprovada 09/12), sem ElevenLabs. Trilha Mixkit provisória (7 faixas, NÃO aprovada): classical-10, classical-4, classical-vibes-4, possible-dreams, classical-vibes-3, classical-3, classical-6.
+- Abertos para o dono: (1) assistir e aprovar/vetar; (2) cenas sensíveis p/ "sem sangue": Doré 071A (C2, cabeça erguida), Morgan 28V e MET/TISSOT-268 (C6, David sobre Golias); (3) possível "algo algo" no áudio da C3 (NÃO VERIFICADO); texto falado difere do roteiro revisado, selo teológico precisa ser refeito se o texto mudar; (4) pronúncia de 9 nomes NÃO VERIFICADA (Socó, Azeca, Elá, Gate, Ecrom, Eliabe, Jessé, Elanã, Lami); (5) créditos na descrição: Wellcome W-V0007104 e Rijksmuseum PK-1889-P-10 (CC BY 4.0), Morgan Library recomendado; (6) foto de Elá (CC BY-SA) fora por padrão; (7) relevo de Laquis (arquivo "fundeiros") mostra arqueiros: NÃO VERIFICADO se há fundeiros.
+- Lição: a página do Mixkit lista faixas relacionadas; `voz/musica_mixkit.py` agora aceita `slug=id` e filtra o mp3 pelo id (antes classical-4 e classical-vibes-4 baixavam o mesmo arquivo). Workflow `hnc-ep02-final` aceita `reusar_blocos_do_run` para só remontar.
+- Próximo passo: o dono assiste a versão leve e decide; só então revisão teológica final, créditos, título/descrição e liberação específica para publicar.
+
 ## 14/12 — mudança de grade
 - **Só Histórias da Bíblia, só no YouTube, um episódio a cada 48 horas.** Fora do Contexto e Dores da Vida pausados por enquanto. Não agendar, publicar nem iniciar produção nesses quadros; manter os arquivos e posts que já existem. Não replicar em Instagram, TikTok, Facebook ou Kwai.
 - Cadência aprovada; início, horário e fila ainda não confirmados. Não mover posts históricos, não publicar nem criar agendamentos com base apenas nesta grade. Automação do lote Fora 15 / Dores 18 já desligada; isso não comprova a fila dos canais. EP04 de Histórias: V3 e narração no projeto privado, vídeo ainda não montado.
