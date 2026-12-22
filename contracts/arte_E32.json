@@ -11,11 +11,11 @@
     0.28,
     0.0,
     0.97,
-    0.905
+    0.74
    ],
    "foco": [
-    0.406,
-    0.818
+    0.41,
+    0.55
    ],
    "mov": "push",
    "id_fonte": "Petrus als goede herder Gelijkenis van de goede herder (serietitel), RP-P-OB-52.956.jpg"
@@ -58,26 +58,6 @@
    "mov": "push",
    "id_fonte": "Goede herder, RP-P-1998-431.jpg"
   },
-  "E32-pastor-cruz": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christus_als_goede_herder_voor_het_Nieuwe_Jeruzalem_Gelijkenis_van_de_goede_herder_(serietitel)%2C_RP-P-OB-52.958.jpg?width=3600",
-   "titulo": "Cristo como bom pastor diante da Nova Jerusalém (série A parábola do bom pastor)",
-   "autor": "Rijksmuseum (gravura; autoria individual não verificada)",
-   "lic": "CC0",
-   "box": [
-    0.35,
-    0.3,
-    0.85,
-    0.935
-   ],
-   "foco": [
-    0.42,
-    0.567
-   ],
-   "mov": "push",
-   "id_fonte": "Christus als goede herder voor het Nieuwe Jeruzalem Gelijkenis van de goede herder (serietitel), RP-P-OB-52.958.jpg",
-   "pad_top": 0.1
-  },
   "E32-pastor-e-lobo": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/De_goede_herder%2C_RP-P-1911-385.jpg?width=3000",
@@ -86,13 +66,13 @@
    "lic": "CC0",
    "box": [
     0.12,
-    0.0,
+    0.15,
     1.0,
-    0.885
+    0.66
    ],
    "foco": [
-    0.455,
-    0.565
+    0.386,
+    0.59
    ],
    "mov": "push",
    "id_fonte": "De goede herder, RP-P-1911-385.jpg"
@@ -107,11 +87,11 @@
     0.02,
     0.04,
     0.98,
-    0.95
+    0.75
    ],
    "foco": [
-    0.469,
-    0.593
+    0.48,
+    0.62
    ],
    "mov": "push",
    "id_fonte": "Christus als goede herder, RP-P-OB-45.448.jpg"
@@ -164,13 +144,13 @@
    "lic": "CC0",
    "box": [
     0.04,
-    0.04,
+    0.56,
     0.97,
     0.9
    ],
    "foco": [
     0.28,
-    0.442
+    0.5
    ],
    "mov": "pan_lr",
    "id_fonte": "Herders verdedigen hun kudde Kloosterleven in emblemen (serietitel), RP-P-OB-4962.jpg"
@@ -239,10 +219,10 @@
    "autor": "Charles-Émile Jacque (francês, 1813–1894)",
    "lic": "CC0",
    "box": [
-    0.04,
-    0.04,
-    0.97,
-    0.96
+    0.06,
+    0.06,
+    0.96,
+    0.88
    ],
    "foco": [
     0.387,
@@ -412,14 +392,14 @@
    "autor": "Bartolomé Esteban Murillo (c. 1660)",
    "lic": "Public domain",
    "box": [
-    0.0,
-    0.0,
-    1.0,
-    1.0
+    0.12,
+    0.1,
+    0.97,
+    0.64
    ],
    "foco": [
-    0.45,
-    0.4
+    0.42,
+    0.35
    ],
    "mov": "push",
    "id_fonte": "BuenPastorMurillo1660.jpg"
@@ -434,10 +414,10 @@
     0.0,
     0.0,
     1.0,
-    1.0
+    0.62
    ],
    "foco": [
-    0.66,
+    0.62,
     0.5
    ],
    "mov": "push",
@@ -525,11 +505,6 @@
   "S06": [
    {
     "obra": "E32-pastor-e-lobo",
-    "mov": "push",
-    "frac": 0.5
-   },
-   {
-    "obra": "E32-pastor-cruz",
     "mov": "push",
     "frac": 1.0
    }
