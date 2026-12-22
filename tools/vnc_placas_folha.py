@@ -17,7 +17,7 @@ for oid in ids:
         c = (255, 255, 0) if i % 5 == 0 else (0, 200, 255)
         d.line([(w * i / 10, 0), (w * i / 10, h)], fill=c, width=1); d.line([(0, h * i / 10), (w, h * i / 10)], fill=c, width=1)
         d.text((w * i / 10 + 2, 2), str(i), fill=(255, 0, 0)); d.text((2, h * i / 10 + 2), str(i), fill=(255, 0, 0))
-    d.rectangle([b[0] * w, b[1] * h, b[2] * w - 1, b[3] * h - 1], outline=(255, 0, 0), width=3)
+    if not m.get("pad_top"): d.rectangle([b[0] * w, b[1] * h, b[2] * w - 1, b[3] * h - 1], outline=(255, 0, 0), width=3)
     t = Image.new("RGB", (540, h + 22), (20, 20, 20)); t.paste(im, (10, 20)); ImageDraw.Draw(t).text((10, 4), f"{oid} {W}x{H}", fill=(255, 255, 255)); tiles.append(t)
 for si in range(0, len(tiles), 4):
     g = tiles[si:si + 4]; sheet = Image.new("RGB", (540 * len(g), max(t.height for t in g)), (20, 20, 20))
