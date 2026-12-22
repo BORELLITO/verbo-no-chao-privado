@@ -55,6 +55,16 @@ def movimento(P, pl, meta, k):
     return a, b
 
 
+def limitar(a, b, dur, vmax):
+    """Ritmo calmo: limita zoom (fracao/s) e deslocamento (px de saida/s) encurtando o trajeto em torno do meio (nunca mostra area nova)."""
+    zoom = max(a[2], b[2]) / min(a[2], b[2]) - 1
+    w = (a[2] + b[2]) / 2
+    pan = 1080 * ((a[0] - b[0]) ** 2 + ((a[1] - b[1]) * 1.0) ** 2) ** 0.5 / w
+    f = min(1.0, vmax["zoom"] * dur / zoom if zoom > 1e-6 else 1.0, vmax["pan_px"] * dur / pan if pan > 1e-6 else 1.0)
+    m = [(a[i] + b[i]) / 2 for i in range(3)]
+    return [round(m[i] + (a[i] - m[i]) * f, 4) for i in range(3)], [round(m[i] + (b[i] - m[i]) * f, 4) for i in range(3)]
+
+
 def _pad_topo(plan, ob, im):
     """Acabamento: cabeca perto do topo fica sob o logo. Recorta no box, acrescenta margem no topo (cor de papel/fundo medida nos cantos) com rampa suave,
     e remapeia box/foco do plano para a nova placa (box vira [0,0,1,1])."""
@@ -99,9 +109,10 @@ def render_video(plan_path, refit, adur, work, report, tail_hold):
     q = ENG / "quarentena"; usados, led = baixar(plan)
     report["arte_obras"] = led
     shots = []; P = {}; k = 0
+    ovs = float(plan.get("ovs", OVS)); atraso = float(plan.get("atraso_corte", 0.0)); vmax = plan.get("vel_max")  # ajustes de ritmo por plano
     cenas = sorted(plan["cenas"], key=lambda s: int(s[1:])); assert len(cenas) == len(refit), "cenas do plano != cenas do roteiro"
     for si, sc in enumerate(cenas):
-        r = refit[sc]; t0 = 0.0 if si == 0 else r["start_seconds"]; t1 = r["end_seconds"] if si + 1 < len(cenas) else adur + tail_hold + 0.3
+        r = refit[sc]; t0 = 0.0 if si == 0 else r["start_seconds"] + atraso; t1 = r["end_seconds"] + atraso if si + 1 < len(cenas) else adur + tail_hold + 0.3
         pls = plan["cenas"][sc]; n = len(pls); fr = []
         for i, pl in enumerate(pls): fr.append(pl.get("frac") if pl.get("frac") else (i + 1) / n)
         assert fr[-1] == 1.0 or abs(fr[-1] - 1.0) < 1e-6, f"{sc}: frac do ultimo plano deve ser 1"
@@ -109,7 +120,7 @@ def render_video(plan_path, refit, adur, work, report, tail_hold):
         for i, pl in enumerate(pls):
             ini = t0 + (t1 - t0) * prev; fim = t0 + (t1 - t0) * fr[i]; prev = fr[i]
             ent = pl.get("in", "dissolve") if shots else "dissolve"
-            own = OVS if (shots and ent in ("dissolve", "flare", "mist")) else 0.0
+            own = ovs if (shots and ent in ("dissolve", "flare", "mist")) else 0.0
             sh = {"dur": round((fim - ini) + own, 3) + 0.001, "in": ent}
             if pl.get("card"):
                 c = pl["card"]; sh.update({"kind": "card", "items": c.get("items", []), "rule": c.get("rule"), "bg": c.get("bg", {})})
@@ -117,12 +128,13 @@ def render_video(plan_path, refit, adur, work, report, tail_hold):
                 ob = pl["obra"]; meta = plan["obras"][ob]; b = meta.get("box", [0, 0, 1, 1]); im = Image.open(q / f"{ob}.jpg")
                 Pm = {"w": (b[2] - b[0]) * im.width, "h": (b[3] - b[1]) * im.height}; P[ob] = {"box": b, "sepia": bool(meta.get("sepia", False))}
                 a, bb = movimento(Pm, pl, meta, k); k += 1
+                if vmax: a, bb = limitar(a, bb, sh["dur"], vmax)
                 fx = {"parallax": 70, "bloom": 0.35, "haze": 0.04, "grade": GRADE, "tone": TONE, "dust": True}; fx.update(meta.get("fx", {})); fx.update(pl.get("fx", {}))
                 sh.update({"src": ob, "a": a, "b": bb, "fx": fx})
             if pl.get("texts"): sh["texts"] = [{**x, "t0": x.get("t0", 0.5) + own, "t1": x.get("t1", sh["dur"] - 0.5) + (own if "t1" in x else 0)} for x in pl["texts"]]
             shots.append(sh)
-    cfg = {"fps": 30, "w": 1080, "h": 1920, "overlap_s": OVS, "caption_style": "none", "plates": P, "shots": shots, "min_wf": 0.12}
-    total = sum(s["dur"] for s in shots) - OVS * sum(1 for s in shots[1:] if s["in"] in ("dissolve", "flare", "mist"))
+    cfg = {"fps": 30, "w": 1080, "h": 1920, "overlap_s": ovs, "caption_style": "none", "plates": P, "shots": shots, "min_wf": 0.12}
+    total = sum(s["dur"] for s in shots) - ovs * sum(1 for s in shots[1:] if s["in"] in ("dissolve", "flare", "mist"))
     report["arte_planos"] = len(shots); report["arte_video_s"] = round(total, 2)
     sj = work / "shots_arte.json"; sj.write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf8")
     out = work / "arte_video.mp4"
