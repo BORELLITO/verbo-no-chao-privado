@@ -17,6 +17,9 @@ on:
       seguro:
         description: "1 = enviar so a copia de publicacao (audio seguro) do video"
         required: false
+      arte_run_id:
+        description: "ID do run do vnc-arte (versao em gravuras/pinturas aprovada): envia master, srt e capa com nome ' - ARTE' sem tocar nos arquivos aprovados"
+        required: false
       legendas:
         description: "1 = reenviar so o arquivo de LEGENDAS DE POSTAGEM (run_id pode ser qualquer numero)"
         required: false
@@ -63,7 +66,27 @@ jobs:
         run: |
           python -m pip install --disable-pip-version-check "imageio-ffmpeg==0.6.0" "pillow==12.3.0" numpy opencv-python-headless
           sudo apt-get update -qq && sudo apt-get install -y -qq rclone
+      - name: Versao arte (artefato do vnc-arte + capa)
+        if: ${{ github.event.inputs.arte_run_id != '' }}
+        env:
+          ARTE_RUN: ${{ github.event.inputs.arte_run_id }}
+          EP: ${{ steps.ep.outputs.episode }}
+        run: |
+          mkdir -p art/arte art/arte_cover
+          gh run download "$ARTE_RUN" -R "$GITHUB_REPOSITORY" -n arte-build -D art/arte
+          python -m agents.vnc_arte baixar "contracts/arte_${EP}.json"
+          VNC_COVER_ARTE="contracts/arte_${EP}.json" VNC_EPISODE="$EP" python -m agents.vnc_cover
+          cp /tmp/cover_out/vertical.jpg art/arte_cover/vertical.jpg
+          ls -la art/arte art/arte_cover
+      - name: Enviar versao arte ao Drive
+        if: ${{ github.event.inputs.arte_run_id != '' }}
+        env:
+          GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
+          GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
+          GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
+        run: python -m agents.vnc_drive arte "${{ steps.ep.outputs.episode }}" art/arte art/arte_cover
       - name: Enviar ao Drive
+        if: ${{ github.event.inputs.arte_run_id == '' }}
         env:
           GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
           GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}

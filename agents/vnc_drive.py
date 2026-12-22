@@ -121,5 +121,31 @@ def main(ep, build_dir, cover_dir):
     return 0
 
 
+def nomes_arte(p):
+    """Nomes dos arquivos da VERSAO ARTE na pasta do episodio: os da versao aprovada em 14/12 NAO sao tocados (nomes distintos, nunca sobrescreve)."""
+    f = p["files"]; ad = lambda n, suf: n.rsplit(".", 1)[0] + suf + "." + n.rsplit(".", 1)[1]
+    return {"video": ad(f["video"], " - ARTE"), "srt": ad(f["srt"], " - ARTE"), "cover": ad(f["cover"], " ARTE")}
+
+
+def main_arte(ep, build_dir, cover_dir):
+    """Envia a versao em gravuras/pinturas (aprovada pelo dono) para a pasta do episodio no ESTOQUE, com nomes proprios. Nao publica nada."""
+    cfg = json.loads(Path(f"episodes/{ep}.json").read_text(encoding="utf8")); p = plan(cfg); path = pasta_episodio(p); nm = nomes_arte(p)
+    src = {"video": Path(build_dir) / "master.mp4", "srt": Path(build_dir) / "captions.srt", "cover": Path(cover_dir) / "vertical.jpg"}
+    print("VNC_DRIVE_ARTE_PLANO", json.dumps({"pasta": path, "arquivos": nm, "presentes": {k: v.exists() for k, v in src.items()}}, ensure_ascii=False))
+    if os.environ.get("DRIVE_DRY_RUN") == "1" or not all(os.environ.get(k) for k in ("GDRIVE_CLIENT_ID", "GDRIVE_CLIENT_SECRET", "GDRIVE_REFRESH_TOKEN")):
+        print("VNC_DRIVE_ARTE_SEM_ENVIO (dry-run ou sem segredos)"); return 0
+    assert src["video"].exists() and src["video"].stat().st_size > 1_000_000, "master da versao arte ausente"
+    env = rclone_env(); rc(["mkdir", f"gd:{path}"], env); sent = []
+    for k, f in src.items():
+        if f.exists() and f.stat().st_size > 0: rc(["copyto", str(f), f"gd:{path}/{nm[k]}"], env); sent.append(nm[k])
+    nomes = [d["Name"] for d in json.loads(rc(["lsjson", f"gd:{path}"], env) or "[]")]
+    print("VNC_DRIVE_ARTE_OK", json.dumps({"enviados": sent, "pasta_agora": nomes}, ensure_ascii=False))
+    parent = f"gd:{ROOT_NAME}/{ESTOQUE}/{p['quadro']}"
+    ids = {d["Name"]: d["ID"] for d in json.loads(rc(["lsjson", "--dirs-only", parent], env) or "[]")}
+    print("VNC_DRIVE_LINK", f"https://drive.google.com/drive/folders/{ids[p['folder']]}" if ids.get(p["folder"]) else "(id nao encontrado)")
+    return 0
+
+
 if __name__ == "__main__":
+    if sys.argv[1] == "arte": sys.exit(main_arte(sys.argv[2], sys.argv[3], sys.argv[4]))
     sys.exit(main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "art/build", sys.argv[3] if len(sys.argv) > 3 else "art/cover"))
