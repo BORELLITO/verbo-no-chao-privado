@@ -187,24 +187,6 @@
    ],
    "id_fonte": "Rembrandt Harmensz. van Rijn - The Return of the Prodigal Son.jpg [detalhe]"
   },
-  "E33-bom-pastor": {
-   "fonte": "wellcome",
-   "url": "https://iiif.wellcomecollection.org/image/V0035575/full/!2400,2400/0/default.jpg",
-   "titulo": "Cristo como Bom Pastor (gravura)",
-   "autor": "Gravador desconhecido",
-   "lic": "Public Domain Mark",
-   "box": [
-    0.03,
-    0.02,
-    0.97,
-    0.87
-   ],
-   "foco": [
-    0.5,
-    0.4
-   ],
-   "id_fonte": "stjt3muh"
-  },
   "E33-millet-angelus": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Fran%C3%A7ois_Millet_%28II%29_001.jpg?width=3000",
@@ -446,12 +428,7 @@
    {
     "obra": "E33-prodigo-rembrandt",
     "mov": "push",
-    "frac": 0.4
-   },
-   {
-    "obra": "E33-bom-pastor",
-    "mov": "push",
-    "frac": 0.68
+    "frac": 0.5
    },
    {
     "obra": "E33-prodigo-maos",
