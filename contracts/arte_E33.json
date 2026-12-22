@@ -146,14 +146,14 @@
    "autor": "Rembrandt van Rijn",
    "lic": "Public domain",
    "box": [
-    0.12,
-    0.22,
-    0.55,
-    0.72
+    0.08,
+    0.0,
+    0.58,
+    0.8
    ],
    "foco": [
-    0.44,
-    0.52
+    0.4,
+    0.42
    ],
    "id_fonte": "Rembrandt Harmensz. van Rijn - The Return of the Prodigal Son.jpg [detalhe]"
   },
@@ -378,7 +378,11 @@
    {
     "obra": "E33-prodigo-rembrandt",
     "mov": "push",
-    "frac": 0.5
+    "frac": 0.5,
+    "wf": [
+     0.44,
+     0.41
+    ]
    },
    {
     "obra": "E33-prodigo-maos",

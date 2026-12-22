@@ -13,7 +13,7 @@ Image.MAX_IMAGE_PIXELS = None
 UA = {"User-Agent": "VerboNoChaoShorts/0.1 (+https://github.com/BORELLITO/verbo-no-chao-privado; uso de obras livres)"}
 ENG = Path(__file__).resolve().parent.parent / "engine_arte"
 clamp = lambda v, a, b: max(a, min(b, v))
-OVS = 0.8                       # sobreposicao (dissolve) entre planos, s
+OVS = 0.6                       # sobreposicao (dissolve) entre planos, s
 GRADE = {"sat": 0.78, "warm": 1.0, "contrast": 1.10}
 TONE = {"sh": [0.07, 0.09, 0.15], "hi": [1.0, 0.88, 0.66], "m": 0.30}
 
