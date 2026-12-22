@@ -9,13 +9,13 @@
    "lic": "CC0",
    "box": [
     0.28,
-    0.0,
+    0.22,
     0.97,
     0.74
    ],
    "foco": [
-    0.41,
-    0.55
+    0.34,
+    0.5
    ],
    "mov": "push",
    "id_fonte": "Petrus als goede herder Gelijkenis van de goede herder (serietitel), RP-P-OB-52.956.jpg"
@@ -126,7 +126,7 @@
     0.1,
     0.09,
     0.92,
-    0.855
+    0.83
    ],
    "foco": [
     0.488,
@@ -135,25 +135,6 @@
    "mov": "pull",
    "id_fonte": "Christus als Goede Herder, RP-P-OB-7649-9.jpg",
    "pad_top": 0.12
-  },
-  "E32-pastores-defendem": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Herders_verdedigen_hun_kudde_Kloosterleven_in_emblemen_(serietitel)%2C_RP-P-OB-4962.jpg?width=3400",
-   "titulo": "Pastores defendem o rebanho do ladrão (gravura emblemática)",
-   "autor": "Rijksmuseum (gravura; autoria individual não verificada)",
-   "lic": "CC0",
-   "box": [
-    0.04,
-    0.56,
-    0.97,
-    0.9
-   ],
-   "foco": [
-    0.28,
-    0.5
-   ],
-   "mov": "pan_lr",
-   "id_fonte": "Herders verdedigen hun kudde Kloosterleven in emblemen (serietitel), RP-P-OB-4962.jpg"
   },
   "E32-pastor-porta-ovil": {
    "fonte": "commons",
@@ -258,10 +239,10 @@
    "autor": "Gravador anônimo (Wellcome Collection)",
    "lic": "Public Domain Mark",
    "box": [
-    0.0,
-    0.0,
-    1.0,
-    0.94
+    0.04,
+    0.02,
+    0.96,
+    0.66
    ],
    "foco": [
     0.33,
@@ -392,14 +373,14 @@
    "autor": "Bartolomé Esteban Murillo (c. 1660)",
    "lic": "Public domain",
    "box": [
-    0.12,
-    0.1,
-    0.97,
+    0.2,
+    0.16,
+    0.95,
     0.64
    ],
    "foco": [
-    0.42,
-    0.35
+    0.33,
+    0.4
    ],
    "mov": "push",
    "id_fonte": "BuenPastorMurillo1660.jpg"
@@ -505,26 +486,21 @@
   "S06": [
    {
     "obra": "E32-pastor-e-lobo",
-    "mov": "push",
-    "frac": 1.0
+    "mov": "pan",
+    "frac": 1.0,
+    "a": [
+     0.375,
+     0.5,
+     0.254
+    ],
+    "b": [
+     0.58,
+     0.5,
+     0.254
+    ]
    }
   ],
   "S07": [
-   {
-    "obra": "E32-pastores-defendem",
-    "mov": "pan_lr",
-    "frac": 0.5,
-    "a": [
-     0.28,
-     0.45,
-     0.39
-    ],
-    "b": [
-     0.5,
-     0.45,
-     0.39
-    ]
-   },
    {
     "obra": "E32-pastor-ovelhas-emblema",
     "mov": "pull",
@@ -573,17 +549,17 @@
    },
    {
     "obra": "E32-pastor-cao-rebanho",
-    "mov": "pan_lr",
+    "mov": "pan",
     "frac": 1.0,
     "a": [
-     0.36,
-     0.55,
-     0.4
+     0.33,
+     0.5,
+     0.31
     ],
     "b": [
-     0.56,
-     0.55,
-     0.4
+     0.62,
+     0.5,
+     0.31
     ]
    }
   ],
