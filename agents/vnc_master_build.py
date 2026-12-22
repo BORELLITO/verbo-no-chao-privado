@@ -251,7 +251,7 @@ def main(ep=None):
     if lock_errs:
         print("VNC_MASTER_ABORT style_lock", json.dumps(lock_errs, ensure_ascii=False)); sys.exit(8)
     subprocess.run([FF, "-v", "error", "-y", "-i", str(WORK / "video.mp4"), "-i", str(WORK / "voice.mp3"), "-loop", "1", "-framerate", "30", "-i", str(WORK / "logo_frames" / "static.png"), "-i", str(WORK / "music.mp3"), "-framerate", "30", "-i", str(WORK / "logo_frames" / "f_%04d.png"),
-        "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "14M", "-bufsize", "28M", "-c:a", "aac", "-b:a", "192k", "-t", f"{T:.2f}", "-movflags", "+faststart", str(final)], check=True)
+        "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", ("23" if ARTE else "21"), "-maxrate", ("4500k" if ARTE else "14M"), "-bufsize", ("9M" if ARTE else "28M"), "-c:a", "aac", "-b:a", "192k", "-t", f"{T:.2f}", "-movflags", "+faststart", str(final)], check=True)
     fp = probe(final)
     if (fp["w"], fp["h"]) != (ST.W, ST.H) or abs(fp["dur"] - T) > 0.1:
         print("VNC_MASTER_ABORT style_lock formato_final", fp, T); sys.exit(8)
