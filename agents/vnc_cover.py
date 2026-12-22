@@ -41,7 +41,7 @@ def _urls(cid):
 
 
 def _frame_arte(oid):
-    meta = ARTE["obras"][oid]; im = Image.open(Path("engine_arte/quarentena") / f"{oid}.jpg").convert("RGB"); b = (ARTE["capa"].get("box") or {}).get(oid) or meta.get("box")
+    meta = ARTE["obras"][oid]; im = Image.open(Path("engine_arte/quarentena") / f"{oid}.jpg").convert("RGB"); b = None if meta.get("pad_top") else ((ARTE["capa"].get("box") or {}).get(oid) or meta.get("box"))
     if b: im = im.crop((int(b[0] * im.width), int(b[1] * im.height), int(b[2] * im.width), int(b[3] * im.height)))
     return im
 

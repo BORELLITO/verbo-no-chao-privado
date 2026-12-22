@@ -55,6 +55,27 @@ def movimento(P, pl, meta, k):
     return a, b
 
 
+def _pad_topo(plan, ob, im):
+    """Acabamento: cabeca perto do topo fica sob o logo. Recorta no box, acrescenta margem no topo (cor de papel/fundo medida nos cantos) com rampa suave,
+    e remapeia box/foco do plano para a nova placa (box vira [0,0,1,1])."""
+    import numpy as np
+    m = plan["obras"][ob]; b = m.get("box") or [0, 0, 1, 1]; W, H = im.size
+    c = im.crop((int(b[0] * W), int(b[1] * H), int(b[2] * W), int(b[3] * H))); cw, ch = c.size
+    a = np.asarray(c, dtype=float); k = max(4, int(0.03 * min(cw, ch)))
+    cor = np.median(np.concatenate([a[:k, :k].reshape(-1, 3), a[:k, -k:].reshape(-1, 3)]), axis=0)
+    ph = int(round(m["pad_top"] * ch)); out = np.empty((ch + ph, cw, 3), dtype=float); out[:ph] = cor; out[ph:] = a
+    ramp = int(0.07 * ch)
+    for i in range(ramp): w = 1 - i / ramp; out[ph + i] = out[ph + i] * (1 - w * w) + cor * (w * w)
+    def fz(f):
+        return [round(((f[0] - b[0]) / (b[2] - b[0])), 4), round((((f[1] - b[1]) / (b[3] - b[1])) * ch + ph) / (ch + ph), 4)]
+    if m.get("foco"): m["foco"] = fz(m["foco"])
+    for v in plan["cenas"].values():
+        for pl in v:
+            if pl.get("obra") == ob and pl.get("foco"): pl["foco"] = fz(pl["foco"])
+    m["box"] = [0, 0, 1, 1]; m["pad_aplicado"] = True
+    return Image.fromarray(out.clip(0, 255).astype("uint8"))
+
+
 def baixar(plan):
     """Baixa e valida as obras do plano para engine_arte/quarentena/<ID>.jpg. Retorna (usados, ledger)."""
     q = ENG / "quarentena"; q.mkdir(parents=True, exist_ok=True)
@@ -66,7 +87,9 @@ def baixar(plan):
         m = plan["obras"][ob]; assert m.get("lic") and m.get("url"), f"obra sem licenca/url: {ob}"
         b = fetch(m["url"], q / f"{ob}.jpg"); sha = hashlib.sha256(b).hexdigest()
         if m.get("sha256"): assert sha.startswith(m["sha256"]), f"sha256 difere em {ob}: {sha}"
-        im = Image.open(q / f"{ob}.jpg").convert("RGB"); im.save(q / f"{ob}.jpg", quality=95)
+        im = Image.open(q / f"{ob}.jpg").convert("RGB")
+        if m.get("pad_top"): im = _pad_topo(plan, ob, im)
+        im.save(q / f"{ob}.jpg", quality=95)
         led.append({"obra": ob, "fonte": m.get("fonte"), "titulo": m.get("titulo"), "autor": m.get("autor"), "lic": m["lic"], "sha256": sha[:16], "px": list(im.size)})
     return usados, led
 
