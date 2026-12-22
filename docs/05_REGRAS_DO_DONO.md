@@ -29,3 +29,7 @@
 Gasto zero de dinheiro; créditos de voz só nos quadros autorizados; sem vidIQ; chat só do VERBO NO CHÃO.
 
 - SINCRONIA (ordem do dono 09/12, trava permanente): as 4 redes sempre com os mesmos posts, ordem e horarios, sem pular numeracao; conferir status real em cada rede apos cada postagem (ver docs/02_TRAVAS_E_LICOES.md).
+
+## Decisão do dono de 22/12/2026 (prevalece sobre "DORES/FORA — visual: só paisagem" e sobre a pausa de 14/12 para este pedido)
+- "Vamos voltar aos shorts": refazer DORES 18 (DEUS CUIDA DE VOCÊ) e FORA 15 (VIDA EM ABUNDÂNCIA) com gravuras e pinturas de licença livre (CC0/domínio público), em vez de paisagem filmada, no padrão visual de Histórias da Bíblia/HISTÓRIA NO CHÃO: paralaxe/2.5D, recortes e detalhes, transições de cinema, montagem e acabamento premium, direção de arte e de roteiro, agente orquestrador e revisores independentes. A VOZ JÁ GERADA de cada episódio é reaproveitada (nenhum gasto de voz). Os masters aprovados em paisagem (14/12) ficam preservados no ESTOQUE até o dono aprovar a versão arte.
+- Não publicar nem agendar nada sem liberação específica; a pausa de produção de DORES/FORA de 14/12 não vale para estes dois episódios, e continua valendo para os demais números até nova decisão.
