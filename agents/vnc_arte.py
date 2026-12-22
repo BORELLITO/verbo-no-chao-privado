@@ -1,0 +1,112 @@
+"""VNC versao ARTE dos Shorts (gravuras e pinturas livres, 2.5D) - ordem do dono de 22/12/2026.
+Gera WORK/video.mp4 (1080x1920, 30 fps) a partir de contracts/arte_<EP>.json e dos tempos das cenas (refit do Whisper).
+O resto do master (voz, legenda karaoke, logo, trilha, QA) continua no vnc_master_build. Nao baixa voz, nao gasta, nao publica.
+
+Contrato (contracts/arte_<EP>.json):
+  obras:  {ID: {fonte, url, box?, foco?, sepia?, titulo, autor, lic}}   (so CC0 / dominio publico; sha256 registrado no relatorio)
+  cenas:  {S01: [ {obra|card, frac?, mov?, wf?, fx?, in?, texts?, ...}, ... ]}   (frac = fim do plano como fracao da cena; sem frac = partes iguais)
+Regras: 1 obra = 1 vez no video; nenhuma figura nua; sem texto/legenda desenhados aqui (a legenda entra depois)."""
+import hashlib, json, os, re, subprocess, sys, time, urllib.request
+from pathlib import Path
+from PIL import Image
+Image.MAX_IMAGE_PIXELS = None
+UA = {"User-Agent": "VerboNoChaoShorts/0.1 (+https://github.com/BORELLITO/verbo-no-chao-privado; uso de obras livres)"}
+ENG = Path(__file__).resolve().parent.parent / "engine_arte"
+clamp = lambda v, a, b: max(a, min(b, v))
+OVS = 0.8                       # sobreposicao (dissolve) entre planos, s
+GRADE = {"sat": 0.78, "warm": 1.0, "contrast": 1.10}
+TONE = {"sh": [0.07, 0.09, 0.15], "hi": [1.0, 0.88, 0.66], "m": 0.30}
+
+
+def fetch(url, dest, tries=4):
+    for k in range(tries):
+        try:
+            b = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90).read()
+            dest.write_bytes(b); return b
+        except Exception as e:
+            print("VNC_ARTE_FETCH_ERRO", url[:90], repr(e)[:80], flush=True); time.sleep(6 * (k + 1))
+    raise RuntimeError("download falhou: " + url)
+
+
+def janela(P, c, wf):
+    """Janela vertical 9:16 sobre a placa: wf = fracao da LARGURA da placa; cx, cy normalizados (centro)."""
+    ar = P["w"] / P["h"]; wn = min(1.0, wf); hn = wn * ar * 16 / 9           # altura relativa que a janela 9:16 ocupa
+    if hn > 1.0: hn = 1.0; wn = hn * 9 / 16 / ar
+    return [round(clamp(c[0], wn / 2, 1 - wn / 2), 4), round(clamp(c[1], hn / 2, 1 - hn / 2), 4), round(wn, 4)]
+
+
+def movimento(P, pl, meta, k):
+    foco = pl.get("foco") or meta.get("foco") or [0.5, 0.5]; kind = pl.get("mov") or meta.get("mov") or ("push", "pull", "pan")[k % 3]
+    ar = P["w"] / P["h"]; hmax = min(1.0, 9 / 16 / ar)                      # largura (fracao) que preenche a altura inteira da placa
+    full = hmax                                                                # janela de altura total
+    wide = pl.get("wf") or meta.get("wf") or [min(1.0, full * 1.0), full * 0.78]
+    w0, w1 = wide
+    if kind == "push": a = janela(P, [0.5 + (foco[0] - 0.5) * 0.4, 0.5 + (foco[1] - 0.5) * 0.4], w0); b = janela(P, foco, w1)
+    elif kind == "pull": a = janela(P, foco, w1); b = janela(P, [0.5 + (foco[0] - 0.5) * 0.4, 0.5 + (foco[1] - 0.5) * 0.4], w0)
+    elif kind in ("pan", "pan_lr", "pan_rl"):
+        lr = kind != "pan_rl" and (kind == "pan_lr" or foco[0] <= 0.5); ww = min(1.0, full * 0.86)
+        a = janela(P, [0.0 if lr else 1.0, foco[1]], ww); b = janela(P, [1.0 if lr else 0.0, foco[1]], ww)
+    elif kind == "tilt":
+        up = foco[1] < 0.5 if pl.get("sobe") is None else not pl["sobe"]; ww = min(1.0, full * 0.92)
+        a = janela(P, [foco[0], 1.0 if not up else 0.0], ww); b = janela(P, [foco[0], 0.0 if not up else 1.0], ww)
+    else: a = janela(P, foco, full * 0.9); b = janela(P, foco, full * 0.84)
+    if pl.get("a"): a = pl["a"]
+    if pl.get("b"): b = pl["b"]
+    return a, b
+
+
+def render_video(plan_path, refit, adur, work, report, tail_hold):
+    plan = json.loads(Path(plan_path).read_text(encoding="utf8")); ep = plan["episode"]
+    q = ENG / "quarentena"; q.mkdir(parents=True, exist_ok=True)
+    usados = [p["obra"] for v in plan["cenas"].values() for p in v if p.get("obra")]
+    rep = sorted({o for o in usados if usados.count(o) > 1}); assert not rep, f"obras repetidas: {rep}"
+    missing = [o for o in usados if o not in plan["obras"]]; assert not missing, f"obras sem cadastro: {missing}"
+    led = []
+    for ob in usados:
+        m = plan["obras"][ob]; assert m.get("lic") and m.get("url"), f"obra sem licenca/url: {ob}"
+        b = fetch(m["url"], q / f"{ob}.jpg"); sha = hashlib.sha256(b).hexdigest()
+        if m.get("sha256"): assert sha.startswith(m["sha256"]), f"sha256 difere em {ob}: {sha}"
+        im = Image.open(q / f"{ob}.jpg").convert("RGB"); im.save(q / f"{ob}.jpg", quality=95)
+        led.append({"obra": ob, "fonte": m.get("fonte"), "titulo": m.get("titulo"), "autor": m.get("autor"), "lic": m["lic"], "sha256": sha[:16], "px": list(im.size)})
+    report["arte_obras"] = led
+    shots = []; P = {}; k = 0
+    cenas = sorted(plan["cenas"], key=lambda s: int(s[1:])); assert len(cenas) == len(refit), "cenas do plano != cenas do roteiro"
+    for si, sc in enumerate(cenas):
+        r = refit[sc]; t0 = 0.0 if si == 0 else r["start_seconds"]; t1 = r["end_seconds"] if si + 1 < len(cenas) else adur + tail_hold + 0.3
+        pls = plan["cenas"][sc]; n = len(pls); fr = []
+        for i, pl in enumerate(pls): fr.append(pl.get("frac") if pl.get("frac") else (i + 1) / n)
+        assert fr[-1] == 1.0 or abs(fr[-1] - 1.0) < 1e-6, f"{sc}: frac do ultimo plano deve ser 1"
+        prev = 0.0
+        for i, pl in enumerate(pls):
+            ini = t0 + (t1 - t0) * prev; fim = t0 + (t1 - t0) * fr[i]; prev = fr[i]
+            ent = pl.get("in", "dissolve") if shots else "dissolve"
+            own = OVS if (shots and ent in ("dissolve", "flare", "mist")) else 0.0
+            sh = {"dur": round((fim - ini) + own, 3) + 0.001, "in": ent}
+            if pl.get("card"):
+                c = pl["card"]; sh.update({"kind": "card", "items": c.get("items", []), "rule": c.get("rule"), "bg": c.get("bg", {})})
+            else:
+                ob = pl["obra"]; meta = plan["obras"][ob]; b = meta.get("box", [0, 0, 1, 1]); im = Image.open(q / f"{ob}.jpg")
+                Pm = {"w": (b[2] - b[0]) * im.width, "h": (b[3] - b[1]) * im.height}; P[ob] = {"box": b, "sepia": bool(meta.get("sepia", False))}
+                a, bb = movimento(Pm, pl, meta, k); k += 1
+                fx = {"parallax": 70, "bloom": 0.35, "haze": 0.04, "grade": GRADE, "tone": TONE, "dust": True}; fx.update(meta.get("fx", {})); fx.update(pl.get("fx", {}))
+                sh.update({"src": ob, "a": a, "b": bb, "fx": fx})
+            if pl.get("texts"): sh["texts"] = [{**x, "t0": x.get("t0", 0.5) + own, "t1": x.get("t1", sh["dur"] - 0.5) + (own if "t1" in x else 0)} for x in pl["texts"]]
+            shots.append(sh)
+    cfg = {"fps": 30, "w": 1080, "h": 1920, "overlap_s": OVS, "caption_style": "none", "plates": P, "shots": shots, "min_wf": 0.12}
+    total = sum(s["dur"] for s in shots) - OVS * sum(1 for s in shots[1:] if s["in"] in ("dissolve", "flare", "mist"))
+    report["arte_planos"] = len(shots); report["arte_video_s"] = round(total, 2)
+    sj = work / "shots_arte.json"; sj.write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf8")
+    out = work / "arte_video.mp4"
+    env = dict(os.environ); env["PYTHONHASHSEED"] = "0"
+    p = subprocess.run([sys.executable, str(ENG / "engine_v.py"), str(sj), str(out)], cwd=str(ENG.parent / "engine_arte"), env=env, capture_output=True, text=True)
+    for line in (p.stdout or "").splitlines():
+        if not re.fullmatch(r"[A-Za-z0-9+/=]{200,}", line): print("ENG", line[:200])
+    if p.returncode != 0 or not out.exists():
+        print((p.stderr or "")[-1500:]); raise RuntimeError("motor vertical falhou")
+    # remuxa para o nome esperado (sem audio) e confere duracao
+    import imageio_ffmpeg
+    FF = imageio_ffmpeg.get_ffmpeg_exe()
+    subprocess.run([FF, "-v", "error", "-y", "-i", str(out), "-an", "-vf", "fps=30,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", str(work / "video.mp4")], check=True)
+    sheet = Path(str(out) + ".sheet.jpg")
+    if sheet.exists(): (work / "arte_folha.jpg").write_bytes(sheet.read_bytes())
+    return work / "video.mp4"
