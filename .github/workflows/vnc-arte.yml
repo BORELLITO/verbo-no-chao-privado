@@ -19,17 +19,26 @@ jobs:
         with:
           python-version: "3.12"
       - id: cfg
-        run: python3 -c "import json;print('episode='+json.load(open('run/arte.json'))['episode'])" >> "$GITHUB_OUTPUT"
+        run: python3 -c "import json;d=json.load(open('run/arte.json'));print('episode='+d['episode']);print('only='+d.get('only',''))" >> "$GITHUB_OUTPUT"
       - run: python -m pip install --disable-pip-version-check "imageio-ffmpeg==0.6.0" "pillow==12.3.0" numpy opencv-python-headless faster-whisper
       - run: python -m pip install --disable-pip-version-check -q torch --index-url https://download.pytorch.org/whl/cpu
       - run: python -m pip install --disable-pip-version-check -q transformers
       - name: Montagem arte
+        if: ${{ steps.cfg.outputs.only != 'capa' }}
         run: |
           set -o pipefail
           VNC_ARTE_PLAN="contracts/arte_${{ steps.cfg.outputs.episode }}.json" VNC_EPISODE="${{ steps.cfg.outputs.episode }}" VNC_FINAL=1 python -m agents.vnc_master_build 2>&1
       - name: QA de audio por maquina
+        if: ${{ steps.cfg.outputs.only != 'capa' }}
         run: python -m agents.vnc_audio_qa /tmp/master/master.mp4 "assets/voice/${{ steps.cfg.outputs.episode }}.mp3"
+      - name: Obras para a capa (so capa)
+        if: ${{ steps.cfg.outputs.only == 'capa' }}
+        run: python -m agents.vnc_arte baixar "contracts/arte_${{ steps.cfg.outputs.episode }}.json"
+      - name: Capa vertical (arte)
+        continue-on-error: true
+        run: VNC_COVER_ARTE="contracts/arte_${{ steps.cfg.outputs.episode }}.json" VNC_EPISODE="${{ steps.cfg.outputs.episode }}" python -m agents.vnc_cover 2>&1
       - name: Folha de planos (log, o proxy bloqueia artefatos)
+        if: ${{ steps.cfg.outputs.only != 'capa' }}
         run: |
           python3 - <<'PY'
           import base64, os
@@ -39,6 +48,7 @@ jobs:
               for n in range(0, len(b), 1800): print("VNC_ARTEFOLHAB64", n // 1800, b[n:n + 1800])
           PY
       - name: Artefatos
+        if: ${{ steps.cfg.outputs.only != 'capa' }}
         run: |
           set -e
           test -s /tmp/master/master.mp4; test -s /tmp/master/caps/captions.srt
@@ -46,6 +56,7 @@ jobs:
           cp /tmp/master/arte_folha.jpg /tmp/out/ 2>/dev/null || true
           cp /tmp/master/shots_arte.json /tmp/out/ 2>/dev/null || true
       - uses: actions/upload-artifact@v4
+        if: ${{ steps.cfg.outputs.only != 'capa' }}
         with:
           name: arte-build
           path: /tmp/out

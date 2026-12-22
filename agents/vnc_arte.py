@@ -55,8 +55,8 @@ def movimento(P, pl, meta, k):
     return a, b
 
 
-def render_video(plan_path, refit, adur, work, report, tail_hold):
-    plan = json.loads(Path(plan_path).read_text(encoding="utf8")); ep = plan["episode"]
+def baixar(plan):
+    """Baixa e valida as obras do plano para engine_arte/quarentena/<ID>.jpg. Retorna (usados, ledger)."""
     q = ENG / "quarentena"; q.mkdir(parents=True, exist_ok=True)
     usados = [p["obra"] for v in plan["cenas"].values() for p in v if p.get("obra")]
     rep = sorted({o for o in usados if usados.count(o) > 1}); assert not rep, f"obras repetidas: {rep}"
@@ -68,6 +68,12 @@ def render_video(plan_path, refit, adur, work, report, tail_hold):
         if m.get("sha256"): assert sha.startswith(m["sha256"]), f"sha256 difere em {ob}: {sha}"
         im = Image.open(q / f"{ob}.jpg").convert("RGB"); im.save(q / f"{ob}.jpg", quality=95)
         led.append({"obra": ob, "fonte": m.get("fonte"), "titulo": m.get("titulo"), "autor": m.get("autor"), "lic": m["lic"], "sha256": sha[:16], "px": list(im.size)})
+    return usados, led
+
+
+def render_video(plan_path, refit, adur, work, report, tail_hold):
+    plan = json.loads(Path(plan_path).read_text(encoding="utf8")); ep = plan["episode"]
+    q = ENG / "quarentena"; usados, led = baixar(plan)
     report["arte_obras"] = led
     shots = []; P = {}; k = 0
     cenas = sorted(plan["cenas"], key=lambda s: int(s[1:])); assert len(cenas) == len(refit), "cenas do plano != cenas do roteiro"
@@ -110,3 +116,7 @@ def render_video(plan_path, refit, adur, work, report, tail_hold):
     sheet = Path(str(out) + ".sheet.jpg")
     if sheet.exists(): (work / "arte_folha.jpg").write_bytes(sheet.read_bytes())
     return work / "video.mp4"
+
+
+if __name__ == "__main__" and len(sys.argv) == 3 and sys.argv[1] == "baixar":
+    baixar(json.loads(Path(sys.argv[2]).read_text(encoding="utf8"))); print("VNC_ARTE_BAIXADAS_OK")

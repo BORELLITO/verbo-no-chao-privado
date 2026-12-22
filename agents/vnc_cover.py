@@ -10,6 +10,9 @@ FONT = "assets/fonts/AtkinsonHyperlegibleNext-Bold.ttf"
 import json, os
 CFG = json.loads(Path(f"episodes/{os.environ.get('VNC_EPISODE', 'E01')}.json").read_text(encoding="utf8"))
 TOP, BOT = tuple(CFG["cover"]["top"]), tuple(CFG["cover"]["bottom"])   # tristeza -> luz
+ARTE = json.loads(Path(os.environ["VNC_COVER_ARTE"]).read_text(encoding="utf8")) if os.environ.get("VNC_COVER_ARTE") else None   # versao arte: capa com as placas (gravuras/pinturas) do plano
+if ARTE:
+    _c = ARTE["capa"]; TOP = (_c["top"], 0); BOT = (_c["bottom"] if _c.get("bottom") else _c["top"], 0)
 TITLE, REF = CFG["title_lines"], CFG["reference"]
 from agents import vnc_naming as _N
 KICKER = _N.kicker(CFG["id"])   # padrao unico (contrato de numeracao): "<QUADRO> · EPISÓDIO <N>", sem zero a esquerda
@@ -37,7 +40,14 @@ def _urls(cid):
     return [f"https://cdn.coverr.co/videos/{cid}/{q}.mp4" for q in ("1080p", "720p")]
 
 
+def _frame_arte(oid):
+    meta = ARTE["obras"][oid]; im = Image.open(Path("engine_arte/quarentena") / f"{oid}.jpg").convert("RGB"); b = (ARTE["capa"].get("box") or {}).get(oid) or meta.get("box")
+    if b: im = im.crop((int(b[0] * im.width), int(b[1] * im.height), int(b[2] * im.width), int(b[3] * im.height)))
+    return im
+
+
 def frame(slug, t):
+    if ARTE: return _frame_arte(slug)
     data = None
     c = _selection_clip(slug)
     if (c or {}).get("source") in ("wikimedia", "nasa"):   # fontes novas: reusa o downloader do build (UA identificado, backoff, nasa_pick)

@@ -522,7 +522,7 @@
     "obra": "E32-calvert-pastagem",
     "mov": "pan_lr",
     "frac": 1.0,
-    "in": "mist",
+    "in": "dissolve",
     "a": [
      0.22,
      0.57,
@@ -593,7 +593,7 @@
     "obra": "E32-murillo-bom-pastor",
     "mov": "push",
     "frac": 1.0,
-    "in": "mist"
+    "in": "dissolve"
    }
   ],
   "S10": [
@@ -614,7 +614,7 @@
     "obra": "E32-redil-drenthe",
     "mov": "push",
     "frac": 0.5,
-    "in": "mist"
+    "in": "dissolve"
    },
    {
     "obra": "E32-pastor-cao-rebanho",
@@ -657,8 +657,11 @@
     "obra": "E32-luyken-cristo",
     "mov": "push",
     "frac": 1.0,
-    "in": "mist"
+    "in": "dissolve"
    }
   ]
+ },
+ "capa": {
+  "top": "E32-luyken-rebanho"
  }
 }

@@ -478,14 +478,18 @@
     "obra": "E33-lorrain-amanhecer",
     "mov": "pull",
     "frac": 0.72,
-    "in": "mist"
+    "in": "dissolve"
    },
    {
     "obra": "E33-turner-rigi",
     "mov": "push",
     "frac": 1.0,
-    "in": "mist"
+    "in": "dissolve"
    }
   ]
+ },
+ "capa": {
+  "top": "E33-gogh-sofrimento",
+  "bottom": "E33-friedrich-neblina"
  }
 }
