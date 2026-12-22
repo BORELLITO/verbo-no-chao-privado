@@ -7,6 +7,7 @@ from pathlib import Path
 
 REPO = "BORELLITO/verbo-no-chao-privado"
 PAT = {"video": re.compile(r"VNC_MASTER_B64 (\d+) (\S+)"), "folha": re.compile(r"VNC_MASTER_SHEETB64 (\d+) (\S+)"), "capa": re.compile(r"VNC_COVERB64 vertical (\d+) (\S+)"), "planos": re.compile(r"VNC_ARTEFOLHAB64 (\d+) (\S+)")}
+PL = re.compile(r"VNC_PLACASB64 (\d+) (\d+) (\S+)")
 LIN = re.compile(r"(VNC_AUDIO_QA\S*|VNC_PIPELINE_\w+|VNC_MASTER_VIDEO|VNC_COVER_GATE\S*|VNC_ALIGN\S*) ?(.*)")
 
 
@@ -17,12 +18,14 @@ def gh(*a):
 def extrair(run_id, out):
     out = Path(out); out.mkdir(parents=True, exist_ok=True)
     jobs = json.loads(gh(f"repos/{REPO}/actions/runs/{run_id}/jobs").stdout)["jobs"]
-    parts = {k: {} for k in PAT}; qa = []
+    parts = {k: {} for k in PAT}; qa = []; placas = {}
     for j in jobs:
         if j["conclusion"] != "success" and j["name"] in ("build", "cover"): print("AVISO job", j["name"], j["conclusion"])
         if j["name"] not in ("build", "cover"): continue  # job "build" do vnc-arte tambem
         p = subprocess.Popen(["gh", "api", f"repos/{REPO}/actions/jobs/{j['id']}/logs"], stdout=subprocess.PIPE, text=True, errors="ignore")
         for l in p.stdout:
+            m = PL.search(l)
+            if m: placas.setdefault(int(m.group(1)), {})[int(m.group(2))] = m.group(3); continue
             for k, rx in PAT.items():
                 m = rx.search(l)
                 if m: parts[k][int(m.group(1))] = m.group(2); break
@@ -35,6 +38,8 @@ def extrair(run_id, out):
     for k, d in parts.items():
         if d: (out / nome[k]).write_bytes(base64.b64decode("".join(d[i] for i in sorted(d)))); print("OK", nome[k], (out / nome[k]).stat().st_size, "bytes")
         else: print("AUSENTE", nome[k])
+    for si, d in sorted(placas.items()):
+        (out / f"placas_{si}.jpg").write_bytes(base64.b64decode("".join(d[i] for i in sorted(d)))); print("OK", f"placas_{si}.jpg")
     print("\n".join(qa)); return out
 
 
