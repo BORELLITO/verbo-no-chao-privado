@@ -58,29 +58,10 @@
    "mov": "push",
    "id_fonte": "Goede herder, RP-P-1998-431.jpg"
   },
-  "E32-pastor-contra-lobos": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christus_als_goede_herder_Gelijkenis_van_de_goede_herder_(serietitel)%2C_RP-P-OB-52.955.jpg?width=3000",
-   "titulo": "O pastor defende as ovelhas dos lobos (série A parábola do bom pastor)",
-   "autor": "Rijksmuseum (gravura; autoria individual não verificada)",
-   "lic": "CC0",
-   "box": [
-    0.35,
-    0.0,
-    1.0,
-    0.915
-   ],
-   "foco": [
-    0.385,
-    0.699
-   ],
-   "mov": "push",
-   "id_fonte": "Christus als goede herder Gelijkenis van de goede herder (serietitel), RP-P-OB-52.955.jpg"
-  },
   "E32-pastor-cruz": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christus_als_goede_herder_voor_het_Nieuwe_Jeruzalem_Gelijkenis_van_de_goede_herder_(serietitel)%2C_RP-P-OB-52.958.jpg?width=3600",
-   "titulo": "O bom pastor diante do aprisco (série A parábola do bom pastor)",
+   "titulo": "Cristo como bom pastor diante da Nova Jerusalém (série A parábola do bom pastor)",
    "autor": "Rijksmuseum (gravura; autoria individual não verificada)",
    "lic": "CC0",
    "box": [
@@ -498,13 +479,7 @@
    {
     "obra": "E32-ladroes-arrombam",
     "mov": "push",
-    "frac": 0.28
-   },
-   {
-    "obra": "E32-pastor-contra-lobos",
-    "mov": "push",
-    "frac": 0.58,
-    "in": "cut"
+    "frac": 0.5
    },
    {
     "obra": "E32-porta-aprisco",

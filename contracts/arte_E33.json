@@ -67,24 +67,6 @@
    ],
    "id_fonte": "Van Gogh - Trauernder alter Mann.jpeg"
   },
-  "E33-papiro-p72": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vatican%2C_Apostolic_Library_Ms_Papyrus_Bodmer_VIII_2_%28Papyrus_72%29_Ending_of_2_Peter.jpg?width=3000",
-   "titulo": "Papiro Bodmer VIII (P72), fim de 2 Pedro (séc. III-IV)",
-   "autor": "Autor desconhecido",
-   "lic": "Public domain",
-   "box": [
-    0.04,
-    0.07,
-    0.97,
-    0.94
-   ],
-   "foco": [
-    0.5,
-    0.5
-   ],
-   "id_fonte": "Vatican, Apostolic Library Ms Papyrus Bodmer VIII 2 (Papyrus 72) Ending of 2 Peter.jpg"
-  },
   "E33-horas-davi": {
    "fonte": "cleveland",
    "url": "https://openaccess-cdn.clevelandart.org/2003.174/2003.174_print.jpg",
@@ -144,18 +126,6 @@
     0.3
    ],
    "id_fonte": "De verloochening van Petrus Rijksmuseum SK-A-3137.jpeg"
-  },
-  "E33-latour-pedro": {
-   "fonte": "cleveland",
-   "url": "https://openaccess-cdn.clevelandart.org/1951.454/1951.454_print.jpg",
-   "titulo": "São Pedro arrependido",
-   "autor": "Georges de La Tour",
-   "lic": "CC0",
-   "foco": [
-    0.5,
-    0.28
-   ],
-   "id_fonte": "1951.454"
   },
   "E33-prodigo-rembrandt": {
    "fonte": "commons",
@@ -373,23 +343,8 @@
       ]
      }
     },
-    "frac": 0.45,
-    "in": "dip"
-   },
-   {
-    "obra": "E33-papiro-p72",
-    "mov": "pan",
     "frac": 1.0,
-    "a": [
-     0.28,
-     0.5,
-     0.2943
-    ],
-    "b": [
-     0.6,
-     0.5,
-     0.2943
-    ]
+    "in": "dip"
    }
   ],
   "S05": [
@@ -415,11 +370,6 @@
   "S07": [
    {
     "obra": "E33-rembrandt-negacao",
-    "mov": "push",
-    "frac": 0.55
-   },
-   {
-    "obra": "E33-latour-pedro",
     "mov": "push",
     "frac": 1.0
    }
