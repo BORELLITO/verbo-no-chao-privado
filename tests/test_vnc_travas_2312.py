@@ -1,0 +1,25 @@
+import io, json, re, unittest
+from agents import vnc_arte as A, vnc_script_review as R
+
+
+def _resp(lic):
+    return lambda req, timeout=0: io.BytesIO(json.dumps({"query": {"pages": {"1": {"title": "File:X.jpg",
+        "imageinfo": [{"extmetadata": {"LicenseShortName": {"value": lic}}}]}}}}).encode())
+
+
+class Travas(unittest.TestCase):
+    OBRA = [{"url": "https://commons.wikimedia.org/wiki/Special:FilePath/X.jpg?width=3000"}]
+
+    def test_licenca_livre_passa_e_restrita_para(self):
+        self.assertEqual(A.conferir_licencas(self.OBRA, opener=_resp("Public domain")), 1)
+        for ruim in ("CC BY-SA 4.0", ""):
+            with self.assertRaises(AssertionError): A.conferir_licencas(self.OBRA, opener=_resp(ruim))
+
+    def test_sem_resposta_e_nao_verificado(self):
+        def falha(req, timeout=0): raise OSError("fora")
+        with self.assertRaises(AssertionError): A.conferir_licencas(self.OBRA, opener=falha, sleep=lambda s: None)
+
+    def test_promessa_de_riqueza_continua_barrada(self):
+        rx = [r for r, why in R.FORBIDDEN if why == "prosperidade/dinheiro"][0].replace("|dinheiro", "")
+        for frase in ("deus vai te dar riqueza", "o caminho da prosperidade", "voce vai enriquecer"):
+            self.assertRegex(frase, rx)

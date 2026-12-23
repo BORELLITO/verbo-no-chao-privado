@@ -22,7 +22,7 @@ def main():
     tem = lambda e: json.load(open(R / f"episodes/{e['id']}.json")).get("posting")
     tem_ou_pub = lambda e: tem(e) or ja(e)
     filas = {q: [e for e in num["episodios"] if e["quadro"] == q and tem_ou_pub(e) and not ja(e)] for q in num["quadros"]}
-    # horario FIXO por quadro (12:00 DORES, 19:00 FORA); cada fila anda um dia por episodio, sem ocupar o horario do outro quadro.
+    # horario FIXO por quadro (vnc_numeracao: DORES 18:30, FORA 13:00); cada fila anda um dia por episodio, sem ocupar o horario do outro quadro.
     ordem = []
     for q in ("DORES", "FORA"):
         for i, e in enumerate(filas[q]): ordem.append((dia + dt.timedelta(days=i), num["quadros"][q]["horario"], e))
@@ -42,7 +42,7 @@ def main():
             "plataformas": {x: {"estado": pub.get(e["id"], {}).get(x, "nao_agendado"), "link": None} for x in PLAT},
             "aprovacao_publicacao": "PENDENTE_DO_DONO"})
     out = R / "publicacao"; out.mkdir(exist_ok=True)
-    json.dump({"versao": 1, "aviso": "Horarios 12:00 e 19:00 BRT confirmados pelo dono em 2026-11-22. Nada publicado/agendado por esta ferramenta.",
+    json.dump({"versao": 1, "aviso": "Horarios vigentes: FORA 13:00, DORES 18:30 (BRT). Datas sao so sugestao, nao sao fila. Nada publicado/agendado por esta ferramenta.",
                "sem_pacote": pend, "episodios": pacote},
               open(out / "pacote_v1.json", "w"), ensure_ascii=False, indent=1)
     with open(out / "calendario_v1.csv", "w", newline="") as f:

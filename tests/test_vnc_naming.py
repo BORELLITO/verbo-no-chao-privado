@@ -50,7 +50,7 @@ class Padrao(unittest.TestCase):
         self.assertEqual(N.kicker("E08"), "FORA DO CONTEXTO · EPISÓDIO 3")
 
     def test_horario_fixo_por_quadro(self):
-        self.assertEqual((N.horario("DORES"), N.horario("FORA")), ("12:00", "19:00"))
+        self.assertEqual((N.horario("DORES"), N.horario("FORA")), ("18:30", "13:00"))
 
     def test_pacote_e_calendario_respeitam_o_padrao(self):
         self.assertEqual(N.check_publicacao(), [])

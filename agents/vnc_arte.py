@@ -18,6 +18,35 @@ GRADE = {"sat": 0.78, "warm": 1.0, "contrast": 1.10}
 TONE = {"sh": [0.07, 0.09, 0.15], "hi": [1.0, 0.88, 0.66], "m": 0.30}
 
 
+def conferir_licencas(obras, opener=None, sleep=None):
+    """Confere na API do Commons que cada obra e dominio publico ou CC0. Sem resposta = NAO VERIFICADO = para."""
+    import time, urllib.parse, urllib.request
+    opener = opener or urllib.request.urlopen; sleep = sleep or time.sleep
+    nomes = {urllib.parse.unquote(o["url"].split("/")[-1].split("?")[0]).replace("_", " "): o for o in obras
+             if "Special:FilePath/" in o.get("url", "")}
+    lista = sorted(nomes); ruins = []
+    for k in range(0, len(lista), 40):
+        q = urllib.parse.urlencode({"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "extmetadata",
+                                    "iiextmetadatafilter": "LicenseShortName", "redirects": 1,
+                                    "titles": "|".join("File:" + n for n in lista[k:k + 40])})
+        for tentativa in range(4):
+            try:
+                with opener(urllib.request.Request("https://commons.wikimedia.org/w/api.php?" + q, headers=UA), timeout=40) as r:
+                    d = json.load(r)
+                break
+            except Exception as e:  # noqa
+                if tentativa == 3: raise AssertionError(f"licenca NAO VERIFICADA (Commons sem resposta): {e}")
+                sleep(5 * (tentativa + 1))
+        paginas = list(d["query"]["pages"].values())
+        for pg in paginas:
+            info = (pg.get("imageinfo") or [{}])[0]
+            lic = ((info.get("extmetadata") or {}).get("LicenseShortName") or {}).get("value", "")
+            if not re.match(r"(?i)^(public domain|pd\b|pd-|cc0)", lic): ruins.append(f"{pg.get('title')}: '{lic or 'sem licenca'}'")
+        assert len(paginas) == len(lista[k:k + 40]), "licenca NAO VERIFICADA: resposta incompleta do Commons"
+    assert not ruins, f"obra sem dominio publico/CC0 confirmado: {ruins}"
+    return len(lista)
+
+
 def fetch(url, dest, tries=4):
     for k in range(tries):
         try:
@@ -91,6 +120,7 @@ def baixar(plan):
     q = ENG / "quarentena"; q.mkdir(parents=True, exist_ok=True)
     usados = [p["obra"] for v in plan["cenas"].values() for p in v if p.get("obra")]
     rep = sorted({o for o in usados if usados.count(o) > 1}); assert not rep, f"obras repetidas: {rep}"
+    conferir_licencas([plan["obras"][o] for o in set(usados) if o in plan["obras"]])
     missing = [o for o in usados if o not in plan["obras"]]; assert not missing, f"obras sem cadastro: {missing}"
     led = []
     for ob in usados:

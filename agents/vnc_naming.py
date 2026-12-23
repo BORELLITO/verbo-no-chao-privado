@@ -113,7 +113,7 @@ def check_episode(ep, root=ROOT):
 
 
 def check_publicacao(root=ROOT):
-    """Pacote/calendario: horario fixo por quadro (12:00 DORES, 19:00 FORA), um episodio por dia por quadro, em ordem, sem buracos."""
+    """Pacote/calendario: horario fixo por quadro (vnc_numeracao: DORES 18:30, FORA 13:00), um episodio por dia por quadro, em ordem, sem buracos."""
     reg, errs = load(root), []
     pk = json.loads((root / "publicacao" / "pacote_v1.json").read_text(encoding="utf8"))
     por_quadro = {}
@@ -143,7 +143,7 @@ def doc(root=ROOT):
         for e in sorted((x for x in reg["episodios"] if x["quadro"] == q), key=lambda x: x["numero"]):
             out.append(f"| {rotulo(e['id'], root)} | {e['titulo']} | {e['referencia']} | {e['id']} |")
         out += ["", f"Próximo: {qi['curto'].upper()} {next_number(q, root)} (horário fixo {qi['horario']} BRT)", ""]
-    out += ["## Padrão de nomes no Drive", "", "`VERBO NO CHÃO / QUADRO - <NOME> / <QUADRO> <N> - <TÍTULO> /` (ex.: `DORES DA VIDA 4 - ESPERANÇA ENTRE RUÍNAS`) com `<mesmo nome>.mp4`, `.srt`, ` - CAPA.jpg` e ` - LEGENDAS DE POSTAGEM.txt`. Capa: kicker `<QUADRO> · EPISÓDIO <N>` sem zero à esquerda. Horário fixo: 12:00 DORES DA VIDA, 19:00 FORA DO CONTEXTO.", ""]
+    out += ["## Padrão de nomes no Drive", "", "`VERBO NO CHÃO / QUADRO - <NOME> / <QUADRO> <N> - <TÍTULO> /` (ex.: `DORES DA VIDA 4 - ESPERANÇA ENTRE RUÍNAS`) com `<mesmo nome>.mp4`, `.srt`, ` - CAPA.jpg` e ` - LEGENDAS DE POSTAGEM.txt`. Capa: kicker `<QUADRO> · EPISÓDIO <N>` sem zero à esquerda. Horário fixo: 13:00 FORA DO CONTEXTO, 18:30 DORES DA VIDA.", ""]
     return "\n".join(out)
 
 

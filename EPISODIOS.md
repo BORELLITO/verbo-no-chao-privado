@@ -29,7 +29,7 @@ O **id interno** (`E01`…) é só a chave estável de arquivos, hashes e regist
 | DORES DA VIDA 19 | DEUS É O NOSSO REFÚGIO | Salmos 46:1 | E34 |
 | DORES DA VIDA 20 | O SENHOR É O MEU PASTOR | Salmos 23:1 | E36 |
 
-Próximo: DORES DA VIDA 21 (horário fixo 12:00 BRT)
+Próximo: DORES DA VIDA 21 (horário fixo 18:30 BRT)
 
 ## QUADRO - FORA DO CONTEXTO
 
@@ -53,8 +53,8 @@ Próximo: DORES DA VIDA 21 (horário fixo 12:00 BRT)
 | FORA DO CONTEXTO 16 | EIS QUE ESTOU À PORTA | Apocalipse 3:20 | E35 |
 | FORA DO CONTEXTO 17 | RAIZ DE TODO MAL? | 1 Timóteo 6:10 | E37 |
 
-Próximo: FORA DO CONTEXTO 18 (horário fixo 19:00 BRT)
+Próximo: FORA DO CONTEXTO 18 (horário fixo 13:00 BRT)
 
 ## Padrão de nomes no Drive
 
-`VERBO NO CHÃO / QUADRO - <NOME> / <QUADRO> <N> - <TÍTULO> /` (ex.: `DORES DA VIDA 4 - ESPERANÇA ENTRE RUÍNAS`) com `<mesmo nome>.mp4`, `.srt`, ` - CAPA.jpg` e ` - LEGENDAS DE POSTAGEM.txt`. Capa: kicker `<QUADRO> · EPISÓDIO <N>` sem zero à esquerda. Horário fixo: 12:00 DORES DA VIDA, 19:00 FORA DO CONTEXTO.
+`VERBO NO CHÃO / QUADRO - <NOME> / <QUADRO> <N> - <TÍTULO> /` (ex.: `DORES DA VIDA 4 - ESPERANÇA ENTRE RUÍNAS`) com `<mesmo nome>.mp4`, `.srt`, ` - CAPA.jpg` e ` - LEGENDAS DE POSTAGEM.txt`. Capa: kicker `<QUADRO> · EPISÓDIO <N>` sem zero à esquerda. Horário fixo: 13:00 FORA DO CONTEXTO, 18:30 DORES DA VIDA.

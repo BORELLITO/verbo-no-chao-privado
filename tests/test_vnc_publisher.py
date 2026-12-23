@@ -6,6 +6,8 @@ PK = R / "publicacao/pacote_v1.json"; REG = R / "contracts/vnc_publicados_v1.jso
 class Publisher(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
+        antes = {f: (R / "publicacao" / f).read_bytes() for f in ("pacote_v1.json", "calendario_v1.csv")}
+        cls.addClassCleanup(lambda: [(R / "publicacao" / f).write_bytes(b) for f, b in antes.items()])
         subprocess.run([sys.executable, str(R / "tools/vnc_publisher.py")], check=True, cwd=R, capture_output=True)
         cls.pk = json.loads(PK.read_text(encoding="utf8")); cls.reg = json.loads(REG.read_text(encoding="utf8"))
         cls.num = json.loads(NUM.read_text(encoding="utf8"))
