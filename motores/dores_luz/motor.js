@@ -4,7 +4,7 @@ window.montar=p=>{const pl=$('palco');pl.innerHTML='';let i=0;
  for(const s in p.cenas){const c=p.cenas[s],k=CENA[s],d=document.createElement('div');d.className='cena';const o={c,s,d,a:k.ini,b:k.fim,i:i++};
   if(c.tipo=='figura')d.innerHTML=`<img class="f bg" src=${c.arqs.f}><div class="f sol"></div><img class=nv src=nevoa.png style="width:2700px;top:540px"><img class=fg src=${c.arqs.r}><div class="f sb" style="mix-blend-mode:multiply"></div><img class=nv2 src=nevoa.png style="width:3000px;top:860px">`;
   else if(c.tipo=='janela')d.innerHTML=`<img class=bg src=${c.arqs.f}><img class=fg src=${c.arqs.r}>`;
-  else if(c.tipo=='paisagem')d.innerHTML=`<img class=bg src=${c.arqs.f}><div class="f sol"></div><img class=nv src=nevoa.png style="width:2700px;top:620px">`;
+  else if(c.tipo=='paisagem')d.innerHTML=`<img class=bg src=${c.arqs.f}><div class="f sol" style="mix-blend-mode:screen"></div><img class=nv src=nevoa.png style="width:2700px;top:620px">`;
   else throw Error('tipo de cena desconhecido: '+c.tipo);
   pl.append(d);CE.push(o);if(c.verso)VS.push([ref(c.verso),k.fim]);if(o.i)ev(k.ini-.75,'sopro',.2,0,1.6)}
  const v=Object.entries(p.cenas).find(([s,c])=>c.verso);SOL0=CENA[v[0]].ini;SOL1=ref(v[1].verso)+(p.amanhecer_dur||3.4);ev(.02,'grave',.22);ev(ref(v[1].verso),'grave',.26);

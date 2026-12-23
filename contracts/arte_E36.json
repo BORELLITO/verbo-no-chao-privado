@@ -1,13 +1,20 @@
 {
  "episode": "E36",
- "ovs": 0.45,
- "atraso_corte": 0.45,
- "vel_max": {
-  "zoom": 0.07,
-  "pan_px": 150
+ "motor": "dores_luz",
+ "quadro": "DORES DA VIDA",
+ "luz": [
+  790,
+  470
+ ],
+ "amanhecer_dur": 3.4,
+ "variacao": {
+  "objeto_simbolo": "o ponto de luz que é janela, sol e, no fim, a lua sobre o redil",
+  "abertura": "trabalhador exausto de costas para a luz",
+  "transicao": "fusão com a luz parada no mesmo lugar da tela",
+  "virada": "amanhece quando o versículo começa; no vale a luz quase some e volta no fim"
  },
  "capa": {
-  "top": "E36-vale",
+  "top": "E36-luar",
   "bottom": "E36-rebanho"
  },
  "obras": {
@@ -16,320 +23,244 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Millet%2C_Jean-Fran%C3%A7ois_-_Man_with_a_Hoe_-_Google_Art_Project.jpg?width=3000",
    "titulo": "O homem com a enxada",
    "autor": "Jean-François Millet",
-   "lic": "Public domain",
-   "foco": [
-    0.45,
-    0.2
-   ],
-   "id_fonte": "Millet, Jean-François - Man with a Hoe - Google Art Project.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Millet%2C_Jean-Fran%C3%A7ois_-_Man_with_a_Hoe_-_Google_Art_Project.jpg",
-   "box": [
-    0,
-    0,
-    1,
-    0.8
-   ]
+   "lic": "Public domain"
   },
   "E36-noite": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edvard_Munch_-_Night_in_Saint-Cloud_-_NG.M.01111_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg?width=3000",
    "titulo": "Noite em Saint-Cloud",
    "autor": "Edvard Munch",
-   "lic": "Public domain",
-   "foco": [
-    0.68,
-    0.35
-   ],
-   "id_fonte": "Edvard Munch - Night in Saint-Cloud - NG.M.01111 - National Museum of Art, Architecture and Design.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Night_in_Saint-Cloud_-_NG.M.01111_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg"
+   "lic": "Public domain"
   },
   "E36-pastor": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Francois_Millet_-_The_Shepherd_-_Google_Art_Project.jpg?width=3000",
    "titulo": "O pastor",
    "autor": "Jean-François Millet",
-   "lic": "Public domain",
-   "foco": [
-    0.43,
-    0.4
-   ],
-   "id_fonte": "Jean-Francois Millet - The Shepherd - Google Art Project.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Jean-Francois_Millet_-_The_Shepherd_-_Google_Art_Project.jpg",
-   "box": [
-    0.04,
-    0.06,
-    0.96,
-    0.93
-   ]
-  },
-  "E36-mesa": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste_Sim%C3%A9on_Chardin_003.jpg?width=3000",
-   "titulo": "A bênção antes da refeição",
-   "autor": "Jean-Baptiste-Siméon Chardin",
-   "lic": "Public domain",
-   "foco": [
-    0.55,
-    0.48
-   ],
-   "id_fonte": "Jean-Baptiste Siméon Chardin 003.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Sim%C3%A9on_Chardin_003.jpg"
-  },
-  "E36-davi": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David_the_Shepherd%2C_Elizabeth_Jane_Gardner.jpg?width=3000",
-   "titulo": "Davi, o pastor",
-   "autor": "Elizabeth Jane Gardner",
-   "lic": "Public domain",
-   "foco": [
-    0.45,
-    0.3
-   ],
-   "id_fonte": "David the Shepherd, Elizabeth Jane Gardner.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:David_the_Shepherd%2C_Elizabeth_Jane_Gardner.jpg",
-   "box": [
-    0,
-    0,
-    1,
-    0.6
-   ]
-  },
-  "E36-pastos": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peace_and_Plenty_MET_DP159755.jpg?width=3000",
-   "titulo": "Paz e fartura",
-   "autor": "George Inness",
-   "lic": "Public domain",
-   "foco": [
-    0.5,
-    0.55
-   ],
-   "id_fonte": "Peace and Plenty MET DP159755.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Peace_and_Plenty_MET_DP159755.jpg"
-  },
-  "E36-vale": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Cole_-_The_Voyage_of_Life_Manhood%2C_1842_%28National_Gallery_of_Art%29.jpg?width=3000",
-   "titulo": "A viagem da vida: maturidade",
-   "autor": "Thomas Cole",
-   "lic": "Public domain",
-   "foco": [
-    0.32,
-    0.7
-   ],
-   "id_fonte": "Thomas Cole - The Voyage of Life Manhood, 1842 (National Gallery of Art).jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Thomas_Cole_-_The_Voyage_of_Life_Manhood%2C_1842_%28National_Gallery_of_Art%29.jpg"
-  },
-  "E36-ombros": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Ossawa_Tanner_-_The_Good_Shepherd_-_Google_Art_Project.jpg?width=3000",
-   "titulo": "O bom pastor",
-   "autor": "Henry Ossawa Tanner",
-   "lic": "Public domain",
-   "foco": [
-    0.35,
-    0.55
-   ],
-   "id_fonte": "Henry Ossawa Tanner - The Good Shepherd - Google Art Project.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Henry_Ossawa_Tanner_-_The_Good_Shepherd_-_Google_Art_Project.jpg",
-   "box": [
-    0,
-    0.25,
-    0.7,
-    0.95
-   ]
-  },
-  "E36-ora": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gerrit_Dou_-_Praying_old_woman_-_M.Ob.553_MNW_-_National_Museum_in_Warsaw.jpg?width=3000",
-   "titulo": "Idosa em oração",
-   "autor": "Gerrit Dou",
-   "lic": "Public domain",
-   "foco": [
-    0.5,
-    0.42
-   ],
-   "id_fonte": "Gerrit Dou - Praying old woman - M.Ob.553 MNW - National Museum in Warsaw.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Gerrit_Dou_-_Praying_old_woman_-_M.Ob.553_MNW_-_National_Museum_in_Warsaw.jpg",
-   "box": [
-    0.08,
-    0.08,
-    0.92,
-    0.92
-   ]
+   "lic": "Public domain"
   },
   "E36-sombra": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Fran%C3%A7ois_Millet_-_Shepherdess_Sitting_at_the_Edge_of_the_Forest_-_17.1484_-_Museum_of_Fine_Arts.jpg?width=3000",
    "titulo": "Pastora sentada à beira da floresta",
    "autor": "Jean-François Millet",
-   "lic": "Public domain",
-   "foco": [
-    0.38,
-    0.38
-   ],
-   "id_fonte": "Jean-François Millet - Shepherdess Sitting at the Edge of the Forest - 17.1484 - Museum of Fine Arts.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Shepherdess_Sitting_at_the_Edge_of_the_Forest_-_17.1484_-_Museum_of_Fine_Arts.jpg",
-   "box": [
-    0.03,
-    0.03,
-    0.97,
-    0.84
-   ]
+   "lic": "Public domain"
   },
-  "E36-conversa": {
+  "E36-davi": {
    "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille_Pissarro_-_Conversation_-_Google_Art_Project.jpg?width=3000",
-   "titulo": "Conversa",
-   "autor": "Camille Pissarro",
-   "lic": "Public domain",
-   "foco": [
-    0.62,
-    0.3
-   ],
-   "id_fonte": "Camille Pissarro - Conversation - Google Art Project.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Conversation_-_Google_Art_Project.jpg",
-   "box": [
-    0,
-    0.04,
-    1,
-    0.74
-   ]
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David_the_Shepherd%2C_Elizabeth_Jane_Gardner.jpg?width=3000",
+   "titulo": "Davi, o pastor",
+   "autor": "Elizabeth Jane Gardner",
+   "lic": "Public domain"
   },
-  "E36-poente": {
+  "E36-pastos": {
    "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Dyck%2C_Sir_Anthony_-_Sunset_Landscape_with_a_Shepherd_and_his_Flock_-_Google_Art_Project.jpg?width=3000",
-   "titulo": "Pastor e rebanho ao pôr do sol",
-   "autor": "Atribuído a Anthony van Dyck",
-   "lic": "Public domain",
-   "foco": [
-    0.32,
-    0.65
-   ],
-   "id_fonte": "Van Dyck, Sir Anthony - Sunset Landscape with a Shepherd and his Flock - Google Art Project.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Van_Dyck%2C_Sir_Anthony_-_Sunset_Landscape_with_a_Shepherd_and_his_Flock_-_Google_Art_Project.jpg",
-   "box": [
-    0,
-    0,
-    0.93,
-    1
-   ]
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peace_and_Plenty_MET_DP159755.jpg?width=3000",
+   "titulo": "Paz e fartura",
+   "autor": "George Inness",
+   "lic": "Public domain"
+  },
+  "E36-vale": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Cole_-_The_Voyage_of_Life_Manhood%2C_1842_%28National_Gallery_of_Art%29.jpg?width=3000",
+   "titulo": "A viagem da vida: maturidade",
+   "autor": "Thomas Cole",
+   "lic": "Public domain"
+  },
+  "E36-ombros": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Ossawa_Tanner_-_The_Good_Shepherd_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "O bom pastor",
+   "autor": "Henry Ossawa Tanner",
+   "lic": "Public domain"
+  },
+  "E36-ora": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gerrit_Dou_-_Praying_old_woman_-_M.Ob.553_MNW_-_National_Museum_in_Warsaw.jpg?width=3000",
+   "titulo": "Idosa em oração",
+   "autor": "Gerrit Dou",
+   "lic": "Public domain"
   },
   "E36-rebanho": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Fran%C3%A7ois_Millet_%28II%29_007.jpg?width=3000",
    "titulo": "Pastora com o rebanho",
    "autor": "Jean-François Millet",
-   "lic": "Public domain",
-   "foco": [
-    0.62,
-    0.4
-   ],
-   "id_fonte": "Jean-François Millet (II) 007.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_%28II%29_007.jpg",
-   "box": [
-    0,
-    0,
-    1,
-    0.8
-   ]
+   "lic": "Public domain"
+  },
+  "E36-conversa": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille_Pissarro_-_Conversation_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Conversa",
+   "autor": "Camille Pissarro",
+   "lic": "Public domain"
   },
   "E36-luar": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Fran%C3%A7ois_Millet_-_The_Sheepfold%2C_Moonlight_-_Google_Art_Project.jpg?width=3000",
    "titulo": "O redil ao luar",
    "autor": "Jean-François Millet",
-   "lic": "Public domain",
-   "foco": [
-    0.38,
-    0.48
-   ],
-   "id_fonte": "Jean-François Millet - The Sheepfold, Moonlight - Google Art Project.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_The_Sheepfold%2C_Moonlight_-_Google_Art_Project.jpg"
+   "lic": "Public domain"
   }
  },
  "cenas": {
-  "S01": [
-   {
-    "obra": "E36-enxada",
-    "mov": "push"
-   }
-  ],
-  "S02": [
-   {
-    "obra": "E36-noite",
-    "mov": "push"
-   }
-  ],
-  "S03": [
-   {
-    "obra": "E36-pastor",
-    "mov": "push"
-   }
-  ],
-  "S04": [
-   {
-    "obra": "E36-mesa",
-    "mov": "push"
-   }
-  ],
-  "S05": [
-   {
-    "obra": "E36-davi",
-    "mov": "push"
-   }
-  ],
-  "S06": [
-   {
-    "obra": "E36-pastos",
-    "mov": "push"
-   },
-   {
-    "obra": "E36-rebanho",
-    "mov": "push",
-    "in": "dissolve"
-   }
-  ],
-  "S07": [
-   {
-    "obra": "E36-vale",
-    "mov": "push"
-   }
-  ],
-  "S08": [
-   {
-    "obra": "E36-ombros",
-    "mov": "push"
-   }
-  ],
-  "S09": [
-   {
-    "obra": "E36-ora",
-    "mov": "push"
-   }
-  ],
-  "S10": [
-   {
-    "obra": "E36-sombra",
-    "mov": "push"
-   }
-  ],
-  "S11": [
-   {
-    "obra": "E36-conversa",
-    "mov": "push"
-   }
-  ],
-  "S12": [
-   {
-    "obra": "E36-poente",
-    "mov": "push"
-   },
-   {
-    "obra": "E36-luar",
-    "mov": "push",
-    "in": "dissolve"
-   }
-  ]
+  "S01": {
+   "tipo": "figura",
+   "obra": "E36-enxada",
+   "x": 470,
+   "y": 400,
+   "cx": 0.45,
+   "cy": 0.17,
+   "larg": 2.3,
+   "z0": 1,
+   "z1": 1.08,
+   "caixa": [
+    0,
+    0,
+    1,
+    0.85
+   ]
+  },
+  "S02": {
+   "tipo": "janela",
+   "obra": "E36-noite",
+   "ponto": [
+    0.72,
+    0.28
+   ],
+   "fonte": [
+    0.5,
+    0,
+    0.95,
+    0.5
+   ],
+   "larg": 1.75,
+   "z0": 1,
+   "z1": 1.12
+  },
+  "S03": {
+   "tipo": "figura",
+   "obra": "E36-pastor",
+   "x": 470,
+   "y": 400,
+   "cx": 0.43,
+   "cy": 0.2,
+   "larg": 1.9,
+   "z0": 1,
+   "z1": 1.08,
+   "gama": 1.5,
+   "claro": [
+    150,
+    140,
+    138
+   ],
+   "contraluz": true,
+   "verso": "S03:O"
+  },
+  "S04": {
+   "tipo": "figura",
+   "obra": "E36-sombra",
+   "x": 470,
+   "y": 450,
+   "cx": 0.4,
+   "cy": 0.25,
+   "larg": 1.6,
+   "z0": 1,
+   "z1": 1.08
+  },
+  "S05": {
+   "tipo": "figura",
+   "obra": "E36-davi",
+   "x": 470,
+   "y": 450,
+   "cx": 0.45,
+   "cy": 0.2,
+   "larg": 1.5,
+   "z0": 1,
+   "z1": 1.08
+  },
+  "S06": {
+   "tipo": "paisagem",
+   "obra": "E36-pastos",
+   "ponto": [
+    0.55,
+    0.35
+   ],
+   "larg": 3.0,
+   "z0": 1,
+   "z1": 1.1
+  },
+  "S07": {
+   "tipo": "paisagem",
+   "obra": "E36-vale",
+   "ponto": [
+    0.45,
+    0.4
+   ],
+   "larg": 2.6,
+   "z0": 1,
+   "z1": 1.1
+  },
+  "S08": {
+   "tipo": "figura",
+   "obra": "E36-ombros",
+   "x": 470,
+   "y": 430,
+   "cx": 0.35,
+   "cy": 0.5,
+   "larg": 1.9,
+   "z0": 1,
+   "z1": 1.08
+  },
+  "S09": {
+   "tipo": "figura",
+   "obra": "E36-ora",
+   "x": 470,
+   "y": 430,
+   "cx": 0.5,
+   "cy": 0.32,
+   "larg": 1.4,
+   "z0": 1,
+   "z1": 1.08
+  },
+  "S10": {
+   "tipo": "paisagem",
+   "obra": "E36-rebanho",
+   "ponto": [
+    0.6,
+    0.3
+   ],
+   "larg": 2.6,
+   "z0": 1,
+   "z1": 1.1
+  },
+  "S11": {
+   "tipo": "figura",
+   "obra": "E36-conversa",
+   "x": 520,
+   "y": 430,
+   "cx": 0.6,
+   "cy": 0.3,
+   "larg": 1.5,
+   "z0": 1,
+   "z1": 1.08
+  },
+  "S12": {
+   "tipo": "janela",
+   "obra": "E36-luar",
+   "ponto": [
+    0.4,
+    0.45
+   ],
+   "fonte": [
+    0.3,
+    0.3,
+    0.52,
+    0.6
+   ],
+   "larg": 2.6,
+   "z0": 1,
+   "z1": 1.12
+  }
  }
 }
