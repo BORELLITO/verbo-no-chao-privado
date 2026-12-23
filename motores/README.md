@@ -1,0 +1,30 @@
+# Motores independentes por quadro (aprovados pelo dono em 23/12/2026)
+
+| Quadro | Motor | Ideia | Estado |
+|---|---|---|---|
+| FORA DO CONTEXTO | `fora_mesa` | Mesa de investigação | piloto: FORA 17 |
+| DORES DA VIDA | `dores_luz` | Uma luz | reproduz o trecho aprovado; falta 1 episódio inteiro |
+| HISTÓRIAS DA BÍBLIA | `historias_pintura` | Dentro da pintura | reproduz o trecho aprovado; falta 1 episódio inteiro |
+
+## Como cada motor é formado
+- `INSTRUCOES.md`: como montar um episódio. Ler antes de escrever o plano.
+- `MEMORIA.md`: decisões do dono, erros já cometidos, versões. Ler antes e atualizar depois.
+- `trava.json`: selo do código. Código mudou sem selo novo = teste reprova.
+- `motor.js`, `motor.css`, `preparo.py`: o motor. `exemplo.json`: plano que reproduz o estilo aprovado (quando houver).
+- `nucleo/`: só encanamento comum (tempo por palavra, legenda, grão, som, render). Um motor nunca importa outro.
+
+## Fluxo de um episódio
+1. Roteiro, teologia, revisão, música e voz: como em `docs/09` (nada mudou).
+2. Ler INSTRUCOES e MEMORIA do motor do quadro. Escrever `contracts/arte_<EP>.json` com `motor`, `quadro`, `variacao`, `obras`, `cenas`.
+3. `python -m motores.travas plano contracts/arte_<EP>.json` até PLANO_OK.
+4. Prévia (~4 min, sem vídeo): `run/arte.json` {"episode":"<EP>","only":"previa","nonce":".."}; `python tools/vnc_extrair_log.py <run_id>`: placas_0 = pinturas com grade; placas_1 = 36 quadros. Corrigir até ficar limpo.
+5. Vídeo: `run/arte.json` {"episode":"<EP>","nonce":".."}. Sai com voz, trilha licenciada, efeitos, logo, final e QA de áudio.
+6. Olhar 3 quadros por segundo e só então entregar. Drive, docs/01 e FIM_OK como sempre.
+
+## Travas (valem para os três)
+- Tempo sempre por palavra falada (`"S04:amor"`), nunca em segundos escritos à mão.
+- Legenda e tiras acima dos 380 px de baixo; logo oficial 210 px, y 105, 80%, nada fixo por baixo dela.
+- Atkinson na narração; serifada só para texto bíblico. Karaokê só na palavra falada.
+- `variacao` obrigatória: objeto-símbolo, abertura, transição e virada próprios de cada episódio (política de conteúdo inautêntico do YouTube).
+- Obra só com licença conferida; mesma obra só volta na mesma estação ou no mesmo grupo.
+- Mudou um motor: testar, `python -m motores.travas selar <motor> "motivo"`. Mudou o núcleo: rever os três.

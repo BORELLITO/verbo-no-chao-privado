@@ -1,4 +1,7 @@
-# Memória: nucleo
+# Memória: núcleo comum
+Só encanamento. Mudança aqui afeta os três motores: gerar a prévia dos exemplos antes de selar.
+- Tempo estimado por tamanho da palavra errou até 0,62 s: o núcleo só aceita tempo real, por palavra.
+- Pintura muito escura zerava o recorte: o limiar afrouxa sozinho e, se nada sobrar, a prévia para com aviso.
 
 ## Versões
 - v1 (2026-12-23): Primeira versão, a partir do modelo aprovado pelo dono em 23/12/2026

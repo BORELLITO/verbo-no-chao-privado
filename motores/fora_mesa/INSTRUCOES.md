@@ -1,0 +1,26 @@
+# FORA DO CONTEXTO: motor "Mesa de investigação"
+**Sensação:** um investigador monta e corrige uma frase sobre a mesa. Papel claro, recorte em meio-tom com borda branca, caneta vermelha, marca-texto laranja.
+**Ritmo:** peças a 12 quadros/s, câmera a 30. Cada ideia numa estação; a câmera voa até a próxima. Voltar à primeira estação = virada.
+
+## Estrutura do episódio
+1. **Frase popular** montada em tiras, palavra por palavra, sobre um recorte.
+2. **Dúvida:** caneta circula, depois risca.
+3. **Página:** o versículo inteiro, com karaokê dentro da página e marca-texto no trecho esquecido.
+4. **Virada:** volta à mesa; o que estava errado cai, o que faltava entra em laranja. A frase que sobra tem de estar no versículo (`frase_final`, a trava confere).
+5. **Desdobramentos:** uma estação por ideia, com 1 recorte e 1 a 3 tiras.
+6. **Pergunta final** em laranja, circulada.
+
+## Peças (`elementos` de cada cena)
+| `e` | Campos | Uso |
+|---|---|---|
+| `recorte` | obra, x, y, w, rot, caixa, limiar, apagar | figura recortada; rosto inteiro, sem pés |
+| `foto` | obra, x, y, w, rot, caixa | pintura inteira com fita, quando o recorte não fica limpo |
+| `tira` | id, texto (MAIÚSCULAS), y, dx, fs, cor `laranja`, em, sai, desce | palavra-chave; y entre 315 e 1290; máximo 3 na tela |
+| `pagina` | cena, apos (palavras a pular), linhas, marca, marca_em, ref, ref_em | versículo |
+| `caneta` | forma circulo/risco/sublinhado/x/seta, alvo, em, dur | marca uma tira |
+| `etiqueta` | texto, x, y, em | referência bíblica |
+
+`em` aceita `"S05:pão"`, `"S05-0.4"`, `"S12:comando@fim"`. Câmera: `zoom [início, fim]`, `giro`, `foco`.
+
+## Não fazer
+Mais de um laranja por ideia; tira repetindo a legenda inteira; paráfrase apresentada como citação (usar etiqueta com a referência, sem aspas); recorte que corta queixo, mão ou topo da cabeça.

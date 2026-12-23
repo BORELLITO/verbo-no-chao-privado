@@ -1,4 +1,10 @@
-# Memória: dores_luz
+# Memória: DORES DA VIDA (uma luz)
+## Decisões do dono
+- 23/12/2026: aprovou o estilo. Palavra falada em lilás. Público idoso: letra grande, rosto legível.
+## Erros que não podem voltar
+- Primeira versão escura demais no celular; dois pontos de luz na troca de cena; cabeça atrás da logo; letra serifada na narração (fica só para a Bíblia).
+## A observar no primeiro episódio inteiro
+- Se 60 s com uma cor só cansam. Recurso previsto: a luz recua depois do versículo e volta plena no fim.
 
 ## Versões
 - v1 (2026-12-23): Primeira versão, a partir do modelo aprovado pelo dono em 23/12/2026

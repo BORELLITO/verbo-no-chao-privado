@@ -29,7 +29,7 @@ CAMINHOS_OPERACIONAIS = {
 }
 CAMINHOS_CI = {
     "agents/**", "contracts/**", "data/**", "editorial/**", "engine/**",
-    "episodes/**", "media/**", "orchestrator/**", "publicacao/**", "qa/**",
+    "episodes/**", "media/**", "motores/**", "orchestrator/**", "publicacao/**", "qa/**",
     "rights/**", "series/**", "tests/**", "tools/**", ".github/workflows/**", ".gitignore",
 }
 PROVEDORES_PROIBIDOS = ("gradio_client", "huggingface_hub", "generate_video", "ltx", "zerogpu")
