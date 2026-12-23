@@ -1,6 +1,7 @@
 # 18 — Operação depois da produção (Drive, hospedagem, agendamento, conferência)
 
-> VIGENTE desde 23/12 13:50: não há chave da Meta. Os passos abaixo que usam `run/instagram.json` e `run/facebook.json` ficam suspensos; Instagram e Facebook são pelo navegador (Chrome do PC): o Claude preenche legenda, capa, rótulo de IA e horário; o dono seleciona o arquivo de vídeo na janela do PC. Regra das 4 redes iguais continua.
+> IG_TOKEN renovado em 23/12 (vence 21/02/2027). Instagram e Facebook seguem pelos workflows abaixo.
+
 Vale a partir de 23/12/2026. Ordem única; a produção em si está em docs/09. Nada aqui publica sem liberação explícita do dono.
 
 ## 1. Guardar (automático, assim que o vídeo fica pronto)

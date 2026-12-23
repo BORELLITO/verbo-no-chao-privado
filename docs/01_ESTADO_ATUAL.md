@@ -1,5 +1,10 @@
 # ESTADO ATUAL — 23/12/2026 (registros mais novos no topo; o que for anterior é histórico)
 
+## 23/12 14:05 — IG_TOKEN RENOVADO e testado (substitui o aviso das 13:50 de postar pelo navegador)
+- Dono autorizou gerar a chave (app Verbo Publicador, só a Página VERBO NO CHÃO e o @verbonochao); ele mesmo colou no segredo IG_TOKEN. Probe OK: Instagram (runs 51389107162) e Facebook (51389107296).
+- A chave de longa duração vence em 21/02/2027: renovar antes. Invalida também se a senha do Facebook mudar.
+- Instagram e Facebook voltam a ser por workflow. Postagem continua suspensa até liberação específica.
+
 ## 23/12 13:50 — dono: SEM chave da Meta; postar pelo navegador. Conferência das redes (só leitura)
 - Decisão do dono: não haverá IG_TOKEN novo. Instagram e Facebook passam a ser pelo navegador. Isso não libera data nem vídeo: postagem segue suspensa até liberação específica.
 - Fato: até aqui Instagram e Facebook iam pela API; só YouTube e TikTok pelo navegador (fetch do Cloudinary + DataTransfer). Instagram/Facebook web bloquearam esse fetch (25/11) e o upload de arquivo pelo Chrome aceita no máximo 3,8 MB. Saída: o Claude preenche tudo e o dono seleciona o arquivo na janela do PC. Agendamento pela web do Instagram: NÃO VERIFICADO.
