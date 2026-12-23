@@ -1,0 +1,532 @@
+{
+ "episode": "E35",
+ "ovs": 0.45,
+ "atraso_corte": 0.45,
+ "vel_max": {
+  "zoom": 0.07,
+  "pan_px": 150
+ },
+ "obras": {
+  "E35-hunt-luz": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hunt-light-of-the-world.jpeg?width=3000",
+   "titulo": "A luz do mundo (versão Keble College, 1851-53)",
+   "autor": "William Holman Hunt",
+   "lic": "Public domain",
+   "foco": [
+    0.53,
+    0.21
+   ],
+   "id_fonte": "Hunt-light-of-the-world.jpeg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Hunt-light-of-the-world.jpeg",
+   "box": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  "E35-hammershoi-portas30": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammershoi,_Hvide_dore._Strandgade_30,_1899,_414,_Ordrupgaard.tif?width=3000",
+   "titulo": "Portas brancas, Strandgade 30",
+   "autor": "Vilhelm Hammershøi",
+   "lic": "Public domain",
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "id_fonte": "Vilhelm Hammershoi, Hvide dore. Strandgade 30, 1899, 414, Ordrupgaard.tif",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammershoi,_Hvide_dore._Strandgade_30,_1899,_414,_Ordrupgaard.tif",
+   "box": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  "E35-dagnan-emaus": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pascal_Dagnan-Bouveret_-_Christ_and_the_Pilgrims_at_Emmaus.jpg?width=3000",
+   "titulo": "Cristo e os peregrinos de Emaús",
+   "autor": "Pascal Dagnan-Bouveret",
+   "lic": "Public domain",
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "id_fonte": "Pascal Dagnan-Bouveret - Christ and the Pilgrims at Emmaus.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pascal_Dagnan-Bouveret_-_Christ_and_the_Pilgrims_at_Emmaus.jpg"
+  },
+  "E35-rembrandt-emaus": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Harmensz._van_Rijn_023.jpg?width=3000",
+   "titulo": "A ceia de Emaús (1648)",
+   "autor": "Rembrandt van Rijn",
+   "lic": "Public domain",
+   "foco": [
+    0.37,
+    0.58
+   ],
+   "id_fonte": "Rembrandt Harmensz. van Rijn 023.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_023.jpg",
+   "box": [
+    0,
+    0.22,
+    1,
+    0.84
+   ]
+  },
+  "E35-velazquez-patmos": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Diego_Vel%C3%A1zquez_018_(John_the_Evangelist_from_Patmos).jpg?width=3000",
+   "titulo": "São João em Patmos",
+   "autor": "Diego Velázquez",
+   "lic": "Public domain",
+   "foco": [
+    0.57,
+    0.2
+   ],
+   "id_fonte": "Diego Velázquez 018 (John the Evangelist from Patmos).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Diego_Vel%C3%A1zquez_018_(John_the_Evangelist_from_Patmos).jpg",
+   "box": [
+    0.05,
+    0,
+    0.95,
+    0.56
+   ]
+  },
+  "E35-durer-candelabros": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht_D%C3%BCrer,_The_Vision_of_the_Seven_Candlesticks,_1498,_NGA_142350.jpg?width=3000",
+   "titulo": "A visão dos sete candelabros (Apocalipse)",
+   "autor": "Albrecht Dürer",
+   "lic": "CC0",
+   "foco": [
+    0.5,
+    0.28
+   ],
+   "id_fonte": "Albrecht Dürer, The Vision of the Seven Candlesticks, 1498, NGA 142350.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Vision_of_the_Seven_Candlesticks,_1498,_NGA_142350.jpg",
+   "box": [
+    0.04,
+    0.04,
+    0.96,
+    0.72
+   ]
+  },
+  "E35-perov-cristaos": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PerovVG_PervHristianKievGRM.jpg?width=3000",
+   "titulo": "Os primeiros cristãos em Kiev",
+   "autor": "Vassili Perov",
+   "lic": "Public domain",
+   "foco": [
+    0.46,
+    0.35
+   ],
+   "id_fonte": "PerovVG PervHristianKievGRM.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:PerovVG_PervHristianKievGRM.jpg",
+   "box": [
+    0,
+    0,
+    1,
+    0.82
+   ]
+  },
+  "E35-hofmann-jovem-rico": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hoffman-ChristAndTheRichYoungRuler.jpg?width=3000",
+   "titulo": "Cristo e o jovem rico",
+   "autor": "Heinrich Hofmann",
+   "lic": "Public domain",
+   "foco": [
+    0.54,
+    0.2
+   ],
+   "id_fonte": "Hoffman-ChristAndTheRichYoungRuler.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Hoffman-ChristAndTheRichYoungRuler.jpg",
+   "box": [
+    0.26,
+    0,
+    1,
+    0.82
+   ]
+  },
+  "E35-marinus-cambistas": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marinus_van_Reymerswaele_(Follower_of)_-_The_Money_Changers_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Os cambistas",
+   "autor": "Seguidor de Marinus van Reymerswaele",
+   "lic": "Public domain",
+   "foco": [
+    0.4,
+    0.5
+   ],
+   "id_fonte": "Marinus van Reymerswaele (Follower of) - The Money Changers - Google Art Project.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Marinus_van_Reymerswaele_(Follower_of)_-_The_Money_Changers_-_Google_Art_Project.jpg"
+  },
+  "E35-rembrandt-cem-florins": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_van_Rijn,_Christ_Preaching_(The_Hundred_Guilder_Print),_c._1649,_NGA_9969.jpg?width=3000",
+   "titulo": "Cristo pregando (gravura dos cem florins)",
+   "autor": "Rembrandt van Rijn",
+   "lic": "CC0",
+   "foco": [
+    0.51,
+    0.38
+   ],
+   "id_fonte": "Rembrandt van Rijn, Christ Preaching (The Hundred Guilder Print), c. 1649, NGA 9969.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn,_Christ_Preaching_(The_Hundred_Guilder_Print),_c._1649,_NGA_9969.jpg",
+   "box": [
+    0.15,
+    0.1,
+    0.85,
+    0.64
+   ]
+  },
+  "E35-vrel-acomodada": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Young_Woman_in_an_Interior_A20894.jpg?width=3000",
+   "titulo": "Jovem em um interior",
+   "autor": "Jacobus Vrel",
+   "lic": "Public domain",
+   "foco": [
+    0.52,
+    0.6
+   ],
+   "id_fonte": "Young Woman in an Interior A20894.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Young_Woman_in_an_Interior_A20894.jpg",
+   "box": [
+    0,
+    0,
+    1,
+    0.79
+   ]
+  },
+  "E35-goos-batendo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Goos_-_En_pige_banker_p%C3%A5_d%C3%B8ren_holdende_en_buket_blomster_i_h%C3%A5nden_-_1843.png?width=3000",
+   "titulo": "Menina batendo à porta com flores (1843)",
+   "autor": "Carl Goos",
+   "lic": "Public domain",
+   "foco": [
+    0.42,
+    0.2
+   ],
+   "id_fonte": "Carl Goos - En pige banker på døren holdende en buket blomster i hånden - 1843.png",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Carl_Goos_-_En_pige_banker_p%C3%A5_d%C3%B8ren_holdende_en_buket_blomster_i_h%C3%A5nden_-_1843.png",
+   "box": [
+    0,
+    0,
+    1,
+    0.7
+   ]
+  },
+  "E35-almatadema-batida": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laure_Alma_Tadema,_Knock_at_the_Door.jpg?width=3000",
+   "titulo": "Uma batida à porta (1897)",
+   "autor": "Laura Alma-Tadema",
+   "lic": "Public domain",
+   "foco": [
+    0.53,
+    0.3
+   ],
+   "id_fonte": "Laure Alma Tadema, Knock at the Door.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Laure_Alma_Tadema,_Knock_at_the_Door.jpg",
+   "box": [
+    0,
+    0,
+    1,
+    0.82
+   ]
+  },
+  "E35-caravaggio-emaus": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1602-3_Caravaggio,Supper_at_Emmaus_National_Gallery,_London.jpg?width=3000",
+   "titulo": "A ceia em Emaús",
+   "autor": "Caravaggio",
+   "lic": "Public domain",
+   "foco": [
+    0.52,
+    0.35
+   ],
+   "id_fonte": "1602-3 Caravaggio,Supper at Emmaus National Gallery, London.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:1602-3_Caravaggio,Supper_at_Emmaus_National_Gallery,_London.jpg"
+  },
+  "E35-uhde-mesa": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fritz_von_Uhde_-_Das_Tischgebet_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "A oração à mesa (Vem, Senhor Jesus)",
+   "autor": "Fritz von Uhde",
+   "lic": "Public domain",
+   "foco": [
+    0.3,
+    0.3
+   ],
+   "id_fonte": "Fritz von Uhde - Das Tischgebet - Google Art Project.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Fritz_von_Uhde_-_Das_Tischgebet_-_Google_Art_Project.jpg",
+   "box": [
+    0.05,
+    0,
+    0.95,
+    0.68
+   ]
+  },
+  "E35-maes-escuta": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolaes_Maes_-_The_Listening_Housewife_-_Wallace.jpg?width=3000",
+   "titulo": "A dona de casa que escuta",
+   "autor": "Nicolaes Maes",
+   "lic": "Public domain",
+   "foco": [
+    0.42,
+    0.34
+   ],
+   "id_fonte": "Nicolaes Maes - The Listening Housewife - Wallace.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Nicolaes_Maes_-_The_Listening_Housewife_-_Wallace.jpg",
+   "box": [
+    0.05,
+    0,
+    0.95,
+    0.64
+   ]
+  },
+  "E35-vermeer-marta": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes_(Jan)_Vermeer_-_Christ_in_the_House_of_Martha_and_Mary_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Cristo na casa de Marta e Maria",
+   "autor": "Johannes Vermeer",
+   "lic": "Public domain",
+   "foco": [
+    0.62,
+    0.22
+   ],
+   "id_fonte": "Johannes (Jan) Vermeer - Christ in the House of Martha and Mary - Google Art Project.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Johannes_(Jan)_Vermeer_-_Christ_in_the_House_of_Martha_and_Mary_-_Google_Art_Project.jpg",
+   "box": [
+    0,
+    0,
+    1,
+    0.84
+   ]
+  },
+  "E35-hammershoi-portas-abertas": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammersh%C3%B8i-_Wei%C3%9Fe_T%C3%BCren,_offene_T%C3%BCren,_1905.jpg?width=3000",
+   "titulo": "Portas brancas, portas abertas (1905)",
+   "autor": "Vilhelm Hammershøi",
+   "lic": "Public domain",
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "id_fonte": "Vilhelm Hammershøi- Weiße Türen, offene Türen, 1905.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammersh%C3%B8i-_Wei%C3%9Fe_T%C3%BCren,_offene_T%C3%BCren,_1905.jpg",
+   "box": [
+    0,
+    0,
+    1,
+    0.95
+   ]
+  }
+ },
+ "cenas": {
+  "S01": [
+   {
+    "obra": "E35-hunt-luz",
+    "mov": "push"
+   }
+  ],
+  "S02": [
+   {
+    "obra": "E35-hammershoi-portas30",
+    "mov": "push"
+   }
+  ],
+  "S03": [
+   {
+    "obra": "E35-dagnan-emaus",
+    "mov": "push"
+   },
+   {
+    "obra": "E35-rembrandt-emaus",
+    "mov": "pan",
+    "in": "dissolve"
+   }
+  ],
+  "S04": [
+   {
+    "obra": "E35-velazquez-patmos",
+    "mov": "push"
+   },
+   {
+    "obra": "E35-durer-candelabros",
+    "mov": "tilt",
+    "in": "dissolve"
+   }
+  ],
+  "S05": [
+   {
+    "obra": "E35-perov-cristaos",
+    "mov": "pan"
+   }
+  ],
+  "S06": [
+   {
+    "obra": "E35-hofmann-jovem-rico",
+    "mov": "push"
+   },
+   {
+    "obra": "E35-marinus-cambistas",
+    "mov": "tilt",
+    "in": "dissolve"
+   }
+  ],
+  "S07": [
+   {
+    "obra": "E35-rembrandt-cem-florins",
+    "mov": "push"
+   }
+  ],
+  "S08": [
+   {
+    "obra": "E35-vrel-acomodada",
+    "mov": "push"
+   }
+  ],
+  "S09": [
+   {
+    "obra": "E35-goos-batendo",
+    "mov": "push"
+   },
+   {
+    "obra": "E35-almatadema-batida",
+    "mov": "tilt",
+    "in": "dissolve"
+   }
+  ],
+  "S10": [
+   {
+    "obra": "E35-caravaggio-emaus",
+    "mov": "push"
+   },
+   {
+    "obra": "E35-uhde-mesa",
+    "mov": "pan",
+    "in": "dissolve"
+   }
+  ],
+  "S11": [
+   {
+    "obra": "E35-maes-escuta",
+    "mov": "push"
+   },
+   {
+    "obra": "E35-vermeer-marta",
+    "mov": "tilt",
+    "in": "dissolve"
+   }
+  ],
+  "S12": [
+   {
+    "obra": "E35-hammershoi-portas-abertas",
+    "mov": "push"
+   }
+  ]
+ },
+ "capa": {
+  "top": "E35-hunt-luz"
+ },
+ "reservas": [
+  {
+   "apelido": "E35-rembrandt-cabeca",
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Harmensz._van_Rijn,_Dutch_(active_Leiden_and_Amsterdam)_-_Head_of_Christ_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Cabeça de Cristo",
+   "autor": "Rembrandt van Rijn (atribuição)",
+   "lic": "Public domain",
+   "foco": [
+    0.52,
+    0.34
+   ],
+   "id_fonte": "Rembrandt Harmensz. van Rijn, Dutch (active Leiden and Amsterdam) - Head of Christ - Google Art Project.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn,_Dutch_(active_Leiden_and_Amsterdam)_-_Head_of_Christ_-_Google_Art_Project.jpg"
+  },
+  {
+   "apelido": "E35-poussin-patmos",
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas_Poussin_-_Landscape_with_Saint_John_on_Patmos_-_1930.500_-_Art_Institute_of_Chicago.jpg?width=3000",
+   "titulo": "Paisagem com São João em Patmos",
+   "autor": "Nicolas Poussin",
+   "lic": "Public domain",
+   "foco": [
+    0.58,
+    0.72
+   ],
+   "id_fonte": "Nicolas Poussin - Landscape with Saint John on Patmos - 1930.500 - Art Institute of Chicago.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Nicolas_Poussin_-_Landscape_with_Saint_John_on_Patmos_-_1930.500_-_Art_Institute_of_Chicago.jpg"
+  },
+  {
+   "apelido": "E35-steen-oracao",
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_Steen_-_Prayer_Before_the_Meal_-_JS-116_-_Leiden_Collection.jpg?width=3000",
+   "titulo": "Oração antes da refeição",
+   "autor": "Jan Steen",
+   "lic": "Public domain",
+   "foco": [
+    0.35,
+    0.45
+   ],
+   "id_fonte": "Jan Steen - Prayer Before the Meal - JS-116 - Leiden Collection.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jan_Steen_-_Prayer_Before_the_Meal_-_JS-116_-_Leiden_Collection.jpg",
+   "box": [
+    0,
+    0,
+    1,
+    0.74
+   ]
+  },
+  {
+   "apelido": "E35-hammershoi-busto",
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammersh%C3%B8i_-_Interior_with_a_Bust.jpg?width=3000",
+   "titulo": "Interior com busto",
+   "autor": "Vilhelm Hammershøi",
+   "lic": "Public domain",
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "id_fonte": "Vilhelm Hammershøi - Interior with a Bust.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammersh%C3%B8i_-_Interior_with_a_Bust.jpg",
+   "box": [
+    0,
+    0,
+    1,
+    0.85
+   ]
+  },
+  {
+   "apelido": "E35-meiasfiguras-patmos",
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Master_of_the_Female_Half-Lengths_-_Saint_John_on_Patmos_(National_Gallery,_London).jpg?width=3000",
+   "titulo": "São João em Patmos",
+   "autor": "Mestre das Meias-Figuras Femininas",
+   "lic": "Public domain",
+   "foco": [
+    0.35,
+    0.66
+   ],
+   "id_fonte": "Master of the Female Half-Lengths - Saint John on Patmos (National Gallery, London).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Master_of_the_Female_Half-Lengths_-_Saint_John_on_Patmos_(National_Gallery,_London).jpg",
+   "box": [
+    0,
+    0,
+    1,
+    0.8
+   ]
+  }
+ ]
+}
