@@ -1,5 +1,10 @@
 # ESTADO ATUAL — 14/12/2026 (registros anteriores abaixo são históricos)
 
+## 23/12 — FORA DO CONTEXTO 17 RAIZ DE TODO MAL? (1 Timóteo 6:10, arte): MONTADO, aguardando o dono
+- E37: run 51333640677; QA de áudio APROVADO (68,8 s); capa no portão OK; folha de contato e quadros extras conferidos. Teologia, revisor independente e pré-voz OK. Voz: 1 geração (389 créditos).
+- Vídeo, capa e quadros enviados no chat; envio ao Drive ESTOQUE disparado. NÃO aprovado, NÃO agendado, NÃO publicado.
+- Motor: o filtro de tom "prosperidade/dinheiro" agora ignora só a palavra "dinheiro" quando o versículo-âncora fala de dinheiro (promessa/riqueza/enriquecer continuam barrados).
+
 ## 23/12 — DORES DA VIDA 20 O SENHOR É O MEU PASTOR (Salmos 23:1, arte): MONTADO, aguardando o dono
 - E36: run 51322134192; QA de áudio APROVADO (−17,8 LUFS, −0,9 dBTP, 64,43 s); capa no portão OK; folha de contato conferida. Teologia e pré-voz OK. Voz: 1 geração (365 créditos).
 - Vídeo, capa e quadros enviados no chat; enviado ao Drive ESTOQUE (run 51324452284). NÃO aprovado, NÃO agendado, NÃO publicado.
