@@ -1,5 +1,11 @@
 # ESTADO ATUAL — 14/12/2026 (registros anteriores abaixo são históricos)
 
+## 23/12 — DORES 19 e FORA 16 (arte): PREPARADOS, VOZ BLOQUEADA
+- Prontos: roteiro, teologia selada, revisão independente, música (sem reuso), plano de arte com obras conferidas nas placas, pré-voz OK e capas (DORES 19: run c3; FORA 16: run 51240684977). Nada publicado, agendado ou enviado ao Drive.
+- BLOQUEIO: ElevenLabs com 68 créditos (precisa ~816 por episódio); conta `past_due` e renovação prevista para 20/12 não creditada. Só o dono regulariza (envolve pagamento). Nenhuma voz foi gerada; não trocar de voz sem o dono.
+- Para retomar, um por vez: `run/voice.json` {"episode":"E34","mode":"generate"}; depois `run/arte.json` {"episode":"E34","nonce":".."}; repetir para E35; neutralizar.
+- Antes do Drive: ajustar `vnc_drive.main_arte` para episódio novo (nomes sem "ARTE" + LEGENDAS DE POSTAGEM).
+
 ## 22/12 — Shorts DORES 18 e FORA 15 refeitos em GRAVURAS E PINTURAS (versão ARTE)
 - Decisão do dono (22/12): "voltar aos shorts" só para refazer DORES 18 (E33) e FORA 15 (E32) com gravuras e pinturas livres (CC0/domínio público) no lugar de paisagem; montagem premium (2.5D, recortes, transições). A VOZ já gerada é reaproveitada (sha256 conferido; zero gasto). Masters aprovados em paisagem (14/12) seguem intactos no ESTOQUE. Regra em docs/05.
 - **DORES 18 (E33) versão ARTE: APROVADA pelo dono (22/12 18:47) e ENVIADA ao ESTOQUE** (pasta do episódio, arquivos "… - ARTE.mp4/.srt" e "… - CAPA ARTE.jpg"; os arquivos de 14/12 não foram tocados). Run de montagem 51171824214 (65,07 s, 1080×1920, 4,3 Mbps, QA de áudio APROVADO −17,3 LUFS / −0,9 dBTP). NÃO publicado, NÃO agendado.
