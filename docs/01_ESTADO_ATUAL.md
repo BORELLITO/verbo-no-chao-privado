@@ -2,7 +2,7 @@
 
 ## 23/12 — IDENTIDADE VISUAL DOS 3 QUADROS em revisão (pedido do dono; vem antes de agendar)
 - O dono NÃO liberou o agendamento de 24/12: quer cada quadro com identidade própria e a grade organizada antes.
-- PROPOSTA (não aprovada): DORES = arte em tom único, da noite azul ao amanhecer, legenda serifada em frase inteira; FORA = papel claro, foto colada, frase riscada e texto bíblico marcado; HISTÓRIAS DA BÍBLIA = livro ilustrado, pintura a cores com filete dourado e legenda em painel fora da arte.
+- V1 REPROVADA pelo dono (14:17): pediu referências de edição, montagem, elementos, efeitos e transições, nível premium. PROPOSTA V2 em avaliação: docs/19 (Uma luz / Mesa de investigação / Dentro da pintura), com teste de 48 s com som enviado no chat.
 - Motor atual sem mudança. Só alterar receita, capas e vídeos do estoque depois da aprovação.
 
 ## 23/12 14:05 — IG_TOKEN RENOVADO e testado (substitui o aviso das 13:50 de postar pelo navegador)
