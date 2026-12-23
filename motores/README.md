@@ -2,7 +2,7 @@
 
 | Quadro | Motor | Ideia | Estado |
 |---|---|---|---|
-| FORA DO CONTEXTO | `fora_mesa` | Mesa de investigação | piloto: FORA 17 |
+| FORA DO CONTEXTO | `fora_mesa` | Mesa de investigação | FORA 17 inteiro produzido; aguarda o dono assistir |
 | DORES DA VIDA | `dores_luz` | Uma luz | reproduz o trecho aprovado; falta 1 episódio inteiro |
 | HISTÓRIAS DA BÍBLIA | `historias_pintura` | Dentro da pintura | reproduz o trecho aprovado; falta 1 episódio inteiro |
 

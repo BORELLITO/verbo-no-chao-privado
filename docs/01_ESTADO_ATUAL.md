@@ -2,7 +2,7 @@
 
 ## 23/12 14:55 — ESTILOS APROVADOS; motores independentes por quadro
 - Dono aprovou os três estilos e pediu motores com instruções, memória e travas. Implementado em `motores/` (ver README) e ligado ao fluxo vnc-arte (mesma voz, trilha licenciada, logo, final e QA).
-- FORA DO CONTEXTO 17 (RAIZ DE TODO MAL?) em produção no motor novo, com a voz existente. DORES e HISTÓRIAS: motor testado no trecho aprovado; falta 1 episódio inteiro em cada.
+- FORA DO CONTEXTO 17 (RAIZ DE TODO MAL?) PRODUZIDO no motor novo (run 51407222029, artefato por 3 dias), 68,8 s, QA de áudio e capa OK, enviado ao dono no chat; AGUARDA ele assistir. Depois do ok: Drive ESTOQUE, trocar a versão hospedada e a capa. DORES e HISTÓRIAS: motor testado no trecho aprovado; falta 1 episódio inteiro em cada.
 - Postagem segue suspensa. FORA 17 antigo está no Drive e hospedado; não postar a versão antiga.
 
 ## 23/12 — (resolvido 14:55) IDENTIDADE VISUAL DOS 3 QUADROS em revisão (pedido do dono; vem antes de agendar)

@@ -6,6 +6,9 @@
 - A frase final mantinha o erro popular ("a raiz de todo mal") em vez do versículo. Hoje `frase_final` é conferida contra o texto.
 - Tira nova cobriu a antiga na virada: usar `desce` para abrir espaço.
 - Voz cortada no meio da frase; legenda na área dos botões; rosto e mão cortados no recorte.
+- Mulher de costas recortada ficou estranha: figura de costas ou pintura escura vai em `foto`, não em `recorte`.
+## Pendências
+- A fita da `foto` encosta de leve na base da logo: descer a foto (y 390 ou mais) no próximo plano.
 
 ## Versões
 - v1 (2026-12-23): Primeira versão, a partir do modelo aprovado pelo dono em 23/12/2026
