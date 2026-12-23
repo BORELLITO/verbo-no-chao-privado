@@ -141,8 +141,13 @@ for name, (W, H, L) in LAYOUT.items():
     if name not in FORMATS: continue
     if CFG.get("cover_style") == "quadro" and name == "vertical":   # capa propria do quadro (Fora do Contexto); episodios sem esta chave seguem o padrao
         from agents import vnc_cover_quadro as QD
-        q = CFG["cover_quadro"]; im, qm = QD.build(frame(*TOP), QD.load_logo(380), q["kicker"], q["big"], q["tagline"], REF)
-        errs = QD.check(im, qm)
+        from motores.nucleo import render as MR
+        PL = json.loads(Path(os.environ["VNC_COVER_ARTE"]).read_text(encoding="utf8")) if os.environ.get("VNC_COVER_ARTE") else {}
+        q = CFG["cover_quadro"]
+        if MR.tem_capa(PL):   # capa no estilo do motor do quadro
+            im, errs = MR.capa(PL, CFG, lambda i: Path("engine_arte/quarentena") / f"{i}.jpg"); qm = {"motor": PL["motor"]}
+        else:
+            im, qm = QD.build(frame(*TOP), QD.load_logo(380), q["kicker"], q["big"], q["tagline"], REF); errs = QD.check(im, qm)
         for e in errs: print("VNC_COVER_GATE_FAIL", e)
         print("VNC_COVER_GATE", "OK" if not errs else f"BLOQUEADA {len(errs)}", json.dumps({k: (round(v, 3) if isinstance(v, float) else v) for k, v in qm.items() if k != "widths"}, ensure_ascii=False))
         if errs: sys.exit(9)

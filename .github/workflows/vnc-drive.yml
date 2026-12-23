@@ -73,6 +73,7 @@ jobs:
           EP: ${{ steps.ep.outputs.episode }}
         run: |
           mkdir -p art/arte art/arte_cover
+          python -m pip install --disable-pip-version-check -q playwright "rembg[cpu]" scipy
           gh run download "$ARTE_RUN" -R "$GITHUB_REPOSITORY" -n arte-build -D art/arte
           python -m agents.vnc_arte baixar "contracts/arte_${EP}.json"
           VNC_COVER_ARTE="contracts/arte_${EP}.json" VNC_EPISODE="$EP" python -m agents.vnc_cover

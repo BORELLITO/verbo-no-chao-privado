@@ -14,7 +14,7 @@ class Motores(unittest.TestCase):
 
     def test_motor_nao_depende_de_outro_motor(self):
         for m in T.MOTORES:
-            for f in ("motor.js", "motor.css", "preparo.py"):
+            for f in [x for x in ("motor.js", "motor.css", "preparo.py", "capa.py") if (M / m / x).exists()]:
                 t = (M / m / f).read_text(encoding="utf8")
                 for o in T.MOTORES:
                     if o != m: self.assertNotIn(o, t, f"{m}/{f} cita {o}")

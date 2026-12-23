@@ -12,7 +12,8 @@ ZONA_BAIXA, LOGO_BAIXO = 1540, 315      # 380 px de baixo sao das redes; logo oc
 
 def hash_de(m):
     h = hashlib.sha256()
-    for f in ARQ.get(m, ("motor.js", "motor.css", "preparo.py")): h.update((R / m / f).read_bytes().replace(b"\r\n", b"\n"))
+    for f in ARQ.get(m, ("motor.js", "motor.css", "preparo.py", "capa.py")):
+        if (R / m / f).exists(): h.update((R / m / f).read_bytes().replace(b"\r\n", b"\n"))
     return h.hexdigest()
 
 

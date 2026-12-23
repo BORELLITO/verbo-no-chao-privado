@@ -19,12 +19,12 @@ def _chrome():
     raise RuntimeError("Chrome nao encontrado")
 
 
-def montar(plano, obra_path, d):
+def montar(plano, obra_path, d, validar=True):
     from motores.nucleo import arte
     from motores import travas
     m = plano["motor"]; assert m in MOTORES, f"motor desconhecido: {m}"
     erros = travas.validar(plano)
-    if erros: raise SystemExit("VNC_MOTOR_TRAVA " + " | ".join(erros))
+    if erros and validar: raise SystemExit("VNC_MOTOR_TRAVA " + " | ".join(erros))
     d.mkdir(parents=True, exist_ok=True); arte.comuns(d); plano = importlib.import_module(f"motores.{m}.preparo").preparar(copy.deepcopy(plano), obra_path, d)
     for f in NUC.iterdir():
         if f.suffix in (".css", ".js", ".ttf", ".woff2"): shutil.copy(f, d)
@@ -78,6 +78,21 @@ def previa(plano, tempos, obra_path, saida, instantes=None, d=None, larg=216):
     co = 9; h = larg * 16 // 9; S = Image.new("RGB", (co * larg, -(-len(instantes) // co) * h))
     for i, t in enumerate(instantes): S.paste(Image.open(io.BytesIO(pg.foto(t, logo=True))).resize((larg - 4, h - 4), Image.LANCZOS), (i % co * larg, i // co * h))
     pg.fim(); S.save(saida, quality=88); return instantes
+
+
+def tem_capa(plano): return bool(plano.get("motor")) and (RAIZ / "motores" / plano["motor"] / "capa.py").exists()
+
+
+def capa(plano, cfg, obra_path, d=None):
+    """Capa 1080x1920 no estilo do proprio motor. Devolve (imagem, erros)."""
+    import io
+    from PIL import Image
+    d = Path(d or tempfile.mkdtemp(prefix="capa_")); p = importlib.import_module(f"motores.{plano['motor']}.capa").plano_capa(copy.deepcopy(plano), cfg)
+    tp = {"palavras": [{"t": "-", "ini": 98, "fim": 99, "cena": "S01"}], "legendas": [{"i0": 0, "i1": 1, "quebra": 1}], "cenas": [{"id": "S01", "ini": 0, "fim": 99}], "fim": 99}
+    p = montar(p, obra_path, d, validar=False); pg = Pagina(d, p, tp); im = Image.open(io.BytesIO(pg.foto(5, 97, True))).convert("RGB"); pg.fim(); e = []
+    for x in p["cenas"]["S01"].get("elementos", []):
+        if x["e"] in ("tira", "etiqueta") and (x["y"] < 300 or x["y"] + x["h"] > 1620 or x["x"] < 40 or x["x"] + x["w"] > 1040): e.append(f"texto da capa fora da area segura: {x['texto']}")
+    return im, e
 
 
 def tempos_de(ws, cenas, cues, adur, cauda=3.3):

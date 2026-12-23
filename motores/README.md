@@ -11,6 +11,7 @@
 - `MEMORIA.md`: decisões do dono, erros já cometidos, versões. Ler antes e atualizar depois.
 - `trava.json`: selo do código. Código mudou sem selo novo = teste reprova.
 - `motor.js`, `motor.css`, `preparo.py`: o motor. `exemplo.json`: plano que reproduz o estilo aprovado (quando houver).
+- `capa.py`: capa no estilo do motor (pronta no FORA; em DORES e HISTÓRIAS entra junto do primeiro episódio inteiro). Sem ela, vale a capa antiga do quadro.
 - `nucleo/`: só encanamento comum (tempo por palavra, legenda, grão, som, render). Um motor nunca importa outro.
 
 ## Fluxo de um episódio
