@@ -1,5 +1,11 @@
 # ESTADO ATUAL — 14/12/2026 (registros anteriores abaixo são históricos)
 
+## 23/12 06:37 — Dono CANCELOU: "não posta nem agenda nada" (vale até nova ordem)
+- Os 4 (FORA 15, DORES 18, FORA 16, DORES 19) NÃO estão agendados em nenhuma rede. A liberação de 06:08 está REVOGADA.
+- YouTube: FORA 15 (ruuUocHa7fg), DORES 18 (OC82qmJN9RI) e FORA 16 (BNTlD2Hvz-o) foram enviados e programados, depois mudados para PRIVADO (conferido na lista do Studio). Não reenviar: ao liberar, só programar esses três. DORES 19 não foi enviado.
+- TikTok, Facebook, Instagram: nada enviado. IG_TOKEN segue inválido.
+- Capa/título dos três do YouTube já aplicados; rótulo de IA marcado no envio (reconferir antes de programar).
+
 ## 23/12 (manhã) — Dono mandou AGENDAR os 4 nas 4 redes: AINDA NÃO AGENDADO (bloqueio Meta)
 - Liberação do dono (23/12 06:08): "Agenda os 4, seguindo a ordem" (vale como aprovação de DORES 19 e FORA 16). Grade: 23/12 13h FORA 15, 18h30 DORES 18; 24/12 13h FORA 16, 18h30 DORES 19.
 - Pronto: vídeos (versão arte) e capas no Cloudinary, ids em publicacao/midia_v1.json; legendas em publicacao/pacote_v1.json (falta o convite para as outras redes).
