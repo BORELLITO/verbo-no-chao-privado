@@ -1,6 +1,7 @@
 # VIGENTE EM 23/12/2026 (prevalece sobre o restante deste arquivo)
 - Prioridade: produção sem desvio (topo do CLAUDE.md).
 - Shorts DORES/FORA em arte; ORANDO fora da grade; grade 24–30/12 aprovada (docs/14), horários variados para não parecer programado.
+- 23/12 14:55: APROVOU os três estilos (docs/19) e pediu motores independentes por quadro, com instruções, memória e travas: `motores/`. Liberou refazer o FORA 17 no estilo novo, sem postar. Refazer os outros vídeos do estoque ainda não foi pedido.
 - Postagem suspensa (ordem de 23/12 06:37) até o dono liberar de forma explícita.
 - A grade 24–30/12 é mais nova que a fila de 14/12 para esses dias. A CONFIRMAR: Histórias da Bíblia nas 4 redes ou só no YouTube.
 - A CONFIRMAR: a restrição de 14/12 (só Histórias da Bíblia a cada 48 h) não foi revogada por escrito; número novo de DORES/FORA só a pedido do dono.

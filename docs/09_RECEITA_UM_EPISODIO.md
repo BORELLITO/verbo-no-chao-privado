@@ -1,4 +1,4 @@
-# RECEITA VIGENTE — DORES/FORA em ARTE (23/12/2026; modelo: E36 e E37)
+# RECEITA VIGENTE — DORES/FORA em MOTORES INDEPENDENTES (23/12/2026; modelo: FORA 17)
 | # | Passo | Como | Trava |
 |---|---|---|---|
 | 1 | Escolher tema (docs/13), cadastrar número e título oficial, versículo-âncora ARA (2 fontes), `episodes/<EP>.json` com 12 cenas | `python -m agents.vnc_naming doc --write` | numeração |
@@ -6,8 +6,8 @@
 | 3 | Música livre: `music_page` no config; `run/curate.json` {"episode":..,"mode":"music","nonce":..} | push | sem reuso |
 | 4 | `python -m agents.vnc_prevoice <EP>` até OK | local | pré-voz |
 | 5 | Voz: 1 geração (Johnes Bittar). No config: `audio_link_file`="run/audio_link_<EP>.txt" e `audio_sha256`="PREENCHER". Depois do link, `run/ingest_voice.json` {"episode":..} | conector ElevenLabs + push; o link é temporário e o repo é público | sha |
-| 6 | Plano de arte `contracts/arte_<EP>.json` (obras PD/CC0, foco em rosto, sem pés nem nudez) | editar | licença no Commons (só links do Commons; museus: conferir à mão) |
-| 7 | Placas: `run/arte.json` {"episode":..,"only":"placas","nonce":..}; `python tools/vnc_extrair_log.py <run_id>` e olhar cada placa | push | obra repetida, licença |
+| 6 | Plano do MOTOR do quadro em `contracts/arte_<EP>.json` (campos `motor`, `quadro`, `variacao`, `obras`, `cenas`): ler `motores/README.md` + INSTRUCOES e MEMORIA do motor | `python -m motores.travas plano contracts/arte_<EP>.json` = PLANO_OK | licença no Commons (só links do Commons; museus: conferir à mão) |
+| 7 | Prévia (~4 min): `run/arte.json` {"episode":..,"only":"previa","nonce":..}; `python tools/vnc_extrair_log.py <run_id>`: placas_0 = pinturas com grade, placas_1 = 36 quadros | push | obra repetida, licença |
 | 8 | Montagem: `run/arte.json` {"episode":..,"nonce":..}; extrair o log | push | QA de áudio. ATENÇÃO: a capa não derruba o run; procurar `VNC_COVER_GATE OK` |
 | 9 | Ver todos os quadros: `ffmpeg -i video.mp4 -vf "fps=1,scale=180:320,tile=8x4" quadros_%d.jpg` | local | cortes, pés, logo no rosto |
 | 10 | Entregar vídeo, capa e quadros no chat | | |

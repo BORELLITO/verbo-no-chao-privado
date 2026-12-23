@@ -13,8 +13,9 @@ Substituem o texto anterior por inteiro. Só este projeto. Atue como diretor cri
 
 ## 3. Editorial
 - Tom cristão sóbrio, contexto bíblico fiel, versículos que o público conhece, zero promessa milagrosa.
-- DORES DA VIDA e FORA DO CONTEXTO: 62–72 s, gravuras e pinturas de domínio público/CC0 em 2.5D, sem pés nem nudez, logo fora do rosto, uma obra uma vez por vídeo, legenda grande com karaokê (lilás DORES, laranja FORA).
-- HISTÓRIAS DA BÍBLIA: fluxo próprio (docs/05). HISTÓRIA NO CHÃO: vídeo longo. ORANDO COM O VERBO: fora da grade.
+- DORES DA VIDA e FORA DO CONTEXTO: 62–72 s, pinturas e gravuras de domínio público/CC0, sem pés nem nudez, logo fora do rosto, legenda grande com karaokê (lilás DORES, laranja FORA).
+- Visual: um motor independente por quadro, em `motores/` do repo: FORA = Mesa de investigação, DORES = Uma luz, HISTÓRIAS DA BÍBLIA = Dentro da pintura. Ler INSTRUCOES e MEMORIA do motor antes de montar. Cada episódio varia objeto-símbolo, abertura, transição e virada.
+- HISTÓRIAS DA BÍBLIA: roteiro e direitos em fluxo próprio (docs/05). HISTÓRIA NO CHÃO: vídeo longo. ORANDO COM O VERBO: fora da grade.
 - Falar comigo sempre com QUADRO + número + título.
 
 ## 4. Autorizações

@@ -1,6 +1,11 @@
 # ESTADO ATUAL — 23/12/2026 (registros mais novos no topo; o que for anterior é histórico)
 
-## 23/12 — IDENTIDADE VISUAL DOS 3 QUADROS em revisão (pedido do dono; vem antes de agendar)
+## 23/12 14:55 — ESTILOS APROVADOS; motores independentes por quadro
+- Dono aprovou os três estilos e pediu motores com instruções, memória e travas. Implementado em `motores/` (ver README) e ligado ao fluxo vnc-arte (mesma voz, trilha licenciada, logo, final e QA).
+- FORA DO CONTEXTO 17 (RAIZ DE TODO MAL?) em produção no motor novo, com a voz existente. DORES e HISTÓRIAS: motor testado no trecho aprovado; falta 1 episódio inteiro em cada.
+- Postagem segue suspensa. FORA 17 antigo está no Drive e hospedado; não postar a versão antiga.
+
+## 23/12 — (resolvido 14:55) IDENTIDADE VISUAL DOS 3 QUADROS em revisão (pedido do dono; vem antes de agendar)
 - O dono NÃO liberou o agendamento de 24/12: quer cada quadro com identidade própria e a grade organizada antes.
 - V1 REPROVADA pelo dono (14:17): pediu referências de edição, montagem, elementos, efeitos e transições, nível premium. PROPOSTA V3 (V2 revisada) em avaliação: docs/19 (Uma luz / Mesa de investigação / Dentro da pintura), com master de teste de 51 s com som enviado no chat.
 - Motor atual sem mudança. Só alterar receita, capas e vídeos do estoque depois da aprovação.

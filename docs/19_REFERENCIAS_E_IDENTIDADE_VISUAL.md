@@ -1,5 +1,5 @@
 # 19 - Referências de montagem e identidade dos 3 quadros (23/12/2026)
-**Estado: PROPOSTA V3 (V2 revisada), em avaliação pelo dono. A V1 (cor de fundo + legenda diferente) foi REPROVADA em 23/12 14:17.** O motor em produção não mudou.
+**Estado: APROVADO pelo dono em 23/12/2026 14:55; virou os motores de `motores/`. A V1 (cor de fundo + legenda diferente) foi REPROVADA em 23/12 14:17.**
 
 ## Referências assistidas (quadros amostrados a cada 1 a 1,5 s; trocas = mudanças bruscas entre amostras, número aproximado)
 | Referência | O que foi visto | Usar em |
@@ -15,7 +15,7 @@
 
 Usar o raciocínio de montagem, nunca copiar arte, marca, música ou layout.
 
-## Gramática por quadro (proposta)
+## Gramática por quadro (aprovada)
 - **DORES - Uma luz:** mundo sem cor e um único ponto dourado, que fica no mesmo lugar da tela nos cortes e cresce até o amanhecer no versículo. Fusões lentas, névoa, poeira. Som: grave contido que abre no versículo.
 - **FORA - Mesa de investigação:** recortes em meio-tom com borda branca, papel rasgado, caneta vermelha, marca-texto. Peças a 12 quadros/s, câmera a 30. Câmera voa pela mesa. Virada: a palavra que faltava entra na frase. Som: papel, caneta, impacto.
 - **HISTÓRIAS - Dentro da pintura:** cor plena, luz abre no rosto, título atrás da figura, câmera atravessa a figura e entra na próxima cena, foco muda de um personagem para outro. Som ligado à cena (harpa, fogo).
