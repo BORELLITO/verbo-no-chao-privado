@@ -1,0 +1,42 @@
+{
+ "episode": "E34",
+ "protocolo": "v2",
+ "roteiro_sha": "8c638994aeb8fe0e",
+ "cenas_sha": {
+  "S01": "5ba39d2fba66",
+  "S02": "5a0dc656daeb",
+  "S03": "55295b574de5",
+  "S04": "47e9eef7cee1",
+  "S05": "cf31fe8902d3",
+  "S06": "9243589fd321",
+  "S07": "8ae19c2c65e3",
+  "S08": "22b684416a20",
+  "S09": "ccda84ac7092",
+  "S10": "7006f639a3e2",
+  "S11": "174c814e44e3",
+  "S12": "8a743da7683d"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Salmos 46:1",
+  "texto": "Deus é o nosso refúgio e fortaleza, socorro bem-presente nas tribulações.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/sl/46"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S03",
+   "texto": "Salmos quarenta e seis, versículo um: Deus é o nosso refúgio e fortaleza, socorro bem-presente nas tribulações.",
+   "conferida": true
+  },
+  {
+   "cena": "S09",
+   "texto": "Deus, eu não tenho mais força. Seja o meu refúgio.",
+   "conferida": true
+  }
+ ],
+ "nota": "Ajuste de hifen aplicado (bem-presente)."
+}
