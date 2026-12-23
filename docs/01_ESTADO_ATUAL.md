@@ -1,5 +1,9 @@
 # ESTADO ATUAL — 14/12/2026 (registros anteriores abaixo são históricos)
 
+## 23/12 09:59 — dono APROVOU: DORES DA VIDA 20 e FORA DO CONTEXTO 17
+- Aprovação dos dois vídeos entregues (E36 run 51322134192; E37 run 51333640677). Ambos no Drive ESTOQUE.
+- Aprovação NÃO libera publicação: a ordem de 06:37 (não postar nem agendar) continua valendo.
+
 ## 23/12 — FORA DO CONTEXTO 17 RAIZ DE TODO MAL? (1 Timóteo 6:10, arte): MONTADO, aguardando o dono
 - E37: run 51333640677; QA de áudio APROVADO (68,8 s); capa no portão OK; folha de contato e quadros extras conferidos. Teologia, revisor independente e pré-voz OK. Voz: 1 geração (389 créditos).
 - Vídeo, capa e quadros enviados no chat; envio ao Drive ESTOQUE disparado. NÃO aprovado, NÃO agendado, NÃO publicado.
