@@ -61,56 +61,106 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marinus_van_Reymerswale-el_cambista_y_su_mujer-prado-p2567.jpg?width=3000",
    "titulo": "O cambista e sua mulher",
    "autor": "Marinus van Reymerswaele",
-   "lic": "Public domain"
+   "lic": "Public domain",
+   "caixa": [
+    0.15,
+    0.02,
+    1,
+    0.78
+   ]
   },
   "E37-paulo": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint_Paul,_Rembrandt_van_Rijn_(and_Workshop%3F),_c._1657.jpg?width=3000",
    "titulo": "O apóstolo Paulo",
    "autor": "Rembrandt van Rijn (e oficina)",
-   "lic": "Public domain"
+   "lic": "Public domain",
+   "caixa": [
+    0.15,
+    0.15,
+    0.85,
+    0.6
+   ]
   },
   "E37-pao": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Fran%C3%A7ois_Millet_(II)_005.jpg?width=3000",
    "titulo": "Mulher assando pão",
    "autor": "Jean-François Millet",
-   "lic": "Public domain"
+   "lic": "Public domain",
+   "caixa": [
+    0.1,
+    0.2,
+    0.95,
+    0.56
+   ]
   },
   "E37-trapaca": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caravaggio_(Michelangelo_Merisi)_-_The_Cardsharps_-_Google_Art_Project.jpg?width=3000",
    "titulo": "Os trapaceiros",
    "autor": "Caravaggio",
-   "lic": "Public domain"
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.93
+   ]
   },
   "E37-judas": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judas_returning_the_thirty_pieces_of_silver,_by_Rembrandt.jpg?width=3000",
    "titulo": "Judas devolve as moedas",
    "autor": "Rembrandt van Rijn",
-   "lic": "Public domain"
+   "lic": "Public domain",
+   "caixa": [
+    0.08,
+    0.2,
+    0.9,
+    0.84
+   ],
+   "gama": 0.65
   },
   "E37-pesador": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goudweger_(Salomon_Koninck)_1654.jpg?width=3000",
    "titulo": "O pesador de ouro",
    "autor": "Salomon Koninck",
-   "lic": "Public domain"
+   "lic": "Public domain",
+   "caixa": [
+    0.2,
+    0.28,
+    0.86,
+    0.74
+   ]
   },
   "E37-vagao": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Third-Class_Carriage_MET_DT2142.jpg?width=3000",
    "titulo": "O vagão de terceira classe",
    "autor": "Honoré Daumier",
-   "lic": "CC0"
+   "lic": "CC0",
+   "caixa": [
+    0.28,
+    0.2,
+    0.66,
+    0.76
+   ],
+   "gama": 0.7
   },
   "E37-gracas": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste_Sim%C3%A9on_Chardin_003.jpg?width=3000",
    "titulo": "Le Bénédicité (A oração antes da refeição), c. 1740",
    "autor": "Jean-Baptiste Siméon Chardin",
-   "lic": "Public domain"
+   "lic": "Public domain",
+   "caixa": [
+    0.18,
+    0.22,
+    0.86,
+    0.66
+   ]
   },
   "E37-respigas": {
    "fonte": "commons",
@@ -124,14 +174,26 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beggars_Receiving_Alms_at_the_Door_of_a_House_MET_DP814728.jpg?width=3000",
    "titulo": "Esmola à porta",
    "autor": "Rembrandt van Rijn",
-   "lic": "CC0"
+   "lic": "CC0",
+   "caixa": [
+    0.3,
+    0.22,
+    0.9,
+    0.55
+   ]
   },
   "E37-balanca": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes_Vermeer_-_Woman_Holding_a_Balance_-_Google_Art_Project.jpg?width=3000",
    "titulo": "Mulher segurando uma balança",
    "autor": "Johannes Vermeer",
-   "lic": "Public domain"
+   "lic": "Public domain",
+   "caixa": [
+    0.42,
+    0.12,
+    0.98,
+    0.68
+   ]
   }
  },
  "cenas": {
@@ -154,9 +216,9 @@
     {
      "e": "recorte",
      "obra": "E37-cambista",
-     "x": 130,
+     "x": 95,
      "y": 335,
-     "w": 820,
+     "w": 890,
      "rot": -1
     },
     {
@@ -319,9 +381,9 @@
     {
      "e": "recorte",
      "obra": "E37-pao",
-     "x": 150,
-     "y": 345,
-     "w": 760,
+     "x": 95,
+     "y": 400,
+     "w": 890,
      "em": "S05-0.4"
     },
     {
@@ -434,11 +496,12 @@
    },
    "elementos": [
     {
-     "e": "recorte",
+     "e": "foto",
      "obra": "E37-judas",
-     "x": 170,
-     "y": 350,
-     "w": 740,
+     "x": 80,
+     "y": 360,
+     "w": 920,
+     "rot": 1.2,
      "em": "S07-0.4"
     },
     {
@@ -498,9 +561,9 @@
     {
      "e": "recorte",
      "obra": "E37-vagao",
-     "x": 500,
-     "y": 640,
-     "w": 510,
+     "x": 545,
+     "y": 560,
+     "w": 470,
      "em": "S08:ou",
      "rot": 2.2
     },
@@ -546,9 +609,9 @@
     {
      "e": "recorte",
      "obra": "E37-gracas",
-     "x": 210,
-     "y": 430,
-     "w": 680,
+     "x": 165,
+     "y": 420,
+     "w": 750,
      "em": "S09-0.4"
     },
     {
@@ -654,9 +717,9 @@
     {
      "e": "recorte",
      "obra": "E37-esmola",
-     "x": 160,
-     "y": 430,
-     "w": 760,
+     "x": 130,
+     "y": 425,
+     "w": 820,
      "em": "S11-0.4"
     },
     {
@@ -701,9 +764,9 @@
     {
      "e": "recorte",
      "obra": "E37-balanca",
-     "x": 210,
-     "y": 345,
-     "w": 650,
+     "x": 235,
+     "y": 340,
+     "w": 610,
      "em": "S12-0.4"
     },
     {
