@@ -16,5 +16,10 @@
 - `paisagem`: `ponto` na pintura; para respiro.
 - `verso: "S03:O"` na cena do versículo. `amanhecer_dur` em segundos.
 
+- `recuo` (0 a 1): a luz enfraquece só nessa cena (ex.: o vale). `base: 1`: a parte de baixo da pintura some no escuro.
+- Capa: sai sozinha (`capa.py`), usa a cena do versículo com luz plena e `title_lines`. Trocar a cena com `capa_motor: {"cena": "S05"}`.
+- Pintura escura ou figura misturada ao fundo: usar `paisagem`, não `figura`.
+- Conta rápida do enquadramento: altura = 1080 × larg × proporção; o topo não pode passar de 0 (ponto y × altura ≥ y da luz). Rosto em y 440 a 620, x por volta de 430.
+
 ## Não fazer
 Segunda cor de destaque; cabeça atrás da logo; rosto ilegível de tão escuro (a prévia tem de ser lida no celular); prometer cura ou solução.

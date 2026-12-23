@@ -3,6 +3,7 @@
 - 23/12/2026: aprovou o estilo. Palavra falada em lilás. Público idoso: letra grande, rosto legível.
 ## Erros que não podem voltar
 - Primeira versão escura demais no celular; dois pontos de luz na troca de cena; cabeça atrás da logo; letra serifada na narração (fica só para a Bíblia).
+- Névoa que acabava depois de 37 s e deixava emenda vertical; lua pintada de laranja como `janela` (parecia ovo): lua ou sol na pintura vai como `paisagem`.
 ## A observar no primeiro episódio inteiro
 - Se 60 s com uma cor só cansam. Recurso previsto: a luz recua depois do versículo e volta plena no fim.
 
@@ -11,3 +12,4 @@
 - v2 (2026-12-23): Paisagem: a luz soma à pintura em vez de cobrir
 - v3 (2026-12-23): Capa propria, luz que recua numa cena (recuo), base que some no escuro e erro que diz a cena
 - v4 (2026-12-23): Lua com brilho proprio na cena final (halo)
+- v5 (2026-12-23): Nevoa pelo tempo da cena (sem emenda em videos longos)

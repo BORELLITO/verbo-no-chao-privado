@@ -52,3 +52,10 @@ class Motores(unittest.TestCase):
         self.p = ler(M / "historias_pintura/exemplo.json"); self.p["cenas"]["S01"]["tipo"] = "passeio"; self.erro("primeira cena")
     def test_dores_precisa_de_verso(self):
         self.p = ler(M / "dores_luz/exemplo.json"); self.p["cenas"]["S03"].pop("verso"); self.erro("verso")
+
+
+def test_nevoa_conta_o_tempo_da_cena():
+    """A nevoa andava pelo tempo do video e acabava depois de ~37 s, deixando emenda vertical (DORES 20)."""
+    from pathlib import Path
+    js = (Path(__file__).resolve().parents[1] / "motores/dores_luz/motor.js").read_text(encoding="utf8")
+    assert "-t*30" not in js and "-t*52" not in js and js.count("-(t-a)*") == 3
