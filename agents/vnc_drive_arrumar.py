@@ -42,20 +42,13 @@ def mover(pares, env):
 
 def enviar(eps, env):
     midia = json.loads((ROOT / "publicacao/midia_v1.json").read_text(encoding="utf8"))
-    ids = {}
-    for bloco in midia.values():
-        if isinstance(bloco, dict):
-            for k, v in bloco.items():
-                if isinstance(v, str):
-                    ids.setdefault(k, []).append(v)
     res = []
     tmp = Path(tempfile.mkdtemp())
     for ep in eps:
         cfg = json.loads((ROOT / f"episodes/{ep}.json").read_text(encoding="utf8"))
         p = D.plan(cfg)
         pasta = D.pasta_episodio(p)
-        video = next(i for i in ids[ep] if "-capa-" not in i)
-        capa = next(i for i in ids[ep] if "-capa-" in i)
+        video, capa = midia["public_ids"][ep], midia["capas"][ep]
         urllib.request.urlretrieve(f"{CDN}/video/upload/{video}.mp4", tmp / "v.mp4")
         urllib.request.urlretrieve(f"{CDN}/image/upload/{capa}.jpg", tmp / "c.jpg")
         (tmp / "l.txt").write_text(D.posting_text(cfg, p), encoding="utf8")
