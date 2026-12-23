@@ -1,5 +1,8 @@
 # ESTADO ATUAL — 14/12/2026 (registros anteriores abaixo são históricos)
 
+## 23/12 06:54 — dono confirmou: ORANDO COM O VERBO saiu da grade de postagens
+- Não produzir, agendar nem cobrar publicação pendente do ORANDO (ex.: ORANDO 4 fora do TikTok). Arquivos preservados em POSTADOS.
+
 ## 23/12 — Drive organizado (pedido do dono)
 - ESTOQUE (não publicados): DORES 18, DORES 19, FORA 15, FORA 16, HDB 04. DORES 18 e FORA 15: versão final em gravuras com o nome normal; a antiga (paisagens) ficou em "VERSÃO ANTIGA - NÃO POSTAR". Nada foi apagado.
 - Movidos para POSTADOS: DORES 13, 14, 17; FORA 10, 11; ORANDO 3, 4, 5. Base: públicos no YouTube; TikTok conferido (ORANDO 4 NÃO encontrado no TikTok). Instagram e Facebook: NÃO VERIFICADOS nesta passada.
