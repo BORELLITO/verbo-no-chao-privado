@@ -298,3 +298,8 @@ Distinção usada: IMPLEMENTADO / TESTADO / APROVADO / PUBLICADO. "NÃO VERIFICA
 - Render repo: motor ganhou camada premium (cartões de capítulo/título, créditos das obras, contador, textos tipográficos, grade_to "dia que passa", dim) + desenho de som sintetizado (`voz/audio_ep02v2.py`) + `voz/montar_ep02v2.py` + `voz/montar_v2.py` + workflow `hnc-ep02v2.yml` (gatilho `run/ep02v2.json`; saída em branch `piloto-ep02v2`/`final-ep02v2`).
 - Obras novas (CC0/PD) na branch `ep02-obras`: ELA-FOTO, AZEKA-FOTO, GATH-FOTO (mapa do sítio), ALEPPO-*, ISAIAS-CH53, SINAI-CRON, PELESET-RELEVO, PULASTI-EVANS, CLE-* (capacete coríntio, calcídico, guerreiros etruscos, espírito assírio). CLE-DAVI-ESCULT é nu: NÃO usar. Met API de busca devolve 410; usar Cleveland/Commons.
 - Pendências: dono assistir o piloto e aprovar a direção; depois refazer cenas 3–9 no mesmo padrão. Áudio do piloto só medido (−15 LUFS), não ouvido: NÃO VERIFICADO. Nada publicado/agendado/gasto.
+
+## 23/12 — Drive: sobras antigas arquivadas (autorizado pelo dono, nada apagado)
+- Duas áreas do projeto: `VERBO NO CHÃO` (vídeos: ESTOQUE/POSTADOS; aberta a quem tem o link) e `02 - PROJETOS ATIVOS / VERBO NO CHÃO — OPERAÇÃO` (interna, privada). Não colocar material interno na pasta de vídeos.
+- Foram para `OPERAÇÃO/99 - ARQUIVO`: fragmento conferido (antes em 99 - TRIAGEM), 2 índices antigos e o calendário de 23–25/11.
+- Documento de direção editorial (Magos e Herodes), antes solto na raiz, foi para `OPERAÇÃO/05 - INTELIGÊNCIA EDITORIAL`.
