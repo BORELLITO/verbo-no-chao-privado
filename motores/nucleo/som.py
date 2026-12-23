@@ -1,4 +1,5 @@
-"""Efeitos sonoros sintetizados (sem arquivo de terceiros, sem custo). Recebe os eventos que o motor marcou e devolve um wav estereo."""
+"""Efeitos sonoros sintetizados, sem custo (excecao: canto do galo, em sons/). Recebe os eventos que o motor marcou e devolve um wav estereo."""
+from pathlib import Path
 import numpy as np
 from scipy.signal import butter, sosfilt
 SR = 48000
@@ -19,6 +20,9 @@ def _som(nome, d, r):
         for i in range(N, n, N): m = min(N, n - i); p = y[i - N:i]; y[i:i + m] = (.5 * (p + np.roll(p, 1)) * .9965)[:m]
         return y
     if nome == "fogo": n = int((d or 5) * SR); c = np.zeros(n); ix = r.integers(0, n - 200, int(18 * (d or 5))); c[ix] = r.uniform(.2, 1, len(ix)); return _bp(np.convolve(c, np.exp(-np.arange(150) / 18))[:n], 1200, 6000)
+    if nome == "galo":   # unico som gravado: licenca e credito em sons/LICENCAS.md
+        import wave
+        with wave.open(str(Path(__file__).parent / "sons" / "galo.wav"), "rb") as w: assert (w.getframerate(), w.getnchannels()) == (SR, 1); return np.frombuffer(w.readframes(-1), "<i2").astype(float) / 32768
     raise ValueError("som desconhecido: " + nome)
 
 

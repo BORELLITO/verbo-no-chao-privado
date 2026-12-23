@@ -15,5 +15,5 @@
 | 12 | Hospedar e depois agendar/mover: `docs/18_OPERACAO_POS_PRODUCAO.md` (artefato expira em 3 dias) | | |
 | 13 | docs/01; `vnc_neutralizar --check`; `vnc_inicio --fim` | | FIM_OK |
 
-HISTÓRIAS DA BÍBLIA usa a mesma receita: quadro `HDB` no cadastro, começa no número 5 (1 a 4 foram feitos no fluxo antigo). Antes da voz: confirmar autorização (docs/01, decisões abertas).
+HISTÓRIAS DA BÍBLIA usa a mesma receita: quadro `HDB` no cadastro, o próximo é o número 5 (1 a 3 são do fluxo antigo; o 4 foi refeito no motor). Antes da voz: confirmar autorização (docs/01, decisões abertas).
 Receita antiga de paisagem e do ORANDO: `docs/arquivo/RECEITA_PAISAGEM_E_ORANDO_HISTORICO.md`.

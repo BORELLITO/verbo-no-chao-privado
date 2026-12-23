@@ -96,6 +96,8 @@ def render_posting(cfg):
     }
     if p.get("convite_redes") is True:   # Facebook tem legenda propria (nao reaproveita a do Instagram, que convida o Facebook)
         out["facebook"] = f"{gancho}\n\n{ponte}{pergunta}{chamada}{cv['facebook']}\n\n{' '.join(tags)}"
+    if p.get("credito"):   # som ou imagem com licenca que exige credito: igual nas 4 redes
+        for k in [k for k in out if k != "youtube_titulo"]: out[k] += f"\n\n{p['credito'].strip()}"
     return out
 
 

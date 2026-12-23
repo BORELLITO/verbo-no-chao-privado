@@ -1,0 +1,228 @@
+{
+ "id": "E38",
+ "number": 4,
+ "title_lines": [
+  "Pedro",
+  "negou",
+  "Jesus"
+ ],
+ "reference": "Lucas 22:54-62",
+ "timing": "whisper",
+ "music_page": "https://mixkit.co/free-stock-music/love-in-the-air/",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Qual história você quer ver?\\NConte nos comentários."
+ ],
+ "posting": {
+  "hook": "Pedro disse que morreria com Jesus. Naquela noite, negou que o conhecia.",
+  "resumo": "No pátio, à luz do fogo, Pedro negou Jesus três vezes. O galo cantou, Jesus se virou e olhou para ele. Pedro saiu e chorou.",
+  "pergunta": "Qual história da Bíblia você quer ver aqui?",
+  "hashtags": [
+   "#historiasdabiblia",
+   "#pedro",
+   "#lucas22",
+   "#jesus"
+  ],
+  "emoji": "🐓",
+  "ponte": "O galo cantou, Jesus se virou e olhou para Pedro.",
+  "chamada": "Compartilhe com alguém que gosta de ouvir a Bíblia contada.",
+  "credito": "Som do galo: jsbarrett (Freesound), via ESC-10, Karol J. Piczak (CC BY 3.0), editado."
+ },
+ "_instrucoes": "Versao ARTE no motor historias_pintura. Narracao de 14/12/2026 reaproveitada (nenhuma voz nova). Nao autoriza publicacao.",
+ "selection": "contracts/e38_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E38.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Pedro disse que estava pronto pra morrer com Jesus.",
+   "visual": {
+    "meaning": "Pedro, rosto",
+    "meaning_en": "Pedro, rosto",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Naquela noite, negou até que o conhecia.",
+   "visual": {
+    "meaning": "noite à luz de vela",
+    "meaning_en": "noite à luz de vela",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Depois da prisão, Pedro seguiu Jesus de longe. Sentou perto do fogo, no pátio.",
+   "visual": {
+    "meaning": "Pedro junto ao fogo",
+    "meaning_en": "Pedro junto ao fogo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Uma criada reconheceu Pedro: ele também estava com Jesus.",
+   "visual": {
+    "meaning": "criada aponta Pedro",
+    "meaning_en": "criada aponta Pedro",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Pedro respondeu: “Não o conheço.”",
+   "visual": {
+    "meaning": "Pedro nega",
+    "meaning_en": "Pedro nega",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Pouco depois, outro homem disse que Pedro era um deles. Pedro negou de novo.",
+   "visual": {
+    "meaning": "soldado encara Pedro",
+    "meaning_en": "soldado encara Pedro",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Cerca de uma hora depois, um terceiro insistiu: Pedro também era galileu. Pedro disse que não entendia o que o homem dizia.",
+   "visual": {
+    "meaning": "acusadores e Pedro",
+    "meaning_en": "acusadores e Pedro",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "application",
+   "text": "Ele ainda falava quando o galo cantou.",
+   "visual": {
+    "meaning": "galo no pátio",
+    "meaning_en": "galo no pátio",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Jesus se virou e olhou pra Pedro.",
+   "visual": {
+    "meaning": "Jesus olha de frente",
+    "meaning_en": "Jesus olha de frente",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Pedro lembrou do aviso: negaria Jesus três vezes antes do canto do galo.",
+   "visual": {
+    "meaning": "Pedro lembra",
+    "meaning_en": "Pedro lembra",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Saiu do pátio e chorou amargamente.",
+   "visual": {
+    "meaning": "lágrimas de Pedro",
+    "meaning_en": "lágrimas de Pedro",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Qual história da Bíblia você quer ver aqui? Conta nos comentários e se inscreve no canal.",
+   "visual": {
+    "meaning": "rosto de Jesus",
+    "meaning_en": "rosto de Jesus",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "29f2ef62cbd507ab809c08ff97a4777dbcad522b6bcc387a4e93987c7a6ac45c"
+}

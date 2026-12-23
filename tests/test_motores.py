@@ -96,7 +96,7 @@ class Integracao(unittest.TestCase):
             d = Path(d); shutil.copytree(R / "contracts", d / "contracts"); shutil.copytree(R / "episodes", d / "episodes"); f = d / "contracts/vnc_numeracao_v1.json"; r = ler(f)
             self.assertEqual(N.next_number("HDB", d), 5); r["episodios"].append({"id": "E99", "quadro": "HDB", "numero": 5, "titulo": "TESTE", "referencia": "1 Samuel 17"}); f.write_text(json.dumps(r), encoding="utf8")
             (d / "episodes/E99.json").write_text(json.dumps({"id": "E99", "number": 5, "reference": "1 Samuel 17", "title_lines": ["x"]}), encoding="utf8")
-            self.assertEqual(N.check(d), []); self.assertEqual(N.files("E99", d)["video"], "HDB 5 - TESTE.mp4"); self.assertEqual(N.next_number("HDB", d), 6)
+            self.assertEqual(N.check(d), []); self.assertEqual(N.files("E99", d)["video"], "HDB 05 - TESTE.mp4"); self.assertEqual(N.next_number("HDB", d), 6)
 
     def test_episodio_novo_nao_reprova_o_antigo(self):
         import shutil, tempfile

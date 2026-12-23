@@ -13,3 +13,4 @@
 ## Versões
 - v1 (2026-12-23): Primeira versão, a partir do modelo aprovado pelo dono em 23/12/2026
 - v2 (2026-12-23): Saida vela e capa propria do quadro
+- v3 (2026-12-23): Som do galo, abertura de sombras (luz) e recorte por contorno (perto)

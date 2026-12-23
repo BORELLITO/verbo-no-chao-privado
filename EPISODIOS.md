@@ -59,6 +59,7 @@ Próximo: FORA DO CONTEXTO 18 (horário fixo 13:00 BRT)
 
 | Nº | Título | Referência | id interno |
 |---|---|---|---|
+| HISTÓRIAS DA BÍBLIA 4 | PEDRO NEGOU JESUS | Lucas 22:54-62 | E38 |
 
 Próximo: HISTÓRIAS DA BÍBLIA 5 (horário fixo 22:00 BRT)
 

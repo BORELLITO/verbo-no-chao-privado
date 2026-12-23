@@ -43,7 +43,7 @@ def horario(quadro, root=ROOT):
 
 def rotulo_drive(ep, root=ROOT):
     """Nome do Drive (decisao do dono 08/12): numero do episodio nas PRIMEIRAS palavras: 'DORES 11', 'FORA 3'."""
-    e = entry(ep, root); return f"{e['quadro']} {e['numero']}"
+    e = entry(ep, root); return f"{e['quadro']} {e['numero']:02d}" if e["quadro"] == "HDB" else f"{e['quadro']} {e['numero']}"   # HDB: as pastas do Drive ja usam 2 digitos
 
 
 def base(ep, root=ROOT):
@@ -61,7 +61,7 @@ def label(ep, root=ROOT):
 
 def next_number(quadro, root=ROOT):
     ns = [e["numero"] for e in load(root)["episodios"] if e["quadro"] == quadro]
-    return (max(ns) if ns else load(root)["quadros"].get(quadro, {}).get("feitos_no_fluxo_antigo", 0)) + 1   # HDB 1 a 4 foram feitos fora deste cadastro
+    return (max(ns) if ns else load(root)["quadros"].get(quadro, {}).get("feitos_no_fluxo_antigo", 0)) + 1   # HDB 1 a 3 foram feitos fora deste cadastro; o 4 foi refeito aqui
 
 
 KARAOKE_LARANJA = "&H0066B3FF"   # quadro FORA DO CONTEXTO (decisao do dono 2026-11-22); DORES DA VIDA = lilas travado do vnc_style

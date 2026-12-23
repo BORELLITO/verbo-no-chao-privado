@@ -7,7 +7,7 @@ import datetime, difflib, hashlib, json, re, sys
 from pathlib import Path
 R = Path(__file__).resolve().parent
 MOTORES = {"fora_mesa": "FORA DO CONTEXTO", "dores_luz": "DORES DA VIDA", "historias_pintura": "HISTÓRIAS DA BÍBLIA"}
-ARQ = {"nucleo": ("nucleo.js", "nucleo.css", "arte.py", "som.py", "render.py")}
+ARQ = {"nucleo": ("nucleo.js", "nucleo.css", "arte.py", "som.py", "render.py", "sons/galo.wav")}
 ZONA_BAIXA, LOGO_BAIXO = 1540, 315      # 380 px de baixo sao das redes; logo ocupa y 105 a 315
 
 
