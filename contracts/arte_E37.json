@@ -1,10 +1,59 @@
 {
  "episode": "E37",
- "ovs": 0.45,
- "atraso_corte": 0.45,
- "vel_max": {
-  "zoom": 0.07,
-  "pan_px": 150
+ "motor": "fora_mesa",
+ "quadro": "FORA DO CONTEXTO",
+ "versiculo": "Porque o amor do dinheiro é raiz de todos os males",
+ "frase_final": "O AMOR DO DINHEIRO É RAIZ DE TODOS OS MALES",
+ "variacao": {
+  "objeto_simbolo": "a frase popular em papel rasgado",
+  "abertura": "casal contando moedas com a frase montada pela fala",
+  "transicao": "voo sobre a mesa",
+  "virada": "a palavra que faltava (O AMOR DO) entra na frase e o texto fica igual ao versículo"
+ },
+ "estacoes": {
+  "A": [
+   0,
+   0
+  ],
+  "B": [
+   1,
+   0
+  ],
+  "C": [
+   1,
+   1
+  ],
+  "D": [
+   2,
+   1
+  ],
+  "E": [
+   2,
+   0
+  ],
+  "F": [
+   3,
+   0
+  ],
+  "G": [
+   3,
+   1
+  ],
+  "H": [
+   4,
+   1
+  ],
+  "I": [
+   4,
+   0
+  ],
+  "J": [
+   5,
+   0
+  ]
+ },
+ "capa": {
+  "top": "E37-balanca"
  },
  "obras": {
   "E37-cambista": {
@@ -12,287 +61,694 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marinus_van_Reymerswale-el_cambista_y_su_mujer-prado-p2567.jpg?width=3000",
    "titulo": "O cambista e sua mulher",
    "autor": "Marinus van Reymerswaele",
-   "lic": "Public domain",
-   "foco": [
-    0.52,
-    0.4
-   ],
-   "id_fonte": "Marinus van Reymerswale-el cambista y su mujer-prado-p2567.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Marinus_van_Reymerswale-el_cambista_y_su_mujer-prado-p2567.jpg"
-  },
-  "E37-leitora": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oude_lezende_vrouw,_waarschijnlijk_de_profetes_Hanna_Rijksmuseum_SK-A-3066.jpeg?width=3000",
-   "titulo": "Idosa lendo",
-   "autor": "Rembrandt van Rijn",
-   "lic": "Public domain",
-   "foco": [
-    0.48,
-    0.42
-   ],
-   "id_fonte": "Oude lezende vrouw, waarschijnlijk de profetes Hanna Rijksmuseum SK-A-3066.jpeg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Oude_lezende_vrouw,_waarschijnlijk_de_profetes_Hanna_Rijksmuseum_SK-A-3066.jpeg",
-   "box": [
-    0.05,
-    0.1,
-    0.95,
-    0.85
-   ]
+   "lic": "Public domain"
   },
   "E37-paulo": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint_Paul,_Rembrandt_van_Rijn_(and_Workshop%3F),_c._1657.jpg?width=3000",
    "titulo": "O apóstolo Paulo",
    "autor": "Rembrandt van Rijn (e oficina)",
-   "lic": "Public domain",
-   "foco": [
-    0.47,
-    0.3
-   ],
-   "id_fonte": "Saint Paul, Rembrandt van Rijn (and Workshop?), c. 1657.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Saint_Paul,_Rembrandt_van_Rijn_(and_Workshop%3F),_c._1657.jpg",
-   "box": [
-    0,
-    0,
-    1,
-    0.9
-   ]
-  },
-  "E37-pesador": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goudweger_(Salomon_Koninck)_1654.jpg?width=3000",
-   "titulo": "O pesador de ouro",
-   "autor": "Salomon Koninck",
-   "lic": "Public domain",
-   "foco": [
-    0.52,
-    0.48
-   ],
-   "id_fonte": "Goudweger (Salomon Koninck) 1654.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Goudweger_(Salomon_Koninck)_1654.jpg",
-   "box": [
-    0.08,
-    0.1,
-    0.95,
-    0.85
-   ]
+   "lic": "Public domain"
   },
   "E37-pao": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Fran%C3%A7ois_Millet_(II)_005.jpg?width=3000",
    "titulo": "Mulher assando pão",
    "autor": "Jean-François Millet",
-   "lic": "Public domain",
-   "foco": [
-    0.55,
-    0.3
-   ],
-   "id_fonte": "Jean-François Millet (II) 005.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_(II)_005.jpg",
-   "box": [
-    0,
-    0.05,
-    1,
-    0.6
-   ]
+   "lic": "Public domain"
   },
   "E37-trapaca": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caravaggio_(Michelangelo_Merisi)_-_The_Cardsharps_-_Google_Art_Project.jpg?width=3000",
    "titulo": "Os trapaceiros",
    "autor": "Caravaggio",
-   "lic": "Public domain",
-   "foco": [
-    0.5,
-    0.35
-   ],
-   "id_fonte": "Caravaggio (Michelangelo Merisi) - The Cardsharps - Google Art Project.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Caravaggio_(Michelangelo_Merisi)_-_The_Cardsharps_-_Google_Art_Project.jpg"
+   "lic": "Public domain"
   },
   "E37-judas": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judas_returning_the_thirty_pieces_of_silver,_by_Rembrandt.jpg?width=3000",
    "titulo": "Judas devolve as moedas",
    "autor": "Rembrandt van Rijn",
-   "lic": "Public domain",
-   "foco": [
-    0.68,
-    0.55
-   ],
-   "id_fonte": "Judas returning the thirty pieces of silver, by Rembrandt.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Judas_returning_the_thirty_pieces_of_silver,_by_Rembrandt.jpg",
-   "box": [
-    0.3,
-    0.2,
-    0.95,
-    0.95
-   ]
+   "lic": "Public domain"
+  },
+  "E37-pesador": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goudweger_(Salomon_Koninck)_1654.jpg?width=3000",
+   "titulo": "O pesador de ouro",
+   "autor": "Salomon Koninck",
+   "lic": "Public domain"
   },
   "E37-vagao": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Third-Class_Carriage_MET_DT2142.jpg?width=3000",
    "titulo": "O vagão de terceira classe",
    "autor": "Honoré Daumier",
-   "lic": "CC0",
-   "foco": [
-    0.35,
-    0.42
-   ],
-   "id_fonte": "The Third-Class Carriage MET DT2142.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:The_Third-Class_Carriage_MET_DT2142.jpg"
-  },
-  "E37-respigas": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project.jpg?width=3000",
-   "titulo": "As respigadeiras",
-   "autor": "Jean-François Millet",
-   "lic": "Public domain",
-   "foco": [
-    0.5,
-    0.45
-   ],
-   "id_fonte": "Jean-François Millet - Gleaners - Google Art Project.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project.jpg",
-   "box": [
-    0,
-    0.08,
-    1,
-    0.82
-   ]
-  },
-  "E37-esmola": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beggars_Receiving_Alms_at_the_Door_of_a_House_MET_DP814728.jpg?width=3000",
-   "titulo": "Esmola à porta",
-   "autor": "Rembrandt van Rijn",
-   "lic": "CC0",
-   "foco": [
-    0.5,
-    0.38
-   ],
-   "id_fonte": "Beggars Receiving Alms at the Door of a House MET DP814728.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Beggars_Receiving_Alms_at_the_Door_of_a_House_MET_DP814728.jpg",
-   "box": [
-    0.08,
-    0.18,
-    0.94,
-    0.68
-   ]
-  },
-  "E37-balanca": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes_Vermeer_-_Woman_Holding_a_Balance_-_Google_Art_Project.jpg?width=3000",
-   "titulo": "Mulher segurando uma balança",
-   "autor": "Johannes Vermeer",
-   "lic": "Public domain",
-   "foco": [
-    0.68,
-    0.34
-   ],
-   "id_fonte": "Johannes Vermeer - Woman Holding a Balance - Google Art Project.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Woman_Holding_a_Balance_-_Google_Art_Project.jpg",
-   "box": [
-    0.1,
-    0,
-    1,
-    0.8
-   ]
+   "lic": "CC0"
   },
   "E37-gracas": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste_Sim%C3%A9on_Chardin_003.jpg?width=3000",
    "titulo": "Le Bénédicité (A oração antes da refeição), c. 1740",
    "autor": "Jean-Baptiste Siméon Chardin",
-   "lic": "Public domain",
-   "foco": [
-    0.46,
-    0.42
-   ],
-   "id_fonte": "Jean-Baptiste Siméon Chardin 003",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Sim%C3%A9on_Chardin_003.jpg",
-   "box": [
-    0,
-    0.08,
-    1,
-    0.92
-   ]
+   "lic": "Public domain"
+  },
+  "E37-respigas": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "As respigadeiras",
+   "autor": "Jean-François Millet",
+   "lic": "Public domain"
+  },
+  "E37-esmola": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beggars_Receiving_Alms_at_the_Door_of_a_House_MET_DP814728.jpg?width=3000",
+   "titulo": "Esmola à porta",
+   "autor": "Rembrandt van Rijn",
+   "lic": "CC0"
+  },
+  "E37-balanca": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes_Vermeer_-_Woman_Holding_a_Balance_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Mulher segurando uma balança",
+   "autor": "Johannes Vermeer",
+   "lic": "Public domain"
   }
  },
  "cenas": {
-  "S01": [
-   {
-    "obra": "E37-cambista",
-    "mov": "push"
-   }
-  ],
-  "S02": [
-   {
-    "obra": "E37-leitora",
-    "mov": "tilt"
-   }
-  ],
-  "S03": [
-   {
-    "obra": "E37-paulo",
-    "mov": "push"
-   }
-  ],
-  "S04": [
-   {
-    "obra": "E37-pesador",
-    "mov": "push"
-   }
-  ],
-  "S05": [
-   {
-    "obra": "E37-pao",
-    "mov": "pan"
-   }
-  ],
-  "S06": [
-   {
-    "obra": "E37-trapaca",
-    "mov": "pan"
-   }
-  ],
-  "S07": [
-   {
-    "obra": "E37-judas",
-    "mov": "push"
-   }
-  ],
-  "S08": [
-   {
-    "obra": "E37-vagao",
-    "mov": "pan"
-   }
-  ],
-  "S09": [
-   {
-    "obra": "E37-gracas",
-    "mov": "push"
-   }
-  ],
-  "S10": [
-   {
-    "obra": "E37-respigas",
-    "mov": "pan"
-   }
-  ],
-  "S11": [
-   {
-    "obra": "E37-esmola",
-    "mov": "tilt"
-   }
-  ],
-  "S12": [
-   {
-    "obra": "E37-balanca",
-    "mov": "push"
-   }
-  ]
- },
- "capa": {
-  "top": "E37-balanca"
+  "S01": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     0.97,
+     1.0
+    ],
+    "giro": -1.2
+   },
+   "sem_legenda": [
+    [
+     "S01",
+     "S01:mal"
+    ]
+   ],
+   "elementos": [
+    {
+     "e": "recorte",
+     "obra": "E37-cambista",
+     "x": 130,
+     "y": 335,
+     "w": 820,
+     "rot": -1
+    },
+    {
+     "e": "tira",
+     "id": "t1",
+     "texto": "DINHEIRO É",
+     "y": 985,
+     "em": "S01:Dinheiro",
+     "dx": -20,
+     "rot": -2.4,
+     "desce": {
+      "em": "S04+0.65",
+      "dy": 112
+     }
+    },
+    {
+     "e": "tira",
+     "id": "t2",
+     "texto": "A RAIZ DE",
+     "y": 1096,
+     "em": "S01:#2",
+     "dx": 70,
+     "rot": 1.8,
+     "sai": "S04+0.35"
+    },
+    {
+     "e": "tira",
+     "id": "t3",
+     "texto": "TODO MAL",
+     "y": 1207,
+     "em": "S01:todo",
+     "dx": -30,
+     "rot": -1.4,
+     "sai": "S04+0.5"
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "t3",
+     "em": "S01:também",
+     "sai": "S02-0.1"
+    }
+   ]
+  },
+  "S02": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.02,
+     1.05
+    ],
+    "giro": -0.6
+   },
+   "elementos": [
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": [
+      "t1",
+      "t2",
+      "t3"
+     ],
+     "em": "S02:não",
+     "dur": 0.95,
+     "sai": "S04"
+    }
+   ]
+  },
+  "S03": {
+   "estacao": "B",
+   "camera": {
+    "zoom": [
+     0.98,
+     1.03
+    ],
+    "giro": 1.2
+   },
+   "elementos": [
+    {
+     "e": "pagina",
+     "cena": "S03",
+     "apos": 5,
+     "ref": "1 TIMÓTEO 6:10",
+     "ref_em": "S03:Timóteo",
+     "linhas": [
+      1,
+      3,
+      1,
+      3,
+      3
+     ],
+     "marca": [
+      1,
+      3
+     ],
+     "marca_em": "S03:do",
+     "y": 330,
+     "em": "S03"
+    },
+    {
+     "e": "recorte",
+     "obra": "E37-paulo",
+     "x": 560,
+     "y": 560,
+     "w": 410,
+     "em": "S03:versículo",
+     "rot": 2,
+     "z": 60
+    }
+   ]
+  },
+  "S04": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     0.98,
+     1.05
+    ],
+    "giro": 1.0
+   },
+   "elementos": [
+    {
+     "e": "tira",
+     "id": "t5",
+     "texto": "RAIZ DE TODOS OS MALES",
+     "y": 1212,
+     "em": "S04:está",
+     "fs": 61,
+     "rot": 0.8
+    },
+    {
+     "e": "tira",
+     "id": "t4",
+     "texto": "O AMOR DO",
+     "y": 975,
+     "em": "S04:amor",
+     "cor": "laranja",
+     "fs": 92,
+     "rot": -2.6,
+     "de": "dir"
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "t4",
+     "em": "S04:apego",
+     "dur": 0.85
+    }
+   ]
+  },
+  "S05": {
+   "estacao": "C",
+   "camera": {
+    "zoom": [
+     0.97,
+     1.04
+    ]
+   },
+   "elementos": [
+    {
+     "e": "recorte",
+     "obra": "E37-pao",
+     "x": 150,
+     "y": 345,
+     "w": 760,
+     "em": "S05-0.4"
+    },
+    {
+     "e": "tira",
+     "id": "u1",
+     "texto": "O PÃO",
+     "y": 900,
+     "em": "S05:pão",
+     "dx": -190,
+     "rot": -2
+    },
+    {
+     "e": "tira",
+     "id": "u2",
+     "texto": "O ALUGUEL",
+     "y": 1030,
+     "em": "S05:aluguel",
+     "dx": 130,
+     "rot": 1.6
+    },
+    {
+     "e": "tira",
+     "id": "u3",
+     "texto": "AJUDAR ALGUÉM",
+     "y": 1165,
+     "em": "S05:ajudar",
+     "dx": -20,
+     "rot": -1.2,
+     "cor": "laranja"
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "u3",
+     "em": "S05:alguém",
+     "dur": 0.5
+    }
+   ]
+  },
+  "S06": {
+   "estacao": "D",
+   "camera": {
+    "zoom": [
+     0.98,
+     1.05
+    ]
+   },
+   "elementos": [
+    {
+     "e": "etiqueta",
+     "texto": "1 TIMÓTEO 6:9",
+     "x": 86,
+     "y": 345,
+     "em": "S06:carta",
+     "rot": -1.5,
+     "z": 70
+    },
+    {
+     "e": "recorte",
+     "obra": "E37-trapaca",
+     "x": 90,
+     "y": 440,
+     "w": 900,
+     "em": "S06-0.4"
+    },
+    {
+     "e": "tira",
+     "id": "v1",
+     "texto": "QUEM QUER FICAR RICO",
+     "y": 980,
+     "em": "S06:quem",
+     "fs": 64,
+     "rot": 1.2
+    },
+    {
+     "e": "tira",
+     "id": "v2",
+     "texto": "TENTAÇÃO",
+     "y": 1090,
+     "em": "S06:tentação",
+     "dx": -150,
+     "rot": -2.2,
+     "cor": "laranja"
+    },
+    {
+     "e": "tira",
+     "id": "v3",
+     "texto": "ARMADILHAS",
+     "y": 1200,
+     "em": "S06:armadilhas",
+     "dx": 110,
+     "rot": 1.4,
+     "cor": "laranja"
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "v3",
+     "em": "S06:armadilhas+0.5"
+    }
+   ]
+  },
+  "S07": {
+   "estacao": "E",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "elementos": [
+    {
+     "e": "recorte",
+     "obra": "E37-judas",
+     "x": 170,
+     "y": 350,
+     "w": 740,
+     "em": "S07-0.4"
+    },
+    {
+     "e": "tira",
+     "id": "w1",
+     "texto": "SE AFASTARAM DA FÉ",
+     "y": 1040,
+     "em": "S07:afastaram",
+     "fs": 70,
+     "rot": -1.6
+    },
+    {
+     "e": "tira",
+     "id": "w2",
+     "texto": "E SE ENCHERAM DE DORES",
+     "y": 1165,
+     "em": "S07:encheram",
+     "fs": 62,
+     "rot": 1.3
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "w2",
+     "em": "S07:dores",
+     "dur": 0.5
+    }
+   ]
+  },
+  "S08": {
+   "estacao": "F",
+   "camera": {
+    "zoom": [
+     0.96,
+     1.03
+    ]
+   },
+   "elementos": [
+    {
+     "e": "recorte",
+     "obra": "E37-pesador",
+     "x": 70,
+     "y": 345,
+     "w": 560,
+     "em": "S08-0.4",
+     "rot": -2
+    },
+    {
+     "e": "tira",
+     "id": "x1",
+     "texto": "MUITO",
+     "y": 760,
+     "em": "S08:muito",
+     "dx": -250,
+     "rot": -3
+    },
+    {
+     "e": "recorte",
+     "obra": "E37-vagao",
+     "x": 500,
+     "y": 640,
+     "w": 510,
+     "em": "S08:ou",
+     "rot": 2.2
+    },
+    {
+     "e": "tira",
+     "id": "x2",
+     "texto": "POUCO",
+     "y": 1050,
+     "em": "S08:pouco",
+     "dx": 230,
+     "rot": 2
+    },
+    {
+     "e": "tira",
+     "id": "x3",
+     "texto": "O APEGO PODE MANDAR",
+     "y": 1195,
+     "em": "S08:apego",
+     "fs": 66,
+     "rot": -1,
+     "cor": "laranja"
+    }
+   ]
+  },
+  "S09": {
+   "estacao": "G",
+   "camera": {
+    "zoom": [
+     0.97,
+     1.04
+    ]
+   },
+   "elementos": [
+    {
+     "e": "etiqueta",
+     "texto": "1 TIMÓTEO 6:6",
+     "x": 86,
+     "y": 345,
+     "em": "S09:carta",
+     "rot": -1.5,
+     "z": 70
+    },
+    {
+     "e": "recorte",
+     "obra": "E37-gracas",
+     "x": 210,
+     "y": 430,
+     "w": 680,
+     "em": "S09-0.4"
+    },
+    {
+     "e": "tira",
+     "id": "y1",
+     "texto": "PIEDADE",
+     "y": 960,
+     "em": "S09:piedade",
+     "dx": -150,
+     "rot": -2
+    },
+    {
+     "e": "tira",
+     "id": "y2",
+     "texto": "+ CONTENTAMENTO",
+     "y": 1075,
+     "em": "S09:contentamento",
+     "fs": 74,
+     "dx": 40,
+     "rot": 1.4
+    },
+    {
+     "e": "tira",
+     "id": "y3",
+     "texto": "GRANDE GANHO",
+     "y": 1195,
+     "em": "S09:grande",
+     "cor": "laranja",
+     "rot": -1.4
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "y3",
+     "em": "S09:ganho",
+     "dur": 0.7
+    }
+   ]
+  },
+  "S10": {
+   "estacao": "H",
+   "camera": {
+    "zoom": [
+     0.98,
+     1.05
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E37-respigas",
+     "x": 90,
+     "y": 355,
+     "w": 900,
+     "rot": -1.4,
+     "em": "S10-0.4"
+    },
+    {
+     "e": "tira",
+     "id": "z1",
+     "texto": "DESISTIR",
+     "y": 985,
+     "em": "S10:desistir",
+     "dx": -140,
+     "rot": -2
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": "z1",
+     "em": "S10:desistir+0.45"
+    },
+    {
+     "e": "tira",
+     "id": "z2",
+     "texto": "A FALTA NÃO MANDA",
+     "y": 1120,
+     "em": "S10:falta",
+     "fs": 78,
+     "rot": 1.2,
+     "cor": "laranja"
+    }
+   ]
+  },
+  "S11": {
+   "estacao": "I",
+   "camera": {
+    "zoom": [
+     0.97,
+     1.05
+    ]
+   },
+   "elementos": [
+    {
+     "e": "etiqueta",
+     "texto": "1 TIMÓTEO 6:17-18",
+     "x": 86,
+     "y": 345,
+     "em": "S11:carta",
+     "rot": -1.5,
+     "z": 70
+    },
+    {
+     "e": "recorte",
+     "obra": "E37-esmola",
+     "x": 160,
+     "y": 430,
+     "w": 760,
+     "em": "S11-0.4"
+    },
+    {
+     "e": "tira",
+     "id": "k1",
+     "texto": "CONFIEM EM DEUS",
+     "y": 950,
+     "em": "S11:confiem",
+     "fs": 74,
+     "rot": -1.6
+    },
+    {
+     "e": "tira",
+     "id": "k2",
+     "texto": "SEJAM GENEROSOS",
+     "y": 1070,
+     "em": "S11:sejam",
+     "fs": 74,
+     "dx": 30,
+     "rot": 1.2
+    },
+    {
+     "e": "tira",
+     "id": "k3",
+     "texto": "REPARTAM",
+     "y": 1190,
+     "em": "S11:repartam",
+     "cor": "laranja",
+     "rot": -2
+    }
+   ]
+  },
+  "S12": {
+   "estacao": "J",
+   "camera": {
+    "zoom": [
+     0.97,
+     1.06
+    ]
+   },
+   "elementos": [
+    {
+     "e": "recorte",
+     "obra": "E37-balanca",
+     "x": 210,
+     "y": 345,
+     "w": 650,
+     "em": "S12-0.4"
+    },
+    {
+     "e": "tira",
+     "id": "m1",
+     "texto": "QUANTO VOCÊ TEM?",
+     "y": 1000,
+     "em": "S12:quanto",
+     "fs": 74,
+     "rot": -1.4
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": "m1",
+     "em": "S12:tem@fim"
+    },
+    {
+     "e": "tira",
+     "id": "m2",
+     "texto": "QUEM ESTÁ",
+     "y": 1110,
+     "em": "S12:quem",
+     "dx": -60,
+     "rot": 1.4,
+     "cor": "laranja"
+    },
+    {
+     "e": "tira",
+     "id": "m3",
+     "texto": "NO COMANDO?",
+     "y": 1222,
+     "em": "S12:comando",
+     "dx": 40,
+     "rot": -1.4,
+     "cor": "laranja"
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "m3",
+     "em": "S12:comando@fim",
+     "dur": 0.9
+    }
+   ]
+  }
  }
 }

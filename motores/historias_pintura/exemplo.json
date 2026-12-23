@@ -1,0 +1,155 @@
+{
+ "episode": "EXEMPLO",
+ "motor": "historias_pintura",
+ "quadro": "HISTÓRIAS DA BÍBLIA",
+ "passagem": "1 Samuel 16:23",
+ "passagem_em": "S02:Saul",
+ "selo_ate": "S02",
+ "variacao": {
+  "objeto_simbolo": "a harpa",
+  "abertura": "rosto de Davi com o nome atras",
+  "transicao": "atravessar a figura",
+  "virada": "o foco sai da harpa e revela Saul"
+ },
+ "obras": {
+  "davi": {
+   "url": "exemplo",
+   "lic": "Public domain",
+   "titulo": "Davi",
+   "autor": "Domenico Fetti"
+  },
+  "saul": {
+   "url": "exemplo",
+   "lic": "Public domain",
+   "titulo": "Davi toca harpa para Saul",
+   "autor": "Jan van den Hoecke"
+  }
+ },
+ "cenas": {
+  "S01": {
+   "tipo": "revelar",
+   "obra": "davi",
+   "titulo": "DAVI",
+   "pontos": [
+    [
+     0.52,
+     0.3,
+     1.0
+    ],
+    [
+     0.5,
+     0.26,
+     1.05
+    ]
+   ],
+   "saida": "atravessar",
+   "frente": {
+    "limiar": [
+     25,
+     110
+    ],
+    "desfoque": 34,
+    "ancora": [
+     0.535,
+     0.219
+    ],
+    "x0": 600,
+    "x1": 640,
+    "y0": 950,
+    "y1": 940,
+    "z0": 1.15,
+    "z1": 1.25
+   }
+  },
+  "S02": {
+   "tipo": "foco",
+   "obra": "saul",
+   "pontos": [
+    [
+     0.7,
+     0.31,
+     1.45
+    ],
+    [
+     0.25,
+     0.33,
+     1.3
+    ]
+   ],
+   "fogo": true,
+   "foco": "S02:rei-0.8",
+   "harpa": [
+    50,
+    57,
+    62,
+    65,
+    69,
+    65,
+    62,
+    57,
+    48,
+    55,
+    60,
+    64,
+    67,
+    64,
+    60,
+    55
+   ],
+   "sy": 600,
+   "frente": {
+    "faixa": [
+     0.65,
+     1
+    ],
+    "ancora": [
+     0.768,
+     0.3
+    ],
+    "x0": 700,
+    "x1": 1010,
+    "y0": 600,
+    "y1": 660,
+    "z0": 1,
+    "z1": 1.3,
+    "apagar": [
+     [
+      [
+       0.614,
+       0.16
+      ],
+      [
+       0.74,
+       0.16
+      ],
+      [
+       0.74,
+       0.298
+      ],
+      [
+       0.726,
+       0.306
+      ],
+      [
+       0.707,
+       0.317
+      ],
+      [
+       0.688,
+       0.35
+      ],
+      [
+       0.673,
+       0.402
+      ],
+      [
+       0.614,
+       0.402
+      ]
+     ]
+    ],
+    "fecho": 15
+   }
+  }
+ }
+}

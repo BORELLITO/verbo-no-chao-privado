@@ -1,0 +1,68 @@
+"""Nucleo dos motores: tratamento de imagem compartilhado (recorte, fundo, papel, ruido). Nenhum motor importa outro motor."""
+import cv2, numpy as np
+from PIL import Image
+Image.MAX_IMAGE_PIXELS = None
+_s = {}
+
+
+def abrir(path, caixa=None, maxw=2600):
+    im = Image.open(path).convert("RGB")
+    if caixa: W, H = im.size; im = im.crop((int(caixa[0] * W), int(caixa[1] * H), int(caixa[2] * W), int(caixa[3] * H)))
+    if im.width > maxw: im = im.resize((maxw, round(im.height * maxw / im.width)), Image.LANCZOS)
+    return np.asarray(im)[..., ::-1].copy()
+
+
+def mascara(im, lo=60, hi=140, apagar=(), minimo=.004, faixa=None, fecho=None):
+    """Recorte da figura (isnet). apagar: poligonos normalizados que saem do recorte (ex.: borda de escudo que parece asa)."""
+    from rembg import new_session, remove
+    if "s" not in _s: _s["s"] = new_session("isnet-general-use")
+    m = np.asarray(remove(Image.fromarray(im[..., ::-1]), session=_s["s"], only_mask=True)).astype(np.float32)
+    if faixa: m = m.copy(); m[:, :int(faixa[0] * m.shape[1])] = 0; m[:, int(faixa[1] * m.shape[1]):] = 0
+    k = (fecho or max(9, im.shape[1] // 40)) | 1
+    for f in (1, .5, .25, .12):   # pintura muito escura: afrouxa o limiar ate a figura aparecer
+        a = np.clip((m - lo * f) / ((hi - lo) * f), 0, 1); b = cv2.morphologyEx((a > .5).astype(np.uint8), cv2.MORPH_CLOSE, np.ones((k, k))); cs, _ = cv2.findContours(b, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
+        o = np.zeros_like(b)
+        maior = max([cv2.contourArea(c) for c in cs] or [0])
+        for c in cs:   # ilhas soltas (menos de 12% da figura principal) saem do recorte
+            if cv2.contourArea(c) > max(b.size * minimo, maior * .12): cv2.drawContours(o, [c], -1, 1, -1)
+        if o.mean() > .12: break
+    assert o.mean() > .03, "recorte vazio: ajuste caixa/limiar ou use foto"
+    o = cv2.GaussianBlur(cv2.erode(o, np.ones((3, 3))).astype(np.float32), (0, 0), 1.6)
+    if apagar:
+        z = np.zeros_like(b); H, W = b.shape
+        for p in apagar: cv2.fillPoly(z, [np.array([[x * W, y * H] for x, y in p], np.int32)], 1)
+        o *= 1 - cv2.GaussianBlur(z.astype(np.float32), (0, 0), 2.2)
+    return o
+
+
+def fundo(im, a, sigma=20):
+    """Pintura sem a figura, desfocada (profundidade de campo)."""
+    q = 300 / max(im.shape); h = cv2.dilate((a > .05).astype(np.uint8), np.ones((25, 25))) * 255
+    sm = cv2.resize(im, None, fx=q, fy=q, interpolation=cv2.INTER_AREA); hs = cv2.resize(h, (sm.shape[1], sm.shape[0]), interpolation=0)
+    o = cv2.resize(cv2.inpaint(sm, hs, 5, cv2.INPAINT_TELEA), (im.shape[1], im.shape[0]), interpolation=cv2.INTER_CUBIC)
+    k = cv2.GaussianBlur(h, (0, 0), 12)[..., None] / 255.; r = (im * (1 - k) + o * k).astype(np.uint8)
+    if sigma:
+        s = cv2.resize(r, None, fx=.25, fy=.25, interpolation=cv2.INTER_AREA); r = cv2.resize(cv2.GaussianBlur(s, (0, 0), sigma / 4), (im.shape[1], im.shape[0]), interpolation=cv2.INTER_CUBIC)
+    return r
+
+
+def pb(im, sh=(20, 12, 8), hi=(236, 222, 214), g=1.25):
+    l = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY).astype(np.float32); lo, h = np.percentile(l, (1, 99.5)); l = (np.clip((l - lo) / (h - lo + 1e-6), 0, 1) ** g)[..., None]
+    return (np.array(sh) * (1 - l) + np.array(hi) * l).astype(np.uint8)
+
+
+def png(path, im, a): cv2.imwrite(str(path), np.dstack([im, (np.clip(a, 0, 1) * 255).astype(np.uint8)]))
+def jpg(path, im): cv2.imwrite(str(path), im, [1, 93])
+
+
+def ruido(h, w, ss, r):
+    o = np.zeros((h, w), np.float32)
+    for s, a in ss: o += a * cv2.resize(r.normal(0, 1, (max(2, h // s), max(2, w // s))).astype(np.float32), (w, h), interpolation=cv2.INTER_CUBIC)
+    return o
+
+
+def comuns(d):
+    """Texturas comuns: grao e nevoa."""
+    r = np.random.default_rng(4); cv2.imwrite(str(d / "grao.png"), np.clip(r.normal(128, 26, (1920, 1080)), 0, 255).astype(np.uint8))
+    n = np.clip(ruido(1200, 2400, ((300, 1), (120, .6), (50, .35), (20, .15)), r) * .32 + .35, 0, 1) * np.clip(np.sin(np.linspace(0, np.pi, 1200))[:, None] * 1.3, 0, 1)
+    cv2.imwrite(str(d / "nevoa.png"), np.dstack([np.full((1200, 2400, 3), 255, np.uint8), (n * 150).astype(np.uint8)]))

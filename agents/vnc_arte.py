@@ -134,8 +134,28 @@ def baixar(plan):
     return usados, led
 
 
+def obras_do_motor(plan):
+    """Obras usadas por um plano de motor, sem repetir (a mesma obra pode voltar na mesma estacao)."""
+    us = []
+    for c in plan["cenas"].values():
+        for o in [c.get("obra")] + [e.get("obra") for e in c.get("elementos", [])]:
+            if o and o not in us: us.append(o)
+    return us
+
+
+def render_motor(plan, work, report):
+    """Motores independentes por quadro (pasta motores/): video mudo + efeitos sonoros, com legenda propria. Tempos: work/palavras.json."""
+    import imageio_ffmpeg
+    from motores.nucleo import render as M
+    _, led = baixar({"obras": plan["obras"], "cenas": {"S01": [{"obra": o} for o in obras_do_motor(plan)]}}); report["arte_obras"] = led
+    tp = json.loads((work / "palavras.json").read_text(encoding="utf8")); q = ENG / "quarentena"
+    report["motor"] = M.renderizar(plan, tp, lambda i: q / f"{i}.jpg", work / "video.mp4", imageio_ffmpeg.get_ffmpeg_exe())
+    M.previa(plan, tp, lambda i: q / f"{i}.jpg", work / "arte_folha.jpg", larg=180); return work / "video.mp4"
+
+
 def render_video(plan_path, refit, adur, work, report, tail_hold):
     plan = json.loads(Path(plan_path).read_text(encoding="utf8")); ep = plan["episode"]
+    if plan.get("motor"): return render_motor(plan, work, report)
     q = ENG / "quarentena"; usados, led = baixar(plan)
     report["arte_obras"] = led
     shots = []; P = {}; k = 0
@@ -184,4 +204,6 @@ def render_video(plan_path, refit, adur, work, report, tail_hold):
 
 
 if __name__ == "__main__" and len(sys.argv) == 3 and sys.argv[1] == "baixar":
-    baixar(json.loads(Path(sys.argv[2]).read_text(encoding="utf8"))); print("VNC_ARTE_BAIXADAS_OK")
+    _p = json.loads(Path(sys.argv[2]).read_text(encoding="utf8"))
+    if _p.get("motor"): _p["cenas"] = {"S01": [{"obra": o} for o in obras_do_motor(_p)]}
+    baixar(_p); print("VNC_ARTE_BAIXADAS_OK"); sys.exit(0)

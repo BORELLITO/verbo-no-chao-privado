@@ -142,12 +142,13 @@ def _scale_alpha(im, k):
     r, g, b, a = im.split(); return Image.merge("RGBA", (r, g, b, a.point(lambda v: int(v * k))))
 
 
-def make_logo_layers(adur, T, t0, outdir):
+def make_logo_layers(adur, T, t0, outdir, claro=False):
     """Camada estática (topo) + sequência de quadros (descida/crescimento até o centro), tudo renderizado em alta qualidade."""
     import numpy as _np
     src = _pad(Image.open("assets/vnc_logo.png").convert("RGBA"))
     arr = _np.asarray(src).copy(); dark = arr[..., :3].max(axis=2) < 110; arr[dark, :3] = (236, 232, 250)
     light = Image.fromarray(arr, "RGBA")
+    if claro: src = light   # motores de fundo escuro: versao clara da mesma logo oficial, mesmo tamanho/posicao/opacidade
     outdir.mkdir(exist_ok=True)
     sp_of = lambda s: int(round(s * (1 + 2 * PADF) / 2)) * 2
     def put(c, im, s, y):
@@ -242,16 +243,19 @@ def main(ep=None):
     report["final_mode"] = os.environ.get("VNC_FINAL") == "1"
     lock_errs = ST.check_constants() + ST.check_final_ass(at, adur, T)
     at = ST.apply_quadro_color(at, cfg.get("karaoke_color")); report["karaoke_color"] = cfg.get("karaoke_color") or ST.KARAOKE_HIGHLIGHT   # so quadros com cor propria; padrao intacto
+    if motor_plano(ARTE): at = "\n".join(l for l in at.split("\n") if not re.match(r"Dialogue: 0,[^,]*,[^,]*,Caption,", l))   # o motor do quadro desenha a propria legenda; credito e CTA ficam
     ass_path.write_text(at, encoding="utf8")
     t0 = adur + 0.5
-    make_logo_layers(adur, T, t0, WORK / "logo_frames")
+    motor = (report.get("motor") or {}).get("motor")
+    make_logo_layers(adur, T, t0, WORK / "logo_frames", claro=motor in ("dores_luz", "historias_pintura"))
     fc = ST.final_filter(adur, T, t0, ass_path)
     lock_errs += ST.check_filter(fc, ass_path, adur, T, t0) + ST.check_logo(WORK / "logo_frames", adur, T)
     report["logo_signature_head"] = ST.logo_signature(WORK / "logo_frames")["boxes"][:3]; report["style_lock_errors"] = lock_errs
     if lock_errs:
         print("VNC_MASTER_ABORT style_lock", json.dumps(lock_errs, ensure_ascii=False)); sys.exit(8)
     subprocess.run([FF, "-v", "error", "-y", "-i", str(WORK / "video.mp4"), "-i", str(WORK / "voice.mp3"), "-loop", "1", "-framerate", "30", "-i", str(WORK / "logo_frames" / "static.png"), "-i", str(WORK / "music.mp3"), "-framerate", "30", "-i", str(WORK / "logo_frames" / "f_%04d.png"),
-        "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", ("23" if ARTE else "21"), "-maxrate", ("4500k" if ARTE else "14M"), "-bufsize", ("9M" if ARTE else "28M"), "-c:a", "aac", "-b:a", "192k", "-t", f"{T:.2f}", "-movflags", "+faststart", str(final)], check=True)
+        "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", ("21" if motor else "23" if ARTE else "21"), "-maxrate", ("6500k" if motor else "4500k" if ARTE else "14M"), "-bufsize", ("13M" if motor else "9M" if ARTE else "28M"), "-c:a", "aac", "-b:a", "192k", "-t", f"{T:.2f}", "-movflags", "+faststart", str(final)], check=True)
+    if motor: misturar_efeitos(final, WORK / "video.mp4.wav", T)
     fp = probe(final)
     if (fp["w"], fp["h"]) != (ST.W, ST.H) or abs(fp["dur"] - T) > 0.1:
         print("VNC_MASTER_ABORT style_lock formato_final", fp, T); sys.exit(8)
@@ -287,6 +291,16 @@ def main(ep=None):
     vb = base64.b64encode(final.read_bytes()).decode(); print("VNC_MASTER_VIDEO", len(vb))
     for n in range(0, len(vb), 1800): print("VNC_MASTER_B64", n // 1800, vb[n:n + 1800])
     print("VNC_MASTER_END")
+
+
+def motor_plano(p): return bool(p) and bool(json.loads(Path(p).read_text(encoding="utf8")).get("motor"))
+
+
+def misturar_efeitos(final, wav, T):
+    """Soma os efeitos do motor (papel, caneta, voo...) por baixo da voz, sem tocar no video nem na cadeia travada de voz/trilha."""
+    tmp = final.with_name("com_efeitos.mp4")
+    subprocess.run([FF, "-v", "error", "-y", "-i", str(final), "-i", str(wav), "-filter_complex", "[0:a]asplit=2[a][k];[1:a]aresample=48000,volume=0.62,apad[e0];[e0][k]sidechaincompress=threshold=0.05:ratio=2.5:attack=8:release=220[e];[a][e]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.84:level=0[o]",
+        "-map", "0:v", "-map", "[o]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{T:.2f}", "-movflags", "+faststart", str(tmp)], check=True); tmp.replace(final)
 
 
 def apply_ending(ep, variant, adur, T, final, final_ass_text, report):
@@ -345,6 +359,8 @@ def build_whisper_timing(cfg, adur, caps, report):
         print("VNC_MASTER_ABORT caption_typography", len(bad)); sys.exit(7)
     caps.mkdir(exist_ok=True)
     (caps / "karaoke.ass").write_text(export_ass(cues, adur), encoding="utf8"); (caps / "captions.srt").write_text(export_srt(cues), encoding="utf8")
+    from motores.nucleo.render import tempos_de   # tempos por palavra para os motores independentes
+    (WORK / "palavras.json").write_text(json.dumps(tempos_de(ws, scenes, cues, adur, TAIL_HOLD + 0.3), ensure_ascii=False), encoding="utf8")
     print("VNC_TIMING", json.dumps({"words": [[w["text"], w["start"], w["end"]] for w in ws], "scenes": scenes}, ensure_ascii=False))
     # Whisper e a propria referencia de tempo: sem antecipacao (a de 70 ms corrigia o atraso do contrato Scribe do E01)
     return {s["id"]: s for s in scenes}, caps / "karaoke.ass", caps / "captions.srt", 0.0

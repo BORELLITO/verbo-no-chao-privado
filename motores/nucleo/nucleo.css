@@ -1,0 +1,7 @@
+@font-face{font-family:H;src:url(AtkinsonHyperlegibleNext-Bold.ttf)}@font-face{font-family:L;src:url(Lora-Variable.ttf);font-weight:400 700}@font-face{font-family:A;src:url(ArchivoBlack-Regular.ttf)}@font-face{font-family:P;src:url(PlayfairDisplay-Bold.woff2)}
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overflow:hidden;background:#000}div,img,svg{position:absolute}
+#palco,.f{inset:0;width:1080px;height:1920px}#palco{overflow:hidden;z-index:0;isolation:isolate}
+#leg{left:80px;right:80px;text-align:center;font:80px/1.22 H;white-space:pre-line}
+#grao{inset:0;width:1200px;height:2040px;mix-blend-mode:overlay}#po{inset:0;mix-blend-mode:screen}
+#logo{width:252px;left:414px;top:84px;opacity:.8;display:none}
+.vg{inset:0;background:radial-gradient(ellipse 75% 62% at 50% 45%,#0000 55%,#000a)}

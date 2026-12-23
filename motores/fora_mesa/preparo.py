@@ -1,0 +1,55 @@
+"""Preparo do motor FORA: meio-tom com borda branca, papel rasgado, mesa. So usa motores.nucleo."""
+import cv2, numpy as np
+from PIL import ImageFont
+from motores.nucleo import arte as A
+from motores.nucleo.render import NUC
+
+
+def _meiotom(im, g):
+    l = cv2.createCLAHE(3, (6, 6)).apply(cv2.cvtColor(im, cv2.COLOR_BGR2GRAY)); return l, g
+
+
+def recorte(im, a, out, g=.8, borda=15, larg=1100):
+    K = 2 * larg / im.shape[1]; l, _ = _meiotom(im, g); l = cv2.resize(l, None, fx=K, fy=K, interpolation=cv2.INTER_CUBIC if K > 1 else cv2.INTER_AREA).astype(np.float32) / 255
+    a = np.ones_like(l) if a is None else cv2.resize(a, (l.shape[1], l.shape[0]))
+    lo, h = np.percentile(l[a > .5], [2, 98]); l = np.clip((l - lo) / (h - lo + 1e-6), 0, 1) ** g
+    yy, xx = np.mgrid[0:l.shape[0], 0:l.shape[1]]; t = np.pi / 4; p = 9.; u = (xx * np.cos(t) + yy * np.sin(t)) * np.pi / p; v = (-xx * np.sin(t) + yy * np.cos(t)) * np.pi / p
+    l = .55 * l + .45 * np.clip((l - (.5 + .25 * (np.cos(u) + np.cos(v)) * .62)) * 6 + .5, 0, 1)
+    if borda:
+        q = borda * 2 + 20; l = np.pad(l, ((q, 0), (q, q))); a = np.pad(a, ((q, 0), (q, q)))
+        d = cv2.dilate((a > .5).astype(np.uint8), cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (borda * 4 + 1,) * 2)); d = cv2.GaussianBlur((cv2.GaussianBlur(d.astype(np.float32), (0, 0), 9) > .5).astype(np.float32), (0, 0), 1.3)
+        c = a * (22 + l * 226) + (1 - a) * 250
+        ys, xs = np.where(d > .5); y0, y1, x0, x1 = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1; c, d = c[y0:y1, x0:x1], d[y0:y1, x0:x1]   # sem margem vazia: x,y,w do plano = borda real
+    else: c = 22 + l * 226; d = np.ones_like(l)
+    A.png(out, np.dstack([c * .97, c * .985, c]).clip(0, 255).astype(np.uint8), d); return c.shape
+
+
+def papel(out, w, h, r, rug=6, cor=(247, 250, 252)):
+    p = 20; e = lambda n: np.interp(np.arange(n), np.linspace(0, n, max(4, n // 11)), r.normal(0, 1, max(4, n // 11))) * rug * .55 + r.normal(0, 1, n) * .9
+    W, H = w + 2 * p, h + 2 * p; t, b, l, ri = e(W), e(W), e(H), e(H); yy, xx = np.mgrid[0:H, 0:W]
+    o = ((yy > p + t[xx[0]]) & (yy < h + p + b[xx[0]]) & (xx > p + l[:, None]) & (xx < w + p + ri[:, None])).astype(np.float32)
+    c = np.array(cor) + A.ruido(H, W, ((50, 2), (7, 2), (1, 2.2)), r)[..., None] - ((1 - cv2.GaussianBlur(o, (0, 0), 5)) * 26)[..., None]
+    A.png(out, c.clip(0, 255).astype(np.uint8), cv2.GaussianBlur(o, (0, 0), .9)); return W, H
+
+
+def preparar(plano, obra_path, d):
+    r = np.random.default_rng(12); W, H = 2600, 4200
+    n = A.ruido(H, W, ((900, 5), (300, 3), (40, 1.2), (3, 2.2), (1, 2.4)), r); A.jpg(d / "mesa.jpg", (np.array([222, 232, 236]) + n[..., None]).clip(0, 255).astype(np.uint8))
+    feitas = {}
+    for s, c in plano["cenas"].items():
+        for i, e in enumerate(c.get("elementos", [])):
+            if e["e"] in ("recorte", "foto"):
+                k = (e["obra"], e["e"], str(e.get("caixa")))
+                if k not in feitas:
+                    m = plano["obras"][e["obra"]]; im = A.abrir(obra_path(e["obra"]), e.get("caixa") or m.get("caixa"), 1600); f = f"o_{len(feitas)}.png"
+                    a = None if e["e"] == "foto" else A.mascara(im, *(m.get("limiar") or (50, 130)), apagar=e.get("apagar") or m.get("apagar") or ())
+                    feitas[k] = (f, recorte(im, a, d / f, e.get("gama") or m.get("gama", .8), 0 if e["e"] == "foto" else 15))
+                e["arq"], sh = feitas[k]; e["h"] = round((e["w"] - (36 if e["e"] == "foto" else 0)) * sh[0] / sh[1]) + (40 if e["e"] == "foto" else 0)
+            elif e["e"] == "tira":
+                fs = e.get("fs", 86); lg = lambda z: ImageFont.truetype(str(NUC / "ArchivoBlack-Regular.ttf"), z).getlength(e["texto"]) - .02 * z * len(e["texto"])
+                while lg(fs) > 850: fs -= 1
+                w, h = int(lg(fs)) + 76, round(fs * 1.3); e["fs"] = fs; e["arq"] = f"t_{s}_{i}.png"; e["w"], e["h"] = papel(d / e["arq"], w, h, r, cor=(88, 178, 255) if e.get("cor") == "laranja" else (247, 250, 252))
+                if "x" not in e: e["x"] = (1080 - e["w"]) // 2 + e.get("dx", 0)
+            elif e["e"] == "pagina": e["arq"] = f"p_{s}.png"; e["w"], e["h"] = papel(d / e["arq"], 900, e.get("alt", 930), r, 4, (226, 240, 246)); e.setdefault("x", 70)
+            elif e["e"] == "etiqueta": e["w"] = int(ImageFont.truetype(str(NUC / "AtkinsonHyperlegibleNext-Bold.ttf"), 36).getlength(e["texto"]) + 3.6 * len(e["texto"])) + 44; e["h"] = 66
+    return plano

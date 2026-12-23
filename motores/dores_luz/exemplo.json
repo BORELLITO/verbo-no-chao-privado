@@ -1,0 +1,81 @@
+{
+ "episode": "EXEMPLO",
+ "motor": "dores_luz",
+ "quadro": "DORES DA VIDA",
+ "luz": [
+  790,
+  470
+ ],
+ "variacao": {
+  "objeto_simbolo": "ponto de luz que vira janela e depois sol",
+  "abertura": "homem de costas para a luz",
+  "transicao": "fusao com a luz parada no lugar",
+  "virada": "amanhece no versiculo"
+ },
+ "obras": {
+  "homem": {
+   "url": "exemplo",
+   "lic": "Public domain",
+   "titulo": "O homem com a enxada",
+   "autor": "Millet"
+  },
+  "janela": {
+   "url": "exemplo",
+   "lic": "Public domain",
+   "titulo": "Noite em Saint-Cloud",
+   "autor": "Munch"
+  },
+  "pastor": {
+   "url": "exemplo",
+   "lic": "Public domain",
+   "titulo": "O pastor",
+   "autor": "Millet"
+  }
+ },
+ "cenas": {
+  "S01": {
+   "tipo": "figura",
+   "obra": "homem",
+   "x": 500,
+   "y": 330,
+   "cx": 0.5,
+   "cy": 0.25,
+   "z0": 1.14,
+   "z1": 1.24
+  },
+  "S02": {
+   "tipo": "janela",
+   "obra": "janela",
+   "ponto": [
+    0.75,
+    0.25
+   ],
+   "fonte": [
+    0.52,
+    0,
+    0.93,
+    0.47
+   ],
+   "z0": 1.02,
+   "z1": 1.18
+  },
+  "S03": {
+   "tipo": "figura",
+   "obra": "pastor",
+   "x": 470,
+   "y": 340,
+   "cx": 0.46,
+   "cy": 0.3,
+   "z0": 1.14,
+   "z1": 1.08,
+   "gama": 1.5,
+   "claro": [
+    150,
+    140,
+    138
+   ],
+   "contraluz": true,
+   "verso": "S03:O"
+  }
+ }
+}
