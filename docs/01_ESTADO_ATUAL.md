@@ -1,7 +1,7 @@
 # ESTADO ATUAL — 23/12/2026 (registros mais novos no topo; o que for anterior é histórico)
 
 ## 23/12 10:10 — integração master e grade proposta
-- Ver `docs/14_INTEGRACAO_MASTER.md` (camadas, travas, pendências) e a grade de 7 dias (`tools/vnc_grade_random.py`). PROPOSTA: nada agendado.
+- Ver `docs/14_INTEGRACAO_MASTER.md` (camadas, travas, pendências) e a grade de 7 dias (`tools/vnc_grade_random.py`). APROVADA pelo dono em 23/12 10:27; nada agendado (a ordem de 06:37 continua valendo).
 
 ## 23/12 09:59 — dono APROVOU: DORES DA VIDA 20 e FORA DO CONTEXTO 17
 - Aprovação dos dois vídeos entregues (E36 run 51322134192; E37 run 51333640677). Ambos no Drive ESTOQUE.

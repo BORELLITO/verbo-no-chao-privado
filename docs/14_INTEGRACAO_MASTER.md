@@ -27,6 +27,17 @@
 2. Instruções do projeto no claude.ai ainda citam 12h/19h; o contrato do repo agora usa FORA 13:00 e DORES 18:30.
 3. Trazer para o `main`: reforço do Instagram (branch correcao/instagram-horario-recibo-20261213) e Histórias V3 (PR #4).
 
-## Grade proposta 24–30/12 (BRT, mesmo horário nas 4 redes)
+## Grade 24–30/12 APROVADA pelo dono em 23/12 10:27 (BRT, mesmo horário nas 4 redes)
+Aprovar a grade NÃO libera agendar nem publicar. Nestes 7 dias vale a tabela (no lugar dos horários fixos do contrato).
+
+| Dia | Fora do Contexto | Dores da Vida | Histórias da Bíblia |
+|---|---|---|---|
+| 24/12 | 11:55 | 18:50 | 21:54 |
+| 25/12 | 12:45 | 19:32 | 22:40 |
+| 26/12 | 11:53 | 18:38 | 22:06 |
+| 27/12 | 12:59 | 19:21 | 21:43 |
+| 28/12 | 13:20 | 19:43 | 22:29 |
+| 29/12 | 12:42 | 19:25 | 21:46 |
+| 30/12 | 12:10 | 18:10 | 22:08 |
 Janelas: FORA 11:40–13:20, DORES 18:10–19:50, Histórias 20:50–22:40. Sorteio: `python tools/vnc_grade_random.py 2026-12-24`.
 Base: `data/tiktok_leitura_20261223.csv` (parcial, só TikTok, amostra pequena) e estudos gerais. Reavaliar com 2 semanas de dados.
