@@ -25,6 +25,8 @@ jobs:
         if: ${{ steps.cfg.outputs.only != 'placas' }}
       - run: python -m pip install --disable-pip-version-check -q transformers
         if: ${{ steps.cfg.outputs.only != 'placas' }}
+      - name: Trava de obra repetida entre episodios
+        run: python tools/vnc_obras_repetidas.py "${{ steps.cfg.outputs.episode }}"
       - name: Montagem arte
         if: ${{ steps.cfg.outputs.only == '' }}
         run: |

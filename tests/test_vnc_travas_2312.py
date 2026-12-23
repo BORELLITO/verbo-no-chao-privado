@@ -23,3 +23,11 @@ class Travas(unittest.TestCase):
         rx = [r for r, why in R.FORBIDDEN if why == "prosperidade/dinheiro"][0].replace("|dinheiro", "")
         for frase in ("deus vai te dar riqueza", "o caminho da prosperidade", "voce vai enriquecer"):
             self.assertRegex(frase, rx)
+
+class ObraRepetida(unittest.TestCase):
+    def test_janela_recente_sem_repeticao_nova(self):
+        import importlib.util, pathlib
+        R_ = pathlib.Path(__file__).resolve().parent.parent
+        sp = importlib.util.spec_from_file_location("obr", R_ / "tools/vnc_obras_repetidas.py")
+        m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m)
+        self.assertEqual(m.repetidas(janela=2), {})

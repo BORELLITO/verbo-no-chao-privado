@@ -28,5 +28,8 @@ Não precisa ler os `docs/*.md` antigos (PHASE_*, PILOT_*, E01_* em `docs/arquiv
 - Distinguir implementado / testado / aprovado / publicado. Mídia não vista ou ouvida = NÃO VERIFICADO.
 - Toda resposta ao dono termina com o bloco de 4 linhas (Onde estamos / Por que este passo / O que melhora / Como confirmo) e UM próximo passo prioritário.
 
+Nota 23/12: o pacote foi regenerado uma vez para trocar só os horários sugeridos; o teste do exportador agora restaura os arquivos.
+Travas, camadas e pendências: `docs/14_INTEGRACAO_MASTER.md`.
+
 ## Nunca
 Tocar em outros projetos do dono (imóveis, CAPTAPRONTO, Because Of This, Corte Fino, VACINA 01); resolver CAPTCHA; digitar senha; regenerar voz sem o checklist de `02`; afrouxar o portão de tipografia; forjar registro de revisão; mover/apagar a voz para burlar o bloqueio.
