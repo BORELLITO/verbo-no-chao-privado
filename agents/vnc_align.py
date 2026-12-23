@@ -199,3 +199,31 @@ def transcribe(audio_path, model_size, initial_prompt=None, condicionar=True):
     m = WhisperModel(model_size, device="cpu", compute_type="int8")
     segs, _ = m.transcribe(audio, language="pt", word_timestamps=True, vad_filter=False, beam_size=5, initial_prompt=initial_prompt, condition_on_previous_text=condicionar)
     return [{"text": w.word.strip(), "key": norm(w.word), "start": float(w.start), "end": float(w.end), "confidence": float(w.probability)} for s in segs for w in s.words if norm(w.word)]
+
+
+def cortes_nas_pausas(amostras, sr=16000, alvo_s=9.0, min_pausa_s=0.3, limiar_db=-35.0):
+    """Pontos de corte (em amostras) no meio de pausas reais, formando blocos de ~alvo_s segundos. Inclui 0 e o fim."""
+    import numpy as np
+    passo = sr // 100; n = len(amostras) // passo
+    rms = np.sqrt(np.mean(np.asarray(amostras[:n * passo], dtype=np.float32).reshape(n, passo) ** 2, axis=1) + 1e-12)
+    mudo = 20 * np.log10(rms) < limiar_db
+    cortes, ini = [0], None
+    for i, m in enumerate(list(mudo) + [False]):
+        if m and ini is None: ini = i
+        elif not m and ini is not None:
+            meio = (ini + i) // 2 * passo
+            if (i - ini) / 100 >= min_pausa_s and (meio - cortes[-1]) / sr >= alvo_s: cortes.append(meio)
+            ini = None
+    cortes.append(len(amostras)); return cortes
+
+
+def transcribe_blocos(audio_path, model_size):
+    """Somente no runner: transcreve bloco a bloco (cortado nas pausas), para o Whisper nao pular trechos. Mesmo formato de transcribe()."""
+    from faster_whisper import WhisperModel
+    a, sr = decode_mono16k(audio_path); m = WhisperModel(model_size, device="cpu", compute_type="int8")
+    c = cortes_nas_pausas(a, sr); out = []
+    for ini, fim in zip(c, c[1:]):
+        segs, _ = m.transcribe(a[ini:fim], language="pt", word_timestamps=True, vad_filter=False, beam_size=5, condition_on_previous_text=False)
+        t0 = ini / sr
+        out += [{"text": w.word.strip(), "key": norm(w.word), "start": t0 + float(w.start), "end": t0 + float(w.end), "confidence": float(w.probability)} for sg in segs for w in sg.words if norm(w.word)]
+    return out

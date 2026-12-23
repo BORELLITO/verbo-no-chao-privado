@@ -327,12 +327,12 @@ def build_whisper_timing(cfg, adur, caps, report):
         try:
             ws, sm = vnc_align.align(canon, small, adur, pt_notation=pt_notation); report["asr_hint"] = raras
         except vnc_align.AlignError as err2:
-            # o Whisper as vezes pula um trecho inteiro (ex.: a leitura do versiculo): repete SEM dica e sem contexto anterior; o portao estrito continua o mesmo
+            # o Whisper as vezes pula um trecho inteiro (ex.: a leitura do versiculo): transcreve em blocos cortados nas pausas; o portao estrito continua o mesmo
             print("VNC_ASR_TEXTO", " ".join(w["text"] for w in small))
-            print("VNC_ASR_HINT retry sem contexto anterior; motivo:", str(err2)[:120])
-            small = vnc_align.transcribe(WORK / "voice.mp3", "small", None, False); base = vnc_align.transcribe(WORK / "voice.mp3", "base", None, False)
+            print("VNC_ASR_HINT retry em blocos; motivo:", str(err2)[:120])
+            small = vnc_align.transcribe_blocos(WORK / "voice.mp3", "small"); base = vnc_align.transcribe_blocos(WORK / "voice.mp3", "base")
             print("VNC_ASR_TEXTO", " ".join(w["text"] for w in small))
-            ws, sm = vnc_align.align(canon, small, adur, pt_notation=pt_notation); report["asr_sem_contexto"] = True
+            ws, sm = vnc_align.align(canon, small, adur, pt_notation=pt_notation); report["asr_em_blocos"] = True
     wb, _ = vnc_align.align(canon, base, adur, strict=False, pt_notation=pt_notation)
     report["align"] = {**sm, "cross_check": vnc_align.cross_check(ws, wb)}
     if sm.get("trailing_interpolated"):   # final omitido pelo ASR: tempo MEDIDO na energia da voz, nao estimado
