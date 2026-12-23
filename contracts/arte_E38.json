@@ -4,7 +4,6 @@
  "quadro": "HISTÓRIAS DA BÍBLIA",
  "passagem": "Lucas 22:54-62",
  "passagem_em": "S03:Pedro",
- "selo_ate": "S02",
  "variacao": {
   "objeto_simbolo": "o canto do galo",
   "abertura": "rosto de Pedro com o nome atrás",
@@ -202,21 +201,27 @@
     ],
     [
      0.5,
-     0.5,
-     1.12
+     0.78,
+     1.03
     ],
     [
      0.5,
-     0.34,
-     1.3
+     0.335,
+     1.32
     ],
     [
      0.5,
      0.33,
-     1.36
+     1.38
+    ],
+    [
+     0.5,
+     0.33,
+     1.42
     ]
    ],
    "saida": "fusao",
+   "suave": true,
    "fogo": 0.25
   },
   "S04": {

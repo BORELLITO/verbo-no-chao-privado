@@ -16,3 +16,4 @@
 - v3 (2026-12-23): Som do galo, abertura de sombras (luz) e recorte por contorno (perto)
 - v4 (2026-12-23): Base da pintura sem corte visivel, forca do fogo por cena, linhas da capa configuraveis
 - v5 (2026-12-23): Luz com preto e branco: abre pintura escura sem lavar o fundo
+- v6 (2026-12-23): Legenda desde a primeira frase (selo abaixo dela) e camera suave por cena

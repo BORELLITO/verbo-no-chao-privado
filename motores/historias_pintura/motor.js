@@ -14,7 +14,7 @@ const cobre=c=>Math.max(1080/c.arqs.w,1330/c.arqs.h);
 function por(el,c,x,y,z,sx,sy){const s=cobre(c)*z,w=c.arqs.w*s,h=c.arqs.h*s;let l=sx-x*w,t=sy-y*h;l=C(l,1080-w,0);t=C(t,Math.min(0,1330-h),0);el.style.width=w+'px';el.style.height=h+'px';el.style.left=l+'px';el.style.top=t+'px'}
 window.quadro=t=>{const fl=1+.05*Math.sin(t*9)+.04*Math.sin(t*5.3);
  for(const o of CE){const {c,d,a,b,i}=o,ult=i==o.n-1,at=o.tr=='atravessar',ini=i?a-({atravessar:.9,vela:.02}[CE[i-1].tr]??.5):0,fim=b+(at?.35:o.tr=='vela'?0:.5);const vis=t>=ini-.02&&(ult||t<=fim);d.style.visibility=vis?'visible':'hidden';if(!vis)continue;const g=q=>d.querySelector(q),u=C((t-ini)/(b-ini)),e=R(t,a,b);
-  const z=at?Math.pow(R(t,b-1.0,b+.35),1.7):0,pt=c.pontos,n=pt.length-1,w=e*n,k=Math.min(n-1,Math.floor(w)),f=n?w-k:0,A=pt[Math.max(0,k)],B=pt[Math.max(0,k)+(n?1:0)],q=j=>L(A[j],B[j],n?f:0);
+  const z=at?Math.pow(R(t,b-1.0,b+.35),1.7):0,pt=c.pontos,n=pt.length-1,w=e*n,k=Math.min(n-1,Math.floor(w)),f0=n?w-k:0,f=c.suave?f0*f0*(3-2*f0):f0,A=pt[Math.max(0,k)],B=pt[Math.max(0,k)+(n?1:0)],q=j=>L(A[j],B[j],n?f:0);
   d.style.opacity=at||o.tr=='vela'?1:ult?1:1-R(t,b-.35,b+.5);const vem=i&&CE[i-1].tr=='atravessar'?L(1.35,1,R(t,ini,a+1.1)):1;
   por(g('.bg'),c,q(0),q(1),q(2)*vem*(1+z*1.2)*L(1,1.05,u),c.sx||540,c.sy||620);const F=g('.fg');
   if(F){const r=c.frente,m=L(r.z0??1,r.z1??1.1,e)*(1+z*7),s=cobre(c)*q(2)*m*vem;const ax=(r.ancora||A)[0],ay=(r.ancora||A)[1],sx=L(L(r.x0??540,r.x1??r.x0??540,e),r.passa??1080,z),sy=L(L(r.y0??620,r.y1??r.y0??620,e),900,z);F.style.width=c.arqs.w*s+'px';F.style.height=c.arqs.h*s+'px';F.style.left=sx-ax*c.arqs.w*s+'px';F.style.top=sy-ay*c.arqs.h*s+'px';

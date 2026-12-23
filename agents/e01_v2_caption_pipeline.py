@@ -311,6 +311,11 @@ def _split(raw: list[str]) -> tuple[float, list[str]] | None:
     return best
 
 
+def fim_de_frase(t: str) -> bool:
+    """Ponto final conta mesmo dentro de aspas ou parentese (“Nao o conheco.”)."""
+    return t.rstrip("”’\"')»")[-1:] in tuple(".?!")
+
+
 def cue_lines(words: list[dict[str, Any]]) -> list[str]:
     layout = _split([w["text"] for w in words])
     check(layout is not None, "caption:more_than_two_lines")
@@ -323,7 +328,7 @@ def _segment_cost(group: list[dict[str, Any]]) -> float:
     last = group[-1]["text"]
     key = last.lower().strip(",.?!:;")
     cost = 3.0 + (n - 5) ** 2
-    if last[-1] in ".?!":
+    if fim_de_frase(last):
         cost -= 10
     elif last[-1] in ",:;":
         cost -= 6
@@ -390,7 +395,7 @@ def _make_cues(words: list[dict[str, Any]],
                 continue
             if i > 0 and _is_no_split(words[i-1]["text"], words[i]["text"]):
                 continue
-            if any(w["text"][-1] in ".?!" for w in group[:-1]):
+            if any(fim_de_frase(w["text"]) for w in group[:-1]):
                 continue          # a caption never spans two sentences
             if group[-1]["end"] - group[0]["start"] > MAX_CUE_DURATION:
                 continue
@@ -454,7 +459,7 @@ def make_cues_from_plan(words: list[dict[str, Any]], plan: list[list[str]],
         group = words[i:i+n]
         i += n
         check(len({w["block"] for w in group}) == 1, "caption:plan_cue_spans_blocks")
-        check(not any(w["text"][-1] in ".?!" for w in group[:-1]),
+        check(not any(fim_de_frase(w["text"]) for w in group[:-1]),
               "caption:plan_cue_spans_two_sentences")
         check(group[-1]["end"] - group[0]["start"] <= MAX_CUE_DURATION,
               "caption:plan_cue_too_long")

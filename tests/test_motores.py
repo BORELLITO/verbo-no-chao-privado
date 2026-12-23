@@ -98,6 +98,10 @@ class Integracao(unittest.TestCase):
             (d / "episodes/E99.json").write_text(json.dumps({"id": "E99", "number": 5, "reference": "1 Samuel 17", "title_lines": ["x"]}), encoding="utf8")
             self.assertEqual(N.check(d), []); self.assertEqual(N.files("E99", d)["video"], "HDB 05 - TESTE.mp4"); self.assertEqual(N.next_number("HDB", d), 6)
 
+    def test_legenda_nao_junta_fala_entre_aspas_com_a_frase_seguinte(self):
+        from agents.e01_v2_caption_pipeline import fim_de_frase as f
+        self.assertTrue(f("conheço.”") and f("noite.") and f("aqui?")); self.assertFalse(f("depois,") or f("“Não"))
+
     def test_episodio_novo_nao_reprova_o_antigo(self):
         import shutil, tempfile
         with tempfile.TemporaryDirectory() as d:
