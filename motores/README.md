@@ -18,13 +18,15 @@
 1. Roteiro, teologia, revisão, música e voz: como em `docs/09` (nada mudou).
 2. Ler INSTRUCOES e MEMORIA do motor do quadro. Escrever `contracts/arte_<EP>.json` com `motor`, `quadro`, `variacao`, `obras`, `cenas`.
 3. `python -m motores.travas plano contracts/arte_<EP>.json` até PLANO_OK.
-4. Prévia (~4 min, sem vídeo): `run/arte.json` {"episode":"<EP>","only":"previa","nonce":".."}; `python tools/vnc_extrair_log.py <run_id>`: placas_0 = pinturas com grade; placas_1 = 36 quadros. Corrigir até ficar limpo.
+4. Prévia (~4 min, sem vídeo): `run/arte.json` {"episode":"<EP>","only":"previa","nonce":".."}; `python tools/vnc_extrair_log.py <run_id>`: placas_0 = pinturas com grade; placas_1 = 36 quadros; placas_2 = capa; placas_3 = recortes ampliados. Ler também os `VNC_MOTOR_AVISO` (logo apagada, legenda fora da área, cena parada). Corrigir até ficar limpo.
 5. Vídeo: `run/arte.json` {"episode":"<EP>","nonce":".."}. Sai com voz, trilha licenciada, efeitos, logo, final e QA de áudio.
 6. Olhar 3 quadros por segundo e só então entregar. Drive, docs/01 e FIM_OK como sempre.
 
 ## Travas (valem para os três)
 - **Motor do quadro obrigatório:** plano sem motor, ou com motor de outro quadro, não monta (`travas exigir`, primeiro passo do workflow).
 - **Contra montagem engessada:** compara movimento, passagem e ideias da `variacao` dentro do episódio e com os anteriores do mesmo quadro.
+- **Comparação só com o passado:** episódio novo nunca reprova um antigo aprovado.
+- **Medido na página antes de montar:** legenda até 2 linhas e acima dos botões; texto da capa dentro da área e sem cobrir o rosto.
 - **Desenho real nos testes:** `tests/test_motores_render.py` abre os três motores no Chrome a cada push.
 - Tempo sempre por palavra falada (`"S04:amor"`), nunca em segundos escritos à mão.
 - Legenda e tiras acima dos 380 px de baixo; logo oficial 210 px, y 105, 80%, nada fixo por baixo dela.

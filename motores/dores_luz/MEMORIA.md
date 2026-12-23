@@ -7,6 +7,9 @@
 - Névoa que acabava depois de 37 s e deixava emenda vertical; lua pintada de laranja como `janela` (parecia ovo): lua ou sol na pintura vai como `paisagem`.
 - Céu claro com luz plena estoura no branco e apaga a logo: usar `gama` 2 a 2,5 e `claro` [150,140,136] na cena final.
 - Primeira montagem do DORES 20: 12 de 12 cenas aproximavam e a passagem era sempre fusão. Ficou engessado; hoje a trava reprova.
+- Pintura inteira com zoom em 9 de 12 cenas: chapado, "cru". Hoje a pessoa vai em camada própria, na frente da luz.
+- "CHÃO" da logo sumia em céu claro: sombra suave fixa atrás da logo e aviso acima de 150 de brilho.
+- Contorno sem recorte fino deixou cabelo quadrado e halo escuro no braço: sempre ver placas_3.
 ## A observar no primeiro episódio inteiro
 - Se 60 s com uma cor só cansam. Recurso previsto: a luz recua depois do versículo e volta plena no fim.
 

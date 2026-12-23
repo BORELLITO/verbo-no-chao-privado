@@ -24,5 +24,9 @@
 - **Passagem (`entra`)**: `fusao`; `escuro` (o mundo apaga e sobra só o ponto de luz: antes do versículo ou de um momento pesado); `clarao` (a luz toma a tela: alívio, chegada). Usar pelo sentido, 2 ou 3 especiais por episódio.
 - **Câmera:** aproximar (`z0` < `z1`), afastar (`z0` > `z1`), lado (`dx`/`dy` na paisagem, `x1` na figura). A trava reprova 4 cenas seguidas iguais, um movimento em mais de 70% do vídeo ou uma passagem só.
 
+- **Profundidade (`perto`)**: contorno aproximado da pessoa na pintura (pontos 0 a 1, depois da `caixa`). O motor recorta, põe a luz atrás dela e a faz andar mais que o fundo (`prof`, padrão 2,1). `macio: true` para pintura quase preta. No máximo 2 paisagens sem `perto` por episódio.
+- `raios: 1`: raios suaves saindo da luz; só no versículo e nos momentos de alívio.
+- Conferir placas_3 da prévia (recortes ampliados): borda quadrada, halo escuro ou membro cortado = refazer o contorno ou tirar o `perto`. A figura cresce com `prof`: a cabeça não pode subir até a logo.
+
 ## Não fazer
 Segunda cor de destaque; cabeça atrás da logo; rosto ilegível de tão escuro (a prévia tem de ser lida no celular); prometer cura ou solução.

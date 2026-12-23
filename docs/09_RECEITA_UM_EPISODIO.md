@@ -7,7 +7,7 @@
 | 4 | `python -m agents.vnc_prevoice <EP>` até OK | local | pré-voz |
 | 5 | Voz: 1 geração (Johnes Bittar). No config: `audio_link_file`="run/audio_link_<EP>.txt" e `audio_sha256`="PREENCHER". Depois do link, `run/ingest_voice.json` {"episode":..} | conector ElevenLabs + push; o link é temporário e o repo é público | sha |
 | 6 | Plano do MOTOR do quadro em `contracts/arte_<EP>.json` (campos `motor`, `quadro`, `variacao`, `obras`, `cenas`): ler `motores/README.md` + INSTRUCOES e MEMORIA do motor | `python -m motores.travas plano contracts/arte_<EP>.json` = PLANO_OK (quadro certo, sem repetir episódio anterior, câmera e transições variadas) | licença no Commons (só links do Commons; museus: conferir à mão) |
-| 7 | Prévia (~4 min): `run/arte.json` {"episode":..,"only":"previa","nonce":..}; `python tools/vnc_extrair_log.py <run_id>`: placas_0 = pinturas com grade, placas_1 = 36 quadros, placas_2 = capa; ler os VNC_MOTOR_AVISO | push | obra repetida, licença |
+| 7 | Prévia (~4 min): `run/arte.json` {"episode":..,"only":"previa","nonce":..}; `python tools/vnc_extrair_log.py <run_id>`: placas_0 = pinturas com grade, placas_1 = 36 quadros, placas_2 = capa, placas_3 = recortes ampliados; ler os VNC_MOTOR_AVISO | push | obra repetida, licença |
 | 8 | Montagem: `run/arte.json` {"episode":..,"nonce":..}; extrair o log | push | QA de áudio; capa reprovada derruba o run |
 | 9 | Ver todos os quadros: `ffmpeg -i video.mp4 -vf "fps=1,scale=180:320,tile=8x4" quadros_%d.jpg` | local | cortes, pés, logo no rosto |
 | 10 | Entregar vídeo, capa e quadros no chat | | |
