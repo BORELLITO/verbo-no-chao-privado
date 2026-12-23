@@ -28,8 +28,13 @@ jobs:
           cfg = json.load(open("run/media.json"))
           for ep, run in cfg.get("runs", {}).items():
               assert ep.startswith("E") and str(run).isdigit()
-              subprocess.run(["gh", "run", "download", str(run), "-R", "${{ github.repository }}", "-n", "vnc-build", "-D", f"art/{ep}"], check=True)
-          if cfg.get("mode", "").endswith("_capa"):
+              subprocess.run(["gh", "run", "download", str(run), "-R", "${{ github.repository }}", "-n", cfg.get("artefato", "vnc-build"), "-D", f"art/{ep}"], check=True)
+          if cfg.get("mode", "").endswith("_capa") and cfg.get("artefato") == "arte-build":
+              # versao arte: a capa conferida fica no repo (publicacao/capas_arte/<EP>.jpg)
+              import os, shutil
+              for ep in cfg.get("episodes", []):
+                  os.makedirs(f"art/{ep}-capa", exist_ok=True); shutil.copy(f"publicacao/capas_arte/{ep}.jpg", f"art/{ep}-capa/vertical.jpg")
+          elif cfg.get("mode", "").endswith("_capa"):
               # capa pode vir de outro run (ex.: run so de capa): "runs_capa"; senao, do mesmo run do video
               for ep, run in (cfg.get("runs_capa") or cfg.get("runs", {})).items():
                   assert ep.startswith("E") and str(run).isdigit()
