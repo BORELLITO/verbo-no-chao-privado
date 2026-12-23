@@ -4,8 +4,9 @@ from motores.nucleo import arte as A
 
 
 def clarear(im, g):
-    """Abre as sombras de pintura muito escura (gama g < 1), sem estourar a luz nem mudar a cor."""
-    x = im.astype(np.float32) / 255; l = x.max(2, keepdims=True); return (255 * np.clip(x * np.clip(l, .02, 1) ** (g - 1), 0, 1)).astype(np.uint8)
+    """Abre pintura muito escura sem estourar a luz nem mudar a cor. g = gama (< 1 abre as sombras) ou [gama, preto, branco]: preto e branco esticam a luz e mantem o fundo escuro, sem lavar."""
+    g, p, b = g if isinstance(g, (list, tuple)) else (g, 0, 1)
+    x = im.astype(np.float32) / 255; l = x.max(2, keepdims=True); n = np.clip((l - p) / (b - p), 0, 1) ** g; return (255 * np.clip(x * n / np.clip(l, .02, 1), 0, 1)).astype(np.uint8)
 
 
 def preparar(plano, obra_path, d):
