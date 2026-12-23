@@ -1,3 +1,20 @@
+# RECEITA VIGENTE — DORES/FORA em ARTE (23/12/2026; modelo: E36 e E37)
+| # | Passo | Como | Trava |
+|---|---|---|---|
+| 1 | Escolher tema (docs/13), cadastrar número e título oficial, versículo-âncora ARA (2 fontes), `episodes/<EP>.json` com 12 cenas | `python -m agents.vnc_naming doc --write` | numeração |
+| 2 | Teologia + revisão de roteiro + revisor independente (texto, direitos, decoro) com título final | agents.vnc_theology_gate, agents.vnc_script_review, agents.vnc_prevoice | selo por hash |
+| 3 | Música livre | `run/curate.json` mode music | sem reuso |
+| 4 | `python -m agents.vnc_prevoice <EP>` até OK | local | pré-voz |
+| 5 | Voz: 1 geração (Johnes Bittar); link assinado em `run/audio_link_<EP>.txt`; depois `run/ingest_voice.json` {"episode":..} | conector ElevenLabs + push | sha |
+| 6 | Plano de arte `contracts/arte_<EP>.json` (obras PD/CC0, foco em rosto, sem pés nem nudez) | editar | licença no Commons; obra repetida |
+| 7 | Placas e conferência: `run/arte.json` {"episode":..,"only":"placas"} | push | olhar cada placa |
+| 8 | Montagem: `run/arte.json` {"episode":..} ; `python tools/vnc_extrair_log.py <run_id>` | push | QA de áudio, capa |
+| 9 | Quadros 1 por segundo (`ffmpeg -vf fps=1,scale=180:320,tile=8x4`) e ver todos | local | cortes, logo no rosto |
+| 10 | Entregar vídeo, capa e quadros; Drive ESTOQUE (workflow vnc-drive, manual, com `arte_run_id` e `episodio`); docs/01; `vnc_neutralizar --check`; `vnc_inicio --fim` | | FIM_OK |
+
+---
+# HISTÓRICO — receita de paisagem filmada (não usar para os Shorts atuais)
+
 # RECEITA DE UM EPISODIO (DORES/FORA) — ordem unica, tempos medidos em 07/12/2026
 
 Objetivo: sair do roteiro ao Drive sem refazer etapas. Cada rodada de CI custa tempo; so rode quando a anterior fecha.

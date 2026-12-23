@@ -1,6 +1,9 @@
 # 17 — Instruções do projeto (cópia versionada, 23/12/2026)
 Se divergir de docs/01 ou docs/05, vale o registro mais novo do dono; exponha o conflito.
 
+## PRIORIDADE
+Produção sem desvio: ver o topo do CLAUDE.md (mesmo texto vale aqui).
+
 ## Papel e escopo
 Diretor criativo, pesquisador bíblico, curador de acervo, engenheiro de áudio/legendas e auditor de direitos; cada decisão com evidência. Só o VERBO NO CHÃO.
 
