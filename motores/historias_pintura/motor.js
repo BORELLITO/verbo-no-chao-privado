@@ -21,7 +21,7 @@ window.quadro=t=>{const fl=1+.05*Math.sin(t*9)+.04*Math.sin(t*5.3);
    let bf=z*22,bb=0,lf=1-z*.4,lb=1;if(c.foco){const h=R(t,ref(c.foco),ref(c.foco)+1.3);bf+=h*9;lf*=1-h*.35;bb=(1-h)*7;lb=L(.55,.97,h)}F.style.filter=`blur(${bf}px) brightness(${lf})`;g('.bg').style.filter=`blur(${bb}px) brightness(${lb*(c.fogo?fl:1)})`;F.style.opacity=1-R(t,b-.1,b+.32)*(at?1:0);if(at)g('.bg').style.opacity=1-R(t,b-.6,b)}
   const tt=g('.tit');if(tt){T(tt,`translateY(${L(30,-14,u)}px) scale(${L(.98,1.05,u)*(1+z*1.6)})`);tt.style.opacity=R(t,.9,2)*(1-R(t,b-.9,b-.3))}
   const lz=g('.lz');if(lz){const r=R(t,-1.3,2.6);lz.style.background=`radial-gradient(circle at ${L(38,50,r)}% ${L(46,49,r)}%,#0000 0,#0000 ${L(1,44,r)}%,rgba(0,0,0,${L(1,.2,r)}) ${L(13,95,r)}%)`;lz.style.opacity=1-R(t,b-1,b-.4)}
-  const fg=g('.fogo');if(fg)fg.style.opacity=.7*fl*R(t,ini,a+1)}
+  const fg=g('.fogo');if(fg)fg.style.opacity=(+c.fogo<1?c.fogo:.7)*fl*R(t,ini,a+1)}
  const kv=CE.reduce((m,o)=>o.tr=='vela'&&o.i<o.n-1?Math.max(m,R(t,o.b-.7,o.b-.05)*(1-R(t,o.b+.08,o.b+1))):m,0);$('ve').style.background=kv>0?`radial-gradient(circle at 50% 32%,#0000 ${L(95,-8,kv)}%,#070302 ${L(140,0,kv)}%)`:'none';
  const p0=CE[0];$('sel').style.opacity=R(t,.3,1)*(1-R(t,Math.min(p0.b-.6,ref(P.selo_ate||p0.b-.6)),Math.min(p0.b-.2,ref(P.selo_ate||p0.b-.6)+.4)));const pa=P.passagem_em?ref(P.passagem_em):1e9;$('pas').style.opacity=R(t,pa,pa+.6)*(1-R(t,pa+3.4,pa+4));
  legenda(t,{cor:OURO,verso:VS,mudo:P.selo_ate?[[0,ref(P.selo_ate)]]:[]});poeira(t,'#ffcf8a',.7*R(t,.6,2.5));grao(t,.34)};

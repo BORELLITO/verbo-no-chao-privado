@@ -7,4 +7,4 @@ def plano_capa(plano, cfg):
     if c.get("frente"): c["frente"] = {**c["frente"], "y0": 740, "y1": 740, **((k.get("ajuste") or {}).get("frente") or {})}   # rosto acima do titulo
     for x in ("foco", "harpa", "fogo", "verso"): c.pop(x, None)
     return {"motor": plano["motor"], "obras": plano["obras"], "passagem": "", "cenas": {"S01": c},
-            "capa_texto": {"quadro": f"HISTÓRIAS DA BÍBLIA · EPISÓDIO {cfg['number']}", "linhas": cfg["title_lines"], "ref": cfg["reference"]}}
+            "capa_texto": {"quadro": f"HISTÓRIAS DA BÍBLIA · EPISÓDIO {cfg['number']}", "linhas": k.get("linhas") or cfg["title_lines"], "ref": cfg["reference"]}}
