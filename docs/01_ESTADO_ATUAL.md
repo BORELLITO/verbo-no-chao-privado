@@ -10,7 +10,7 @@
 | Quadro | Motor | Episódio inteiro | Capa | Situação |
 |---|---|---|---|---|
 | FORA DO CONTEXTO | `fora_mesa` | FORA 17 (RAIZ DE TODO MAL?) | pronta | APROVADO pelo dono (16:17) |
-| DORES DA VIDA | `dores_luz` | DORES 20 (O SENHOR É O MEU PASTOR) | pronta | remontado com câmera e passagens variadas; AGUARDA o dono |
+| DORES DA VIDA | `dores_luz` | DORES 20 (O SENHOR É O MEU PASTOR) | pronta | remontado com câmera e passagens variadas (run 51436012923, artefato até 26/12); AGUARDA o dono |
 | HISTÓRIAS DA BÍBLIA | `historias_pintura` | nenhum ainda | pronta (testada no trecho aprovado) | motor testado; falta o primeiro episódio inteiro |
 
 ## 3. Estoque (Drive ESTOQUE, não publicado)
