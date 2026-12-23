@@ -115,19 +115,6 @@
     0.85
    ]
   },
-  "E34-friedrich-tetschen": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Friedrich_Tetschener_Altar_1808.jpg?width=3000",
-   "titulo": "A cruz na montanha (Retábulo de Tetschen)",
-   "autor": "Caspar David Friedrich",
-   "lic": "Public domain",
-   "foco": [
-    0.55,
-    0.35
-   ],
-   "id_fonte": "Friedrich Tetschener Altar 1808.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Friedrich_Tetschener_Altar_1808.jpg"
-  },
   "E34-church-tempestade": {
    "fonte": "cleveland",
    "url": "https://openaccess-cdn.clevelandart.org/1969.52/1969.52_print.jpg",
@@ -255,6 +242,19 @@
    ],
    "id_fonte": "1924.195",
    "pagina": "https://www.clevelandart.org/art/1924.195"
+  },
+  "E34-rembrandt-galileia": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg?width=3000",
+   "titulo": "Cristo na tempestade no mar da Galileia",
+   "autor": "Rembrandt",
+   "lic": "Public domain",
+   "foco": [
+    0.45,
+    0.45
+   ],
+   "id_fonte": "Rembrandt Christ in the Storm on the Lake of Galilee.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg"
   }
  },
  "cenas": {
@@ -295,8 +295,8 @@
   ],
   "S06": [
    {
-    "obra": "E34-friedrich-tetschen",
-    "mov": "tilt"
+    "obra": "E34-rembrandt-galileia",
+    "mov": "push"
    }
   ],
   "S07": [
@@ -347,7 +347,7 @@
   ]
  },
  "capa": {
-  "top": "E34-friedrich-tetschen"
+  "top": "E34-rembrandt-galileia"
  },
  "reservas": {
   "E34-church-crepusculo": {
