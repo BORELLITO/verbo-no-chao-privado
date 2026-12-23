@@ -3,14 +3,16 @@
 |---|---|---|---|
 | 1 | Escolher tema (docs/13), cadastrar número e título oficial, versículo-âncora ARA (2 fontes), `episodes/<EP>.json` com 12 cenas | `python -m agents.vnc_naming doc --write` | numeração |
 | 2 | Teologia + revisão de roteiro + revisor independente (texto, direitos, decoro) com título final | agents.vnc_theology_gate, agents.vnc_script_review, agents.vnc_prevoice | selo por hash |
-| 3 | Música livre | `run/curate.json` mode music | sem reuso |
+| 3 | Música livre: `music_page` no config; `run/curate.json` {"episode":..,"mode":"music","nonce":..} | push | sem reuso |
 | 4 | `python -m agents.vnc_prevoice <EP>` até OK | local | pré-voz |
-| 5 | Voz: 1 geração (Johnes Bittar); link assinado em `run/audio_link_<EP>.txt`; depois `run/ingest_voice.json` {"episode":..} | conector ElevenLabs + push | sha |
-| 6 | Plano de arte `contracts/arte_<EP>.json` (obras PD/CC0, foco em rosto, sem pés nem nudez) | editar | licença no Commons; obra repetida |
-| 7 | Placas e conferência: `run/arte.json` {"episode":..,"only":"placas"} | push | olhar cada placa |
-| 8 | Montagem: `run/arte.json` {"episode":..} ; `python tools/vnc_extrair_log.py <run_id>` | push | QA de áudio, capa |
-| 9 | Quadros 1 por segundo (`ffmpeg -vf fps=1,scale=180:320,tile=8x4`) e ver todos | local | cortes, logo no rosto |
-| 10 | Entregar vídeo, capa e quadros; Drive ESTOQUE (workflow vnc-drive, manual, com `arte_run_id` e `episodio`); docs/01; `vnc_neutralizar --check`; `vnc_inicio --fim` | | FIM_OK |
+| 5 | Voz: 1 geração (Johnes Bittar). No config: `audio_link_file`="run/audio_link_<EP>.txt" e `audio_sha256`="PREENCHER". Depois do link, `run/ingest_voice.json` {"episode":..} | conector ElevenLabs + push; o link é temporário e o repo é público | sha |
+| 6 | Plano de arte `contracts/arte_<EP>.json` (obras PD/CC0, foco em rosto, sem pés nem nudez) | editar | licença no Commons (só links do Commons; museus: conferir à mão) |
+| 7 | Placas: `run/arte.json` {"episode":..,"only":"placas","nonce":..}; `python tools/vnc_extrair_log.py <run_id>` e olhar cada placa | push | obra repetida, licença |
+| 8 | Montagem: `run/arte.json` {"episode":..,"nonce":..}; extrair o log | push | QA de áudio. ATENÇÃO: a capa não derruba o run; procurar `VNC_COVER_GATE OK` |
+| 9 | Ver todos os quadros: `ffmpeg -i video.mp4 -vf "fps=1,scale=180:320,tile=8x4" quadros_%d.jpg` | local | cortes, pés, logo no rosto |
+| 10 | Entregar vídeo, capa e quadros no chat | | |
+| 11 | Drive ESTOQUE: `gh api -X POST repos/BORELLITO/verbo-no-chao-privado/actions/workflows/vnc-drive.yml/dispatches -f ref=main -f "inputs[run_id]=<run arte>" -f "inputs[arte_run_id]=<run arte>" -f "inputs[episodio]=<EP>"` (um por vez: a fila descarta pendentes). Artefato dura 3 dias | conferir na pasta: vídeo, srt, capa e LEGENDAS | pasta completa |
+| 12 | docs/01; `vnc_neutralizar --check`; `vnc_inicio --fim` | | FIM_OK |
 
 ---
 # HISTÓRICO — receita de paisagem filmada (não usar para os Shorts atuais)

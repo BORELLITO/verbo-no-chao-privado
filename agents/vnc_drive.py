@@ -139,6 +139,9 @@ def main_arte(ep, build_dir, cover_dir):
     for k, f in src.items():
         if f.exists() and f.stat().st_size > 0: rc(["copyto", str(f), f"gd:{path}/{nm[k]}"], env); sent.append(nm[k])
     nomes = [d["Name"] for d in json.loads(rc(["lsjson", f"gd:{path}"], env) or "[]")]
+    if p["files"]["posting"] not in nomes:   # legendas de postagem acompanham o episodio no ESTOQUE; nunca sobrescreve a existente
+        tmp = Path("/tmp/posting.txt"); tmp.write_text(posting_text(cfg, p), encoding="utf8")
+        rc(["copyto", str(tmp), f"gd:{path}/{p['files']['posting']}"], env); sent.append(p["files"]["posting"]); nomes.append(p["files"]["posting"])
     print("VNC_DRIVE_ARTE_OK", json.dumps({"enviados": sent, "pasta_agora": nomes}, ensure_ascii=False))
     parent = f"gd:{ROOT_NAME}/{ESTOQUE}/{p['quadro']}"
     ids = {d["Name"]: d["ID"] for d in json.loads(rc(["lsjson", "--dirs-only", parent], env) or "[]")}

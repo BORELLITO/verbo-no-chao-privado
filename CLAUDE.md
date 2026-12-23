@@ -2,7 +2,7 @@
 1. Uma entrega de produção por vez, até o fim: roteiro → revisão → voz → arte → conferência → Drive ESTOQUE → docs/01. Receita única: `docs/09_RECEITA_UM_EPISODIO.md` (seção ARTE).
 2. Não iniciar auditoria, ferramenta, motor ou reorganização nova sem pedido do dono ou bloqueio real da produção. Ideia boa vira 1 linha em docs/01, não desvio.
 3. Padrão atual dos Shorts: gravuras e pinturas PD/CC0, 2.5D (não usar a receita de paisagem filmada).
-4. Postagem SUSPENSA desde 23/12 06:37 até o dono dizer "pode agendar". Aprovar vídeo ou grade não libera.
+4. Postagem SUSPENSA desde 23/12 06:37 até o dono liberar de forma explícita. Aprovar vídeo ou grade não libera.
 5. Grade 24–30/12 aprovada (docs/14); ORANDO fora da grade.
 
 # PASSO 0 (sempre, antes de tudo): ler memória e instruções do projeto (ficam fora do repo) e rodar `python tools/vnc_inicio.py`. No fim de toda produção: atualizar docs/01 + memória/instruções (se houver regra nova), `python tools/vnc_neutralizar.py`, push e `python tools/vnc_inicio.py --fim` (deve dar FIM_OK). Nunca deixar estado, instruções ou memória desatualizados.
