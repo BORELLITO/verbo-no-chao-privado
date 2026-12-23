@@ -1,0 +1,42 @@
+{
+ "episode": "E36",
+ "protocolo": "v2",
+ "roteiro_sha": "be0811d512ca9eaa",
+ "cenas_sha": {
+  "S01": "c04b099e142a",
+  "S02": "7e71aed63fd1",
+  "S03": "09e58b0bc2e5",
+  "S04": "ca7a4323b6b9",
+  "S05": "cd0dfbefcfed",
+  "S06": "99ef57564147",
+  "S07": "8e0c7fc49e6d",
+  "S08": "ea9752f8140b",
+  "S09": "700af7923cc3",
+  "S10": "149932275499",
+  "S11": "eaad10d599f4",
+  "S12": "1b669e8e8887"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Salmos 23:1",
+  "texto": "O Senhor é o meu pastor; nada me faltará.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/sl/23"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S03",
+   "texto": "Salmos vinte e três, versículo um: O Senhor é o meu pastor; nada me faltará.",
+   "conferida": true
+  },
+  {
+   "cena": "S01",
+   "texto": "Você acorda cansado, e parece que nunca é suficiente?",
+   "conferida": true
+  }
+ ],
+ "nota": "Ajustes do revisor aplicados em S08, S10 e S12 antes do hash."
+}

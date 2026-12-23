@@ -1,0 +1,231 @@
+{
+ "id": "E36",
+ "number": 20,
+ "title_lines": [
+  "O Senhor é",
+  "o meu",
+  "pastor"
+ ],
+ "reference": "Salmos 23:1",
+ "timing": "whisper",
+ "music_page": "https://mixkit.co/free-stock-music/nature-s-fabric/",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Onde você precisa de descanso?\\NConte nos comentários."
+ ],
+ "posting": {
+  "hook": "Você acorda cansado, e parece que nunca é suficiente?",
+  "resumo": "O Salmo 23 não promete um caminho sem vale: mostra um pastor que conduz e acompanha.",
+  "pergunta": "Onde você precisa de descanso hoje?",
+  "hashtags": [
+   "#doresdavida",
+   "#salmo23",
+   "#palavradedeus",
+   "#fé"
+  ],
+  "emoji": "🙏",
+  "ponte": "O Salmo 23 não promete um caminho sem vale: mostra um pastor que conduz e acompanha.",
+  "chamada": "Compartilhe com alguém que precisa ouvir isso."
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e36_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E36.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Salmos 23:1",
+  "texto": "O Senhor é o meu pastor; nada me faltará.",
+  "traducao": "ARA"
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Você acorda cansado, e parece que nunca é suficiente?",
+   "visual": {
+    "meaning": "pessoa exausta",
+    "meaning_en": "pessoa exausta",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "A conta não fecha, o corpo pesa, e a cabeça não desliga.",
+   "visual": {
+    "meaning": "preocupação à noite",
+    "meaning_en": "preocupação à noite",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Salmos vinte e três, versículo um: O Senhor é o meu pastor; nada me faltará.",
+   "visual": {
+    "meaning": "pastor com rebanho",
+    "meaning_en": "pastor com rebanho",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Isso não quer dizer que você vai ter tudo o que deseja.",
+   "visual": {
+    "meaning": "mesa simples",
+    "meaning_en": "mesa simples",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "O salmo é atribuído a Davi, que cuidou de ovelhas e conhecia o perigo.",
+   "visual": {
+    "meaning": "Davi pastor",
+    "meaning_en": "Davi pastor",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Ele diz que o pastor leva a pastos verdes e águas de descanso.",
+   "visual": {
+    "meaning": "pasto e águas",
+    "meaning_en": "pasto e águas",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Mas o mesmo salmo também fala de um vale escuro no caminho.",
+   "visual": {
+    "meaning": "vale escuro",
+    "meaning_en": "vale escuro",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "application",
+   "text": "A força do salmo não está num caminho sem vale. Está em não andar sozinho.",
+   "visual": {
+    "meaning": "pastor conduz ovelha",
+    "meaning_en": "pastor conduz ovelha",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Senhor, eu estou cansado. Conduz-me ao descanso.",
+   "visual": {
+    "meaning": "oração",
+    "meaning_en": "oração",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Hoje, se puder, faça uma pausa, sem culpa.",
+   "visual": {
+    "meaning": "descanso à sombra",
+    "meaning_en": "descanso à sombra",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "E, se o peso continuar, converse com alguém de confiança.",
+   "visual": {
+    "meaning": "duas pessoas conversando",
+    "meaning_en": "duas pessoas conversando",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Você não precisa enxergar o caminho inteiro. O pastor vai com você.",
+   "visual": {
+    "meaning": "rebanho ao entardecer",
+    "meaning_en": "rebanho ao entardecer",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ]
+}

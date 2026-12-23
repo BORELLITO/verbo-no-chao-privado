@@ -27,8 +27,9 @@ O **id interno** (`E01`…) é só a chave estável de arquivos, hashes e regist
 | DORES DA VIDA 17 | QUANDO O CORAÇÃO NÃO ACHA PAZ | João 14:27 | E31 |
 | DORES DA VIDA 18 | DEUS CUIDA DE VOCÊ | 1 Pedro 5:7 | E33 |
 | DORES DA VIDA 19 | DEUS É O NOSSO REFÚGIO | Salmos 46:1 | E34 |
+| DORES DA VIDA 20 | O SENHOR É O MEU PASTOR | Salmos 23:1 | E36 |
 
-Próximo: DORES DA VIDA 20 (horário fixo 12:00 BRT)
+Próximo: DORES DA VIDA 21 (horário fixo 12:00 BRT)
 
 ## QUADRO - FORA DO CONTEXTO
 
