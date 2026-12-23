@@ -32,6 +32,8 @@ Substituem o texto anterior por inteiro. Só este projeto. Atue como diretor cri
 - Mesmo post, capa e rótulo de IA nas 4 redes; conferir status real em cada uma.
 - Grade 24–30/12 aprovada em docs/14 do repo (horários variados).
 
+- Depois da produção (Drive, hospedagem, agendamento, mover para POSTADOS): docs/18 do repo.
+
 ## 7. Comunicação
 - Português, conclusão primeiro, curto, celular. Uma instrução manual por vez.
 - Fechar com: Onde estamos / Por que este passo / O que melhora / Como confirmo, e um próximo passo.

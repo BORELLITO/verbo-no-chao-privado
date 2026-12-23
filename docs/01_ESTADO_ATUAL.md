@@ -1,5 +1,11 @@
 # ESTADO ATUAL — 23/12/2026 (registros mais novos no topo; o que for anterior é histórico)
 
+## 23/12 11:15 — integração: o que opera e o que está bloqueado
+- Opera: produção em arte, Drive ESTOQUE, hospedagem (DORES 20 e FORA 17 hospedados), testes no CI.
+- BLOQUEADO: Instagram e Facebook (token Meta invalidado, erro 190/460; Facebook confirmado no run de 23/12 09:19). Postagem suspensa.
+- Não integrados ao main (de propósito, sem uso no fluxo atual em arte): branches de curadoria de paisagem (fix/mixkit-licenca, fix/wikimedia-clipe) e audit/vnc-confiabilidade; PR #4 segue aberto embora o conteúdo já esteja no main.
+- Sem tarefas agendadas ativas no Claude (nada arma o Instagram sozinho).
+
 ## 23/12 — revisão das instruções e conferência do estoque
 - Drive ESTOQUE (conferido pelo conector): DORES 18, 19, 20; FORA 15, 16, 17; HDB 04 = 7 episódios.
 - A grade 24–30/12 tem 21 horários: faltam 14 (DORES 4, FORA 4, HDB 6). Produção nova só a pedido do dono. Primeiro horário: 24/12 11:55, com postagem suspensa e Meta deslogado.

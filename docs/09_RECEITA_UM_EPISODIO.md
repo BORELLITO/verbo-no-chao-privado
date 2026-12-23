@@ -12,7 +12,8 @@
 | 9 | Ver todos os quadros: `ffmpeg -i video.mp4 -vf "fps=1,scale=180:320,tile=8x4" quadros_%d.jpg` | local | cortes, pés, logo no rosto |
 | 10 | Entregar vídeo, capa e quadros no chat | | |
 | 11 | Drive ESTOQUE: `gh api -X POST repos/BORELLITO/verbo-no-chao-privado/actions/workflows/vnc-drive.yml/dispatches -f ref=main -f "inputs[run_id]=<run arte>" -f "inputs[arte_run_id]=<run arte>" -f "inputs[episodio]=<EP>"` (um por vez: a fila descarta pendentes). Artefato dura 3 dias | conferir na pasta: vídeo, srt, capa e LEGENDAS | pasta completa |
-| 12 | docs/01; `vnc_neutralizar --check`; `vnc_inicio --fim` | | FIM_OK |
+| 12 | Hospedar e depois agendar/mover: `docs/18_OPERACAO_POS_PRODUCAO.md` (artefato expira em 3 dias) | | |
+| 13 | docs/01; `vnc_neutralizar --check`; `vnc_inicio --fim` | | FIM_OK |
 
 ---
 # HISTÓRICO — receita de paisagem filmada (não usar para os Shorts atuais)

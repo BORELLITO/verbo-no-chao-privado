@@ -31,5 +31,7 @@ Não precisa ler os `docs/*.md` antigos (PHASE_*, PILOT_*, E01_* em `docs/arquiv
 Grade de 24–30/12 aprovada pelo dono (docs/14); nesses dias ela vale no lugar dos horários fixos.
 Travas, camadas e pendências: `docs/14_INTEGRACAO_MASTER.md`.
 
+Depois da produção (Drive, hospedagem, redes, POSTADOS): `docs/18_OPERACAO_POS_PRODUCAO.md`.
+
 ## Nunca
 Tocar em outros projetos do dono (imóveis, CAPTAPRONTO, Because Of This, Corte Fino, VACINA 01); resolver CAPTCHA; digitar senha; regenerar voz sem o checklist de `02`; afrouxar o portão de tipografia; forjar registro de revisão; mover/apagar a voz para burlar o bloqueio.

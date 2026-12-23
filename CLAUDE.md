@@ -4,6 +4,7 @@
 3. Padrão atual dos Shorts: gravuras e pinturas PD/CC0, 2.5D (não usar a receita de paisagem filmada).
 4. Postagem SUSPENSA desde 23/12 06:37 até o dono liberar de forma explícita. Aprovar vídeo ou grade não libera.
 5. Grade 24–30/12 aprovada (docs/14); ORANDO fora da grade.
+6. Depois de produzir (Drive, hospedagem, agendamento, POSTADOS): `docs/18_OPERACAO_POS_PRODUCAO.md`.
 
 # PASSO 0 (sempre, antes de tudo): ler memória e instruções do projeto (ficam fora do repo) e rodar `python tools/vnc_inicio.py`. No fim de toda produção: atualizar docs/01 + memória/instruções (se houver regra nova), `python tools/vnc_neutralizar.py`, push e `python tools/vnc_inicio.py --fim` (deve dar FIM_OK). Nunca deixar estado, instruções ou memória desatualizados.
 
