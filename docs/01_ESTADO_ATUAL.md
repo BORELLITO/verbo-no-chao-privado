@@ -1,5 +1,10 @@
 # ESTADO ATUAL — 23/12/2026 (registros mais novos no topo; o que for anterior é histórico)
 
+## 23/12 13:50 — dono: SEM chave da Meta; postar pelo navegador. Conferência das redes (só leitura)
+- Decisão do dono: não haverá IG_TOKEN novo. Instagram e Facebook passam a ser pelo navegador. Isso não libera data nem vídeo: postagem segue suspensa até liberação específica.
+- Fato: até aqui Instagram e Facebook iam pela API; só YouTube e TikTok pelo navegador (fetch do Cloudinary + DataTransfer). Instagram/Facebook web bloquearam esse fetch (25/11) e o upload de arquivo pelo Chrome aceita no máximo 3,8 MB. Saída: o Claude preenche tudo e o dono seleciona o arquivo na janela do PC. Agendamento pela web do Instagram: NÃO VERIFICADO.
+- Contagem: YouTube 39 Shorts públicos (+3 privados: FORA 15, DORES 18, FORA 16; + 1 longo), TikTok 39, Instagram 38, Facebook 38 Reels (só contagem). Instagram sem ORANDO 4 e 5; TikTok sem ORANDO 4. Nenhum agendado no YouTube e TikTok. Agendados no Instagram/Facebook: NÃO VERIFICADO na web.
+
 ## 23/12 — LOGINS CONFERIDOS no Chrome do PC (só leitura)
 - Logados em VERBO NO CHÃO: Instagram (@verbonochao), YouTube Studio e TikTok Studio. Facebook na conta do dono, com a Página VERBO NO CHÃO visível. Substitui o aviso anterior de Facebook deslogado e Instagram pedindo senha.
 - Cuidado: o Meta Business Suite abre em outra marca do dono; não operar por lá sem trocar o ativo. O navegador interno do app do Claude segue deslogado no Facebook (usar o Chrome).
