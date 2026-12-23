@@ -28,23 +28,27 @@ def pluck(f,d=3.):
 nt=lambda m:440*2**((m-69)/12)
 def out(name,o,vo=None):
     if vo is not None:
-        e=np.sqrt(np.maximum(lp(vo**2,4),0)); du=1-.45*np.clip(e/.06,0,1); o=o*du[:,None]+vo[:,None]
-    n=len(o);f=np.minimum(1,(n-np.arange(n))/(.7*SR));o*=f[:,None]; o=np.tanh(o/ max(np.abs(o).max(),1e-6)*1.05)*.88
-    (o.astype(np.float32)).tofile(name+'.f32'); subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i',name+'.f32','-af','loudnorm=I=-15:TP=-1.5:LRA=11','-ar','48000',name+'.wav'],check=True)
+        e=np.sqrt(np.maximum(lp(vo**2,4),0)); act=e>.03; du=1-.6*np.clip(e/.05,0,1); o=o*du[:,None]
+        d=lambda x:20*np.log10(np.sqrt((x**2).mean())+1e-9); g=10**((d(vo[act])-17-d(o[act].mean(1)))/20); o*=min(1.6,g)
+        print(name,'voz acima do fundo na fala: %.1f dB'%(d(vo[act])-d(o[act].mean(1)))); o=o+vo[:,None]
+    n=len(o);o*=np.minimum(1,(n-np.arange(n))/(.7*SR))[:,None]; o*=.7/np.abs(o).max()
+    o.astype(np.float32).tofile(name+'.f32'); b=['ffmpeg','-hide_banner','-y','-f','f32le','-ar',str(SR),'-ac','2','-i',name+'.f32']
+    x=subprocess.run(b+['-af','ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr.split('Summary:')[1]; I=float(x.split('I:')[1].split()[0]); G=-15.5-I
+    subprocess.run(b+['-af',f'volume={G}dB,alimiter=limit=0.8:level=false:attack=2:release=60','-c:a','pcm_s24le','-ar','48000',name+'.wav'],check=True,capture_output=True)
 V='/home/claude/verbo-no-chao-privado/assets/voice/'
-T=16.2;v=vz(V+'E36.mp3',T);v[int(15.6*SR):]=0;v/=np.abs(v).max()/.8;o=np.zeros((len(v),2)); w=np.stack([lp(r.normal(0,1,len(v)),420) for _ in (0,1)],1);o+=w*.05
+T=17.;v=vz(V+'E36.mp3',T);v[int(15.6*SR):]=0;v/=np.abs(v).max()/.8;o=np.zeros((len(v),2)); w=np.stack([lp(r.normal(0,1,len(v)),420) for _ in (0,1)],1);o+=w*.05
 mixp(o,rev(pad([nt(38),nt(45),nt(53)],9.6)),0,.2);mixp(o,rev(pad([nt(34),nt(41),nt(50),nt(57)],8,2.2)),8.2,.2);mixp(o,rev(pad([nt(65),nt(69),nt(74)],5,2.4,1.5)),11.2,.12);add(o,boom(),.05,.22);add(o,whoosh(1.6,120,900),3.2,.2);add(o,whoosh(1.8,120,1100),8.1,.2);add(o,boom(),11.8,.2);out('a_d',o,v)
-T=18.2;v=vz(V+'E37.mp3',T);v[int(17.75*SR):]=0;v/=np.abs(v).max()/.8;o=np.zeros((len(v),2));o+=np.stack([lp(r.normal(0,1,len(v)),600) for _ in (0,1)],1)*.02
-for t,p in ((.05,-.4),(.85,.4),(1.45,-.3),(7.3,.4)): add(o,hit(),t+.12,.34,p)
-add(o,hit(),15.1,.6);add(o,boom(),15.1,.24);add(o,pen(.8),2.6,.11);[add(o,pen(.28),5.55+i*.32,.16) for i in range(3)];add(o,pen(.8),10.7,.08)
-for t,d in ((4.7,.7),(6.65,.8),(10.1,.75),(13.6,.85)): add(o,whoosh(d),t,.3)
+T=19.8;v=vz(V+'E37.mp3',T);v[int(19.25*SR):]=0;v/=np.abs(v).max()/.8;o=np.zeros((len(v),2));o+=np.stack([lp(r.normal(0,1,len(v)),600) for _ in (0,1)],1)*.02
+for t,p in ((0,-.4),(.8,.4),(1.46,-.3),(8.4,.4),(14.85,-.3)): add(o,hit(),t+.12,.34,p)
+add(o,hit(),15.55,.6);add(o,boom(),15.55,.24);add(o,whoosh(.5),14.35,.2);add(o,pen(.8),16.97,.1);add(o,pen(.8),2.75,.11);[add(o,pen(.28),5.5+i*.32,.16) for i in range(3)];add(o,pen(.5),11,.09)
+for t,d in ((6.55,.75),(13.55,.75)): add(o,whoosh(d),t,.3)
 q=60/92 # pulso discreto
-for i in range(int(15/q)):
+for i in range(int(18/q)):
     n=int(.3*SR);t=np.arange(n)/SR
     if i%4 in(0,3): add(o,np.sin(2*np.pi*(52*t+1.5*(1-np.exp(-t*40))))*np.exp(-t*14),i*q,.2)
     add(o,rev(np.stack([pluck(nt([50,57,53,57,50,57,55,57][i%8]),1.2)]*2,1))[:,0],i*q,.10,.3)
 out('a_f',o,v)
-T=13.4;o=np.zeros((int(T*SR),2));o+=np.stack([lp(r.normal(0,1,len(o)),300) for _ in (0,1)],1)*.05;add(o,boom(),.4,.6);add(o,boom(),2.4,.5);mixp(o,rev(pad([nt(38),nt(45),nt(50)],7.5)),0,.34);x=whoosh(1.7,150,3000);add(o,x,4.7,.55);add(o,boom(),6.1,.6);mixp(o,rev(pad([nt(38),nt(45),nt(53),nt(57)],7.2,1)),6.1,.26)
+T=14.;o=np.zeros((int(T*SR),2));o+=np.stack([lp(r.normal(0,1,len(o)),300) for _ in (0,1)],1)*.05;add(o,boom(),.02,.6);add(o,boom(),1.4,.5);mixp(o,rev(pad([nt(38),nt(45),nt(50)],7.5)),0,.34);x=whoosh(1.7,150,3000);add(o,x,4.7,.55);add(o,boom(),6.1,.6);mixp(o,rev(pad([nt(38),nt(45),nt(53),nt(57)],7.2,1)),6.1,.26)
 h=np.zeros_like(o)
 for i,m in enumerate([50,57,62,65,69,65,62,57,48,55,60,64,67,64,60,55,46,53,58,62,65]): add(h,pluck(nt(m)),6.7+i*.3,.3,((i%5)-2)*.2)
 o+=h*.7+rev(h)*.5;c=np.zeros(len(o));ix=r.integers(int(6*SR),len(o)-200,150);c[ix]=r.uniform(.2,1,150);o+=bp(np.convolve(c,np.exp(-np.arange(150)/18))[:len(o)],1200,6000)[:,None]*.25;out('a_h',o)

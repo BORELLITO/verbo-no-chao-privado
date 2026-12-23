@@ -1,5 +1,5 @@
 # 19 - Referências de montagem e identidade dos 3 quadros (23/12/2026)
-**Estado: PROPOSTA V2, em avaliação pelo dono. A V1 (cor de fundo + legenda diferente) foi REPROVADA em 23/12 14:17.** O motor em produção não mudou.
+**Estado: PROPOSTA V3 (V2 revisada), em avaliação pelo dono. A V1 (cor de fundo + legenda diferente) foi REPROVADA em 23/12 14:17.** O motor em produção não mudou.
 
 ## Referências assistidas (quadros amostrados a cada 1 a 1,5 s; trocas = mudanças bruscas entre amostras, número aproximado)
 | Referência | O que foi visto | Usar em |
@@ -22,6 +22,20 @@ Usar o raciocínio de montagem, nunca copiar arte, marca, música ou layout.
 
 ## Variação obrigatória
 A política de conteúdo inautêntico do YouTube cita vídeos que parecem feitos por modelo, com pouca variação (support.google.com/youtube/answer/1311392). Fixo por quadro: gramática, tipografia, paleta. Varia por episódio: objeto-símbolo, abertura, ordem das composições, transição principal e virada.
+
+## Revisão rigorosa (23/12, tarde): erros da V2 e correções na V3
+| Erro | Correção (vale para a produção) |
+|---|---|
+| Frase final do FORA mantinha "A RAIZ DE TODO MAL", contra o próprio versículo | Fecha igual ao texto: "O AMOR DO DINHEIRO É RAIZ DE TODOS OS MALES" |
+| Voz do FORA cortada no meio da frase | Trecho termina no fim da fala |
+| Legenda com tempo estimado (erro de até 0,62 s) | Tempo real por palavra |
+| Legenda do FORA e do HISTÓRIAS na área dos botões das redes | Tudo acima dos 380 px de baixo |
+| Verso do FORA sem palavra falada em destaque | Karaokê dentro da página |
+| Logo menor e recolorido; cabeças atrás do logo | Logo oficial 210 px, y 105, 80%; versão clara em fundo escuro; cabeças abaixo do logo (exceto a passagem rápida da câmera) |
+| Fonte da legenda mudava por quadro | Atkinson na narração; serifada só no texto bíblico |
+| Voz passava por saturação | Voz limpa; fundo 17 dB abaixo na fala |
+| HISTÓRIAS abria em preto | Rosto visível desde o primeiro quadro |
+| Borda de escudo parecia asa em Davi | Recorte corrigido |
 
 ## Protótipo
 Fontes em `prototipos/identidade_v2/` (mídia fora do repositório). Limites conhecidos: usou quadros de vídeos prontos com a legenda antiga retirada; na produção, usar o arquivo original da obra.

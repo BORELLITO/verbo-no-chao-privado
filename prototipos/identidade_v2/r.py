@@ -1,8 +1,8 @@
 import sys,subprocess
 from playwright.sync_api import sync_playwright
-D={'d':16.2,'f':18.2,'h':13.4}
+D={'d':17,'f':19.8,'h':14}
 with sync_playwright() as p:
-    b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--allow-file-access-from-files']); g=b.new_page(viewport={'width':1080,'height':1920}); g.on('pageerror',lambda e:print('ERR',e)); g.goto('file:///tmp/pv2/i.html'); g.wait_for_timeout(1200)
+    b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--allow-file-access-from-files']); g=b.new_page(viewport={'width':1080,'height':1920}); g.on('pageerror',lambda e:print('ERR',e)); g.goto('file:///tmp/pv2/i2.html'); g.wait_for_timeout(1200)
     if sys.argv[1]=='still':
         for a in sys.argv[2:]:
             q,t=a[0],float(a[1:]); g.evaluate(f"draw('{q}',{t})"); g.wait_for_timeout(150); g.screenshot(path=f'st_{a}.jpg',type='jpeg',quality=92)
