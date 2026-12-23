@@ -1,5 +1,10 @@
 # ESTADO ATUAL — 23/12/2026 (registros mais novos no topo; o que for anterior é histórico)
 
+## 23/12 — IDENTIDADE VISUAL DOS 3 QUADROS em revisão (pedido do dono; vem antes de agendar)
+- O dono NÃO liberou o agendamento de 24/12: quer cada quadro com identidade própria e a grade organizada antes.
+- PROPOSTA (não aprovada): DORES = arte em tom único, da noite azul ao amanhecer, legenda serifada em frase inteira; FORA = papel claro, foto colada, frase riscada e texto bíblico marcado; HISTÓRIAS DA BÍBLIA = livro ilustrado, pintura a cores com filete dourado e legenda em painel fora da arte.
+- Motor atual sem mudança. Só alterar receita, capas e vídeos do estoque depois da aprovação.
+
 ## 23/12 14:05 — IG_TOKEN RENOVADO e testado (substitui o aviso das 13:50 de postar pelo navegador)
 - Dono autorizou gerar a chave (app Verbo Publicador, só a Página VERBO NO CHÃO e o @verbonochao); ele mesmo colou no segredo IG_TOKEN. Probe OK: Instagram (runs 51389107162) e Facebook (51389107296).
 - A chave de longa duração vence em 21/02/2027: renovar antes. Invalida também se a senha do Facebook mudar.
