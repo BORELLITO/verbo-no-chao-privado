@@ -18,3 +18,4 @@
 - v5 (2026-12-23): Nevoa pelo tempo da cena (sem emenda em videos longos)
 - v6 (2026-12-23): Paisagem aceita claro (limite de brilho) para a luz final nao estourar
 - v7 (2026-12-23): Passagens escuro e clarao, camera de lado e afastando, e parada se a pintura nao cobre a tela
+- v8 (2026-12-23): Profundidade: figura da frente em camada propria, luz por tras, raios

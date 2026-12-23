@@ -28,7 +28,7 @@ CAMINHOS_OPERACIONAIS = {
     "vnc-arte.yml": "run/arte.json",
 }
 CAMINHOS_CI = {
-    "agents/**", "contracts/**", "data/**", "editorial/**", "engine/**",
+    "agents/**", "contracts/**", "data/**", "docs/**", "CLAUDE.md", ".claude/**", "editorial/**", "engine/**",
     "episodes/**", "media/**", "motores/**", "orchestrator/**", "publicacao/**", "qa/**",
     "rights/**", "series/**", "tests/**", "tools/**", ".github/workflows/**", ".gitignore",
 }

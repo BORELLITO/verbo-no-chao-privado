@@ -7,3 +7,4 @@ Só encanamento. Mudança aqui afeta os três motores: gerar a prévia dos exemp
 - v1 (2026-12-23): Primeira versão, a partir do modelo aprovado pelo dono em 23/12/2026
 - v2 (2026-12-23): Capa gerada pelo próprio motor do quadro
 - v3 (2026-12-23): Previa avisa quando o fundo claro apaga a logo
+- v4 (2026-12-23): Logo legivel em cena clara, legenda e capa medidas na pagina, aviso de cena parada, mascara de frente (perto)

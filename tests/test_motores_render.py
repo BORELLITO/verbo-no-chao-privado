@@ -34,7 +34,7 @@ class Fumaca(unittest.TestCase):
         with mock.patch("motores.nucleo.arte.mascara", _mascara):
             p = N.montar(copy.deepcopy(plano), lambda i: self.t / "o.jpg", d); pg = N.Pagina(d, p, tempos)
             try:
-                self.assertTrue(pg.ev, "motor sem efeito sonoro nenhum")
+                self.assertTrue(pg.ev, "motor sem efeito sonoro nenhum"); self.assertEqual(pg.limites(tempos), [])
                 for c in tempos["cenas"]:
                     if c["id"] not in p["cenas"]: continue
                     for t in (c["ini"] + .02, (c["ini"] + c["fim"]) / 2, c["fim"] - .05):
@@ -67,3 +67,31 @@ class Fumaca(unittest.TestCase):
         p, t = ler(M / "historias_pintura/exemplo.json"), ler(M / "historias_pintura/exemplo_tempos.json")
         for s in ("fusao", "atravessar", "vela"): p["cenas"]["S01"]["saida"] = s; self.rodar(p, t)
         self.capa(p, {"number": 5, "title_lines": ["Davi e", "Golias"], "reference": "1 Samuel 17"})
+
+    def test_dores_episodio_inteiro_com_profundidade(self): self.rodar(self.solto("E36"), ler(R / "contracts/tempos_E36.json"))
+
+    def solto(self, ep):
+        """Plano real com pintura sintetica: tira o enquadramento fino, que depende da proporcao de cada obra."""
+        p = ler(R / f"contracts/arte_{ep}.json")
+        for c in p["cenas"].values():
+            if "ponto" in c: c.update(ponto=[.5, .4], larg=3, dx=max(-150, min(150, c.get("dx", 0)))); c.pop("caixa", None)
+        return p
+
+    def test_historias_episodio_inteiro(self):
+        """12 cenas com todos os tipos, saidas e movimentos: o motor so tinha rodado com 2."""
+        t = ler(R / "contracts/tempos_E36.json"); mo = ([[.5, .4, 1], [.5, .4, 1.15]], [[.5, .4, 1.2], [.5, .4, 1]], [[.3, .5, 1.3], [.7, .5, 1.3]]); fr = {"ancora": [.5, .3], "x0": 540, "y0": 620, "z0": 1, "z1": 1.1}; ce = {}
+        for i in range(12):
+            s = f"S{i + 1:02d}"; sa = ("fusao", "vela", "fusao", "atravessar")[i % 4] if i < 11 else "fusao"; tp = "revelar" if not i else ("passeio", "foco")[i % 2]
+            c = {"tipo": tp, "obra": f"o{i}", "pontos": mo[i % 3], "saida": sa}
+            if tp != "passeio" or sa == "atravessar": c["frente"] = dict(fr)
+            if tp == "foco": c["foco"] = s + "+0.6"
+            if not i: c["titulo"] = "DAVI"
+            ce[s] = c
+        p = {"episode": "TESTE", "motor": "historias_pintura", "quadro": "HISTÓRIAS DA BÍBLIA", "passagem": "Salmos 23", "passagem_em": "S03", "variacao": {k: k for k in ("objeto_simbolo", "abertura", "transicao", "virada")}, "cenas": ce, "obras": {f"o{i}": {"url": "x", "lic": "PD"} for i in range(12)}}
+        from motores import travas as T
+        self.assertEqual(T.validar(p), []); self.rodar(p, t)
+
+    def test_capa_longa_demais_reprova(self):
+        from motores.nucleo import render as N
+        with mock.patch("motores.nucleo.arte.mascara", _mascara): _, e = N.capa(ler(M / "dores_luz/exemplo.json"), {"number": 1, "title_lines": ["Um", "título", "que", "não", "cabe"], "reference": "Salmos 23:1"}, lambda i: self.t / "o.jpg")
+        self.assertTrue(any("fora da area segura" in x for x in e), e)

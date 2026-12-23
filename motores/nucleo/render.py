@@ -10,7 +10,7 @@ ESCUROS = ("dores_luz", "historias_pintura")   # usam a versao clara da logo ofi
 
 def _html(motor):
     return (f"<!doctype html><meta charset=utf8><link rel=stylesheet href=nucleo.css><link rel=stylesheet href=motor.css><div id=palco></div><div id=leg></div>"
-            f"<canvas id=po width=1080 height=1920></canvas><img id=grao src=grao.png><img id=logo src=logo.png><script src=nucleo.js></script><script src=motor.js></script>")
+            f"<canvas id=po width=1080 height=1920></canvas><img id=grao src=grao.png>{"<div id=lgs></div>" if motor in ESCUROS else ""}<img id=logo src=logo.png><script src=nucleo.js></script><script src=motor.js></script>")
 
 
 def _chrome():
@@ -47,6 +47,13 @@ class Pagina:
         if s.err: raise RuntimeError("motor: " + " | ".join(s.err[:3]))
     def foto(s, t, q=93, logo=False):
         s.g.evaluate("([t,l])=>{quadro(t);document.getElementById('logo').style.display=l?'block':'none'}", [t, logo]); x = s.g.screenshot(type="jpeg", quality=q); s.checar(); return x
+    def limites(s, tempos):
+        """Mede na pagina o que a trava do plano nao ve: legenda com mais de 2 linhas, larga demais ou na zona dos botoes."""
+        e = []
+        for l in tempos["legendas"]:
+            w = tempos["palavras"][l["i0"]:l["i1"]]; r = s.g.evaluate("t=>{quadro(t);const e=document.getElementById('leg');if(!e.innerText.trim())return null;const r=document.createRange();r.selectNodeContents(e);const b=r.getBoundingClientRect();return [b.left,b.right,b.bottom,b.height/parseFloat(getComputedStyle(e).lineHeight),e.innerText]}", (w[0]["ini"] + w[-1]["fim"]) / 2)
+            if r and (r[0] < 60 or r[1] > 1020 or r[2] > 1560 or r[3] > 2.6): e.append(f"legenda fora da area segura: {r[4]!r} (base {r[2]:.0f}, linhas {r[3]:.1f})")
+        s.checar(); return e
     def fim(s): s.b.close(); s.pw.stop()
 
 
@@ -60,7 +67,8 @@ def _faixa(d, plano, tempos, a, b, out, ff):
 def renderizar(plano, tempos, obra_path, saida, ff="ffmpeg", d=None):
     """Gera saida (mp4 mudo, 30 qps) e saida.wav (efeitos). Divide em faixas para usar todos os nucleos."""
     from multiprocessing import get_context
-    d = Path(d or tempfile.mkdtemp(prefix="motor_")); plano = montar(plano, obra_path, d); pg = Pagina(d, plano, tempos); ev = pg.ev; pg.fim()
+    d = Path(d or tempfile.mkdtemp(prefix="motor_")); plano = montar(plano, obra_path, d); pg = Pagina(d, plano, tempos); ev = pg.ev; er = pg.limites(tempos); pg.fim()
+    if er: raise SystemExit("VNC_MOTOR_TRAVA " + " | ".join(er[:4]))
     N = round(tempos["fim"] * 30); k = max(1, min(4, os.cpu_count() or 1)); c = [round(N * i / k) for i in range(k + 1)]; ps = []; ctx = get_context("spawn")
     for i in range(k): q = ctx.Process(target=_faixa, args=(d, plano, tempos, c[i], c[i + 1], d / f"p{i}.mp4", ff)); q.start(); ps.append(q)
     for q in ps: q.join()
@@ -70,6 +78,27 @@ def renderizar(plano, tempos, obra_path, saida, ff="ffmpeg", d=None):
     som.sintetizar(ev, tempos["fim"], str(saida) + ".wav"); return {"motor": plano["motor"], "quadros": N, "efeitos": len(ev)}
 
 
+LOGO_MAX = 150   # brilho maximo do fundo atras de "CHAO" (letra clara); medido no DORES 20: 168 a 214 ja apagava
+
+
+def avisos(pg, plano, tempos, instantes=()):
+    """Defeitos que so aparecem no quadro pronto: fundo claro atras da logo e cena parada."""
+    import io
+    import numpy as np
+    from PIL import Image
+    f = lambda t: np.asarray(Image.open(io.BytesIO(pg.foto(t))).convert("L"), dtype=float); r = pg.limites(tempos)
+    if plano["motor"] in ESCUROS:
+        for t in instantes:
+            v = f(t)[262:318, 455:625].mean()
+            if v > LOGO_MAX: r.append(f"{t:.1f}s: fundo claro ({v:.0f}) apaga a logo; usar gama/claro na cena")
+    for c in tempos["cenas"]:
+        a, b = c["ini"] + .9, min(c["fim"], tempos.get("voz", 9e9)) - .7
+        if b - a < 1.2 or c["id"] not in plano["cenas"]: continue
+        d = np.abs(f(a)[330:1180:6, ::6] - f(b)[330:1180:6, ::6]).mean()
+        if d < 4: r.append(f"{c['id']}: cena quase parada (diferenca {d:.1f}); dar mais camera ou profundidade")
+    return r
+
+
 def previa(plano, tempos, obra_path, saida, instantes=None, d=None, larg=216):
     import io
     from PIL import Image
@@ -77,9 +106,7 @@ def previa(plano, tempos, obra_path, saida, instantes=None, d=None, larg=216):
     if not instantes: instantes = [c["ini"] + (c["fim"] - c["ini"]) * f for c in tempos["cenas"] for f in (.12, .5, .92)]
     co = 9; h = larg * 16 // 9; S = Image.new("RGB", (co * larg, -(-len(instantes) // co) * h))
     for i, t in enumerate(instantes): S.paste(Image.open(io.BytesIO(pg.foto(t, logo=True))).resize((larg - 4, h - 4), Image.LANCZOS), (i % co * larg, i // co * h))
-    for t in instantes:   # fundo claro demais em volta da logo apaga o nome do canal
-        z = Image.open(io.BytesIO(pg.foto(t))).convert("L").crop((414, 84, 666, 336)); v = sum(z.resize((1, 1), Image.BOX).getdata())
-        if plano["motor"] in ESCUROS and v > 205: print(f"VNC_MOTOR_AVISO {t:.1f}s: fundo claro ({v}) apaga a logo; usar gama/claro na cena")
+    for x in avisos(pg, plano, tempos, instantes): print("VNC_MOTOR_AVISO", x)
     pg.fim(); S.save(saida, quality=88); return instantes
 
 
@@ -92,7 +119,9 @@ def capa(plano, cfg, obra_path, d=None):
     from PIL import Image
     d = Path(d or tempfile.mkdtemp(prefix="capa_")); p = importlib.import_module(f"motores.{plano['motor']}.capa").plano_capa(copy.deepcopy(plano), cfg)
     tp = {"palavras": [{"t": "-", "ini": 98, "fim": 99, "cena": "S01"}], "legendas": [{"i0": 0, "i1": 1, "quebra": 1}], "cenas": [{"id": "S01", "ini": 0, "fim": 99}], "fim": 99}
-    p = montar(p, obra_path, d, validar=False); pg = Pagina(d, p, tp); im = Image.open(io.BytesIO(pg.foto(5, 97, True))).convert("RGB"); pg.fim(); e = []
+    p = montar(p, obra_path, d, validar=False); pg = Pagina(d, p, tp); im = Image.open(io.BytesIO(pg.foto(5, 97, True))).convert("RGB")
+    cx = pg.g.evaluate("[...document.querySelectorAll('.capa>div')].map(x=>{const r=document.createRange();r.selectNodeContents(x);const b=r.getBoundingClientRect();return [b.left,b.top,b.right,b.bottom,x.innerText]})"); pg.fim()
+    e = [f"texto da capa fora da area segura: {x[4]}" for x in cx if x[0] < 40 or x[2] > 1040 or x[1] < 860 or x[3] > 1635]   # acima de 860 cobre o rosto
     for x in p["cenas"]["S01"].get("elementos", []):
         if x["e"] in ("tira", "etiqueta") and (x["y"] < 300 or x["y"] + x["h"] > 1620 or x["x"] < 40 or x["x"] + x["w"] > 1040): e.append(f"texto da capa fora da area segura: {x['texto']}")
     return im, e

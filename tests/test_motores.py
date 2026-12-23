@@ -98,3 +98,20 @@ class Integracao(unittest.TestCase):
             (d / "episodes/E99.json").write_text(json.dumps({"id": "E99", "number": 5, "reference": "1 Samuel 17", "title_lines": ["x"]}), encoding="utf8")
             self.assertEqual(N.check(d), []); self.assertEqual(N.files("E99", d)["video"], "HDB 5 - TESTE.mp4"); self.assertEqual(N.next_number("HDB", d), 6)
 
+    def test_episodio_novo_nao_reprova_o_antigo(self):
+        import shutil, tempfile
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d); (d / "contracts").mkdir(); a = ler(R / "contracts/arte_E36.json"); b = copy.deepcopy(a); b["episode"] = "E40"
+            for x in (a, b): (d / f"contracts/arte_{x['episode']}.json").write_text(json.dumps(x), encoding="utf8")
+            self.assertEqual(T.anteriores(a, d), []); self.assertEqual([x["episode"] for x in T.anteriores(b, d)], ["E36"])
+
+    def test_pintura_chapada_reprova(self):
+        p = ler(R / "contracts/arte_E36.json"); [c.pop("perto", None) for c in p["cenas"].values()]; self.assertIn("cru:", " ".join(T.validar(p)))
+
+    def test_plano_que_falta_avisa_sem_estourar(self):
+        import subprocess, sys
+        r = subprocess.run([sys.executable, "-m", "motores.travas", "exigir", "E999"], cwd=R, capture_output=True, text=True); self.assertEqual((r.returncode, r.stderr), (1, "")); self.assertIn("falta o plano", r.stdout)
+
+    def test_documento_tambem_dispara_os_testes(self):
+        y = (R / ".github/workflows/vnc-tests.yml").read_text(encoding="utf8")
+        for x in ("docs/**", "CLAUDE.md"): self.assertIn(x, y)

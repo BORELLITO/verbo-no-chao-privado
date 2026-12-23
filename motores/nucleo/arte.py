@@ -35,6 +35,21 @@ def mascara(im, lo=60, hi=140, apagar=(), minimo=.004, faixa=None, fecho=None):
     return o
 
 
+def perto(im, pol, macio=False):
+    """Mascara da figura da frente a partir de um contorno aproximado (pontos 0..1). Serve para pintura escura, onde o recorte automatico falha.
+    grabCut acha a borda dentro do contorno; se ele se perder (area absurda) ou macio=True, vale o contorno com borda suave."""
+    H, W = im.shape[:2]; f = 600 / W; s = cv2.resize(im, None, fx=f, fy=f, interpolation=cv2.INTER_AREA); h, w = s.shape[:2]
+    z = np.zeros((h, w), np.uint8); cv2.fillPoly(z, [np.array([[x * w, y * h] for x, y in pol], np.int32)], 1); r = z.astype(np.float32)
+    if not macio:
+        k = max(5, w // 60) | 1; ext = cv2.dilate(z, np.ones((k, k))); nuc = cv2.erode(z, np.ones((k * 2 + 1, k * 2 + 1)))
+        g = np.where(ext == 0, cv2.GC_BGD, np.where(z == 0, cv2.GC_PR_BGD, cv2.GC_PR_FGD)).astype(np.uint8); g[nuc > 0] = cv2.GC_FGD
+        cv2.setRNGSeed(7); cv2.grabCut(s, g, None, np.zeros((1, 65)), np.zeros((1, 65)), 6, cv2.GC_INIT_WITH_MASK)
+        m = cv2.morphologyEx(np.isin(g, (1, 3)).astype(np.uint8), cv2.MORPH_CLOSE, np.ones((7, 7)))
+        if .45 * z.sum() < m.sum() < 1.6 * z.sum(): r = m.astype(np.float32); macio = False
+        else: macio = True
+    return cv2.GaussianBlur(cv2.resize(r, (W, H), interpolation=cv2.INTER_LINEAR), (0, 0), W / (70 if macio else 330))
+
+
 def fundo(im, a, sigma=20):
     """Pintura sem a figura, desfocada (profundidade de campo)."""
     q = 300 / max(im.shape); h = cv2.dilate((a > .05).astype(np.uint8), np.ones((25, 25))) * 255

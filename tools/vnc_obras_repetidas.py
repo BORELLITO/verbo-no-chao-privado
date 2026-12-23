@@ -16,8 +16,7 @@ def obras(path):
     walk(d.get("cenas", {})); walk(d.get("capa", {}))
     return {chave(d["obras"][i]["url"]) for i in ids if d["obras"][i].get("url")}
 
-# par aprovado pelo dono em 23/12 antes desta trava existir (DORES 20 e FORA 17)
-ACEITAS = {("jean-baptiste siméon chardin 003.jpg", "E36", "E37")}
+ACEITAS = set()   # o DORES 20 trocou a chapa repetida em 23/12; sem excecoes vigentes
 
 def repetidas(root=R, janela=6):
     planos = sorted(glob.glob(str(root / "contracts/arte_E*.json")), key=lambda f: int(re.search(r"E(\d+)", pathlib.Path(f).name).group(1)))[-janela:]

@@ -80,15 +80,19 @@ def _engessado(p):
     for i in range(len(mov) - 3):
         if len(set(mov[i:i + 4])) == 1: e.append(f"engessado: 4 cenas seguidas com o mesmo tipo e movimento ({mov[i]}) a partir da {i + 1}a"); break
     if len(set(so)) < 2 or max(so.count(x) for x in set(so)) > .7 * len(so): e.append("engessado: a camera faz quase sempre o mesmo movimento (variar aproximar, afastar e lado)")
+    if m == "dores_luz":   # zoom em pintura chapada foi o que deixou o DORES 20 cru
+        pl = [k for k, c in p["cenas"].items() if c.get("tipo") == "paisagem" and not c.get("perto")]
+        if len(pl) > 2: e.append(f"cru: {len(pl)} pinturas chapadas ({', '.join(pl)}): separar a figura da frente com perto (no maximo 2 sem)")
     if len(tr) < 2: e.append("engessado: uma transicao so no episodio inteiro")
     if m == "historias_pintura" and [c.get("saida") for c in p["cenas"].values()].count("atravessar") > 3: e.append("atravessar mais de 3 vezes: perde o efeito")
     return e
 
 
 def anteriores(p, raiz=R.parent):
-    """Planos de motor do mesmo quadro, do mais novo ao mais antigo, sem o proprio."""
+    """Planos de motor do mesmo quadro feitos ANTES deste, do mais novo ao mais antigo. Nunca compara com os posteriores: um episodio novo nao pode reprovar um ja aprovado."""
+    num = lambda e: int(re.search(r"\d+", str(e or "E9999")).group())
     o = [json.loads(f.read_text(encoding="utf8")) for f in sorted((raiz / "contracts").glob("arte_E*.json"), key=lambda f: -int(re.search(r"E(\d+)", f.name).group(1)))]
-    return [x for x in o if x.get("motor") == p.get("motor") and x["episode"] != p.get("episode")]
+    return [x for x in o if x.get("motor") == p.get("motor") and num(x["episode"]) < num(p.get("episode"))]
 
 
 def comparar(p, outros):
@@ -139,7 +143,9 @@ if __name__ == "__main__":
     elif a[:1] == ["selar"] and len(a) == 3: print(selar(a[1], a[2]))
     elif a[:1] == ["plano"]: x = completo(json.loads(Path(a[1]).read_text(encoding="utf8"))); print("\n".join(x) or "PLANO_OK"); sys.exit(bool(x))
     elif a[:1] == ["exigir"]:
-        p = json.loads((R.parent / f"contracts/arte_{a[1]}.json").read_text(encoding="utf8"))
+        f = R.parent / f"contracts/arte_{a[1]}.json"
+        if not f.exists(): print(f"VNC_MOTOR_TRAVA falta o plano {f.name}"); sys.exit(1)
+        p = json.loads(f.read_text(encoding="utf8"))
         x = completo(p) if p.get("motor") else ["plano sem motor: e o visual antigo (pintura em tela cheia), bloqueado desde 23/12/2026. Escrever o plano no motor do quadro (motores/README.md)"]
         print("\n".join("VNC_MOTOR_TRAVA " + i for i in x) or f"MOTOR_OK {p['motor']}"); sys.exit(bool(x))
     else: sys.exit(__doc__)
