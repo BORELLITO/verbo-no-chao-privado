@@ -1,6 +1,6 @@
 # ESTADO ATUAL — 14/12/2026 (registros anteriores abaixo são históricos)
 
-## 23/12 — DORES 19 e FORA 16 (arte): PREPARADOS, VOZ BLOQUEADA
+## 23/12 — DORES 19 DEUS É O NOSSO REFÚGIO e FORA 16 EIS QUE ESTOU À PORTA (arte): PREPARADOS, VOZ BLOQUEADA
 - Prontos: roteiro, teologia selada, revisão independente, música (sem reuso), plano de arte com obras conferidas nas placas, pré-voz OK e capas (DORES 19: run c3; FORA 16: run 51240684977). Nada publicado, agendado ou enviado ao Drive.
 - BLOQUEIO: ElevenLabs com 68 créditos (precisa ~816 por episódio); conta `past_due` e renovação prevista para 20/12 não creditada. Só o dono regulariza (envolve pagamento). Nenhuma voz foi gerada; não trocar de voz sem o dono.
 - Para retomar, um por vez: `run/voice.json` {"episode":"E34","mode":"generate"}; depois `run/arte.json` {"episode":"E34","nonce":".."}; repetir para E35; neutralizar.
