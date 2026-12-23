@@ -1,5 +1,10 @@
 # ESTADO ATUAL — 23/12/2026 (registros mais novos no topo; o que for anterior é histórico)
 
+## 23/12 — LOGINS CONFERIDOS no Chrome do PC (só leitura)
+- Logados em VERBO NO CHÃO: Instagram (@verbonochao), YouTube Studio e TikTok Studio. Facebook na conta do dono, com a Página VERBO NO CHÃO visível. Substitui o aviso anterior de Facebook deslogado e Instagram pedindo senha.
+- Cuidado: o Meta Business Suite abre em outra marca do dono; não operar por lá sem trocar o ativo. O navegador interno do app do Claude segue deslogado no Facebook (usar o Chrome).
+- Login no navegador NÃO renova o IG_TOKEN (API). Falta o dono gerar o novo token e colar ele mesmo no segredo do GitHub; depois testar com probe. Postagem segue suspensa.
+
 ## 23/12 11:15 — integração: o que opera e o que está bloqueado
 - Opera: produção em arte, Drive ESTOQUE, hospedagem (DORES 20 e FORA 17 hospedados), testes no CI.
 - BLOQUEADO: Instagram e Facebook (token Meta invalidado, erro 190/460; Facebook confirmado no run de 23/12 09:19). Postagem suspensa.
