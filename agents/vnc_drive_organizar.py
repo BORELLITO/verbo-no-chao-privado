@@ -13,7 +13,7 @@ from agents import vnc_naming as N
 
 ROOT = Path(__file__).resolve().parents[1]
 DESTINOS = {"estoque": "ESTOQUE", "postados": "POSTADOS"}
-MODOS = ("listar", "organizar", "padronizar")
+MODOS = ("listar", "organizar", "padronizar", "arrumar")
 
 
 class DriveOrgError(RuntimeError):
@@ -51,7 +51,7 @@ def _existe(path, env):
 def listar(env):
     out = {}
     for caminho in (D.ROOT_NAME, f"{D.ROOT_NAME}/ESTOQUE", f"{D.ROOT_NAME}/POSTADOS"):
-        for q in (["", "/QUADRO - DORES DA VIDA", "/QUADRO - FORA DO CONTEXTO"] if caminho != D.ROOT_NAME else [""]):
+        for q in (["", "/QUADRO - DORES DA VIDA", "/QUADRO - FORA DO CONTEXTO", "/QUADRO - ORANDO COM O VERBO", "/QUADRO - HISTÓRIAS DA BÍBLIA"] if caminho != D.ROOT_NAME else [""]):
             p = caminho + q
             try:
                 out[p] = sorted(d["Name"] for d in json.loads(D.rc(["lsjson", "--dirs-only", f"gd:{p}"], env) or "[]"))
@@ -84,6 +84,9 @@ def main(argv=None):
     if mode == "padronizar":
         from agents.vnc_drive_padronizar import main as _pad
         return _pad()
+    if mode == "arrumar":
+        from agents.vnc_drive_arrumar import main as _arr
+        return _arr(cfg, D.rclone_env())
     try:
         movs = plano(cfg) if mode == "organizar" else []
         print("VNC_DRIVE_ORG_PLANO", json.dumps(movs, ensure_ascii=False))
