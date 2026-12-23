@@ -63,7 +63,20 @@ def test_prompt_traz_checklist_e_ara():
 
 
 def test_gate_completo_e20_fecha():
-    errs, info = PV.gate("E20"); assert errs == [], errs
+    # A suite valida o motor com o texto versionado; a leitura externa continua no fluxo real.
+    ref = "Provérbios 22:6"
+    anchor = json.loads((ROOT / "contracts" / "versiculos_ancora.json").read_text(encoding="utf8"))[ref]["ARA"]
+
+    def review(episode):
+        def getter(url):
+            assert "bible-api.com/" in url and "22:6-6" in url
+            return json.dumps({"verses": [{"text": anchor}]}).encode("utf8")
+        report = R.review(episode, getter=getter)
+        assert report["checks"]["texto_biblico_verificado"]
+        return report
+
+    errs, info = PV.gate("E20", review=review, verses=lambda pedido: anchor if pedido == ref else None)
+    assert errs == [], errs
 
 
 def test_workflow_voz_instala_pillow():

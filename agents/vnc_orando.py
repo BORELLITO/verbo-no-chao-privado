@@ -96,18 +96,12 @@ def modo_ig(cfg):
         print(f"VNC_ORANDO_IG_AGUARDANDO {esp}s ate {cfg['publicar_em']}", flush=True); time.sleep(esp)
     if cfg.get("dry_run") is True:
         return {"dry_run": True, "video": video, "capa": capa, "legenda": legenda("instagram", p)}
+    ig.validar_janela_publicacao(cfg)
     _, _, ig_id, _ = ig.achar_conta(token)
     c = ig._call("POST", f"{ig_id}/media", token, {"media_type": "REELS", "video_url": video, "cover_url": capa, "caption": legenda("instagram", p), "share_to_feed": "true", "is_ai_generated": "true"})
-    cid, estado = c["id"], None
-    for _ in range(60):
-        estado = ig._call("GET", cid, token, {"fields": "status_code,status"}).get("status_code"); print("container", cid, estado, flush=True)
-        if estado in ("FINISHED", "ERROR", "EXPIRED"):
-            break
-        time.sleep(10)
-    if estado != "FINISHED":
-        raise OrandoError(f"container nao ficou pronto: {estado}")
-    mid = ig._call("POST", f"{ig_id}/media_publish", token, {"creation_id": cid})["id"]
-    info = ig._call("GET", mid, token, {"fields": "permalink,media_product_type"})
+    cid = c["id"]
+    ig.esperar_container(cfg, token, cid, sleep=time.sleep)
+    mid, info = ig.confirmar_container(cfg, token, ig_id, cid, sleep=time.sleep)
     return {"id": cfg["id"], "ig_media_id": mid, "permalink": info.get("permalink"), "tipo": info.get("media_product_type")}
 
 
