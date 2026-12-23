@@ -1,5 +1,10 @@
 # ESTADO ATUAL — 23/12/2026 (registros mais novos no topo; o que for anterior é histórico)
 
+## 23/12 (tarde) — FORA 17 APROVADO e guardado; DORES 20 refeito no motor novo
+- FORA DO CONTEXTO 17: APROVADO pelo dono (16:17). Drive ESTOQUE com a versão nova; a antiga foi para a subpasta VERSÃO ANTIGA - NÃO POSTAR (nada apagado). Vídeo e capa novos hospedados; publicacao/midia_v1.json já aponta para eles.
+- DORES DA VIDA 20 (O SENHOR É O MEU PASTOR) PRODUZIDO inteiro no motor `dores_luz` (run 51423989038, artefato por 3 dias), 64,4 s, voz já existente, capa do próprio motor, QA de áudio e capa OK, quadros conferidos; AGUARDA o dono assistir. Depois do ok: arquivar a versão antiga no Drive, enviar a nova, hospedar e trocar publicacao/capas_arte/E36.jpg e midia_v1.json. NÃO postar a versão antiga (é a que está no Drive e hospedada).
+- Falta para fechar os três quadros: 1 episódio inteiro de HISTÓRIAS DA BÍBLIA no motor próprio + capa. Postagem segue SUSPENSA.
+
 ## 23/12 14:55 — ESTILOS APROVADOS; motores independentes por quadro
 - Dono aprovou os três estilos e pediu motores com instruções, memória e travas. Implementado em `motores/` (ver README) e ligado ao fluxo vnc-arte (mesma voz, trilha licenciada, logo, final e QA).
 - FORA DO CONTEXTO 17 (RAIZ DE TODO MAL?) PRODUZIDO no motor novo (run 51407222029, artefato por 3 dias), 68,8 s, QA de áudio e capa OK, enviado ao dono no chat; AGUARDA ele assistir. Depois do ok: Drive ESTOQUE, trocar a versão hospedada e a capa. DORES e HISTÓRIAS: motor testado no trecho aprovado; falta 1 episódio inteiro em cada.
