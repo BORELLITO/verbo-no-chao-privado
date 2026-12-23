@@ -1,5 +1,11 @@
 # ESTADO ATUAL — 14/12/2026 (registros anteriores abaixo são históricos)
 
+## 23/12 — Drive organizado (pedido do dono)
+- ESTOQUE (não publicados): DORES 18, DORES 19, FORA 15, FORA 16, HDB 04. DORES 18 e FORA 15: versão final em gravuras com o nome normal; a antiga (paisagens) ficou em "VERSÃO ANTIGA - NÃO POSTAR". Nada foi apagado.
+- Movidos para POSTADOS: DORES 13, 14, 17; FORA 10, 11; ORANDO 3, 4, 5. Base: públicos no YouTube; TikTok conferido (ORANDO 4 NÃO encontrado no TikTok). Instagram e Facebook: NÃO VERIFICADOS nesta passada.
+- DORES 18, FORA 15 e FORA 16 continuam como PRIVADOS no YouTube (não contam como postados).
+- Ferramenta: `run/drive.json` modo "arrumar" (`agents/vnc_drive_arrumar.py`): move/envia, nunca apaga nem sobrescreve.
+
 ## 23/12 06:37 — Dono CANCELOU: "não posta nem agenda nada" (vale até nova ordem)
 - Os 4 (FORA 15, DORES 18, FORA 16, DORES 19) NÃO estão agendados em nenhuma rede. A liberação de 06:08 está REVOGADA.
 - YouTube: FORA 15 (ruuUocHa7fg), DORES 18 (OC82qmJN9RI) e FORA 16 (BNTlD2Hvz-o) foram enviados e programados, depois mudados para PRIVADO (conferido na lista do Studio). Não reenviar: ao liberar, só programar esses três. DORES 19 não foi enviado.
