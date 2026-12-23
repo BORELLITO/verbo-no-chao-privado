@@ -1,10 +1,11 @@
 # ESTADO ATUAL — 14/12/2026 (registros anteriores abaixo são históricos)
 
-## 23/12 — DORES 19 DEUS É O NOSSO REFÚGIO e FORA 16 EIS QUE ESTOU À PORTA (arte): PREPARADOS, VOZ BLOQUEADA
-- Prontos: roteiro, teologia selada, revisão independente, música (sem reuso), plano de arte com obras conferidas nas placas, pré-voz OK e capas (DORES 19: run c3; FORA 16: run 51240684977). Nada publicado, agendado ou enviado ao Drive.
-- BLOQUEIO: ElevenLabs com 68 créditos (precisa ~816 por episódio); conta `past_due` e renovação prevista para 20/12 não creditada. Só o dono regulariza (envolve pagamento). Nenhuma voz foi gerada; não trocar de voz sem o dono.
-- Para retomar, um por vez: `run/voice.json` {"episode":"E34","mode":"generate"}; depois `run/arte.json` {"episode":"E34","nonce":".."}; repetir para E35; neutralizar.
-- Antes do Drive: ajustar `vnc_drive.main_arte` para episódio novo (nomes sem "ARTE" + LEGENDAS DE POSTAGEM).
+## 23/12 — DORES DA VIDA 19 DEUS É O NOSSO REFÚGIO e FORA DO CONTEXTO 16 EIS QUE ESTOU À PORTA (arte): MONTADOS, aguardando o dono
+- DORES 19 (E34): run 51246767940; QA de áudio APROVADO (−17,2 LUFS, −1,0 dBTP, 65,47 s). Vídeo enviado no chat.
+- FORA 16 (E35): run 51249179983; QA de áudio APROVADO (−17,7 LUFS, −1,0 dBTP, 65,63 s). Vídeo enviado no chat.
+- Voz: gerada UMA vez por episódio pelo conector ElevenLabs e persistida com vnc-ingest-voice.yml. O segredo ELEVENLABS_API_KEY do GitHub ainda é da conta ANTIGA (68 créditos); para voltar à voz automática o dono precisa colar a chave da conta atual.
+- Lição: o Whisper pulou a leitura inteira do versículo no FORA 16; o motor agora transcreve em blocos cortados nas pausas (`vnc_align.transcribe_blocos`), com o mesmo portão estrito.
+- NÃO aprovado, NÃO no Drive, NÃO publicado, NÃO agendado.
 
 ## 22/12 — Shorts DORES 18 e FORA 15 refeitos em GRAVURAS E PINTURAS (versão ARTE)
 - Decisão do dono (22/12): "voltar aos shorts" só para refazer DORES 18 (E33) e FORA 15 (E32) com gravuras e pinturas livres (CC0/domínio público) no lugar de paisagem; montagem premium (2.5D, recortes, transições). A VOZ já gerada é reaproveitada (sha256 conferido; zero gasto). Masters aprovados em paisagem (14/12) seguem intactos no ESTOQUE. Regra em docs/05.
