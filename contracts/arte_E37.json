@@ -85,15 +85,15 @@
    "lic": "Public domain",
    "foco": [
     0.55,
-    0.36
+    0.3
    ],
    "id_fonte": "Jean-François Millet (II) 005.jpg",
    "pagina": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_(II)_005.jpg",
    "box": [
-    0.1,
-    0.1,
-    0.95,
-    0.68
+    0,
+    0.05,
+    1,
+    0.6
    ]
   },
   "E37-trapaca": {
@@ -116,15 +116,15 @@
    "autor": "Rembrandt van Rijn",
    "lic": "Public domain",
    "foco": [
-    0.45,
+    0.68,
     0.55
    ],
    "id_fonte": "Judas returning the thirty pieces of silver, by Rembrandt.jpg",
    "pagina": "https://commons.wikimedia.org/wiki/File:Judas_returning_the_thirty_pieces_of_silver,_by_Rembrandt.jpg",
    "box": [
-    0,
+    0.3,
     0.2,
-    0.8,
+    0.95,
     0.95
    ]
   },
@@ -140,25 +140,6 @@
    ],
    "id_fonte": "The Third-Class Carriage MET DT2142.jpg",
    "pagina": "https://commons.wikimedia.org/wiki/File:The_Third-Class_Carriage_MET_DT2142.jpg"
-  },
-  "E37-becquee": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lille_PdBA_millet_la_becqu%C3%A9e.jpg?width=3000",
-   "titulo": "A refeição das crianças",
-   "autor": "Jean-François Millet",
-   "lic": "Public domain",
-   "foco": [
-    0.4,
-    0.56
-   ],
-   "id_fonte": "Lille PdBA millet la becquée.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Lille_PdBA_millet_la_becqu%C3%A9e.jpg",
-   "box": [
-    0.03,
-    0.28,
-    0.85,
-    0.75
-   ]
   },
   "E37-respigas": {
    "fonte": "commons",
@@ -216,6 +197,19 @@
     1,
     0.8
    ]
+  },
+  "E37-gracas": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste_Sim%C3%A9on_Chardin_003.jpg?width=3000",
+   "titulo": "Le Bénédicité (A oração antes da refeição), c. 1740",
+   "autor": "Jean-Baptiste Siméon Chardin",
+   "lic": "Public domain",
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "id_fonte": "Jean-Baptiste Siméon Chardin 003",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Sim%C3%A9on_Chardin_003.jpg"
   }
  },
  "cenas": {
@@ -269,7 +263,7 @@
   ],
   "S09": [
    {
-    "obra": "E37-becquee",
+    "obra": "E37-gracas",
     "mov": "push"
    }
   ],
