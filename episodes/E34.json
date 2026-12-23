@@ -1,0 +1,231 @@
+{
+ "id": "E34",
+ "number": 19,
+ "title_lines": [
+  "Deus é o",
+  "nosso",
+  "refúgio"
+ ],
+ "reference": "Salmos 46:1",
+ "timing": "whisper",
+ "music_page": "https://mixkit.co/free-stock-music/true-love/",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "O que está tremendo aí?\\NConte nos comentários."
+ ],
+ "posting": {
+  "hook": "Tem dia em que parece que o chão sumiu debaixo de você?",
+  "resumo": "O Salmo 46 não finge que está tudo calmo: ele chama Deus de refúgio no meio do tremor.",
+  "pergunta": "O que está tremendo na sua vida?",
+  "hashtags": [
+   "#doresdavida",
+   "#salmo46",
+   "#palavradedeus",
+   "#fé"
+  ],
+  "emoji": "🙏",
+  "ponte": "O Salmo 46 não finge que está tudo calmo: ele chama Deus de refúgio no meio do tremor.",
+  "chamada": "Compartilhe com alguém que precisa ouvir isso."
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e34_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E34.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Salmos 46:1",
+  "texto": "Deus é o nosso refúgio e fortaleza, socorro bem presente nas tribulações.",
+  "traducao": "ARA"
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Tem dia em que parece que o chão sumiu debaixo de você?",
+   "visual": {
+    "meaning": "pessoa sozinha diante de tempestade",
+    "meaning_en": "pessoa sozinha diante de tempestade",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Uma notícia, uma perda, uma conta, e você não sabe onde se apoiar.",
+   "visual": {
+    "meaning": "carta lida com preocupação",
+    "meaning_en": "carta lida com preocupação",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Salmos quarenta e seis, versículo um: Deus é o nosso refúgio e fortaleza, socorro bem presente nas tribulações.",
+   "visual": {
+    "meaning": "rocha firme",
+    "meaning_en": "rocha firme",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "O salmo continua falando de montes que se abalam e águas que rugem.",
+   "visual": {
+    "meaning": "mar em fúria",
+    "meaning_en": "mar em fúria",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Ninguém ali finge calma. É uma canção no meio do tremor.",
+   "visual": {
+    "meaning": "Davi com harpa",
+    "meaning_en": "Davi com harpa",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Repare: o socorro é bem presente, não um socorro distante.",
+   "visual": {
+    "meaning": "luz que alcança",
+    "meaning_en": "luz que alcança",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Refúgio é o lugar onde se entra quando o perigo ainda está lá fora.",
+   "visual": {
+    "meaning": "abrigo na tempestade",
+    "meaning_en": "abrigo na tempestade",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "application",
+   "text": "Então talvez o primeiro passo não seja entender tudo. É se abrigar.",
+   "visual": {
+    "meaning": "viajante no abrigo",
+    "meaning_en": "viajante no abrigo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Deus, eu não tenho mais força. Seja o meu refúgio.",
+   "visual": {
+    "meaning": "mãos em oração",
+    "meaning_en": "mãos em oração",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "E não atravesse isso sozinho.",
+   "visual": {
+    "meaning": "consolo",
+    "meaning_en": "consolo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Chame alguém que possa ficar ao seu lado.",
+   "visual": {
+    "meaning": "duas pessoas",
+    "meaning_en": "duas pessoas",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "A terra pode tremer, e ainda assim há um lugar para se abrigar.",
+   "visual": {
+    "meaning": "céu clareando",
+    "meaning_en": "céu clareando",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "id": "E35",
+ "number": 16,
+ "title_lines": [
+  "Eis que",
+  "estou à",
+  "porta"
+ ],
+ "reference": "Apocalipse 3:20",
+ "timing": "whisper",
+ "music_page": "https://mixkit.co/free-stock-music/sun-and-his-daughter/",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "O que você faria com essa batida?\\NConte aqui."
+ ],
+ "posting": {
+  "hook": "Para quem você acha que Jesus disse que está batendo?",
+  "resumo": "Apocalipse 3:20 foi dito primeiro a uma igreja que achava que não precisava de nada.",
+  "pergunta": "O que esse texto muda para você?",
+  "hashtags": [
+   "#foradocontexto",
+   "#apocalipse3",
+   "#palavradedeus",
+   "#fé"
+  ],
+  "emoji": "📖",
+  "ponte": "Apocalipse 3:20 foi dito primeiro a uma igreja que achava que não precisava de nada.",
+  "chamada": "Compartilhe com alguém que precisa ouvir isso."
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e35_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E35.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Apocalipse 3:20",
+  "texto": "Eis que estou à porta e bato; se alguém ouvir a minha voz e abrir a porta, entrarei em sua casa e cearei com ele, e ele, comigo.",
+  "traducao": "ARA"
+ },
+ "cover_style": "quadro",
+ "cover_quadro": {
+  "kicker": "FORA DO CONTEXTO · EPISÓDIO 16",
+  "big": [
+   "EIS QUE ESTOU",
+   "À PORTA"
+  ],
+  "tagline": "Para quem Jesus disse isso?"
+ },
+ "karaoke_color": "&H0066B3FF",
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Para quem você acha que Jesus disse que está batendo?",
+   "visual": {
+    "meaning": "A luz do mundo",
+    "meaning_en": "A luz do mundo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Muita gente acha que é só um chamado para quem não crê.",
+   "visual": {
+    "meaning": "porta",
+    "meaning_en": "porta",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Apocalipse três, versículo vinte: Eis que estou à porta e bato; se alguém ouvir a minha voz e abrir a porta, entrarei em sua casa e cearei com ele, e ele, comigo.",
+   "visual": {
+    "meaning": "porta e ceia",
+    "meaning_en": "porta e ceia",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Repara para quem essa carta foi escrita: a igreja de Laodiceia.",
+   "visual": {
+    "meaning": "João em Patmos",
+    "meaning_en": "João em Patmos",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Gente que já se reunia em nome de Jesus.",
+   "visual": {
+    "meaning": "primeiros cristãos",
+    "meaning_en": "primeiros cristãos",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Eles diziam que eram ricos e não precisavam de nada.",
+   "visual": {
+    "meaning": "homem rico",
+    "meaning_en": "homem rico",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Jesus responde que falta muito, e diz que repreende a quem ama.",
+   "visual": {
+    "meaning": "Cristo ensinando",
+    "meaning_en": "Cristo ensinando",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Então essa porta pode ser a de quem já crê e se acomodou.",
+   "visual": {
+    "meaning": "porta fechada",
+    "meaning_en": "porta fechada",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Ele bate, chama e espera alguém abrir.",
+   "visual": {
+    "meaning": "mão na porta",
+    "meaning_en": "mão na porta",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Talvez o convite seja voltar à mesa com ele, sem fingir.",
+   "visual": {
+    "meaning": "ceia de Emaús",
+    "meaning_en": "ceia de Emaús",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "O chamado é pessoal: se alguém ouvir.",
+   "visual": {
+    "meaning": "pessoa escutando",
+    "meaning_en": "pessoa escutando",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Antes de apontar a porta dos outros, escute quem bate na sua.",
+   "visual": {
+    "meaning": "porta aberta",
+    "meaning_en": "porta aberta",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ]
+}

@@ -26,8 +26,9 @@ O **id interno** (`E01`…) é só a chave estável de arquivos, hashes e regist
 | DORES DA VIDA 16 | A NOITE DE CHORO | Salmos 30:5 | E29 |
 | DORES DA VIDA 17 | QUANDO O CORAÇÃO NÃO ACHA PAZ | João 14:27 | E31 |
 | DORES DA VIDA 18 | DEUS CUIDA DE VOCÊ | 1 Pedro 5:7 | E33 |
+| DORES DA VIDA 19 | DEUS É O NOSSO REFÚGIO | Salmos 46:1 | E34 |
 
-Próximo: DORES DA VIDA 19 (horário fixo 12:00 BRT)
+Próximo: DORES DA VIDA 20 (horário fixo 12:00 BRT)
 
 ## QUADRO - FORA DO CONTEXTO
 
@@ -48,8 +49,9 @@ Próximo: DORES DA VIDA 19 (horário fixo 12:00 BRT)
 | FORA DO CONTEXTO 13 | SEJA FORTE E CORAJOSO | Josué 1:9 | E28 |
 | FORA DO CONTEXTO 14 | AGRADA-TE DO SENHOR | Salmos 37:4 | E30 |
 | FORA DO CONTEXTO 15 | VIDA EM ABUNDÂNCIA | João 10:10 | E32 |
+| FORA DO CONTEXTO 16 | EIS QUE ESTOU À PORTA | Apocalipse 3:20 | E35 |
 
-Próximo: FORA DO CONTEXTO 16 (horário fixo 19:00 BRT)
+Próximo: FORA DO CONTEXTO 17 (horário fixo 19:00 BRT)
 
 ## Padrão de nomes no Drive
 

@@ -126,6 +126,19 @@ def _teologia(ep, root, fn):
     return [] if st == "APROVADO_TEOLOGICO" else [f"TEOLOGIA({st}): {e}" for e in errs]
 
 
+def check_arte(plan, cfg):
+    """Plano de arte completo: mesmas 12 cenas, obras cadastradas com url e licenca livre, 1 obra = 1 vez."""
+    errs, cenas = [], plan.get("cenas") or {}
+    if sorted(cenas) != [s["id"] for s in cfg["scenes"]]: errs.append("plano sem as mesmas cenas do roteiro")
+    usados = [p["obra"] for v in cenas.values() for p in v if p.get("obra")]
+    rep = sorted({o for o in usados if usados.count(o) > 1})
+    if rep: errs.append(f"obras repetidas: {rep}")
+    for o in usados:
+        m = (plan.get("obras") or {}).get(o) or {}
+        if not m.get("url") or not m.get("lic"): errs.append(f"{o}: sem url/licenca")
+    return errs
+
+
 def pre_voice(ep, root=ROOT, review=None, verses=None):
     """Nada de gastar credito antes de provar que o resto da linha fecha: roteiro, postagem e 12 clipes ja selecionados/registrados."""
     from agents import vnc_gates as GT
@@ -137,7 +150,10 @@ def pre_voice(ep, root=ROOT, review=None, verses=None):
     errs += bloco_postagem(cfg)
     errs += _naming(ep, root)
     errs += _teologia(ep, root, verses)
-    if strict(cfg):
+    arte = root / "contracts" / f"arte_{ep}.json"
+    if strict(cfg) and arte.exists():   # versao ARTE (gravuras/pinturas, 22/12): o plano de arte substitui a selecao de clipes
+        errs += ["ARTE: " + e for e in check_arte(json.loads(arte.read_text(encoding="utf8")), cfg)]
+    elif strict(cfg):
         sp = root / (cfg.get("selection") or f"contracts/{ep.lower()}_scene_clip_selection.json")
         if not sp.exists(): errs.append("CLIPES: selecao de 12 clipes ausente (rode a curadoria antes da voz)")
         else: errs += ["CLIPES: " + e for e in GT.check_selection(json.loads(sp.read_text(encoding="utf8")), ep, GT.load_registry(root / "contracts" / "vnc_clip_registry_v1.json"))]
