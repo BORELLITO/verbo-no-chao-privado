@@ -8,7 +8,10 @@ def preparar(plano, obra_path, d):
         m = plano["obras"][c["obra"]]; im = A.abrir(obra_path(c["obra"]), c.get("caixa") or m.get("caixa"), 1700); f, r = f"{s}_f.jpg", f"{s}_r.png"; g = c.get("gama", 1.35)
         c["arqs"] = {"f": f, "r": r, "p": im.shape[0] / im.shape[1]}
         if c["tipo"] == "figura":
-            a = A.mascara(im, *(c.get("limiar") or (60, 140)), apagar=c.get("apagar") or ()); A.png(d / r, A.pb(im, g=g, hi=c.get("claro") or (236, 222, 214)), a)
+            
+            try: a = A.mascara(im, *(c.get("limiar") or (60, 140)), apagar=c.get("apagar") or ())
+            except AssertionError as e: raise AssertionError(f"{s}: {e} (ou troque o tipo para paisagem)") from None
+            A.png(d / r, A.pb(im, g=g, hi=c.get("claro") or (236, 222, 214)), a)
             b = A.fundo(im, a, 45); h = int(b.shape[1] * 16 / 9)
             if b.shape[0] < h: b = cv2.copyMakeBorder(b, 0, h - b.shape[0], 0, 0, cv2.BORDER_REPLICATE)
             A.jpg(d / f, cv2.resize(A.pb(b[:h], g=1.5), (1080, 1920)))

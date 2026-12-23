@@ -139,11 +139,11 @@ COVER_OUT = Path("/tmp/cover_out"); COVER_OUT.mkdir(exist_ok=True)   # arquivo f
 FORMATS = CFG.get("cover_formats", ["vertical"])   # decisao do dono (2026-11-21): so capa vertical (Shorts/TikTok/Instagram); "wide" so se pedido
 for name, (W, H, L) in LAYOUT.items():
     if name not in FORMATS: continue
-    if CFG.get("cover_style") == "quadro" and name == "vertical":   # capa propria do quadro (Fora do Contexto); episodios sem esta chave seguem o padrao
+    PL = json.loads(Path(os.environ["VNC_COVER_ARTE"]).read_text(encoding="utf8")) if os.environ.get("VNC_COVER_ARTE") else {}
+    from motores.nucleo import render as MR
+    if name == "vertical" and (CFG.get("cover_style") == "quadro" or MR.tem_capa(PL)):   # capa propria do quadro (Fora do Contexto); episodios sem esta chave seguem o padrao
         from agents import vnc_cover_quadro as QD
-        from motores.nucleo import render as MR
-        PL = json.loads(Path(os.environ["VNC_COVER_ARTE"]).read_text(encoding="utf8")) if os.environ.get("VNC_COVER_ARTE") else {}
-        q = CFG["cover_quadro"]
+        q = CFG.get("cover_quadro") or {}
         if MR.tem_capa(PL):   # capa no estilo do motor do quadro
             im, errs = MR.capa(PL, CFG, lambda i: Path("engine_arte/quarentena") / f"{i}.jpg"); qm = {"motor": PL["motor"]}
         else:
