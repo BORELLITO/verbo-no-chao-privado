@@ -84,16 +84,16 @@
    "autor": "Ivan Aivazovsky",
    "lic": "Public domain",
    "foco": [
-    0.5,
-    0.4
+    0.28,
+    0.68
    ],
    "id_fonte": "Hovhannes Aivazovsky - The Ninth Wave - Google Art Project.jpg",
    "pagina": "https://commons.wikimedia.org/wiki/File:Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg",
    "box": [
     0,
-    0,
+    0.25,
     1,
-    0.72
+    0.79
    ]
   },
   "E34-honthorst-davi": {
@@ -283,7 +283,7 @@
    },
    {
     "obra": "E34-aivazovsky-nona",
-    "mov": "pan",
+    "mov": "push",
     "in": "dissolve"
    }
   ],
