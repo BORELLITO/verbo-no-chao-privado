@@ -22,5 +22,8 @@
 
 `em` aceita `"S05:pão"`, `"S05-0.4"`, `"S12:comando@fim"`. Câmera: `zoom [início, fim]`, `giro`, `foco`.
 
+## Não repetir
+Mudar a cada episódio o caminho das estações, o gesto da caneta, a peça que abre e o que cai na virada. A trava compara com os episódios anteriores do quadro.
+
 ## Não fazer
 Mais de um laranja por ideia; tira repetindo a legenda inteira; paráfrase apresentada como citação (usar etiqueta com a referência, sem aspas); recorte que corta queixo, mão ou topo da cabeça.

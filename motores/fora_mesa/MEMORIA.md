@@ -1,5 +1,6 @@
 # Memória: FORA DO CONTEXTO (mesa de investigação)
 ## Decisões do dono
+- 23/12/2026 17:45: não quer "motor que faz edições engessadas e cruas".
 - 23/12/2026: aprovou o estilo ("APROVADÍSSIMO"). Antes reprovou a versão que só mudava cor de fundo e letra: queria montagem, elementos, efeitos e transições premium.
 - Palavra falada em laranja; frase popular ou versículo muito conhecido; gancho em pergunta.
 ## Erros que não podem voltar
@@ -8,7 +9,7 @@
 - Voz cortada no meio da frase; legenda na área dos botões; rosto e mão cortados no recorte.
 - Mulher de costas recortada ficou estranha: figura de costas ou pintura escura vai em `foto`, não em `recorte`.
 ## Pendências
-- A fita da `foto` encosta de leve na base da logo: descer a foto (y 390 ou mais) no próximo plano.
+- (resolvido) Fita da `foto` na base da logo: a trava exige y 390 ou mais.
 
 ## Versões
 - v1 (2026-12-23): Primeira versão, a partir do modelo aprovado pelo dono em 23/12/2026

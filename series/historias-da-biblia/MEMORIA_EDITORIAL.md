@@ -1,5 +1,7 @@
 # Memória editorial do quadro
 
+> 23/12/2026: o visual vigente do quadro é o motor `motores/historias_pintura` ("Dentro da pintura"), aprovado pelo dono. A Montagem V3 abaixo é referência anterior. Continuam valendo: gancho respondido no próprio episódio, cinco momentos, fechamento antes do CTA. O reprovado segue reprovado: só dar zoom na mesma pintura.
+
 Registre decisões deste quadro, não dados pessoais. Cada entrada separa **o que
 mudou**, **o que foi aprovado**, **o que permanece pendente** e **como conferir**.
 Masters, mídia de trabalho, direitos, comprovantes, hashes das entregas reais e

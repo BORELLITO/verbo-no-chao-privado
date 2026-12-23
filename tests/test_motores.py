@@ -59,3 +59,42 @@ def test_nevoa_conta_o_tempo_da_cena():
     from pathlib import Path
     js = (Path(__file__).resolve().parents[1] / "motores/dores_luz/motor.js").read_text(encoding="utf8")
     assert "-t*30" not in js and "-t*52" not in js and js.count("-(t-a)*") == 3
+
+
+class Integracao(unittest.TestCase):
+    """O caminho antigo nao pode voltar e os tres quadros precisam estar no fluxo."""
+    def test_plano_sem_motor_nao_monta(self):
+        import subprocess, sys
+        r = subprocess.run([sys.executable, "-m", "motores.travas", "exigir", "E35"], cwd=R, capture_output=True, text=True); self.assertEqual(r.returncode, 1); self.assertIn("visual antigo", r.stdout)
+        y = (R / ".github/workflows/vnc-arte.yml").read_text(encoding="utf8"); self.assertLess(y.index("motores.travas exigir"), y.index("vnc_master_build")); self.assertIn("VNC_COVER_REPROVADA", y)
+        self.assertIn("visual_antigo", (R / ".github/workflows/vnc-runflow.yml").read_text(encoding="utf8"))
+
+    def test_planos_vigentes_passam_na_trava_completa(self):
+        for f in sorted((R / "contracts").glob("arte_*.json")):
+            p = ler(f)
+            if p.get("motor"): self.assertEqual(T.completo(p), [], f.name)
+
+    def test_quadro_do_cadastro(self): p = ler(R / "contracts/arte_E37.json"); p["episode"] = "E36"; self.assertTrue(T.cadastro(p))
+
+    def test_montagem_engessada_reprova(self):
+        p = ler(R / "contracts/arte_E36.json")
+        for c in p["cenas"].values(): c.update(z0=1, z1=1.08); [c.pop(k, None) for k in ("entra", "dx", "dy", "x1")]
+        e = " ".join(T.validar(p)); self.assertIn("4 cenas seguidas", e); self.assertIn("mesmo movimento", e); self.assertIn("uma transicao so", e)
+
+    def test_copia_do_episodio_anterior_reprova(self):
+        a = ler(R / "contracts/arte_E36.json"); b = copy.deepcopy(a); b["episode"] = "E99"; e = " ".join(T.comparar(b, [a]))
+        for x in ("variacao.virada", "montagem quase igual", "luz no mesmo lugar"): self.assertIn(x, e)
+
+    def test_todo_quadro_tem_motor_e_capa(self):
+        n = ler(R / "contracts/vnc_numeracao_v1.json")["quadros"]; self.assertEqual({q["curto"].upper() for q in n.values()}, set(T.MOTORES.values()))
+        for m in T.MOTORES: self.assertTrue((M / m / "capa.py").exists(), m)
+
+    def test_historias_entra_no_cadastro_e_no_drive(self):
+        import shutil, tempfile
+        from agents import vnc_naming as N
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d); shutil.copytree(R / "contracts", d / "contracts"); shutil.copytree(R / "episodes", d / "episodes"); f = d / "contracts/vnc_numeracao_v1.json"; r = ler(f)
+            self.assertEqual(N.next_number("HDB", d), 5); r["episodios"].append({"id": "E99", "quadro": "HDB", "numero": 5, "titulo": "TESTE", "referencia": "1 Samuel 17"}); f.write_text(json.dumps(r), encoding="utf8")
+            (d / "episodes/E99.json").write_text(json.dumps({"id": "E99", "number": 5, "reference": "1 Samuel 17", "title_lines": ["x"]}), encoding="utf8")
+            self.assertEqual(N.check(d), []); self.assertEqual(N.files("E99", d)["video"], "HDB 5 - TESTE.mp4"); self.assertEqual(N.next_number("HDB", d), 6)
+

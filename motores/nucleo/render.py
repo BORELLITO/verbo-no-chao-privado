@@ -77,6 +77,9 @@ def previa(plano, tempos, obra_path, saida, instantes=None, d=None, larg=216):
     if not instantes: instantes = [c["ini"] + (c["fim"] - c["ini"]) * f for c in tempos["cenas"] for f in (.12, .5, .92)]
     co = 9; h = larg * 16 // 9; S = Image.new("RGB", (co * larg, -(-len(instantes) // co) * h))
     for i, t in enumerate(instantes): S.paste(Image.open(io.BytesIO(pg.foto(t, logo=True))).resize((larg - 4, h - 4), Image.LANCZOS), (i % co * larg, i // co * h))
+    for t in instantes:   # fundo claro demais em volta da logo apaga o nome do canal
+        z = Image.open(io.BytesIO(pg.foto(t))).convert("L").crop((414, 84, 666, 336)); v = sum(z.resize((1, 1), Image.BOX).getdata())
+        if plano["motor"] in ESCUROS and v > 205: print(f"VNC_MOTOR_AVISO {t:.1f}s: fundo claro ({v}) apaga a logo; usar gama/claro na cena")
     pg.fim(); S.save(saida, quality=88); return instantes
 
 

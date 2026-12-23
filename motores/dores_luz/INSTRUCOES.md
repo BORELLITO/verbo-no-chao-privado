@@ -1,6 +1,6 @@
 # DORES DA VIDA: motor "Uma luz"
 **Sensação:** alguém no escuro que ainda não viu a luz. Mundo em preto e branco frio; um único ponto dourado.
-**Ritmo:** poucas cenas, fusões lentas, névoa e poeira. Nada pula, nada gira.
+**Ritmo:** calmo, com névoa e poeira; nada pula, nada gira. Calmo não é igual: a câmera e as passagens mudam ao longo do episódio.
 
 ## Estrutura
 1. Pessoa cansada, de costas ou de lado para a luz.
@@ -20,6 +20,9 @@
 - Capa: sai sozinha (`capa.py`), usa a cena do versículo com luz plena e `title_lines`. Trocar a cena com `capa_motor: {"cena": "S05"}`.
 - Pintura escura ou figura misturada ao fundo: usar `paisagem`, não `figura`.
 - Conta rápida do enquadramento: altura = 1080 × larg × proporção; o topo não pode passar de 0 (ponto y × altura ≥ y da luz). Rosto em y 440 a 620, x por volta de 430.
+
+- **Passagem (`entra`)**: `fusao`; `escuro` (o mundo apaga e sobra só o ponto de luz: antes do versículo ou de um momento pesado); `clarao` (a luz toma a tela: alívio, chegada). Usar pelo sentido, 2 ou 3 especiais por episódio.
+- **Câmera:** aproximar (`z0` < `z1`), afastar (`z0` > `z1`), lado (`dx`/`dy` na paisagem, `x1` na figura). A trava reprova 4 cenas seguidas iguais, um movimento em mais de 70% do vídeo ou uma passagem só.
 
 ## Não fazer
 Segunda cor de destaque; cabeça atrás da logo; rosto ilegível de tão escuro (a prévia tem de ser lida no celular); prometer cura ou solução.

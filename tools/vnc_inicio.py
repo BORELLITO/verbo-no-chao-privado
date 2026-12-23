@@ -31,12 +31,24 @@ def armados():
     return r.returncode != 0, (r.stdout + r.stderr).strip().splitlines()[-1:] 
 
 
+def motores():
+    """Motores em dia: selo do codigo e planos vigentes sem erro (quadro certo, sem repeticao, sem montagem engessada)."""
+    sys.path.insert(0, str(ROOT))
+    from motores import travas as T
+    r = list(T.conferir())
+    for f in sorted((ROOT / "contracts").glob("arte_E*.json")):
+        p = json.loads(f.read_text(encoding="utf8"))
+        if p.get("motor"): r += [f"{f.name}: {x}" for x in T.completo(p)]
+    return r
+
+
 def fim():
     prob, e = [], eps()[-1]
     arm, linha = armados()
     if arm: prob.append("gatilhos armados: " + " ".join(linha))
     doc = (ROOT / "docs/01_ESTADO_ATUAL.md").read_text(encoding="utf8")
     if e["titulo"] not in doc: prob.append(f"docs/01 nao cita o ultimo episodio ({e['quadro']} {e['numero']} {e['titulo']})")
+    prob += motores()
     if sh("git", "status", "--porcelain"): prob.append("ha mudancas nao commitadas")
     if sh("git", "log", "@{u}..", "--oneline"): prob.append("ha commits nao enviados (push)")
     for p in prob: print("FIM_PENDENTE", p)
@@ -66,9 +78,10 @@ def painel():
     arm, linha = armados(); print("gatilhos:", "ARMADOS " + " ".join(linha) if arm else "todos neutros")
     print("ultimo episodio:", eps()[-1])
     doc = (ROOT / "docs/01_ESTADO_ATUAL.md").read_text(encoding="utf8").splitlines()
-    pend = [l.strip() for l in doc if "PENDÊNCIA" in l or "NÃO VERIFICADO" in l and l.startswith("- ")]
-    print("pendencias em docs/01:", *(pend[:6] or ["nenhuma marcada"]), sep="\n  ")
+    i = next((n for n, l in enumerate(doc) if "Decisões abertas" in l), len(doc)); pend = [l.strip() for l in doc[i + 1:i + 9] if l[:1].isdigit()]
+    print("decisoes abertas do dono (docs/01):", *(pend or ["nenhuma"]), sep="\n  ")
     print("musicas livres (nao usadas):", ", ".join(f"{m['mixkit_id']} {m['titulo']} ({m['dur']})" for m in musicas_livres()[:8]))
+    m = motores(); print("motores por quadro: FORA=fora_mesa DORES=dores_luz HISTORIAS=historias_pintura |", "PROBLEMA: " + "; ".join(m) if m else "selos e planos em dia")
     print("receita: docs/09_RECEITA_UM_EPISODIO.md | extrair video/folha/capa: python tools/vnc_extrair_log.py <run_id>")
     return 0
 

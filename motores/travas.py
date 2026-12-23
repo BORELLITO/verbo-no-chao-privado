@@ -1,8 +1,9 @@
 """Travas dos motores. (1) validar(plano): plano errado nao renderiza. (2) selo por motor: mudar o codigo de um motor exige selar de novo, com motivo.
   python -m motores.travas check                      confere os selos (exit 1 se algo mudou sem selar)
   python -m motores.travas selar <motor|nucleo> "motivo"   sobe a versao e registra na MEMORIA do motor
-  python -m motores.travas plano <plano.json>        valida um plano"""
-import datetime, hashlib, json, re, sys
+  python -m motores.travas plano <plano.json>        valida um plano, o quadro do cadastro e a repeticao contra os episodios anteriores
+  python -m motores.travas exigir <EP>               usado pelo workflow: sem motor do quadro nao monta (o visual antigo fica bloqueado)"""
+import datetime, difflib, hashlib, json, re, sys
 from pathlib import Path
 R = Path(__file__).resolve().parent
 MOTORES = {"fora_mesa": "FORA DO CONTEXTO", "dores_luz": "DORES DA VIDA", "historias_pintura": "HISTÓRIAS DA BÍBLIA"}
@@ -54,7 +55,61 @@ def validar(p):
         t = [c.get("tipo") for c in p["cenas"].values()]
         if t[:1] != ["revelar"]: e.append("a primeira cena deve ser 'revelar' (rosto visivel desde o primeiro quadro)")
         if not p.get("passagem"): e.append("passagem biblica obrigatoria")
+    return e + _engessado(p)
+
+
+def assinatura(p):
+    """Como o episodio se move, cena a cena. E o que se compara para saber se a montagem ficou repetida."""
+    m = p["motor"]; r = []
+    for c in p["cenas"].values():
+        if m == "fora_mesa": z = (c.get("camera") or {}).get("zoom", [1, 1.05]); r.append(f"{'+' if z[1] >= z[0] else '-'}" + ",".join(sorted(x.get("forma") or x["e"] for x in c.get("elementos", [])))); continue
+        if m == "dores_luz": a, b, d = c.get("z0", 1), c.get("z1", 1.08), abs(c.get("dx", 0)) + abs(c.get("dy", 0)) + abs(c.get("x1", c.get("x", 0)) - c.get("x", 0)); t = c.get("entra", "fusao"); q = d >= 60
+        else: k = c.get("pontos") or [[.5, .5, 1]]; a, b = k[0][2], k[-1][2]; t = c.get("saida", "fusao"); q = abs(k[0][0] - k[-1][0]) + abs(k[0][1] - k[-1][1]) >= .12
+        r.append(f"{c.get('tipo')}/{'lado' if q else 'aproxima' if b >= a else 'afasta'}/{t}")
+    return r
+
+
+def _engessado(p):
+    """Trava contra montagem engessada DENTRO do episodio (so vale para episodio inteiro, 6 cenas ou mais)."""
+    e = []; s = assinatura(p); m = p["motor"]
+    if len(s) < 6: return e
+    if m == "fora_mesa":
+        if len({x.get("forma") for c in p["cenas"].values() for x in c.get("elementos", []) if x["e"] == "caneta"}) < 2: e.append("engessado: caneta com um gesto so (usar circulo, risco, sublinhado, x, seta)")
+        return e
+    mov = ["/".join(x.split("/")[:2]) for x in s]; so = [x.split("/")[1] for x in s]; tr = {x.split("/")[2] for x in (s[1:] if m == "dores_luz" else s[:-1])}
+    for i in range(len(mov) - 3):
+        if len(set(mov[i:i + 4])) == 1: e.append(f"engessado: 4 cenas seguidas com o mesmo tipo e movimento ({mov[i]}) a partir da {i + 1}a"); break
+    if len(set(so)) < 2 or max(so.count(x) for x in set(so)) > .7 * len(so): e.append("engessado: a camera faz quase sempre o mesmo movimento (variar aproximar, afastar e lado)")
+    if len(tr) < 2: e.append("engessado: uma transicao so no episodio inteiro")
+    if m == "historias_pintura" and [c.get("saida") for c in p["cenas"].values()].count("atravessar") > 3: e.append("atravessar mais de 3 vezes: perde o efeito")
     return e
+
+
+def anteriores(p, raiz=R.parent):
+    """Planos de motor do mesmo quadro, do mais novo ao mais antigo, sem o proprio."""
+    o = [json.loads(f.read_text(encoding="utf8")) for f in sorted((raiz / "contracts").glob("arte_E*.json"), key=lambda f: -int(re.search(r"E(\d+)", f.name).group(1)))]
+    return [x for x in o if x.get("motor") == p.get("motor") and x["episode"] != p.get("episode")]
+
+
+def comparar(p, outros):
+    """Trava contra episodio igual ao anterior do mesmo quadro: ideias declaradas, posicao da luz e assinatura da montagem."""
+    e = []; v = p.get("variacao") or {}
+    for o in outros:
+        for k, t in (o.get("variacao") or {}).items():
+            if v.get(k) and difflib.SequenceMatcher(None, _n(v[k]), _n(t)).ratio() > .85: e.append(f"variacao.{k} repete a do episodio {o['episode']}")
+        if difflib.SequenceMatcher(None, assinatura(p), assinatura(o)).ratio() > .75: e.append(f"montagem quase igual a do episodio {o['episode']} (mesma sequencia de cenas e movimentos)")
+    if outros and p.get("luz") and max(abs(a - b) for a, b in zip(p["luz"], outros[0]["luz"])) < 90: e.append(f"luz no mesmo lugar do episodio {outros[0]['episode']}: mudar a posicao")
+    return e
+
+
+def cadastro(p, raiz=R.parent):
+    """O motor tem de ser o do quadro registrado em contracts/vnc_numeracao_v1.json."""
+    n = json.loads((raiz / "contracts/vnc_numeracao_v1.json").read_text(encoding="utf8")); x = next((x for x in n["episodios"] if x["id"] == p.get("episode")), None)
+    if not x: return [f"{p.get('episode')} sem cadastro na numeracao oficial"]
+    q = n["quadros"][x["quadro"]]["curto"].upper(); return [] if q == p.get("quadro") else [f"cadastro diz {q}, plano diz {p.get('quadro')}"]
+
+
+def completo(p): return validar(p) or cadastro(p) + comparar(p, anteriores(p))
 
 
 def _fora(p):
@@ -67,6 +122,7 @@ def _fora(p):
         if c.get("estacao") not in p.get("estacoes", {}): e.append(f"{s}: estacao inexistente")
         for x in c.get("elementos", []):
             if x["e"] in ("recorte", "foto", "tira", "pagina", "etiqueta") and x.get("y", 0) < LOGO_BAIXO: e.append(f"{s}: {x['e']} em y={x.get('y')} invade a logo (minimo {LOGO_BAIXO})")
+            if x["e"] == "foto" and x.get("y", 0) < 390 and p.get("episode") != "E37": e.append(f"{s}: foto em y={x.get('y')}: a fita encosta na logo (minimo 390)")   # E37 aprovado antes desta trava
             if x["e"] == "tira":
                 if x["y"] > 1290: e.append(f"{s}: tira {x['texto']!r} invade a legenda")
                 if x["texto"] != x["texto"].upper(): e.append(f"{s}: tira em maiusculas")
@@ -81,5 +137,9 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     if a[:1] == ["check"]: x = conferir(); print("\n".join(x) or "MOTORES_SELO_OK " + ", ".join(f"{m} v{s['versao']}" for m, s in selos().items())); sys.exit(bool(x))
     elif a[:1] == ["selar"] and len(a) == 3: print(selar(a[1], a[2]))
-    elif a[:1] == ["plano"]: x = validar(json.loads(Path(a[1]).read_text(encoding="utf8"))); print("\n".join(x) or "PLANO_OK"); sys.exit(bool(x))
+    elif a[:1] == ["plano"]: x = completo(json.loads(Path(a[1]).read_text(encoding="utf8"))); print("\n".join(x) or "PLANO_OK"); sys.exit(bool(x))
+    elif a[:1] == ["exigir"]:
+        p = json.loads((R.parent / f"contracts/arte_{a[1]}.json").read_text(encoding="utf8"))
+        x = completo(p) if p.get("motor") else ["plano sem motor: e o visual antigo (pintura em tela cheia), bloqueado desde 23/12/2026. Escrever o plano no motor do quadro (motores/README.md)"]
+        print("\n".join("VNC_MOTOR_TRAVA " + i for i in x) or f"MOTOR_OK {p['motor']}"); sys.exit(bool(x))
     else: sys.exit(__doc__)

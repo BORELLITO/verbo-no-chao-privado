@@ -1,3 +1,5 @@
+> 23/12/2026: os passos de clipes, runflow e folha de paisagem são HISTÓRICO. Receita vigente: docs/09 (motores por quadro). Continuam valendo aqui: ordem texto → revisão → voz, checklist da voz e publicação.
+
 # FLUXO DE PRODUÇÃO — "traz o EP N" (um vídeo por vez)
 
 Este fluxo de motor descreve DORES/FORA, com notas do ORANDO onde indicado. HISTÓRIAS DA BÍBLIA tem fluxo editorial separado em `docs/05_REGRAS_DO_DONO.md` e não usa os gatilhos desses quadros. O motor opera por push em `main`. O Claude escreve o roteiro no chat, dispara e acompanha. Custo de token baixo: esperar com `gh run watch`, ler só o log do job necessário. Rodar `gh` DENTRO do clone; `gh repo view` não funciona (GraphQL bloqueado): usar `gh api repos/BORELLITO/verbo-no-chao-privado/...`. A sessão não apaga branch/repo pela API.

@@ -69,3 +69,16 @@ def test_workflows_so_chamam_o_motor_vnc():
     wf = "\n".join(l for f in glob.glob(str(ROOT / ".github/workflows/*.yml")) for l in Path(f).read_text(encoding="utf8").splitlines() if "python" in l)   # so comandos executados (ignora gatilhos de caminho)
     for legado in ("orchestrator", "engine.", "qa.release", "qa.clean", "rights.", "editorial.", "e01_ltx", "e01_v2", "e01_v3", "e01_voice", "onnx_byte", "wav_normal"):
         assert legado not in wf, legado
+
+
+def test_docs_vigentes_nao_mandam_usar_o_visual_antigo():
+    """Os textos lidos no inicio de toda sessao nao podem contradizer o visual aprovado em 23/12/2026."""
+    for f in ("CLAUDE.md", "docs/00_LEIA_PRIMEIRO.md", "docs/01_ESTADO_ATUAL.md", "docs/05_REGRAS_DO_DONO.md", "docs/09_RECEITA_UM_EPISODIO.md", "docs/17_INSTRUCOES_DO_PROJETO.md"):
+        t = (ROOT / f).read_text(encoding="utf8")
+        assert "motores/" in t, f"{f} nao aponta para os motores"
+        for ruim in ("só paisagem filmada real", "stock filmado", "somente HISTÓRIAS DA BÍBLIA, exclusivamente", "IG_TOKEN inválido"): assert ruim not in t, f"{f}: {ruim}"
+
+
+def test_estado_curto():
+    """O hook imprime o estado em toda sessao: historico vai para docs/arquivo."""
+    assert (ROOT / "docs/01_ESTADO_ATUAL.md").stat().st_size < 12000, "arquivar o que passou em docs/arquivo/"

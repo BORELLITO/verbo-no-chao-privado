@@ -3,7 +3,7 @@ O id interno (E01..E0N) e so chave estavel de arquivos/hashes. Tudo que o dono v
   python -m agents.vnc_naming list            tabela oficial
   python -m agents.vnc_naming check           valida registro x episodes/*.json (sai 1 se divergir)
   python -m agents.vnc_naming label E07       rotulo de um episodio
-  python -m agents.vnc_naming next FORA       proximo numero do quadro (DORES|FORA)
+  python -m agents.vnc_naming next FORA       proximo numero do quadro (DORES|FORA|HDB)
   python -m agents.vnc_naming doc [--write]   gera EPISODIOS.md"""
 import json, re, sys
 from pathlib import Path
@@ -61,7 +61,7 @@ def label(ep, root=ROOT):
 
 def next_number(quadro, root=ROOT):
     ns = [e["numero"] for e in load(root)["episodios"] if e["quadro"] == quadro]
-    return (max(ns) if ns else 0) + 1
+    return (max(ns) if ns else load(root)["quadros"].get(quadro, {}).get("feitos_no_fluxo_antigo", 0)) + 1   # HDB 1 a 4 foram feitos fora deste cadastro
 
 
 KARAOKE_LARANJA = "&H0066B3FF"   # quadro FORA DO CONTEXTO (decisao do dono 2026-11-22); DORES DA VIDA = lilas travado do vnc_style
@@ -73,7 +73,8 @@ def check(root=ROOT):
     if len(ids) != len(set(ids)): errs.append("id repetido no registro")
     for q in reg["quadros"]:
         ns = sorted(e["numero"] for e in reg["episodios"] if e["quadro"] == q)
-        if ns != list(range(1, len(ns) + 1)): errs.append(f"{q}: numeracao {ns} nao e 1..{len(ns)} sem buracos nem repeticao")
+        b = reg["quadros"][q].get("feitos_no_fluxo_antigo", 0)
+        if ns != list(range(b + 1, b + len(ns) + 1)): errs.append(f"{q}: numeracao {ns} nao e 1..{len(ns)} sem buracos nem repeticao")
     for e in reg["episodios"]:
         if e["quadro"] not in reg["quadros"]: errs.append(f"{e['id']}: quadro {e['quadro']} desconhecido")
     on_disk = sorted(p.stem for p in (root / "episodes").glob("E[0-9]*.json") if re.fullmatch(r"E\d+", p.stem))
@@ -96,6 +97,7 @@ def check_episode(ep, root=ROOT):
     kar = load(root)["quadros"][e["quadro"]].get("karaoke")
     if kar == "laranja" and cfg.get("karaoke_color") != KARAOKE_LARANJA: errs.append(f"NUMERACAO {ep}: quadro {e['quadro']} exige karaoke laranja {KARAOKE_LARANJA}, episodio tem {cfg.get('karaoke_color')}")
     if kar == "lilas" and cfg.get("karaoke_color"): errs.append(f"NUMERACAO {ep}: quadro {e['quadro']} usa o lilas travado; remova karaoke_color ({cfg.get('karaoke_color')})")
+    if kar == "dourado" and cfg.get("karaoke_color"): errs.append(f"NUMERACAO {ep}: a legenda dourada e desenhada pelo motor do quadro; remova karaoke_color")
     if cfg.get("cover_style") == "quadro":
         if e["quadro"] != "FORA": errs.append(f"NUMERACAO {ep}: capa de quadro mas registro diz {e['quadro']}")
         k = (cfg.get("cover_quadro") or {}).get("kicker", "")
@@ -107,7 +109,7 @@ def check_episode(ep, root=ROOT):
     else:
         shown = cfg.get("cover_number", cfg.get("number"))
         if shown != e["numero"]: errs.append(f"NUMERACAO {ep}: numero na capa {shown} != numero do quadro {e['numero']}")
-        if e["quadro"] != "DORES": errs.append(f"NUMERACAO {ep}: capa padrao e so do quadro DORES (registro diz {e['quadro']})")
+        if e["quadro"] not in ("DORES", "HDB"): errs.append(f"NUMERACAO {ep}: capa padrao e so do quadro DORES (registro diz {e['quadro']})")
     if "titulo_curto" in (cfg.get("posting") or {}): errs.append(f"NUMERACAO {ep}: posting.titulo_curto e proibido (nome so pelo registro: {rotulo(ep, root)} - {e['titulo']})")
     return errs
 

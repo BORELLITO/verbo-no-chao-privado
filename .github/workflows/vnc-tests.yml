@@ -39,6 +39,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m pip install --disable-pip-version-check pytest pillow numpy opencv-python-headless "imageio-ffmpeg==0.6.0" pyyaml
+      - run: python -m pip install --disable-pip-version-check pytest pillow numpy opencv-python-headless "imageio-ffmpeg==0.6.0" pyyaml playwright scipy
       - run: python -m pytest -q -p no:cacheprovider tests
       - run: python -m pytest -q -p no:cacheprovider series/historias-da-biblia

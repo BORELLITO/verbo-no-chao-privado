@@ -9,7 +9,9 @@ Gancho com o nome atrás da figura, escalada, virada, desfecho completo e só en
 - 1ª cena: `revelar`, com `titulo` e `frente`. O rosto já aparece no primeiro quadro (nunca abrir em preto).
 - `foco`: `frente` (figura recortada) + `foco: "S02:rei-0.8"`, instante em que a nitidez vai para o fundo.
 - `passeio`: `pontos` [[x, y, zoom], ...] na pintura.
-- `saida`: `fusao` ou `atravessar` (exige `frente`; usar 2 ou 3 vezes no episódio, não em todas).
+- `saida`: `fusao`; `atravessar` (exige `frente`; até 3 vezes); `vela` (a luz fecha e reabre na cena seguinte: noite, passagem de tempo, virada).
+- Câmera por `pontos`: aproximar, afastar e atravessar de lado. A trava reprova 4 cenas seguidas iguais, um movimento em mais de 70% ou uma saída só.
+- Capa: sai sozinha (`capa.py`): rosto da abertura com o nome atrás e `title_lines` embaixo. Ajuste fino em `capa_motor`.
 - `frente`: limiar, faixa, fecho, apagar, ancora, x0, x1, y0, y1, z0, z1, passa.
 - `fogo`, `harpa` (notas): som ligado ao que se vê. `passagem` e `passagem_em` obrigatórios.
 

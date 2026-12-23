@@ -55,6 +55,13 @@ Próximo: DORES DA VIDA 21 (horário fixo 18:30 BRT)
 
 Próximo: FORA DO CONTEXTO 18 (horário fixo 13:00 BRT)
 
+## QUADRO - HISTÓRIAS DA BÍBLIA
+
+| Nº | Título | Referência | id interno |
+|---|---|---|---|
+
+Próximo: HISTÓRIAS DA BÍBLIA 5 (horário fixo 22:00 BRT)
+
 ## Padrão de nomes no Drive
 
 `VERBO NO CHÃO / QUADRO - <NOME> / <QUADRO> <N> - <TÍTULO> /` (ex.: `DORES DA VIDA 4 - ESPERANÇA ENTRE RUÍNAS`) com `<mesmo nome>.mp4`, `.srt`, ` - CAPA.jpg` e ` - LEGENDAS DE POSTAGEM.txt`. Capa: kicker `<QUADRO> · EPISÓDIO <N>` sem zero à esquerda. Horário fixo: 13:00 FORA DO CONTEXTO, 18:30 DORES DA VIDA.

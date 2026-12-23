@@ -5,9 +5,9 @@
 |---|---|---|
 | 1 Instruções e regras | CLAUDE.md, docs/00, 01, 05, este arquivo; hook de sessão | implementado |
 | 2 Skills | docs/skills/ (cópia; a ativa fica na conta do Claude) | implementado |
-| 3 Produção | run/*.json + workflows | em uso (DORES 20, FORA 17) |
-| 4 Travas | testes em cada push; pré-voz; capa; áudio; licença no Commons; obra repetida | licença: testada no CI em 23/12 (runs 51340682920 e 51340887642) |
-| 5 Publicação | agentes IG/FB, navegador no YouTube/TikTok | SUSPENSA (ordem de 23/12 06:37); IG_TOKEN inválido |
+| 3 Produção | `vnc-arte` + motor do quadro (`motores/`) | em uso (FORA 17, DORES 20) |
+| 4 Travas | testes em cada push, inclusive desenho real dos 3 motores no Chrome; motor do quadro obrigatório; repetição e montagem engessada; pré-voz; capa; áudio; licença no Commons; obra repetida | licença: testada no CI em 23/12 (runs 51340682920 e 51340887642) |
+| 5 Publicação | agentes IG/FB, navegador no YouTube/TikTok | SUSPENSA (ordem de 23/12 06:37); IG_TOKEN renovado e testado |
 | 6 Prova final | sessão nova reproduz um episódio só lendo o `main` | pendente |
 
 ## Regras que precisam estar em qualquer assistente
@@ -19,12 +19,11 @@
 
 ## Limites conhecidos
 - A trava de licença confere só obras do Commons; Cleveland e Wellcome seguem pela licença anotada no plano.
-- A chapa de Chardin aparece em DORES 20 e FORA 17 (aprovados antes da trava).
 - Revisor independente de direitos/decoro (regra de 22/12) não rodou em DORES 20 e FORA 17; o revisor cobriu texto e teologia.
 
 ## Pendentes de decisão do dono
-1. Grade: docs/05 (14/12) diz só Histórias da Bíblia a cada 48 h; as ordens de 22–23/12 retomaram DORES/FORA só para pedidos específicos.
-2. Instruções do projeto no claude.ai ainda citam 12h/19h; o contrato do repo agora usa FORA 13:00 e DORES 18:30.
+1. HISTÓRIAS DA BÍBLIA: 4 redes ou só YouTube.
+2. Instruções do projeto no claude.ai ainda descrevem o visual de paisagem: colar docs/17.
 3. FEITO em 23/12 ("continua integrando"): reforço do Instagram de 13/12 (docs/15 e 16) e Histórias V3 (`series/`). Testados por código; nenhuma publicação real foi feita com eles.
 
 ## Grade 24–30/12 APROVADA pelo dono em 23/12 10:27 (BRT, mesmo horário nas 4 redes)

@@ -1,3 +1,5 @@
+> 23/12/2026: a montagem dos Shorts é feita pelos motores de `motores/` via `vnc-arte` (docs/09).
+
 # AGENTES, SUBAGENTES, WORKFLOWS E PAPÉIS
 
 ## Papéis (quem faz o quê)

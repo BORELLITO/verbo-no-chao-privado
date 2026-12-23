@@ -1,3 +1,5 @@
+> HISTÓRICO (23/12/2026): montagem de paisagem bloqueada no workflow. Vigente: docs/09.
+
 # Runflow central (repo privado) — 2026-11-20
 
 Entrada unica: `run/runflow.json` (episodio, selecao de clipes, trilha, etapas) + push em main -> `.github/workflows/vnc-runflow.yml`.

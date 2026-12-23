@@ -1,5 +1,5 @@
 name: VNC versao arte dos Shorts (privado)
-# Gatilho: run/arte.json {"episode":"E33","nonce":".."}. Monta a versao ARTE (gravuras/pinturas livres 2.5D) com a MESMA voz ja gerada. Nao gera voz, nao gasta, nao publica. Saida: artefato "arte-build" (3 dias). O gatilho se consome no fim.
+# Gatilho: run/arte.json {"episode":"E37","nonce":".."}. Monta o Short no MOTOR DO QUADRO (pasta motores/) com a voz ja gerada. Plano sem motor nao monta (visual antigo bloqueado). Nao gera voz, nao gasta, nao publica. Saida: artefato "arte-build" (3 dias). O gatilho se consome no fim.
 on:
   push:
     branches: ["main"]
@@ -20,6 +20,9 @@ jobs:
           python-version: "3.12"
       - id: cfg
         run: python3 -c "import json;d=json.load(open('run/arte.json'));print('episode='+d['episode']);print('only='+d.get('only',''))" >> "$GITHUB_OUTPUT"
+      - name: So o motor do quadro, sem repeticao e sem montagem engessada
+        if: ${{ steps.cfg.outputs.only != 'placas' && steps.cfg.outputs.only != 'capa' }}
+        run: python -m motores.travas exigir "${{ steps.cfg.outputs.episode }}"
       - run: python -m pip install --disable-pip-version-check "imageio-ffmpeg==0.6.0" "pillow==12.3.0" numpy opencv-python-headless faster-whisper
       - name: Motor independente do quadro (navegador e recorte)
         run: python -m pip install --disable-pip-version-check -q playwright "rembg[cpu]" scipy && google-chrome --version && python -m motores.travas check
@@ -48,6 +51,7 @@ jobs:
         run: python tools/vnc_motor_previa.py "${{ steps.cfg.outputs.episode }}"
       - name: Capa vertical (arte)
         if: ${{ steps.cfg.outputs.only != 'placas' && steps.cfg.outputs.only != 'previa' }}
+        id: capa
         continue-on-error: true
         run: VNC_COVER_ARTE="contracts/arte_${{ steps.cfg.outputs.episode }}.json" VNC_EPISODE="${{ steps.cfg.outputs.episode }}" python -m agents.vnc_cover 2>&1
       - name: Folha de planos (log, o proxy bloqueia artefatos)
@@ -75,6 +79,9 @@ jobs:
           path: /tmp/out
           retention-days: 3
           if-no-files-found: error
+      - name: Capa reprovada nao passa em silencio
+        if: ${{ steps.capa.outcome == 'failure' }}
+        run: echo 'VNC_COVER_REPROVADA - o video esta no artefato, mas falta a capa' && exit 1
   consome:
     needs: build
     if: ${{ !cancelled() }}

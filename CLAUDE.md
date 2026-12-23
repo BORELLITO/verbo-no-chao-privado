@@ -1,7 +1,7 @@
 # PRIORIDADE 1 — PRODUÇÃO SEM DESVIO (ordem do dono, 23/12/2026; vale sobre texto mais antigo)
 1. Uma entrega de produção por vez, até o fim: roteiro → revisão → voz → arte → conferência → Drive ESTOQUE → docs/01. Receita única: `docs/09_RECEITA_UM_EPISODIO.md` (seção ARTE).
 2. Não iniciar auditoria, ferramenta, motor ou reorganização nova sem pedido do dono ou bloqueio real da produção. Ideia boa vira 1 linha em docs/01, não desvio.
-3. Padrão visual (aprovado pelo dono em 23/12): um MOTOR INDEPENDENTE por quadro em `motores/` — FORA = `fora_mesa`, DORES = `dores_luz`, HISTÓRIAS DA BÍBLIA = `historias_pintura`. Antes do plano, ler `motores/README.md` e INSTRUCOES.md + MEMORIA.md do motor do quadro. Não usar o visual antigo (pintura em tela cheia igual nos três) nem a paisagem filmada.
+3. Padrão visual (aprovado pelo dono em 23/12): um MOTOR INDEPENDENTE por quadro em `motores/` — FORA = `fora_mesa`, DORES = `dores_luz`, HISTÓRIAS DA BÍBLIA = `historias_pintura`. Antes do plano, ler `motores/README.md` e INSTRUCOES.md + MEMORIA.md do motor do quadro. O visual antigo (pintura em tela cheia) e a paisagem filmada estão bloqueados no fluxo. Nada engessado: cada episódio tem montagem própria (abertura, câmera, transições, virada); a trava `python -m motores.travas plano` mede e reprova repetição.
 4. Postagem SUSPENSA desde 23/12 06:37 até o dono liberar de forma explícita. Aprovar vídeo ou grade não libera.
 5. Grade 24–30/12 aprovada (docs/14); ORANDO fora da grade.
 6. Depois de produzir (Drive, hospedagem, agendamento, POSTADOS): `docs/18_OPERACAO_POS_PRODUCAO.md`.

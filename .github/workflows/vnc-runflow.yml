@@ -34,6 +34,8 @@ jobs:
           python - <<'PY' >> "$GITHUB_OUTPUT"
           import json
           c = json.load(open("run/runflow.json"))
+          # paisagem filmada e historico: montar por aqui exige pedido explicito (o visual vigente sai pelo vnc-arte, com o motor do quadro)
+          assert not ({"build", "cover"} & set(c["stages"])) or c.get("visual_antigo") is True, "VNC_MOTOR_TRAVA: runflow de paisagem bloqueado; use run/arte.json (docs/09)"
           print("episode=" + c["episode"]); print("selection=" + c.get("selection", "")); print("stages=" + ",".join(c["stages"])); print("timing_override=" + c.get("timing_override", "")); print("ending_force=" + c.get("ending_force", ""))
           PY
       - name: Testes das travas

@@ -156,6 +156,7 @@ def render_motor(plan, work, report):
 def render_video(plan_path, refit, adur, work, report, tail_hold):
     plan = json.loads(Path(plan_path).read_text(encoding="utf8")); ep = plan["episode"]
     if plan.get("motor"): return render_motor(plan, work, report)
+    if os.environ.get("VNC_VISUAL_ANTIGO") != "1": raise SystemExit("VNC_MOTOR_TRAVA plano sem motor: visual antigo bloqueado (motores/README.md)")
     q = ENG / "quarentena"; usados, led = baixar(plan)
     report["arte_obras"] = led
     shots = []; P = {}; k = 0

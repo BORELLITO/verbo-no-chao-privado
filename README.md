@@ -1,11 +1,7 @@
 # Verbo no Chão
 
-Motor audiovisual cristão original.
+Motor audiovisual cristão original. Repositório PÚBLICO: nunca colocar segredo ou dado pessoal.
 
-Estado: CLEAN_BOOTSTRAP
+Comece por `CLAUDE.md` e `docs/00_LEIA_PRIMEIRO.md`. Visual: um motor por quadro em `motores/`. Estado: `docs/01_ESTADO_ATUAL.md`.
 
-Esta branch é uma base limpa e independente. Nenhum conteúdo operacional de projetos anteriores é utilizado.
-
-## Engine lock
-
-A operação atual usa exclusivamente o motor Verbo no Chão. As regras bloqueantes estão em docs/ENGINE_LOCK.md, os contratos em contracts/, o validador em engine/quality_gates.py e os testes em tests/test_verbo_no_chao_gates.py. A CI verbo-no-chao-gates.yml deve passar antes de qualquer promoção de estado.
+`docs/ENGINE_LOCK.md` guarda as regras da base antiga (histórico).

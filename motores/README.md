@@ -4,14 +4,14 @@
 |---|---|---|---|
 | FORA DO CONTEXTO | `fora_mesa` | Mesa de investigação | FORA 17 inteiro APROVADO pelo dono (23/12) |
 | DORES DA VIDA | `dores_luz` | Uma luz | DORES 20 inteiro produzido; aguarda o dono assistir |
-| HISTÓRIAS DA BÍBLIA | `historias_pintura` | Dentro da pintura | reproduz o trecho aprovado; falta 1 episódio inteiro |
+| HISTÓRIAS DA BÍBLIA | `historias_pintura` | Dentro da pintura | motor e capa testados; falta 1 episódio inteiro |
 
 ## Como cada motor é formado
 - `INSTRUCOES.md`: como montar um episódio. Ler antes de escrever o plano.
 - `MEMORIA.md`: decisões do dono, erros já cometidos, versões. Ler antes e atualizar depois.
 - `trava.json`: selo do código. Código mudou sem selo novo = teste reprova.
 - `motor.js`, `motor.css`, `preparo.py`: o motor. `exemplo.json`: plano que reproduz o estilo aprovado (quando houver).
-- `capa.py`: capa no estilo do motor (pronta no FORA e no DORES; em HISTÓRIAS entra junto do primeiro episódio inteiro). Sem ela, vale a capa antiga do quadro.
+- `capa.py`: capa no estilo do motor (pronta nos três).
 - `nucleo/`: só encanamento comum (tempo por palavra, legenda, grão, som, render). Um motor nunca importa outro.
 
 ## Fluxo de um episódio
@@ -23,6 +23,9 @@
 6. Olhar 3 quadros por segundo e só então entregar. Drive, docs/01 e FIM_OK como sempre.
 
 ## Travas (valem para os três)
+- **Motor do quadro obrigatório:** plano sem motor, ou com motor de outro quadro, não monta (`travas exigir`, primeiro passo do workflow).
+- **Contra montagem engessada:** compara movimento, passagem e ideias da `variacao` dentro do episódio e com os anteriores do mesmo quadro.
+- **Desenho real nos testes:** `tests/test_motores_render.py` abre os três motores no Chrome a cada push.
 - Tempo sempre por palavra falada (`"S04:amor"`), nunca em segundos escritos à mão.
 - Legenda e tiras acima dos 380 px de baixo; logo oficial 210 px, y 105, 80%, nada fixo por baixo dela.
 - Atkinson na narração; serifada só para texto bíblico. Karaokê só na palavra falada.
