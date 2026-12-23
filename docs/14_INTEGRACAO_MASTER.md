@@ -6,7 +6,7 @@
 | 1 Instruções e regras | CLAUDE.md, docs/00, 01, 05, este arquivo; hook de sessão | implementado |
 | 2 Skills | docs/skills/ (cópia; a ativa fica na conta do Claude) | implementado |
 | 3 Produção | run/*.json + workflows | em uso (DORES 20, FORA 17) |
-| 4 Travas | testes em cada push; pré-voz; capa; áudio; licença no Commons; obra repetida | licença: testar no CI |
+| 4 Travas | testes em cada push; pré-voz; capa; áudio; licença no Commons; obra repetida | licença: testada no CI em 23/12 (runs 51340682920 e 51340887642) |
 | 5 Publicação | agentes IG/FB, navegador no YouTube/TikTok | SUSPENSA (ordem de 23/12 06:37); IG_TOKEN inválido |
 | 6 Prova final | sessão nova reproduz um episódio só lendo o `main` | pendente |
 
