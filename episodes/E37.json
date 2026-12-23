@@ -1,0 +1,242 @@
+{
+ "id": "E37",
+ "number": 17,
+ "title_lines": [
+  "Dinheiro é",
+  "a raiz de",
+  "todo mal?"
+ ],
+ "reference": "1 Timóteo 6:10",
+ "timing": "whisper",
+ "music_page": "https://mixkit.co/free-stock-music/slow-trail/",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Onde o apego tem falado mais alto?\\NConte aqui."
+ ],
+ "posting": {
+  "hook": "Dinheiro é a raiz de todo mal?",
+  "resumo": "1 Timóteo 6:10 fala do amor ao dinheiro, não do dinheiro em si.",
+  "pergunta": "Onde o apego tem falado mais alto?",
+  "hashtags": [
+   "#foradocontexto",
+   "#1timoteo6",
+   "#palavradedeus",
+   "#fé"
+  ],
+  "emoji": "📖",
+  "ponte": "1 Timóteo 6:10 fala do amor ao dinheiro, não do dinheiro em si.",
+  "chamada": "Compartilhe com alguém que precisa ouvir isso."
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e37_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E37.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "1 Timóteo 6:10",
+  "texto": "Porque o amor do dinheiro é raiz de todos os males",
+  "traducao": "ARA"
+ },
+ "cover_style": "quadro",
+ "cover_quadro": {
+  "kicker": "FORA DO CONTEXTO · EPISÓDIO 17",
+  "big": [
+   "RAIZ DE",
+   "TODO MAL?"
+  ],
+  "tagline": "O que o texto diz mesmo?"
+ },
+ "karaoke_color": "&H0066B3FF",
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Dinheiro é a raiz de todo mal: você também cresceu ouvindo isso?",
+   "visual": {
+    "meaning": "moedas",
+    "meaning_en": "moedas",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "A Bíblia não diz bem assim.",
+   "visual": {
+    "meaning": "leitura",
+    "meaning_en": "leitura",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Primeira Timóteo seis, versículo dez: Porque o amor do dinheiro é raiz de todos os males.",
+   "visual": {
+    "meaning": "Paulo",
+    "meaning_en": "Paulo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "O problema está no amor ao dinheiro, no apego que toma conta do coração.",
+   "visual": {
+    "meaning": "apego",
+    "meaning_en": "apego",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Dinheiro paga o pão, o aluguel e pode ajudar alguém.",
+   "visual": {
+    "meaning": "pão",
+    "meaning_en": "pão",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "A carta alerta: quem quer ficar rico cai em tentação e em armadilhas.",
+   "visual": {
+    "meaning": "trapaça",
+    "meaning_en": "trapaça",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Alguns, nessa cobiça, se afastaram da fé e se encheram de dores.",
+   "visual": {
+    "meaning": "remorso",
+    "meaning_en": "remorso",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "application",
+   "text": "Com muito ou com pouco, o apego pode mandar em alguém.",
+   "visual": {
+    "meaning": "povo",
+    "meaning_en": "povo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Pouco antes, a carta diz que piedade com contentamento é grande ganho.",
+   "visual": {
+    "meaning": "refeição simples",
+    "meaning_en": "refeição simples",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Isso não é desistir de melhorar de vida. É não deixar a falta mandar em você.",
+   "visual": {
+    "meaning": "trabalho",
+    "meaning_en": "trabalho",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Aos ricos, a carta pede: confiem em Deus, sejam generosos e repartam.",
+   "visual": {
+    "meaning": "esmola",
+    "meaning_en": "esmola",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "A pergunta não é só quanto você tem. É quem está no comando.",
+   "visual": {
+    "meaning": "balança",
+    "meaning_en": "balança",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER"
+}

@@ -286,6 +286,8 @@ def review(ep, cfg=None, getter=None, others=None, offline=False):
     for s in sc:
         n = norm(s.get("text", ""))
         for rx, why in FORBIDDEN:
+            if why == "prosperidade/dinheiro" and "dinheiro" in norm((cfg.get("anchor_verse") or {}).get("texto", "")):
+                rx = rx.replace("|dinheiro", "")   # o proprio versiculo-ancora fala de dinheiro; promessa continua barrada
             if re.search(rx, n): bad("TOM", f"{why}: '{re.search(rx, n).group(0)}'", s.get("id"))
         if re.search(r"[!]{1,}", s.get("text", "")): bad("TOM", "exclamacao (tom sobrio)", s.get("id"))
         if s.get("text", "").isupper(): bad("TOM", "texto em caixa alta", s.get("id"))

@@ -1,0 +1,48 @@
+{
+ "episode": "E37",
+ "protocolo": "v2",
+ "roteiro_sha": "55f92fd624a4786e",
+ "cenas_sha": {
+  "S01": "e0e828242eac",
+  "S02": "bee1a08a3e6a",
+  "S03": "a4534527e9ba",
+  "S04": "0249255fc2ed",
+  "S05": "b04c638fa85f",
+  "S06": "d1debf80ea83",
+  "S07": "e1daeaf27882",
+  "S08": "654f147518df",
+  "S09": "276d6953bb70",
+  "S10": "a8d35d40fadd",
+  "S11": "a0da8f283fad",
+  "S12": "f8ccfff1f716"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "1 Timóteo 6:10",
+  "texto": "Porque o amor do dinheiro é raiz de todos os males",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/1tm/6",
+   "https://www.bible.com/bible-verses/1608/1TI.6.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S03",
+   "texto": "Primeira Timóteo seis, versículo dez: Porque o amor do dinheiro é raiz de todos os males.",
+   "conferida": true
+  },
+  {
+   "cena": "S06",
+   "texto": "A carta alerta: quem quer ficar rico cai em tentação e em armadilhas.",
+   "conferida": true
+  },
+  {
+   "cena": "S11",
+   "texto": "Aos ricos, a carta pede: confiem em Deus, sejam generosos e repartam.",
+   "conferida": true
+  }
+ ],
+ "nota": "APROVADO_COM_AJUSTES na primeira leitura (S04, S06, S09, S11 aplicados); APROVADO na releitura. S09 recebeu a frase proposta pelo proprio revisor ('a carta')."
+}

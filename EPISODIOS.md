@@ -51,8 +51,9 @@ Próximo: DORES DA VIDA 21 (horário fixo 12:00 BRT)
 | FORA DO CONTEXTO 14 | AGRADA-TE DO SENHOR | Salmos 37:4 | E30 |
 | FORA DO CONTEXTO 15 | VIDA EM ABUNDÂNCIA | João 10:10 | E32 |
 | FORA DO CONTEXTO 16 | EIS QUE ESTOU À PORTA | Apocalipse 3:20 | E35 |
+| FORA DO CONTEXTO 17 | RAIZ DE TODO MAL? | 1 Timóteo 6:10 | E37 |
 
-Próximo: FORA DO CONTEXTO 17 (horário fixo 19:00 BRT)
+Próximo: FORA DO CONTEXTO 18 (horário fixo 19:00 BRT)
 
 ## Padrão de nomes no Drive
 
