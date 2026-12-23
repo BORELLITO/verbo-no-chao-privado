@@ -37,8 +37,12 @@ def mascara(im, lo=60, hi=140, apagar=(), minimo=.004, faixa=None, fecho=None):
 
 def perto(im, pol, macio=False):
     """Mascara da figura da frente a partir de um contorno aproximado (pontos 0..1). Serve para pintura escura, onde o recorte automatico falha.
-    grabCut acha a borda dentro do contorno; se ele se perder (area absurda) ou macio=True, vale o contorno com borda suave."""
-    H, W = im.shape[:2]; f = 600 / W; s = cv2.resize(im, None, fx=f, fy=f, interpolation=cv2.INTER_AREA); h, w = s.shape[:2]
+    Ordem: isnet so na regiao do contorno, com as sombras abertas (borda fina de cabelo e braco); se falhar, grabCut; se ele se perder ou macio=True, o contorno com borda suave."""
+    H, W = im.shape[:2]
+    if not macio:
+        r = _isnet_na_regiao(im, pol)
+        if r is not None: print("VNC_RECORTE isnet"); return r
+    f = 600 / W; s = cv2.resize(im, None, fx=f, fy=f, interpolation=cv2.INTER_AREA); h, w = s.shape[:2]
     z = np.zeros((h, w), np.uint8); cv2.fillPoly(z, [np.array([[x * w, y * h] for x, y in pol], np.int32)], 1); r = z.astype(np.float32)
     if not macio:
         k = max(5, w // 60) | 1; ext = cv2.dilate(z, np.ones((k, k))); nuc = cv2.erode(z, np.ones((k * 2 + 1, k * 2 + 1)))
@@ -47,7 +51,26 @@ def perto(im, pol, macio=False):
         m = cv2.morphologyEx(np.isin(g, (1, 3)).astype(np.uint8), cv2.MORPH_CLOSE, np.ones((7, 7)))
         if .45 * z.sum() < m.sum() < 1.6 * z.sum(): r = m.astype(np.float32); macio = False
         else: macio = True
+    print("VNC_RECORTE", "contorno suave" if macio else "grabcut")
     return cv2.GaussianBlur(cv2.resize(r, (W, H), interpolation=cv2.INTER_LINEAR), (0, 0), W / (70 if macio else 330))
+
+
+def _isnet_na_regiao(im, pol):
+    from rembg import new_session, remove
+    H, W = im.shape[:2]; xs, ys = [p[0] for p in pol], [p[1] for p in pol]; mx, my = (max(xs) - min(xs)) * .18, (max(ys) - min(ys)) * .1
+    x0, x1, y0, y1 = int(max(0, min(xs) - mx) * W), int(min(1, max(xs) + mx) * W), int(max(0, min(ys) - my) * H), int(min(1, max(ys) + my) * H); c = im[y0:y1, x0:x1]
+    if "s" not in _s: _s["s"] = new_session("isnet-general-use")
+    z = np.zeros((H, W), np.uint8); cv2.fillPoly(z, [np.array([[x * W, y * H] for x, y in pol], np.int32)], 1); k = max(9, int(W * .05)) | 1; zc = z[y0:y1, x0:x1]; lim = cv2.GaussianBlur(cv2.dilate(zc, np.ones((k, k))).astype(np.float32), (0, 0), W / 150)
+    l = c.astype(np.float32) / 255; best = None
+    for g in (1, .55):   # sombra aberta ajuda em pintura escura
+        v = (255 * np.clip(l / max(.2, np.percentile(l, 99.5)), 0, 1) ** g).astype(np.uint8); m = np.asarray(remove(Image.fromarray(v[..., ::-1].copy()), session=_s["s"], only_mask=True)).astype(np.float32) / 255; m = np.clip((m - .25) / .5, 0, 1) * lim
+        n, lb, st, _ = cv2.connectedComponentsWithStats((m > .5).astype(np.uint8))
+        if n < 2: continue
+        i = 1 + int(np.argmax(st[1:, 4])); m = m * cv2.GaussianBlur(cv2.dilate((lb == i).astype(np.uint8), np.ones((9, 9))).astype(np.float32), (0, 0), 2)
+        q = ((m > .5) & (zc > 0)).sum() / max(1, zc.sum())   # quanto do contorno foi reconhecido como figura
+        if q > .55 and (best is None or q > best[0]): best = (q, m)
+    if best is None: return None
+    o = np.zeros((H, W), np.float32); o[y0:y1, x0:x1] = cv2.GaussianBlur(cv2.erode(best[1], np.ones((3, 3))), (0, 0), 1.4); return o
 
 
 def fundo(im, a, sigma=20):

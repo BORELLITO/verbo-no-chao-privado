@@ -34,6 +34,9 @@ if __name__ == "__main__":
         for k in range(1, 10): c = (255, 60, 60) if k == 5 else (255, 230, 0); g.line([(im.width * k // 10, 0), (im.width * k // 10, im.height)], fill=c); g.line([(0, im.height * k // 10), (im.width, im.height * k // 10)], fill=c)
         x, y = i % 6 * 330, i // 6 * 370; S.paste(im, (x, y)); d.text((x + 4, y + 346), o, fill="black")
     emitir(S, 0); f = Path("/tmp/previa.jpg"); M.previa(p, tempos(ep), lambda i: q / f"{i}.jpg", f); emitir(Image.open(f), 1)
+    rec = [s for s, c in p["cenas"].items() if c.get("perto") or c.get("tipo") == "figura" or c.get("frente")]   # recortes ampliados: borda ruim nao aparece no quadro pequeno
+    if rec:
+        tp = tempos(ep); ts = [c["ini"] + (c["fim"] - c["ini"]) * .55 for c in tp["cenas"] if c["id"] in rec]; g = Path("/tmp/recortes.jpg"); M.previa(p, tp, lambda i: q / f"{i}.jpg", g, ts, larg=432); emitir(Image.open(g), 3)
     if M.tem_capa(p):   # capa junto na previa: evita uma rodada so para ela
         c, er = M.capa(p, json.loads((R / f"episodes/{ep}.json").read_text(encoding="utf8")), lambda i: q / f"{i}.jpg"); emitir(c.resize((540, 960)), 2); print("VNC_MOTOR_CAPA", er or "OK")
     print("VNC_MOTOR_PREVIA_OK", ep, p["motor"])

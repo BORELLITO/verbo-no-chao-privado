@@ -104,7 +104,7 @@ def previa(plano, tempos, obra_path, saida, instantes=None, d=None, larg=216):
     from PIL import Image
     d = Path(d or tempfile.mkdtemp(prefix="motor_")); plano = montar(plano, obra_path, d); pg = Pagina(d, plano, tempos)
     if not instantes: instantes = [c["ini"] + (c["fim"] - c["ini"]) * f for c in tempos["cenas"] for f in (.12, .5, .92)]
-    co = 9; h = larg * 16 // 9; S = Image.new("RGB", (co * larg, -(-len(instantes) // co) * h))
+    co = 9 if larg < 300 else 5; h = larg * 16 // 9; S = Image.new("RGB", (co * larg, -(-len(instantes) // co) * h))
     for i, t in enumerate(instantes): S.paste(Image.open(io.BytesIO(pg.foto(t, logo=True))).resize((larg - 4, h - 4), Image.LANCZOS), (i % co * larg, i // co * h))
     for x in avisos(pg, plano, tempos, instantes): print("VNC_MOTOR_AVISO", x)
     pg.fim(); S.save(saida, quality=88); return instantes

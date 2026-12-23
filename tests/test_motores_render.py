@@ -31,7 +31,7 @@ class Fumaca(unittest.TestCase):
         from PIL import Image
         from motores.nucleo import render as N
         d = Path(tempfile.mkdtemp())
-        with mock.patch("motores.nucleo.arte.mascara", _mascara):
+        with mock.patch.multiple("motores.nucleo.arte", mascara=_mascara, _isnet_na_regiao=lambda *a: None):
             p = N.montar(copy.deepcopy(plano), lambda i: self.t / "o.jpg", d); pg = N.Pagina(d, p, tempos)
             try:
                 self.assertTrue(pg.ev, "motor sem efeito sonoro nenhum"); self.assertEqual(pg.limites(tempos), [])
@@ -45,7 +45,7 @@ class Fumaca(unittest.TestCase):
 
     def capa(self, plano, cfg):
         from motores.nucleo import render as N
-        with mock.patch("motores.nucleo.arte.mascara", _mascara): im, e = N.capa(plano, cfg, lambda i: self.t / "o.jpg")
+        with mock.patch.multiple("motores.nucleo.arte", mascara=_mascara, _isnet_na_regiao=lambda *a: None): im, e = N.capa(plano, cfg, lambda i: self.t / "o.jpg")
         self.assertEqual((im.size, e), ((1080, 1920), []))
 
     def test_fora(self): self.rodar(ler(R / "contracts/arte_E37.json"), ler(R / "contracts/tempos_E37.json")); self.capa(ler(R / "contracts/arte_E37.json"), ler(R / "episodes/E37.json"))
@@ -93,5 +93,5 @@ class Fumaca(unittest.TestCase):
 
     def test_capa_longa_demais_reprova(self):
         from motores.nucleo import render as N
-        with mock.patch("motores.nucleo.arte.mascara", _mascara): _, e = N.capa(ler(M / "dores_luz/exemplo.json"), {"number": 1, "title_lines": ["Um", "título", "que", "não", "cabe"], "reference": "Salmos 23:1"}, lambda i: self.t / "o.jpg")
+        with mock.patch.multiple("motores.nucleo.arte", mascara=_mascara, _isnet_na_regiao=lambda *a: None): _, e = N.capa(ler(M / "dores_luz/exemplo.json"), {"number": 1, "title_lines": ["Um", "título", "que", "não", "cabe"], "reference": "Salmos 23:1"}, lambda i: self.t / "o.jpg")
         self.assertTrue(any("fora da area segura" in x for x in e), e)

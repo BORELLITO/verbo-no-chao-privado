@@ -8,3 +8,4 @@ Só encanamento. Mudança aqui afeta os três motores: gerar a prévia dos exemp
 - v2 (2026-12-23): Capa gerada pelo próprio motor do quadro
 - v3 (2026-12-23): Previa avisa quando o fundo claro apaga a logo
 - v4 (2026-12-23): Logo legivel em cena clara, legenda e capa medidas na pagina, aviso de cena parada, mascara de frente (perto)
+- v5 (2026-12-23): Recorte fino so na regiao do contorno e folha de recortes ampliados na previa
