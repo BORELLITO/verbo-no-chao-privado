@@ -1,5 +1,10 @@
 # ESTADO ATUAL — 14/12/2026 (registros anteriores abaixo são históricos)
 
+## 23/12 (manhã) — Dono mandou AGENDAR os 4 nas 4 redes: AINDA NÃO AGENDADO (bloqueio Meta)
+- Liberação do dono (23/12 06:08): "Agenda os 4, seguindo a ordem" (vale como aprovação de DORES 19 e FORA 16). Grade: 23/12 13h FORA 15, 18h30 DORES 18; 24/12 13h FORA 16, 18h30 DORES 19.
+- Pronto: vídeos (versão arte) e capas no Cloudinary, ids em publicacao/midia_v1.json; legendas em publicacao/pacote_v1.json (falta o convite para as outras redes).
+- Bloqueio: IG_TOKEN inválido (Meta 190/460, sessão invalidada); Facebook deslogado no navegador; Instagram pediu senha e recusou a digitada. YouTube e TikTok logados. Nada agendado em nenhuma rede (trava das 4 iguais).
+
 ## 23/12 — DORES DA VIDA 19 DEUS É O NOSSO REFÚGIO e FORA DO CONTEXTO 16 EIS QUE ESTOU À PORTA (arte): MONTADOS, aguardando o dono
 - DORES 19 (E34): run 51246767940; QA de áudio APROVADO (−17,2 LUFS, −1,0 dBTP, 65,47 s). Vídeo enviado no chat.
 - FORA 16 (E35): run 51249179983; QA de áudio APROVADO (−17,7 LUFS, −1,0 dBTP, 65,63 s). Vídeo enviado no chat.
