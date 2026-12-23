@@ -23,7 +23,7 @@
 
 ## Pendentes de decisão do dono
 1. HISTÓRIAS DA BÍBLIA: 4 redes ou só YouTube.
-2. Instruções do projeto no claude.ai ainda descrevem o visual de paisagem: colar docs/17.
+2. (feito em 23/12) Instruções do projeto no claude.ai trocadas pelo docs/17.
 3. FEITO em 23/12 ("continua integrando"): reforço do Instagram de 13/12 (docs/15 e 16) e Histórias V3 (`series/`). Testados por código; nenhuma publicação real foi feita com eles.
 
 ## Grade 24–30/12 APROVADA pelo dono em 23/12 10:27 (BRT, mesmo horário nas 4 redes)

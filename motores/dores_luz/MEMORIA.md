@@ -1,5 +1,6 @@
 # Memória: DORES DA VIDA (uma luz)
 ## Decisões do dono
+- 23/12/2026 20:08: aprovou o DORES 20 com profundidade (pessoa na frente da luz). É o modelo do quadro.
 - 23/12/2026 17:45: não quer "motor que faz edições engessadas e cruas".
 - 23/12/2026: aprovou o estilo. Palavra falada em lilás. Público idoso: letra grande, rosto legível.
 ## Erros que não podem voltar

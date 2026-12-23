@@ -3,7 +3,7 @@
 | Quadro | Motor | Ideia | Estado |
 |---|---|---|---|
 | FORA DO CONTEXTO | `fora_mesa` | Mesa de investigação | FORA 17 inteiro APROVADO pelo dono (23/12) |
-| DORES DA VIDA | `dores_luz` | Uma luz | DORES 20 inteiro produzido; aguarda o dono assistir |
+| DORES DA VIDA | `dores_luz` | Uma luz | DORES 20 inteiro APROVADO pelo dono (23/12) |
 | HISTÓRIAS DA BÍBLIA | `historias_pintura` | Dentro da pintura | motor e capa testados; falta 1 episódio inteiro |
 
 ## Como cada motor é formado

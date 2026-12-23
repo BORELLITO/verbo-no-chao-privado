@@ -10,12 +10,11 @@
 | Quadro | Motor | Episódio inteiro | Capa | Situação |
 |---|---|---|---|---|
 | FORA DO CONTEXTO | `fora_mesa` | FORA 17 (RAIZ DE TODO MAL?) | pronta | APROVADO pelo dono (16:17) |
-| DORES DA VIDA | `dores_luz` | DORES 20 (O SENHOR É O MEU PASTOR) | pronta | versão com profundidade (run 51455463277, artefato até 26/12; substitui as duas anteriores de 23/12); AGUARDA o dono |
+| DORES DA VIDA | `dores_luz` | DORES 20 (O SENHOR É O MEU PASTOR) | pronta | APROVADO pelo dono (23/12 20:08); run 51455463277 |
 | HISTÓRIAS DA BÍBLIA | `historias_pintura` | nenhum ainda | pronta (testada no trecho aprovado) | motor testado; falta o primeiro episódio inteiro |
 
 ## 3. Estoque (Drive ESTOQUE, não publicado)
-- Visual novo: FORA 17 (Drive e hospedagem atualizados).
-- DORES 20: no Drive e na hospedagem ainda está a versão ANTIGA. Não postar; trocar quando o dono aprovar a nova.
+- Visual novo: FORA 17 e DORES 20 (aprovados; Drive e hospedagem atualizados; versões antigas na subpasta VERSÃO ANTIGA - NÃO POSTAR).
 - Visual antigo, aprovados antes dos motores: DORES 18 (DEUS CUIDA DE VOCÊ), DORES 19 (DEUS É O NOSSO REFÚGIO), FORA 15 (VIDA EM ABUNDÂNCIA), FORA 16 (EIS QUE ESTOU À PORTA), HISTÓRIAS DA BÍBLIA 4 (PEDRO NEGOU JESUS). Refazer ou postar assim = decisão do dono.
 - YouTube tem 3 PRIVADOS no visual antigo (FORA 15, DORES 18, FORA 16): não publicar sem decidir a versão.
 
@@ -26,7 +25,7 @@
 ## 5. Decisões abertas do dono
 1. HISTÓRIAS DA BÍBLIA nas 4 redes ou só no YouTube.
 2. O que fazer com os 5 episódios do estoque no visual antigo.
-3. Colar docs/17 nas instruções do projeto no claude.ai (o texto de lá ainda descreve o visual de paisagem).
+3. Descrição do projeto no claude.ai ainda diz "Stock filmado real, só paisagem" (as INSTRUÇÕES foram trocadas em 23/12 pelo docs/17; cópia do texto antigo em docs/arquivo).
 4. Voz ElevenLabs para HISTÓRIAS DA BÍBLIA: a autorização permanente cita DORES, FORA e ORANDO.
 
 ## 6. Outros
