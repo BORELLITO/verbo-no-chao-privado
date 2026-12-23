@@ -1,5 +1,10 @@
 # ESTADO ATUAL — 14/12/2026 (registros anteriores abaixo são históricos)
 
+## 23/12 — DORES DA VIDA 20 O SENHOR É O MEU PASTOR (Salmos 23:1, arte): MONTADO, aguardando o dono
+- E36: run 51322134192; QA de áudio APROVADO (−17,8 LUFS, −0,9 dBTP, 64,43 s); capa no portão OK; folha de contato conferida. Teologia e pré-voz OK. Voz: 1 geração (365 créditos).
+- Vídeo, capa e quadros enviados no chat; enviado ao Drive ESTOQUE (run 51324452284). NÃO aprovado, NÃO agendado, NÃO publicado.
+- Próximo: FORA DO CONTEXTO 17 (1 Timóteo 6:10), banco em docs/13.
+
 ## 23/12 06:54 — dono confirmou: ORANDO COM O VERBO saiu da grade de postagens
 - Não produzir, agendar nem cobrar publicação pendente do ORANDO (ex.: ORANDO 4 fora do TikTok). Arquivos preservados em POSTADOS.
 
