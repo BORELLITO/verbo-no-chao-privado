@@ -17,7 +17,11 @@
   "top": "E36-pastor"
  },
  "capa_motor": {
-  "cena": "S03"
+  "cena": "S03",
+  "ajuste": {
+   "z0": 1.12,
+   "z1": 1.12
+  }
  },
  "obras": {
   "E36-enxada": {
