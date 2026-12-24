@@ -2,6 +2,55 @@
  "episode": "E32",
  "motor": "fora_mesa",
  "quadro": "FORA DO CONTEXTO",
+ "versiculo": "O ladrão vem somente para roubar, matar e destruir; eu vim para que tenham vida e a tenham em abundância.",
+ "frase_final": "EU VIM PARA QUE TENHAM VIDA E A TENHAM EM ABUNDÂNCIA",
+ "variacao": {
+  "objeto_simbolo": "a moeda examinada à luz da lanterna, trocada pelo cordeiro no colo",
+  "abertura": "mulher idosa conferindo uma moeda, com a conta VIDA EM ABUNDÂNCIA = CONTA CHEIA?",
+  "transicao": "vai e volta entre o ladrão e o pastor, lado a lado na mesa",
+  "virada": "perto do fim, o sinal de igual e a conta caem e entram as palavras de Jesus que faltavam"
+ },
+ "estacoes": {
+  "A": [
+   0,
+   0
+  ],
+  "B": [
+   1,
+   0
+  ],
+  "C": [
+   2,
+   0
+  ],
+  "D": [
+   2,
+   1
+  ],
+  "E": [
+   1,
+   1
+  ],
+  "F": [
+   0,
+   1
+  ],
+  "G": [
+   0,
+   2
+  ],
+  "H": [
+   1,
+   2
+  ],
+  "I": [
+   2,
+   2
+  ]
+ },
+ "capa": {
+  "top": "E32-honthorst-moeda"
+ },
  "obras": {
   "E32-honthorst-moeda": {
    "fonte": "commons",
@@ -10,61 +59,14 @@
    "pagina": "https://commons.wikimedia.org/wiki/File:Old_Woman_Examining_a_Coin_by_a_Lantern_(Sight_or_Avarice),_Gerrit_van_Honthorst,_1623,_The_Kremer_Collection.jpg",
    "titulo": "Mulher idosa examinando uma moeda (1623)",
    "autor": "Gerard van Honthorst",
-   "lic": "Public domain"
-  },
-  "E32-champaigne-pastor": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_Bon_Pasteur_Philippe_de_Champaigne.jpg?width=3000",
-   "id_fonte": "Le Bon Pasteur Philippe de Champaigne.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Le_Bon_Pasteur_Philippe_de_Champaigne.jpg",
-   "titulo": "O bom pastor",
-   "autor": "Philippe de Champaigne (atribuição)",
-   "lic": "Public domain"
-  },
-  "E32-champaigne-jb": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Champaigne_shepherd.jpg?width=3000",
-   "id_fonte": "Champaigne shepherd.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Champaigne_shepherd.jpg",
-   "titulo": "O bom pastor",
-   "autor": "Jean-Baptiste de Champaigne (atribuição)",
-   "lic": "Public domain"
-  },
-  "E32-bouguereau-cordeiro": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William-Adolphe_Bouguereau_-_L'Agneau_Nouveau-Ne_(The_Shepherdess)_-_Google_Art_Project.jpg?width=3000",
-   "id_fonte": "William-Adolphe Bouguereau - L'Agneau Nouveau-Ne (The Shepherdess) - Google Art Project.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:William-Adolphe_Bouguereau_-_L'Agneau_Nouveau-Ne_(The_Shepherdess)_-_Google_Art_Project.jpg",
-   "titulo": "O cordeiro recém-nascido",
-   "autor": "William-Adolphe Bouguereau",
-   "lic": "Public domain"
-  },
-  "E32-israels-mesa": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jozef_Isra%C3%ABls_-_Peasant_family_at_the_table_-_Google_Art_Project.jpg?width=3000",
-   "id_fonte": "Jozef Israëls - Peasant family at the table - Google Art Project.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Jozef_Isra%C3%ABls_-_Peasant_family_at_the_table_-_Google_Art_Project.jpg",
-   "titulo": "Família camponesa à mesa",
-   "autor": "Jozef Israëls",
-   "lic": "Public domain"
-  },
-  "E32-mauve-neve": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anton_Mauve_-_Flock_of_sheep_with_shepherd_in_the_snow_-_Google_Art_Project.jpg?width=3000",
-   "id_fonte": "Anton Mauve - Flock of sheep with shepherd in the snow - Google Art Project.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Anton_Mauve_-_Flock_of_sheep_with_shepherd_in_the_snow_-_Google_Art_Project.jpg",
-   "titulo": "Rebanho com pastor na neve",
-   "autor": "Anton Mauve",
-   "lic": "Public domain"
-  },
-  "E32-millet-guarda": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Fran%C3%A7ois_Millet_-_Shepherd_Tending_His_Flock_-_Google_Art_Project.jpg?width=3000",
-   "id_fonte": "Jean-François Millet - Shepherd Tending His Flock - Google Art Project.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Shepherd_Tending_His_Flock_-_Google_Art_Project.jpg",
-   "titulo": "Pastor cuidando do rebanho",
-   "autor": "Jean-François Millet",
-   "lic": "Public domain"
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0.08,
+    0.92,
+    0.95
+   ],
+   "gama": 0.6
   },
   "E32-bruegel-ladrao": {
    "fonte": "commons",
@@ -73,71 +75,28 @@
    "pagina": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_d._%C3%84._035.jpg",
    "titulo": "O misantropo (o ladrão corta a bolsa), 1568",
    "autor": "Pieter Bruegel, o Velho",
-   "lic": "Public domain"
+   "lic": "Public domain",
+   "caixa": [
+    0.55,
+    0.4,
+    0.92,
+    0.72
+   ]
   },
-  "E32-herkomer-asilo": {
+  "E32-champaigne-jb": {
    "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_Hubert_von_Herkomer_-_Eventide-_A_Scene_at_the_Westminster_Union_-_Google_Art_Project.jpg?width=3000",
-   "id_fonte": "Sir Hubert von Herkomer - Eventide- A Scene at the Westminster Union - Google Art Project.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Sir_Hubert_von_Herkomer_-_Eventide-_A_Scene_at_the_Westminster_Union_-_Google_Art_Project.jpg",
-   "titulo": "Entardecer",
-   "autor": "Hubert von Herkomer",
-   "lic": "Public domain"
-  },
-  "E32-porta-aprisco": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Petrus_als_goede_herder_Gelijkenis_van_de_goede_herder_(serietitel)%2C_RP-P-OB-52.956.jpg?width=3000",
-   "titulo": "Porta do aprisco, ovelhas entrando (série A parábola do bom pastor)",
-   "autor": "Rijksmuseum (gravura; autoria individual não verificada)",
-   "lic": "CC0",
-   "mov": "push",
-   "id_fonte": "Petrus als goede herder Gelijkenis van de goede herder (serietitel), RP-P-OB-52.956.jpg"
-  },
-  "E32-ladroes-telhado": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Petrus_als_goede_herder_Gelijkenis_van_de_goede_herder_(serietitel)%2C_RP-P-OB-52.956.jpg?width=3400",
-   "titulo": "Ladrões escalando o telhado do aprisco (série A parábola do bom pastor)",
-   "autor": "Rijksmuseum (gravura; autoria individual não verificada)",
-   "lic": "CC0",
-   "mov": "push",
-   "id_fonte": "Petrus als goede herder Gelijkenis van de goede herder (serietitel), RP-P-OB-52.956.jpg"
-  },
-  "E32-ladroes-arrombam": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goede_herder%2C_RP-P-1998-431.jpg?width=3400",
-   "titulo": "Ladrões arrombando o aprisco, pastor à porta (gravura, Rijksmuseum)",
-   "autor": "Rijksmuseum (gravura; autoria individual não verificada)",
-   "lic": "CC0",
-   "mov": "push",
-   "id_fonte": "Goede herder, RP-P-1998-431.jpg"
-  },
-  "E32-pastor-e-lobo": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/De_goede_herder%2C_RP-P-1911-385.jpg?width=3000",
-   "titulo": "Pastor enfrentando o lobo que ataca o rebanho (gravura, Rijksmuseum)",
-   "autor": "Rijksmuseum (gravura; autoria individual não verificada)",
-   "lic": "CC0",
-   "mov": "push",
-   "id_fonte": "De goede herder, RP-P-1911-385.jpg"
-  },
-  "E32-luyken-rebanho": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christus_als_goede_herder%2C_RP-P-OB-45.448.jpg?width=3400",
-   "titulo": "Cristo, o bom pastor, com o rebanho e o lobo (Joh. X, 11)",
-   "autor": "Rijksmuseum (gravura holandesa; monograma JL visível, autoria não verificada)",
-   "lic": "CC0",
-   "mov": "push",
-   "id_fonte": "Christus als goede herder, RP-P-OB-45.448.jpg"
-  },
-  "E32-pastor-ovelhas-emblema": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christus_als_Goede_Herder%2C_RP-P-OB-7649-9.jpg?width=3400",
-   "titulo": "Cristo, bom pastor, entre as ovelhas (gravura emblemática)",
-   "autor": "Rijksmuseum (gravura; autoria individual não verificada)",
-   "lic": "CC0",
-   "mov": "pull",
-   "id_fonte": "Christus als Goede Herder, RP-P-OB-7649-9.jpg",
-   "pad_top": 0.12
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Champaigne_shepherd.jpg?width=3000",
+   "id_fonte": "Champaigne shepherd.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Champaigne_shepherd.jpg",
+   "titulo": "O bom pastor",
+   "autor": "Jean-Baptiste de Champaigne (atribuição)",
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0.04,
+    1,
+    0.42
+   ]
   },
   "E32-pastor-porta-ovil": {
    "fonte": "commons",
@@ -146,17 +105,44 @@
    "autor": "Rijksmuseum (gravura; autoria individual não verificada)",
    "lic": "CC0",
    "mov": "push",
-   "id_fonte": "Schaapskooi, RP-P-1886-A-10727.jpg"
+   "id_fonte": "Schaapskooi, RP-P-1886-A-10727.jpg",
+   "caixa": [
+    0.07,
+    0.1,
+    0.92,
+    0.88
+   ],
+   "gama": 0.75
   },
-  "E32-rembrandt-rico": {
+  "E32-champaigne-pastor": {
    "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_-_The_Parable_of_the_Rich_Fool.jpg?width=3000",
-   "titulo": "A parábola do rico insensato",
-   "autor": "Rembrandt (1627)",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_Bon_Pasteur_Philippe_de_Champaigne.jpg?width=3000",
+   "id_fonte": "Le Bon Pasteur Philippe de Champaigne.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Le_Bon_Pasteur_Philippe_de_Champaigne.jpg",
+   "titulo": "O bom pastor",
+   "autor": "Philippe de Champaigne (atribuição)",
    "lic": "Public domain",
+   "caixa": [
+    0.2,
+    0.06,
+    0.8,
+    0.6
+   ]
+  },
+  "E32-pastor-e-lobo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/De_goede_herder%2C_RP-P-1911-385.jpg?width=3000",
+   "titulo": "Pastor enfrentando o lobo que ataca o rebanho (gravura, Rijksmuseum)",
+   "autor": "Rijksmuseum (gravura; autoria individual não verificada)",
+   "lic": "CC0",
    "mov": "push",
-   "id_fonte": "Rembrandt - The Parable of the Rich Fool.jpg",
-   "pad_top": 0.08
+   "id_fonte": "De goede herder, RP-P-1911-385.jpg",
+   "caixa": [
+    0.1,
+    0.05,
+    0.98,
+    0.8
+   ]
   },
   "E32-gogh-mesa": {
    "fonte": "commons",
@@ -165,16 +151,30 @@
    "autor": "Vincent van Gogh (1885)",
    "lic": "CC0",
    "mov": "pull",
-   "id_fonte": "Vincent van Gogh, Potato Eaters, 1885, NGA 39824.jpg"
+   "id_fonte": "Vincent van Gogh, Potato Eaters, 1885, NGA 39824.jpg",
+   "caixa": [
+    0.03,
+    0.03,
+    0.97,
+    0.92
+   ],
+   "gama": 0.75
   },
-  "E32-murillo-bom-pastor": {
+  "E32-bouguereau-cordeiro": {
    "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BuenPastorMurillo1660.jpg?width=3000",
-   "titulo": "O bom pastor",
-   "autor": "Bartolomé Esteban Murillo (c. 1660)",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William-Adolphe_Bouguereau_-_L'Agneau_Nouveau-Ne_(The_Shepherdess)_-_Google_Art_Project.jpg?width=3000",
+   "id_fonte": "William-Adolphe Bouguereau - L'Agneau Nouveau-Ne (The Shepherdess) - Google Art Project.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:William-Adolphe_Bouguereau_-_L'Agneau_Nouveau-Ne_(The_Shepherdess)_-_Google_Art_Project.jpg",
+   "titulo": "O cordeiro recém-nascido",
+   "autor": "William-Adolphe Bouguereau",
    "lic": "Public domain",
-   "mov": "push",
-   "id_fonte": "BuenPastorMurillo1660.jpg"
+   "caixa": [
+    0.25,
+    0.04,
+    0.92,
+    0.42
+   ],
+   "gama": 0.65
   },
   "E32-mauve-pastor": {
    "fonte": "commons",
@@ -183,269 +183,564 @@
    "autor": "Anton Mauve (séc. XIX)",
    "lic": "Public domain",
    "mov": "push",
-   "id_fonte": "'Shepherd and Sheep' by Anton Mauve, Cincinnati Art Museum.JPG"
-  },
-  "E32-cristo-cordeiro": {
-   "fonte": "wellcome",
-   "url": "https://iiif.wellcomecollection.org/image/V0035575/full/!2400,2400/0/default.jpg",
-   "titulo": "Cristo, o bom pastor, com o cordeiro nos ombros (gravura)",
-   "autor": "Gravador anônimo (Wellcome Collection)",
-   "lic": "Public Domain Mark",
-   "mov": "push",
-   "id_fonte": "stjt3muh",
-   "pad_top": 0.12
+   "id_fonte": "'Shepherd and Sheep' by Anton Mauve, Cincinnati Art Museum.JPG",
+   "caixa": [
+    0.1,
+    0.05,
+    1,
+    0.85
+   ],
+   "gama": 0.75
   }
  },
  "cenas": {
-  "S00": {
-   "estacao": "A",
-   "elementos": [
-    {
-     "e": "foto",
-     "obra": "E32-honthorst-moeda",
-     "x": 0,
-     "y": 400,
-     "w": 900
-    }
-   ]
-  },
   "S01": {
    "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.06,
+     1.0
+    ],
+    "giro": 1
+   },
+   "sem_legenda": [
+    [
+     "S01",
+     "S01:abundância@fim"
+    ]
+   ],
    "elementos": [
     {
-     "e": "foto",
-     "obra": "E32-champaigne-pastor",
-     "x": 0,
-     "y": 400,
-     "w": 900
+     "e": "recorte",
+     "obra": "E32-honthorst-moeda",
+     "x": 185,
+     "y": 335,
+     "w": 710,
+     "rot": 1.2
+    },
+    {
+     "e": "tira",
+     "id": "t1",
+     "texto": "VIDA",
+     "y": 985,
+     "em": "S01:vida",
+     "dx": -240,
+     "rot": -3,
+     "desce": {
+      "em": "S09+0.1",
+      "dy": 111
+     }
+    },
+    {
+     "e": "tira",
+     "id": "t2",
+     "texto": "EM ABUNDÂNCIA",
+     "y": 1096,
+     "em": "S01:em",
+     "dx": 30,
+     "rot": 1.6,
+     "desce": {
+      "em": "S09+0.2",
+      "dy": 111
+     }
+    },
+    {
+     "e": "tira",
+     "id": "t3",
+     "texto": "= CONTA CHEIA?",
+     "y": 1207,
+     "em": "S01:conta",
+     "dx": -20,
+     "rot": -1.4,
+     "sai": "S08:saldo@fim"
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "t3",
+     "em": "S01:cheia",
+     "sai": "S02-0.1"
     }
    ]
   },
   "S02": {
-   "estacao": "A",
+   "estacao": "B",
+   "camera": {
+    "zoom": [
+     0.97,
+     1.03
+    ],
+    "giro": -1
+   },
    "elementos": [
     {
-     "e": "foto",
+     "e": "etiqueta",
+     "texto": "JOÃO 10",
+     "x": 86,
+     "y": 350,
+     "em": "S02:João",
+     "rot": -1.5,
+     "z": 70
+    },
+    {
+     "e": "recorte",
      "obra": "E32-champaigne-jb",
-     "x": 0,
-     "y": 400,
-     "w": 900
+     "x": 430,
+     "y": 350,
+     "w": 620,
+     "rot": 1.6,
+     "em": "S02:lado"
+    },
+    {
+     "e": "recorte",
+     "obra": "E32-bruegel-ladrao",
+     "x": 45,
+     "y": 650,
+     "w": 520,
+     "rot": -2.4,
+     "em": "S02:lado@fim",
+     "z": 40
+    },
+    {
+     "e": "tira",
+     "id": "b1",
+     "texto": "O LADRÃO",
+     "y": 1075,
+     "em": "S02:ladrão",
+     "dx": -215,
+     "rot": -2,
+     "z": 60
+    },
+    {
+     "e": "tira",
+     "id": "b2",
+     "texto": "O PASTOR",
+     "y": 880,
+     "em": "S02:Pastor",
+     "dx": 215,
+     "rot": 1.8,
+     "z": 61,
+     "cor": "laranja"
     }
    ]
   },
   "S03": {
-   "estacao": "A",
+   "estacao": "C",
+   "camera": {
+    "zoom": [
+     0.96,
+     1.0
+    ],
+    "giro": 0.8
+   },
    "elementos": [
     {
-     "e": "foto",
-     "obra": "E32-bouguereau-cordeiro",
-     "x": 0,
-     "y": 400,
-     "w": 900
+     "e": "pagina",
+     "cena": "S03",
+     "apos": 0,
+     "ref": "JOÃO 10:10",
+     "ref_em": "S03-0.3",
+     "linhas": [
+      3,
+      2,
+      2,
+      2,
+      4,
+      4,
+      2,
+      1
+     ],
+     "marca": [
+      13,
+      14
+     ],
+     "marca_em": "S03:vida",
+     "y": 325,
+     "alt": 1180,
+     "em": "S03-0.55"
     }
    ]
   },
   "S04": {
-   "estacao": "A",
+   "estacao": "D",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
    "elementos": [
     {
      "e": "foto",
-     "obra": "E32-israels-mesa",
-     "x": 0,
-     "y": 400,
-     "w": 900
+     "obra": "E32-pastor-porta-ovil",
+     "x": 80,
+     "y": 398,
+     "w": 920,
+     "rot": -1.3,
+     "em": "S04-0.4"
+    },
+    {
+     "e": "etiqueta",
+     "texto": "JOÃO 10:9",
+     "x": 640,
+     "y": 1005,
+     "em": "S04:porta",
+     "rot": 1.4,
+     "z": 70
+    },
+    {
+     "e": "tira",
+     "id": "d1",
+     "texto": "A PORTA",
+     "y": 1090,
+     "em": "S04:porta",
+     "dx": -190,
+     "rot": -2.2
+    },
+    {
+     "e": "tira",
+     "id": "d2",
+     "texto": "PASTAGEM",
+     "y": 1205,
+     "em": "S04:pastagem",
+     "dx": 110,
+     "rot": 1.5,
+     "cor": "laranja"
     }
    ]
   },
   "S05": {
-   "estacao": "A",
+   "estacao": "E",
+   "camera": {
+    "zoom": [
+     1.05,
+     0.97
+    ]
+   },
    "elementos": [
     {
-     "e": "foto",
-     "obra": "E32-mauve-neve",
-     "x": 0,
-     "y": 400,
-     "w": 900
+     "e": "recorte",
+     "obra": "E32-champaigne-pastor",
+     "x": 150,
+     "y": 340,
+     "w": 780,
+     "rot": -1,
+     "em": "S05-0.4"
+    },
+    {
+     "e": "tira",
+     "id": "e1",
+     "texto": "O BOM PASTOR",
+     "y": 1105,
+     "em": "S05:bom",
+     "dx": 0,
+     "rot": -1.8,
+     "fs": 98,
+     "cor": "laranja"
+    },
+    {
+     "e": "etiqueta",
+     "texto": "JOÃO 10:11",
+     "x": 385,
+     "y": 1250,
+     "em": "S05:pastor",
+     "rot": 1,
+     "z": 70
     }
    ]
   },
   "S06": {
-   "estacao": "A",
+   "estacao": "F",
+   "camera": {
+    "zoom": [
+     0.97,
+     1.05
+    ]
+   },
    "elementos": [
     {
      "e": "foto",
-     "obra": "E32-millet-guarda",
-     "x": 0,
+     "obra": "E32-pastor-e-lobo",
+     "x": 72,
      "y": 400,
-     "w": 900
+     "w": 936,
+     "rot": 1.4,
+     "em": "S06-0.4"
+    },
+    {
+     "e": "tira",
+     "id": "f1",
+     "texto": "DÁ A VIDA",
+     "y": 1050,
+     "em": "S06:dá",
+     "dx": -40,
+     "rot": -2.2,
+     "fs": 112,
+     "cor": "laranja"
+    },
+    {
+     "e": "tira",
+     "id": "f2",
+     "texto": "PELAS OVELHAS",
+     "y": 1200,
+     "em": "S06:pelas",
+     "dx": 40,
+     "rot": 1.4
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "f1",
+     "em": "S06:vida@fim",
+     "dur": 0.5
     }
    ]
   },
   "S07": {
-   "estacao": "A",
+   "estacao": "B",
+   "camera": {
+    "zoom": [
+     1.03,
+     0.98
+    ],
+    "giro": 1
+   },
    "elementos": [
     {
-     "e": "foto",
-     "obra": "E32-bruegel-ladrao",
-     "x": 0,
-     "y": 400,
-     "w": 900
+     "e": "tira",
+     "id": "b3",
+     "texto": "TIRA",
+     "y": 1190,
+     "em": "S07:tira",
+     "dx": -240,
+     "rot": 1.8,
+     "z": 62
+    },
+    {
+     "e": "caneta",
+     "forma": "x",
+     "alvo": "b3",
+     "em": "S07:tira@fim",
+     "dur": 0.6
+    },
+    {
+     "e": "tira",
+     "id": "b4",
+     "texto": "PROTEGE",
+     "y": 995,
+     "em": "S07:protege",
+     "dx": 225,
+     "rot": -1.6,
+     "z": 63,
+     "cor": "laranja"
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "b4",
+     "em": "S07:protege@fim",
+     "dur": 0.7
     }
    ]
   },
   "S08": {
    "estacao": "A",
+   "camera": {
+    "zoom": [
+     0.98,
+     1.04
+    ],
+    "giro": -1
+   },
    "elementos": [
     {
-     "e": "foto",
-     "obra": "E32-herkomer-asilo",
-     "x": 0,
-     "y": 400,
-     "w": 900
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": "t3",
+     "em": "S08:não",
+     "dur": 0.6,
+     "sai": "S08:saldo@fim"
     }
    ]
   },
   "S09": {
    "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.04,
+     1.08
+    ],
+    "giro": 0.5
+   },
    "elementos": [
     {
-     "e": "foto",
-     "obra": "E32-porta-aprisco",
-     "x": 0,
-     "y": 400,
-     "w": 900
+     "e": "tira",
+     "id": "t4",
+     "texto": "EU VIM PARA QUE TENHAM",
+     "y": 985,
+     "em": "S09:Jesus",
+     "dx": 0,
+     "rot": -1.4,
+     "fs": 64,
+     "cor": "laranja"
+    },
+    {
+     "e": "tira",
+     "id": "t5",
+     "texto": "E A TENHAM",
+     "y": 1100,
+     "em": "S09:dar",
+     "dx": 165,
+     "rot": 1.2,
+     "fs": 70,
+     "cor": "laranja"
     }
    ]
   },
   "S10": {
-   "estacao": "A",
-   "elementos": [
-    {
-     "e": "foto",
-     "obra": "E32-ladroes-telhado",
-     "x": 0,
-     "y": 400,
-     "w": 900
-    }
-   ]
-  },
-  "S11": {
-   "estacao": "A",
-   "elementos": [
-    {
-     "e": "foto",
-     "obra": "E32-ladroes-arrombam",
-     "x": 0,
-     "y": 400,
-     "w": 900
-    }
-   ]
-  },
-  "S12": {
-   "estacao": "A",
-   "elementos": [
-    {
-     "e": "foto",
-     "obra": "E32-pastor-e-lobo",
-     "x": 0,
-     "y": 400,
-     "w": 900
-    }
-   ]
-  },
-  "S13": {
-   "estacao": "A",
-   "elementos": [
-    {
-     "e": "foto",
-     "obra": "E32-luyken-rebanho",
-     "x": 0,
-     "y": 400,
-     "w": 900
-    }
-   ]
-  },
-  "S14": {
-   "estacao": "A",
-   "elementos": [
-    {
-     "e": "foto",
-     "obra": "E32-pastor-ovelhas-emblema",
-     "x": 0,
-     "y": 400,
-     "w": 900
-    }
-   ]
-  },
-  "S15": {
-   "estacao": "A",
-   "elementos": [
-    {
-     "e": "foto",
-     "obra": "E32-pastor-porta-ovil",
-     "x": 0,
-     "y": 400,
-     "w": 900
-    }
-   ]
-  },
-  "S16": {
-   "estacao": "A",
-   "elementos": [
-    {
-     "e": "foto",
-     "obra": "E32-rembrandt-rico",
-     "x": 0,
-     "y": 400,
-     "w": 900
-    }
-   ]
-  },
-  "S17": {
-   "estacao": "A",
+   "estacao": "G",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.08
+    ]
+   },
    "elementos": [
     {
      "e": "foto",
      "obra": "E32-gogh-mesa",
-     "x": 0,
-     "y": 400,
-     "w": 900
+     "x": 90,
+     "y": 398,
+     "w": 900,
+     "rot": -1.2,
+     "em": "S10-0.4"
+    },
+    {
+     "e": "tira",
+     "id": "g1",
+     "texto": "MÊS APERTADO",
+     "y": 1090,
+     "em": "S10:mês",
+     "dx": -30,
+     "rot": -1.8
+    },
+    {
+     "e": "tira",
+     "id": "g2",
+     "texto": "E O TEXTO PESOU",
+     "y": 1205,
+     "em": "S10:pesado",
+     "dx": 30,
+     "rot": 1.4,
+     "fs": 70
     }
    ]
   },
-  "S18": {
-   "estacao": "A",
+  "S11": {
+   "estacao": "H",
+   "camera": {
+    "zoom": [
+     1.04,
+     0.98
+    ]
+   },
    "elementos": [
     {
-     "e": "foto",
-     "obra": "E32-murillo-bom-pastor",
-     "x": 0,
-     "y": 400,
-     "w": 900
+     "e": "recorte",
+     "obra": "E32-bouguereau-cordeiro",
+     "x": 180,
+     "y": 342,
+     "w": 720,
+     "rot": 1.2,
+     "em": "S11-0.4"
+    },
+    {
+     "e": "tira",
+     "id": "h1",
+     "texto": "A CONTA",
+     "y": 985,
+     "em": "S11:conta",
+     "dx": -200,
+     "rot": -2
+    },
+    {
+     "e": "tira",
+     "id": "h2",
+     "texto": "NÃO MEDE",
+     "y": 1092,
+     "em": "S11:não",
+     "dx": 90,
+     "rot": 1.5
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": "h1",
+     "em": "S11:mede"
+    },
+    {
+     "e": "tira",
+     "id": "h3",
+     "texto": "O CUIDADO DO PASTOR",
+     "y": 1207,
+     "em": "S11:cuidado",
+     "dx": 0,
+     "rot": -1.2,
+     "fs": 68,
+     "cor": "laranja"
     }
    ]
   },
-  "S19": {
-   "estacao": "A",
+  "S12": {
+   "estacao": "I",
+   "camera": {
+    "zoom": [
+     0.97,
+     1.06
+    ]
+   },
    "elementos": [
     {
      "e": "foto",
      "obra": "E32-mauve-pastor",
-     "x": 0,
+     "x": 75,
      "y": 400,
-     "w": 900
-    }
-   ]
-  },
-  "S20": {
-   "estacao": "A",
-   "elementos": [
+     "w": 930,
+     "rot": 1.2,
+     "em": "S12-0.4"
+    },
     {
-     "e": "foto",
-     "obra": "E32-cristo-cordeiro",
-     "x": 0,
-     "y": 400,
-     "w": 900
+     "e": "tira",
+     "id": "i1",
+     "texto": "O QUE ACUMULA",
+     "y": 1005,
+     "em": "S12:acumula",
+     "dx": -60,
+     "rot": -1.8
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": "i1",
+     "em": "S12:mas"
+    },
+    {
+     "e": "tira",
+     "id": "i2",
+     "texto": "QUEM A GENTE SEGUE",
+     "y": 1165,
+     "em": "S12:quem",
+     "dx": 0,
+     "rot": 1.4,
+     "fs": 74,
+     "cor": "laranja"
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "i2",
+     "em": "S12:segue@fim",
+     "dur": 0.9
     }
    ]
   }
