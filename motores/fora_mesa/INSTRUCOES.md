@@ -15,9 +15,9 @@
 |---|---|---|
 | `recorte` | obra, x, y, w, rot, caixa, limiar, apagar | figura recortada; rosto inteiro, sem pés |
 | `foto` | obra, x, y, w, rot, caixa | pintura inteira com fita, quando o recorte não fica limpo |
-| `tira` | id, texto (MAIÚSCULAS), y, dx, fs, cor `laranja`, em, sai, desce | palavra-chave; y entre 315 e 1290; máximo 3 na tela |
-| `pagina` | cena, apos (palavras a pular), linhas, marca, marca_em, ref, ref_em | versículo |
-| `caneta` | forma circulo/risco/sublinhado/x/seta, alvo, em, dur | marca uma tira |
+| `tira` | id, texto (MAIÚSCULAS), y, dx, fs, cor `laranja`, em, sai, desce | palavra-chave; y entre 315 e 1128 contando a altura da tira; máximo 3 na tela |
+| `pagina` | fs, alt, cena, apos (palavras a pular), linhas, marca, marca_em, ref, ref_em | versículo |
+| `caneta` | forma circulo/risco/sublinhado/x/seta, alvo, em, dur | marca uma tira; a tira precisa de `z` menor que 50, senão cobre a caneta |
 | `etiqueta` | texto, x, y, em | referência bíblica |
 
 `em` aceita `"S05:pão"`, `"S05-0.4"`, `"S12:comando@fim"`. Câmera: `zoom [início, fim]`, `giro`, `foco`.

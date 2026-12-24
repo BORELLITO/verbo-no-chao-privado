@@ -3,6 +3,8 @@
 - 23/12/2026 17:45: não quer "motor que faz edições engessadas e cruas".
 - 23/12/2026: aprovou o estilo ("APROVADÍSSIMO"). Antes reprovou a versão que só mudava cor de fundo e letra: queria montagem, elementos, efeitos e transições premium.
 - Palavra falada em laranja; frase popular ou versículo muito conhecido; gancho em pergunta.
+- 24/12/2026: legenda na mesma posição e tamanho que já usávamos (ícones dos apps). A do FORA 17 ficou 150 px baixa e menor.
+- FORA 15 (24/12): moeda contra cordeiro; ladrão e pastor lado a lado; a virada vem no fim.
 ## Erros que não podem voltar
 - A frase final mantinha o erro popular ("a raiz de todo mal") em vez do versículo. Hoje `frase_final` é conferida contra o texto.
 - Tira nova cobriu a antiga na virada: usar `desce` para abrir espaço.
