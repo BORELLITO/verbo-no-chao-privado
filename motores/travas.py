@@ -127,9 +127,9 @@ def _fora(p):
         if c.get("estacao") not in p.get("estacoes", {}): e.append(f"{s}: estacao inexistente")
         for x in c.get("elementos", []):
             if x["e"] in ("recorte", "foto", "tira", "pagina", "etiqueta") and x.get("y", 0) < LOGO_BAIXO: e.append(f"{s}: {x['e']} em y={x.get('y')} invade a logo (minimo {LOGO_BAIXO})")
-            if x["e"] == "foto" and x.get("y", 0) < 390 and p.get("episode") != "E37": e.append(f"{s}: foto em y={x.get('y')}: a fita encosta na logo (minimo 390)")   # E37 aprovado antes desta trava
+            if x["e"] == "foto" and x.get("y", 0) < 390: e.append(f"{s}: foto em y={x.get('y')}: a fita encosta na logo (minimo 390)")
             if x["e"] == "tira":
-                if x["y"] > 1290 or (p.get("episode") != "E37" and x["y"] + round(x.get("fs", 86) * 1.3) > LEGENDA_TOPO): e.append(f"{s}: tira {x['texto']!r} invade a legenda (terminar ate y {LEGENDA_TOPO})")   # E37 montado antes da legenda voltar a posicao oficial
+                if x["y"] > 1290 or x["y"] + round(x.get("fs", 86) * 1.3) > LEGENDA_TOPO: e.append(f"{s}: tira {x['texto']!r} invade a legenda (terminar ate y {LEGENDA_TOPO})")
                 if x["texto"] != x["texto"].upper(): e.append(f"{s}: tira em maiusculas")
                 vivos.append(x)
     fim = p.get("frase_final")   # o que fica escrito na virada tem de estar no versiculo
