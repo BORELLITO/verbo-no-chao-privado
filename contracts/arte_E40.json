@@ -1,0 +1,571 @@
+{
+ "episode": "E40",
+ "motor": "historias_pintura",
+ "quadro": "HISTÓRIAS DA BÍBLIA",
+ "passagem": "Gênesis 6 a 9",
+ "passagem_em": "S03:Deus",
+ "variacao": {
+  "objeto_simbolo": "a porta fechada e a folha de oliveira",
+  "abertura": "a arca inteira avança na tela com as letras atrás do casco",
+  "transicao": "a tela escurece quando a porta se fecha e o relâmpago abre o dilúvio",
+  "virada": "um raio de luz cai sobre a arca quando Deus se lembra de Noé"
+ },
+ "capa": {
+  "top": "E40-arca"
+ },
+ "capa_motor": {
+  "linhas": [
+   "de Noé"
+  ],
+  "ajuste": {
+   "titulo": "A ARCA",
+   "corpo": 250,
+   "frente": {
+    "desfoque": 5,
+    "perto": [
+     [
+      0.06,
+      0.185
+     ],
+     [
+      0.128,
+      0.15
+     ],
+     [
+      0.14,
+      0.28
+     ],
+     [
+      0.36,
+      0.28
+     ],
+     [
+      0.36,
+      0.15
+     ],
+     [
+      0.395,
+      0.06
+     ],
+     [
+      0.54,
+      0.06
+     ],
+     [
+      0.6,
+      0.13
+     ],
+     [
+      0.605,
+      0.28
+     ],
+     [
+      0.69,
+      0.28
+     ],
+     [
+      0.725,
+      0.185
+     ],
+     [
+      0.765,
+      0.17
+     ],
+     [
+      0.775,
+      0.33
+     ],
+     [
+      0.725,
+      0.5
+     ],
+     [
+      0.57,
+      0.58
+     ],
+     [
+      0.275,
+      0.525
+     ],
+     [
+      0.2,
+      0.4
+     ],
+     [
+      0.09,
+      0.3
+     ]
+    ],
+    "ancora": [
+     0.45,
+     0.33
+    ],
+    "x0": 540,
+    "x1": 540,
+    "y0": 830,
+    "y1": 830,
+    "z0": 1.0,
+    "z1": 1.07
+   }
+  }
+ },
+ "obras": {
+  "E40-arca": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Noah's_Ark_on_Mount_Ararat_by_Simon_de_Myle.jpg?width=3000",
+   "titulo": "A arca de Noé no monte Ararate",
+   "autor": "Simon de Myle",
+   "lic": "Public domain"
+  },
+  "E40-vespera": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/'Noah,_The_Eve_of_the_Deluge'_by_John_Linnell,_1848.jpg?width=3000",
+   "titulo": "Noé: a véspera do dilúvio",
+   "autor": "John Linnell",
+   "lic": "CC0"
+  },
+  "E40-conversa": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rottenhammer_God's_conversation_with_Noah.jpg?width=3000",
+   "titulo": "Deus fala com Noé",
+   "autor": "Hans Rottenhammer",
+   "lic": "Public domain",
+   "caixa": [
+    0.3,
+    0.1,
+    0.95,
+    0.9
+   ],
+   "luz": [
+    0.6,
+    0.02,
+    0.55
+   ]
+  },
+  "E40-obra": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Loggia_di_raffaello,_03,_01.jpg?width=3000",
+   "titulo": "A construção da arca",
+   "autor": "Ateliê de Rafael",
+   "lic": "Public domain"
+  },
+  "E40-bichos": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_Hicks,_American_-_Noah's_Ark_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "A arca de Noé",
+   "autor": "Edward Hicks",
+   "lic": "Public domain"
+  },
+  "E40-monaco": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Noah_MET_DT1496.jpg?width=3000",
+   "titulo": "Noé",
+   "autor": "Lorenzo Monaco",
+   "lic": "CC0"
+  },
+  "E40-diluvio": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas_Poussin_-_L'Hiver_ou_Le_D%C3%A9luge.jpg?width=3000",
+   "titulo": "O inverno, ou O dilúvio",
+   "autor": "Nicolas Poussin",
+   "lic": "Public domain"
+  },
+  "E40-luz": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Savery_Noah's_Ark.JPG?width=3000",
+   "titulo": "A arca de Noé",
+   "autor": "Roelant Savery",
+   "lic": "Public domain",
+   "luz": 0.8
+  },
+  "E40-solta": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni_Benedetto_Castiglione_-_In_Front_of_Noah's_Ark_-_WGA04548.jpg?width=3000",
+   "titulo": "Diante da arca de Noé",
+   "autor": "Giovanni Benedetto Castiglione",
+   "lic": "Public domain"
+  },
+  "E40-pomba": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beautiful_dove_thou_art_welcome_again_(BM_1922,0710.767).jpg?width=3000",
+   "titulo": "A pomba volta à arca (litografia)",
+   "autor": "A. Laby",
+   "lic": "Public domain",
+   "caixa": [
+    0.05,
+    0.19,
+    0.95,
+    0.72
+   ]
+  },
+  "E40-altar": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/No%C3%A9_y_su_familia_despu%C3%A9s_del_Diluvio,_de_Juan_Antonio_de_Fr%C3%ADas_y_Escalante_(Museo_del_Prado).jpg?width=3000",
+   "titulo": "Noé e sua família depois do dilúvio",
+   "autor": "Juan Antonio de Frías y Escalante",
+   "lic": "Public domain"
+  },
+  "E40-rosto": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9F%D1%80%D0%B0%D0%B2%D0%B5%D0%B4%D0%BD%D1%8B%D0%B9_%D0%9D%D0%BE%D0%B9_%D0%A4%D1%80%D0%B5%D1%81%D0%BA%D0%B0.jpg?width=3000",
+   "titulo": "Noé (afresco)",
+   "autor": "autor não identificado",
+   "lic": "CC0"
+  }
+ },
+ "cenas": {
+  "S01": {
+   "tipo": "revelar",
+   "obra": "E40-arca",
+   "pontos": [
+    [
+     0.45,
+     0.45,
+     1.0
+    ],
+    [
+     0.45,
+     0.42,
+     1.1
+    ]
+   ],
+   "saida": "fusao",
+   "titulo": "A ARCA",
+   "corpo": 250,
+   "frente": {
+    "desfoque": 5,
+    "perto": [
+     [
+      0.06,
+      0.185
+     ],
+     [
+      0.128,
+      0.15
+     ],
+     [
+      0.14,
+      0.28
+     ],
+     [
+      0.36,
+      0.28
+     ],
+     [
+      0.36,
+      0.15
+     ],
+     [
+      0.395,
+      0.06
+     ],
+     [
+      0.54,
+      0.06
+     ],
+     [
+      0.6,
+      0.13
+     ],
+     [
+      0.605,
+      0.28
+     ],
+     [
+      0.69,
+      0.28
+     ],
+     [
+      0.725,
+      0.185
+     ],
+     [
+      0.765,
+      0.17
+     ],
+     [
+      0.775,
+      0.33
+     ],
+     [
+      0.725,
+      0.5
+     ],
+     [
+      0.57,
+      0.58
+     ],
+     [
+      0.275,
+      0.525
+     ],
+     [
+      0.2,
+      0.4
+     ],
+     [
+      0.09,
+      0.3
+     ]
+    ],
+    "ancora": [
+     0.45,
+     0.33
+    ],
+    "x0": 540,
+    "x1": 540,
+    "y0": 830,
+    "y1": 810,
+    "z0": 1.0,
+    "z1": 1.07
+   }
+  },
+  "S02": {
+   "tipo": "passeio",
+   "obra": "E40-vespera",
+   "pontos": [
+    [
+     0.25,
+     0.6,
+     1.35
+    ],
+    [
+     0.72,
+     0.6,
+     1.4
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S03": {
+   "tipo": "passeio",
+   "obra": "E40-conversa",
+   "pontos": [
+    [
+     0.35,
+     0.4,
+     1.15
+    ],
+    [
+     0.7,
+     0.45,
+     1.35
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S04": {
+   "tipo": "passeio",
+   "obra": "E40-obra",
+   "pontos": [
+    [
+     0.78,
+     0.35,
+     1.35
+    ],
+    [
+     0.74,
+     0.33,
+     1.1
+    ]
+   ],
+   "saida": "atravessar",
+   "frente": {
+    "desfoque": 0,
+    "perto": [
+     [
+      0.655,
+      0.27
+     ],
+     [
+      0.74,
+      0.255
+     ],
+     [
+      0.81,
+      0.37
+     ],
+     [
+      0.845,
+      0.5
+     ],
+     [
+      0.83,
+      0.92
+     ],
+     [
+      0.67,
+      0.94
+     ],
+     [
+      0.655,
+      0.675
+     ],
+     [
+      0.62,
+      0.54
+     ],
+     [
+      0.64,
+      0.37
+     ]
+    ],
+    "ancora": [
+     0.73,
+     0.55
+    ],
+    "x0": 463,
+    "x1": 577,
+    "y0": 979,
+    "y1": 805,
+    "z0": 1,
+    "z1": 1,
+    "passa": 540
+   }
+  },
+  "S05": {
+   "tipo": "passeio",
+   "obra": "E40-bichos",
+   "pontos": [
+    [
+     0.25,
+     0.65,
+     1.3
+    ],
+    [
+     0.68,
+     0.55,
+     1.3
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S06": {
+   "tipo": "passeio",
+   "obra": "E40-monaco",
+   "pontos": [
+    [
+     0.5,
+     0.28,
+     1.2
+    ],
+    [
+     0.52,
+     0.28,
+     1.35
+    ]
+   ],
+   "saida": "vela"
+  },
+  "S07": {
+   "tipo": "passeio",
+   "obra": "E40-diluvio",
+   "pontos": [
+    [
+     0.3,
+     0.35,
+     1.2
+    ],
+    [
+     0.62,
+     0.5,
+     1.35
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S08": {
+   "tipo": "passeio",
+   "obra": "E40-luz",
+   "pontos": [
+    [
+     0.5,
+     0.45,
+     1.5
+    ],
+    [
+     0.48,
+     0.42,
+     1.15
+    ]
+   ],
+   "saida": "fusao",
+   "harpa": [
+    57,
+    60,
+    64,
+    69,
+    72,
+    76
+   ]
+  },
+  "S09": {
+   "tipo": "passeio",
+   "obra": "E40-solta",
+   "pontos": [
+    [
+     0.78,
+     0.35,
+     1.35
+    ],
+    [
+     0.64,
+     0.3,
+     1.35
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S10": {
+   "tipo": "passeio",
+   "obra": "E40-pomba",
+   "pontos": [
+    [
+     0.62,
+     0.4,
+     1.2
+    ],
+    [
+     0.5,
+     0.4,
+     1.05
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S11": {
+   "tipo": "passeio",
+   "obra": "E40-altar",
+   "pontos": [
+    [
+     0.6,
+     0.62,
+     1.25
+    ],
+    [
+     0.5,
+     0.3,
+     1.0
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S12": {
+   "tipo": "passeio",
+   "obra": "E40-rosto",
+   "pontos": [
+    [
+     0.47,
+     0.35,
+     1.3
+    ],
+    [
+     0.47,
+     0.33,
+     1.12
+    ]
+   ],
+   "saida": "fusao"
+  }
+ }
+}

@@ -1,0 +1,231 @@
+{
+ "id": "E40",
+ "number": 6,
+ "title_lines": [
+  "A arca",
+  "de",
+  "Noé"
+ ],
+ "reference": "Gênesis 6-9",
+ "timing": "whisper",
+ "music_page": "https://mixkit.co/free-stock-music/the-journey/",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Qual história você quer ver?\\NConte nos comentários."
+ ],
+ "posting": {
+  "hook": "A chuva durou quarenta dias. Noé ficou na arca cerca de um ano.",
+  "resumo": "Deus mandou Noé fazer a arca, e foi o Senhor quem fechou a porta. Depois das águas, uma pomba voltou com uma folha de oliveira, e o arco apareceu nas nuvens.",
+  "pergunta": "Qual história da Bíblia você quer ver aqui?",
+  "hashtags": [
+   "#historiasdabiblia",
+   "#noe",
+   "#genesis",
+   "#arcadenoe"
+  ],
+  "emoji": "🕊️",
+  "ponte": "Foi o Senhor quem fechou a porta da arca.",
+  "chamada": "Compartilhe com alguém que gosta de ouvir a Bíblia contada."
+ },
+ "_instrucoes": "Motor historias_pintura. Nao autoriza publicacao.",
+ "selection": "contracts/e40_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E40.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "A chuva durou quarenta dias. Mas Noé ficou na arca cerca de um ano.",
+   "visual": {
+    "meaning": "a arca",
+    "meaning_en": "a arca",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Antes do dilúvio, a terra estava cheia de violência. Noé andava com Deus.",
+   "visual": {
+    "meaning": "véspera do dilúvio",
+    "meaning_en": "véspera do dilúvio",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Deus mandou que ele fizesse uma arca de madeira.",
+   "visual": {
+    "meaning": "Deus fala com Noé",
+    "meaning_en": "Deus fala com Noé",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "biblical_reference",
+   "text": "E Noé fez tudo como Deus tinha ordenado.",
+   "visual": {
+    "meaning": "construção da arca",
+    "meaning_en": "construção da arca",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "biblical_reference",
+   "text": "Entraram na arca a família dele e os animais, macho e fêmea.",
+   "visual": {
+    "meaning": "animais entram na arca",
+    "meaning_en": "animais entram na arca",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "biblical_reference",
+   "text": "E foi o Senhor quem fechou a porta.",
+   "visual": {
+    "meaning": "Noé com a arca",
+    "meaning_en": "Noé com a arca",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "As águas subiram e cobriram até os montes mais altos.",
+   "visual": {
+    "meaning": "tempestade do dilúvio",
+    "meaning_en": "tempestade do dilúvio",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Mas Deus se lembrou de Noé, e as águas começaram a baixar.",
+   "visual": {
+    "meaning": "luz sobre a arca",
+    "meaning_en": "luz sobre a arca",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "reflection",
+   "text": "Noé soltou uma pomba. Ela voltou, sem ter onde pousar.",
+   "visual": {
+    "meaning": "Noé solta as aves",
+    "meaning_en": "Noé solta as aves",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Sete dias depois, ela voltou com uma folha nova de oliveira no bico.",
+   "visual": {
+    "meaning": "família recebe a pomba",
+    "meaning_en": "família recebe a pomba",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Noé saiu da arca e fez um altar. E Deus pôs o arco nas nuvens, sinal da sua aliança.",
+   "visual": {
+    "meaning": "altar de Noé e arco-íris",
+    "meaning_en": "altar de Noé e arco-íris",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Qual história da Bíblia você quer ver aqui? Conta nos comentários e se inscreve no canal.",
+   "visual": {
+    "meaning": "rosto de Noé",
+    "meaning_en": "rosto de Noé",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER",
+ "versiculo_chave": {
+  "ref": "Gênesis 7:16",
+  "traducao": "ARA"
+ }
+}

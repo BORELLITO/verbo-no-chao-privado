@@ -50,8 +50,9 @@ def est_seconds(t):
 
 def parse_ref(ref):
     m = re.match(r"^\s*((?:[123]\s*)?[A-Za-zÀ-ú]+)\s+(\d+):(\d+)(?:\s*[–-]\s*(\d+))?\s*$", ref or "")
-    if not m:
-        return None
+    if not m:   # historia inteira: "Gênesis 6-9" ou "Daniel 6"
+        c = re.match(r"^\s*((?:[123]\s*)?[A-Za-zÀ-ú]+)\s+(\d+)(?:\s*[–-]\s*(\d+))?\s*$", ref or "")
+        return {"book": norm(c.group(1)).strip(), "ch": int(c.group(2)), "ch2": int(c.group(3) or c.group(2)), "v1": 1, "v2": 200} if c else None
     return {"book": norm(m.group(1)).strip(), "ch": int(m.group(2)), "v1": int(m.group(3)), "v2": int(m.group(4) or m.group(3))}
 
 
@@ -68,6 +69,7 @@ def fetch_verses(r, getter=None, errors=None):
     errors = errors if errors is not None else []
     b = API_BOOK.get(r["book"], r["book"])
     try:
+        if r.get("ch2"): raise ValueError("capitulos inteiros: direto na ACF")
         j = json.loads(g(f"https://bible-api.com/{urllib.parse.quote(b)}+{r['ch']}:{r['v1']}-{r['v2']}?translation=almeida"))
         t = " ".join(v.get("text", "") for v in j.get("verses", []))
         if t.strip(): return t
@@ -77,8 +79,7 @@ def fetch_verses(r, getter=None, errors=None):
     try:
         raw = g(BIBLE_JSON); data = json.loads(raw.decode("utf-8-sig") if isinstance(raw, bytes) else raw)
         idx = list(BOOKS).index(r["book"])
-        ch = data[idx]["chapters"][r["ch"] - 1]
-        t = " ".join(ch[r["v1"] - 1:r["v2"]])
+        t = " ".join(v for ch in data[idx]["chapters"][r["ch"] - 1:r.get("ch2", r["ch"])] for v in ch[r["v1"] - 1:r["v2"]])
         if t.strip(): return t
         errors.append("acf: vazio")
     except Exception as e:  # noqa

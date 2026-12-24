@@ -84,6 +84,14 @@ class Review(unittest.TestCase):
         r = R.review("E02", offline=True); self.assertIn(r["status"], ("APROVADO_AUTOMATICO", "REPROVADO"))
 
 
+class ReferenciaDeHistoria(unittest.TestCase):
+    def test_capitulos_inteiros(self):
+        from agents import vnc_script_review as R
+        self.assertEqual({k: R.parse_ref("Gênesis 6-9")[k] for k in ("book", "ch", "ch2")}, {"book": "genesis", "ch": 6, "ch2": 9}); self.assertEqual(R.parse_ref("Daniel 6")["ch2"], 6); self.assertNotIn("ch2", R.parse_ref("Lucas 15:11-32")); self.assertIsNone(R.parse_ref("sem referencia"))
+        b = [{"chapters": [[f"c{c}v{v}" for v in range(1, 4)] for c in range(1, 12)]}]; self.assertEqual(R.fetch_verses(R.parse_ref("Gênesis 6-9"), lambda u: json.dumps(b).encode()).split()[::3], ["c6v1", "c7v1", "c8v1", "c9v1"])
+
+
+
 if __name__ == "__main__":
     unittest.main()
 
