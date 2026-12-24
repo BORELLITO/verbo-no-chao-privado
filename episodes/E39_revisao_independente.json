@@ -1,0 +1,43 @@
+{
+ "episode": "E39",
+ "protocolo": "v2",
+ "roteiro_sha": "8525e0ba730e42de",
+ "cenas_sha": {
+  "S01": "306f08eafda5",
+  "S02": "061a36c35f2f",
+  "S03": "caca27422a58",
+  "S04": "a618ffb0d025",
+  "S05": "2a4357f531cf",
+  "S06": "93b1c71e688f",
+  "S07": "a0f5e5ea8481",
+  "S08": "879b9060d25e",
+  "S09": "c35e32447824",
+  "S10": "bb158b48ca25",
+  "S11": "add15f064017",
+  "S12": "9504bde3e32c"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "1 Samuel 17:16",
+  "texto": "Chegava-se, pois, o filisteu pela manhã e à tarde; e apresentou-se por quarenta dias.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/1sm/17",
+   "https://www.bible.com/bible/1608/1SA.17.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S01",
+   "texto": "Por quarenta dias, Golias desafiou Israel.",
+   "conferida": true
+  },
+  {
+   "cena": "S09",
+   "texto": "Davi respondeu que vinha em nome do Senhor e que a batalha pertencia a Deus.",
+   "conferida": true
+  }
+ ],
+ "nota": "Narracao aprovada como esta; ajuste so na postagem ('devolveu' por 'tirou', v.39), aplicado. O revisor leu trechos literais e resumos do capitulo, nao os vv.16-52 na integra. Nao dizer 'primeiro grito' nem 'Israel em silencio'."
+}

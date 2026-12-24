@@ -118,5 +118,218 @@
    "lic": "No restrictions"
   }
  },
- "cenas": {}
+ "cenas": {
+  "S01": {
+   "tipo": "revelar",
+   "obra": "E39-schindler",
+   "pontos": [
+    [
+     0.68,
+     0.22,
+     1.1
+    ],
+    [
+     0.7,
+     0.18,
+     1.25
+    ]
+   ],
+   "saida": "fusao",
+   "titulo": "GOLIAS",
+   "corpo": 250
+  },
+  "S02": {
+   "tipo": "passeio",
+   "obra": "E39-caravaggio",
+   "pontos": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.48,
+     0.42,
+     1.3
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S03": {
+   "tipo": "passeio",
+   "obra": "E39-morgan27",
+   "pontos": [
+    [
+     0.33,
+     0.64,
+     2.3
+    ],
+    [
+     0.36,
+     0.64,
+     2.5
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S04": {
+   "tipo": "passeio",
+   "obra": "E39-soldados",
+   "pontos": [
+    [
+     0.3,
+     0.45,
+     1.6
+    ],
+    [
+     0.6,
+     0.45,
+     1.7
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S05": {
+   "tipo": "passeio",
+   "obra": "E39-josephson",
+   "pontos": [
+    [
+     0.72,
+     0.28,
+     1.4
+    ],
+    [
+     0.7,
+     0.25,
+     1.7
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S06": {
+   "tipo": "passeio",
+   "obra": "E39-morgan28",
+   "pontos": [
+    [
+     0.72,
+     0.33,
+     2.5
+    ],
+    [
+     0.72,
+     0.33,
+     2.3
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S07": {
+   "tipo": "passeio",
+   "obra": "E39-riacho",
+   "pontos": [
+    [
+     0.5,
+     0.4,
+     1.35
+    ],
+    [
+     0.45,
+     0.6,
+     1.15
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S08": {
+   "tipo": "passeio",
+   "obra": "E39-jordaens",
+   "pontos": [
+    [
+     0.6,
+     0.3,
+     1.5
+    ],
+    [
+     0.62,
+     0.27,
+     1.8
+    ]
+   ],
+   "saida": "vela"
+  },
+  "S09": {
+   "tipo": "passeio",
+   "obra": "E39-florentina",
+   "pontos": [
+    [
+     0.48,
+     0.22,
+     1.7
+    ],
+    [
+     0.48,
+     0.24,
+     1.35
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S10": {
+   "tipo": "passeio",
+   "obra": "E39-becquet",
+   "pontos": [
+    [
+     0.35,
+     0.7,
+     1.5
+    ],
+    [
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S11": {
+   "tipo": "passeio",
+   "obra": "E39-tempesta",
+   "pontos": [
+    [
+     0.25,
+     0.6,
+     1.5
+    ],
+    [
+     0.75,
+     0.6,
+     1.5
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S12": {
+   "tipo": "passeio",
+   "obra": "E39-zoffany",
+   "pontos": [
+    [
+     0.5,
+     0.28,
+     1.7
+    ],
+    [
+     0.52,
+     0.26,
+     1.5
+    ]
+   ],
+   "saida": "fusao"
+  }
+ },
+ "variacao": {
+  "objeto_simbolo": "a armadura que não serviu e as cinco pedras",
+  "abertura": "o gigante de lança na mão com o nome atrás do corpo",
+  "transicao": "a câmera passa por dentro do gigante e encontra o rosto do rapaz",
+  "virada": "Golias aparece no chão e a câmera corre com o exército de Israel"
+ }
 }
