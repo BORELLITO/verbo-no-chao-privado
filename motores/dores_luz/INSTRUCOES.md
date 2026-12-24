@@ -29,6 +29,8 @@
 - Conferir placas_3 da prévia (recortes ampliados): borda quadrada, halo escuro ou membro cortado = refazer o contorno ou tirar o `perto`. A figura cresce com `prof`: a cabeça não pode subir até a logo.
 
 - **`margem`** [esq, topo, dir, base] em fração da pintura: aumenta a parede ou o céu, desfocados, para pôr a pessoa ao lado da luz sem cortar a cabeça nem encostar no logo. Só onde a borda é lisa; tirar antes a moldura com `caixa`.
+- **`silhueta`** (limite de claridade, 80 a 120) junto com `perto`: recorta árvore, rocha ou gente de costas contra céu claro, guardando galho e cabelo. O contorno deve ir até as duas laterais e a base; se parar no meio do chão, aparece um bloco borrado.
+- **Pintura que já tem sol** (mar, nascente): a luz do motor soma com a da pintura e lava a cena. Usar `recuo` (.3 a .7), que afasta a luz naquele trecho.
 
 ## Não fazer
 Segunda cor de destaque; cabeça atrás da logo; rosto ilegível de tão escuro (a prévia tem de ser lida no celular); prometer cura ou solução.

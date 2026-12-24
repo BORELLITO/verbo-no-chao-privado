@@ -25,7 +25,7 @@
 
 ## 5. Decisões abertas do dono
 1. HISTÓRIAS DA BÍBLIA nas 4 redes ou só no YouTube.
-2. Refazer os episódios do estoque no visual antigo, um por vez: DORES 18 feito e aprovado; DORES 19 autorizado (23/12 22:43), em produção; falta a decisão sobre FORA 15 e FORA 16.
+2. Refazer os episódios do estoque no visual antigo, um por vez: DORES 18 feito e aprovado; DORES 19 MONTADO E CONFERIDO no visual novo (run 51488986529, 65 s, -17,2 LUFS), aguardando o dono assistir; o Drive ainda tem a versão antiga e só troca depois do ok; falta a decisão sobre FORA 15 e FORA 16.
 3. Voz ElevenLabs para HISTÓRIAS DA BÍBLIA: a autorização permanente cita DORES, FORA e ORANDO.
 
 ## 6. Outros
