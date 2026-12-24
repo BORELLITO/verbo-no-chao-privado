@@ -124,7 +124,7 @@ class Fumaca(unittest.TestCase):
             if tp == "foco": c["foco"] = s + "+0.6"
             if not i: c["titulo"] = "DAVI"
             ce[s] = c
-        p = {"episode": "TESTE", "motor": "historias_pintura", "quadro": "HISTÓRIAS DA BÍBLIA", "passagem": "Salmos 23", "passagem_em": "S03", "variacao": {k: k for k in ("objeto_simbolo", "abertura", "transicao", "virada")}, "cenas": ce, "obras": {f"o{i}": {"url": "x", "lic": "PD"} for i in range(12)}}
+        p = {"episode": "TESTE", "motor": "historias_pintura", "quadro": "HISTÓRIAS DA BÍBLIA", "capa": {"top": "o0"}, "passagem": "Salmos 23", "passagem_em": "S03", "variacao": {k: k for k in ("objeto_simbolo", "abertura", "transicao", "virada")}, "cenas": ce, "obras": {f"o{i}": {"url": "x", "lic": "PD"} for i in range(12)}}
         from motores import travas as T
         self.assertEqual(T.validar(p), []); self.rodar(p, t)
 

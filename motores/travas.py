@@ -47,6 +47,7 @@ def validar(p):
     ob = p.get("obras", {})
     for k, v in ob.items():
         if not v.get("url") or not v.get("lic"): e.append(f"obra sem url/licenca: {k}")
+    if len(p.get("cenas", {})) >= 6 and (p.get("capa") or {}).get("top") not in ob: e.append("capa.top obrigatoria (uma obra do plano): sem ela o video monta e a capa quebra no fim")
     us = {}
     for s, c in p.get("cenas", {}).items():
         for o in [c.get("obra")] + [x.get("obra") for x in c.get("elementos", [])]:

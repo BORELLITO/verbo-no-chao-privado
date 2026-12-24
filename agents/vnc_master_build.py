@@ -352,6 +352,7 @@ def build_whisper_timing(cfg, adur, caps, report):
     if sm.get("trailing_interpolated"):   # final omitido pelo ASR: tempo MEDIDO na energia da voz, nao estimado
         smp, sr = vnc_align.decode_mono16k(WORK / "voice.mp3")
         ws, tr = vnc_align.refine_trailing(ws, smp, sr, adur); report["align"].update(tr)
+    ws, sil = vnc_align.tirar_do_silencio(ws, *vnc_align.decode_mono16k(WORK / "voice.mp3"), adur); report["align"].update(sil)   # legenda nunca entra durante a pausa
     scenes = vnc_align.scenes_from_words(ws, first, adur)
     cues = make_cues(ws, adur); bad = [c for c in cues if c.get("rule_violations")]
     report["align"]["cues"] = len(cues); report["align"]["typography_flags"] = len(bad)

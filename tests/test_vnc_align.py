@@ -88,6 +88,15 @@ class Align(unittest.TestCase):
         self.assertLessEqual(sum(1 for c in cues if c.get("rule_violations")), 2)
 
 
+class TirarDoSilencio(unittest.TestCase):   # HISTORIAS 5, 24/12/2026: "Davi" entrava 1,5 s antes da voz
+    def test_palavra_dentro_da_pausa_vai_para_onde_a_voz_volta(self):
+        from agents import vnc_align as A
+        sr = 16000; s = [.2] * sr + [0.0] * int(1.5 * sr) + [.2] * sr   # voz 0-1, pausa 1-2,5, voz 2,5-3,5
+        w = [{"text": "lutar.", "start": .5, "end": 1.0}, {"text": "Davi", "start": 1.02, "end": 1.47}, {"text": "tinha", "start": 2.8, "end": 3.2}]
+        r, m = A.tirar_do_silencio(w, s, sr, 3.5); self.assertEqual(m["tiradas_do_silencio"], 1); self.assertAlmostEqual(r[1]["start"], 2.5, delta=.03); self.assertLessEqual(r[1]["end"], 2.81); self.assertEqual((r[0]["start"], r[2]["start"]), (.5, 2.8))
+
+
+
 if __name__ == "__main__":
     unittest.main()
 

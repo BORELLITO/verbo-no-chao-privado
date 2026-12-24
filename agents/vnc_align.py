@@ -195,6 +195,17 @@ def refine_trailing(words, samples, sr, duration):
     return words, {"trailing_measured": n, "voiced_spans": [[round(x, 3), round(y, 3)] for x, y in spans]}
 
 
+def tirar_do_silencio(words, samples, sr, duration, minimo=.35):
+    """Palavra que o ASR (ou a interpolacao) comecou dentro de uma pausa vai para onde a voz realmente volta, medido na energia. Sem isso a legenda entra antes da fala (HISTORIAS 5: ate 1,5 s)."""
+    sp = voiced_spans(samples, sr, 0, duration); n = 0
+    for a, b in ((x[1], y[0]) for x, y in zip(sp, sp[1:]) if y[0] - x[1] >= minimo):
+        dentro = [i for i, w in enumerate(words) if w.get("start") is not None and a - .05 <= w["start"] < b - .05]
+        if not dentro: continue
+        fim = next((w["start"] for w in words[dentro[-1] + 1:] if w.get("start") is not None and w["start"] > b), max(words[dentro[-1]]["end"], b + .3)); passo = min(.45, (fim - b) / len(dentro))
+        for k, i in enumerate(dentro): words[i]["start"], words[i]["end"] = round(b + k * passo, 3), round(min(duration, b + (k + 1) * passo), 3); n += 1
+    return words, {"tiradas_do_silencio": n}
+
+
 def decode_mono16k(audio_path):
     import subprocess, numpy as np, imageio_ffmpeg
     raw = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-v", "error", "-i", str(audio_path), "-f", "s16le", "-ac", "1", "-ar", "16000", "-"], capture_output=True, check=True).stdout
