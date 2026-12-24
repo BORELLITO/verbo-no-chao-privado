@@ -4,65 +4,22 @@
  "quadro": "DORES DA VIDA",
  "luz": [
   300,
-  520
+  500
  ],
+ "amanhecer_dur": 3.2,
+ "variacao": {
+  "objeto_simbolo": "a chama acesa dentro de casa, que no fim vira o clarão da estrada",
+  "abertura": "mulher de costas que disfarça o que sente",
+  "transicao": "a casa escurece antes de Pedro falar; clarão no abraço do pai e na caminhada",
+  "virada": "a coluna de luz entra no quarto quando o versículo começa; depois o abraço"
+ },
+ "capa": {
+  "top": "E33-prodigo-rembrandt"
+ },
+ "capa_motor": {
+  "cena": "S08"
+ },
  "obras": {
-  "E33-tour-espelho": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Penitent_Magdalen_MET_DT7252.jpg?width=3000",
-   "titulo": "Madalena com duas chamas",
-   "autor": "Georges de La Tour",
-   "lic": "CC0"
-  },
-  "E33-tour-fumaca": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Magdalen_with_the_Smoking_Flame_c1640_Georges_de_La_Tour.jpg?width=3000",
-   "titulo": "Madalena com a chama",
-   "autor": "Georges de La Tour",
-   "lic": "Public domain"
-  },
-  "E33-tour-pedro": {
-   "fonte": "commons",
-   "url": "https://openaccess-cdn.clevelandart.org/1951.454/1951.454_print.jpg",
-   "titulo": "São Pedro arrependido",
-   "autor": "Georges de La Tour",
-   "lic": "CC0"
-  },
-  "E33-solskin": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stue_i_Strandgade_med_solskin_p%C3%A5_gulvet.jpg?width=3000",
-   "titulo": "Interior em Strandgade, sol no chão",
-   "autor": "Vilhelm Hammershøi",
-   "lic": "Public domain"
-  },
-  "E33-dou": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gerard_Dou_005.jpg?width=3000",
-   "titulo": "Velha lendo",
-   "autor": "Gerrit Dou",
-   "lic": "Public domain"
-  },
-  "E33-banjo": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Ossawa_Tanner,_The_Banjo_Lesson_(darker).jpg?width=3000",
-   "titulo": "A lição de banjo",
-   "autor": "Henry Ossawa Tanner",
-   "lic": "Public domain"
-  },
-  "E33-anunciacao": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Annunciation,_Philadelphia_Museum_of_Art,_W1899-1-1-pma,_by_Henry_Ossawa_Tanner.jpg?width=3000",
-   "titulo": "A anunciação",
-   "autor": "Henry Ossawa Tanner",
-   "lic": "Public domain"
-  },
-  "E33-emaus": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fritz_von_Uhde_-_Der_Gang_nach_Emmaus_(1891).jpg?width=3000",
-   "titulo": "A caminho de Emaús",
-   "autor": "Fritz von Uhde",
-   "lic": "Public domain"
-  },
   "E33-hammershoi-costas": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammershoi_-_Interieur_mit_Rueckenansicht_einer_Frau_-_1903-1904_-_Randers_Kunstmuseum.jpg?width=2470",
@@ -74,18 +31,6 @@
     0.42
    ],
    "id_fonte": "Vilhelm Hammershoi - Interieur mit Rueckenansicht einer Frau - 1903-1904 - Randers Kunstmuseum.jpg"
-  },
-  "E33-hammershoi-frederikke": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederikke_Hammersh%C3%B8i_by_Vilhelm_Hammersh%C3%B8i.jpg?width=1994",
-   "titulo": "Frederikke Hammershøi, mãe do artista",
-   "autor": "Vilhelm Hammershøi",
-   "lic": "Public domain",
-   "foco": [
-    0.3,
-    0.32
-   ],
-   "id_fonte": "Frederikke Hammershøi by Vilhelm Hammershøi.jpg"
   },
   "E33-hammershoi-bredgade": {
    "fonte": "commons",
@@ -111,17 +56,19 @@
    ],
    "id_fonte": "Van Gogh - Trauernder alter Mann.jpeg"
   },
-  "E33-prodigo-rembrandt": {
+  "E33-tour-pedro": {
    "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Harmensz._van_Rijn_-_The_Return_of_the_Prodigal_Son.jpg?width=3600",
-   "titulo": "O regresso do filho pródigo",
-   "autor": "Rembrandt van Rijn",
-   "lic": "Public domain",
-   "foco": [
-    0.4,
-    0.4
-   ],
-   "id_fonte": "Rembrandt Harmensz. van Rijn - The Return of the Prodigal Son.jpg"
+   "url": "https://openaccess-cdn.clevelandart.org/1951.454/1951.454_print.jpg",
+   "titulo": "São Pedro arrependido",
+   "autor": "Georges de La Tour",
+   "lic": "CC0"
+  },
+  "E33-anunciacao": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Annunciation,_Philadelphia_Museum_of_Art,_W1899-1-1-pma,_by_Henry_Ossawa_Tanner.jpg?width=3000",
+   "titulo": "A anunciação",
+   "autor": "Henry Ossawa Tanner",
+   "lic": "Public domain"
   },
   "E33-millet-angelus": {
    "fonte": "commons",
@@ -135,6 +82,30 @@
    ],
    "id_fonte": "Jean-François Millet (II) 001.jpg"
   },
+  "E33-hammershoi-frederikke": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederikke_Hammersh%C3%B8i_by_Vilhelm_Hammersh%C3%B8i.jpg?width=1994",
+   "titulo": "Frederikke Hammershøi, mãe do artista",
+   "autor": "Vilhelm Hammershøi",
+   "lic": "Public domain",
+   "foco": [
+    0.3,
+    0.32
+   ],
+   "id_fonte": "Frederikke Hammershøi by Vilhelm Hammershøi.jpg"
+  },
+  "E33-prodigo-rembrandt": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Harmensz._van_Rijn_-_The_Return_of_the_Prodigal_Son.jpg?width=3600",
+   "titulo": "O regresso do filho pródigo",
+   "autor": "Rembrandt van Rijn",
+   "lic": "Public domain",
+   "foco": [
+    0.4,
+    0.4
+   ],
+   "id_fonte": "Rembrandt Harmensz. van Rijn - The Return of the Prodigal Son.jpg"
+  },
   "E33-anciao-oracao": {
    "fonte": "cleveland",
    "url": "https://openaccess-cdn.clevelandart.org/1967.16/1967.16_print.jpg",
@@ -147,146 +118,808 @@
    ],
    "id_fonte": "1967.16"
   },
-  "E33-friedrich-dois-homens": {
+  "E33-durer-maos": {
    "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Friedrich_-_Two_Men_Contemplating_the_Moon.jpg?width=3000",
-   "titulo": "Dois homens contemplando a lua",
-   "autor": "Caspar David Friedrich",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht_D%C3%BCrer_-_Praying_Hands%2C_1508_-_Google_Art_Project.jpg?width=2680",
+   "titulo": "Mãos em oração (1508)",
+   "autor": "Albrecht Dürer",
    "lic": "Public domain",
    "foco": [
-    0.3,
-    0.46
+    0.45,
+    0.42
    ],
-   "id_fonte": "Friedrich - Two Men Contemplating the Moon.jpg"
+   "id_fonte": "Albrecht Dürer - Praying Hands, 1508 - Google Art Project.jpg"
+  },
+  "E33-banjo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Ossawa_Tanner,_The_Banjo_Lesson_(darker).jpg?width=3000",
+   "titulo": "A lição de banjo",
+   "autor": "Henry Ossawa Tanner",
+   "lic": "Public domain"
+  },
+  "E33-emaus": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fritz_von_Uhde_-_Der_Gang_nach_Emmaus_(1891).jpg?width=3000",
+   "titulo": "A caminho de Emaús",
+   "autor": "Fritz von Uhde",
+   "lic": "Public domain"
   }
  },
  "cenas": {
   "S01": {
    "tipo": "paisagem",
-   "obra": "E33-tour-espelho",
+   "obra": "E33-hammershoi-costas",
    "ponto": [
-    0.5,
-    0.5
-   ]
+    0.3238,
+    0.34
+   ],
+   "larg": 1.458,
+   "z0": 1,
+   "z1": 1.1,
+   "caixa": [
+    0,
+    0,
+    1,
+    0.95
+   ],
+   "margem": [
+    0.0,
+    0.021,
+    0.05,
+    0.0
+   ],
+   "perto": [
+    [
+     0.5524,
+     0.433
+    ],
+    [
+     0.5524,
+     0.3093
+    ],
+    [
+     0.6286,
+     0.2887
+    ],
+    [
+     0.7238,
+     0.3093
+    ],
+    [
+     0.7429,
+     0.3918
+    ],
+    [
+     0.7048,
+     0.4742
+    ],
+    [
+     0.7714,
+     0.5361
+    ],
+    [
+     0.781,
+     1.0515
+    ],
+    [
+     0.4381,
+     1.0515
+    ],
+    [
+     0.4381,
+     0.8969
+    ],
+    [
+     0.3143,
+     0.8763
+    ],
+    [
+     0.3143,
+     0.7629
+    ],
+    [
+     0.4381,
+     0.5876
+    ],
+    [
+     0.4762,
+     0.4948
+    ],
+    [
+     0.581,
+     0.4639
+    ]
+   ],
+   "base": 1
   },
   "S02": {
    "tipo": "paisagem",
-   "obra": "E33-tour-fumaca",
+   "obra": "E33-hammershoi-bredgade",
    "ponto": [
-    0.5,
-    0.5
+    0.3993,
+    0.2876
+   ],
+   "larg": 1.5,
+   "z0": 1.1,
+   "z1": 1,
+   "margem": [
+    0.0,
+    0.03,
+    0.0,
+    0.0
+   ],
+   "perto": [
+    [
+     0.6,
+     0.2913
+    ],
+    [
+     0.64,
+     0.2718
+    ],
+    [
+     0.68,
+     0.301
+    ],
+    [
+     0.69,
+     0.3786
+    ],
+    [
+     0.7,
+     0.466
+    ],
+    [
+     0.7,
+     0.6893
+    ],
+    [
+     0.6,
+     0.6893
+    ],
+    [
+     0.6,
+     0.4854
+    ],
+    [
+     0.53,
+     0.4563
+    ],
+    [
+     0.54,
+     0.4272
+    ],
+    [
+     0.6,
+     0.4175
+    ],
+    [
+     0.62,
+     0.3689
+    ]
    ]
   },
   "S03": {
-   "tipo": "paisagem",
-   "obra": "E33-tour-pedro",
-   "ponto": [
-    0.5,
-    0.5
+   "tipo": "figura",
+   "obra": "E33-gogh-sofrimento",
+   "x": 700,
+   "x1": 640,
+   "y": 610,
+   "cx": 0.33,
+   "cy": 0.13,
+   "larg": 1.6,
+   "z0": 1,
+   "z1": 1.05,
+   "caixa": [
+    0,
+    0,
+    1,
+    0.8
    ]
   },
   "S04": {
    "tipo": "paisagem",
-   "obra": "E33-solskin",
+   "obra": "E33-tour-pedro",
    "ponto": [
-    0.5,
-    0.5
-   ]
+    0.3547,
+    0.3817
+   ],
+   "larg": 1.446,
+   "z0": 1,
+   "z1": 1.09,
+   "caixa": [
+    0,
+    0,
+    1,
+    0.72
+   ],
+   "margem": [
+    0.05,
+    0.486,
+    0.05,
+    0.0
+   ],
+   "perto": [
+    [
+     0.5545,
+     0.4206
+    ],
+    [
+     0.5727,
+     0.3458
+    ],
+    [
+     0.6636,
+     0.3271
+    ],
+    [
+     0.7364,
+     0.3832
+    ],
+    [
+     0.7545,
+     0.486
+    ],
+    [
+     0.8636,
+     0.5607
+    ],
+    [
+     0.9091,
+     0.7944
+    ],
+    [
+     0.9091,
+     1.0
+    ],
+    [
+     0.2727,
+     1.0
+    ],
+    [
+     0.3182,
+     0.7944
+    ],
+    [
+     0.4273,
+     0.7757
+    ],
+    [
+     0.4091,
+     0.7009
+    ],
+    [
+     0.3545,
+     0.6262
+    ],
+    [
+     0.4091,
+     0.5607
+    ],
+    [
+     0.4818,
+     0.5888
+    ],
+    [
+     0.5636,
+     0.5327
+    ]
+   ],
+   "entra": "escuro",
+   "base": 1,
+   "gama": 0.8
   },
   "S05": {
    "tipo": "paisagem",
-   "obra": "E33-dou",
+   "obra": "E33-anunciacao",
    "ponto": [
-    0.5,
-    0.5
-   ]
+    0.2851,
+    0.4499
+   ],
+   "larg": 1.42,
+   "z0": 1.08,
+   "z1": 1,
+   "margem": [
+    0.0,
+    0.3,
+    0.08,
+    0.0
+   ],
+   "perto": [
+    [
+     0.5648,
+     0.5385
+    ],
+    [
+     0.5833,
+     0.4462
+    ],
+    [
+     0.6389,
+     0.4308
+    ],
+    [
+     0.6852,
+     0.4846
+    ],
+    [
+     0.7037,
+     0.6154
+    ],
+    [
+     0.7685,
+     0.6154
+    ],
+    [
+     0.7685,
+     0.6923
+    ],
+    [
+     0.7222,
+     0.8462
+    ],
+    [
+     0.5556,
+     0.8462
+    ],
+    [
+     0.537,
+     0.6923
+    ],
+    [
+     0.5556,
+     0.6154
+    ]
+   ],
+   "entra": "escuro",
+   "base": 1,
+   "raios": 1,
+   "verso": "S05:Lançando",
+   "gama": 1.7
   },
   "S06": {
    "tipo": "paisagem",
-   "obra": "E33-banjo",
+   "obra": "E33-millet-angelus",
    "ponto": [
-    0.5,
-    0.5
-   ]
+    0.4149,
+    0.424
+   ],
+   "larg": 1.444,
+   "z0": 1.03,
+   "z1": 1.03,
+   "margem": [
+    0.0,
+    0.25,
+    0.0,
+    0.0
+   ],
+   "perto": [
+    [
+     0.55,
+     0.44
+    ],
+    [
+     0.56,
+     0.376
+    ],
+    [
+     0.62,
+     0.376
+    ],
+    [
+     0.7,
+     0.432
+    ],
+    [
+     0.75,
+     0.64
+    ],
+    [
+     0.76,
+     0.824
+    ],
+    [
+     0.7,
+     0.896
+    ],
+    [
+     0.62,
+     0.896
+    ],
+    [
+     0.6,
+     0.536
+    ]
+   ],
+   "dx": 130,
+   "base": 1,
+   "gama": 1.5
   },
   "S07": {
    "tipo": "paisagem",
-   "obra": "E33-anunciacao",
+   "obra": "E33-hammershoi-frederikke",
    "ponto": [
-    0.5,
-    0.5
-   ]
+    0.225,
+    0.3668
+   ],
+   "larg": 1.667,
+   "z0": 1,
+   "z1": 1.09,
+   "margem": [
+    0.2,
+    0.3,
+    0.0,
+    0.0
+   ],
+   "perto": [
+    [
+     0.275,
+     0.4
+    ],
+    [
+     0.3333,
+     0.3231
+    ],
+    [
+     0.4167,
+     0.3077
+    ],
+    [
+     0.4667,
+     0.3615
+    ],
+    [
+     0.475,
+     0.4385
+    ],
+    [
+     0.45,
+     0.5077
+    ],
+    [
+     0.55,
+     0.6154
+    ],
+    [
+     0.65,
+     0.6615
+    ],
+    [
+     0.7333,
+     0.7077
+    ],
+    [
+     0.8333,
+     1.0
+    ],
+    [
+     0.3917,
+     1.0
+    ],
+    [
+     0.3333,
+     0.6154
+    ],
+    [
+     0.35,
+     0.4846
+    ]
+   ],
+   "recuo": 0.5,
+   "base": 1
   },
   "S08": {
    "tipo": "paisagem",
-   "obra": "E33-emaus",
+   "obra": "E33-prodigo-rembrandt",
    "ponto": [
-    0.5,
-    0.5
-   ]
+    0.191,
+    0.3739
+   ],
+   "larg": 1.711,
+   "z0": 1,
+   "z1": 1.09,
+   "caixa": [
+    0,
+    0.04,
+    1,
+    0.82
+   ],
+   "margem": [
+    0.12,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "perto": [
+    [
+     0.3036,
+     0.4615
+    ],
+    [
+     0.3036,
+     0.3462
+    ],
+    [
+     0.375,
+     0.3077
+    ],
+    [
+     0.4286,
+     0.3846
+    ],
+    [
+     0.5,
+     0.4872
+    ],
+    [
+     0.5357,
+     0.6154
+    ],
+    [
+     0.4286,
+     0.6923
+    ],
+    [
+     0.4196,
+     0.9744
+    ],
+    [
+     0.1964,
+     0.9744
+    ],
+    [
+     0.2232,
+     0.7436
+    ],
+    [
+     0.1786,
+     0.6154
+    ],
+    [
+     0.2143,
+     0.4615
+    ]
+   ],
+   "entra": "clarao",
+   "raios": 1,
+   "gama": 0.8
   },
   "S09": {
    "tipo": "paisagem",
-   "obra": "E33-hammershoi-costas",
+   "obra": "E33-anciao-oracao",
    "ponto": [
-    0.5,
-    0.5
-   ]
+    0.234,
+    0.3523
+   ],
+   "larg": 1.444,
+   "z0": 1.09,
+   "z1": 1,
+   "margem": [
+    0.1,
+    0.2,
+    0.1,
+    0.0
+   ],
+   "perto": [
+    [
+     0.3167,
+     0.4167
+    ],
+    [
+     0.3333,
+     0.2667
+    ],
+    [
+     0.4333,
+     0.2167
+    ],
+    [
+     0.55,
+     0.2333
+    ],
+    [
+     0.5917,
+     0.3333
+    ],
+    [
+     0.5833,
+     0.5
+    ],
+    [
+     0.65,
+     0.5833
+    ],
+    [
+     0.7083,
+     0.6333
+    ],
+    [
+     0.6833,
+     0.7667
+    ],
+    [
+     0.75,
+     1.0
+    ],
+    [
+     0.15,
+     1.0
+    ],
+    [
+     0.1667,
+     0.5833
+    ],
+    [
+     0.2917,
+     0.4583
+    ]
+   ],
+   "base": 1,
+   "gama": 0.75
   },
   "S10": {
    "tipo": "paisagem",
-   "obra": "E33-hammershoi-frederikke",
+   "obra": "E33-durer-maos",
    "ponto": [
-    0.5,
-    0.5
-   ]
+    0.26,
+    0.276
+   ],
+   "larg": 1.389,
+   "z0": 1,
+   "z1": 1.08,
+   "margem": [
+    0.1,
+    0.15,
+    0.1,
+    0.0
+   ],
+   "base": 1
   },
   "S11": {
    "tipo": "paisagem",
-   "obra": "E33-hammershoi-bredgade",
+   "obra": "E33-banjo",
    "ponto": [
-    0.5,
-    0.5
-   ]
+    0.2232,
+    0.3523
+   ],
+   "larg": 1.597,
+   "z0": 1.03,
+   "z1": 1.03,
+   "caixa": [
+    0,
+    0,
+    1,
+    0.74
+   ],
+   "margem": [
+    0.15,
+    0.081,
+    0.0,
+    0.0
+   ],
+   "perto": [
+    [
+     0.3391,
+     0.45
+    ],
+    [
+     0.3478,
+     0.325
+    ],
+    [
+     0.4087,
+     0.2875
+    ],
+    [
+     0.4609,
+     0.325
+    ],
+    [
+     0.5217,
+     0.325
+    ],
+    [
+     0.5739,
+     0.375
+    ],
+    [
+     0.5652,
+     0.475
+    ],
+    [
+     0.6,
+     0.6
+    ],
+    [
+     0.6696,
+     0.7625
+    ],
+    [
+     0.6696,
+     0.975
+    ],
+    [
+     0.3043,
+     0.975
+    ],
+    [
+     0.3043,
+     0.7
+    ],
+    [
+     0.2957,
+     0.55
+    ]
+   ],
+   "dx": -110,
+   "gama": 1.4
   },
   "S12": {
    "tipo": "paisagem",
-   "obra": "E33-gogh-sofrimento",
+   "obra": "E33-emaus",
    "ponto": [
-    0.5,
-    0.5
-   ]
-  },
-  "S13": {
-   "tipo": "paisagem",
-   "obra": "E33-prodigo-rembrandt",
-   "ponto": [
-    0.5,
-    0.5
-   ]
-  },
-  "S14": {
-   "tipo": "paisagem",
-   "obra": "E33-millet-angelus",
-   "ponto": [
-    0.5,
-    0.5
-   ]
-  },
-  "S15": {
-   "tipo": "paisagem",
-   "obra": "E33-anciao-oracao",
-   "ponto": [
-    0.5,
-    0.5
-   ]
-  },
-  "S16": {
-   "tipo": "paisagem",
-   "obra": "E33-friedrich-dois-homens",
-   "ponto": [
-    0.5,
-    0.5
+    0.3567,
+    0.4134
+   ],
+   "larg": 1.389,
+   "z0": 1.08,
+   "z1": 1,
+   "margem": [
+    0.0,
+    0.4,
+    0.0,
+    0.0
+   ],
+   "perto": [
+    [
+     0.54,
+     0.5357
+    ],
+    [
+     0.57,
+     0.4714
+    ],
+    [
+     0.62,
+     0.4643
+    ],
+    [
+     0.68,
+     0.4429
+    ],
+    [
+     0.74,
+     0.4643
+    ],
+    [
+     0.8,
+     0.4929
+    ],
+    [
+     0.82,
+     0.5714
+    ],
+    [
+     0.8,
+     0.6429
+    ],
+    [
+     0.74,
+     0.7
+    ],
+    [
+     0.56,
+     0.7
+    ]
+   ],
+   "entra": "clarao",
+   "raios": 1,
+   "base": 1,
+   "gama": 1.9,
+   "claro": [
+    165,
+    152,
+    146
    ]
   }
  }

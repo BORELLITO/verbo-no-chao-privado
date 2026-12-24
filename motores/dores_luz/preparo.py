@@ -3,9 +3,18 @@ import cv2, numpy as np
 from motores.nucleo import arte as A
 
 
+def margem(im, m):
+    """Aumenta a pintura com a propria parede ou o proprio ceu, desfocados: [esq, topo, dir, base] em fracao do tamanho. Da espaco para por a pessoa ao lado da luz. So onde a borda e lisa."""
+    h, w = im.shape[:2]; e, t, d, b = int(m[0] * w), int(m[1] * h), int(m[2] * w), int(m[3] * h); o = cv2.copyMakeBorder(im, t, b, e, d, cv2.BORDER_REPLICATE); s = max(8, w / 28)
+    k = np.zeros(o.shape[:2], np.float32); k[t:t + h, e:e + w] = 1; k = cv2.GaussianBlur(cv2.erode(cv2.copyMakeBorder(k, 1, 1, 1, 1, cv2.BORDER_REPLICATE), np.ones((int(s) | 1, int(s) | 1)))[1:-1, 1:-1], (0, 0), s / 2.5)
+    q = cv2.resize(cv2.GaussianBlur(cv2.resize(o, None, fx=.25, fy=.25, interpolation=cv2.INTER_AREA), (0, 0), s / 4), (o.shape[1], o.shape[0]), interpolation=cv2.INTER_CUBIC)
+    return (o * k[..., None] + q * (1 - k[..., None])).clip(0, 255).astype(np.uint8)
+
+
 def preparar(plano, obra_path, d):
     for s, c in plano["cenas"].items():
         m = plano["obras"][c["obra"]]; im = A.abrir(obra_path(c["obra"]), c.get("caixa") or m.get("caixa"), 1700); f, r = f"{s}_f.jpg", f"{s}_r.png"; g = c.get("gama", 1.35)
+        if c.get("margem"): im = margem(im, c["margem"])
         c["arqs"] = {"f": f, "r": r, "p": im.shape[0] / im.shape[1]}
         if c["tipo"] == "figura":
             
