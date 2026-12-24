@@ -1,6 +1,7 @@
 """Prompt Master V3 (24/12/2026): entrada unica, retomada, versoes, tentativas, cor automatica, escuta e ficha. Cada trava provada com a falha de verdade, numa copia."""
 import datetime, json, shutil, tempfile, unittest
 from pathlib import Path
+from agents import vnc_naming as N
 from tools import vnc_cores as C, vnc_ficha as F, vnc_linha as L, vnc_ouvir as O, vnc_producao as P
 R = Path(__file__).resolve().parents[1]; TP = json.loads((R / "contracts/tempos_E37.json").read_text(encoding="utf8")); T0 = datetime.datetime(2026, 12, 24, 20, 0, tzinfo=datetime.timezone.utc)
 
@@ -53,7 +54,7 @@ class Entrada(Copia):   # T01, T04 e T07
         a = P.iniciar(self.r, pedido="x"); b = P.iniciar(self.r, pedido="x"); self.assertEqual((a[0], b[2][:15]), (b[0], "pedido repetido"))
     def test_um_por_vez(self): a = P.iniciar(self.r, pedido="x")[0]; self.assertEqual(P.iniciar(self.r, pedido="y")[0], a); P.cancelar(a, "teste", self.r); self.assertNotEqual(P.iniciar(self.r, pedido="z")[0], a)
     def test_tema_automatico_nao_repete_e_segue_o_banco(self):
-        ep, g, _ = P.iniciar(self.r, quadro="FORA"); self.assertNotIn("DINHEIRO", g["cadastro"]["titulo"]); self.assertEqual(g["cadastro"]["numero"], 18); self.assertEqual(L.nome(ep, self.r).split(" — ")[0], "FORA DO CONTEXTO 18")
+        ep, g, _ = P.iniciar(self.r, quadro="FORA"); self.assertNotIn("DINHEIRO", g["cadastro"]["titulo"]); n = N.next_number("FORA", self.r); self.assertEqual(g["cadastro"]["numero"], n); self.assertEqual(L.nome(ep, self.r).split(" — ")[0], f"FORA DO CONTEXTO {n}")
     def test_tema_ja_usado_e_recusado(self):
         with self.assertRaisesRegex(SystemExit, "ja usado"): P.iniciar(self.r, quadro="FORA", tema="Tudo posso", referencia="Filipenses 4:13")
         with self.assertRaisesRegex(SystemExit, "ja usado"): P.iniciar(self.r, quadro="DORES", tema="Titulo novo", referencia="Salmos 23:4")
@@ -69,7 +70,8 @@ class Entrada(Copia):   # T01, T04 e T07
         ep = P.iniciar(self.r)[0]; self.assertIn(ep, L.resumo(self.r))
         with self.assertRaisesRegex(SystemExit, "depois do cadastro"): L.pacote(ep, self.r)
     def test_refazer_so_a_previa_nao_monta_video(self): self.assertEqual(P.refazer("E37", "previa", self.r)["only"], "previa"); self.assertFalse((self.r / "run/linha.json").exists())
-    def test_numero_reservado_e_pulado(self): self.assertEqual(P.iniciar(self.r, quadro="HDB")[1]["cadastro"]["numero"], 6)
+    def test_numero_reservado_e_pulado(self):
+        n = N.next_number("HDB", self.r); self.json("data/pautas.json", lambda d: d["numeros_reservados"].update(HDB={str(n): "roteiro fora do cadastro"})); self.assertEqual(P.iniciar(self.r, quadro="HDB")[1]["cadastro"]["numero"], n + 1)
     def test_aprovado_nao_se_cancela(self):
         with self.assertRaises(SystemExit): P.cancelar("E32", "x", self.r)
     def test_arquivo_ausente_ou_invalido_para_com_motivo(self):   # T07

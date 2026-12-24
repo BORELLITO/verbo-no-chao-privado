@@ -60,8 +60,9 @@ Próximo: FORA DO CONTEXTO 18 (horários: docs/14)
 | Nº | Título | Referência | id interno |
 |---|---|---|---|
 | HISTÓRIAS DA BÍBLIA 4 | PEDRO NEGOU JESUS | Lucas 22:54-62 | E38 |
+| HISTÓRIAS DA BÍBLIA 5 | DAVI E GOLIAS | 1 Samuel 17:16-52 | E39 |
 
-Próximo: HISTÓRIAS DA BÍBLIA 6 (horários: docs/14; o 5 está reservado: DAVI E GOLIAS: roteiro V4 no Drive (17 a 20/12/2026), ainda sem cadastro nem video)
+Próximo: HISTÓRIAS DA BÍBLIA 6 (horários: docs/14)
 
 ## Padrão de nomes no Drive
 

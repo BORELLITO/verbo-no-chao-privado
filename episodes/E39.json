@@ -1,0 +1,231 @@
+{
+ "id": "E39",
+ "number": 5,
+ "title_lines": [
+  "Davi",
+  "e",
+  "Golias"
+ ],
+ "reference": "1 Samuel 17:16-52",
+ "timing": "whisper",
+ "music_page": "https://mixkit.co/free-stock-music/i-won-t-surrender/",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Qual história você quer ver?\\NConte nos comentários."
+ ],
+ "posting": {
+  "hook": "O rei deu a armadura. Davi devolveu e foi com cinco pedras.",
+  "resumo": "Davi só tinha ido levar comida aos irmãos. Ouviu Golias desafiar Israel, tirou a armadura do rei e desceu ao vale em nome do Senhor.",
+  "pergunta": "Qual história da Bíblia você quer ver aqui?",
+  "hashtags": [
+   "#historiasdabiblia",
+   "#davi",
+   "#1samuel17",
+   "#golias"
+  ],
+  "emoji": "📖",
+  "ponte": "Davi só tinha ido levar comida aos irmãos.",
+  "chamada": "Compartilhe com alguém que gosta de ouvir a Bíblia contada."
+ },
+ "_instrucoes": "Motor historias_pintura. Voz: tomada 2 de 20/12/2026 (Drive), autorizada pelo dono naquela data; so ganhou pausas entre as frases. Nenhuma voz nova. Nao autoriza publicacao.",
+ "selection": "contracts/e39_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E39.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Por quarenta dias, Golias desafiou Israel.",
+   "visual": {
+    "meaning": "Golias desafia",
+    "meaning_en": "Golias desafia",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Então apareceu alguém que nem tinha ido ao vale para lutar.",
+   "visual": {
+    "meaning": "Davi, rosto",
+    "meaning_en": "Davi, rosto",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Davi tinha ido levar comida aos irmãos.",
+   "visual": {
+    "meaning": "Jessé envia Davi",
+    "meaning_en": "Jessé envia Davi",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "biblical_reference",
+   "text": "Ouviu o desafio e se ofereceu para enfrentar o gigante.",
+   "visual": {
+    "meaning": "Davi no acampamento",
+    "meaning_en": "Davi no acampamento",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "biblical_reference",
+   "text": "Saul o vestiu com a própria armadura.",
+   "visual": {
+    "meaning": "Saul",
+    "meaning_en": "Saul",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "biblical_reference",
+   "text": "Davi tentou andar, mas não estava acostumado.",
+   "visual": {
+    "meaning": "Davi com a armadura",
+    "meaning_en": "Davi com a armadura",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Tirou a proteção e escolheu cinco pedras lisas no riacho.",
+   "visual": {
+    "meaning": "Davi no riacho",
+    "meaning_en": "Davi no riacho",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Golias zombou dele.",
+   "visual": {
+    "meaning": "Golias zomba",
+    "meaning_en": "Golias zomba",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "reflection",
+   "text": "Davi respondeu que vinha em nome do Senhor e que a batalha pertencia a Deus.",
+   "visual": {
+    "meaning": "Davi confia em Deus",
+    "meaning_en": "Davi confia em Deus",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "O gigante caiu. Os filisteus fugiram.",
+   "visual": {
+    "meaning": "Golias caído",
+    "meaning_en": "Golias caído",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "E foi de Israel, que antes recuava, que veio o grito.",
+   "visual": {
+    "meaning": "Israel avança",
+    "meaning_en": "Israel avança",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Qual história da Bíblia você quer ver aqui? Conta nos comentários e se inscreve no canal.",
+   "visual": {
+    "meaning": "rosto de Davi",
+    "meaning_en": "rosto de Davi",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "dba8ff0b26b58142fc5f880e61b9bde55578762c6aa355443389e55a1e7d85c4",
+ "versiculo_chave": {
+  "ref": "1 Samuel 17:16",
+  "traducao": "ARA"
+ }
+}
