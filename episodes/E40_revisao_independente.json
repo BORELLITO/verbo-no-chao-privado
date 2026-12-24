@@ -1,0 +1,43 @@
+{
+ "episode": "E40",
+ "protocolo": "v2",
+ "roteiro_sha": "aa12340da4b344f5",
+ "cenas_sha": {
+  "S01": "f64dfb4ea1a3",
+  "S02": "a31f4018ac69",
+  "S03": "c8c04c119d06",
+  "S04": "c5dcca9146d6",
+  "S05": "c7df70aa9619",
+  "S06": "c43d75c83532",
+  "S07": "08a9466b6cd6",
+  "S08": "e46538c0dac1",
+  "S09": "94678f444fa9",
+  "S10": "eacdc7bd3338",
+  "S11": "1393d89304de",
+  "S12": "9504bde3e32c"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Gênesis 7:16",
+  "texto": "eram macho e fêmea os que entraram de toda carne, como Deus lhe havia ordenado; e o Senhor fechou a porta após ele.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/gn/7",
+   "https://www.bible.com/pt/bible/1608/GEN.7.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S01",
+   "texto": "A chuva durou quarenta dias. Mas Noé ficou na arca cerca de um ano.",
+   "conferida": true
+  },
+  {
+   "cena": "S08",
+   "texto": "Mas Deus se lembrou de Noé, e as águas começaram a baixar.",
+   "conferida": true
+  }
+ ],
+ "nota": "APROVADO_COM_AJUSTES na leitura; os tres ajustes (S03, S05, S10) aplicados com a redacao exata do revisor, que declarou valido o parecer nessa forma. Leitura por comparacao de trechos, nao pelo texto bruto da pagina."
+}
