@@ -48,6 +48,36 @@ class Fumaca(unittest.TestCase):
         with mock.patch.multiple("motores.nucleo.arte", mascara=_mascara, _isnet_na_regiao=lambda *a: None): im, e = N.capa(plano, cfg, lambda i: self.t / "o.jpg")
         self.assertEqual((im.size, e), ((1080, 1920), []))
 
+    def test_capa_ilegivel_reprova_nos_tres_motores(self):   # T05 do Prompt Master V3
+        import importlib
+        from motores.nucleo import render as N
+        tp = {"palavras": [{"t": "-", "ini": 98, "fim": 99, "cena": "S01"}], "legendas": [{"i0": 0, "i1": 1, "quebra": 1}], "cenas": [{"id": "S01", "ini": 0, "fim": 99}], "fim": 99}
+        for ep, sel, cor in (("E32", ".tira .tx", "#f4efe6"), ("E36", ".capa .l", "#2a2626"), ("E38", ".capa .l", "#2a2020")):
+            p = ler(R / f"contracts/arte_{ep}.json"); pc = importlib.import_module(f"motores.{p['motor']}.capa").plano_capa(copy.deepcopy(p), ler(R / f"episodes/{ep}.json")); d = Path(tempfile.mkdtemp())
+            with mock.patch.multiple("motores.nucleo.arte", mascara=_mascara, _isnet_na_regiao=lambda *a: None): pc = N.montar(pc, lambda i: self.t / "o.jpg", d, validar=False)
+            pg = N.Pagina(d, pc, tp)
+            try:
+                self.assertEqual(N.legibilidade(pg, pg.foto(5, 97, True))[0], [], ep); pg.g.evaluate("([s,c])=>document.head.insertAdjacentHTML('beforeend',`<style>${s}{color:${c}!important}</style>`)", [sel, cor])
+                self.assertTrue(any("ilegivel" in e or "nao aparece" in e for e in N.legibilidade(pg, pg.foto(5, 97, True))[0]), ep)
+            finally: pg.fim()
+
+    def test_parametro_muda_o_quadro_renderizado_e_so_o_que_devia(self):   # T09: aparencia, tempo e volta ao aprovado
+        import numpy as np
+        from PIL import Image
+        from motores.nucleo import render as N
+        from tools.vnc_motor_previa import tempos
+        base, tp = ler(R / "contracts/arte_E32.json"), tempos("E32")
+        def quadros(p, ts):
+            d = Path(tempfile.mkdtemp())
+            with mock.patch.multiple("motores.nucleo.arte", mascara=_mascara, _isnet_na_regiao=lambda *a: None): pg = N.Pagina(d, N.montar(copy.deepcopy(p), lambda i: self.t / "o.jpg", d), tp)
+            try: return [np.asarray(Image.open(io.BytesIO(pg.foto(t))).convert("RGB"), dtype=float) for t in ts]
+            finally: pg.fim()
+        s1, s6 = tp["cenas"][0], tp["cenas"][5]; ts = [s1["ini"] + 1.5, s6["fim"] - .8]; dif = lambda a, b: float(np.abs(a - b).mean()); ref_ = quadros(base, ts)
+        cor = copy.deepcopy(base); cor["paleta"] = "noite"; q = quadros(cor, ts); self.assertGreater(min(dif(a, b) for a, b in zip(ref_, q)), 20, "a cor nao chegou ao quadro")
+        cam = copy.deepcopy(base); cam["cenas"]["S06"]["camera"] = {**cam["cenas"]["S06"].get("camera", {}), "zoom": [1.0, 1.25]}; q = quadros(cam, ts); self.assertGreater(dif(ref_[1], q[1]), 2, "a camera foi ignorada"); self.assertLess(dif(ref_[0], q[0]), .5, "mudar a cena 6 mexeu na cena 1")
+        tmp = copy.deepcopy(base); x = next(e for e in tmp["cenas"]["S06"]["elementos"] if e["e"] == "tira"); x["em"] = f"S06@fim+9"; q = quadros(tmp, ts); self.assertGreater(dif(ref_[1], q[1]), .8, "o instante da tira foi ignorado"); self.assertLess(dif(ref_[0], q[0]), .5)
+        self.assertLess(max(dif(a, b) for a, b in zip(ref_, quadros(base, ts))), .01, "restaurar o plano nao devolveu o mesmo quadro")
+
     def test_fora(self):   # referencia: E32, o primeiro com a legenda oficial e as tiras fora dos icones (o E37 e anterior a regra)
         from tools.vnc_motor_previa import tempos
         self.rodar(ler(R / "contracts/arte_E32.json"), tempos("E32")); self.capa(ler(R / "contracts/arte_E32.json"), ler(R / "episodes/E32.json"))

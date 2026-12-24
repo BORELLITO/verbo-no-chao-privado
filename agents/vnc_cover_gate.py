@@ -80,6 +80,19 @@ def check(cfg, img, metrics, reg=None, strict=True):
     return errs
 
 
+def parecida_no_quadro(cfg, img, root=ROOT, minimo=10):
+    """Capas dos motores: compara a composicao inteira (sem cor) com as ja entregues do mesmo quadro. Trocar so a cor de fundo nao faz uma capa nova."""
+    try: quadro = {x["id"]: x["quadro"] for x in json.loads((root / "contracts/vnc_numeracao_v1.json").read_text(encoding="utf8"))["episodios"]}
+    except FileNotFoundError: return []
+    h = lambda im: dhash(np.asarray(im.convert("RGB").crop((0, 330, W, 1050)), dtype=float)); eu = h(img); e = []   # faixa da figura: logo e moldura do titulo sao fixas
+    for f in sorted((root / "publicacao/capas_arte").glob("E*.jpg")):
+        ep = f.stem.split("_")[0]
+        if ep != cfg["id"] and quadro.get(ep) == quadro.get(cfg["id"]):
+            d = ham(eu, h(Image.open(f)))
+            if d < minimo: e.append(f"capa parecida demais com a de {ep} (distancia {d} de 64, minimo {minimo})")
+    return e
+
+
 def register(ep, img_path, ids, p=REG):
     reg = load_registry(p); reg.setdefault("covers", {})[ep] = {"dhash": region_hashes(Image.open(img_path)), "ids": [str(i) for i in ids]}
     Path(p).write_text(json.dumps(reg, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
