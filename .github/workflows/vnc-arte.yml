@@ -107,11 +107,19 @@ jobs:
           cp /tmp/master/arte_folha.jpg /tmp/out/ 2>/dev/null || true
           cp /tmp/master/shots_arte.json /tmp/out/ 2>/dev/null || true
           cp /tmp/cover_out/vertical.jpg /tmp/out/capa.jpg 2>/dev/null || true
+          cp /tmp/master/palavras.json /tmp/out/
       - uses: actions/upload-artifact@v4
         if: ${{ steps.cfg.outputs.only == '' }}
         with:
           name: arte-build
           path: /tmp/out
+          retention-days: 3
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: ${{ steps.cfg.outputs.only == 'capa' && steps.capa.outcome == 'success' }}
+        with:
+          name: capa-nova
+          path: /tmp/cover_out/vertical.jpg
           retention-days: 3
           if-no-files-found: error
       - name: Capa reprovada nao passa em silencio

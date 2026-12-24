@@ -73,11 +73,16 @@ jobs:
           EP: ${{ steps.ep.outputs.episode }}
         run: |
           mkdir -p art/arte art/arte_cover
-          python -m pip install --disable-pip-version-check -q playwright "rembg[cpu]" scipy
           gh run download "$ARTE_RUN" -R "$GITHUB_REPOSITORY" -n arte-build -D art/arte
-          python -m agents.vnc_arte baixar "contracts/arte_${EP}.json"
-          VNC_COVER_ARTE="contracts/arte_${EP}.json" VNC_EPISODE="$EP" python -m agents.vnc_cover
-          cp /tmp/cover_out/vertical.jpg art/arte_cover/vertical.jpg
+          if test -s art/arte/capa.jpg; then
+            echo "VNC_DRIVE_CAPA a mesma que o dono assistiu"; cp art/arte/capa.jpg art/arte_cover/vertical.jpg
+          else
+            echo "VNC_DRIVE_CAPA redesenhada (execucao antiga, sem a capa no artefato)"
+            python -m pip install --disable-pip-version-check -q playwright "rembg[cpu]" scipy
+            python -m agents.vnc_arte baixar "contracts/arte_${EP}.json"
+            VNC_COVER_ARTE="contracts/arte_${EP}.json" VNC_EPISODE="$EP" python -m agents.vnc_cover
+            cp /tmp/cover_out/vertical.jpg art/arte_cover/vertical.jpg
+          fi
           ls -la art/arte art/arte_cover
       - name: Enviar versao arte ao Drive
         if: ${{ github.event.inputs.arte_run_id != '' }}

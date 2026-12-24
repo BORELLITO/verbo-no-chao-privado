@@ -2,7 +2,7 @@
 
 
 def plano_capa(plano, cfg):
-    q = cfg["cover_quadro"]; rec = dict(next(e for c in plano["cenas"].values() for e in c["elementos"] if e["e"] in ("recorte", "foto"))); k = dict(plano.get("capa_motor") or {}); dxs = k.pop("dx", None) or (-60, 40, 0); rec.update(k); rec.update(em=0, x=rec.get("x", 95), y=430); rec.pop("sai", None)
+    q = cfg["cover_quadro"]; rec = dict(next(e for c in plano["cenas"].values() for e in c["elementos"] if e["e"] in ("recorte", "foto"))); k = dict(plano.get("capa_motor") or {}); dxs = k.pop("dx", None) or (-60, 40, 0); rec.update(k); rec.update(em=0, x=rec.get("x", 95), y=k.get("y", 430)); rec.pop("sai", None)
     el = [{"e": "etiqueta", "texto": q["kicker"], "x": 86, "y": 335, "em": 0, "rot": -1.2, "z": 70}, rec]; n = len(q["big"])
     for i, t in enumerate(q["big"]): el.append({"e": "tira", "id": f"c{i}", "texto": t, "y": 1040 + i * 165, "dx": dxs[i % len(dxs)], "rot": (-2.2, 1.6, -1.2)[i % 3], "fs": 124, "em": 0, **({"cor": "laranja"} if i == n - 1 else {})})
     y = 1040 + n * 165 + 40; el.append({"e": "etiqueta", "texto": q["tagline"], "x": 150, "y": y, "em": 0, "rot": .8, "z": 71}); el.append({"e": "etiqueta", "texto": cfg["reference"], "x": 150, "y": y + 88, "em": 0, "rot": -.6, "z": 72})

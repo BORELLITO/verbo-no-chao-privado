@@ -144,7 +144,8 @@ def check_arte(plan, cfg):
 def check_motor(plan, cfg, root=ROOT):
     """Plano no formato dos motores por quadro (23/12/2026): travas completas do motor + as mesmas cenas do roteiro."""
     from motores import travas as T
-    errs = T.validar(plan) or T.cadastro(plan, Path(root)) + T.comparar(plan, T.anteriores(plan, Path(root)))
+    from motores.campos import ignorados
+    errs = T.validar(plan) or ignorados(plan) + T.cadastro(plan, Path(root)) + T.comparar(plan, T.anteriores(plan, Path(root)))
     if list(plan.get("cenas") or {}) != [s["id"] for s in cfg["scenes"]]: errs = errs + ["plano sem as mesmas cenas do roteiro"]
     return errs
 

@@ -6,17 +6,29 @@ on:
   workflow_dispatch:
     inputs:
       episodio:
-        description: "Episodio (id interno, ex.: E37)"
-        required: true
+        description: "Episodio (id interno, ex.: E37). Vazio so na etapa iniciar"
+        required: false
       etapa:
-        description: "produzir = video inteiro | guardar = Drive, depois do ok do dono"
+        description: "produzir = video | iniciar = abre o proximo episodio | guardar = Drive, depois do ok do dono"
         type: choice
-        options: [produzir, guardar]
+        options: [produzir, iniciar, guardar]
         default: produzir
       aceitar_avisos:
         description: "Montar mesmo com avisos na previa (so depois de olhar os quadros)"
         type: boolean
         default: false
+      refazer:
+        description: "Refazer desde a previa, mesmo com video pronto ou bloqueado"
+        type: boolean
+        default: false
+      tema:
+        description: "So para iniciar: tema (vazio = proximo do banco de pautas)"
+        required: false
+      quadro:
+        description: "So para iniciar: quadro (auto = alterna DORES e FORA)"
+        type: choice
+        options: [auto, FORA, DORES, HDB]
+        default: auto
       dono_aprovou:
         description: "O dono assistiu e aprovou este video (so para guardar)"
         type: boolean
@@ -36,12 +48,15 @@ concurrency:
 jobs:
   preparo:
     name: Preparo
-    if: ${{ inputs.etapa != 'guardar' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success') }}
+    if: ${{ (inputs.etapa || 'produzir') == 'produzir' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     outputs:
       episodio: ${{ steps.p.outputs.episodio }}
       segue: ${{ steps.p.outputs.segue }}
+      modo: ${{ steps.p.outputs.modo }}
+      run_montagem: ${{ steps.p.outputs.run_montagem }}
+      aceitar: ${{ steps.p.outputs.aceitar }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -55,11 +70,13 @@ jobs:
           EVENTO: ${{ github.event_name }}
           EP_ENTRADA: ${{ inputs.episodio }}
           ORIGEM: ${{ github.event.workflow_run.name }}
+          REFAZER: ${{ inputs.refazer }}
+          ACEITAR_AVISOS: ${{ inputs.aceitar_avisos }}
         run: python tools/vnc_linha.py preparo
   previa:
     name: Previa
     needs: preparo
-    if: ${{ needs.preparo.outputs.segue == 'sim' }}
+    if: ${{ needs.preparo.outputs.modo == 'completo' }}
     permissions:
       contents: write
     uses: ./.github/workflows/vnc-arte.yml
@@ -69,17 +86,31 @@ jobs:
   montagem:
     name: Montagem
     needs: [preparo, previa]
-    if: ${{ needs.previa.outputs.avisos == '0' || inputs.aceitar_avisos }}
+    if: ${{ !cancelled() && (needs.preparo.outputs.modo == 'sem_previa' || (needs.previa.result == 'success' && (needs.previa.outputs.avisos == '0' || needs.preparo.outputs.aceitar == 'sim'))) }}
     permissions:
       contents: write
     uses: ./.github/workflows/vnc-arte.yml
     with:
       episodio: ${{ needs.preparo.outputs.episodio }}
+  capa:
+    name: So a capa
+    needs: preparo
+    if: ${{ needs.preparo.outputs.modo == 'so_capa' }}
+    permissions:
+      contents: write
+    uses: ./.github/workflows/vnc-arte.yml
+    with:
+      episodio: ${{ needs.preparo.outputs.episodio }}
+      only: capa
   conferencia:
     name: Conferencia
-    needs: [preparo, montagem]
+    needs: [preparo, montagem, capa]
+    if: ${{ !cancelled() && (needs.montagem.result == 'success' || needs.capa.result == 'success' || needs.preparo.outputs.modo == 'so_conferencia') }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 25
+    permissions:
+      contents: read
+      actions: read
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -87,17 +118,36 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m pip install --disable-pip-version-check "imageio-ffmpeg==0.6.0"
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: vnc-modelos-escuta-v1
+      - run: python -m pip install --disable-pip-version-check "imageio-ffmpeg==0.6.0" numpy faster-whisper
       - uses: actions/download-artifact@v4
         with:
           name: arte-build
           path: art
-      - run: |
+          run-id: ${{ needs.preparo.outputs.run_montagem || github.run_id }}
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        if: ${{ needs.capa.result == 'success' }}
+        with:
+          name: capa-nova
+          path: capa-nova
+      - if: ${{ needs.capa.result == 'success' }}
+        run: test -s capa-nova/vertical.jpg && cp capa-nova/vertical.jpg art/capa.jpg
+      - name: Formato, escuta do video final e ficha por cena
+        env:
+          EP: ${{ needs.preparo.outputs.episodio }}
+        run: |
           set -o pipefail
           test -s art/capa.jpg
           python tools/vnc_conferir.py art/master.mp4 art/captions.srt quadros.jpg | tee conferencia.txt
+          python -u tools/vnc_ouvir.py "$EP" art/master.mp4 art/captions.srt escuta.json | tee -a conferencia.txt
+          python tools/vnc_ficha.py "$EP" art/palavras.json . | tee -a conferencia.txt
+          cat ficha.md
       - if: ${{ !cancelled() }}
-        run: test ! -f conferencia.txt || (echo '### Conferencia'; echo '```'; cat conferencia.txt; echo '```') >> "$GITHUB_STEP_SUMMARY"
+        run: test ! -f conferencia.txt || (echo '### Conferencia'; echo '```'; cat conferencia.txt; echo '```'; test ! -f ficha.md || cat ficha.md) >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: ${{ !cancelled() }}
         with:
@@ -105,11 +155,22 @@ jobs:
           path: |
             quadros.jpg
             conferencia.txt
+            escuta.json
+            ficha.json
+            ficha.md
           retention-days: 3
+      - name: Pacote completo tambem nesta execucao (retomada ou capa nova)
+        if: ${{ needs.preparo.outputs.run_montagem != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: arte-build
+          path: art
+          retention-days: 3
+          if-no-files-found: error
   registro:
     name: Registro
-    needs: [preparo, previa, montagem, conferencia]
-    if: ${{ !cancelled() && needs.preparo.result != 'skipped' }}
+    needs: [preparo, previa, montagem, capa, conferencia]
+    if: ${{ always() && needs.preparo.result != 'skipped' }}   # always: execucao interrompida tambem deixa o ponto de retomada
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:
@@ -119,14 +180,25 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - if: ${{ needs.preparo.outputs.segue == 'sim' }}
+      - id: r
+        if: ${{ needs.preparo.outputs.segue == 'sim' }}
         env:
           EPISODIO: ${{ needs.preparo.outputs.episodio }}
+          MODO: ${{ needs.preparo.outputs.modo }}
           PREVIA: ${{ needs.previa.result }}
           AVISOS: ${{ needs.previa.outputs.avisos }}
           MONTAGEM: ${{ needs.montagem.result }}
+          CAPA: ${{ needs.capa.result }}
           CONFERENCIA: ${{ needs.conferencia.result }}
-        run: python tools/vnc_linha.py registrar
+        run: |
+          export NONCE="$(python -c 'import json,os;print(json.load(open("run/linha.json")).get("nonce","") if os.path.exists("run/linha.json") else "")')"
+          python tools/vnc_linha.py registrar
+      - uses: actions/upload-artifact@v4
+        if: ${{ needs.preparo.outputs.segue == 'sim' }}
+        with:
+          name: registro
+          path: data/linha/${{ needs.preparo.outputs.episodio }}.json
+          retention-days: 3
       - name: Gravar a memoria da linha e consumir o gatilho
         if: ${{ github.ref == 'refs/heads/main' }}   # fora do main, gravar levaria o ramo de teste para o main
         run: |
@@ -135,6 +207,35 @@ jobs:
           if git diff --cached --quiet; then echo "nada a gravar"; exit 0; fi
           git commit -q -m "linha: ${{ needs.preparo.outputs.episodio }} run ${{ github.run_id }}"
           bash tools/vnc_persist_main.sh
+      - name: Linha parada nao pode ficar verde
+        if: ${{ needs.preparo.outputs.segue == 'sim' && steps.r.outputs.estado != 'PRONTO_PARA_ASSISTIR' }}
+        env:
+          ESTADO: ${{ steps.r.outputs.estado }}
+        run: echo "::error::A linha parou em $ESTADO (motivo no resumo desta pagina)"; exit 1
+  iniciar:
+    name: Abrir episodio
+    if: ${{ inputs.etapa == 'iniciar' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --disable-pip-version-check "pillow==12.3.0" numpy
+      - env:
+          TEMA: ${{ inputs.tema }}
+          QUADRO: ${{ inputs.quadro }}
+        run: |
+          set -o pipefail
+          a=(--pedido "gh-$GITHUB_RUN_ID"); if [ -n "$TEMA" ]; then a+=(--tema "$TEMA"); fi; if [ "$QUADRO" != "auto" ]; then a+=(--quadro "$QUADRO"); fi
+          python tools/vnc_producao.py iniciar "${a[@]}" | tee iniciar.txt
+          (echo '### Episodio aberto'; echo '```'; cat iniciar.txt; echo '```'; echo 'Texto, revisao e plano sao escritos por uma IA (AGENTS.md). O GitHub sozinho nao escreve roteiro.') >> "$GITHUB_STEP_SUMMARY"
+          git config user.name "vnc-linha"; git config user.email "vnc-linha@users.noreply.github.com"
+          git add data/linha; if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "linha: episodio aberto (run $GITHUB_RUN_ID)"; bash tools/vnc_persist_main.sh
   guardar:
     name: Guardar no Drive
     if: ${{ inputs.etapa == 'guardar' && github.ref == 'refs/heads/main' }}

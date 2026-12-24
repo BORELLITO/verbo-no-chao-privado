@@ -123,7 +123,9 @@ def cadastro(p, raiz=R.parent):
     q = n["quadros"][x["quadro"]]["curto"].upper(); return [] if q == p.get("quadro") else [f"cadastro diz {q}, plano diz {p.get('quadro')}"]
 
 
-def completo(p): return validar(p) or cadastro(p) + comparar(p, anteriores(p))
+def completo(p):
+    from motores.campos import ignorados
+    return validar(p) or ignorados(p) + cadastro(p) + comparar(p, anteriores(p))
 
 
 def _fora(p):

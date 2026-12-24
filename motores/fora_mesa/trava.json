@@ -1,6 +1,6 @@
 {
- "versao": 5,
- "sha256": "3ad4e6b7cfb1045f495c39b73bcacf6eb8cb3c711c56990bfede3f33db96b540",
- "motivo": "Paletas alternadas: cor de fundo propria por episodio, video e capa",
+ "versao": 6,
+ "sha256": "31b98f9c41cc19da6a8dd604819a442ee4af7ef83d3e86959952af94a38d26d0",
+ "motivo": "Doze cores de fundo com direcao automatica (contracts/vnc_cores_v1.json); capa passa a respeitar capa_motor.y",
  "data": "2026-12-24"
 }

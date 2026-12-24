@@ -15,6 +15,7 @@ class Base(unittest.TestCase):
     def grava(self, p, d): (self.r / p).write_text(json.dumps(d, ensure_ascii=False), encoding="utf8")
     def sit(self): return {n[0]: s for n, s, *_ in L.etapas("E37", self.r)}
     def env(self, **k): return {"EPISODIO": "E37", "GITHUB_RUN_ID": "1", "PREVIA": "success", "MONTAGEM": "success", "CONFERENCIA": "success", "AVISOS": "0", **k}
+    def muda_plano(self): p = json.loads((self.r / "contracts/arte_E37.json").read_text(encoding="utf8")); p["cenas"]["S02"]["camera"] = {"zoom": [1.0, 1.09]}; self.grava("contracts/arte_E37.json", p)
     def estado(self): return json.loads((self.r / "data/linha/E37.json").read_text(encoding="utf8"))
 
 
@@ -22,7 +23,7 @@ class Etapas(Base):
     def test_episodio_completo_pede_a_linha(self):
         s = self.sit(); self.assertEqual([s[k] for k in "12345"], ["OK"] * 5); self.assertTrue(L.proximo(L.etapas("E37", self.r))[0].startswith("6"))
     def test_sem_voz_para_na_voz_e_pede_o_dono(self):
-        (self.r / "assets/voice/E37.mp3").unlink(); p = L.proximo(L.etapas("E37", self.r)); self.assertTrue(p[0].startswith("5")); self.assertIn("DONO", p[3])
+        (self.r / "assets/voice/E37.mp3").unlink(); p = L.proximo(L.etapas("E37", self.r)); self.assertTrue(p[0].startswith("5")); self.assertIn("UMA geracao", p[3])
     def test_sem_plano_para_no_plano_antes_da_voz(self):
         (self.r / "contracts/arte_E37.json").unlink(); (self.r / "assets/voice/E37.mp3").unlink(); self.assertTrue(L.proximo(L.etapas("E37", self.r))[0].startswith("4"))
     def test_texto_mudado_derruba_a_revisao(self):
@@ -49,7 +50,7 @@ class Registro(Base):
         e = {"EVENTO": "workflow_dispatch", "EP_ENTRADA": "E37"}; L.registrar(self.env(), self.r)
         self.assertEqual(L.guardar(e, self.r), 1); self.assertFalse(self.estado()["dono_aprovou"])
         L.registrar(self.env(MONTAGEM="failure"), self.r); self.assertEqual(L.guardar({**e, "DONO_APROVOU": "true"}, self.r), 1)
-        L.registrar(self.env(), self.r); (self.r / "contracts/arte_E37.json").open("a").write(" "); self.assertEqual(L.guardar({**e, "DONO_APROVOU": "true"}, self.r), 1)
+        L.registrar(self.env(), self.r); self.muda_plano(); self.assertEqual(L.guardar({**e, "DONO_APROVOU": "true"}, self.r), 1)
         L.registrar(self.env(), self.r); self.assertEqual(L.guardar({**e, "DONO_APROVOU": "true"}, self.r), 0); self.assertTrue(self.estado()["dono_aprovou"])
 
 

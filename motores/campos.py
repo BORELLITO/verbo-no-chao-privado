@@ -1,0 +1,32 @@
+"""Todo campo escrito num plano tem de ser LIDO pelo motor. Campo desconhecido = erro, para ninguem ajustar um parametro que nao faz nada.
+Defeito que motivou (24/12/2026): `capa_motor.y` do FORA estava no plano e a capa gravava 430 por cima.
+A lista e conferida contra o codigo em tests/test_motores_campos.py: campo listado que nenhum arquivo do motor le derruba o teste."""
+INFO = {"url", "lic", "fonte", "titulo", "autor", "pagina", "id_fonte", "sha256"}   # ficha de direitos da obra
+TOPO = {"episode", "motor", "quadro", "variacao", "obras", "cenas", "capa", "capa_motor"}
+_P = {"e", "em", "sai", "de", "x", "y", "rot", "z", "id"}
+CAMPOS = {
+    "fora_mesa": {
+        "topo": TOPO | {"paleta", "estacoes", "versiculo", "frase_final"}, "obra": INFO | {"caixa", "apagar", "limiar", "gama"},
+        "cena": {"estacao", "camera", "elementos", "sem_legenda"}, "camera": {"zoom", "giro", "foco"}, "capa_motor": {"x", "y", "w", "dx", "caixa", "rot"},
+        "elemento": {"recorte": _P | {"obra", "w", "caixa", "limiar", "apagar", "gama", "desce"}, "foto": _P | {"obra", "w", "caixa", "gama", "desce"}, "tira": _P | {"texto", "dx", "fs", "cor", "desce"},
+                     "pagina": _P | {"fs", "alt", "cena", "apos", "linhas", "marca", "marca_em", "ref", "ref_em"}, "caneta": {"e", "forma", "alvo", "de", "ate", "em", "dur", "sai"}, "etiqueta": _P | {"texto"}}},
+    "dores_luz": {
+        "topo": TOPO | {"luz", "amanhecer_dur"}, "obra": INFO | {"caixa"}, "capa_motor": {"cena", "ajuste"},
+        "cena": {"obra", "tipo", "verso", "entra", "caixa", "gama", "claro", "margem", "limiar", "apagar", "perto", "silhueta", "macio", "prof", "fonte", "corte", "halo", "base", "larg", "ponto", "x", "x1", "y", "cx", "cy", "dx", "dy", "z0", "z1", "recuo", "raios", "contraluz"}},
+    "historias_pintura": {
+        "topo": TOPO | {"passagem", "passagem_em", "selo_ate"}, "obra": INFO | {"caixa", "luz"}, "capa_motor": {"cena", "ajuste", "linhas"},
+        "cena": {"obra", "tipo", "titulo", "corpo", "pontos", "suave", "saida", "frente", "foco", "fogo", "galo", "galo_vol", "harpa", "verso", "caixa", "sx", "sy"}}}
+
+
+def ignorados(p):
+    """Campos do plano que o motor nao le."""
+    c = CAMPOS.get(p.get("motor")); e = []
+    if not c: return e
+    def ver(onde, d, ok): e.extend(f"{onde}: campo {k!r} nao e lido pelo motor (erro de digitacao ou parametro sem efeito)" for k in sorted(set(d) - ok))
+    ver("plano", p, c["topo"]); ver("capa_motor", p.get("capa_motor") or {}, c["capa_motor"])
+    for k, o in p.get("obras", {}).items(): ver(f"obra {k}", o, c["obra"])
+    for s, x in p.get("cenas", {}).items():
+        ver(s, x, c["cena"])
+        if "camera" in c: ver(f"{s} camera", x.get("camera") or {}, c["camera"])
+        for q in x.get("elementos", []): ver(f"{s} {q.get('e')}", q, c["elemento"].get(q.get("e"), set(q)))
+    return e

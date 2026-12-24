@@ -18,16 +18,45 @@ def ep_valido(e): return bool(re.fullmatch(r"E\d{2,3}", str(e or "")))
 
 def nome(ep, root=R):
     n = ler(root / "contracts/vnc_numeracao_v1.json"); x = next((x for x in n["episodios"] if x["id"] == ep), None)
-    return f"{n['quadros'][x['quadro']]['curto'].upper()} {x['numero']} — {x['titulo']}" if x else None
+    if x: return f"{n['quadros'][x['quadro']]['curto'].upper()} {x['numero']} — {x['titulo']}"
+    c = registro(ep, root).get("cadastro"); return f"{n['quadros'][c['quadro']]['curto'].upper()} {c['numero']} — {c['titulo']} (provisorio)" if c else None
 
 
 def registro(ep, root=R):
     f = root / f"data/linha/{ep}.json"; return ler(f) if f.exists() else {}
 
 
+SO_CAPA_EP, SO_CAPA_PLANO = {"title_lines", "cover", "cover_quadro", "cover_style"}, {"capa", "capa_motor"}
+SEM_EFEITO = {"posting", "_instrucoes", "selection", "audio_link_file"}   # texto da postagem nao muda o video nem a capa
+VIDEO, MAX_TENTATIVAS, VALIDADE_H = ("roteiro", "voz", "plano"), 3, 60    # 1a tentativa + 2 correcoes por defeito; artefato do GitHub dura 72 h
+
+
 def impressao(ep, root=R):
-    """O que define o video: texto, voz e plano. Mudou um deles, o video pronto deixa de valer."""
-    return {"roteiro": sha(root / f"episodes/{ep}.json"), "voz": sha(root / f"assets/voice/{ep}.mp3"), "plano": sha(root / f"contracts/arte_{ep}.json")}
+    """O que define cada parte. roteiro+voz+plano = o video; capa = so a capa. Mudou a capa, o video continua valendo; mudou a postagem, nada cai."""
+    e, p = (ler(f) if f.exists() else {} for f in (root / f"episodes/{ep}.json", root / f"contracts/arte_{ep}.json")); h = lambda d: hashlib.sha256(json.dumps(d, sort_keys=True, ensure_ascii=False).encode()).hexdigest() if d else None
+    return {"roteiro": h({k: v for k, v in e.items() if k not in SO_CAPA_EP | SEM_EFEITO}), "voz": sha(root / f"assets/voice/{ep}.mp3"), "plano": h({k: v for k, v in p.items() if k not in SO_CAPA_PLANO}),
+            "capa": h({**{k: v for k, v in e.items() if k in SO_CAPA_EP}, **{f"plano.{k}": v for k, v in p.items() if k in SO_CAPA_PLANO}})}
+
+
+def versoes(ep, root=R):
+    """Versao de cada configuracao usada nesta execucao (rastreio; motor mais novo nao derruba video ja aprovado)."""
+    p = root / f"contracts/arte_{ep}.json"; m = ler(p).get("motor") if p.exists() else None; v = lambda x: ler(root / f"motores/{x}/trava.json")["versao"] if (root / f"motores/{x}/trava.json").exists() else None
+    return {"nucleo": v("nucleo"), m: v(m), "commit": os.environ.get("GITHUB_SHA", "")[:12]} if m else {}
+
+
+def modo(ep, root=R, agora=None, refazer=False):
+    """Menor trabalho que fecha o episodio: (modo, run com o video, explicacao). nada | completo | sem_previa | so_capa | so_conferencia."""
+    g, i = registro(ep, root), impressao(ep, root); a = g.get("impressao") or {}; et = g.get("etapas") or {}; est = g.get("estado"); mt = et.get("montagem") or {}
+    if refazer: return "completo", None, "refazer pedido"
+    if est == "CANCELADA": return "nada", None, "producao cancelada: use retomar para reabrir"
+    if est == "FEITO_ANTES_DA_LINHA": return "nada", None, f"video feito antes da linha (run {g['run_id']}): para refazer, marque refazer"
+    if est == "BLOQUEADO": return "nada", None, "bloqueado depois de " + str(g.get("tentativas")) + " tentativas com o mesmo defeito: " + "; ".join(g.get("motivos", [])) + ". Corrigir a causa e marcar refazer"
+    vid, cap = all(a.get(k) == i[k] for k in VIDEO), a.get("capa") == i["capa"]
+    if est == "PRONTO_PARA_ASSISTIR" and vid and cap: return "nada", g["run_id"], "este video ja esta pronto, com o mesmo texto, voz, plano e capa"
+    h = ((agora or datetime.datetime.now(datetime.timezone.utc)) - datetime.datetime.strptime(mt["quando"], "%Y-%m-%dT%H:%MZ").replace(tzinfo=datetime.timezone.utc)).total_seconds() / 3600 if mt.get("ok") else 1e9
+    if vid and h < VALIDADE_H: return ("so_conferencia", mt["run"], "a montagem ja estava pronta: falta conferir") if cap else ("so_capa", mt["run"], "so a capa mudou: o video montado continua valendo")
+    if vid and cap and (et.get("previa") or {}).get("ok"): return "sem_previa", None, "a previa ja tinha passado com este mesmo conteudo"
+    return "completo", None, "conteudo novo ou alterado"
 
 
 def etapas(ep, root=R):
@@ -35,10 +64,10 @@ def etapas(ep, root=R):
     from agents import vnc_pipeline_gate as G, vnc_prevoice as P, vnc_script_review as S, vnc_theology_gate as TH
     r = []; add = lambda n, erros, quem, cmd: r.append((n, FALTA if erros else OK, "; ".join(erros[:3]) if erros else "", quem, cmd))
     f = root / f"episodes/{ep}.json"; nm = nome(ep, root); cfg = ler(f) if f.exists() else None
-    add("1 cadastro e roteiro", ([] if nm else ["sem numero oficial em contracts/vnc_numeracao_v1.json"]) + ([] if cfg else [f"falta episodes/{ep}.json"]) + ([] if not cfg or len(cfg["scenes"]) == 12 else ["o roteiro precisa de 12 cenas"]),
+    add("1 cadastro e roteiro", ([] if nm and "(provisorio)" not in nm else ["sem numero oficial em contracts/vnc_numeracao_v1.json"]) + ([] if cfg else [f"falta episodes/{ep}.json"]) + ([] if not cfg or len(cfg["scenes"]) == 12 else ["o roteiro precisa de 12 cenas"]),
         "IA", "copiar episodes/_MODELO_EPISODIO.json; regras em docs/05 e docs/09")
-    if not (nm and cfg): return r
-    voz = root / f"assets/voice/{ep}.mp3"; pronta = voz.exists() and cfg.get("audio_sha256") == sha(voz)
+    if not (nm and cfg) or "(provisorio)" in nm: return r
+    lib = not nm.startswith("HIST"); voz = root / f"assets/voice/{ep}.mp3"; pronta = voz.exists() and cfg.get("audio_sha256") == sha(voz)
     if pronta and nm.startswith("HIST"): r.append(("2 teologia e revisao", NV, "narracao anterior ao fluxo atual; os textos de HISTORIAS tem regra propria (docs/05)", "-", "-"))
     else:
         st, er, _ = TH.check_theology(ep, root) if TH.strict(ep) else ("APROVADO_TEOLOGICO", [], [])
@@ -47,13 +76,14 @@ def etapas(ep, root=R):
     add("3 musica", [] if pronta and nm.startswith("HIST") else P.music_check(ep, cfg, root), "MAQUINA", f'run/curate.json {{"episode":"{ep}","mode":"music","nonce":"<novo>"}} e push')
     pl = root / f"contracts/arte_{ep}.json"; plano = ler(pl) if pl.exists() else {}
     add("4 plano de montagem", G.check_motor(plano, cfg, root) if plano.get("motor") else [f"falta {pl.name} no motor do quadro"], "IA", f"python tools/vnc_linha.py {ep} --pacote; depois python -m motores.travas plano contracts/{pl.name}")
-    add("5 voz", [] if pronta else ["voz ausente" if not voz.exists() else "a voz nao confere com o sha do episodio"], "DONO autoriza, IA dispara (gasta credito)", f"python -m agents.vnc_prevoice {ep} ate OK; depois docs/09, passo da voz. Ao terminar, a montagem dispara sozinha")
-    g = registro(ep, root); vale = bool(g) and g.get("impressao") == impressao(ep, root)
+    add("5 voz", [] if pronta else ["voz ausente" if not voz.exists() else "a voz nao confere com o sha do episodio"], "IA (autorizacao permanente do dono: UMA geracao, so com pre-voz OK)" if lib else "DONO autoriza a voz deste quadro; depois a IA dispara", f"python -m agents.vnc_prevoice {ep} ate OK; depois docs/09, passo da voz. Ao terminar, a montagem dispara sozinha")
+    g = registro(ep, root); vale = bool(g.get("impressao")) and g["impressao"] == impressao(ep, root)
+    if g.get("estado") == "CANCELADA": return r + [("6 producao", FALTA, "CANCELADA: " + "; ".join(g.get("motivos", [])), "DONO decide", f"python tools/vnc_producao.py retomar {ep}")]
     disparo = f'Actions > "VNC Linha inteira" > Run workflow > {ep} ({ACTIONS}) ou run/linha.json {{"episodio":"{ep}","nonce":"<novo>"}} e push'
     if vale and g.get("estado") == "PRONTO_PARA_ASSISTIR": r.append(("6 previa, montagem e conferencia", OK, f"run {g['run_id']} em {g['quando']}", "MAQUINA", disparo))
     elif g.get("estado") == "FEITO_ANTES_DA_LINHA": return r + [("6 a 8 video, aprovacao e Drive", NV, f"feito antes da linha (run {g['run_id']}). NAO refazer sem pedido do dono; situacao em docs/01", "-", "-")]
-    elif not g: r.append(("6 previa, montagem e conferencia", NV, "a linha ainda nao rodou neste episodio (conferir docs/01 antes)", "MAQUINA", disparo))
-    else: r.append(("6 previa, montagem e conferencia", FALTA, "texto, voz ou plano mudou depois do ultimo video" if not vale else f"{g.get('estado')}: " + "; ".join(g.get("motivos", [])[:3]), "MAQUINA", disparo))
+    elif not g or g.get("estado") == "EM_CRIACAO": r.append(("6 previa, montagem e conferencia", NV, "a linha ainda nao rodou neste episodio", "MAQUINA", disparo))
+    else: r.append(("6 previa, montagem e conferencia", FALTA, f"mudou depois do ultimo video ({modo(ep, root)[2]})" if not vale else f"{g.get('estado')}: " + "; ".join(g.get("motivos", [])[:3]), "MAQUINA", disparo))
     r.append(("7 aprovacao", OK if vale and g.get("dono_aprovou") else FALTA, "", "DONO assiste e aprova", 'depois do ok dele: mesma tela, etapa "guardar" e a caixa "O dono assistiu e aprovou"'))
     r.append(("8 Drive ESTOQUE", NV if vale and g.get("drive") else FALTA, "envio pedido; conferir a pasta" if vale and g.get("drive") else "", "MAQUINA", "dispara junto com a etapa guardar"))
     return r
@@ -91,7 +121,7 @@ Regras: tempo sempre por palavra falada ("S04:amor"), nunca em segundos. Obra so
 Depois: python -m motores.travas plano contracts/arte_{ep}.json ate PLANO_OK. As travas decidem, nao a sua opiniao."""
     s += bloco("ROTEIRO (texto exato da narracao)", "\n".join(f"{c['id']} [{c['block']}] {c['text']}" for c in cfg["scenes"]) + f"\nReferencia: {cfg['reference']}\nVersiculo: {json.dumps(cfg.get('anchor_verse'), ensure_ascii=False)}\nTitulo: {' '.join(cfg.get('title_lines', []))}")
     s += bloco("REGRAS DE TODOS OS MOTORES (legenda, logo, areas, som)", txt("motores/README.md")) + bloco(f"COMO MONTAR: {m}", txt(f"motores/{m}/INSTRUCOES.md")) + bloco(f"MEMORIA: {m}", txt(f"motores/{m}/MEMORIA.md")) + bloco("MEMORIA: nucleo", txt("motores/nucleo/MEMORIA.md"))
-    if m == "fora_mesa": s += bloco("PALETAS", txt("motores/fora_mesa/paletas.json"))
+    if m == "fora_mesa": s += bloco("COR DE FUNDO DESTE EPISODIO (ja sorteada; use exatamente esta em `paleta`)", json.dumps(registro(ep, root).get("cor") or __import__("tools.vnc_cores", fromlist=["x"]).escolher(ep, root=root), ensure_ascii=False))
     s += bloco("JA USADO NESTE QUADRO (nao repetir)", json.dumps([{"episodio": a["episode"], "variacao": a.get("variacao"), "paleta": a.get("paleta"), "luz": a.get("luz"), "montagem": T.assinatura(a), "obras": sorted(o["url"] for o in a.get("obras", {}).values())} for a in ant[:4]], ensure_ascii=False, indent=1))
     if ant: s += bloco(f"EXEMPLO DE FORMATO ({ant[0]['episode']}): copie a estrutura, nunca as ideias", json.dumps(ant[0], ensure_ascii=False))
     return s
@@ -112,7 +142,9 @@ def pedido(env, root=R):
     """Devolve (episodio, motivo_para_nao_rodar) conforme quem disparou: botao, run/linha.json ou fim da voz."""
     ev = env.get("EVENTO", "")
     if ev == "workflow_dispatch": e = env.get("EP_ENTRADA", "").strip().upper()
-    elif ev == "push": e = ler(root / "run/linha.json").get("episodio") if (root / "run/linha.json").exists() else None
+    elif ev == "push":
+        d = ler(root / "run/linha.json") if (root / "run/linha.json").exists() else {}; e = d.get("episodio")
+        if ep_valido(e) and d.get("nonce") and d["nonce"] == registro(e, root).get("pedido"): return e, "pedido repetido: este nonce ja foi atendido"
     elif ev == "workflow_run":
         ing = "ingest" in env.get("ORIGEM", ""); d = ler(root / ("run/ingest_voice.json" if ing else "run/voice.json")); e = d.get("episode")
         if not ing and d.get("mode") != "generate": return e, "a voz so foi conferida, nada novo para montar"
@@ -122,29 +154,48 @@ def pedido(env, root=R):
     return (e, None) if ep_valido(e) else (None, f"episodio invalido: {e!r} (use o id interno, ex.: E37)")
 
 
-def preparo(env=os.environ, root=R):
+def _quer(env, campo, root):
+    """refazer / aceitar avisos: da caixa do botao ou do run/linha.json."""
+    d = ler(root / "run/linha.json") if env.get("EVENTO") == "push" and (root / "run/linha.json").exists() else {}
+    return env.get(campo.upper()) == "true" or d.get(campo) is True
+
+
+def preparo(env=os.environ, root=R, agora=None):
     from agents import vnc_pipeline_gate as G
     ep, nao = pedido(env, root); auto = env.get("EVENTO") == "workflow_run"
-    if nao: saida(segue="nao", episodio=ep or ""); escrever(f"### Linha nao iniciou\n{nao}"); return 0 if auto else 1
+    if not nao:
+        md, run, porque = modo(ep, root, agora, _quer(env, "refazer", root))
+        if md == "nada": nao, auto = porque, True   # nada a fazer nao e erro
+        elif registro(ep, root).get("cor") and (root / f"contracts/arte_{ep}.json").exists() and ler(root / f"contracts/arte_{ep}.json").get("paleta") != registro(ep, root)["cor"]["paleta"]: nao, auto = f"a cor do plano nao e a escolhida para este episodio ({registro(ep, root)['cor']['paleta']}): a retomada preserva a direcao de cor", False
+    if nao: saida(segue="nao", episodio=ep or "", modo="nada"); escrever(f"### Linha nao iniciou\n{nao}"); return 0 if auto or "repetido" in nao else 1
     es = etapas(ep, root); erros = [f"{n}: {d}" for n, s, d, _, _ in es if n[0] in "12345" and s == FALTA]
     if not erros and not nome(ep, root).startswith("HIST"): erros = G.pre(ep, root)   # portao completo (roteiro, teologia com texto biblico, voz, postagem)
-    saida(segue="nao" if erros else "sim", episodio=ep)
-    escrever("### Preparo\n```\n" + painel(ep, root) + "\n```" + ("\n**Parou aqui:**\n" + "\n".join(f"- {e}" for e in erros) if erros else ""))
+    saida(segue="nao" if erros else "sim", episodio=ep, modo="nada" if erros else md, run_montagem=run or "", aceitar="sim" if _quer(env, "aceitar_avisos", root) else "nao")
+    escrever(f"### Preparo: {md} ({porque})\n```\n" + painel(ep, root) + "\n```" + ("\n**Parou aqui:**\n" + "\n".join(f"- {e}" for e in erros) if erros else ""))
     return 1 if erros and not auto else 0
 
 
 def registrar(env=os.environ, root=R, agora=None):
-    """Memoria da linha: grava onde parou e por que. Qualquer IA retoma daqui."""
-    ep = env["EPISODIO"]; res = {k: env.get(k, "") for k in ("PREVIA", "MONTAGEM", "CONFERENCIA")}; av = int(env.get("AVISOS") or 0); mot = []
-    if res["PREVIA"] != "success": est = "PAROU_NA_PREVIA"; mot.append("a previa falhou: ler o log")
-    elif res["MONTAGEM"] == "skipped": est = "PAROU_NOS_AVISOS"; mot.append(f"{av} aviso(s) na previa: corrigir o plano e rodar de novo")
-    elif res["MONTAGEM"] != "success": est = "PAROU_NA_MONTAGEM"; mot.append("a montagem, a capa ou o audio reprovou: ler o log")
-    elif res["CONFERENCIA"] != "success": est = "PAROU_NA_CONFERENCIA"; mot.append("o video reprovou na conferencia tecnica")
-    else: est = "PRONTO_PARA_ASSISTIR"
-    f = root / f"data/linha/{ep}.json"; f.parent.mkdir(parents=True, exist_ok=True)
-    d = {"episodio": ep, "nome": nome(ep, root), "estado": est, "motivos": mot, "avisos_previa": av, "run_id": env["GITHUB_RUN_ID"], "impressao": impressao(ep, root),
-         "quando": (agora or datetime.datetime.now(datetime.timezone.utc)).strftime("%Y-%m-%dT%H:%MZ"), "dono_aprovou": False, "drive": None}
-    f.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
+    """Memoria da linha: grava onde parou, por que, com qual versao e quantas vezes. Qualquer IA retoma daqui."""
+    ep, md = env["EPISODIO"], env.get("MODO") or "completo"; res = {k: env.get(k, "") for k in ("PREVIA", "MONTAGEM", "CONFERENCIA", "CAPA")}; av = int(env.get("AVISOS") or 0); mot = []; ant = registro(ep, root); et = {k: dict(v) for k, v in (ant.get("etapas") or {}).items()}
+    q = (agora or datetime.datetime.now(datetime.timezone.utc)).strftime("%Y-%m-%dT%H:%MZ"); run = env["GITHUB_RUN_ID"]; imp = impressao(ep, root)
+    if md == "completo": et = {"previa": {"ok": res["PREVIA"] == "success" and av == 0, "run": run, "quando": q}}
+    if md in ("completo", "sem_previa"): et["montagem"] = {"ok": res["MONTAGEM"] == "success", "run": run, "quando": q}
+    if "cancelled" in res.values(): est = "INTERROMPIDA"; mot.append("a execucao foi interrompida: rodar de novo continua do ultimo ponto valido")
+    elif md == "completo" and res["PREVIA"] != "success": est = "PAROU_NA_PREVIA"; mot.append("a previa falhou: ler o log")
+    elif md == "completo" and res["MONTAGEM"] == "skipped": est = "PAROU_NOS_AVISOS"; mot.append(f"{av} aviso(s) na previa: corrigir o plano e rodar de novo")
+    elif md in ("completo", "sem_previa") and res["MONTAGEM"] != "success": est = "PAROU_NA_MONTAGEM"; mot.append("a montagem, a capa ou o audio reprovou: ler o log")
+    elif md == "so_capa" and res["CAPA"] != "success": est = "PAROU_NA_CAPA"; mot.append("a capa nova reprovou; o video montado continua valendo")
+    elif res["CONFERENCIA"] != "success": est = "PAROU_NA_CONFERENCIA"; mot.append("o video reprovou na conferencia: ler conferencia.txt")
+    else: est = "PRONTO_PARA_ASSISTIR"; et.setdefault("montagem", {})["run"] = run; et["conferencia"] = {"ok": True, "run": run, "quando": q}   # esta execucao republica o pacote completo
+    # o mesmo defeito conta entre versoes: conteudo novo nao zera o contador; so um resultado bom zera
+    tent = 0 if est in ("PRONTO_PARA_ASSISTIR", "INTERROMPIDA") else ant.get("tentativas", 0) + 1 if (ant.get("parou_em") or ant.get("estado")) == est else 1; parou = est
+    if tent >= MAX_TENTATIVAS: mot.append(f"mesmo defeito em {tent} tentativas ({est})"); est = "BLOQUEADO"
+    if est == "INTERROMPIDA": tent = ant.get("tentativas", 0); parou = ant.get("parou_em")
+    f = root / f"data/linha/{ep}.json"; f.parent.mkdir(parents=True, exist_ok=True); hist = (ant.get("historico") or []) + ([{k: ant.get(k) for k in ("estado", "run_id", "quando", "motivos")}] if ant.get("run_id") else [])
+    d = {**{k: ant[k] for k in ("cor", "cadastro", "solicitacao") if k in ant}, "episodio": ep, "nome": nome(ep, root), "estado": est, "parou_em": None if est == "PRONTO_PARA_ASSISTIR" else parou, "motivos": mot, "tentativas": tent, "avisos_previa": av, "modo": md, "run_id": run, "pedido": env.get("NONCE") or None,
+         "impressao": imp, "versoes": versoes(ep, root), "etapas": et, "quando": q, "dono_aprovou": False, "drive": None, "historico": hist[-10:]}
+    f.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf8"); saida(estado=est); print("VNC_REGISTRO", json.dumps(d, ensure_ascii=False))
     escrever(f"### {d['nome']}: {est}\n" + "\n".join(f"- {m}" for m in mot) + ("\n1. Baixe **arte-build** no fim desta pagina (3 dias) e assista.\n2. Gostou? Run workflow > etapa **guardar** > marque que voce aprovou.\n\nConferencia por maquina nao e aprovacao. Nada foi publicado." if est == "PRONTO_PARA_ASSISTIR" else "")); return 0
 
 
