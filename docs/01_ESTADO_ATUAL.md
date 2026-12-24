@@ -17,7 +17,8 @@
 - Visual novo: FORA 17, DORES 20 e HISTÓRIAS DA BÍBLIA 4 (aprovados; Drive e hospedagem atualizados; versões antigas na subpasta VERSÃO ANTIGA - NÃO POSTAR).
 - DORES 18 (DEUS CUIDA DE VOCÊ): refeito em `dores_luz` (run 51482871575), APROVADO pelo dono (23/12 22:43); Drive e hospedagem atualizados, antiga na subpasta.
 - DORES 19 (DEUS É O NOSSO REFÚGIO): refeito em `dores_luz` (run 51488986529), APROVADO pelo dono (24/12 12:10); Drive e hospedagem atualizados, antiga na subpasta.
-- Visual antigo, aprovados antes dos motores: FORA 15 (VIDA EM ABUNDÂNCIA), FORA 16 (EIS QUE ESTOU À PORTA). Refazer ou postar assim = decisão do dono.
+- FORA 15 (VIDA EM ABUNDÂNCIA): refeito em `fora_mesa` (run 51624457779), APROVADO pelo dono (24/12 14:15); Drive e hospedagem atualizados, antiga na subpasta.
+- Visual antigo, aprovado antes dos motores: FORA 16 (EIS QUE ESTOU À PORTA). Refazer ou postar assim = decisão do dono.
 - YouTube tem 3 PRIVADOS no visual antigo (FORA 15, DORES 18, FORA 16): não publicar sem decidir a versão.
 
 ## 4. Redes
@@ -26,8 +27,9 @@
 
 ## 5. Decisões abertas do dono
 1. HISTÓRIAS DA BÍBLIA nas 4 redes ou só no YouTube.
-2. Visual antigo no estoque: FORA 15 (VIDA EM ABUNDÂNCIA) MONTADO E CONFERIDO no visual novo (run 51624457779, tiras fora dos ícones da direita, posição aprovada pelo dono em imagem 24/12 13:20; 65 s, -18,1 LUFS), aguardando o dono assistir; o Drive ainda tem a versão antiga. Falta a decisão sobre FORA 16.
-2b. Legenda (dono, 24/12): mesma posição e tamanho dos Shorts antigos; corrigida nos três motores. FORA 17, DORES 18, 19, 20 e HISTÓRIAS DA BÍBLIA 4 foram montados ANTES, com a legenda ~150 px mais baixa: remontar antes de postar (sem crédito), com ok do dono. No FORA 17 também recompor as tiras (terminar até y 1128).
+2. FORA 16 (EIS QUE ESTOU À PORTA): único ainda no visual antigo; falta o ok do dono para refazer em `fora_mesa`, com paleta diferente de papel e petroleo.
+2b. Remontados em 24/12 com a legenda oficial, enviados no chat, AGUARDANDO O DONO ASSISTIR (o Drive ainda tem a versão com legenda baixa): FORA 17 run 51642844149 (paleta petroleo, capa nova), DORES 18 run 51640089708, DORES 19 run 51644520790, DORES 20 run 51637632984, HISTÓRIAS DA BÍBLIA 4 run 51643164856. Mesma narração, texto e capa (só o FORA 17 mudou de cor). Artefatos duram 3 dias. Ao aprovar: arquivar os ` - ARTE` atuais com sufixo ` - LEGENDA BAIXA` e guardar os novos.
+2c. FORA: cor de fundo alterna por episódio, vídeo e capa (dono, 24/12). FORA 15 = papel, FORA 17 = petroleo.
 3. Voz ElevenLabs para HISTÓRIAS DA BÍBLIA: a autorização permanente cita DORES, FORA e ORANDO.
 
 ## 6. Outros
