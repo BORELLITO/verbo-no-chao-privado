@@ -1,7 +1,69 @@
 {
  "episode": "E35",
  "motor": "fora_mesa",
+ "paleta": "vinho",
  "quadro": "FORA DO CONTEXTO",
+ "versiculo": "Eis que estou à porta e bato; se alguém ouvir a minha voz e abrir a porta, entrarei em sua casa e cearei com ele, e ele, comigo.",
+ "frase_final": "EIS QUE ESTOU À PORTA E BATO",
+ "variacao": {
+  "objeto_simbolo": "a porta: quase fechada no começo, aberta no fim",
+  "abertura": "Jesus batendo com a lanterna na mão e a pergunta PARA QUEM ELE ESTÁ BATENDO?",
+  "transicao": "a mesa gira em volta da porta central, com duas voltas a lugares já vistos",
+  "virada": "dupla: a resposta comum cai diante da porta e a pergunta do começo vira a frase de Jesus"
+ },
+ "estacoes": {
+  "A": [
+   1,
+   1
+  ],
+  "B": [
+   1,
+   2
+  ],
+  "C": [
+   0,
+   2
+  ],
+  "D": [
+   0,
+   1
+  ],
+  "E": [
+   0,
+   0
+  ],
+  "F": [
+   1,
+   0
+  ],
+  "G": [
+   2,
+   0
+  ],
+  "H": [
+   2,
+   1
+  ],
+  "I": [
+   2,
+   2
+  ],
+  "J": [
+   3,
+   2
+  ]
+ },
+ "capa": {
+  "top": "E35-hunt-luz"
+ },
+ "capa_motor": {
+  "x": 175,
+  "w": 730,
+  "dx": [
+   0,
+   0
+  ]
+ },
  "obras": {
   "E35-hunt-luz": {
    "fonte": "commons",
@@ -10,7 +72,14 @@
    "autor": "William Holman Hunt",
    "lic": "Public domain",
    "id_fonte": "Hunt-light-of-the-world.jpeg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Hunt-light-of-the-world.jpeg"
+   "pagina": "https://commons.wikimedia.org/wiki/File:Hunt-light-of-the-world.jpeg",
+   "caixa": [
+    0.02,
+    0.1,
+    0.98,
+    0.5
+   ],
+   "gama": 0.6
   },
   "E35-hammershoi-portas30": {
    "fonte": "commons",
@@ -19,7 +88,13 @@
    "autor": "Vilhelm Hammershøi",
    "lic": "Public domain",
    "id_fonte": "Vilhelm Hammershoi, Hvide dore. Strandgade 30, 1899, 414, Ordrupgaard.tif",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammershoi,_Hvide_dore._Strandgade_30,_1899,_414,_Ordrupgaard.tif"
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammershoi,_Hvide_dore._Strandgade_30,_1899,_414,_Ordrupgaard.tif",
+   "caixa": [
+    0.02,
+    0.05,
+    0.98,
+    0.85
+   ]
   },
   "E35-velazquez-patmos": {
    "fonte": "commons",
@@ -28,7 +103,14 @@
    "autor": "Diego Velázquez",
    "lic": "Public domain",
    "id_fonte": "Diego Velázquez 018 (John the Evangelist from Patmos).jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Diego_Vel%C3%A1zquez_018_(John_the_Evangelist_from_Patmos).jpg"
+   "pagina": "https://commons.wikimedia.org/wiki/File:Diego_Vel%C3%A1zquez_018_(John_the_Evangelist_from_Patmos).jpg",
+   "caixa": [
+    0.15,
+    0.05,
+    0.85,
+    0.52
+   ],
+   "gama": 0.75
   },
   "E35-durer-candelabros": {
    "fonte": "commons",
@@ -37,7 +119,13 @@
    "autor": "Albrecht Dürer",
    "lic": "CC0",
    "id_fonte": "Albrecht Dürer, The Vision of the Seven Candlesticks, 1498, NGA 142350.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Vision_of_the_Seven_Candlesticks,_1498,_NGA_142350.jpg"
+   "pagina": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Vision_of_the_Seven_Candlesticks,_1498,_NGA_142350.jpg",
+   "caixa": [
+    0.04,
+    0.05,
+    0.96,
+    0.5
+   ]
   },
   "E35-perov-cristaos": {
    "fonte": "commons",
@@ -46,61 +134,14 @@
    "autor": "Vassili Perov",
    "lic": "Public domain",
    "id_fonte": "PerovVG PervHristianKievGRM.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:PerovVG_PervHristianKievGRM.jpg"
-  },
-  "E35-hofmann-jovem-rico": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hoffman-ChristAndTheRichYoungRuler.jpg?width=3000",
-   "titulo": "Cristo e o jovem rico",
-   "autor": "Heinrich Hofmann",
-   "lic": "Public domain",
-   "id_fonte": "Hoffman-ChristAndTheRichYoungRuler.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Hoffman-ChristAndTheRichYoungRuler.jpg"
-  },
-  "E35-uhde-mesa": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fritz_von_Uhde_-_Das_Tischgebet_-_Google_Art_Project.jpg?width=3000",
-   "titulo": "A oração à mesa (Vem, Senhor Jesus)",
-   "autor": "Fritz von Uhde",
-   "lic": "Public domain",
-   "id_fonte": "Fritz von Uhde - Das Tischgebet - Google Art Project.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Fritz_von_Uhde_-_Das_Tischgebet_-_Google_Art_Project.jpg"
-  },
-  "E35-maes-escuta": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolaes_Maes_-_The_Listening_Housewife_-_Wallace.jpg?width=3000",
-   "titulo": "A dona de casa que escuta",
-   "autor": "Nicolaes Maes",
-   "lic": "Public domain",
-   "id_fonte": "Nicolaes Maes - The Listening Housewife - Wallace.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Nicolaes_Maes_-_The_Listening_Housewife_-_Wallace.jpg"
-  },
-  "E35-hammershoi-portas-abertas": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammersh%C3%B8i-_Wei%C3%9Fe_T%C3%BCren,_offene_T%C3%BCren,_1905.jpg?width=3000",
-   "titulo": "Portas brancas, portas abertas (1905)",
-   "autor": "Vilhelm Hammershøi",
-   "lic": "Public domain",
-   "id_fonte": "Vilhelm Hammershøi- Weiße Türen, offene Türen, 1905.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammersh%C3%B8i-_Wei%C3%9Fe_T%C3%BCren,_offene_T%C3%BCren,_1905.jpg"
-  },
-  "E35-almatadema-batida": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laure_Alma_Tadema,_Knock_at_the_Door.jpg?width=3000",
-   "titulo": "Uma batida à porta (1897)",
-   "autor": "Laura Alma-Tadema",
-   "lic": "Public domain",
-   "id_fonte": "Laure Alma Tadema, Knock at the Door.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Laure_Alma_Tadema,_Knock_at_the_Door.jpg"
-  },
-  "E35-vermeer-marta": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes_(Jan)_Vermeer_-_Christ_in_the_House_of_Martha_and_Mary_-_Google_Art_Project.jpg?width=3000",
-   "titulo": "Cristo na casa de Marta e Maria",
-   "autor": "Johannes Vermeer",
-   "lic": "Public domain",
-   "id_fonte": "Johannes (Jan) Vermeer - Christ in the House of Martha and Mary - Google Art Project.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Johannes_(Jan)_Vermeer_-_Christ_in_the_House_of_Martha_and_Mary_-_Google_Art_Project.jpg"
+   "pagina": "https://commons.wikimedia.org/wiki/File:PerovVG_PervHristianKievGRM.jpg",
+   "caixa": [
+    0.02,
+    0.1,
+    0.72,
+    0.75
+   ],
+   "gama": 0.55
   },
   "E35-hals-cavaleiro": {
    "fonte": "commons",
@@ -109,151 +150,681 @@
    "pagina": "https://commons.wikimedia.org/wiki/File:Frans_Hals_%E2%80%93_The_Laughing_Cavalier.jpg",
    "titulo": "O cavaleiro sorridente (1624)",
    "autor": "Frans Hals",
-   "lic": "Public domain"
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.75
+   ]
+  },
+  "E35-hofmann-jovem-rico": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hoffman-ChristAndTheRichYoungRuler.jpg?width=3000",
+   "titulo": "Cristo e o jovem rico",
+   "autor": "Heinrich Hofmann",
+   "lic": "Public domain",
+   "id_fonte": "Hoffman-ChristAndTheRichYoungRuler.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Hoffman-ChristAndTheRichYoungRuler.jpg",
+   "caixa": [
+    0.26,
+    0.05,
+    0.98,
+    0.7
+   ],
+   "gama": 0.65
+  },
+  "E35-uhde-mesa": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fritz_von_Uhde_-_Das_Tischgebet_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "A oração à mesa (Vem, Senhor Jesus)",
+   "autor": "Fritz von Uhde",
+   "lic": "Public domain",
+   "id_fonte": "Fritz von Uhde - Das Tischgebet - Google Art Project.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Fritz_von_Uhde_-_Das_Tischgebet_-_Google_Art_Project.jpg",
+   "caixa": [
+    0.15,
+    0.1,
+    0.98,
+    0.72
+   ],
+   "gama": 0.65
+  },
+  "E35-maes-escuta": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolaes_Maes_-_The_Listening_Housewife_-_Wallace.jpg?width=3000",
+   "titulo": "A dona de casa que escuta",
+   "autor": "Nicolaes Maes",
+   "lic": "Public domain",
+   "id_fonte": "Nicolaes Maes - The Listening Housewife - Wallace.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Nicolaes_Maes_-_The_Listening_Housewife_-_Wallace.jpg",
+   "caixa": [
+    0.2,
+    0.1,
+    0.72,
+    0.6
+   ],
+   "gama": 0.65
+  },
+  "E35-hammershoi-portas-abertas": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammersh%C3%B8i-_Wei%C3%9Fe_T%C3%BCren,_offene_T%C3%BCren,_1905.jpg?width=3000",
+   "titulo": "Portas brancas, portas abertas (1905)",
+   "autor": "Vilhelm Hammershøi",
+   "lic": "Public domain",
+   "id_fonte": "Vilhelm Hammershøi- Weiße Türen, offene Türen, 1905.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammersh%C3%B8i-_Wei%C3%9Fe_T%C3%BCren,_offene_T%C3%BCren,_1905.jpg",
+   "caixa": [
+    0.02,
+    0.03,
+    0.98,
+    0.85
+   ],
+   "gama": 0.8
   }
  },
  "cenas": {
-  "S00": {
+  "S01": {
    "estacao": "A",
+   "camera": {
+    "zoom": [
+     0.97,
+     1.05
+    ],
+    "giro": 1
+   },
    "elementos": [
     {
      "e": "foto",
      "obra": "E35-hunt-luz",
-     "x": 0,
-     "y": 400,
-     "w": 900
-    }
-   ]
-  },
-  "S01": {
-   "estacao": "A",
-   "elementos": [
+     "x": 215,
+     "y": 398,
+     "w": 650,
+     "rot": -1.2
+    },
     {
-     "e": "foto",
-     "obra": "E35-hammershoi-portas30",
-     "x": 0,
-     "y": 400,
-     "w": 900
+     "e": "tira",
+     "id": "t1",
+     "texto": "PARA QUEM",
+     "y": 800,
+     "em": "S01:Para",
+     "x": 74,
+     "rot": -2,
+     "sai": "S09+0.05",
+     "fs": 86
+    },
+    {
+     "e": "tira",
+     "id": "t2",
+     "texto": "ELE ESTÁ BATENDO?",
+     "y": 906,
+     "em": "S01:está",
+     "x": 45,
+     "rot": 1.4,
+     "sai": "S09+0.2",
+     "fs": 66
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "t1",
+     "em": "S01:batendo@fim",
+     "sai": "S02-0.1"
     }
    ]
   },
   "S02": {
-   "estacao": "A",
+   "estacao": "B",
+   "camera": {
+    "zoom": [
+     1.05,
+     0.98
+    ],
+    "giro": -1
+   },
    "elementos": [
     {
      "e": "foto",
-     "obra": "E35-velazquez-patmos",
-     "x": 0,
-     "y": 400,
-     "w": 900
+     "obra": "E35-hammershoi-portas30",
+     "x": 255,
+     "y": 398,
+     "w": 570,
+     "rot": 1.3,
+     "em": "S02-0.4",
+     "de": "baixo"
+    },
+    {
+     "e": "tira",
+     "id": "b1",
+     "texto": "SÓ PARA",
+     "y": 806,
+     "em": "S02:só",
+     "x": 109,
+     "rot": -2.2,
+     "sai": "S08:quem",
+     "fs": 86
+    },
+    {
+     "e": "tira",
+     "id": "b2",
+     "texto": "QUEM NÃO CRÊ?",
+     "y": 912,
+     "em": "S02:quem",
+     "x": 42,
+     "rot": 1.5,
+     "sai": "S08:quem+0.12",
+     "fs": 83
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "b2",
+     "em": "S02:crê",
+     "sai": "S03-0.1"
     }
    ]
   },
   "S03": {
-   "estacao": "A",
+   "estacao": "C",
+   "camera": {
+    "zoom": [
+     0.97,
+     1.0
+    ],
+    "giro": 0.8
+   },
    "elementos": [
     {
-     "e": "foto",
-     "obra": "E35-durer-candelabros",
-     "x": 0,
-     "y": 400,
-     "w": 900
+     "e": "recorte",
+     "obra": "E35-velazquez-patmos",
+     "x": 215,
+     "y": 350,
+     "w": 620,
+     "rot": -1.2,
+     "em": "S03-0.4",
+     "de": "esq",
+     "sai": "S03:Eis-0.45"
+    },
+    {
+     "e": "etiqueta",
+     "texto": "APOCALIPSE 3:20",
+     "x": 330,
+     "y": 930,
+     "em": "S03:três",
+     "rot": 1.2,
+     "z": 70,
+     "sai": "S03:Eis-0.4"
+    },
+    {
+     "e": "pagina",
+     "cena": "S03",
+     "apos": 4,
+     "ref": "APOCALIPSE 3:20",
+     "ref_em": "S03:Eis-0.1",
+     "linhas": [
+      5,
+      4,
+      4,
+      4,
+      4,
+      4,
+      3
+     ],
+     "marca": [
+      7,
+      8
+     ],
+     "marca_em": "S03:alguém",
+     "y": 328,
+     "alt": 970,
+     "fs": 72,
+     "em": "S03:Eis-0.4",
+     "de": "baixo"
     }
    ]
   },
   "S04": {
-   "estacao": "A",
+   "estacao": "D",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
    "elementos": [
     {
      "e": "foto",
-     "obra": "E35-perov-cristaos",
-     "x": 0,
-     "y": 400,
-     "w": 900
+     "obra": "E35-durer-candelabros",
+     "x": 190,
+     "y": 398,
+     "w": 700,
+     "rot": 1.2,
+     "em": "S04-0.4",
+     "de": "cima"
+    },
+    {
+     "e": "etiqueta",
+     "texto": "APOCALIPSE 3:14",
+     "x": 66,
+     "y": 372,
+     "em": "S04:carta",
+     "rot": -1.5,
+     "z": 70
+    },
+    {
+     "e": "tira",
+     "id": "d1",
+     "texto": "À IGREJA DE",
+     "y": 868,
+     "em": "S04:igreja",
+     "x": 77,
+     "rot": -1.8,
+     "fs": 86
+    },
+    {
+     "e": "tira",
+     "id": "d2",
+     "texto": "LAODICEIA",
+     "y": 976,
+     "em": "S04:Laodiceia",
+     "x": 227,
+     "rot": 1.6,
+     "cor": "laranja",
+     "fs": 96
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "d2",
+     "em": "S04:Laodiceia@fim",
+     "dur": 0.5
     }
    ]
   },
   "S05": {
-   "estacao": "A",
+   "estacao": "E",
+   "camera": {
+    "zoom": [
+     1.06,
+     0.98
+    ]
+   },
    "elementos": [
     {
      "e": "foto",
-     "obra": "E35-hofmann-jovem-rico",
-     "x": 0,
-     "y": 400,
-     "w": 900
+     "obra": "E35-perov-cristaos",
+     "x": 145,
+     "y": 398,
+     "w": 790,
+     "rot": -1.4,
+     "em": "S05-0.4",
+     "de": "cima"
+    },
+    {
+     "e": "tira",
+     "id": "e1",
+     "texto": "JÁ SE REUNIA",
+     "y": 868,
+     "em": "S05:reunia",
+     "x": 63,
+     "rot": 1.6,
+     "fs": 86
+    },
+    {
+     "e": "tira",
+     "id": "e2",
+     "texto": "EM NOME DE JESUS",
+     "y": 978,
+     "em": "S05:nome",
+     "x": 35,
+     "rot": -1.3,
+     "fs": 70
     }
    ]
   },
   "S06": {
-   "estacao": "A",
+   "estacao": "F",
+   "camera": {
+    "zoom": [
+     0.97,
+     1.05
+    ],
+    "giro": -1
+   },
    "elementos": [
     {
-     "e": "foto",
-     "obra": "E35-uhde-mesa",
-     "x": 0,
-     "y": 400,
-     "w": 900
+     "e": "etiqueta",
+     "texto": "APOCALIPSE 3:17",
+     "x": 66,
+     "y": 372,
+     "em": "S06:diziam",
+     "rot": -1.5,
+     "z": 70
+    },
+    {
+     "e": "recorte",
+     "obra": "E35-hals-cavaleiro",
+     "x": 235,
+     "y": 350,
+     "w": 610,
+     "rot": 1.4,
+     "em": "S06-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "f1",
+     "texto": "ESTOU RICO",
+     "y": 848,
+     "em": "S06:ricos",
+     "x": 74,
+     "rot": -2,
+     "fs": 86
+    },
+    {
+     "e": "tira",
+     "id": "f2",
+     "texto": "NÃO PRECISO DE NADA",
+     "y": 958,
+     "em": "S06:precisavam",
+     "x": 37,
+     "rot": 1.3,
+     "fs": 60
+    },
+    {
+     "e": "caneta",
+     "forma": "x",
+     "alvo": "f2",
+     "em": "S06:nada@fim",
+     "dur": 0.6
     }
    ]
   },
   "S07": {
-   "estacao": "A",
+   "estacao": "G",
+   "camera": {
+    "zoom": [
+     1.04,
+     0.98
+    ]
+   },
    "elementos": [
     {
-     "e": "foto",
-     "obra": "E35-maes-escuta",
-     "x": 0,
-     "y": 400,
-     "w": 900
+     "e": "recorte",
+     "obra": "E35-hofmann-jovem-rico",
+     "x": 180,
+     "y": 365,
+     "w": 720,
+     "rot": -1,
+     "em": "S07-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "etiqueta",
+     "texto": "APOCALIPSE 3:19",
+     "x": 66,
+     "y": 372,
+     "em": "S07:diz",
+     "rot": -1.5,
+     "z": 70
+    },
+    {
+     "e": "tira",
+     "id": "g1",
+     "texto": "REPREENDE",
+     "y": 862,
+     "em": "S07:repreende",
+     "x": 108,
+     "rot": -1.8,
+     "fs": 86
+    },
+    {
+     "e": "tira",
+     "id": "g2",
+     "texto": "A QUEM AMA",
+     "y": 974,
+     "em": "S07:ama-0.2",
+     "x": 143,
+     "rot": 1.6,
+     "cor": "laranja",
+     "fs": 92
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "g2",
+     "em": "S07:ama@fim",
+     "dur": 0.7
     }
    ]
   },
   "S08": {
-   "estacao": "A",
+   "estacao": "B",
+   "camera": {
+    "zoom": [
+     0.99,
+     1.05
+    ],
+    "giro": 1
+   },
    "elementos": [
     {
-     "e": "foto",
-     "obra": "E35-hammershoi-portas-abertas",
-     "x": 0,
-     "y": 400,
-     "w": 900
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": [
+      "b1",
+      "b2"
+     ],
+     "em": "S08:porta",
+     "dur": 0.7,
+     "sai": "S08:quem"
+    },
+    {
+     "e": "tira",
+     "id": "b3",
+     "texto": "QUEM JÁ CRÊ",
+     "y": 806,
+     "em": "S08:já",
+     "x": 99,
+     "rot": -1.8,
+     "cor": "laranja",
+     "fs": 86
+    },
+    {
+     "e": "tira",
+     "id": "b4",
+     "texto": "E SE ACOMODOU",
+     "y": 912,
+     "em": "S08:acomodou-0.25",
+     "x": 43,
+     "rot": 1.4,
+     "fs": 82
     }
    ]
   },
   "S09": {
    "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "giro": -0.6
+   },
    "elementos": [
     {
-     "e": "foto",
-     "obra": "E35-almatadema-batida",
-     "x": 0,
-     "y": 400,
-     "w": 900
+     "e": "tira",
+     "id": "t3",
+     "texto": "EIS QUE ESTOU",
+     "y": 800,
+     "em": "S09:bate",
+     "x": 70,
+     "rot": -1.8,
+     "fs": 86
+    },
+    {
+     "e": "tira",
+     "id": "t4",
+     "texto": "À PORTA E BATO",
+     "y": 906,
+     "em": "S09:chama",
+     "x": 41,
+     "rot": 1.4,
+     "cor": "laranja",
+     "fs": 84
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "t4",
+     "em": "S09:espera",
+     "dur": 0.6
     }
    ]
   },
   "S10": {
-   "estacao": "A",
+   "estacao": "H",
+   "camera": {
+    "zoom": [
+     0.98,
+     1.07
+    ]
+   },
    "elementos": [
     {
      "e": "foto",
-     "obra": "E35-vermeer-marta",
-     "x": 0,
-     "y": 400,
-     "w": 900
+     "obra": "E35-uhde-mesa",
+     "x": 120,
+     "y": 398,
+     "w": 840,
+     "rot": 1.2,
+     "em": "S10-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "h1",
+     "texto": "VOLTAR À MESA",
+     "y": 862,
+     "em": "S10:voltar",
+     "x": 42,
+     "rot": -1.8,
+     "cor": "laranja",
+     "fs": 86
+    },
+    {
+     "e": "tira",
+     "id": "h2",
+     "texto": "SEM FINGIR",
+     "y": 972,
+     "em": "S10:sem",
+     "x": 243,
+     "rot": 1.6,
+     "fs": 86
     }
    ]
   },
   "S11": {
-   "estacao": "A",
+   "estacao": "I",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.08
+    ]
+   },
    "elementos": [
     {
      "e": "foto",
-     "obra": "E35-hals-cavaleiro",
-     "x": 0,
-     "y": 400,
-     "w": 900
+     "obra": "E35-maes-escuta",
+     "x": 290,
+     "y": 398,
+     "w": 500,
+     "rot": -1.4,
+     "em": "S11-0.4",
+     "de": "baixo"
+    },
+    {
+     "e": "tira",
+     "id": "i1",
+     "texto": "SE ALGUÉM",
+     "y": 862,
+     "em": "S11:alguém-0.2",
+     "x": 79,
+     "rot": -2,
+     "fs": 86
+    },
+    {
+     "e": "tira",
+     "id": "i2",
+     "texto": "OUVIR",
+     "y": 966,
+     "em": "S11:ouvir",
+     "x": 419,
+     "rot": 1.8,
+     "cor": "laranja",
+     "fs": 104
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "i2",
+     "em": "S11:ouvir@fim",
+     "dur": 0.5
+    }
+   ]
+  },
+  "S12": {
+   "estacao": "J",
+   "camera": {
+    "zoom": [
+     0.96,
+     1.06
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E35-hammershoi-portas-abertas",
+     "x": 190,
+     "y": 398,
+     "w": 700,
+     "rot": 1.2,
+     "em": "S12-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "j1",
+     "texto": "A PORTA DOS OUTROS",
+     "y": 862,
+     "em": "S12:porta",
+     "x": 38,
+     "rot": -1.4,
+     "fs": 62
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": "j1",
+     "em": "S12:escute"
+    },
+    {
+     "e": "tira",
+     "id": "j2",
+     "texto": "A SUA",
+     "y": 966,
+     "em": "S12:sua-0.15",
+     "x": 310,
+     "rot": 1.6,
+     "cor": "laranja",
+     "fs": 104
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "j2",
+     "em": "S12:sua@fim",
+     "dur": 0.9
     }
    ]
   }
