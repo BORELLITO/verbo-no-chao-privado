@@ -17,5 +17,6 @@
 | 12 | Hospedar e depois agendar/mover: `docs/18_OPERACAO_POS_PRODUCAO.md` (artefato expira em 3 dias) | | |
 | 13 | docs/01; `vnc_neutralizar --check`; `vnc_inicio --fim` | | FIM_OK |
 
-HISTÓRIAS DA BÍBLIA usa a mesma receita: quadro `HDB` no cadastro, o 5 está RESERVADO a Davi e Golias (roteiro V4 no Drive, 17 a 20/12, sem cadastro nem vídeo) e o próximo livre é o 6 (1 a 3 são do fluxo antigo; o 4 foi refeito no motor). Antes da voz: confirmar autorização (docs/01, decisões abertas).
+HISTÓRIAS DA BÍBLIA usa a mesma receita: quadro `HDB` no cadastro (1 a 3 são do fluxo antigo). O roteiro é história contada em terceira pessoa: sem pergunta nem "você" no gancho, S12 sempre "Qual história da Bíblia você quer ver aqui? ...", `versiculo_chave` {"ref","traducao":"ARA"} no lugar de `anchor_verse` (conferido, não declamado). Voz autorizada do 5 ao 10 (docs/05). **Antes de gerar voz, procurar no Drive se já existe** (o 5 já tinha).
+**Achar pinturas (qualquer quadro):** `run/qa.json` {"task":"acervo","por_tema":54,"buscas":{"noe":["Noah's Ark painting","cat:Paintings of Noah's Ark"]},"nonce":".."}; `tools/vnc_extrair_log.py <run>` traz as pranchas numeradas e as linhas VNC_ACERVO dão o arquivo. Só domínio público/CC0 e nunca usada. Conferir o ASSUNTO da pintura, não só o título.
 Receita antiga de paisagem e do ORANDO: `docs/arquivo/RECEITA_PAISAGEM_E_ORANDO_HISTORICO.md`.

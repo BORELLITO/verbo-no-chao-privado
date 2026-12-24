@@ -9,8 +9,11 @@
 - Capa com título sobre o rosto: hoje a figura sobe (y 740).
 - Primeira frase sem legenda; fala entre aspas junto com a frase seguinte; pintura escura lavada pelo brilho do fogo; corte reto na base da pintura; foco que chegava borrado em Pedro (todos corrigidos no HISTÓRIAS 4).
 - Mesma pintura com outro nome de arquivo (Cabeça de Cristo, Negação de Rembrandt): a trava de repetição não vê; conferir pelo museu.
+- HISTÓRIAS 5 (24/12): pintura cujo rosto fica no alto (y < .2) cai atrás da logo; recortar a figura (`frente.perto`, contorno só do corpo, sem incluir o vão entre braço e tronco) e descer com `y0`. Travessia ancorada na roupa ou armadura, nunca no olho. Capa: `capa_motor.ajuste.frente` substitui a `frente` inteira da cena, então repetir `perto` e `ancora` ali; o nome atrás não pode ter letra escondida.
+- Obra com nome certo e cena errada (Golias já caindo na hora em que zombava): olhar a pintura, não o título.
+- Folha com vários quadros (Bíblia Morgan): duas cenas seguidas na mesma obra com `grupo` igual; a câmera desce de uma para a outra.
 ## Pendências
-- Trecho aprovado não tinha narração. Voz deste quadro: seguir a autorização vigente em docs/05.
+- Voz deste quadro: autorização vigente em docs/05.
 - Redes do quadro (só YouTube ou as 4): decisão do dono em aberto.
 
 ## Versões
