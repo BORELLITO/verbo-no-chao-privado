@@ -1,5 +1,7 @@
 > 23/12/2026: pipeline e capas deste arquivo são HISTÓRICO. Vigente: CLAUDE.md, docs/01, docs/09 e `motores/README.md`. A técnica de postagem continua útil.
 
+> **Comece por `AGENTS.md` (raiz) e `docs/20_LINHA_INTEIRA.md`.**
+
 # HANDOFF PARA OUTRA IA (ChatGPT/outro agente) — VERBO NO CHÃO
 Criado em 10/12/2026 a pedido do dono (o uso do Claude acaba; a outra IA assume o mesmo trabalho, o motor e o GitHub continuam). Repo PÚBLICO: nunca colocar segredo. Fonte única do estado: `main`.
 

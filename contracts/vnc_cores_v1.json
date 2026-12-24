@@ -1,0 +1,146 @@
+{
+ "_": "Direcao de cor do quadro FORA DO CONTEXTO. As cores de fundo que o motor usa ficam em paletas.json (fonte unica); aqui fica QUANDO usar. Atmosfera e escolha editorial, nao regra universal de psicologia das cores.",
+ "versao": 1,
+ "janela": 10,
+ "bloqueio": 2,
+ "atmosferas": [
+  "alegria",
+  "drama",
+  "esperanca",
+  "grandiosidade",
+  "intimidade",
+  "investigacao",
+  "misterio",
+  "reflexao",
+  "superacao",
+  "suspense",
+  "tensao",
+  "tranquilidade",
+  "tristeza"
+ ],
+ "minimos": {
+  "distancia_entre_paletas": 16,
+  "caneta": 2.0,
+  "logo": 4.5,
+  "texto": 7.0
+ },
+ "fixas": {
+  "caneta": "#D8301C",
+  "tira": "#FCFAF7",
+  "tira_destaque": "#FFB258",
+  "texto_tira": "#17120E",
+  "palavra_falada": "#D9480F",
+  "etiqueta_no_claro": "#191512",
+  "etiqueta_no_escuro": "#FBF6EA"
+ },
+ "cores": {
+  "papel": {
+   "nome": "Papel de arquivo",
+   "atmosferas": [
+    "reflexao",
+    "investigacao",
+    "tranquilidade"
+   ],
+   "porque": "Neutro de documento antigo; as pecas falam sozinhas."
+  },
+  "petroleo": {
+   "nome": "Petróleo",
+   "atmosferas": [
+    "reflexao",
+    "misterio",
+    "tensao"
+   ],
+   "porque": "Escuro frio: o papel branco salta e o dinheiro ou a duvida ganham peso."
+  },
+  "vinho": {
+   "nome": "Vinho",
+   "atmosferas": [
+    "drama",
+    "intimidade",
+    "superacao"
+   ],
+   "porque": "Escuro quente: mesa de casa, conversa seria."
+  },
+  "musgo": {
+   "nome": "Musgo",
+   "atmosferas": [
+    "tranquilidade",
+    "superacao",
+    "reflexao"
+   ],
+   "porque": "Verde fechado de campo: colheita, semente, espera."
+  },
+  "noite": {
+   "nome": "Azul da noite",
+   "atmosferas": [
+    "misterio",
+    "tensao",
+    "esperanca"
+   ],
+   "porque": "Noite antes da resposta."
+  },
+  "grafite": {
+   "nome": "Grafite",
+   "atmosferas": [
+    "suspense",
+    "tensao",
+    "drama"
+   ],
+   "porque": "Quase sem cor: assunto duro, sem enfeite."
+  },
+  "ameixa": {
+   "nome": "Ameixa",
+   "atmosferas": [
+    "misterio",
+    "grandiosidade",
+    "drama"
+   ],
+   "porque": "Escuro nobre: rei, poder, julgamento."
+  },
+  "cafe": {
+   "nome": "Café",
+   "atmosferas": [
+    "intimidade",
+    "investigacao",
+    "reflexao"
+   ],
+   "porque": "Madeira de mesa: assunto de familia e trabalho."
+  },
+  "areia": {
+   "nome": "Areia",
+   "atmosferas": [
+    "esperanca",
+    "superacao",
+    "investigacao"
+   ],
+   "porque": "Deserto e estrada: caminhada, povo, pergaminho."
+  },
+  "salvia": {
+   "nome": "Sálvia",
+   "atmosferas": [
+    "tranquilidade",
+    "esperanca",
+    "alegria"
+   ],
+   "porque": "Verde claro: descanso, cura do mal-entendido."
+  },
+  "nevoa": {
+   "nome": "Névoa azul",
+   "atmosferas": [
+    "tranquilidade",
+    "tristeza",
+    "reflexao"
+   ],
+   "porque": "Claro e frio: ceu nublado, consolo sem festa."
+  },
+  "rosa": {
+   "nome": "Barro rosado",
+   "atmosferas": [
+    "intimidade",
+    "alegria",
+    "esperanca"
+   ],
+   "porque": "Claro e quente: casa, familia, reencontro."
+  }
+ }
+}

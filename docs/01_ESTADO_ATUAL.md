@@ -1,4 +1,4 @@
-# ESTADO ATUAL — 23/12/2026 (só o que vale agora; tudo que passou está em docs/arquivo/ESTADO_HISTORICO_ATE_20261223.md)
+# ESTADO ATUAL — 24/12/2026 (só o que vale agora; tudo que passou está em docs/arquivo/ESTADO_HISTORICO_ATE_20261223.md)
 
 ## 1. Ordens do dono em vigor
 - **Postagem SUSPENSA** (23/12 06:37). Só volta com liberação explícita. Aprovar vídeo, estilo ou grade não libera.
@@ -18,7 +18,8 @@
 - DORES 18 (DEUS CUIDA DE VOCÊ): refeito em `dores_luz` (run 51482871575), APROVADO pelo dono (23/12 22:43); Drive e hospedagem atualizados, antiga na subpasta.
 - DORES 19 (DEUS É O NOSSO REFÚGIO): refeito em `dores_luz` (run 51488986529), APROVADO pelo dono (24/12 12:10); Drive e hospedagem atualizados, antiga na subpasta.
 - FORA 15 (VIDA EM ABUNDÂNCIA): refeito em `fora_mesa` (run 51624457779), APROVADO pelo dono (24/12 14:15); Drive e hospedagem atualizados, antiga na subpasta.
-- Visual antigo, aprovado antes dos motores: FORA 16 (EIS QUE ESTOU À PORTA). Refazer ou postar assim = decisão do dono.
+- FORA 16 (EIS QUE ESTOU À PORTA): já refeito em `fora_mesa`, aguardando o dono assistir (item 5.2); no Drive ainda está a versão antiga.
+- Execuções vigentes de cada vídeo: `data/linha/<EP>.json` (as citadas acima são as da primeira aprovação, antes da troca de legenda).
 - YouTube tem 3 PRIVADOS no visual antigo (FORA 15, DORES 18, FORA 16): não publicar sem decidir a versão.
 
 ## 4. Redes
@@ -33,6 +34,8 @@
 3. Voz ElevenLabs para HISTÓRIAS DA BÍBLIA: a autorização permanente cita DORES, FORA e ORANDO.
 
 ## 6. Outros
+- **V3 (24/12, pedido do dono):** entrada única `python tools/vnc_producao.py`, retomada, 12 cores no FORA, escuta do vídeo final, portão da capa. Relatório, testes e pendências: `docs/21_ARQUITETURA_V3.md`. Falta provar com episódio novo (gasta 1 voz) e o dono aprovar as 7 cores novas.
+- **Linha inteira (24/12):** `docs/20_LINHA_INTEIRA.md`. Testada com o FORA 17: vídeo completo em 13 min sem toque (run 51652586675); plano com defeito parou na prévia (run 51656023265). Falta exercitar: disparo ao fim de uma voz nova, etapa guardar e registro no main.
 - Instruções e descrição do projeto no claude.ai atualizadas e conferidas em 23/12.
 - HISTÓRIAS 4: o texto tem revisão interna (conferido com ressalvas) e aprovação do dono em 14/12; não houve revisor independente. O canto do galo exige crédito na postagem (campo `posting.credito`, já nas 4 redes).
 - HISTÓRIA NO CHÃO EP02 (Davi e Golias, longo): piloto das cenas 1–2 entregue em 21/12, não aprovado. Detalhes no histórico e em docs/10 e 11.

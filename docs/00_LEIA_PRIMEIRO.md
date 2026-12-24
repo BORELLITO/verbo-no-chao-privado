@@ -5,6 +5,8 @@ Atualizado: 23/12/2026. Repositório BORELLITO/verbo-no-chao-privado, branch `ma
 ## PROTOCOLO DE INÍCIO (obrigatório, autorizado pelo dono em 07/12)
 Antes de agir: (1) ler memória e instruções do projeto; (2) ler este arquivo, `01_ESTADO_ATUAL.md` e `05_REGRAS_DO_DONO.md`; (3) `git pull` e revalidar o estado real; (4) só então executar. Divergência entre memória, instruções e repo = parar e expor. Ao fim: atualizar `01` no `main`. Nunca se perder: o `main` é a fonte única.
 
+**Entrada única da produção:** `python tools/vnc_producao.py status` (guia curto em `AGENTS.md`).
+
 ## Ordem de leitura (economiza tokens: pare quando tiver o que precisa)
 1. Este arquivo.
 2. `docs/01_ESTADO_ATUAL.md` — o que está pronto, pendente e NÃO VERIFICADO agora.
@@ -14,7 +16,8 @@ Antes de agir: (1) ler memória e instruções do projeto; (2) ler este arquivo,
 5. `docs/05_REGRAS_DO_DONO.md` — regras permanentes (comunicação, estilo, publicação).
 6. `docs/06_MEMORIA_E_ECONOMIA_DE_TOKENS.md` — onde cada coisa vive e como gastar pouco.
 7. `docs/07_AUDITORIA_20261207.md` — achados da auditoria, conflitos entre documentos.
-8. `docs/INDICE_DOCS_PROJETO.md` — o que vale e o que é histórico nos 110 docs do projeto Claude e nos `docs/*.md` antigos.
+8. `docs/21_ARQUITETURA_V3.md` — arquitetura, agentes, memórias, testes e pendências.
+9. `docs/INDICE_DOCS_PROJETO.md` — o que vale e o que é histórico nos 110 docs do projeto Claude e nos `docs/*.md` antigos.
 Não precisa ler os `docs/*.md` antigos (PHASE_*, PILOT_*, E01_* em `docs/arquivo/`): são histórico.
 
 ## O projeto em 8 linhas

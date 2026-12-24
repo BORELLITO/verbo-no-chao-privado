@@ -145,7 +145,7 @@ for name, (W, H, L) in LAYOUT.items():
         from agents import vnc_cover_quadro as QD
         q = CFG.get("cover_quadro") or {}
         if MR.tem_capa(PL):   # capa no estilo do motor do quadro
-            im, errs = MR.capa(PL, CFG, lambda i: Path("engine_arte/quarentena") / f"{i}.jpg"); qm = {"motor": PL["motor"]}
+            im, errs = MR.capa(PL, CFG, lambda i: Path("engine_arte/quarentena") / f"{i}.jpg"); qm = {"motor": PL["motor"]}; from agents.vnc_cover_gate import parecida_no_quadro; errs = errs + parecida_no_quadro(CFG, im)
         else:
             im, qm = QD.build(frame(*TOP), QD.load_logo(380), q["kicker"], q["big"], q["tagline"], REF); errs = QD.check(im, qm)
         for e in errs: print("VNC_COVER_GATE_FAIL", e)
