@@ -1,5 +1,5 @@
 # RECEITA VIGENTE — os 3 quadros nos MOTORES INDEPENDENTES (23/12/2026; modelos: FORA 17 e DORES 20)
-> **Ordem automática desde 24/12: `docs/20_LINHA_INTEIRA.md`.** O plano do motor (passo 6) vem ANTES da voz (passo 5). Terminada a voz, os passos 7 a 9 rodam sozinhos; também há um botão único. Em dúvida: `python tools/vnc_linha.py <EP>`.
+> **Ordem automática desde 24/12: `docs/20_LINHA_INTEIRA.md`.** O plano do motor (passo 5) vem ANTES da voz (passo 6). Terminada a voz, os passos 7 a 9 rodam sozinhos; também há um botão único. Em dúvida: `python tools/vnc_producao.py status <EP>`.
 
 | # | Passo | Como | Trava |
 |---|---|---|---|
@@ -7,8 +7,8 @@
 | 2 | Teologia + revisão de roteiro + revisor independente (texto, direitos, decoro) com título final | agents.vnc_theology_gate, agents.vnc_script_review, agents.vnc_prevoice | selo por hash |
 | 3 | Música livre: `music_page` no config; `run/curate.json` {"episode":..,"mode":"music","nonce":..} | push | sem reuso |
 | 4 | `python -m agents.vnc_prevoice <EP>` até OK | local | pré-voz |
-| 5 | Voz: 1 geração (Johnes Bittar). No config: `audio_link_file`="run/audio_link_<EP>.txt" e `audio_sha256`="PREENCHER". Depois do link, `run/ingest_voice.json` {"episode":..} | conector ElevenLabs + push; o link é temporário e o repo é público | sha |
-| 6 | Plano do MOTOR do quadro em `contracts/arte_<EP>.json` (campos `motor`, `quadro`, `variacao`, `obras`, `cenas`): ler `motores/README.md` + INSTRUCOES e MEMORIA do motor | `python -m motores.travas plano contracts/arte_<EP>.json` = PLANO_OK (quadro certo, sem repetir episódio anterior, câmera e transições variadas) | licença no Commons (só links do Commons; museus: conferir à mão) |
+| 5 | Plano do MOTOR do quadro em `contracts/arte_<EP>.json` (campos `motor`, `quadro`, `variacao`, `obras`, `cenas`): ler `motores/README.md` + INSTRUCOES e MEMORIA do motor | `python -m motores.travas plano contracts/arte_<EP>.json` = PLANO_OK (quadro certo, sem repetir episódio anterior, câmera e transições variadas) | licença no Commons (só links do Commons; museus: conferir à mão) |
+| 6 | Voz: 1 geração (Johnes Bittar). No config: `audio_link_file`="run/audio_link_<EP>.txt" e `audio_sha256`="PREENCHER". Depois do link, `run/ingest_voice.json` {"episode":..} | conector ElevenLabs + push; o link é temporário e o repo é público | sha |
 | 7 | Prévia (~4 min): `run/arte.json` {"episode":..,"only":"previa","nonce":..}; `python tools/vnc_extrair_log.py <run_id>`: placas_0 = pinturas com grade, placas_1 = 36 quadros, placas_2 = capa, placas_3 = recortes ampliados; ler os VNC_MOTOR_AVISO | push | obra repetida, licença |
 | 8 | Montagem: `run/arte.json` {"episode":..,"nonce":..}; extrair o log | push | QA de áudio; capa reprovada derruba o run |
 | 9 | Ver todos os quadros: `ffmpeg -i video.mp4 -vf "fps=1,scale=180:320,tile=8x4" quadros_%d.jpg` | local | cortes, pés, logo no rosto |
@@ -17,5 +17,5 @@
 | 12 | Hospedar e depois agendar/mover: `docs/18_OPERACAO_POS_PRODUCAO.md` (artefato expira em 3 dias) | | |
 | 13 | docs/01; `vnc_neutralizar --check`; `vnc_inicio --fim` | | FIM_OK |
 
-HISTÓRIAS DA BÍBLIA usa a mesma receita: quadro `HDB` no cadastro, o próximo é o número 5 (1 a 3 são do fluxo antigo; o 4 foi refeito no motor). Antes da voz: confirmar autorização (docs/01, decisões abertas).
+HISTÓRIAS DA BÍBLIA usa a mesma receita: quadro `HDB` no cadastro, o 5 está RESERVADO a Davi e Golias (roteiro V4 no Drive, 17 a 20/12, sem cadastro nem vídeo) e o próximo livre é o 6 (1 a 3 são do fluxo antigo; o 4 foi refeito no motor). Antes da voz: confirmar autorização (docs/01, decisões abertas).
 Receita antiga de paisagem e do ORANDO: `docs/arquivo/RECEITA_PAISAGEM_E_ORANDO_HISTORICO.md`.

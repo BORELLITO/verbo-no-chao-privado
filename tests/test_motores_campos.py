@@ -27,3 +27,11 @@ class Campos(unittest.TestCase):
         from motores.fora_mesa.capa import plano_capa
         p = copy.deepcopy(next(x for x in PLANOS if x["episode"] == "E37")); cfg = ler(R / "episodes/E37.json"); y = lambda: next(e for e in plano_capa(p, cfg)["cenas"]["S01"]["elementos"] if "obra" in e)["y"]
         self.assertEqual(y(), 430); p["capa_motor"]["y"] = 470; self.assertEqual(y(), 470)
+
+    def test_trocar_so_a_cor_nao_faz_capa_nova(self):
+        import numpy as np
+        from PIL import Image
+        from agents.vnc_cover_gate import parecida_no_quadro
+        im = Image.open(R / "publicacao/capas_arte/E37.jpg").convert("RGB"); a = np.asarray(im, dtype=float); outra = Image.fromarray((a * [1.25, .8, .9]).clip(0, 255).astype("uint8"))
+        self.assertIn("E37", " ".join(parecida_no_quadro({"id": "E35"}, outra)))
+        for ep in ("E32", "E33", "E34", "E35", "E36", "E37", "E38"): self.assertEqual(parecida_no_quadro({"id": ep}, Image.open(R / f"publicacao/capas_arte/{ep}.jpg")), [], ep)

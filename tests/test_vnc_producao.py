@@ -12,6 +12,8 @@ class Copia(unittest.TestCase):
         shutil.copy(R / "data/pautas.json", self.r / "data"); (self.r / "assets/voice").mkdir(parents=True); shutil.copy(R / "assets/voice/E37.mp3", self.r / "assets/voice"); (self.r / "run").mkdir()
         for m in ("nucleo", "fora_mesa", "dores_luz", "historias_pintura"): (self.r / f"motores/{m}").mkdir(parents=True); shutil.copy(R / f"motores/{m}/trava.json", self.r / f"motores/{m}")
         shutil.copy(R / "motores/fora_mesa/paletas.json", self.r / "motores/fora_mesa"); (self.r / "data/linha/E37.json").unlink()
+        for f in (self.r / "data/linha").glob("E*.json"):   # uma producao real aberta nao pode derrubar os testes
+            if json.loads(f.read_text(encoding="utf8")).get("estado") in ("EM_CRIACAO", "CANCELADA"): f.unlink()
     def json(self, p, f=None):
         d = json.loads((self.r / p).read_text(encoding="utf8"))
         if f: f(d); (self.r / p).write_text(json.dumps(d, ensure_ascii=False), encoding="utf8")
@@ -60,6 +62,14 @@ class Entrada(Copia):   # T01, T04 e T07
     def json_novo(self, d): (self.r / "run/linha.json").write_text(json.dumps(d))
     def test_cancelar_impede_disparo_e_retomar_volta_ao_ponto(self):
         self.reg(MONTAGEM="cancelled", CONFERENCIA="skipped"); P.cancelar("E37", "dono pediu", self.r); self.assertEqual(self.modo(), "nada"); P.retomar("E37", self.r); self.assertEqual(self.modo(), "sem_previa")
+    def test_retomar_nao_abre_dois_e_cancelada_aparece_no_painel(self):
+        a = P.iniciar(self.r, pedido="1")[0]; P.cancelar(a, "x", self.r); self.assertIn("CANCELADA", L.painel(a, self.r)); P.iniciar(self.r, pedido="2")
+        with self.assertRaisesRegex(SystemExit, "um por vez"): P.retomar(a, self.r)
+    def test_episodio_aberto_aparece_na_lista_e_o_pacote_explica(self):
+        ep = P.iniciar(self.r)[0]; self.assertIn(ep, L.resumo(self.r))
+        with self.assertRaisesRegex(SystemExit, "depois do cadastro"): L.pacote(ep, self.r)
+    def test_refazer_so_a_previa_nao_monta_video(self): self.assertEqual(P.refazer("E37", "previa", self.r)["only"], "previa"); self.assertFalse((self.r / "run/linha.json").exists())
+    def test_numero_reservado_e_pulado(self): self.assertEqual(P.iniciar(self.r, quadro="HDB")[1]["cadastro"]["numero"], 6)
     def test_aprovado_nao_se_cancela(self):
         with self.assertRaises(SystemExit): P.cancelar("E32", "x", self.r)
     def test_arquivo_ausente_ou_invalido_para_com_motivo(self):   # T07

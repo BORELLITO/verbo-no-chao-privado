@@ -6,7 +6,7 @@ REGRA: antes de qualquer coisa, ler memoria e instrucoes do projeto (ficam FORA 
 No fim de toda producao: atualizar docs/01, memoria/instrucoes se houve regra nova, neutralizar, rodar --fim."""
 import json, subprocess, sys
 from pathlib import Path
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(ROOT))
 
 
 def sh(*a):
@@ -77,6 +77,8 @@ def painel():
     print("ultimos commits:\n" + sh("git", "log", "--oneline", "-3"))
     arm, linha = armados(); print("gatilhos:", "ARMADOS " + " ".join(linha) if arm else "todos neutros")
     print("ultimo episodio:", eps()[-1])
+    from tools import vnc_linha as L; ab = [f.stem for f in (ROOT / "data/linha").glob("E*.json") if json.loads(f.read_text(encoding="utf8")).get("estado") == "EM_CRIACAO"]
+    print("em criacao:", "; ".join(L.nome(e) for e in ab) if ab else "nenhum", "| entrada unica: python tools/vnc_producao.py status")
     doc = (ROOT / "docs/01_ESTADO_ATUAL.md").read_text(encoding="utf8").splitlines()
     i = next((n for n, l in enumerate(doc) if "Decisões abertas" in l), len(doc)); pend = [l.strip() for l in doc[i + 1:i + 9] if l[:1].isdigit()]
     print("decisoes abertas do dono (docs/01):", *(pend or ["nenhuma"]), sep="\n  ")

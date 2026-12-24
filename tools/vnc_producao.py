@@ -57,6 +57,7 @@ def iniciar(root=R, quadro=None, tema=None, referencia=None, atmosfera=(), pedid
     if u: raise SystemExit(f"tema ja usado em {L.nome(u, root)}: escolher outro ou dizer que e um novo enfoque")
     n = _num(root); ids = [int(x["id"][1:]) for x in n["episodios"]] + [int(g["episodio"][1:]) for g in regs]; ep = f"E{max(ids) + 1:02d}"
     num = max([x["numero"] for x in n["episodios"] if x["quadro"] == quadro] + [g["cadastro"]["numero"] for g in regs if g.get("cadastro") and g["cadastro"]["quadro"] == quadro and g.get("estado") != "CANCELADA"] + [0]) + 1
+    while str(num) in L.ler(root / "data/pautas.json").get("numeros_reservados", {}).get(quadro, {}): num += 1   # numero com roteiro pronto fora do cadastro
     at = list(atmosfera) or p.get("atmosferas", []); cor = C.escolher(ep, at, root) if quadro == "FORA" else None
     g = {"episodio": ep, "estado": "EM_CRIACAO", "solicitacao": {"id": pedido or uuid.uuid4().hex[:12], "quando": _agora(), "tema_informado": bool(tema)}, "motor": MOTOR[quadro],
          "cadastro": {"quadro": quadro, "numero": num, "titulo": p["tema"], "referencia": p.get("referencia") or referencia or "", "nota": p.get("nota", ""), "atmosferas": at, "familiaridade": p.get("familiaridade", "HIPÓTESE")}, "cor": cor, "tentativas": 0, "dono_aprovou": False, "historico": []}
@@ -74,6 +75,8 @@ def cancelar(ep, motivo, root=R):
 def retomar(ep, root=R):
     g = L.registro(ep, root)
     if g.get("estado") == "CANCELADA":
+        ab = next((x["episodio"] for x in _regs(root) if x.get("estado") in ABERTA), None)
+        if ab and (g.get("antes_de_cancelar") or {}).get("estado") in ABERTA: raise SystemExit(f"ja ha um episodio em criacao ({ab}): um por vez. Terminar ou cancelar antes de reabrir")
         v = g.pop("antes_de_cancelar", None) or {}; g["estado"] = v.get("estado") or "EM_CRIACAO"; g["motivos"] = v.get("motivos") or []
         if v.get("parou_em"): g["parou_em"] = v["parou_em"]
         _grava(ep, g, root)
@@ -81,12 +84,14 @@ def retomar(ep, root=R):
 
 
 def refazer(ep, etapa="montagem", root=R):
-    """Arma a linha. capa = so a capa (se o video ainda existe); previa e montagem = desde a previa."""
-    md, run, por = L.modo(ep, root)
+    """previa = so os quadros parados (run/arte.json); capa = so a capa, se o video montado ainda existe; montagem = o video inteiro, desde a previa."""
+    md, run, por = L.modo(ep, root); (root / "run").mkdir(exist_ok=True)
+    if etapa == "previa": d = {"episode": ep, "only": "previa", "nonce": uuid.uuid4().hex[:10]}; (root / "run/arte.json").write_text(json.dumps(d) + "\n", encoding="utf8"); return d
+    if etapa == "capa" and L.registro(ep, root).get("estado") == "FEITO_ANTES_DA_LINHA": raise SystemExit("video feito antes da linha: nao ha montagem guardada para reaproveitar. Usar refazer EP montagem")
     if etapa == "capa" and md != "so_capa": raise SystemExit(f"nada mudou na capa desde o ultimo video, ou o video montado expirou ({por}). Mudar capa_motor/titulo e chamar de novo")
     d = {"episodio": ep, "nonce": uuid.uuid4().hex[:10]}
     if etapa != "capa": d["refazer"] = True
-    (root / "run").mkdir(exist_ok=True); (root / "run/linha.json").write_text(json.dumps(d) + "\n", encoding="utf8"); return d
+    (root / "run/linha.json").write_text(json.dumps(d) + "\n", encoding="utf8"); return d
 
 
 def validar(ep=None, root=R):
@@ -125,9 +130,10 @@ def main(a=None):
     elif a.c == "status": print(status(a.ep))
     elif a.c == "retomar": md, run, por = retomar(a.ep); print(f"MODO: {md}" + (f" (video do run {run})" if run else "") + f"\nPOR QUE: {por}\n"); print(status(a.ep))
     elif a.c == "cancelar": cancelar(a.ep, a.motivo); print("cancelada; nada foi apagado. Se houver execucao rodando, pare em Actions > Cancel workflow"); print(status(a.ep))
-    elif a.c == "refazer": print("armado em run/linha.json:", refazer(a.ep, a.etapa), "\nfalta: git add run/linha.json, commit e push no main")
+    elif a.c == "refazer": print("armado:", refazer(a.ep, a.etapa))
     elif a.c == "validar": e = validar(a.ep); print("\n".join(e) or "VALIDACAO_OK"); return 1 if e else 0
     elif a.c == "resultado": print(resultado(a.ep))
+    if a.c in ("iniciar", "cancelar", "refazer") or a.c == "retomar": print("\nFALTA GRAVAR: git add data/linha run, commit e push no main (sem isso outra sessao nao ve).")
     return 0
 
 

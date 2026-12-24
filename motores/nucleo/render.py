@@ -115,18 +115,38 @@ def previa(plano, tempos, obra_path, saida, instantes=None, d=None, larg=216):
 def tem_capa(plano): return bool(plano.get("motor")) and (RAIZ / "motores" / plano["motor"] / "capa.py").exists()
 
 
+TEXTO_MIN, LETRA_MIN = 3.0, 64   # contraste do titulo (letra grande, WCAG) e altura da letra do titulo: abaixo disso some na miniatura do celular
+
+
+def legibilidade(pg, shot):
+    """Mede a capa pronta: tira so a letra, compara as duas imagens e calcula o contraste entre a tinta e o que esta atras dela."""
+    import io
+    import numpy as np
+    from PIL import Image
+    im = lambda b: np.asarray(Image.open(io.BytesIO(b)).convert("RGB"), dtype=float) / 255; lum = lambda a: np.where(a <= .04045, a / 12.92, ((a + .055) / 1.055) ** 2.4) @ np.array([.2126, .7152, .0722])
+    cx = pg.g.evaluate("[...document.querySelectorAll('.tira .tx,.etq,.capa>div')].map((x,i)=>{const r=document.createRange();r.selectNodeContents(x);const b=r.getBoundingClientRect();return [b.left,b.top,b.right,b.bottom,x.innerText,parseFloat(getComputedStyle(x).fontSize),x.matches('.tira .tx,.capa .l')]})")
+    com = lum(im(shot)); pg.g.evaluate("document.head.insertAdjacentHTML('beforeend','<style id=semtexto>.tira .tx,.etq,.capa>div{color:transparent!important;text-shadow:none!important;-webkit-text-stroke:0!important}</style>')"); sem = lum(im(pg.g.screenshot(type="jpeg", quality=97))); pg.g.evaluate("document.getElementById('semtexto').remove()"); e = []; med = {}
+    for x0, y0, x1, y1, tx, fs, titulo in cx:
+        s = np.s_[max(0, int(y0)):int(y1), max(0, int(x0)):int(x1)]; a, b = com[s], sem[s]; m = np.abs(a - b) > .6 * np.abs(a - b).max(initial=0) if a.size else np.zeros((1, 1), bool)
+        if not a.size or np.abs(a - b).max() < .02: e.append(f"texto da capa nao aparece: {tx!r}"); continue
+        l1, l2 = np.median(a[m]), np.median(b[m]); c = (max(l1, l2) + .05) / (min(l1, l2) + .05); med[tx] = round(float(c), 1)
+        if c < TEXTO_MIN: e.append(f"texto da capa ilegivel: {tx!r} (contraste {c:.1f}, minimo {TEXTO_MIN})")
+        if titulo and fs < LETRA_MIN: e.append(f"titulo da capa pequeno demais: {tx!r} ({fs:.0f} px, minimo {LETRA_MIN})")
+    return e, med
+
+
 def capa(plano, cfg, obra_path, d=None):
     """Capa 1080x1920 no estilo do proprio motor. Devolve (imagem, erros)."""
     import io
     from PIL import Image
     d = Path(d or tempfile.mkdtemp(prefix="capa_")); p = importlib.import_module(f"motores.{plano['motor']}.capa").plano_capa(copy.deepcopy(plano), cfg)
     tp = {"palavras": [{"t": "-", "ini": 98, "fim": 99, "cena": "S01"}], "legendas": [{"i0": 0, "i1": 1, "quebra": 1}], "cenas": [{"id": "S01", "ini": 0, "fim": 99}], "fim": 99}
-    p = montar(p, obra_path, d, validar=False); pg = Pagina(d, p, tp); im = Image.open(io.BytesIO(pg.foto(5, 97, True))).convert("RGB")
+    p = montar(p, obra_path, d, validar=False); pg = Pagina(d, p, tp); shot = pg.foto(5, 97, True); im = Image.open(io.BytesIO(shot)).convert("RGB"); ilegivel, med = legibilidade(pg, shot); print("VNC_CAPA_CONTRASTE", json.dumps(med, ensure_ascii=False))
     cx = pg.g.evaluate("[...document.querySelectorAll('.capa>div')].map(x=>{const r=document.createRange();r.selectNodeContents(x);const b=r.getBoundingClientRect();return [b.left,b.top,b.right,b.bottom,x.innerText]})"); pg.fim()
     e = [f"texto da capa fora da area segura: {x[4]}" for x in cx if x[0] < 40 or x[2] > 1040 or x[1] < 860 or x[3] > 1635]   # acima de 860 cobre o rosto
     for x in p["cenas"]["S01"].get("elementos", []):
         if x["e"] in ("tira", "etiqueta") and (x["y"] < 300 or x["y"] + x["h"] > 1620 or x["x"] < 40 or x["x"] + x["w"] > 1040): e.append(f"texto da capa fora da area segura: {x['texto']}")
-    return im, e
+    return im, e + ilegivel
 
 
 def tempos_de(ws, cenas, cues, adur, cauda=3.3):

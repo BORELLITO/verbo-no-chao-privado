@@ -35,7 +35,7 @@
 - Verificar frames (folha de contato) e áudio (máquina) antes de dizer "pronto"; nunca devolver "não vi/ouvi" como pendência.
 
 ## Limites
-Gasto zero de dinheiro; créditos de voz só nos quadros autorizados; sem vidIQ; chat só do VERBO NO CHÃO.
+Gasto zero de dinheiro; créditos de voz (Johnes Bittar): DORES, FORA e ORANDO têm autorização permanente, UMA geração por episódio e só com pré-voz OK; HISTÓRIAS DA BÍBLIA é decisão aberta (docs/01) e vídeo longo exige perguntar; sem vidIQ; chat só do VERBO NO CHÃO.
 
 - SINCRONIA (ordem do dono 09/12, trava permanente): as 4 redes sempre com os mesmos posts, ordem e horarios, sem pular numeracao; conferir status real em cada rede apos cada postagem (ver docs/02_TRAVAS_E_LICOES.md).
 

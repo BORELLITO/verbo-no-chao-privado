@@ -14,3 +14,4 @@ Só encanamento. Mudança aqui afeta os três motores: gerar a prévia dos exemp
 - v8 (2026-12-24): Legenda volta a posicao e ao tamanho oficiais (76 px, base em y 1344), pedido do dono por causa dos icones dos apps
 - v9 (2026-12-24): Mede tiras que passam sob os icones da direita (x 930 abaixo de y 800)
 - v10 (2026-12-24): Logo clara ou escura conforme a paleta do episodio
+- v11 (2026-12-24): Capa dos motores passa por portao de legibilidade medido na imagem pronta (contraste da letra e tamanho do titulo)

@@ -65,7 +65,7 @@ def etapas(ep, root=R):
     r = []; add = lambda n, erros, quem, cmd: r.append((n, FALTA if erros else OK, "; ".join(erros[:3]) if erros else "", quem, cmd))
     f = root / f"episodes/{ep}.json"; nm = nome(ep, root); cfg = ler(f) if f.exists() else None
     add("1 cadastro e roteiro", ([] if nm and "(provisorio)" not in nm else ["sem numero oficial em contracts/vnc_numeracao_v1.json"]) + ([] if cfg else [f"falta episodes/{ep}.json"]) + ([] if not cfg or len(cfg["scenes"]) == 12 else ["o roteiro precisa de 12 cenas"]),
-        "IA", "copiar episodes/_MODELO_EPISODIO.json; regras em docs/05 e docs/09")
+        "IA", f"1) por {ep} em contracts/vnc_numeracao_v1.json (quadro, numero, titulo final, referencia) e rodar python -m agents.vnc_naming doc --write; 2) copiar episodes/_MODELO_EPISODIO.json para episodes/{ep}.json e escrever as 12 cenas; regras em docs/05 e docs/09")
     if not (nm and cfg) or "(provisorio)" in nm: return r
     lib = not nm.startswith("HIST"); voz = root / f"assets/voice/{ep}.mp3"; pronta = voz.exists() and cfg.get("audio_sha256") == sha(voz)
     if pronta and nm.startswith("HIST"): r.append(("2 teologia e revisao", NV, "narracao anterior ao fluxo atual; os textos de HISTORIAS tem regra propria (docs/05)", "-", "-"))
@@ -95,6 +95,8 @@ def proximo(es):
 
 
 def painel(ep, root=R):
+    g = registro(ep, root)
+    if g.get("estado") == "CANCELADA": return f"== {nome(ep, root) or ep} (id interno {ep}) ==\nCANCELADA: {'; '.join(g.get('motivos', []))}\n\nPROXIMO PASSO: nenhum\nQUEM: DONO decide se reabre\nCOMO: python tools/vnc_producao.py retomar {ep}"
     es = etapas(ep, root); p = proximo(es); L = [f"== {nome(ep, root) or ep} (id interno {ep}) =="]
     L += [f"[{s:^14}] {n}" + (f" — {d}" if d else "") for n, s, d, _, _ in es]
     L += ["", f"PROXIMO PASSO: {p[0][2:]}", f"QUEM: {p[3]}", f"COMO: {p[4]}"] if p else ["", "Nada a fazer na linha. Postagem: docs/18 (so com liberacao do dono)."]
@@ -106,13 +108,18 @@ def resumo(root=R):
     for f in sorted((root / "contracts").glob("arte_E*.json")):
         ep = f.stem[5:]
         if ler(f).get("motor") and nome(ep, root): p = proximo(etapas(ep, root)); L.append(f"{ep}  {nome(ep, root)}  ->  {p[0][2:] if p else 'nada a fazer na linha (docs/01)'}")
+    for f in sorted((root / "data/linha").glob("E*.json")):   # aberto e ainda sem plano: tambem aparece
+        ep = f.stem
+        if ler(f).get("estado") == "EM_CRIACAO" and not (root / f"contracts/arte_{ep}.json").exists(): p = proximo(etapas(ep, root)); L.append(f"{ep}  {nome(ep, root)}  ->  {p[0][2:]}  [EM CRIACAO]")
     return "\n".join(L)
 
 
 def pacote(ep, root=R):
     """Contexto completo numa colagem so. Le os arquivos vigentes na hora: nao existe copia para envelhecer."""
     from motores import travas as T
-    n = ler(root / "contracts/vnc_numeracao_v1.json"); x = next(x for x in n["episodios"] if x["id"] == ep); q = n["quadros"][x["quadro"]]["curto"].upper()
+    n = ler(root / "contracts/vnc_numeracao_v1.json"); x = next((x for x in n["episodios"] if x["id"] == ep), None)
+    if not x or not (root / f"episodes/{ep}.json").exists(): raise SystemExit("o pacote do plano so existe depois do cadastro e do roteiro.\n" + painel(ep, root))
+    q = n["quadros"][x["quadro"]]["curto"].upper()
     m = next(k for k, v in T.MOTORES.items() if v == q); cfg = ler(root / f"episodes/{ep}.json")
     ant = T.anteriores({"motor": m, "episode": ep}, root); bloco = lambda t, c: f"\n\n######## {t}\n{c}"; txt = lambda p: (root / p).read_text(encoding="utf8")
     s = f"""TAREFA: escrever contracts/arte_{ep}.json, o plano de montagem de {nome(ep, root)}, no motor `{m}`.
