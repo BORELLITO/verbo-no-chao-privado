@@ -53,6 +53,9 @@ class Pagina:
         for l in tempos["legendas"]:
             w = tempos["palavras"][l["i0"]:l["i1"]]; r = s.g.evaluate("t=>{quadro(t);const e=document.getElementById('leg');if(!e.innerText.trim())return null;const r=document.createRange();r.selectNodeContents(e);const b=r.getBoundingClientRect();return [b.left,b.right,b.bottom,b.height/parseFloat(getComputedStyle(e).lineHeight),e.innerText]}", (w[0]["ini"] + w[-1]["fim"]) / 2)
             if r and (r[0] < 130 or r[1] > 950 or r[2] > 1352 or r[3] > 2.6): e.append(f"legenda fora da area segura: {r[4]!r} (base {r[2]:.0f}, linhas {r[3]:.1f})")
+            for x in s.g.evaluate("t=>{quadro(t);return [...document.querySelectorAll('.tira .tx')].filter(q=>+q.parentElement.style.opacity>.9).map(q=>{const r=document.createRange();r.selectNodeContents(q);const b=r.getBoundingClientRect();return [b.left,b.right,b.bottom,q.innerText]}).filter(b=>b[0]>0&&b[0]<1080&&b[1]>930&&b[2]>800&&b[2]<1920)}", w[-1]["fim"]):
+                m = f"tira passa sob os icones da direita: {x[3]!r} (vai ate x {x[1]:.0f}, limite 930)"
+                if not any(x[3] in y for y in e): e.append(m)
         s.checar(); return e
     def fim(s): s.b.close(); s.pw.stop()
 

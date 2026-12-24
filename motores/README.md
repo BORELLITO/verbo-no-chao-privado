@@ -30,6 +30,7 @@
 - **Desenho real nos testes:** `tests/test_motores_render.py` abre os três motores no Chrome a cada push.
 - Tempo sempre por palavra falada (`"S04:amor"`), nunca em segundos escritos à mão.
 - **Posição oficial da legenda (dono, 24/12/2026), igual nos três motores:** 76 px, entrelinha 107, base em y 1344 (576 px de baixo), como nos Shorts antigos, por causa dos ícones dos apps. Fica só em `nucleo.css`; nenhum motor redefine posição ou tamanho. No FORA, tiras e etiquetas terminam até y 1128 e a página do versículo até ~1390.
+- **Ícones da direita (24/12/2026):** abaixo de y 800, nenhum texto passa de x 930, nem legenda nem tira (no plano, borda da tira até x 890, por causa do zoom). A montagem mede e avisa.
 - Nada importante nos 380 px de baixo; logo oficial 210 px, y 105, 80%, nada fixo por baixo dela.
 - Atkinson na narração; serifada só para texto bíblico. Karaokê só na palavra falada.
 - `variacao` obrigatória: objeto-símbolo, abertura, transição e virada próprios de cada episódio (política de conteúdo inautêntico do YouTube).

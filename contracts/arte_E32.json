@@ -263,12 +263,13 @@
      "texto": "VIDA",
      "y": 764,
      "em": "S01:vida",
-     "dx": -270,
+     "x": 100,
      "rot": -3,
      "desce": {
       "em": "S09+0.1",
       "dy": 104
-     }
+     },
+     "fs": 86
     },
     {
      "e": "tira",
@@ -276,12 +277,13 @@
      "texto": "EM ABUNDÂNCIA",
      "y": 868,
      "em": "S01:em",
-     "dx": 30,
+     "x": 44,
      "rot": 1.6,
      "desce": {
       "em": "S09+0.2",
       "dy": 104
-     }
+     },
+     "fs": 81
     },
     {
      "e": "tira",
@@ -289,9 +291,10 @@
      "texto": "= CONTA CHEIA?",
      "y": 972,
      "em": "S01:conta",
-     "dx": -20,
+     "x": 36,
      "rot": -1.4,
-     "sai": "S08:saldo@fim"
+     "sai": "S08:saldo@fim",
+     "fs": 84
     },
     {
      "e": "caneta",
@@ -344,12 +347,12 @@
      "e": "tira",
      "id": "b1",
      "texto": "O LADRÃO",
-     "y": 893,
+     "y": 890,
      "em": "S02:ladrão",
-     "dx": -225,
+     "x": 83,
      "rot": -2,
      "z": 42,
-     "fs": 76
+     "fs": 62
     },
     {
      "e": "tira",
@@ -357,11 +360,11 @@
      "texto": "O PASTOR",
      "y": 748,
      "em": "S02:Pastor",
-     "dx": 215,
+     "x": 457,
      "rot": 1.8,
      "z": 43,
-     "fs": 76,
-     "cor": "laranja"
+     "cor": "laranja",
+     "fs": 62
     }
    ]
   },
@@ -437,8 +440,9 @@
      "texto": "A PORTA",
      "y": 890,
      "em": "S04:porta",
-     "dx": -190,
-     "rot": -2.2
+     "x": 89,
+     "rot": -2.2,
+     "fs": 86
     },
     {
      "e": "tira",
@@ -446,9 +450,10 @@
      "texto": "PASTAGEM",
      "y": 986,
      "em": "S04:pastagem",
-     "dx": 110,
+     "x": 288,
      "rot": 1.5,
-     "cor": "laranja"
+     "cor": "laranja",
+     "fs": 86
     }
    ]
   },
@@ -477,10 +482,10 @@
      "texto": "O BOM PASTOR",
      "y": 878,
      "em": "S05:bom",
-     "dx": 0,
+     "x": 35,
      "rot": -1.8,
-     "fs": 96,
-     "cor": "laranja"
+     "cor": "laranja",
+     "fs": 92
     },
     {
      "e": "etiqueta",
@@ -518,10 +523,10 @@
      "texto": "DÁ A VIDA",
      "y": 862,
      "em": "S06:dá",
-     "dx": -40,
+     "x": 151,
      "rot": -2.2,
-     "fs": 106,
-     "cor": "laranja"
+     "cor": "laranja",
+     "fs": 106
     },
     {
      "e": "tira",
@@ -529,7 +534,7 @@
      "texto": "PELAS OVELHAS",
      "y": 1006,
      "em": "S06:pelas",
-     "dx": 40,
+     "x": 112,
      "rot": 1.4,
      "fs": 76
     },
@@ -556,12 +561,12 @@
      "e": "tira",
      "id": "b3",
      "texto": "TIRA",
-     "y": 996,
+     "y": 978,
      "em": "S07:tira",
-     "dx": -225,
+     "x": 177,
      "rot": 1.8,
      "z": 44,
-     "fs": 76
+     "fs": 62
     },
     {
      "e": "caneta",
@@ -574,13 +579,13 @@
      "e": "tira",
      "id": "b4",
      "texto": "PROTEGE",
-     "y": 850,
+     "y": 838,
      "em": "S07:protege",
-     "dx": 235,
+     "x": 475,
      "rot": -1.6,
      "z": 45,
-     "fs": 76,
-     "cor": "laranja"
+     "cor": "laranja",
+     "fs": 62
     },
     {
      "e": "caneta",
@@ -627,21 +632,21 @@
      "texto": "EU VIM PARA QUE TENHAM",
      "y": 766,
      "em": "S09:Jesus",
-     "dx": 0,
+     "x": 42,
      "rot": -1.4,
-     "fs": 62,
-     "cor": "laranja"
+     "cor": "laranja",
+     "fs": 51
     },
     {
      "e": "tira",
      "id": "t5",
      "texto": "E A TENHAM",
-     "y": 874,
+     "y": 878,
      "em": "S09:dar",
-     "dx": 195,
+     "x": 373,
      "rot": 1.2,
-     "fs": 68,
-     "cor": "laranja"
+     "cor": "laranja",
+     "fs": 62
     }
    ]
   },
@@ -670,8 +675,9 @@
      "texto": "MÊS APERTADO",
      "y": 885,
      "em": "S10:mês",
-     "dx": -30,
-     "rot": -1.8
+     "x": 62,
+     "rot": -1.8,
+     "fs": 86
     },
     {
      "e": "tira",
@@ -679,7 +685,7 @@
      "texto": "E O TEXTO PESOU",
      "y": 986,
      "em": "S10:pesado",
-     "dx": 30,
+     "x": 106,
      "rot": 1.4,
      "fs": 70
     }
@@ -710,7 +716,7 @@
      "texto": "A CONTA",
      "y": 818,
      "em": "S11:conta",
-     "dx": -200,
+     "x": 103,
      "rot": -2,
      "fs": 74
     },
@@ -720,7 +726,7 @@
      "texto": "NÃO MEDE",
      "y": 910,
      "em": "S11:não",
-     "dx": 100,
+     "x": 367,
      "rot": 1.5,
      "fs": 74
     },
@@ -736,10 +742,10 @@
      "texto": "O CUIDADO DO PASTOR",
      "y": 1000,
      "em": "S11:cuidado",
-     "dx": 0,
+     "x": 37,
      "rot": -1.2,
-     "fs": 66,
-     "cor": "laranja"
+     "cor": "laranja",
+     "fs": 60
     }
    ]
   },
@@ -768,7 +774,7 @@
      "texto": "O QUE ACUMULA",
      "y": 878,
      "em": "S12:acumula",
-     "dx": -60,
+     "x": 53,
      "rot": -1.8,
      "fs": 80
     },
@@ -784,10 +790,10 @@
      "texto": "QUEM A GENTE SEGUE",
      "y": 984,
      "em": "S12:quem",
-     "dx": 0,
+     "x": 37,
      "rot": 1.4,
-     "fs": 72,
-     "cor": "laranja"
+     "cor": "laranja",
+     "fs": 61
     },
     {
      "e": "caneta",
