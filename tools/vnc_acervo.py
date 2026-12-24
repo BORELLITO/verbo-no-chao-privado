@@ -37,7 +37,9 @@ def api(**k):
 
 
 def buscar(termo):
-    if termo.startswith("cat:"): return api(generator="categorymembers", gcmtitle="Category:" + termo[4:], gcmtype="file", gcmlimit=60)
+    if termo.startswith("cat:"):   # a categoria e as filhas dela (as pinturas costumam estar um nivel abaixo)
+        r = json.loads(urllib.request.urlopen(urllib.request.Request("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({"action": "query", "format": "json", "list": "categorymembers", "cmtitle": "Category:" + termo[4:], "cmtype": "subcat", "cmlimit": 40}), headers=UA), timeout=60).read())
+        return [p for c in ["Category:" + termo[4:]] + [x["title"] for x in (r.get("query") or {}).get("categorymembers", []) if not RUIM.search(x["title"])][:25] for p in api(generator="categorymembers", gcmtitle=c, gcmtype="file", gcmlimit=50)]
     return sorted(api(generator="search", gsrsearch=f"filetype:bitmap {termo}", gsrnamespace=6, gsrlimit=40), key=lambda p: p.get("index", 99))
 
 
@@ -46,11 +48,13 @@ def main(cfg):
     ja = usadas(); si = 0
     for tema, termos in cfg["buscas"].items():
         vistos, ok = set(), []
-        por = [buscar(t) for t in termos]; ordem = [l[i] for i in range(60) for l in por if i < len(l)]   # intercala as buscas: nenhuma domina a prancha
+        por = [buscar(t) for t in termos]; ordem = [l[i] for i in range(max(map(len, por), default=0)) for l in por if i < len(l)]   # intercala as buscas: nenhuma domina a prancha
         for p in ordem:
             if p["title"] in vistos: continue
             vistos.add(p["title"])
-            if serve(p, ja)[0]: ok.append(p)
+            s, por_que = serve(p, ja, cfg.get("minimo", 1000))
+            if s: ok.append(p)
+            else: print("VNC_ACERVO_FORA", tema, por_que, "|", p["title"][5:120])
             if len(ok) >= cfg.get("por_tema", 36): break
         tiles = []
         for n, p in enumerate(ok, 1):
