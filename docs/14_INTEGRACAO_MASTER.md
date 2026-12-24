@@ -26,20 +26,20 @@
 2. (feito em 23/12) Instruções do projeto no claude.ai trocadas pelo docs/17.
 3. FEITO em 23/12 ("continua integrando"): reforço do Instagram de 13/12 (docs/15 e 16) e Histórias V3 (`series/`). Testados por código; nenhuma publicação real foi feita com eles.
 
-## Grade 24–30/12 APROVADA pelo dono em 23/12 10:27 (BRT, mesmo horário nas 4 redes)
-Aprovar a grade NÃO libera agendar nem publicar. Nestes 7 dias vale a tabela (no lugar dos horários fixos do contrato).
+## Grade 28/12 a 03/01 (pedido do dono em 24/12/2026 18:52; mesmo horário nas 4 redes)
+Fonte única: `data/grade_atual.json`. Ver a situação na hora: `python tools/vnc_producao.py grade`. Substitui a de 24–30/12, que venceu sem postagem. Estar na grade NÃO libera postar.
 
 | Dia | Fora do Contexto | Dores da Vida | Histórias da Bíblia |
 |---|---|---|---|
-| 24/12 | 11:55 | 18:50 | 21:54 |
-| 25/12 | 12:45 | 19:32 | 22:40 |
-| 26/12 | 11:53 | 18:38 | 22:06 |
-| 27/12 | 12:59 | 19:21 | 21:43 |
-| 28/12 | 13:20 | 19:43 | 22:29 |
-| 29/12 | 12:42 | 19:25 | 21:46 |
-| 30/12 | 12:10 | 18:10 | 22:08 |
-Janelas: FORA 11:40–13:20, DORES 18:10–19:50, Histórias 20:50–22:40. Sorteio: `python tools/vnc_grade_random.py 2026-12-24`.
-Base: `data/tiktok_leitura_20261223.csv` (parcial, só TikTok, amostra pequena) e estudos gerais. Reavaliar com 2 semanas de dados.
+| 28/12 seg | 13:02 · 15 VIDA EM ABUNDÂNCIA | 18:24 · 18 DEUS CUIDA DE VOCÊ | 22:20 · 4 PEDRO NEGOU JESUS |
+| 29/12 ter | 11:53 · 16 EIS QUE ESTOU À PORTA | 19:05 · 19 DEUS É O NOSSO REFÚGIO | 21:49 · 5 DAVI E GOLIAS (a produzir) |
+| 30/12 qua | 12:30 · 17 RAIZ DE TODO MAL? | 18:15 · 20 O SENHOR É O MEU PASTOR | 22:14 · 6 A ARCA DE NOÉ (a produzir) |
+| 31/12 qui | 11:48 · 18 “FAZ A TUA PARTE QUE EU TE AJUDO” ESTÁ NA BÍBLIA? (a produzir) | 18:53 · 21 SE DEUS É POR NÓS (a produzir) | 22:40 · 7 MOISÉS E O MAR (a produzir) |
+| 01/01 sex | 12:55 · 19 OLHO POR OLHO (a produzir) | 19:44 · 22 NÃO SE PREOCUPE COM O AMANHÃ (a produzir) | 20:59 · 8 DANIEL NA COVA DOS LEÕES (a produzir) |
+| 02/01 sab | 12:10 · 20 A FÉ MOVE MONTANHAS (a produzir) | 18:56 · 23 DARÁ ORDEM AOS SEUS ANJOS (a produzir) | 21:22 · 9 JONAS (a produzir) |
+| 03/01 dom | 12:24 · 21 EU E A MINHA CASA (a produzir) | 19:38 · 24 O SENHOR É A MINHA LUZ (a produzir) | 22:31 · 10 O FILHO PRÓDIGO (a produzir) |
+Títulos "a produzir" são previstos: mudam se a revisão pedir. Janelas: FORA 11:40–13:20, DORES 18:10–19:50, Histórias 20:50–22:40. Sorteio: `python tools/vnc_grade_random.py 2026-12-28 --semente 2812`.
+**Como se posta (dono, 24/12 18:46 e 18:51):** nada fica agendado dentro das redes; na hora, o agente posta nas 4 e confere. O dono não posta nada.
 
 ## Instruções para qualquer assistente
 Ver `docs/17_INSTRUCOES_DO_PROJETO.md` (cópia das instruções do claude.ai, com os horários atualizados).

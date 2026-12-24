@@ -22,7 +22,7 @@ Não precisa ler os `docs/*.md` antigos (PHASE_*, PILOT_*, E01_* em `docs/arquiv
 
 ## O projeto em 8 linhas
 - Canal cristão de Shorts, 4 redes (YouTube Shorts, Instagram, TikTok, Facebook), mesma capa e rótulo de IA nas 4; se não ficar igual, não posta.
-- Grade 24–30/12: docs/14 (horários variados, 3 quadros). ORANDO fora. HISTÓRIA NO CHÃO é o longo, separado. Grade não autoriza postagem.
+- Grade vigente: `python tools/vnc_producao.py grade` e docs/14 (horários sorteados, 3 quadros). ORANDO fora. HISTÓRIA NO CHÃO é o longo, separado. Grade não autoriza postagem.
 - Planejamento: `tools/vnc_publisher.py --inicio AAAA-MM-DD --saida <pasta fora do repo>` (integrado em 23/12; nunca sobrescreve o pacote vivo). `publicacao/calendario_v1.csv` não é fila. Cruzar o estado de cada rede com a grade.
 - **Visual: um motor por quadro em `motores/`** (FORA `fora_mesa`, DORES `dores_luz`, HISTÓRIAS `historias_pintura`). Ler `motores/README.md` + INSTRUCOES + MEMORIA do motor antes do plano. O workflow recusa plano sem motor, repetido ou engessado.
 - Ao dono: sempre QUADRO + número + título (nunca E01…E19). O mapa de ids está em `EPISODIOS.md`.

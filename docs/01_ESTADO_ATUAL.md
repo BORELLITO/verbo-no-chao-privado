@@ -30,11 +30,12 @@ Execução de cada vídeo: `data/linha/<EP>.json`. Versões antigas: na lixeira 
 ## 4. Regras em vigor sobre redes
 - Não abrir Instagram nem Facebook, não rodar `vnc-instagram` nem `vnc-facebook` (nem probe) e não gerar chave nova até o dono liberar. IG_TOKEN: NÃO VERIFICADO desde a suspensão (em 19/12 ele caiu, erro 190/460).
 - As 4 redes sempre iguais. YouTube e TikTok pelo Chrome do PC do dono; Instagram e Facebook pela API.
-- Grade 24–30/12 (docs/14) está vencendo: refazer as datas antes de agendar.
+- Grade 28/12 a 03/01 montada em 24/12 (docs/14): 21 vídeos, 7 prontos e 14 a produzir (FORA 4, DORES 4, HISTÓRIAS 6). Ver: `python tools/vnc_producao.py grade`.
+- Decisão do dono (24/12): nada agendado dentro das redes; o agente posta na hora nas 4. A automação disso ainda NÃO foi construída.
 
 ## 5. Decisões abertas do dono
 1. Conta Meta: conferir aparelhos conectados e liberar nosso acesso.
-2. Grade nova e liberação da postagem dos 7 vídeos.
+2. Aprovar a grade de 28/12 a 03/01 e, depois, liberar a postagem.
 3. HISTÓRIAS DA BÍBLIA nas 4 redes ou só no YouTube.
 4. Voz ElevenLabs para HISTÓRIAS DA BÍBLIA (DORES, FORA e ORANDO já têm autorização permanente).
 5. YouTube tem 3 vídeos PRIVADOS no visual antigo (FORA 15, DORES 18, FORA 16): apagar e subir os novos.

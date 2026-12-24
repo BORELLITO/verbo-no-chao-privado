@@ -1,5 +1,6 @@
 """ENTRADA UNICA da producao (pessoa, IA ou GitHub usam a mesma). "Produza o proximo video" = iniciar + seguir o que `status` mandar.
   python tools/vnc_producao.py iniciar [--quadro FORA|DORES|HDB] [--tema "..."] [--referencia "Livro 1:2"] [--atmosfera drama] [--pedido ID]
+  python tools/vnc_producao.py grade              a grade da semana: dia, hora, video e situacao de cada um
   python tools/vnc_producao.py status [EP]        tudo, ou um: etapa, quem age, comando
   python tools/vnc_producao.py retomar EP         reabre se cancelada e diz o menor trabalho que falta
   python tools/vnc_producao.py cancelar EP "motivo"   nada mais dispara neste episodio; nada e apagado
@@ -118,16 +119,31 @@ def status(ep=None, root=R):
     q = proximo_quadro(root); p = proxima_pauta(q, root); return "\n".join(r + ["", f"Proxima pauta livre: {q} — {p['tema']} ({p['referencia'] or 'referencia a definir'})" if p else "Banco de pautas vazio"])
 
 
+def grade(root=R):
+    """[(quando, nome, situacao)] da grade vigente. PRONTO = aprovado pelo dono e guardado; o resto precisa ser produzido."""
+    n = _num(root)["quadros"]; r = []
+    for x in L.ler(root / "data/grade_atual.json")["itens"]:
+        g = L.registro(x["id"], root) if x.get("id") else {}
+        r.append((datetime.datetime.fromisoformat(x["quando"]), f"{n[x['quadro']]['curto'].upper()} {x['numero']} — {x['titulo']}", "POSTADO" if x.get("postado") else "PRONTO" if g.get("dono_aprovou") else "ESPERANDO O DONO ASSISTIR" if g.get("estado") == "PRONTO_PARA_ASSISTIR" else "EM PRODUCAO" if g else "A PRODUZIR"))
+    return r
+
+
+def painel_grade(root=R):
+    d = L.ler(root / "data/grade_atual.json"); r = grade(root); c = lambda s: sum(x[2] == s for x in r)
+    return "\n".join([f"{q:%d/%m %H:%M}  {n}  [{s}]" for q, n, s in r] + ["", f"{len(r)} videos | postados {c('POSTADO')} | prontos {c('PRONTO')} | a produzir {c('A PRODUZIR')}", "POSTAGEM: " + ("LIBERADA pelo dono" if d.get("postagem_liberada_pelo_dono") else "SUSPENSA (so o dono libera)")])
+
+
 def main(a=None):
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); s = p.add_subparsers(dest="c", required=True)
     i = s.add_parser("iniciar"); [i.add_argument(f"--{k}") for k in ("quadro", "tema", "referencia", "pedido")]; i.add_argument("--atmosfera", action="append", default=[])
     for k in ("retomar", "resultado"): s.add_parser(k).add_argument("ep")
     for k in ("status", "validar"): s.add_parser(k).add_argument("ep", nargs="?")
-    c = s.add_parser("cancelar"); c.add_argument("ep"); c.add_argument("motivo"); f = s.add_parser("refazer"); f.add_argument("ep"); f.add_argument("etapa", nargs="?", default="montagem", choices=["previa", "capa", "montagem"])
+    s.add_parser("grade"); c = s.add_parser("cancelar"); c.add_argument("ep"); c.add_argument("motivo"); f = s.add_parser("refazer"); f.add_argument("ep"); f.add_argument("etapa", nargs="?", default="montagem", choices=["previa", "capa", "montagem"])
     a = p.parse_args(a)
     if getattr(a, "ep", None) and not L.ep_valido(a.ep): sys.exit("episodio invalido (use o id interno, ex.: E37)")
     if a.c == "iniciar": ep, g, m = iniciar(quadro=a.quadro, tema=a.tema, referencia=a.referencia, atmosfera=a.atmosfera, pedido=a.pedido); print(m); print(json.dumps({k: g.get(k) for k in ("episodio", "estado", "solicitacao", "motor", "cadastro", "cor") if g.get(k)}, ensure_ascii=False, indent=1)); print(status(ep))
     elif a.c == "status": print(status(a.ep))
+    elif a.c == "grade": print(painel_grade())
     elif a.c == "retomar": md, run, por = retomar(a.ep); print(f"MODO: {md}" + (f" (video do run {run})" if run else "") + f"\nPOR QUE: {por}\n"); print(status(a.ep))
     elif a.c == "cancelar": cancelar(a.ep, a.motivo); print("cancelada; nada foi apagado. Se houver execucao rodando, pare em Actions > Cancel workflow"); print(status(a.ep))
     elif a.c == "refazer": print("armado:", refazer(a.ep, a.etapa))

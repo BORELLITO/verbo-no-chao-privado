@@ -137,3 +137,19 @@ class ArquivoReal(unittest.TestCase):   # T07: arquivo invalido nao vira aprovac
         d = Path(tempfile.mkdtemp()); v = d / "v.mp4"; subprocess.run([V._bin(), "-v", "error", "-y", "-f", "lavfi", "-i", "testsrc2=s=1080x1920:r=30:d=60", "-f", "lavfi", "-i", "sine=d=60", "-c:v", "libx264", "-preset", "ultrafast", "-pix_fmt", "yuv420p", "-c:a", "aac", "-movflags", "+faststart", str(v)], check=True)
         leg = [(1, 2, ["a"])]; er = lambda f: V.avaliar(V.medir(str(f)), leg)[0]; self.assertEqual(er(v), []); b = v.read_bytes()
         (d / "c.mp4").write_bytes(b[:len(b) // 2]); self.assertTrue(any("cortado" in e for e in er(d / "c.mp4")), er(d / "c.mp4")); (d / "z.mp4").write_bytes(b""); self.assertTrue(er(d / "z.mp4")); self.assertTrue(er(d / "nada.mp4"))
+
+
+class Grade(unittest.TestCase):   # pedido do dono em 24/12/2026: 7 dias, 1 video de cada quadro por dia, horarios sorteados
+    D = json.loads((R / "data/grade_atual.json").read_text(encoding="utf8"))
+    def test_um_de_cada_quadro_por_dia_em_ordem_e_dentro_da_janela(self):
+        from collections import defaultdict
+        from tools.vnc_grade_random import JANELAS
+        J = dict(zip(("FORA", "DORES", "HDB"), JANELAS.values())); dias = defaultdict(list); num = defaultdict(list)
+        for x in self.D["itens"]: q = datetime.datetime.fromisoformat(x["quando"]); dias[q.date()].append(x["quadro"]); num[x["quadro"]].append(x["numero"]); a, b = J[x["quadro"]]; self.assertTrue(a <= f"{q:%H:%M}" <= b, x); self.assertNotEqual(q.minute, 0)
+        self.assertEqual(len(dias), 7); self.assertTrue(all(sorted(v) == ["DORES", "FORA", "HDB"] for v in dias.values()))
+        for q, v in num.items(): self.assertEqual(v, list(range(v[0], v[0] + 7)), q)   # nunca pular numeracao
+    def test_so_aparece_pronto_o_que_o_dono_aprovou_e_postagem_comeca_suspensa(self):
+        for x, (_, _, s) in zip(self.D["itens"], P.grade()):
+            if s == "PRONTO": self.assertTrue(L.registro(x["id"])["dono_aprovou"])
+            if not x["id"]: self.assertEqual(s, "A PRODUZIR")
+        if not self.D["postagem_liberada_pelo_dono"]: self.assertIn("SUSPENSA", P.painel_grade())
