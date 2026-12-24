@@ -16,7 +16,7 @@
 | FORA DO CONTEXTO | `fora_mesa` v6 | Mesa de investigação; cor de fundo alterna (12 cores) | FORA 15 (papel), 16 (vinho), 17 (petróleo) |
 | DORES DA VIDA | `dores_luz` v12 | Uma luz: preto e branco com um ponto dourado | DORES 18, 19, 20 |
 | HISTÓRIAS DA BÍBLIA | `historias_pintura` v7 | Dentro da pintura | HISTÓRIAS 4 |
-Visual antigo (pintura em tela cheia, paisagem filmada): BLOQUEADO. Arquitetura, testes e manual: `docs/21_ARQUITETURA_V3.md`.
+Código, instruções e memória de cada um: `motores/`. Visual antigo (pintura em tela cheia, paisagem filmada): BLOQUEADO. Arquitetura, testes e manual: `docs/21_ARQUITETURA_V3.md`.
 
 ## 3. Vídeos (conferido no Drive em 24/12 18:35)
 | Quadro | Postados | No estoque, aprovados | Próximo número |
