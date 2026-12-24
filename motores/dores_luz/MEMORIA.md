@@ -26,3 +26,4 @@
 - v8 (2026-12-23): Profundidade: figura da frente em camada propria, luz por tras, raios
 - v9 (2026-12-23): Margem de fundo desfocada para por a pessoa ao lado da luz
 - v10 (2026-12-23): Margem com emenda mais larga e textura
+- v11 (2026-12-23): Recorte por silhueta: figura escura contra ceu claro (arvore, rocha, gente de costas)

@@ -3,6 +3,12 @@ import cv2, numpy as np
 from motores.nucleo import arte as A
 
 
+def silhueta(im, pol, lim):
+    """Recorte de figura escura contra ceu claro (arvore, rocha, gente de costas): dentro do contorno, so o que for mais escuro que lim. Guarda galho e cabelo, que o recorte comum perde."""
+    h, w = im.shape[:2]; z = np.zeros((h, w), np.uint8); cv2.fillPoly(z, [np.array([[x * w, y * h] for x, y in pol], np.int32)], 1)
+    l = cv2.GaussianBlur(im.astype(np.float32).max(2), (0, 0), max(.8, w / 1100)); return cv2.GaussianBlur(z.astype(np.float32), (0, 0), w / 90) * np.clip((lim - l) / 28 + .5, 0, 1)
+
+
 def margem(im, m):
     """Aumenta a pintura com a propria parede ou o proprio ceu, desfocados: [esq, topo, dir, base] em fracao do tamanho. Da espaco para por a pessoa ao lado da luz. So onde a borda e lisa."""
     h, w = im.shape[:2]; e, t, d, b = int(m[0] * w), int(m[1] * h), int(m[2] * w), int(m[3] * h); o = cv2.copyMakeBorder(im, t, b, e, d, cv2.BORDER_REPLICATE); s = max(8, w / 14)
@@ -28,7 +34,7 @@ def preparar(plano, obra_path, d):
         else:
             b = A.pb(im, hi=c.get("claro") or (236, 222, 214), g=c.get("gama", .95))
             if c.get("perto"):   # figura da frente em camada propria: anda mais que o fundo e fica na frente da luz
-                a = A.perto(im, c["perto"], c.get("macio", False)); c["arqs"]["n"] = f"{s}_n.png"; A.png(d / c["arqs"]["n"], b, a); b = A.fundo(b, a, 0)
+                a = silhueta(im, c["perto"], c["silhueta"]) if c.get("silhueta") else A.perto(im, c["perto"], c.get("macio", False)); c["arqs"]["n"] = f"{s}_n.png"; A.png(d / c["arqs"]["n"], b, a); b = A.fundo(b, a, 0)
             A.jpg(d / f, b)
             if c["tipo"] == "janela":   # so a area da fonte de luz ganha ouro: retangulo normalizado + claridade
                 x0, y0, x1, y1 = c["fonte"]; H, W = im.shape[:2]; l = im.astype(np.float32).max(2); w = np.zeros((H, W), np.float32); w[int(y0 * H):int(y1 * H), int(x0 * W):int(x1 * W)] = 1
