@@ -48,7 +48,14 @@ class Fumaca(unittest.TestCase):
         with mock.patch.multiple("motores.nucleo.arte", mascara=_mascara, _isnet_na_regiao=lambda *a: None): im, e = N.capa(plano, cfg, lambda i: self.t / "o.jpg")
         self.assertEqual((im.size, e), ((1080, 1920), []))
 
-    def test_fora(self): self.rodar(ler(R / "contracts/arte_E37.json"), ler(R / "contracts/tempos_E37.json")); self.capa(ler(R / "contracts/arte_E37.json"), ler(R / "episodes/E37.json"))
+    def test_fora(self):   # referencia: E32, o primeiro com a legenda oficial e as tiras fora dos icones (o E37 e anterior a regra)
+        from tools.vnc_motor_previa import tempos
+        self.rodar(ler(R / "contracts/arte_E32.json"), tempos("E32")); self.capa(ler(R / "contracts/arte_E32.json"), ler(R / "episodes/E32.json"))
+
+    def test_fora_tira_sob_icones_reprova(self):
+        from tools.vnc_motor_previa import tempos
+        p = ler(R / "contracts/arte_E32.json"); next(e for e in p["cenas"]["S06"]["elementos"] if e["e"] == "tira")["x"] = 420
+        with self.assertRaisesRegex(AssertionError, "icones da direita"): self.rodar(p, tempos("E32"))
 
     def test_dores_todas_as_entradas(self):
         p, t = ler(M / "dores_luz/exemplo.json"), ler(M / "dores_luz/exemplo_tempos.json")

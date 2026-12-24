@@ -26,7 +26,7 @@
 
 ## 5. Decisões abertas do dono
 1. HISTÓRIAS DA BÍBLIA nas 4 redes ou só no YouTube.
-2. Visual antigo no estoque: FORA 15 (VIDA EM ABUNDÂNCIA) MONTADO E CONFERIDO no visual novo (run 51618166097, 65 s, -18,1 LUFS), aguardando o dono assistir; o Drive ainda tem a versão antiga. Falta a decisão sobre FORA 16.
+2. Visual antigo no estoque: FORA 15 (VIDA EM ABUNDÂNCIA) MONTADO E CONFERIDO no visual novo (run 51624457779, tiras fora dos ícones da direita, posição aprovada pelo dono em imagem 24/12 13:20; 65 s, -18,1 LUFS), aguardando o dono assistir; o Drive ainda tem a versão antiga. Falta a decisão sobre FORA 16.
 2b. Legenda (dono, 24/12): mesma posição e tamanho dos Shorts antigos; corrigida nos três motores. FORA 17, DORES 18, 19, 20 e HISTÓRIAS DA BÍBLIA 4 foram montados ANTES, com a legenda ~150 px mais baixa: remontar antes de postar (sem crédito), com ok do dono. No FORA 17 também recompor as tiras (terminar até y 1128).
 3. Voz ElevenLabs para HISTÓRIAS DA BÍBLIA: a autorização permanente cita DORES, FORA e ORANDO.
 
