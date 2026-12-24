@@ -128,3 +128,12 @@ class Workflow(unittest.TestCase):
     def test_escuta_e_ficha_no_portao(self): self.assertIn("tools/vnc_ouvir.py", self.W); self.assertIn("tools/vnc_ficha.py", self.W)
     def test_drive_guarda_a_capa_assistida(self): self.assertLess(self.D.index("test -s art/arte/capa.jpg"), self.D.index("python -m agents.vnc_cover"))
     def test_tema_do_botao_nao_vira_comando(self): self.assertIn('--tema "$TEMA"', self.W); self.assertNotIn("${{ inputs.tema }}\"", self.W)
+
+
+class ArquivoReal(unittest.TestCase):   # T07: arquivo invalido nao vira aprovacao (24/12/2026: um video cortado pela metade passava)
+    def test_inteiro_passa_cortado_ausente_e_vazio_reprovam(self):
+        import subprocess
+        from tools import vnc_conferir as V
+        d = Path(tempfile.mkdtemp()); v = d / "v.mp4"; subprocess.run([V._bin(), "-v", "error", "-y", "-f", "lavfi", "-i", "testsrc2=s=1080x1920:r=30:d=60", "-f", "lavfi", "-i", "sine=d=60", "-c:v", "libx264", "-preset", "ultrafast", "-pix_fmt", "yuv420p", "-c:a", "aac", "-movflags", "+faststart", str(v)], check=True)
+        leg = [(1, 2, ["a"])]; er = lambda f: V.avaliar(V.medir(str(f)), leg)[0]; self.assertEqual(er(v), []); b = v.read_bytes()
+        (d / "c.mp4").write_bytes(b[:len(b) // 2]); self.assertTrue(any("cortado" in e for e in er(d / "c.mp4")), er(d / "c.mp4")); (d / "z.mp4").write_bytes(b""); self.assertTrue(er(d / "z.mp4")); self.assertTrue(er(d / "nada.mp4"))
