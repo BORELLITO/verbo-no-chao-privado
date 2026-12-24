@@ -14,3 +14,4 @@
 ## Versões
 - v1 (2026-12-23): Primeira versão, a partir do modelo aprovado pelo dono em 23/12/2026
 - v2 (2026-12-23): Capa no estilo da mesa (capa.py); a capa antiga escura não combinava com o vídeo
+- v3 (2026-12-24): Capa aceita deslocamento proprio das tiras do titulo (titulo comprido saia da area segura)

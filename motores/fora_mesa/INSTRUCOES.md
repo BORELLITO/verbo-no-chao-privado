@@ -22,6 +22,8 @@
 
 `em` aceita `"S05:pão"`, `"S05-0.4"`, `"S12:comando@fim"`. Câmera: `zoom [início, fim]`, `giro`, `foco`.
 
+**Entrada das peças:** ao trocar de estação, a peça nova entra pelo lado OPOSTO ao da estação anterior (`de`: esq/dir/cima/baixo), senão cruza a cena que ainda está na tela. **Capa:** título comprido se ajusta com `capa_motor: {"dx": [-90, 0]}`.
+
 ## Não repetir
 Mudar a cada episódio o caminho das estações, o gesto da caneta, a peça que abre e o que cai na virada. A trava compara com os episódios anteriores do quadro.
 
