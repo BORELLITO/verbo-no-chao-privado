@@ -47,13 +47,6 @@
    "autor": "Ateliê francês, séc. XIII",
    "lic": "Public domain"
   },
-  "E39-riacho": {
-   "fonte": "Wikimedia Commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_art_Bible,_comprising_the_Old_and_new_Testaments_-_with_numerous_illustrations_(1896)_(14596205827).jpg?width=3000",
-   "titulo": "Davi escolhe as pedras (The Art Bible, 1896)",
-   "autor": "autor não identificado",
-   "lic": "No restrictions"
-  },
   "E39-jordaens": {
    "fonte": "Wikimedia Commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob_Jordaens_the_elder_-_David_and_Goliath_-_Google_Art_Project.jpg?width=3000",
@@ -109,13 +102,6 @@
    "titulo": "Davi",
    "autor": "Artemisia Gentileschi",
    "lic": "Public domain"
-  },
-  "E39-riacho2": {
-   "fonte": "Wikimedia Commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Delightful_stories%3B_or,_Home_talks_out_of_the_Wonderful_book.._(1888)_(14770679264).jpg?width=3000",
-   "titulo": "Davi escolhe as pedras (Delightful Stories, 1888)",
-   "autor": "autor não identificado",
-   "lic": "No restrictions"
   }
  },
  "cenas": {
@@ -221,24 +207,26 @@
      2.3
     ]
    ],
-   "saida": "fusao"
+   "saida": "fusao",
+   "grupo": "folio28"
   },
   "S07": {
    "tipo": "passeio",
-   "obra": "E39-riacho",
+   "obra": "E39-morgan28",
    "pontos": [
     [
-     0.5,
+     0.72,
      0.4,
-     1.35
+     2.3
     ],
     [
-     0.45,
-     0.6,
-     1.15
+     0.72,
+     0.68,
+     2.5
     ]
    ],
-   "saida": "fusao"
+   "saida": "fusao",
+   "grupo": "folio28"
   },
   "S08": {
    "tipo": "passeio",

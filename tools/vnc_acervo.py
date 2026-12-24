@@ -5,7 +5,7 @@ A prancha serve para ESCOLHER; o plano ainda precisa conferir assunto, enquadram
 import base64, io, json, re, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 R = Path(__file__).resolve().parents[1]; UA = {"User-Agent": "VerboNoChao/1.0 (https://github.com/BORELLITO/verbo-no-chao-privado) acervo"}
-LIVRE = re.compile(r"^(public domain|cc0|pd\b|no restrictions)", re.I)
+LIVRE = re.compile(r"^(public domain|cc0|pd\b)", re.I)
 RUIM = re.compile(r"statue|sculpture|stained|tapestr|relief|coin|stamp|mosaic|icon\b|photograph of|\.(svg|gif|pdf|djvu|tiff?)$", re.I)
 
 
