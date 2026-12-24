@@ -102,6 +102,10 @@ class Integracao(unittest.TestCase):
         from agents.e01_v2_caption_pipeline import fim_de_frase as f
         self.assertTrue(f("conheço.”") and f("noite.") and f("aqui?")); self.assertFalse(f("depois,") or f("“Não"))
 
+    def test_versiculo_comeca_em_legenda_propria(self):
+        from agents.e01_v2_caption_pipeline import abre_versiculo as v
+        self.assertTrue(v("assim:", "Lançando")); self.assertFalse(v("Pedro:", "ele") or v("sete,", "Diz"))
+
     def test_episodio_novo_nao_reprova_o_antigo(self):
         import shutil, tempfile
         with tempfile.TemporaryDirectory() as d:

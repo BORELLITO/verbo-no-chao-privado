@@ -316,6 +316,11 @@ def fim_de_frase(t: str) -> bool:
     return t.rstrip("”’\"')»")[-1:] in tuple(".?!")
 
 
+def abre_versiculo(a: str, b: str) -> bool:
+    """Dois-pontos seguidos de maiuscula: comeca a citacao, que ganha legenda propria (e a letra serifada inteira)."""
+    return a.endswith(":") and b[:1].isupper()
+
+
 def cue_lines(words: list[dict[str, Any]]) -> list[str]:
     layout = _split([w["text"] for w in words])
     check(layout is not None, "caption:more_than_two_lines")
@@ -397,6 +402,8 @@ def _make_cues(words: list[dict[str, Any]],
                 continue
             if any(fim_de_frase(w["text"]) for w in group[:-1]):
                 continue          # a caption never spans two sentences
+            if any(abre_versiculo(a["text"], b["text"]) for a, b in zip(group, group[1:])):
+                continue          # "diz assim: Lancando...": the verse starts its own caption
             if group[-1]["end"] - group[0]["start"] > MAX_CUE_DURATION:
                 continue
             if _split([w["text"] for w in group]) is None:
