@@ -144,7 +144,9 @@ def doc(root=ROOT):
         out += [f"## {qi['nome']}", "", "| Nº | Título | Referência | id interno |", "|---|---|---|---|"]
         for e in sorted((x for x in reg["episodios"] if x["quadro"] == q), key=lambda x: x["numero"]):
             out.append(f"| {rotulo(e['id'], root)} | {e['titulo']} | {e['referencia']} | {e['id']} |")
-        out += ["", f"Próximo: {qi['curto'].upper()} {next_number(q, root)} (horário fixo {qi['horario']} BRT)", ""]
+        n = next_number(q, root); pf = root / "data/pautas.json"; res = json.loads(pf.read_text(encoding="utf8")).get("numeros_reservados", {}).get(q, {}) if pf.exists() else {}; nota = ""
+        while str(n) in res: nota += f"; o {n} está reservado: {res[str(n)]}"; n += 1
+        out += ["", f"Próximo: {qi['curto'].upper()} {n} (horários: docs/14{nota})", ""]
     out += ["## Padrão de nomes no Drive", "", "`VERBO NO CHÃO / QUADRO - <NOME> / <QUADRO> <N> - <TÍTULO> /` (ex.: `DORES DA VIDA 4 - ESPERANÇA ENTRE RUÍNAS`) com `<mesmo nome>.mp4`, `.srt`, ` - CAPA.jpg` e ` - LEGENDAS DE POSTAGEM.txt`. Capa: kicker `<QUADRO> · EPISÓDIO <N>` sem zero à esquerda. Horário fixo: 13:00 FORA DO CONTEXTO, 18:30 DORES DA VIDA.", ""]
     return "\n".join(out)
 

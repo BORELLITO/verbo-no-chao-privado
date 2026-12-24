@@ -29,7 +29,7 @@ O **id interno** (`E01`…) é só a chave estável de arquivos, hashes e regist
 | DORES DA VIDA 19 | DEUS É O NOSSO REFÚGIO | Salmos 46:1 | E34 |
 | DORES DA VIDA 20 | O SENHOR É O MEU PASTOR | Salmos 23:1 | E36 |
 
-Próximo: DORES DA VIDA 21 (horário fixo 18:30 BRT)
+Próximo: DORES DA VIDA 21 (horários: docs/14)
 
 ## QUADRO - FORA DO CONTEXTO
 
@@ -53,7 +53,7 @@ Próximo: DORES DA VIDA 21 (horário fixo 18:30 BRT)
 | FORA DO CONTEXTO 16 | EIS QUE ESTOU À PORTA | Apocalipse 3:20 | E35 |
 | FORA DO CONTEXTO 17 | RAIZ DE TODO MAL? | 1 Timóteo 6:10 | E37 |
 
-Próximo: FORA DO CONTEXTO 18 (horário fixo 13:00 BRT)
+Próximo: FORA DO CONTEXTO 18 (horários: docs/14)
 
 ## QUADRO - HISTÓRIAS DA BÍBLIA
 
@@ -61,7 +61,7 @@ Próximo: FORA DO CONTEXTO 18 (horário fixo 13:00 BRT)
 |---|---|---|---|
 | HISTÓRIAS DA BÍBLIA 4 | PEDRO NEGOU JESUS | Lucas 22:54-62 | E38 |
 
-Próximo: HISTÓRIAS DA BÍBLIA 5 (horário fixo 22:00 BRT)
+Próximo: HISTÓRIAS DA BÍBLIA 6 (horários: docs/14; o 5 está reservado: DAVI E GOLIAS: roteiro V4 no Drive (17 a 20/12/2026), ainda sem cadastro nem video)
 
 ## Padrão de nomes no Drive
 
