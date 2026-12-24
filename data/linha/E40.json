@@ -1,12 +1,4 @@
 {
- "episodio": "E40",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "8040cc519365",
-  "quando": "2026-12-24T23:31Z",
-  "tema_informado": true
- },
- "motor": "historias_pintura",
  "cadastro": {
   "quadro": "HDB",
   "numero": 6,
@@ -18,7 +10,51 @@
   ],
   "familiaridade": "HIPÓTESE editorial, sem métrica"
  },
+ "solicitacao": {
+  "id": "8040cc519365",
+  "quando": "2026-12-24T23:31Z",
+  "tema_informado": true
+ },
+ "episodio": "E40",
+ "nome": "HISTÓRIAS DA BÍBLIA 6 — A ARCA DE NOÉ",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
  "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "51688294829",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "51ec9863f6ef0521678d314169246a782837f372adf558cbb8140d9aff548acf",
+  "voz": "fa1cd1383b494a7d1dd005feea6e3db03b5a634fea54e2f2ad397d9fdf85ea43",
+  "plano": "022063a9d2290a0dbfcedde2544eca61609d56e0cfd9abf3b7c16f6b57c24968",
+  "capa": "0d76e79aac7f12b5528a6a822bf5e7b7792ec1805dcc2af1f427bf0a9a95b229"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "historias_pintura": 7,
+  "commit": "b3e64839dec7"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "51688294829",
+   "quando": "2026-12-24T23:56Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "51688294829",
+   "quando": "2026-12-24T23:56Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "51688294829",
+   "quando": "2026-12-24T23:56Z"
+  }
+ },
+ "quando": "2026-12-24T23:56Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
