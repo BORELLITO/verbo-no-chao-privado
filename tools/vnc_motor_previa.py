@@ -38,5 +38,5 @@ if __name__ == "__main__":
     if rec:
         tp = tempos(ep); ts = [c["ini"] + (c["fim"] - c["ini"]) * .55 for c in tp["cenas"] if c["id"] in rec]; g = Path("/tmp/recortes.jpg"); M.previa(p, tp, lambda i: q / f"{i}.jpg", g, ts, larg=432); emitir(Image.open(g), 3)
     if M.tem_capa(p):   # capa junto na previa: evita uma rodada so para ela
-        c, er = M.capa(p, json.loads((R / f"episodes/{ep}.json").read_text(encoding="utf8")), lambda i: q / f"{i}.jpg"); emitir(c.resize((540, 960)), 2); print("VNC_MOTOR_CAPA", er or "OK")
+        c, er = M.capa(p, json.loads((R / f"episodes/{ep}.json").read_text(encoding="utf8")), lambda i: q / f"{i}.jpg"); c.convert("RGB").save("/tmp/previa_capa.jpg", quality=88); emitir(c.resize((540, 960)), 2); print("VNC_MOTOR_CAPA", er or "OK")
     print("VNC_MOTOR_PREVIA_OK", ep, p["motor"])

@@ -4,22 +4,40 @@ on:
   push:
     branches: ["main"]
     paths: ["run/arte.json"]
+  workflow_call:   # a linha inteira (vnc-linha.yml) usa este mesmo workflow, com as mesmas travas
+    inputs:
+      episodio: {type: string, required: true}
+      only: {type: string, required: false, default: ""}
+    outputs:
+      avisos: {value: "${{ jobs.build.outputs.avisos }}"}
 permissions:
   contents: read
 concurrency:
-  group: vnc-arte
+  group: vnc-arte${{ inputs.episodio && '-linha' || '' }}   # a linha nao derruba da fila uma montagem avulsa
   cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-24.04
     timeout-minutes: 170
+    outputs:
+      avisos: ${{ steps.previa.outputs.avisos }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - id: cfg
-        run: python3 -c "import json;d=json.load(open('run/arte.json'));print('episode='+d['episode']);print('only='+d.get('only',''))" >> "$GITHUB_OUTPUT"
+        env:
+          EP: ${{ inputs.episodio }}
+          ONLY: ${{ inputs.only }}
+        run: python3 -c "import json,os,re;d={'episode':os.environ['EP'],'only':os.environ['ONLY']} if os.environ['EP'] else json.load(open('run/arte.json'));assert re.fullmatch(r'E[0-9]{2,3}',d['episode']) and d.get('only','') in ('','previa','placas','capa');print('episode='+d['episode']);print('only='+d.get('only',''))" >> "$GITHUB_OUTPUT"
+      - name: Modelos ja baixados (nao depender do Hugging Face a cada montagem)
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            ~/.u2net
+          key: vnc-modelos-${{ steps.cfg.outputs.only || 'montagem' }}-v1
       - name: So o motor do quadro, sem repeticao e sem montagem engessada
         if: ${{ steps.cfg.outputs.only != 'placas' && steps.cfg.outputs.only != 'capa' }}
         run: python -m motores.travas exigir "${{ steps.cfg.outputs.episode }}"
@@ -48,7 +66,23 @@ jobs:
         run: python tools/vnc_placas_folha.py "contracts/arte_${{ steps.cfg.outputs.episode }}.json"
       - name: Previa do motor (quadros parados, ~4 min)
         if: ${{ steps.cfg.outputs.only == 'previa' }}
-        run: python tools/vnc_motor_previa.py "${{ steps.cfg.outputs.episode }}"
+        id: previa
+        run: |
+          set -o pipefail
+          python tools/vnc_motor_previa.py "${{ steps.cfg.outputs.episode }}" 2>&1 | tee /tmp/previa.log
+          grep -q "VNC_MOTOR_PREVIA_OK" /tmp/previa.log
+          grep -E "VNC_MOTOR_AVISO|VNC_MOTOR_CAPA" /tmp/previa.log | grep -v "VNC_MOTOR_CAPA OK" > /tmp/previa_avisos.txt || true
+          echo "avisos=$(wc -l < /tmp/previa_avisos.txt | tr -d ' ')" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        if: ${{ steps.cfg.outputs.only == 'previa' }}
+        with:
+          name: previa-quadros
+          path: |
+            /tmp/previa.jpg
+            /tmp/previa_capa.jpg
+            /tmp/recortes.jpg
+            /tmp/previa_avisos.txt
+          retention-days: 3
       - name: Capa vertical (arte)
         if: ${{ steps.cfg.outputs.only != 'placas' && steps.cfg.outputs.only != 'previa' }}
         id: capa
@@ -72,6 +106,7 @@ jobs:
           mkdir -p /tmp/out; cp /tmp/master/master.mp4 /tmp/master/report.json /tmp/master/caps/captions.srt /tmp/out/
           cp /tmp/master/arte_folha.jpg /tmp/out/ 2>/dev/null || true
           cp /tmp/master/shots_arte.json /tmp/out/ 2>/dev/null || true
+          cp /tmp/cover_out/vertical.jpg /tmp/out/capa.jpg 2>/dev/null || true
       - uses: actions/upload-artifact@v4
         if: ${{ steps.cfg.outputs.only == '' }}
         with:
@@ -84,7 +119,7 @@ jobs:
         run: echo 'VNC_COVER_REPROVADA - o video esta no artefato, mas falta a capa' && exit 1
   consome:
     needs: build
-    if: ${{ !cancelled() }}
+    if: ${{ !cancelled() && inputs.episodio == '' }}   # chamado pela linha, quem consome o gatilho e a linha
     runs-on: ubuntu-24.04
     permissions:
       contents: write

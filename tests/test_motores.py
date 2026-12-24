@@ -64,8 +64,10 @@ def test_nevoa_conta_o_tempo_da_cena():
 class Integracao(unittest.TestCase):
     """O caminho antigo nao pode voltar e os tres quadros precisam estar no fluxo."""
     def test_plano_sem_motor_nao_monta(self):
-        import subprocess, sys
-        r = subprocess.run([sys.executable, "-m", "motores.travas", "exigir", "E35"], cwd=R, capture_output=True, text=True); self.assertEqual(r.returncode, 1); self.assertIn("visual antigo", r.stdout)
+        import shutil, subprocess, sys, tempfile   # plano de teste numa copia: usar um episodio real quebrava o CI quando ele ganhava motor (E35, 24/12)
+        with tempfile.TemporaryDirectory() as t:
+            c = Path(t); shutil.copytree(R / "motores", c / "motores"); (c / "contracts").mkdir(); (c / "contracts/arte_E99.json").write_text('{"episode": "E99", "cenas": {}}', encoding="utf8")
+            r = subprocess.run([sys.executable, "-m", "motores.travas", "exigir", "E99"], cwd=c, capture_output=True, text=True); self.assertEqual(r.returncode, 1); self.assertIn("visual antigo", r.stdout)
         y = (R / ".github/workflows/vnc-arte.yml").read_text(encoding="utf8"); self.assertLess(y.index("motores.travas exigir"), y.index("vnc_master_build")); self.assertIn("VNC_COVER_REPROVADA", y)
         self.assertIn("visual_antigo", (R / ".github/workflows/vnc-runflow.yml").read_text(encoding="utf8"))
 

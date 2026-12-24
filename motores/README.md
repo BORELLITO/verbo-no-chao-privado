@@ -15,6 +15,8 @@
 - `nucleo/`: só encanamento comum (tempo por palavra, legenda, grão, som, render). Um motor nunca importa outro.
 
 ## Fluxo de um episódio
+> Automático desde 24/12: escreva o plano ANTES da voz (`python tools/vnc_linha.py <EP> --pacote`); depois da voz, prévia, montagem e conferência rodam sozinhas (`docs/20_LINHA_INTEIRA.md`). Os passos 4 e 5 abaixo continuam valendo para rodar à mão.
+
 1. Roteiro, teologia, revisão, música e voz: como em `docs/09` (nada mudou).
 2. Ler INSTRUCOES e MEMORIA do motor do quadro. Escrever `contracts/arte_<EP>.json` com `motor`, `quadro`, `variacao`, `obras`, `cenas`.
 3. `python -m motores.travas plano contracts/arte_<EP>.json` até PLANO_OK.

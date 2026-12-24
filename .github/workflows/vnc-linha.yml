@@ -1,0 +1,165 @@
+name: VNC Linha inteira
+# UM botao: preparo -> previa -> (sem avisos) montagem -> conferencia -> registro. Cada etapa so comeca se a anterior passou.
+# Dispara: botao Run workflow | run/linha.json {"episodio":"E37","nonce":".."} | sozinha quando a voz de um episodio termina.
+# Nao gera voz, nao gasta, nao publica, nao aprova. "guardar" (Drive) so com a caixa de aprovacao do dono marcada.
+on:
+  workflow_dispatch:
+    inputs:
+      episodio:
+        description: "Episodio (id interno, ex.: E37)"
+        required: true
+      etapa:
+        description: "produzir = video inteiro | guardar = Drive, depois do ok do dono"
+        type: choice
+        options: [produzir, guardar]
+        default: produzir
+      aceitar_avisos:
+        description: "Montar mesmo com avisos na previa (so depois de olhar os quadros)"
+        type: boolean
+        default: false
+      dono_aprovou:
+        description: "O dono assistiu e aprovou este video (so para guardar)"
+        type: boolean
+        default: false
+  push:
+    branches: ["main"]
+    paths: ["run/linha.json"]
+  workflow_run:
+    workflows: ["VNC voz do episodio (privado)", "VNC ingest da voz aprovada (privado)"]
+    branches: ["main"]
+    types: [completed]
+permissions:
+  contents: read
+concurrency:
+  group: vnc-linha
+  cancel-in-progress: false
+jobs:
+  preparo:
+    name: Preparo
+    if: ${{ inputs.etapa != 'guardar' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success') }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      episodio: ${{ steps.p.outputs.episodio }}
+      segue: ${{ steps.p.outputs.segue }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --disable-pip-version-check "imageio-ffmpeg==0.6.0" "pillow==12.3.0" numpy
+      - id: p
+        env:
+          EVENTO: ${{ github.event_name }}
+          EP_ENTRADA: ${{ inputs.episodio }}
+          ORIGEM: ${{ github.event.workflow_run.name }}
+        run: python tools/vnc_linha.py preparo
+  previa:
+    name: Previa
+    needs: preparo
+    if: ${{ needs.preparo.outputs.segue == 'sim' }}
+    permissions:
+      contents: write
+    uses: ./.github/workflows/vnc-arte.yml
+    with:
+      episodio: ${{ needs.preparo.outputs.episodio }}
+      only: previa
+  montagem:
+    name: Montagem
+    needs: [preparo, previa]
+    if: ${{ needs.previa.outputs.avisos == '0' || inputs.aceitar_avisos }}
+    permissions:
+      contents: write
+    uses: ./.github/workflows/vnc-arte.yml
+    with:
+      episodio: ${{ needs.preparo.outputs.episodio }}
+  conferencia:
+    name: Conferencia
+    needs: [preparo, montagem]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --disable-pip-version-check "imageio-ffmpeg==0.6.0"
+      - uses: actions/download-artifact@v4
+        with:
+          name: arte-build
+          path: art
+      - run: |
+          set -o pipefail
+          test -s art/capa.jpg
+          python tools/vnc_conferir.py art/master.mp4 art/captions.srt quadros.jpg | tee conferencia.txt
+      - if: ${{ !cancelled() }}
+        run: test ! -f conferencia.txt || (echo '### Conferencia'; echo '```'; cat conferencia.txt; echo '```') >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: conferencia
+          path: |
+            quadros.jpg
+            conferencia.txt
+          retention-days: 3
+  registro:
+    name: Registro
+    needs: [preparo, previa, montagem, conferencia]
+    if: ${{ !cancelled() && needs.preparo.result != 'skipped' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - if: ${{ needs.preparo.outputs.segue == 'sim' }}
+        env:
+          EPISODIO: ${{ needs.preparo.outputs.episodio }}
+          PREVIA: ${{ needs.previa.result }}
+          AVISOS: ${{ needs.previa.outputs.avisos }}
+          MONTAGEM: ${{ needs.montagem.result }}
+          CONFERENCIA: ${{ needs.conferencia.result }}
+        run: python tools/vnc_linha.py registrar
+      - name: Gravar a memoria da linha e consumir o gatilho
+        if: ${{ github.ref == 'refs/heads/main' }}   # fora do main, gravar levaria o ramo de teste para o main
+        run: |
+          git config user.name "vnc-linha"; git config user.email "vnc-linha@users.noreply.github.com"
+          git rm -q --ignore-unmatch run/linha.json; git add data/linha
+          if git diff --cached --quiet; then echo "nada a gravar"; exit 0; fi
+          git commit -q -m "linha: ${{ needs.preparo.outputs.episodio }} run ${{ github.run_id }}"
+          bash tools/vnc_persist_main.sh
+  guardar:
+    name: Guardar no Drive
+    if: ${{ inputs.etapa == 'guardar' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: g
+        env:
+          EVENTO: ${{ github.event_name }}
+          EP_ENTRADA: ${{ inputs.episodio }}
+          DONO_APROVOU: ${{ inputs.dono_aprovou }}
+        run: python tools/vnc_linha.py guardar
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ steps.g.outputs.run_id }}
+          EP: ${{ steps.g.outputs.episodio }}
+        run: |
+          gh workflow run vnc-drive.yml -R "$GITHUB_REPOSITORY" --ref main -f run_id="$RUN" -f arte_run_id="$RUN" -f episodio="$EP"
+          git config user.name "vnc-linha"; git config user.email "vnc-linha@users.noreply.github.com"
+          git add data/linha; git commit -q -m "linha: $EP aprovado pelo dono, envio ao Drive pedido"
+          bash tools/vnc_persist_main.sh

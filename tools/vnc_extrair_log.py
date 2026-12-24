@@ -20,8 +20,9 @@ def extrair(run_id, out):
     jobs = json.loads(gh(f"repos/{REPO}/actions/runs/{run_id}/jobs").stdout)["jobs"]
     parts = {k: {} for k in PAT}; qa = []; placas = {}
     for j in jobs:
-        if j["conclusion"] != "success" and j["name"] in ("build", "cover"): print("AVISO job", j["name"], j["conclusion"])
-        if j["name"] not in ("build", "cover"): continue  # job "build" do vnc-arte tambem
+        nome_job = j["name"].split(" / ")[-1]   # na linha inteira o job aparece como "Montagem / build"
+        if nome_job in ("build", "cover") and j["conclusion"] not in ("success", "skipped"): print("AVISO job", j["name"], j["conclusion"])
+        if nome_job not in ("build", "cover") or j["conclusion"] == "skipped": continue  # job "build" do vnc-arte tambem
         p = subprocess.Popen(["gh", "api", f"repos/{REPO}/actions/jobs/{j['id']}/logs"], stdout=subprocess.PIPE, text=True, errors="ignore")
         for l in p.stdout:
             m = PL.search(l)

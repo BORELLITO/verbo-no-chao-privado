@@ -1,4 +1,6 @@
 # RECEITA VIGENTE — os 3 quadros nos MOTORES INDEPENDENTES (23/12/2026; modelos: FORA 17 e DORES 20)
+> **Ordem automática desde 24/12: `docs/20_LINHA_INTEIRA.md`.** O plano do motor (passo 6) vem ANTES da voz (passo 5). Terminada a voz, os passos 7 a 9 rodam sozinhos; também há um botão único. Em dúvida: `python tools/vnc_linha.py <EP>`.
+
 | # | Passo | Como | Trava |
 |---|---|---|---|
 | 1 | Escolher tema (docs/13), cadastrar número e título oficial, versículo-âncora ARA (2 fontes), `episodes/<EP>.json` com 12 cenas | `python -m agents.vnc_naming doc --write` | numeração |

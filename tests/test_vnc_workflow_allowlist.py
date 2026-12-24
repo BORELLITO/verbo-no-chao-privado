@@ -9,8 +9,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 WF = ROOT / ".github" / "workflows"
-PERMITIDOS = {"vnc-curate.yml", "vnc-drive.yml", "vnc-ingest-voice.yml", "vnc-overlays.yml", "vnc-runflow.yml", "vnc-voice.yml", "vnc-media.yml", "vnc-tests.yml", "vnc-qa-lab.yml", "vnc-instagram.yml", "vnc-facebook.yml", "vnc-drive-organizar.yml", "vnc-orando.yml", "vnc-gemini-teste.yml", "vnc-arte.yml"}
-DISPATCH_OK = {"vnc-drive.yml"}
+PERMITIDOS = {"vnc-curate.yml", "vnc-drive.yml", "vnc-ingest-voice.yml", "vnc-overlays.yml", "vnc-runflow.yml", "vnc-voice.yml", "vnc-media.yml", "vnc-tests.yml", "vnc-qa-lab.yml", "vnc-instagram.yml", "vnc-facebook.yml", "vnc-drive-organizar.yml", "vnc-orando.yml", "vnc-gemini-teste.yml", "vnc-arte.yml", "vnc-linha.yml"}
+DISPATCH_OK = {"vnc-drive.yml", "vnc-linha.yml"}   # vnc-linha: um botao para o episodio inteiro, pedido do dono em 24/12/2026
 SEGREDOS_OK = {"ELEVENLABS_API_KEY", "GDRIVE_CLIENT_ID", "GDRIVE_CLIENT_SECRET", "GDRIVE_REFRESH_TOKEN", "COVERR_API_KEY", "PEXELS_API_KEY", "PIXABAY_API_KEY", "GITHUB_TOKEN", "BUFFER_API_KEY", "CLOUDINARY_CLOUD_NAME", "CLOUDINARY_API_KEY", "CLOUDINARY_API_SECRET", "IG_TOKEN", "GEMINI_API_KEY_VNC"}
 CAMINHOS_OPERACIONAIS = {
     "vnc-curate.yml": "run/curate.json",
@@ -64,10 +64,22 @@ class WorkflowAllowlist(unittest.TestCase):
     def test_gatilhos_operacionais_limitados_a_main_e_arquivo_exato(self):
         for name, path in CAMINHOS_OPERACIONAIS.items():
             with self.subTest(workflow=name):
-                self.assertEqual(
-                    workflow_config(WF / name)["on"],
-                    {"push": {"branches": ["main"], "paths": [path]}},
-                )
+                on = workflow_config(WF / name)["on"]
+                if name == "vnc-arte.yml": on = {k: v for k, v in on.items() if k != "workflow_call"}   # chamado so pela linha
+                self.assertEqual(on, {"push": {"branches": ["main"], "paths": [path]}})
+
+    def test_linha_nao_gasta_nao_publica_e_encadeia_na_ordem(self):
+        w = workflow_config(WF / "vnc-linha.yml"); t = (WF / "vnc-linha.yml").read_text(encoding="utf8"); j = w["jobs"]
+        self.assertEqual(set(w["on"]), {"workflow_dispatch", "push", "workflow_run"})
+        self.assertEqual(w["on"]["push"], {"branches": ["main"], "paths": ["run/linha.json"]})
+        self.assertEqual(w["on"]["workflow_run"], {"workflows": [workflow_config(WF / f)["name"] for f in ("vnc-voice.yml", "vnc-ingest-voice.yml")], "branches": ["main"], "types": ["completed"]})
+        self.assertNotIn("secrets.", t); self.assertNotIn("secrets: inherit", t)
+        for x in ("vnc_voice", "vnc_instagram", "vnc_facebook", "vnc_media", "vnc-instagram", "vnc-facebook", "vnc-media"): self.assertNotIn(x, t)
+        self.assertEqual(j["previa"]["needs"], "preparo"); self.assertIn("previa", j["montagem"]["needs"]); self.assertIn("montagem", j["conferencia"]["needs"])
+        self.assertIn("avisos == '0'", j["montagem"]["if"]); self.assertIn("refs/heads/main", j["guardar"]["if"])
+        self.assertEqual([p["name"] for p in map(lambda k: workflow_config(WF / k), ("vnc-linha.yml",))], ["VNC Linha inteira"])
+        for s in j["registro"]["steps"]:
+            if "vnc_persist_main" in s.get("run", ""): self.assertIn("refs/heads/main", s["if"])
 
     def test_drive_so_apos_runflow_main_ou_despacho_manual(self):
         triggers = workflow_config(WF / "vnc-drive.yml")["on"]

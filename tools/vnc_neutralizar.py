@@ -34,5 +34,6 @@ if __name__ == "__main__":
             ruim.append(nome)
             if not check: p.write_text(json.dumps(neutro(nome, d), ensure_ascii=False) + "\n", encoding="utf8")
     if check and (RUN / "arte.json").exists(): ruim.append("arte (montagem em andamento: o workflow apaga o gatilho no fim)")
+    if check and (RUN / "linha.json").exists(): ruim.append("linha (em andamento: o workflow apaga o gatilho no fim)")
     print("ARMADOS:" if check else "NEUTRALIZADOS:", ruim or "nenhum")
     sys.exit(1 if (check and ruim) else 0)

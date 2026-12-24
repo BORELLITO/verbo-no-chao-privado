@@ -141,6 +141,22 @@ def check_arte(plan, cfg):
     return errs
 
 
+def check_motor(plan, cfg, root=ROOT):
+    """Plano no formato dos motores por quadro (23/12/2026): travas completas do motor + as mesmas cenas do roteiro."""
+    from motores import travas as T
+    errs = T.validar(plan) or T.cadastro(plan, Path(root)) + T.comparar(plan, T.anteriores(plan, Path(root)))
+    if list(plan.get("cenas") or {}) != [s["id"] for s in cfg["scenes"]]: errs = errs + ["plano sem as mesmas cenas do roteiro"]
+    return errs
+
+
+def quadro_com_motor(ep, root=ROOT):
+    from motores import travas as T
+    f = Path(root) / "contracts" / "vnc_numeracao_v1.json"
+    if not f.exists(): return False
+    n = json.loads(f.read_text(encoding="utf8")); x = next((x for x in n["episodios"] if x["id"] == ep), None)
+    return bool(x) and n["quadros"][x["quadro"]]["curto"].upper() in T.MOTORES.values()
+
+
 def pre_voice(ep, root=ROOT, review=None, verses=None):
     """Nada de gastar credito antes de provar que o resto da linha fecha: roteiro, postagem e 12 clipes ja selecionados/registrados."""
     from agents import vnc_gates as GT
@@ -154,10 +170,12 @@ def pre_voice(ep, root=ROOT, review=None, verses=None):
     errs += _teologia(ep, root, verses)
     arte = root / "contracts" / f"arte_{ep}.json"
     if strict(cfg) and arte.exists():   # versao ARTE (gravuras/pinturas, 22/12): o plano de arte substitui a selecao de clipes
-        errs += ["ARTE: " + e for e in check_arte(json.loads(arte.read_text(encoding="utf8")), cfg)]
+        plan = json.loads(arte.read_text(encoding="utf8"))
+        errs += ["MOTOR: " + e for e in check_motor(plan, cfg, root)] if plan.get("motor") else ["ARTE: " + e for e in check_arte(plan, cfg)]
     elif strict(cfg):
         sp = root / (cfg.get("selection") or f"contracts/{ep.lower()}_scene_clip_selection.json")
-        if not sp.exists(): errs.append("CLIPES: selecao de 12 clipes ausente (rode a curadoria antes da voz)")
+        if not sp.exists() and quadro_com_motor(ep, root): errs.append(f"MOTOR: plano contracts/arte_{ep}.json ausente (escrever no motor do quadro ANTES da voz: assim a voz pronta ja dispara a montagem)")
+        elif not sp.exists(): errs.append("CLIPES: selecao de 12 clipes ausente (rode a curadoria antes da voz)")
         else: errs += ["CLIPES: " + e for e in GT.check_selection(json.loads(sp.read_text(encoding="utf8")), ep, GT.load_registry(root / "contracts" / "vnc_clip_registry_v1.json"))]
     return errs
 
