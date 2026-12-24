@@ -1,30 +1,25 @@
 {
  "episode": "E34",
- "ovs": 0.45,
- "atraso_corte": 0.45,
- "vel_max": {
-  "zoom": 0.07,
-  "pan_px": 150
- },
+ "motor": "dores_luz",
+ "quadro": "DORES DA VIDA",
+ "luz": [
+  560,
+  600
+ ],
  "obras": {
-  "E34-monge": {
+  "E34-homer-bote": {
    "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar_David_Friedrich_-_Der_M%C3%B6nch_am_Meer_-_Google_Art_Project.jpg?width=3000",
-   "titulo": "O monge à beira-mar",
-   "autor": "Caspar David Friedrich",
-   "lic": "Public domain",
-   "foco": [
-    0.3,
-    0.68
-   ],
-   "id_fonte": "Caspar David Friedrich - Der Mönch am Meer - Google Art Project.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Der_M%C3%B6nch_am_Meer_-_Google_Art_Project.jpg",
-   "box": [
-    0,
-    0.3,
-    1,
-    1
-   ]
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Winslow_Homer_-_The_Fog_Warning_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "O aviso da neblina",
+   "autor": "Winslow Homer",
+   "lic": "Public domain"
+  },
+  "E34-farol": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aivazovsky_-_Sea_coast_at_night._Near_the_beacon.jpg?width=3000",
+   "titulo": "Costa à noite, perto do farol",
+   "autor": "Ivan Aivazovsky",
+   "lic": "Public domain"
   },
   "E34-vermeer-carta": {
    "fonte": "commons",
@@ -64,19 +59,6 @@
     1
    ]
   },
-  "E34-courbet-onda": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gustave_Courbet_-_The_Wave_-_Google_Art_Project.jpg?width=3000",
-   "titulo": "A onda",
-   "autor": "Gustave Courbet",
-   "lic": "Public domain",
-   "foco": [
-    0.5,
-    0.6
-   ],
-   "id_fonte": "Gustave Courbet - The Wave - Google Art Project.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_The_Wave_-_Google_Art_Project.jpg"
-  },
   "E34-aivazovsky-nona": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg?width=3000",
@@ -115,18 +97,18 @@
     0.85
    ]
   },
-  "E34-church-tempestade": {
-   "fonte": "cleveland",
-   "url": "https://openaccess-cdn.clevelandart.org/1969.52/1969.52_print.jpg",
-   "titulo": "Tempestade nas montanhas",
-   "autor": "Frederic Edwin Church",
-   "lic": "CC0",
+  "E34-rembrandt-galileia": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg?width=3000",
+   "titulo": "Cristo na tempestade no mar da Galileia",
+   "autor": "Rembrandt",
+   "lic": "Public domain",
    "foco": [
-    0.38,
+    0.42,
     0.62
    ],
-   "id_fonte": "1969.52",
-   "pagina": "https://www.clevelandart.org/art/1969.52"
+   "id_fonte": "Rembrandt Christ in the Storm on the Lake of Galilee.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg"
   },
   "E34-rembrandt-repouso": {
    "fonte": "commons",
@@ -216,262 +198,104 @@
     1,
     1
    ]
-  },
-  "E34-cole-oxbow": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Cole_-_View_from_Mount_Holyoke,_Northampton,_Massachusetts,_after_a_Thunderstorm-The_Oxbow.jpg?width=3000",
-   "titulo": "O meandro (depois da tempestade)",
-   "autor": "Thomas Cole",
-   "lic": "Public domain",
-   "foco": [
-    0.72,
-    0.45
-   ],
-   "id_fonte": "Thomas Cole - View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm-The Oxbow.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Thomas_Cole_-_View_from_Mount_Holyoke,_Northampton,_Massachusetts,_after_a_Thunderstorm-The_Oxbow.jpg"
-  },
-  "E34-homer-amanhecer": {
-   "fonte": "cleveland",
-   "url": "https://openaccess-cdn.clevelandart.org/1924.195/1924.195_print.jpg",
-   "titulo": "Manhã depois de uma tempestade no mar",
-   "autor": "Winslow Homer",
-   "lic": "CC0",
-   "foco": [
-    0.5,
-    0.5
-   ],
-   "id_fonte": "1924.195",
-   "pagina": "https://www.clevelandart.org/art/1924.195"
-  },
-  "E34-rembrandt-galileia": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg?width=3000",
-   "titulo": "Cristo na tempestade no mar da Galileia",
-   "autor": "Rembrandt",
-   "lic": "Public domain",
-   "foco": [
-    0.42,
-    0.62
-   ],
-   "id_fonte": "Rembrandt Christ in the Storm on the Lake of Galilee.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg"
   }
  },
  "cenas": {
-  "S01": [
-   {
-    "obra": "E34-monge",
-    "mov": "push"
-   }
-  ],
-  "S02": [
-   {
-    "obra": "E34-vermeer-carta",
-    "mov": "push"
-   }
-  ],
-  "S03": [
-   {
-    "obra": "E34-friedrich-rocha",
-    "mov": "push"
-   }
-  ],
-  "S04": [
-   {
-    "obra": "E34-courbet-onda",
-    "mov": "push"
-   },
-   {
-    "obra": "E34-aivazovsky-nona",
-    "mov": "push",
-    "in": "dissolve"
-   }
-  ],
-  "S05": [
-   {
-    "obra": "E34-honthorst-davi",
-    "mov": "tilt"
-   }
-  ],
-  "S06": [
-   {
-    "obra": "E34-rembrandt-galileia",
-    "mov": "push"
-   }
-  ],
-  "S07": [
-   {
-    "obra": "E34-church-tempestade",
-    "mov": "pan"
-   },
-   {
-    "obra": "E34-rembrandt-repouso",
-    "mov": "push",
-    "in": "dissolve"
-   }
-  ],
-  "S08": [
-   {
-    "obra": "E34-friedrich-arvore",
-    "mov": "push"
-   }
-  ],
-  "S09": [
-   {
-    "obra": "E34-maes-oracao",
-    "mov": "push"
-   }
-  ],
-  "S10": [
-   {
-    "obra": "E34-rembrandt-davi-jonatas",
-    "mov": "push"
-   }
-  ],
-  "S11": [
-   {
-    "obra": "E34-friedrich-lua",
-    "mov": "pull"
-   }
-  ],
-  "S12": [
-   {
-    "obra": "E34-cole-oxbow",
-    "mov": "pan"
-   },
-   {
-    "obra": "E34-homer-amanhecer",
-    "mov": "pull",
-    "in": "dissolve"
-   }
-  ]
- },
- "capa": {
-  "top": "E34-rembrandt-repouso",
-  "bottom": "E34-cole-oxbow"
- },
- "reservas": {
-  "E34-church-crepusculo": {
-   "fonte": "cleveland",
-   "url": "https://openaccess-cdn.clevelandart.org/1965.233/1965.233_print.jpg",
-   "titulo": "Crepúsculo no deserto",
-   "autor": "Frederic Edwin Church",
-   "lic": "CC0",
-   "foco": [
+  "S01": {
+   "tipo": "paisagem",
+   "obra": "E34-homer-bote",
+   "ponto": [
     0.5,
-    0.45
-   ],
-   "id_fonte": "1965.233",
-   "pagina": "https://www.clevelandart.org/art/1965.233"
-  },
-  "E34-cropsey-fenda": {
-   "fonte": "cleveland",
-   "url": "https://openaccess-cdn.clevelandart.org/1946.494/1946.494_print.jpg",
-   "titulo": "The Clove: tempestade nas Catskills",
-   "autor": "Jasper F. Cropsey",
-   "lic": "CC0",
-   "foco": [
-    0.5,
-    0.45
-   ],
-   "id_fonte": "1946.494",
-   "pagina": "https://www.clevelandart.org/art/1946.494"
-  },
-  "E34-inness-albanos": {
-   "fonte": "cleveland",
-   "url": "https://openaccess-cdn.clevelandart.org/1927.396/1927.396_print.jpg",
-   "titulo": "Tempestade chegando nas colinas Albanas",
-   "autor": "George Inness",
-   "lic": "CC0",
-   "foco": [
-    0.6,
-    0.35
-   ],
-   "id_fonte": "1927.396",
-   "pagina": "https://www.clevelandart.org/art/1927.396",
-   "box": [
-    0,
-    0,
-    1,
-    0.75
+    0.5
    ]
   },
-  "E34-cole-schroon": {
-   "fonte": "cleveland",
-   "url": "https://openaccess-cdn.clevelandart.org/1917.1335/1917.1335_print.jpg",
-   "titulo": "Monte Schroon depois da tempestade",
-   "autor": "Thomas Cole",
-   "lic": "CC0",
-   "foco": [
+  "S02": {
+   "tipo": "paisagem",
+   "obra": "E34-farol",
+   "ponto": [
     0.5,
-    0.4
-   ],
-   "id_fonte": "1917.1335",
-   "pagina": "https://www.clevelandart.org/art/1917.1335"
-  },
-  "E34-hofer-carta": {
-   "fonte": "cleveland",
-   "url": "https://openaccess-cdn.clevelandart.org/1939.750/1939.750_print.jpg",
-   "titulo": "A carta",
-   "autor": "Karl Hofer",
-   "lic": "CC0",
-   "foco": [
-    0.5,
-    0.3
-   ],
-   "id_fonte": "1939.750",
-   "pagina": "https://www.clevelandart.org/art/1939.750"
-  },
-  "E34-vernet-costa": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude-Joseph_Vernet_-_A_Storm_on_a_Mediterranean_Coast_-_Google_Art_Project.jpg?width=3000",
-   "titulo": "Tempestade numa costa do Mediterrâneo",
-   "autor": "Claude-Joseph Vernet",
-   "lic": "Public domain",
-   "foco": [
-    0.5,
-    0.4
-   ],
-   "id_fonte": "Claude-Joseph Vernet - A Storm on a Mediterranean Coast - Google Art Project.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Claude-Joseph_Vernet_-_A_Storm_on_a_Mediterranean_Coast_-_Google_Art_Project.jpg",
-   "box": [
-    0,
-    0,
-    1,
-    0.65
+    0.5
    ]
   },
-  "E34-friedrich-mulher-sol": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar_David_Friedrich_-_Frau_vor_untergehender_Sonne.jpg?width=3000",
-   "titulo": "Mulher diante do sol nascente/poente",
-   "autor": "Caspar David Friedrich",
-   "lic": "Public domain",
-   "foco": [
+  "S03": {
+   "tipo": "paisagem",
+   "obra": "E34-vermeer-carta",
+   "ponto": [
     0.5,
-    0.45
-   ],
-   "id_fonte": "Caspar David Friedrich - Frau vor untergehender Sonne.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Frau_vor_untergehender_Sonne.jpg",
-   "box": [
-    0,
-    0,
-    1,
-    0.85
+    0.5
    ]
   },
-  "E34-turner-tormenta": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Turner_-_Snow_Storm,_Steam-Boat_off_a_Harbour's_Mouth.jpg?width=3000",
-   "titulo": "Tempestade de neve: vapor na entrada do porto",
-   "autor": "J. M. W. Turner",
-   "lic": "Public domain",
-   "foco": [
+  "S04": {
+   "tipo": "paisagem",
+   "obra": "E34-friedrich-rocha",
+   "ponto": [
     0.5,
-    0.45
-   ],
-   "id_fonte": "Turner - Snow Storm, Steam-Boat off a Harbour's Mouth.jpg",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Turner_-_Snow_Storm,_Steam-Boat_off_a_Harbour's_Mouth.jpg"
+    0.5
+   ]
+  },
+  "S05": {
+   "tipo": "paisagem",
+   "obra": "E34-aivazovsky-nona",
+   "ponto": [
+    0.5,
+    0.5
+   ]
+  },
+  "S06": {
+   "tipo": "paisagem",
+   "obra": "E34-honthorst-davi",
+   "ponto": [
+    0.5,
+    0.5
+   ]
+  },
+  "S07": {
+   "tipo": "paisagem",
+   "obra": "E34-rembrandt-galileia",
+   "ponto": [
+    0.5,
+    0.5
+   ]
+  },
+  "S08": {
+   "tipo": "paisagem",
+   "obra": "E34-rembrandt-repouso",
+   "ponto": [
+    0.5,
+    0.5
+   ]
+  },
+  "S09": {
+   "tipo": "paisagem",
+   "obra": "E34-friedrich-arvore",
+   "ponto": [
+    0.5,
+    0.5
+   ]
+  },
+  "S10": {
+   "tipo": "paisagem",
+   "obra": "E34-maes-oracao",
+   "ponto": [
+    0.5,
+    0.5
+   ]
+  },
+  "S11": {
+   "tipo": "paisagem",
+   "obra": "E34-rembrandt-davi-jonatas",
+   "ponto": [
+    0.5,
+    0.5
+   ]
+  },
+  "S12": {
+   "tipo": "paisagem",
+   "obra": "E34-friedrich-lua",
+   "ponto": [
+    0.5,
+    0.5
+   ]
   }
  }
 }

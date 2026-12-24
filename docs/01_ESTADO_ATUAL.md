@@ -15,7 +15,7 @@
 
 ## 3. Estoque (Drive ESTOQUE, não publicado)
 - Visual novo: FORA 17, DORES 20 e HISTÓRIAS DA BÍBLIA 4 (aprovados; Drive e hospedagem atualizados; versões antigas na subpasta VERSÃO ANTIGA - NÃO POSTAR).
-- DORES 18 (DEUS CUIDA DE VOCÊ): refeito em `dores_luz` (run 51482871575, narração reaproveitada, sem crédito); AGUARDA o dono assistir. O Drive ainda tem a versão antiga: trocar só depois da aprovação.
+- DORES 18 (DEUS CUIDA DE VOCÊ): refeito em `dores_luz` (run 51482871575), APROVADO pelo dono (23/12 22:43); Drive e hospedagem atualizados, antiga na subpasta.
 - Visual antigo, aprovados antes dos motores: DORES 19 (DEUS É O NOSSO REFÚGIO), FORA 15 (VIDA EM ABUNDÂNCIA), FORA 16 (EIS QUE ESTOU À PORTA). Refazer ou postar assim = decisão do dono.
 - YouTube tem 3 PRIVADOS no visual antigo (FORA 15, DORES 18, FORA 16): não publicar sem decidir a versão.
 
@@ -25,7 +25,7 @@
 
 ## 5. Decisões abertas do dono
 1. HISTÓRIAS DA BÍBLIA nas 4 redes ou só no YouTube.
-2. Refazer os episódios do estoque no visual antigo, um por vez: DORES 18 autorizado (23/12 22:01) e feito; faltam a decisão sobre DORES 19, FORA 15 e FORA 16.
+2. Refazer os episódios do estoque no visual antigo, um por vez: DORES 18 feito e aprovado; DORES 19 autorizado (23/12 22:43), em produção; falta a decisão sobre FORA 15 e FORA 16.
 3. Voz ElevenLabs para HISTÓRIAS DA BÍBLIA: a autorização permanente cita DORES, FORA e ORANDO.
 
 ## 6. Outros
