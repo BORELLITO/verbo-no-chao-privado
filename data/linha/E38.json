@@ -1,8 +1,48 @@
 {
  "episodio": "E38",
- "estado": "FEITO_ANTES_DA_LINHA",
- "run_id": "51643164856",
- "fonte": "docs/01_ESTADO_ATUAL.md em 24/12/2026",
- "dono_aprovou": true,
- "aprovacao": "dono 24/12/2026 15:53"
+ "nome": "HISTÓRIAS DA BÍBLIA 4 — PEDRO NEGOU JESUS",
+ "estado": "INTERROMPIDA",
+ "parou_em": null,
+ "motivos": [
+  "a execucao foi interrompida: rodar de novo continua do ultimo ponto valido"
+ ],
+ "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "51664455275",
+ "pedido": "v3-t03a",
+ "impressao": {
+  "roteiro": "e823d3a5d98083d0af920f79ea797688b834ea96aa277b32f94cfd9fa50b3d86",
+  "voz": "29f2ef62cbd507ab809c08ff97a4777dbcad522b6bcc387a4e93987c7a6ac45c",
+  "plano": "7455cffe0eaf1d2756f6d371ff58eeec9546c8252a70c0d9c7a7981cbdbbf440",
+  "capa": "87e4c7f1c65b3abad1c3d06bc1e18ba29fc428f2d341803e231635408828ebaa"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "historias_pintura": 7,
+  "commit": "d762e041ca4c"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "51664455275",
+   "quando": "2026-12-24T20:51Z"
+  },
+  "montagem": {
+   "ok": false,
+   "run": "51664455275",
+   "quando": "2026-12-24T20:51Z"
+  }
+ },
+ "quando": "2026-12-24T20:51Z",
+ "dono_aprovou": false,
+ "drive": null,
+ "historico": [
+  {
+   "estado": "FEITO_ANTES_DA_LINHA",
+   "run_id": "51643164856",
+   "quando": null,
+   "motivos": null
+  }
+ ]
 }
