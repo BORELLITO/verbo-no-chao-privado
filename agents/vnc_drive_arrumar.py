@@ -1,4 +1,5 @@
 """VNC -> Drive: arrumacao pontual (runner). run/drive.json {"mode":"arrumar","mover":[[de,para]],"enviar":["E34"],"liberado_pelo_dono":true}
+excluir: [arquivos], so dentro de VERSÃO ANTIGA - NÃO POSTAR, um arquivo por caminho, com "exclusao_liberada_pelo_dono":true. Vai para a LIXEIRA do Drive (30 dias para recuperar).
 mover: pasta ou arquivo dentro de VERBO NO CHAO; nunca apaga nem sobrescreve (destino existente = pula).
 enviar: coloca no ESTOQUE video+capa (Cloudinary proprio), .srt (publicacao/srt) e legendas de postagem de um episodio; nao publica."""
 import json, tempfile, urllib.request
@@ -40,6 +41,19 @@ def mover(pares, env):
     return res
 
 
+def excluir(arquivos, env):
+    """Lixeira do Drive (recuperavel). So arquivo (nunca pasta) que ja esteja numa subpasta VERSÃO ANTIGA."""
+    for p in arquivos:
+        if not p.startswith(D.ROOT_NAME + "/") or ".." in p or "/VERSÃO ANTIGA - NÃO POSTAR/" not in p or not p.endswith((".mp4", ".srt", ".jpg")):
+            raise ValueError(f"exclusao recusada: {p}")
+    res = []
+    for p in arquivos:
+        if _tem(p, env): D.rc(["deletefile", "--drive-use-trash=true", f"gd:{p}"], env); r = "ainda_presente" if _tem(p, env) else "na_lixeira"
+        else: r = "nao_encontrado"
+        res.append({"arquivo": p, "resultado": r})
+    return res
+
+
 def enviar(eps, env):
     midia = json.loads((ROOT / "publicacao/midia_v1.json").read_text(encoding="utf8"))
     res = []
@@ -66,5 +80,8 @@ def main(cfg, env):
     if cfg.get("liberado_pelo_dono") is not True:
         print("ERRO: BLOQUEADO: falta liberado_pelo_dono=true"); return 1
     print("VNC_DRIVE_ARRUMAR_MOVER", json.dumps(mover(cfg.get("mover") or [], env), ensure_ascii=False, indent=1))
+    if cfg.get("excluir"):
+        if cfg.get("exclusao_liberada_pelo_dono") is not True: print("ERRO: BLOQUEADO: falta exclusao_liberada_pelo_dono=true"); return 1
+        print("VNC_DRIVE_ARRUMAR_EXCLUIR", json.dumps(excluir(cfg["excluir"], env), ensure_ascii=False, indent=1))
     print("VNC_DRIVE_ARRUMAR_ENVIAR", json.dumps(enviar(cfg.get("enviar") or [], env), ensure_ascii=False, indent=1))
     return 0
