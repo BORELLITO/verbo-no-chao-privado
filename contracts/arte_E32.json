@@ -1,22 +1,95 @@
 {
  "episode": "E32",
+ "motor": "fora_mesa",
+ "quadro": "FORA DO CONTEXTO",
  "obras": {
+  "E32-honthorst-moeda": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Woman_Examining_a_Coin_by_a_Lantern_(Sight_or_Avarice),_Gerrit_van_Honthorst,_1623,_The_Kremer_Collection.jpg?width=3000",
+   "id_fonte": "Old Woman Examining a Coin by a Lantern (Sight or Avarice), Gerrit van Honthorst, 1623, The Kremer Collection.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Old_Woman_Examining_a_Coin_by_a_Lantern_(Sight_or_Avarice),_Gerrit_van_Honthorst,_1623,_The_Kremer_Collection.jpg",
+   "titulo": "Mulher idosa examinando uma moeda (1623)",
+   "autor": "Gerard van Honthorst",
+   "lic": "Public domain"
+  },
+  "E32-champaigne-pastor": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_Bon_Pasteur_Philippe_de_Champaigne.jpg?width=3000",
+   "id_fonte": "Le Bon Pasteur Philippe de Champaigne.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Le_Bon_Pasteur_Philippe_de_Champaigne.jpg",
+   "titulo": "O bom pastor",
+   "autor": "Philippe de Champaigne (atribuição)",
+   "lic": "Public domain"
+  },
+  "E32-champaigne-jb": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Champaigne_shepherd.jpg?width=3000",
+   "id_fonte": "Champaigne shepherd.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Champaigne_shepherd.jpg",
+   "titulo": "O bom pastor",
+   "autor": "Jean-Baptiste de Champaigne (atribuição)",
+   "lic": "Public domain"
+  },
+  "E32-bouguereau-cordeiro": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William-Adolphe_Bouguereau_-_L'Agneau_Nouveau-Ne_(The_Shepherdess)_-_Google_Art_Project.jpg?width=3000",
+   "id_fonte": "William-Adolphe Bouguereau - L'Agneau Nouveau-Ne (The Shepherdess) - Google Art Project.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:William-Adolphe_Bouguereau_-_L'Agneau_Nouveau-Ne_(The_Shepherdess)_-_Google_Art_Project.jpg",
+   "titulo": "O cordeiro recém-nascido",
+   "autor": "William-Adolphe Bouguereau",
+   "lic": "Public domain"
+  },
+  "E32-israels-mesa": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jozef_Isra%C3%ABls_-_Peasant_family_at_the_table_-_Google_Art_Project.jpg?width=3000",
+   "id_fonte": "Jozef Israëls - Peasant family at the table - Google Art Project.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jozef_Isra%C3%ABls_-_Peasant_family_at_the_table_-_Google_Art_Project.jpg",
+   "titulo": "Família camponesa à mesa",
+   "autor": "Jozef Israëls",
+   "lic": "Public domain"
+  },
+  "E32-mauve-neve": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anton_Mauve_-_Flock_of_sheep_with_shepherd_in_the_snow_-_Google_Art_Project.jpg?width=3000",
+   "id_fonte": "Anton Mauve - Flock of sheep with shepherd in the snow - Google Art Project.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Anton_Mauve_-_Flock_of_sheep_with_shepherd_in_the_snow_-_Google_Art_Project.jpg",
+   "titulo": "Rebanho com pastor na neve",
+   "autor": "Anton Mauve",
+   "lic": "Public domain"
+  },
+  "E32-millet-guarda": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Fran%C3%A7ois_Millet_-_Shepherd_Tending_His_Flock_-_Google_Art_Project.jpg?width=3000",
+   "id_fonte": "Jean-François Millet - Shepherd Tending His Flock - Google Art Project.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Shepherd_Tending_His_Flock_-_Google_Art_Project.jpg",
+   "titulo": "Pastor cuidando do rebanho",
+   "autor": "Jean-François Millet",
+   "lic": "Public domain"
+  },
+  "E32-bruegel-ladrao": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter_Bruegel_d._%C3%84._035.jpg?width=3000",
+   "id_fonte": "Pieter Bruegel d. Ä. 035.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_d._%C3%84._035.jpg",
+   "titulo": "O misantropo (o ladrão corta a bolsa), 1568",
+   "autor": "Pieter Bruegel, o Velho",
+   "lic": "Public domain"
+  },
+  "E32-herkomer-asilo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_Hubert_von_Herkomer_-_Eventide-_A_Scene_at_the_Westminster_Union_-_Google_Art_Project.jpg?width=3000",
+   "id_fonte": "Sir Hubert von Herkomer - Eventide- A Scene at the Westminster Union - Google Art Project.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Sir_Hubert_von_Herkomer_-_Eventide-_A_Scene_at_the_Westminster_Union_-_Google_Art_Project.jpg",
+   "titulo": "Entardecer",
+   "autor": "Hubert von Herkomer",
+   "lic": "Public domain"
+  },
   "E32-porta-aprisco": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Petrus_als_goede_herder_Gelijkenis_van_de_goede_herder_(serietitel)%2C_RP-P-OB-52.956.jpg?width=3000",
    "titulo": "Porta do aprisco, ovelhas entrando (série A parábola do bom pastor)",
    "autor": "Rijksmuseum (gravura; autoria individual não verificada)",
    "lic": "CC0",
-   "box": [
-    0.28,
-    0.22,
-    0.97,
-    0.74
-   ],
-   "foco": [
-    0.34,
-    0.5
-   ],
    "mov": "push",
    "id_fonte": "Petrus als goede herder Gelijkenis van de goede herder (serietitel), RP-P-OB-52.956.jpg"
   },
@@ -26,16 +99,6 @@
    "titulo": "Ladrões escalando o telhado do aprisco (série A parábola do bom pastor)",
    "autor": "Rijksmuseum (gravura; autoria individual não verificada)",
    "lic": "CC0",
-   "box": [
-    0.45,
-    0.0,
-    0.99,
-    0.62
-   ],
-   "foco": [
-    0.463,
-    0.403
-   ],
    "mov": "push",
    "id_fonte": "Petrus als goede herder Gelijkenis van de goede herder (serietitel), RP-P-OB-52.956.jpg"
   },
@@ -45,16 +108,6 @@
    "titulo": "Ladrões arrombando o aprisco, pastor à porta (gravura, Rijksmuseum)",
    "autor": "Rijksmuseum (gravura; autoria individual não verificada)",
    "lic": "CC0",
-   "box": [
-    0.0,
-    0.02,
-    0.6,
-    0.92
-   ],
-   "foco": [
-    0.267,
-    0.311
-   ],
    "mov": "push",
    "id_fonte": "Goede herder, RP-P-1998-431.jpg"
   },
@@ -64,16 +117,6 @@
    "titulo": "Pastor enfrentando o lobo que ataca o rebanho (gravura, Rijksmuseum)",
    "autor": "Rijksmuseum (gravura; autoria individual não verificada)",
    "lic": "CC0",
-   "box": [
-    0.12,
-    0.15,
-    1.0,
-    0.66
-   ],
-   "foco": [
-    0.386,
-    0.59
-   ],
    "mov": "push",
    "id_fonte": "De goede herder, RP-P-1911-385.jpg"
   },
@@ -83,38 +126,8 @@
    "titulo": "Cristo, o bom pastor, com o rebanho e o lobo (Joh. X, 11)",
    "autor": "Rijksmuseum (gravura holandesa; monograma JL visível, autoria não verificada)",
    "lic": "CC0",
-   "box": [
-    0.02,
-    0.04,
-    0.98,
-    0.75
-   ],
-   "foco": [
-    0.48,
-    0.62
-   ],
    "mov": "push",
    "id_fonte": "Christus als goede herder, RP-P-OB-45.448.jpg"
-  },
-  "E32-luyken-cristo": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christus_als_goede_herder%2C_RP-P-OB-45.448.jpg?width=3400",
-   "titulo": "Cristo, o bom pastor (detalhe, Joh. X, 11)",
-   "autor": "Rijksmuseum (gravura holandesa; monograma JL visível, autoria não verificada)",
-   "lic": "CC0",
-   "box": [
-    0.25,
-    0.25,
-    0.8,
-    0.8
-   ],
-   "foco": [
-    0.436,
-    0.309
-   ],
-   "mov": "push",
-   "id_fonte": "Christus als goede herder, RP-P-OB-45.448.jpg",
-   "pad_top": 0.12
   },
   "E32-pastor-ovelhas-emblema": {
    "fonte": "commons",
@@ -122,16 +135,6 @@
    "titulo": "Cristo, bom pastor, entre as ovelhas (gravura emblemática)",
    "autor": "Rijksmuseum (gravura; autoria individual não verificada)",
    "lic": "CC0",
-   "box": [
-    0.1,
-    0.09,
-    0.92,
-    0.755
-   ],
-   "foco": [
-    0.488,
-    0.275
-   ],
    "mov": "pull",
    "id_fonte": "Christus als Goede Herder, RP-P-OB-7649-9.jpg",
    "pad_top": 0.12
@@ -142,152 +145,8 @@
    "titulo": "Pastor à porta do redil, ovelhas passando (água-forte)",
    "autor": "Rijksmuseum (gravura; autoria individual não verificada)",
    "lic": "CC0",
-   "box": [
-    0.0,
-    0.0,
-    1.0,
-    0.96
-   ],
-   "foco": [
-    0.62,
-    0.521
-   ],
    "mov": "push",
    "id_fonte": "Schaapskooi, RP-P-1886-A-10727.jpg"
-  },
-  "E32-redil-drenthe": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drentse_schaapskooi_Drentsche_schaapskooi_(titel_op_object)%2C_RP-P-1949-675.jpg?width=3000",
-   "titulo": "Redil de ovelhas em Drenthe (água-forte)",
-   "autor": "Rijksmuseum (gravura; autoria individual não verificada)",
-   "lic": "CC0",
-   "box": [
-    0.15,
-    0.1,
-    0.88,
-    0.82
-   ],
-   "foco": [
-    0.507,
-    0.625
-   ],
-   "mov": "push",
-   "id_fonte": "Drentse schaapskooi Drentsche schaapskooi (titel op object), RP-P-1949-675.jpg"
-  },
-  "E32-calvert-pastagem": {
-   "fonte": "cleveland",
-   "url": "https://openaccess-cdn.clevelandart.org/1929.138/1929.138_print.jpg",
-   "titulo": "As ovelhas do seu pasto (xilogravura)",
-   "autor": "Edward Calvert (britânico, 1799–1883)",
-   "lic": "CC0",
-   "box": [
-    0.02,
-    0.03,
-    0.98,
-    0.97
-   ],
-   "foco": [
-    0.208,
-    0.606
-   ],
-   "mov": "pan_lr",
-   "id_fonte": "1929.138"
-  },
-  "E32-jacque-curral": {
-   "fonte": "cleveland",
-   "url": "https://openaccess-cdn.clevelandart.org/1918.125/1918.125_print.jpg",
-   "titulo": "Curral de ovelhas em Béarn (água-forte)",
-   "autor": "Charles-Émile Jacque (francês, 1813–1894)",
-   "lic": "CC0",
-   "box": [
-    0.06,
-    0.06,
-    0.96,
-    0.88
-   ],
-   "foco": [
-    0.387,
-    0.609
-   ],
-   "mov": "push",
-   "id_fonte": "1918.125"
-  },
-  "E32-cristo-cordeiro": {
-   "fonte": "wellcome",
-   "url": "https://iiif.wellcomecollection.org/image/V0035575/full/!2400,2400/0/default.jpg",
-   "titulo": "Cristo, o bom pastor, com o cordeiro nos ombros (gravura)",
-   "autor": "Gravador anônimo (Wellcome Collection)",
-   "lic": "Public Domain Mark",
-   "box": [
-    0.04,
-    0.02,
-    0.96,
-    0.89
-   ],
-   "foco": [
-    0.489,
-    0.149
-   ],
-   "mov": "push",
-   "id_fonte": "stjt3muh",
-   "pad_top": 0.12
-  },
-  "E32-pastor-cao-rebanho": {
-   "fonte": "wellcome",
-   "url": "https://iiif.wellcomecollection.org/image/V0023286/full/!2400,2400/0/default.jpg",
-   "titulo": "Pastor e cão conduzindo o rebanho ao entardecer (gravura)",
-   "autor": "Gravador anônimo (Wellcome Collection)",
-   "lic": "Public Domain Mark",
-   "box": [
-    0.04,
-    0.06,
-    0.96,
-    0.66
-   ],
-   "foco": [
-    0.33,
-    0.585
-   ],
-   "mov": "pan_lr",
-   "id_fonte": "s8wntuhb"
-  },
-  "E32-matsys-banqueiro": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Quinten_Metsys-Banquier_et_sa_femme.jpg?width=3000",
-   "titulo": "O cambista e sua esposa",
-   "autor": "Quentin Matsys (1514)",
-   "lic": "Public domain",
-   "box": [
-    0.0,
-    0.0,
-    1.0,
-    0.97
-   ],
-   "foco": [
-    0.33,
-    0.536
-   ],
-   "mov": "push",
-   "id_fonte": "Quinten Metsys-Banquier et sa femme.jpg"
-  },
-  "E32-matsys-moedas": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Quinten_Metsys-Banquier_et_sa_femme.jpg?width=3000",
-   "titulo": "O cambista e sua esposa (detalhe: moedas e livro-caixa)",
-   "autor": "Quentin Matsys (1514)",
-   "lic": "Public domain",
-   "box": [
-    0.0,
-    0.45,
-    0.95,
-    0.99
-   ],
-   "foco": [
-    0.421,
-    0.093
-   ],
-   "mov": "pan_lr",
-   "id_fonte": "Quinten Metsys-Banquier et sa femme.jpg"
   },
   "E32-rembrandt-rico": {
    "fonte": "commons",
@@ -295,38 +154,9 @@
    "titulo": "A parábola do rico insensato",
    "autor": "Rembrandt (1627)",
    "lic": "Public domain",
-   "box": [
-    0.0,
-    0.0,
-    1.0,
-    1.0
-   ],
-   "foco": [
-    0.52,
-    0.4
-   ],
    "mov": "push",
    "id_fonte": "Rembrandt - The Parable of the Rich Fool.jpg",
    "pad_top": 0.08
-  },
-  "E32-rembrandt-papeis": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_-_The_Parable_of_the_Rich_Fool.jpg?width=3000",
-   "titulo": "A parábola do rico insensato (detalhe: papéis e livros)",
-   "autor": "Rembrandt (1627)",
-   "lic": "Public domain",
-   "box": [
-    0.05,
-    0.35,
-    0.62,
-    0.97
-   ],
-   "foco": [
-    0.491,
-    0.403
-   ],
-   "mov": "pan_lr",
-   "id_fonte": "Rembrandt - The Parable of the Rich Fool.jpg"
   },
   "E32-gogh-mesa": {
    "fonte": "commons",
@@ -334,36 +164,7 @@
    "titulo": "Os comedores de batata (litografia)",
    "autor": "Vincent van Gogh (1885)",
    "lic": "CC0",
-   "box": [
-    0.02,
-    0.03,
-    0.98,
-    0.97
-   ],
-   "foco": [
-    0.5,
-    0.5
-   ],
    "mov": "pull",
-   "id_fonte": "Vincent van Gogh, Potato Eaters, 1885, NGA 39824.jpg"
-  },
-  "E32-gogh-mulher": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent_van_Gogh%2C_Potato_Eaters%2C_1885%2C_NGA_39824.jpg?width=3000",
-   "titulo": "Os comedores de batata (detalhe: a mulher à mesa)",
-   "autor": "Vincent van Gogh (1885)",
-   "lic": "CC0",
-   "box": [
-    0.0,
-    0.2,
-    0.6,
-    0.9
-   ],
-   "foco": [
-    0.333,
-    0.357
-   ],
-   "mov": "push",
    "id_fonte": "Vincent van Gogh, Potato Eaters, 1885, NGA 39824.jpg"
   },
   "E32-murillo-bom-pastor": {
@@ -372,16 +173,6 @@
    "titulo": "O bom pastor",
    "autor": "Bartolomé Esteban Murillo (c. 1660)",
    "lic": "Public domain",
-   "box": [
-    0.2,
-    0.16,
-    0.95,
-    0.64
-   ],
-   "foco": [
-    0.26,
-    0.4
-   ],
    "mov": "push",
    "id_fonte": "BuenPastorMurillo1660.jpg"
   },
@@ -391,214 +182,272 @@
    "titulo": "Pastor e ovelhas",
    "autor": "Anton Mauve (séc. XIX)",
    "lic": "Public domain",
-   "box": [
-    0.0,
-    0.0,
-    1.0,
-    0.62
-   ],
-   "foco": [
-    0.62,
-    0.5
-   ],
    "mov": "push",
    "id_fonte": "'Shepherd and Sheep' by Anton Mauve, Cincinnati Art Museum.JPG"
+  },
+  "E32-cristo-cordeiro": {
+   "fonte": "wellcome",
+   "url": "https://iiif.wellcomecollection.org/image/V0035575/full/!2400,2400/0/default.jpg",
+   "titulo": "Cristo, o bom pastor, com o cordeiro nos ombros (gravura)",
+   "autor": "Gravador anônimo (Wellcome Collection)",
+   "lic": "Public Domain Mark",
+   "mov": "push",
+   "id_fonte": "stjt3muh",
+   "pad_top": 0.12
   }
  },
  "cenas": {
-  "S01": [
-   {
-    "obra": "E32-matsys-banqueiro",
-    "mov": "push",
-    "frac": 0.5
-   },
-   {
-    "obra": "E32-matsys-moedas",
-    "mov": "pan_lr",
-    "frac": 1.0,
-    "a": [
-     0.3,
-     0.5,
-     0.34
-    ],
-    "b": [
-     0.56,
-     0.5,
-     0.34
-    ]
-   }
-  ],
-  "S02": [
-   {
-    "obra": "E32-ladroes-telhado",
-    "mov": "push",
-    "frac": 0.5
-   },
-   {
-    "obra": "E32-luyken-rebanho",
-    "mov": "push",
-    "frac": 1.0,
-    "in": "dissolve"
-   }
-  ],
-  "S03": [
-   {
-    "obra": "E32-ladroes-arrombam",
-    "mov": "push",
-    "frac": 0.5
-   },
-   {
-    "obra": "E32-porta-aprisco",
-    "mov": "push",
-    "frac": 1.0
-   }
-  ],
-  "S04": [
-   {
-    "obra": "E32-pastor-porta-ovil",
-    "mov": "push",
-    "frac": 0.45
-   },
-   {
-    "obra": "E32-calvert-pastagem",
-    "mov": "pan_lr",
-    "frac": 1.0,
-    "in": "dissolve",
-    "a": [
-     0.22,
-     0.57,
-     0.3
-    ],
-    "b": [
-     0.44,
-     0.57,
-     0.3
-    ]
-   }
-  ],
-  "S05": [
-   {
-    "obra": "E32-cristo-cordeiro",
-    "mov": "push",
-    "frac": 1.0
-   }
-  ],
-  "S06": [
-   {
-    "obra": "E32-pastor-e-lobo",
-    "mov": "pan",
-    "frac": 1.0,
-    "a": [
-     0.29,
-     0.5,
-     0.254
-    ],
-    "b": [
-     0.48,
-     0.5,
-     0.254
-    ]
-   }
-  ],
-  "S07": [
-   {
-    "obra": "E32-pastor-ovelhas-emblema",
-    "mov": "pull",
-    "frac": 1.0
-   }
-  ],
-  "S08": [
-   {
-    "obra": "E32-rembrandt-rico",
-    "mov": "push",
-    "frac": 1.0
-   }
-  ],
-  "S09": [
-   {
-    "obra": "E32-jacque-curral",
-    "mov": "push",
-    "frac": 0.5
-   },
-   {
-    "obra": "E32-murillo-bom-pastor",
-    "mov": "push",
-    "frac": 1.0,
-    "in": "dissolve"
-   }
-  ],
-  "S10": [
-   {
-    "obra": "E32-gogh-mesa",
-    "mov": "pull",
-    "frac": 0.5,
-    "in": "dissolve"
-   },
-   {
-    "obra": "E32-gogh-mulher",
-    "mov": "push",
-    "frac": 1.0
-   }
-  ],
-  "S11": [
-   {
-    "obra": "E32-redil-drenthe",
-    "mov": "push",
-    "frac": 0.5,
-    "in": "dissolve"
-   },
-   {
-    "obra": "E32-pastor-cao-rebanho",
-    "mov": "pan",
-    "frac": 1.0,
-    "a": [
-     0.33,
-     0.5,
-     0.31
-    ],
-    "b": [
-     0.62,
-     0.5,
-     0.31
-    ]
-   }
-  ],
-  "S12": [
-   {
-    "obra": "E32-rembrandt-papeis",
-    "mov": "pan_lr",
-    "frac": 0.3,
-    "a": [
-     0.35,
-     0.5,
-     0.45
-    ],
-    "b": [
-     0.55,
-     0.5,
-     0.45
-    ]
-   },
-   {
-    "obra": "E32-mauve-pastor",
-    "mov": "push",
-    "frac": 0.62
-   },
-   {
-    "obra": "E32-luyken-cristo",
-    "mov": "push",
-    "frac": 1.0,
-    "in": "dissolve"
-   }
-  ]
- },
- "capa": {
-  "top": "E32-luyken-rebanho"
- },
- "ovs": 0.45,
- "atraso_corte": 0.45,
- "vel_max": {
-  "zoom": 0.07,
-  "pan_px": 150
+  "S00": {
+   "estacao": "A",
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E32-honthorst-moeda",
+     "x": 0,
+     "y": 400,
+     "w": 900
+    }
+   ]
+  },
+  "S01": {
+   "estacao": "A",
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E32-champaigne-pastor",
+     "x": 0,
+     "y": 400,
+     "w": 900
+    }
+   ]
+  },
+  "S02": {
+   "estacao": "A",
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E32-champaigne-jb",
+     "x": 0,
+     "y": 400,
+     "w": 900
+    }
+   ]
+  },
+  "S03": {
+   "estacao": "A",
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E32-bouguereau-cordeiro",
+     "x": 0,
+     "y": 400,
+     "w": 900
+    }
+   ]
+  },
+  "S04": {
+   "estacao": "A",
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E32-israels-mesa",
+     "x": 0,
+     "y": 400,
+     "w": 900
+    }
+   ]
+  },
+  "S05": {
+   "estacao": "A",
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E32-mauve-neve",
+     "x": 0,
+     "y": 400,
+     "w": 900
+    }
+   ]
+  },
+  "S06": {
+   "estacao": "A",
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E32-millet-guarda",
+     "x": 0,
+     "y": 400,
+     "w": 900
+    }
+   ]
+  },
+  "S07": {
+   "estacao": "A",
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E32-bruegel-ladrao",
+     "x": 0,
+     "y": 400,
+     "w": 900
+    }
+   ]
+  },
+  "S08": {
+   "estacao": "A",
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E32-herkomer-asilo",
+     "x": 0,
+     "y": 400,
+     "w": 900
+    }
+   ]
+  },
+  "S09": {
+   "estacao": "A",
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E32-porta-aprisco",
+     "x": 0,
+     "y": 400,
+     "w": 900
+    }
+   ]
+  },
+  "S10": {
+   "estacao": "A",
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E32-ladroes-telhado",
+     "x": 0,
+     "y": 400,
+     "w": 900
+    }
+   ]
+  },
+  "S11": {
+   "estacao": "A",
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E32-ladroes-arrombam",
+     "x": 0,
+     "y": 400,
+     "w": 900
+    }
+   ]
+  },
+  "S12": {
+   "estacao": "A",
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E32-pastor-e-lobo",
+     "x": 0,
+     "y": 400,
+     "w": 900
+    }
+   ]
+  },
+  "S13": {
+   "estacao": "A",
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E32-luyken-rebanho",
+     "x": 0,
+     "y": 400,
+     "w": 900
+    }
+   ]
+  },
+  "S14": {
+   "estacao": "A",
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E32-pastor-ovelhas-emblema",
+     "x": 0,
+     "y": 400,
+     "w": 900
+    }
+   ]
+  },
+  "S15": {
+   "estacao": "A",
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E32-pastor-porta-ovil",
+     "x": 0,
+     "y": 400,
+     "w": 900
+    }
+   ]
+  },
+  "S16": {
+   "estacao": "A",
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E32-rembrandt-rico",
+     "x": 0,
+     "y": 400,
+     "w": 900
+    }
+   ]
+  },
+  "S17": {
+   "estacao": "A",
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E32-gogh-mesa",
+     "x": 0,
+     "y": 400,
+     "w": 900
+    }
+   ]
+  },
+  "S18": {
+   "estacao": "A",
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E32-murillo-bom-pastor",
+     "x": 0,
+     "y": 400,
+     "w": 900
+    }
+   ]
+  },
+  "S19": {
+   "estacao": "A",
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E32-mauve-pastor",
+     "x": 0,
+     "y": 400,
+     "w": 900
+    }
+   ]
+  },
+  "S20": {
+   "estacao": "A",
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E32-cristo-cordeiro",
+     "x": 0,
+     "y": 400,
+     "w": 900
+    }
+   ]
+  }
  }
 }
