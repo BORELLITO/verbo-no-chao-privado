@@ -33,6 +33,7 @@
 3. Voz ElevenLabs para HISTÓRIAS DA BÍBLIA: a autorização permanente cita DORES, FORA e ORANDO.
 
 ## 6. Outros
+- **Linha inteira (24/12):** `docs/20_LINHA_INTEIRA.md`. Testada com o FORA 17: vídeo completo em 13 min sem toque (run 51652586675); plano com defeito parou na prévia (run 51656023265). Falta exercitar: disparo ao fim de uma voz nova, etapa guardar e registro no main.
 - Instruções e descrição do projeto no claude.ai atualizadas e conferidas em 23/12.
 - HISTÓRIAS 4: o texto tem revisão interna (conferido com ressalvas) e aprovação do dono em 14/12; não houve revisor independente. O canto do galo exige crédito na postagem (campo `posting.credito`, já nas 4 redes).
 - HISTÓRIA NO CHÃO EP02 (Davi e Golias, longo): piloto das cenas 1–2 entregue em 21/12, não aprovado. Detalhes no histórico e em docs/10 e 11.
