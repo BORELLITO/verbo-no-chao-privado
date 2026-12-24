@@ -23,6 +23,7 @@
 - YouTube tem 3 PRIVADOS no visual antigo (FORA 15, DORES 18, FORA 16): não publicar sem decidir a versão.
 
 ## 4. Redes
+- **24/12: a Meta suspendeu a conta por segurança (acesso suspeito, não conteúdo) às 18:16; o dono informou às 18:28 que recuperou.** Segunda vez em 5 dias (a outra: 19/12). Até o dono liberar: não abrir Instagram nem Facebook por navegador, não rodar `vnc-instagram` nem `vnc-facebook` (nem probe) e não gerar chave nova. IG_TOKEN: NÃO VERIFICADO desde a suspensão; em 19/12 ele caiu (erro 190/460). Grade 24–30/12 vencendo: refazer as datas antes de agendar.
 - Instagram e Facebook por workflow; IG_TOKEN vence em 21/02/2027. YouTube e TikTok pelo navegador do PC do dono (Chrome logado).
 - Diferenças conhecidas (só ORANDO, fora da grade): Instagram sem ORANDO 4 e 5; TikTok sem ORANDO 4.
 
