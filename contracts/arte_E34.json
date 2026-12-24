@@ -3,22 +3,28 @@
  "motor": "dores_luz",
  "quadro": "DORES DA VIDA",
  "luz": [
-  560,
-  600
+  760,
+  640
  ],
+ "amanhecer_dur": 3.2,
+ "variacao": {
+  "objeto_simbolo": "o farol: uma luz firme no horizonte de um mar bravo",
+  "abertura": "homem sozinho num bote enquanto o mar sobe",
+  "transicao": "o mar escurece antes do salmo e antes de Cristo aparecer no barco; clarão no abraço dos amigos e na chegada ao farol",
+  "virada": "o sol nasce atrás da rocha com a cruz quando o salmo começa"
+ },
+ "capa": {
+  "top": "E34-homer-bote"
+ },
+ "capa_motor": {
+  "cena": "S01"
+ },
  "obras": {
   "E34-homer-bote": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Winslow_Homer_-_The_Fog_Warning_-_Google_Art_Project.jpg?width=3000",
    "titulo": "O aviso da neblina",
    "autor": "Winslow Homer",
-   "lic": "Public domain"
-  },
-  "E34-farol": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aivazovsky_-_Sea_coast_at_night._Near_the_beacon.jpg?width=3000",
-   "titulo": "Costa à noite, perto do farol",
-   "autor": "Ivan Aivazovsky",
    "lic": "Public domain"
   },
   "E34-vermeer-carta": {
@@ -198,6 +204,13 @@
     1,
     1
    ]
+  },
+  "E34-farol": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aivazovsky_-_Sea_coast_at_night._Near_the_beacon.jpg?width=3000",
+   "titulo": "Costa à noite, perto do farol",
+   "autor": "Ivan Aivazovsky",
+   "lic": "Public domain"
   }
  },
  "cenas": {
@@ -205,96 +218,766 @@
    "tipo": "paisagem",
    "obra": "E34-homer-bote",
    "ponto": [
-    0.5,
-    0.5
-   ]
+    0.569,
+    0.4922
+   ],
+   "larg": 1.671,
+   "z0": 1.04,
+   "z1": 1.04,
+   "caixa": [
+    0.05,
+    0.03,
+    1,
+    1
+   ],
+   "margem": [
+    0.0,
+    0.433,
+    0.0,
+    0.0
+   ],
+   "perto": [
+    [
+     0.1895,
+     0.4388
+    ],
+    [
+     0.2526,
+     0.3885
+    ],
+    [
+     0.3263,
+     0.3957
+    ],
+    [
+     0.3895,
+     0.4029
+    ],
+    [
+     0.4211,
+     0.4964
+    ],
+    [
+     0.4737,
+     0.5827
+    ],
+    [
+     0.6842,
+     0.7122
+    ],
+    [
+     0.7684,
+     0.8921
+    ],
+    [
+     0.6842,
+     0.9424
+    ],
+    [
+     0.4211,
+     0.8561
+    ],
+    [
+     0.2632,
+     0.7482
+    ],
+    [
+     0.2,
+     0.6043
+    ]
+   ],
+   "dy": -90,
+   "base": 1,
+   "gama": 1.1
   },
   "S02": {
    "tipo": "paisagem",
-   "obra": "E34-farol",
+   "obra": "E34-vermeer-carta",
    "ponto": [
-    0.5,
-    0.5
-   ]
+    0.6967,
+    0.3623
+   ],
+   "larg": 1.389,
+   "z0": 1,
+   "z1": 1.08,
+   "caixa": [
+    0,
+    0.01,
+    1,
+    1
+   ],
+   "margem": [
+    0.0,
+    0.162,
+    0.0,
+    0.0
+   ],
+   "perto": [
+    [
+     0.42,
+     0.3913
+    ],
+    [
+     0.42,
+     0.3043
+    ],
+    [
+     0.47,
+     0.2609
+    ],
+    [
+     0.56,
+     0.2609
+    ],
+    [
+     0.6,
+     0.3391
+    ],
+    [
+     0.66,
+     0.4348
+    ],
+    [
+     0.72,
+     0.6087
+    ],
+    [
+     0.73,
+     0.7217
+    ],
+    [
+     0.72,
+     0.8696
+    ],
+    [
+     0.45,
+     0.8696
+    ],
+    [
+     0.41,
+     0.7043
+    ],
+    [
+     0.42,
+     0.5826
+    ],
+    [
+     0.36,
+     0.5043
+    ],
+    [
+     0.37,
+     0.4435
+    ],
+    [
+     0.43,
+     0.4348
+    ]
+   ],
+   "gama": 1.1
   },
   "S03": {
    "tipo": "paisagem",
-   "obra": "E34-vermeer-carta",
+   "obra": "E34-friedrich-rocha",
    "ponto": [
-    0.5,
-    0.5
-   ]
+    0.6466,
+    0.5531
+   ],
+   "larg": 1.63,
+   "z0": 1,
+   "z1": 1.09,
+   "caixa": [
+    0.12,
+    0.05,
+    1,
+    1
+   ],
+   "margem": [
+    0.0,
+    0.263,
+    0.0,
+    0.0
+   ],
+   "perto": [
+    [
+     0.3409,
+     1.0
+    ],
+    [
+     0.4205,
+     0.7917
+    ],
+    [
+     0.5114,
+     0.7
+    ],
+    [
+     0.5455,
+     0.6333
+    ],
+    [
+     0.5795,
+     0.625
+    ],
+    [
+     0.6023,
+     0.5083
+    ],
+    [
+     0.6136,
+     0.5083
+    ],
+    [
+     0.625,
+     0.6167
+    ],
+    [
+     0.6818,
+     0.625
+    ],
+    [
+     0.7159,
+     0.7167
+    ],
+    [
+     0.8068,
+     0.775
+    ],
+    [
+     0.8636,
+     1.0
+    ]
+   ],
+   "entra": "escuro",
+   "base": 1,
+   "raios": 1,
+   "verso": "S03:Deus",
+   "gama": 2.0,
+   "claro": [
+    176,
+    164,
+    158
+   ],
+   "prof": 1.4
   },
   "S04": {
    "tipo": "paisagem",
-   "obra": "E34-friedrich-rocha",
+   "obra": "E34-aivazovsky-nona",
    "ponto": [
-    0.5,
-    0.5
-   ]
+    0.6,
+    0.5312
+   ],
+   "larg": 1.62,
+   "z0": 1.05,
+   "z1": 1.05,
+   "caixa": [
+    0,
+    0.02,
+    1,
+    1
+   ],
+   "margem": [
+    0.0,
+    0.306,
+    0.0,
+    0.0
+   ],
+   "dx": -150,
+   "base": 1,
+   "gama": 1.15
   },
   "S05": {
    "tipo": "paisagem",
-   "obra": "E34-aivazovsky-nona",
+   "obra": "E34-honthorst-davi",
    "ponto": [
-    0.5,
-    0.5
-   ]
+    0.6982,
+    0.3799
+   ],
+   "larg": 1.231,
+   "z0": 1.08,
+   "z1": 1,
+   "caixa": [
+    0,
+    0.02,
+    1,
+    1
+   ],
+   "margem": [
+    0.0,
+    0.224,
+    0.0,
+    0.0
+   ],
+   "perto": [
+    [
+     0.15,
+     0.4167
+    ],
+    [
+     0.17,
+     0.3167
+    ],
+    [
+     0.3,
+     0.25
+    ],
+    [
+     0.45,
+     0.275
+    ],
+    [
+     0.56,
+     0.3333
+    ],
+    [
+     0.6,
+     0.4333
+    ],
+    [
+     0.57,
+     0.5417
+    ],
+    [
+     0.53,
+     0.6
+    ],
+    [
+     0.6,
+     0.7083
+    ],
+    [
+     0.8,
+     0.7333
+    ],
+    [
+     0.82,
+     0.8167
+    ],
+    [
+     0.6,
+     0.9583
+    ],
+    [
+     0.0,
+     0.9583
+    ],
+    [
+     0.0,
+     0.625
+    ],
+    [
+     0.15,
+     0.5667
+    ]
+   ],
+   "prof": 1.6
   },
   "S06": {
    "tipo": "paisagem",
-   "obra": "E34-honthorst-davi",
-   "ponto": [
-    0.5,
-    0.5
-   ]
-  },
-  "S07": {
-   "tipo": "paisagem",
    "obra": "E34-rembrandt-galileia",
    "ponto": [
-    0.5,
-    0.5
-   ]
+    0.64,
+    0.5318
+   ],
+   "larg": 1.389,
+   "z0": 1,
+   "z1": 1.1,
+   "caixa": [
+    0.25,
+    0.2,
+    1,
+    1
+   ],
+   "perto": [
+    [
+     0.2,
+     0.8125
+    ],
+    [
+     0.2267,
+     0.625
+    ],
+    [
+     0.36,
+     0.575
+    ],
+    [
+     0.4667,
+     0.5625
+    ],
+    [
+     0.6,
+     0.575
+    ],
+    [
+     0.7067,
+     0.625
+    ],
+    [
+     0.7333,
+     0.75
+    ],
+    [
+     0.6667,
+     0.8375
+    ],
+    [
+     0.3333,
+     0.8375
+    ]
+   ],
+   "entra": "escuro",
+   "base": 1,
+   "gama": 0.7,
+   "prof": 1.5
+  },
+  "S07": {
+   "tipo": "janela",
+   "obra": "E34-rembrandt-repouso",
+   "ponto": [
+    0.4355,
+    0.6104
+   ],
+   "larg": 1.837,
+   "z0": 1.1,
+   "z1": 1,
+   "caixa": [
+    0.1,
+    0.3,
+    0.72,
+    1
+   ],
+   "margem": [
+    0.0,
+    0.0,
+    0.0,
+    0.1
+   ],
+   "fonte": [
+    0.12,
+    0.42,
+    0.7,
+    0.92
+   ],
+   "corte": 40,
+   "gama": 0.62,
+   "base": 1
   },
   "S08": {
    "tipo": "paisagem",
-   "obra": "E34-rembrandt-repouso",
+   "obra": "E34-friedrich-arvore",
    "ponto": [
-    0.5,
-    0.5
+    0.6,
+    0.4476
+   ],
+   "larg": 1.852,
+   "z0": 1,
+   "z1": 1.09,
+   "caixa": [
+    0,
+    0.02,
+    1,
+    1
+   ],
+   "margem": [
+    0.0,
+    0.153,
+    0.0,
+    0.0
+   ],
+   "perto": [
+    [
+     0.46,
+     0.3805
+    ],
+    [
+     0.5,
+     0.292
+    ],
+    [
+     0.53,
+     0.3805
+    ],
+    [
+     0.62,
+     0.4248
+    ],
+    [
+     0.66,
+     0.5575
+    ],
+    [
+     0.63,
+     0.6903
+    ],
+    [
+     0.57,
+     0.7522
+    ],
+    [
+     0.58,
+     0.8673
+    ],
+    [
+     0.45,
+     0.8673
+    ],
+    [
+     0.46,
+     0.7522
+    ],
+    [
+     0.38,
+     0.7168
+    ],
+    [
+     0.42,
+     0.6018
+    ],
+    [
+     0.4,
+     0.4336
+    ]
+   ],
+   "base": 1,
+   "gama": 1.7,
+   "claro": [
+    185,
+    172,
+    166
    ]
   },
   "S09": {
    "tipo": "paisagem",
-   "obra": "E34-friedrich-arvore",
+   "obra": "E34-maes-oracao",
    "ponto": [
-    0.5,
-    0.5
-   ]
+    0.6843,
+    0.4066
+   ],
+   "larg": 1.296,
+   "z0": 1,
+   "z1": 1.08,
+   "margem": [
+    0.0,
+    0.2,
+    0.0,
+    0.0
+   ],
+   "perto": [
+    [
+     0.2,
+     0.7083
+    ],
+    [
+     0.2,
+     0.5167
+    ],
+    [
+     0.3,
+     0.4583
+    ],
+    [
+     0.34,
+     0.35
+    ],
+    [
+     0.42,
+     0.3167
+    ],
+    [
+     0.49,
+     0.3667
+    ],
+    [
+     0.49,
+     0.4833
+    ],
+    [
+     0.57,
+     0.5417
+    ],
+    [
+     0.56,
+     0.6667
+    ],
+    [
+     0.5,
+     0.6667
+    ],
+    [
+     0.35,
+     0.6667
+    ]
+   ],
+   "gama": 0.85
   },
   "S10": {
    "tipo": "paisagem",
-   "obra": "E34-maes-oracao",
+   "obra": "E34-rembrandt-davi-jonatas",
    "ponto": [
-    0.5,
-    0.5
-   ]
+    0.7006,
+    0.4809
+   ],
+   "larg": 1.574,
+   "z0": 1.03,
+   "z1": 1.03,
+   "caixa": [
+    0,
+    0.02,
+    1,
+    0.72
+   ],
+   "margem": [
+    0.0,
+    0.086,
+    0.0,
+    0.0
+   ],
+   "perto": [
+    [
+     0.37,
+     0.9079
+    ],
+    [
+     0.4,
+     0.6447
+    ],
+    [
+     0.43,
+     0.5395
+    ],
+    [
+     0.44,
+     0.3947
+    ],
+    [
+     0.5,
+     0.3684
+    ],
+    [
+     0.56,
+     0.4474
+    ],
+    [
+     0.62,
+     0.5789
+    ],
+    [
+     0.7,
+     0.7105
+    ],
+    [
+     0.74,
+     0.9211
+    ],
+    [
+     0.7,
+     1.0
+    ],
+    [
+     0.38,
+     1.0
+    ]
+   ],
+   "entra": "clarao",
+   "dx": 120,
+   "raios": 1,
+   "base": 1,
+   "gama": 0.75
   },
   "S11": {
    "tipo": "paisagem",
-   "obra": "E34-rembrandt-davi-jonatas",
+   "obra": "E34-friedrich-lua",
    "ponto": [
-    0.5,
-    0.5
-   ]
+    0.479,
+    0.55
+   ],
+   "larg": 1.653,
+   "z0": 1.08,
+   "z1": 1,
+   "caixa": [
+    0.01,
+    0.02,
+    1,
+    1
+   ],
+   "margem": [
+    0.202,
+    0.224,
+    0.0,
+    0.0
+   ],
+   "perto": [
+    [
+     0.4958,
+     0.6667
+    ],
+    [
+     0.4958,
+     0.55
+    ],
+    [
+     0.521,
+     0.5167
+    ],
+    [
+     0.563,
+     0.5167
+    ],
+    [
+     0.5882,
+     0.6083
+    ],
+    [
+     0.5966,
+     0.55
+    ],
+    [
+     0.6303,
+     0.5333
+    ],
+    [
+     0.6639,
+     0.625
+    ],
+    [
+     0.6639,
+     0.6667
+    ]
+   ],
+   "base": 1,
+   "gama": 1.2
   },
   "S12": {
    "tipo": "paisagem",
-   "obra": "E34-friedrich-lua",
+   "obra": "E34-farol",
    "ponto": [
-    0.5,
-    0.5
+    0.4068,
+    0.5482
+   ],
+   "larg": 1.967,
+   "z0": 1,
+   "z1": 1.09,
+   "caixa": [
+    0.01,
+    0.01,
+    1,
+    0.99
+   ],
+   "margem": [
+    0.192,
+    0.133,
+    0.0,
+    0.031
+   ],
+   "entra": "clarao",
+   "raios": 1,
+   "base": 1,
+   "gama": 1.3,
+   "claro": [
+    190,
+    176,
+    170
    ]
   }
  }
