@@ -5,10 +5,11 @@ from motores.nucleo import arte as A
 
 def margem(im, m):
     """Aumenta a pintura com a propria parede ou o proprio ceu, desfocados: [esq, topo, dir, base] em fracao do tamanho. Da espaco para por a pessoa ao lado da luz. So onde a borda e lisa."""
-    h, w = im.shape[:2]; e, t, d, b = int(m[0] * w), int(m[1] * h), int(m[2] * w), int(m[3] * h); o = cv2.copyMakeBorder(im, t, b, e, d, cv2.BORDER_REPLICATE); s = max(8, w / 28)
+    h, w = im.shape[:2]; e, t, d, b = int(m[0] * w), int(m[1] * h), int(m[2] * w), int(m[3] * h); o = cv2.copyMakeBorder(im, t, b, e, d, cv2.BORDER_REPLICATE); s = max(8, w / 14)
     k = np.zeros(o.shape[:2], np.float32); k[t:t + h, e:e + w] = 1; k = cv2.GaussianBlur(cv2.erode(cv2.copyMakeBorder(k, 1, 1, 1, 1, cv2.BORDER_REPLICATE), np.ones((int(s) | 1, int(s) | 1)))[1:-1, 1:-1], (0, 0), s / 2.5)
     q = cv2.resize(cv2.GaussianBlur(cv2.resize(o, None, fx=.25, fy=.25, interpolation=cv2.INTER_AREA), (0, 0), s / 4), (o.shape[1], o.shape[0]), interpolation=cv2.INTER_CUBIC)
-    return (o * k[..., None] + q * (1 - k[..., None])).clip(0, 255).astype(np.uint8)
+    g = np.random.default_rng(3).normal(0, 1, o.shape[:2]).astype(np.float32); g = cv2.GaussianBlur(g, (0, 0), 1.2) * 9   # textura leve: a margem nao pode parecer plastico
+    return (o * k[..., None] + (q + g[..., None]) * (1 - k[..., None])).clip(0, 255).astype(np.uint8)
 
 
 def preparar(plano, obra_path, d):
