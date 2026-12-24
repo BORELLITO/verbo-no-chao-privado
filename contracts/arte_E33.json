@@ -1,6 +1,68 @@
 {
  "episode": "E33",
+ "motor": "dores_luz",
+ "quadro": "DORES DA VIDA",
+ "luz": [
+  300,
+  520
+ ],
  "obras": {
+  "E33-tour-espelho": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Penitent_Magdalen_MET_DT7252.jpg?width=3000",
+   "titulo": "Madalena com duas chamas",
+   "autor": "Georges de La Tour",
+   "lic": "CC0"
+  },
+  "E33-tour-fumaca": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Magdalen_with_the_Smoking_Flame_c1640_Georges_de_La_Tour.jpg?width=3000",
+   "titulo": "Madalena com a chama",
+   "autor": "Georges de La Tour",
+   "lic": "Public domain"
+  },
+  "E33-tour-pedro": {
+   "fonte": "commons",
+   "url": "https://openaccess-cdn.clevelandart.org/1951.454/1951.454_print.jpg",
+   "titulo": "São Pedro arrependido",
+   "autor": "Georges de La Tour",
+   "lic": "CC0"
+  },
+  "E33-solskin": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stue_i_Strandgade_med_solskin_p%C3%A5_gulvet.jpg?width=3000",
+   "titulo": "Interior em Strandgade, sol no chão",
+   "autor": "Vilhelm Hammershøi",
+   "lic": "Public domain"
+  },
+  "E33-dou": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gerard_Dou_005.jpg?width=3000",
+   "titulo": "Velha lendo",
+   "autor": "Gerrit Dou",
+   "lic": "Public domain"
+  },
+  "E33-banjo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Ossawa_Tanner,_The_Banjo_Lesson_(darker).jpg?width=3000",
+   "titulo": "A lição de banjo",
+   "autor": "Henry Ossawa Tanner",
+   "lic": "Public domain"
+  },
+  "E33-anunciacao": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Annunciation,_Philadelphia_Museum_of_Art,_W1899-1-1-pma,_by_Henry_Ossawa_Tanner.jpg?width=3000",
+   "titulo": "A anunciação",
+   "autor": "Henry Ossawa Tanner",
+   "lic": "Public domain"
+  },
+  "E33-emaus": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fritz_von_Uhde_-_Der_Gang_nach_Emmaus_(1891).jpg?width=3000",
+   "titulo": "A caminho de Emaús",
+   "autor": "Fritz von Uhde",
+   "lic": "Public domain"
+  },
   "E33-hammershoi-costas": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammershoi_-_Interieur_mit_Rueckenansicht_einer_Frau_-_1903-1904_-_Randers_Kunstmuseum.jpg?width=2470",
@@ -37,24 +99,6 @@
    ],
    "id_fonte": "Vilhelm Hammershøi Interior from Bredgade.jpg"
   },
-  "E33-vien-melancolia": {
-   "fonte": "cleveland",
-   "url": "https://openaccess-cdn.clevelandart.org/1996.1/1996.1_print.jpg",
-   "titulo": "Sweet Melancholy (Doce melancolia)",
-   "autor": "Joseph-Marie Vien",
-   "lic": "CC0",
-   "box": [
-    0.04,
-    0.0,
-    0.96,
-    0.86
-   ],
-   "foco": [
-    0.5,
-    0.3
-   ],
-   "id_fonte": "1996.1"
-  },
   "E33-gogh-sofrimento": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Trauernder_alter_Mann.jpeg?width=3000",
@@ -67,66 +111,6 @@
    ],
    "id_fonte": "Van Gogh - Trauernder alter Mann.jpeg"
   },
-  "E33-horas-davi": {
-   "fonte": "cleveland",
-   "url": "https://openaccess-cdn.clevelandart.org/2003.174/2003.174_print.jpg",
-   "titulo": "Livro de Horas: Salmos Penitenciais e o rei Davi em oração",
-   "autor": "Noël Bellemare e oficina das Horas dos anos 1520",
-   "lic": "CC0",
-   "box": [
-    0.5,
-    0.03,
-    0.98,
-    0.97
-   ],
-   "foco": [
-    0.56,
-    0.48
-   ],
-   "id_fonte": "2003.174"
-  },
-  "E33-evangelho-fol100": {
-   "fonte": "cleveland",
-   "url": "https://openaccess-cdn.clevelandart.org/1942.152.100.a/1942.152.100.a_print.jpg",
-   "titulo": "Texto, fólio 100 recto, de um Evangelho com comentários",
-   "autor": "Escriba bizantino desconhecido",
-   "lic": "CC0",
-   "box": [
-    0.06,
-    0.03,
-    0.94,
-    0.97
-   ],
-   "foco": [
-    0.5,
-    0.45
-   ],
-   "id_fonte": "1942.152.100.a"
-  },
-  "E33-pedro-chave": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/De_heilige_Petrus_Rijksmuseum_SK-A-644.jpeg?width=2940",
-   "titulo": "São Pedro (com a chave)",
-   "autor": "Gerardus Laurentius Keultjes",
-   "lic": "Public domain",
-   "foco": [
-    0.5,
-    0.36
-   ],
-   "id_fonte": "De heilige Petrus Rijksmuseum SK-A-644.jpeg"
-  },
-  "E33-rembrandt-negacao": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/De_verloochening_van_Petrus_Rijksmuseum_SK-A-3137.jpeg?width=3000",
-   "titulo": "A negação de Pedro (1660)",
-   "autor": "Rembrandt van Rijn",
-   "lic": "Public domain",
-   "foco": [
-    0.55,
-    0.3
-   ],
-   "id_fonte": "De verloochening van Petrus Rijksmuseum SK-A-3137.jpeg"
-  },
   "E33-prodigo-rembrandt": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Harmensz._van_Rijn_-_The_Return_of_the_Prodigal_Son.jpg?width=3600",
@@ -138,24 +122,6 @@
     0.4
    ],
    "id_fonte": "Rembrandt Harmensz. van Rijn - The Return of the Prodigal Son.jpg"
-  },
-  "E33-prodigo-maos": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Harmensz._van_Rijn_-_The_Return_of_the_Prodigal_Son.jpg?width=3600",
-   "titulo": "O regresso do filho pródigo (detalhe das mãos do pai)",
-   "autor": "Rembrandt van Rijn",
-   "lic": "Public domain",
-   "box": [
-    0.08,
-    0.0,
-    0.58,
-    0.8
-   ],
-   "foco": [
-    0.4,
-    0.42
-   ],
-   "id_fonte": "Rembrandt Harmensz. van Rijn - The Return of the Prodigal Son.jpg [detalhe]"
   },
   "E33-millet-angelus": {
    "fonte": "commons",
@@ -181,36 +147,6 @@
    ],
    "id_fonte": "1967.16"
   },
-  "E33-davi-oracao": {
-   "fonte": "cleveland",
-   "url": "https://openaccess-cdn.clevelandart.org/1974.257/1974.257_print.jpg",
-   "titulo": "Davi em oração (1652)",
-   "autor": "Rembrandt van Rijn",
-   "lic": "CC0",
-   "box": [
-    0.06,
-    0.05,
-    0.94,
-    0.95
-   ],
-   "foco": [
-    0.6,
-    0.52
-   ],
-   "id_fonte": "1974.257"
-  },
-  "E33-durer-maos": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht_D%C3%BCrer_-_Praying_Hands%2C_1508_-_Google_Art_Project.jpg?width=2680",
-   "titulo": "Mãos em oração (1508)",
-   "autor": "Albrecht Dürer",
-   "lic": "Public domain",
-   "foco": [
-    0.45,
-    0.42
-   ],
-   "id_fonte": "Albrecht Dürer - Praying Hands, 1508 - Google Art Project.jpg"
-  },
   "E33-friedrich-dois-homens": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Friedrich_-_Two_Men_Contemplating_the_Moon.jpg?width=3000",
@@ -222,228 +158,136 @@
     0.46
    ],
    "id_fonte": "Friedrich - Two Men Contemplating the Moon.jpg"
-  },
-  "E33-friedrich-neblina": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar_David_Friedrich_Paysage_de_Riesengebirge_avec_la_brume_montante.jpg?width=2465",
-   "titulo": "Paisagem do Riesengebirge com névoa ascendente",
-   "autor": "Caspar David Friedrich",
-   "lic": "Public domain",
-   "box": [
-    0.07,
-    0.08,
-    0.93,
-    0.91
-   ],
-   "foco": [
-    0.5,
-    0.5
-   ],
-   "id_fonte": "Caspar David Friedrich Paysage de Riesengebirge avec la brume montante.jpg"
-  },
-  "E33-lorrain-amanhecer": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sunrise_MET_DP-14936-013.jpg?width=3000",
-   "titulo": "Sunrise (Amanhecer)",
-   "autor": "Claude Lorrain",
-   "lic": "CC0",
-   "box": [
-    0.03,
-    0.04,
-    0.97,
-    0.96
-   ],
-   "foco": [
-    0.45,
-    0.45
-   ],
-   "id_fonte": "Sunrise MET DP-14936-013.jpg"
-  },
-  "E33-turner-rigi": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Barcelona%29_Clouds_over_the_Rigi_at_Sunrise%2C_from_Lucerne_-_c.1844_-_William_Turner_in_Tate_Britain.jpg?width=3000",
-   "titulo": "Clouds over the Rigi at Sunrise, from Lucerne (c. 1844)",
-   "autor": "J. M. W. Turner",
-   "lic": "Public domain",
-   "box": [
-    0.05,
-    0.07,
-    0.95,
-    0.92
-   ],
-   "foco": [
-    0.45,
-    0.42
-   ],
-   "id_fonte": "(Barcelona) Clouds over the Rigi at Sunrise, from Lucerne - c.1844 - William Turner in Tate Britain.jpg"
   }
  },
  "cenas": {
-  "S01": [
-   {
-    "obra": "E33-hammershoi-costas",
-    "mov": "push",
-    "frac": 0.52
-   },
-   {
-    "obra": "E33-hammershoi-frederikke",
-    "mov": "push",
-    "frac": 1.0,
-    "in": "dissolve"
-   }
-  ],
-  "S02": [
-   {
-    "obra": "E33-hammershoi-bredgade",
-    "mov": "pull",
-    "frac": 1.0
-   }
-  ],
-  "S03": [
-   {
-    "obra": "E33-vien-melancolia",
-    "mov": "push",
-    "frac": 0.5
-   },
-   {
-    "obra": "E33-gogh-sofrimento",
-    "mov": "push",
-    "frac": 1.0
-   }
-  ],
-  "S04": [
-   {
-    "card": {
-     "items": [
-      {
-       "t": "1 PEDRO 5:7",
-       "size": 92,
-       "font": "serif",
-       "c": "gold",
-       "x": 0.5,
-       "y": 0.4,
-       "t0": 0.5,
-       "track": 0.1
-      }
-     ],
-     "rule": {
-      "y": 0.47,
-      "w": 0.3
-     },
-     "bg": {
-      "top": [
-       0.1,
-       0.075,
-       0.05
-      ],
-      "bot": [
-       0.035,
-       0.028,
-       0.022
-      ]
-     }
-    },
-    "frac": 1.0,
-    "in": "dip"
-   }
-  ],
-  "S05": [
-   {
-    "obra": "E33-horas-davi",
-    "mov": "push",
-    "frac": 0.52
-   },
-   {
-    "obra": "E33-evangelho-fol100",
-    "mov": "tilt",
-    "frac": 1.0,
-    "sobe": false
-   }
-  ],
-  "S06": [
-   {
-    "obra": "E33-pedro-chave",
-    "mov": "push",
-    "frac": 1.0
-   }
-  ],
-  "S07": [
-   {
-    "obra": "E33-rembrandt-negacao",
-    "mov": "push",
-    "frac": 1.0
-   }
-  ],
-  "S08": [
-   {
-    "obra": "E33-prodigo-rembrandt",
-    "mov": "push",
-    "frac": 0.5,
-    "wf": [
-     0.44,
-     0.41
-    ]
-   },
-   {
-    "obra": "E33-prodigo-maos",
-    "mov": "push",
-    "frac": 1.0,
-    "in": "flare"
-   }
-  ],
-  "S09": [
-   {
-    "obra": "E33-millet-angelus",
-    "mov": "push",
-    "frac": 0.5
-   },
-   {
-    "obra": "E33-anciao-oracao",
-    "mov": "push",
-    "frac": 1.0
-   }
-  ],
-  "S10": [
-   {
-    "obra": "E33-davi-oracao",
-    "mov": "push",
-    "frac": 0.45
-   },
-   {
-    "obra": "E33-durer-maos",
-    "mov": "push",
-    "frac": 1.0
-   }
-  ],
-  "S11": [
-   {
-    "obra": "E33-friedrich-dois-homens",
-    "mov": "push",
-    "frac": 1.0
-   }
-  ],
-  "S12": [
-   {
-    "obra": "E33-friedrich-neblina",
-    "mov": "pan",
-    "frac": 0.4
-   },
-   {
-    "obra": "E33-lorrain-amanhecer",
-    "mov": "pull",
-    "frac": 0.72,
-    "in": "dissolve"
-   },
-   {
-    "obra": "E33-turner-rigi",
-    "mov": "push",
-    "frac": 1.0,
-    "in": "dissolve"
-   }
-  ]
- },
- "capa": {
-  "top": "E33-davi-oracao",
-  "bottom": "E33-turner-rigi"
+  "S01": {
+   "tipo": "paisagem",
+   "obra": "E33-tour-espelho",
+   "ponto": [
+    0.5,
+    0.5
+   ]
+  },
+  "S02": {
+   "tipo": "paisagem",
+   "obra": "E33-tour-fumaca",
+   "ponto": [
+    0.5,
+    0.5
+   ]
+  },
+  "S03": {
+   "tipo": "paisagem",
+   "obra": "E33-tour-pedro",
+   "ponto": [
+    0.5,
+    0.5
+   ]
+  },
+  "S04": {
+   "tipo": "paisagem",
+   "obra": "E33-solskin",
+   "ponto": [
+    0.5,
+    0.5
+   ]
+  },
+  "S05": {
+   "tipo": "paisagem",
+   "obra": "E33-dou",
+   "ponto": [
+    0.5,
+    0.5
+   ]
+  },
+  "S06": {
+   "tipo": "paisagem",
+   "obra": "E33-banjo",
+   "ponto": [
+    0.5,
+    0.5
+   ]
+  },
+  "S07": {
+   "tipo": "paisagem",
+   "obra": "E33-anunciacao",
+   "ponto": [
+    0.5,
+    0.5
+   ]
+  },
+  "S08": {
+   "tipo": "paisagem",
+   "obra": "E33-emaus",
+   "ponto": [
+    0.5,
+    0.5
+   ]
+  },
+  "S09": {
+   "tipo": "paisagem",
+   "obra": "E33-hammershoi-costas",
+   "ponto": [
+    0.5,
+    0.5
+   ]
+  },
+  "S10": {
+   "tipo": "paisagem",
+   "obra": "E33-hammershoi-frederikke",
+   "ponto": [
+    0.5,
+    0.5
+   ]
+  },
+  "S11": {
+   "tipo": "paisagem",
+   "obra": "E33-hammershoi-bredgade",
+   "ponto": [
+    0.5,
+    0.5
+   ]
+  },
+  "S12": {
+   "tipo": "paisagem",
+   "obra": "E33-gogh-sofrimento",
+   "ponto": [
+    0.5,
+    0.5
+   ]
+  },
+  "S13": {
+   "tipo": "paisagem",
+   "obra": "E33-prodigo-rembrandt",
+   "ponto": [
+    0.5,
+    0.5
+   ]
+  },
+  "S14": {
+   "tipo": "paisagem",
+   "obra": "E33-millet-angelus",
+   "ponto": [
+    0.5,
+    0.5
+   ]
+  },
+  "S15": {
+   "tipo": "paisagem",
+   "obra": "E33-anciao-oracao",
+   "ponto": [
+    0.5,
+    0.5
+   ]
+  },
+  "S16": {
+   "tipo": "paisagem",
+   "obra": "E33-friedrich-dois-homens",
+   "ponto": [
+    0.5,
+    0.5
+   ]
+  }
  }
 }
