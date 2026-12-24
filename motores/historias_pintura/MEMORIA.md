@@ -6,6 +6,8 @@
 ## Erros que não podem voltar
 - Abertura em preto; borda de escudo que parecia asa em Davi (campo `apagar`); travessia que fechava no olho e escurecia (campo `passa`).
 - Capa com título sobre o rosto: hoje a figura sobe (y 740).
+- Primeira frase sem legenda; fala entre aspas junto com a frase seguinte; pintura escura lavada pelo brilho do fogo; corte reto na base da pintura; foco que chegava borrado em Pedro (todos corrigidos no HISTÓRIAS 4).
+- Mesma pintura com outro nome de arquivo (Cabeça de Cristo, Negação de Rembrandt): a trava de repetição não vê; conferir pelo museu.
 ## Pendências
 - Trecho aprovado não tinha narração. Voz deste quadro: seguir a autorização vigente em docs/05.
 - Redes do quadro (só YouTube ou as 4): decisão do dono em aberto.

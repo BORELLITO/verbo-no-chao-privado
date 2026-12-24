@@ -11,11 +11,11 @@
 |---|---|---|---|---|
 | FORA DO CONTEXTO | `fora_mesa` | FORA 17 (RAIZ DE TODO MAL?) | pronta | APROVADO pelo dono (16:17) |
 | DORES DA VIDA | `dores_luz` | DORES 20 (O SENHOR É O MEU PASTOR) | pronta | APROVADO pelo dono (23/12 20:08); run 51455463277 |
-| HISTÓRIAS DA BÍBLIA | `historias_pintura` | nenhum ainda | pronta (testada no trecho aprovado) | motor testado; falta o primeiro episódio inteiro |
+| HISTÓRIAS DA BÍBLIA | `historias_pintura` | HISTÓRIAS DA BÍBLIA 4 (PEDRO NEGOU JESUS) | pronta | AGUARDA o dono assistir; run 51467875021; narração de 14/12 reaproveitada, sem crédito |
 
 ## 3. Estoque (Drive ESTOQUE, não publicado)
 - Visual novo: FORA 17 e DORES 20 (aprovados; Drive e hospedagem atualizados; versões antigas na subpasta VERSÃO ANTIGA - NÃO POSTAR).
-- Visual antigo, aprovados antes dos motores: DORES 18 (DEUS CUIDA DE VOCÊ), DORES 19 (DEUS É O NOSSO REFÚGIO), FORA 15 (VIDA EM ABUNDÂNCIA), FORA 16 (EIS QUE ESTOU À PORTA), HISTÓRIAS DA BÍBLIA 4 (PEDRO NEGOU JESUS). Refazer ou postar assim = decisão do dono.
+- Visual antigo, aprovados antes dos motores: DORES 18 (DEUS CUIDA DE VOCÊ), DORES 19 (DEUS É O NOSSO REFÚGIO), FORA 15 (VIDA EM ABUNDÂNCIA), FORA 16 (EIS QUE ESTOU À PORTA). HISTÓRIAS DA BÍBLIA 4 no Drive ainda é a V4 antiga: trocar só depois da aprovação da versão nova. Refazer ou postar assim = decisão do dono.
 - YouTube tem 3 PRIVADOS no visual antigo (FORA 15, DORES 18, FORA 16): não publicar sem decidir a versão.
 
 ## 4. Redes
@@ -24,10 +24,11 @@
 
 ## 5. Decisões abertas do dono
 1. HISTÓRIAS DA BÍBLIA nas 4 redes ou só no YouTube.
-2. O que fazer com os 5 episódios do estoque no visual antigo.
-3. Descrição do projeto no claude.ai ainda diz "Stock filmado real, só paisagem" (as INSTRUÇÕES foram trocadas em 23/12 pelo docs/17; cópia do texto antigo em docs/arquivo).
-4. Voz ElevenLabs para HISTÓRIAS DA BÍBLIA: a autorização permanente cita DORES, FORA e ORANDO.
+2. O que fazer com os 4 episódios do estoque no visual antigo (DORES 18 e 19, FORA 15 e 16).
+3. Voz ElevenLabs para HISTÓRIAS DA BÍBLIA: a autorização permanente cita DORES, FORA e ORANDO.
 
 ## 6. Outros
+- Instruções e descrição do projeto no claude.ai atualizadas e conferidas em 23/12.
+- HISTÓRIAS 4: o texto tem revisão interna (conferido com ressalvas) e aprovação do dono em 14/12; não houve revisor independente. O canto do galo exige crédito na postagem (campo `posting.credito`, já nas 4 redes).
 - HISTÓRIA NO CHÃO EP02 (Davi e Golias, longo): piloto das cenas 1–2 entregue em 21/12, não aprovado. Detalhes no histórico e em docs/10 e 11.
 - PR #4 aberto; o conteúdo já está no main. Branches antigas de paisagem sem uso.

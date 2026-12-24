@@ -13,7 +13,13 @@ Gancho com o nome atrás da figura, escalada, virada, desfecho completo e só en
 - Câmera por `pontos`: aproximar, afastar e atravessar de lado. A trava reprova 4 cenas seguidas iguais, um movimento em mais de 70% ou uma saída só.
 - Capa: sai sozinha (`capa.py`): rosto da abertura com o nome atrás e `title_lines` embaixo. Ajuste fino em `capa_motor`.
 - `frente`: limiar, faixa, fecho, apagar, ancora, x0, x1, y0, y1, z0, z1, passa.
-- `fogo`, `harpa` (notas): som ligado ao que se vê. `passagem` e `passagem_em` obrigatórios.
+- `fogo` (true ou força 0 a 1), `harpa` (notas), `galo` (instante; exige `posting.credito`): som ligado ao que se vê.
+- Pintura escura: `luz` na obra ([gama, preto, branco], ex. [.7,.09,.6]) abre a figura sem lavar o fundo.
+- `suave: true` na cena: câmera acelera e freia entre os pontos (passar rápido com o rosto pelo logo).
+- Rosto entre y 390 e 1000; se encostar no logo, aumentar o zoom com o ponto mais alto (y perto de .28).
+- Figura difícil de recortar: `frente.perto` com contorno. Para o foco chegar nítido ao fundo, `desfoque: 0`.
+- Capa: se o nome atrás da figura já faz parte do título, usar `capa_motor.linhas` só com o resto (PEDRO + negou Jesus).
+- `passagem` e `passagem_em` obrigatórios.
 
 ## Não fazer
 Nome de personagem em pintura de outra história; repetir obra com recorte diferente; travessia que mostra máscara mal cortada; pés em primeiro plano.

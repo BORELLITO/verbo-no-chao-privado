@@ -1,6 +1,6 @@
 # Histórias da Bíblia | Verbo no Chão
 
-> 23/12/2026: produção pelo fluxo central (docs/09), motor `motores/historias_pintura`, quadro `HDB` no cadastro a partir do episódio 5. O que segue vale para roteiro, fontes e direitos; a parte de montagem é histórico.
+> 23/12/2026: produção pelo fluxo central (docs/09), motor `motores/historias_pintura`, quadro `HDB` no cadastro a partir do episódio 4 (refeito). O que segue vale para roteiro, fontes e direitos; a parte de montagem é histórico.
 Quadro curto vertical, distinto do formato longo História no Chão. Reaproveitar o motor de gravuras do projeto, não recortar mecanicamente um vídeo longo. O repositório hospeda processo e verificador sem mídia privada, credenciais, links do Drive, contas ou recibos. O material de trabalho e os registros privados ficam no Drive da operação.
 
 ## Montagem em camadas (V3)
