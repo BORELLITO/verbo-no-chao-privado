@@ -268,7 +268,7 @@
      "e": "caneta",
      "forma": "circulo",
      "alvo": "t1",
-     "em": "S01:batendo@fim",
+     "em": "S01:Jesus",
      "sai": "S02-0.1"
     }
    ]
@@ -319,7 +319,7 @@
      "e": "caneta",
      "forma": "circulo",
      "alvo": "b2",
-     "em": "S02:crê",
+     "em": "S02:não",
      "sai": "S03-0.1"
     }
    ]
@@ -416,7 +416,7 @@
      "id": "d1",
      "texto": "À IGREJA DE",
      "y": 868,
-     "em": "S04:igreja",
+     "em": "S04:escrita",
      "x": 77,
      "rot": -1.8,
      "fs": 86
@@ -426,7 +426,7 @@
      "id": "d2",
      "texto": "LAODICEIA",
      "y": 976,
-     "em": "S04:Laodiceia",
+     "em": "S04:igreja+0.15",
      "x": 227,
      "rot": 1.6,
      "cor": "laranja",
@@ -436,7 +436,7 @@
      "e": "caneta",
      "forma": "sublinhado",
      "alvo": "d2",
-     "em": "S04:Laodiceia@fim",
+     "em": "S04:Laodiceia",
      "dur": 0.5
     }
    ]
@@ -526,7 +526,7 @@
      "id": "f2",
      "texto": "NÃO PRECISO DE NADA",
      "y": 958,
-     "em": "S06:precisavam",
+     "em": "S06:não",
      "x": 37,
      "rot": 1.3,
      "fs": 60
@@ -535,7 +535,7 @@
      "e": "caneta",
      "forma": "x",
      "alvo": "f2",
-     "em": "S06:nada@fim",
+     "em": "S06:precisavam",
      "dur": 0.6
     }
    ]
@@ -573,7 +573,7 @@
      "id": "g1",
      "texto": "REPREENDE",
      "y": 862,
-     "em": "S07:repreende",
+     "em": "S07:diz+0.1",
      "x": 108,
      "rot": -1.8,
      "fs": 86
@@ -583,7 +583,7 @@
      "id": "g2",
      "texto": "A QUEM AMA",
      "y": 974,
-     "em": "S07:ama-0.2",
+     "em": "S07:repreende+0.1",
      "x": 143,
      "rot": 1.6,
      "cor": "laranja",
@@ -593,7 +593,7 @@
      "e": "caneta",
      "forma": "circulo",
      "alvo": "g2",
-     "em": "S07:ama@fim",
+     "em": "S07:quem",
      "dur": 0.7
     }
    ]
@@ -758,7 +758,7 @@
      "id": "i2",
      "texto": "OUVIR",
      "y": 966,
-     "em": "S11:ouvir",
+     "em": "S11:ouvir-0.3",
      "x": 419,
      "rot": 1.8,
      "cor": "laranja",
@@ -768,7 +768,7 @@
      "e": "caneta",
      "forma": "sublinhado",
      "alvo": "i2",
-     "em": "S11:ouvir@fim",
+     "em": "S11:ouvir+0.1",
      "dur": 0.5
     }
    ]
