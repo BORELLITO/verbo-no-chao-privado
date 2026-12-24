@@ -118,7 +118,8 @@ def pacote(ep, root=R):
     """Contexto completo numa colagem so. Le os arquivos vigentes na hora: nao existe copia para envelhecer."""
     from motores import travas as T
     n = ler(root / "contracts/vnc_numeracao_v1.json"); x = next((x for x in n["episodios"] if x["id"] == ep), None)
-    if not x or not (root / f"episodes/{ep}.json").exists(): raise SystemExit("o pacote do plano so existe depois do cadastro e do roteiro.\n" + painel(ep, root)); q = n["quadros"][x["quadro"]]["curto"].upper()
+    if not x or not (root / f"episodes/{ep}.json").exists(): raise SystemExit("o pacote do plano so existe depois do cadastro e do roteiro.\n" + painel(ep, root))
+    q = n["quadros"][x["quadro"]]["curto"].upper()
     m = next(k for k, v in T.MOTORES.items() if v == q); cfg = ler(root / f"episodes/{ep}.json")
     ant = T.anteriores({"motor": m, "episode": ep}, root); bloco = lambda t, c: f"\n\n######## {t}\n{c}"; txt = lambda p: (root / p).read_text(encoding="utf8")
     s = f"""TAREFA: escrever contracts/arte_{ep}.json, o plano de montagem de {nome(ep, root)}, no motor `{m}`.

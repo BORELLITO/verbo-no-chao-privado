@@ -69,6 +69,7 @@ class Entrada(Copia):   # T01, T04 e T07
         ep = P.iniciar(self.r)[0]; self.assertIn(ep, L.resumo(self.r))
         with self.assertRaisesRegex(SystemExit, "depois do cadastro"): L.pacote(ep, self.r)
     def test_refazer_so_a_previa_nao_monta_video(self): self.assertEqual(P.refazer("E37", "previa", self.r)["only"], "previa"); self.assertFalse((self.r / "run/linha.json").exists())
+    def test_numero_reservado_e_pulado(self): self.assertEqual(P.iniciar(self.r, quadro="HDB")[1]["cadastro"]["numero"], 6)
     def test_aprovado_nao_se_cancela(self):
         with self.assertRaises(SystemExit): P.cancelar("E32", "x", self.r)
     def test_arquivo_ausente_ou_invalido_para_com_motivo(self):   # T07

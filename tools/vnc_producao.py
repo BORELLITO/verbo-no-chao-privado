@@ -57,6 +57,7 @@ def iniciar(root=R, quadro=None, tema=None, referencia=None, atmosfera=(), pedid
     if u: raise SystemExit(f"tema ja usado em {L.nome(u, root)}: escolher outro ou dizer que e um novo enfoque")
     n = _num(root); ids = [int(x["id"][1:]) for x in n["episodios"]] + [int(g["episodio"][1:]) for g in regs]; ep = f"E{max(ids) + 1:02d}"
     num = max([x["numero"] for x in n["episodios"] if x["quadro"] == quadro] + [g["cadastro"]["numero"] for g in regs if g.get("cadastro") and g["cadastro"]["quadro"] == quadro and g.get("estado") != "CANCELADA"] + [0]) + 1
+    while str(num) in L.ler(root / "data/pautas.json").get("numeros_reservados", {}).get(quadro, {}): num += 1   # numero com roteiro pronto fora do cadastro
     at = list(atmosfera) or p.get("atmosferas", []); cor = C.escolher(ep, at, root) if quadro == "FORA" else None
     g = {"episodio": ep, "estado": "EM_CRIACAO", "solicitacao": {"id": pedido or uuid.uuid4().hex[:12], "quando": _agora(), "tema_informado": bool(tema)}, "motor": MOTOR[quadro],
          "cadastro": {"quadro": quadro, "numero": num, "titulo": p["tema"], "referencia": p.get("referencia") or referencia or "", "nota": p.get("nota", ""), "atmosferas": at, "familiaridade": p.get("familiaridade", "HIPÓTESE")}, "cor": cor, "tentativas": 0, "dono_aprovou": False, "historico": []}
