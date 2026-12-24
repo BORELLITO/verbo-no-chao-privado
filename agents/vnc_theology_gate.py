@@ -47,15 +47,16 @@ def check_theology(ep, root=ROOT, verses=None):
     cur, sealed = scene_hashes(cfg), d.get("cenas_hash") or {}
     for sid, h in cur.items():
         if sealed.get(sid) != h: errs.append(f"{sid}: texto mudou desde a pesquisa (hash) -> refazer o dossie e lacrar")
+    from agents import vnc_naming as N; hdb = N.historias(ep, root)   # em HISTORIAS o nome e do personagem, nao do autor, e a ultima cena e so o convite
     claims = d.get("alegacoes") or []
     covered = {c for a in claims for c in a.get("cenas", [])}
     for s in cfg["scenes"]:
         t = norm(s["text"])
-        if s["block"] in ("connection", "biblical_reference", "reflection", "conclusion") and s["id"] not in covered:
+        if s["block"] in ("connection", "biblical_reference", "reflection", "conclusion") and s["id"] not in covered and not (hdb and s["block"] == "conclusion"):
             errs.append(f"{s['id']}: cena de conteudo sem alegacao pesquisada")
         consenso = {norm(x) for x in (d.get("autoria_consenso") or [])}   # autoria de consenso academico, declarada e selada no dossie
         nomes = {m.group(1) for m in re.finditer(AUTORES, t)}
-        if nomes and not nomes <= consenso and not any(h in t for h in HEDGE_AUTOR): errs.append(f"{s['id']}: nomeia autor sem ressalva de tradicao/autoria")
+        if nomes and not hdb and not nomes <= consenso and not any(h in t for h in HEDGE_AUTOR): errs.append(f"{s['id']}: nomeia autor sem ressalva de tradicao/autoria")
         if re.search(r"\b\d{3,4}\b|seculo", t) and not any(a.get("tipo") == "historica" and s["id"] in a.get("cenas", []) for a in claims):
             errs.append(f"{s['id']}: data/periodo historico sem alegacao 'historica' fontada")
         for pat in SCAN_ABSOLUTO:

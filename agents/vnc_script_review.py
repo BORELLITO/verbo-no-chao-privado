@@ -163,7 +163,7 @@ def cenas_sha(cfg):
 
 def _ara_contrato(cfg, root=ROOT):
     """(ref, texto ARA literal do contrato) do versiculo-ancora; None se nao houver."""
-    a = cfg.get("anchor_verse") or {}
+    a = cfg.get("anchor_verse") or cfg.get("versiculo_chave") or {}   # versiculo_chave: HISTORIAS, conferido na ARA mas nao declamado
     ref = a.get("ref") or a.get("referencia") or cfg.get("reference")
     try:
         d = json.loads((root / "contracts" / "versiculos_ancora.json").read_text(encoding="utf8"))
@@ -245,12 +245,13 @@ def review(ep, cfg=None, getter=None, others=None, offline=False):
     # 1 estrutura
     checks["cenas"] = len(sc)
     if len(sc) != 12: bad("ESTRUTURA", f"{len(sc)} cenas (exige 12)")
+    from agents import vnc_naming as N; hdb = N.historias(ep); checks["quadro_historias"] = hdb   # historia contada: sem pergunta nem "voce" no gancho, sem "talvez", capitulo escrito na tela
     ids = [s.get("id") for s in sc]
     if ids != [f"S{i:02d}" for i in range(1, len(sc) + 1)]: bad("ESTRUTURA", "ids fora de ordem S01..S12")
     order = [BLOCKS.index(s.get("block")) if s.get("block") in BLOCKS else -1 for s in sc]
     if -1 in order or order != sorted(order): bad("ESTRUTURA", "blocos ausentes ou fora da ordem (opening, connection, biblical_reference, reflection, application, conclusion)")
     if sc and sc[0].get("block") != "opening": bad("ESTRUTURA", "S01 deve abrir com pergunta de identificacao (block opening)", "S01")
-    if sc and sc[0].get("text", "").strip()[-1:] != "?": bad("GANCHO", "abertura sem pergunta de identificacao", "S01")
+    if sc and not hdb and sc[0].get("text", "").strip()[-1:] != "?": bad("GANCHO", "abertura sem pergunta de identificacao", "S01")
     tl = cfg.get("title_lines") or []
     if len(tl) != 3 or any(not t or "Linha" in t for t in tl): bad("TITULO", "title_lines precisa de 3 linhas reais")
     if not all(isinstance(c, str) and c for c in cfg.get("cta", [])) or len(cfg.get("cta", [])) != 2: bad("CTA", "cta com 2 textos (chamada + pergunta)")
@@ -264,6 +265,9 @@ def review(ep, cfg=None, getter=None, others=None, offline=False):
     checks["duracao_estimada_s"] = round(total, 1)
     nwords = sum(len((s_.get("text") or "").split()) for s_ in sc)
     total_final = nwords * SEC_PER_WORD + TAIL_S
+    voz = ROOT / "assets" / "voice" / f"{ep}.mp3"
+    if hdb and voz.exists():   # voz pronta: vale o tempo medido, nao a estimativa por palavra
+        from agents.vnc_voice import mp3_seconds; total_final = mp3_seconds(voz) + TAIL_S; checks["duracao_medida_na_voz"] = True
     checks["palavras"] = nwords; checks["duracao_final_estimada_s"] = round(total_final, 1)
     if sc and not (TOTAL_MIN <= total_final <= TOTAL_MAX):
         bad("DURACAO", f"video final estimado {total_final:.0f}s ({nwords} palavras); regra do dono: 65-70 s (aceita {TOTAL_MIN:.0f}-{TOTAL_MAX:.0f}) = ~{int((65 - TAIL_S) / SEC_PER_WORD)}-{int((70 - TAIL_S) / SEC_PER_WORD)} palavras")
@@ -273,8 +277,8 @@ def review(ep, cfg=None, getter=None, others=None, offline=False):
         first = re.split(r"(?<=[.?!])\s+", (sc[0].get("text") or "").strip())[0]
         fw = first.split(); checks["gancho"] = first
         if len(fw) > HOOK_MAX_WORDS: bad("GANCHO", f"gancho longo ({len(fw)} palavras > {HOOK_MAX_WORDS}): deve caber em ~4 s", "S01")
-        if not re.search(r"\b(voc[eê]|seu|sua|te|teu|tua)\b", first.lower()): bad("GANCHO", "gancho sem segunda pessoa (voce): nao conecta com quem assiste", "S01")
-        if not (first.endswith("?") or re.match(r"^(e se|e quando|nem|ninguem|nunca|sempre|talvez)\b", norm(first))): bad("GANCHO", "gancho precisa ser pergunta ou afirmacao de choque (e se/nunca/ninguem...)", "S01")
+        if not hdb and not re.search(r"\b(voc[eê]|seu|sua|te|teu|tua)\b", first.lower()): bad("GANCHO", "gancho sem segunda pessoa (voce): nao conecta com quem assiste", "S01")
+        if not hdb and not (first.endswith("?") or re.match(r"^(e se|e quando|nem|ninguem|nunca|sempre|talvez)\b", norm(first))): bad("GANCHO", "gancho precisa ser pergunta ou afirmacao de choque (e se/nunca/ninguem...)", "S01")
         if re.match(r"^(em|no|na|neste|nesta|hoje|bem-vind|ola|oi)\b", norm(first)): bad("GANCHO", "abertura fraca (contexto/saudacao): comece pela dor do espectador", "S01")
     # 2c variacao do gancho: mesmas 2 primeiras palavras de gancho anterior = molde repetitivo (risco de monetizacao)
     if sc and (cfg.get("number") or 99) >= 3:
@@ -293,7 +297,8 @@ def review(ep, cfg=None, getter=None, others=None, offline=False):
         if s.get("text", "").isupper(): bad("TOM", "texto em caixa alta", s.get("id"))
     alltxt = norm(" ".join(s.get("text", "") for s in sc))
     checks["cautela_presente"] = any(h in " ".join(s.get("text", "").lower() for s in sc) for h in HEDGES)
-    if not checks["cautela_presente"]: bad("TOM", "sem linguagem de cautela (talvez/pode/nem sempre/sem inventar respostas)")
+    if hdb and not re.search(r"\bqual historia\b.*\?", norm(sc[-1].get("text", "")) if sc else ""): bad("CTA", "HISTORIAS termina perguntando qual historia a pessoa quer ver (docs/05)", "S12")
+    if not hdb and not checks["cautela_presente"]: bad("TOM", "sem linguagem de cautela (talvez/pode/nem sempre/sem inventar respostas)")
     # 4 referencia biblica
     r = parse_ref(cfg.get("reference", ""))
     checks["referencia"] = cfg.get("reference")
@@ -305,7 +310,7 @@ def review(ep, cfg=None, getter=None, others=None, offline=False):
         ref_txt = [s for s in sc if s.get("block") == "biblical_reference"]
         if not ref_txt: bad("BIBLIA", "nenhuma cena biblical_reference")
         nums = {1: "um", 2: "dois", 3: "tres", 4: "quatro", 5: "cinco", 6: "seis", 7: "sete", 8: "oito", 9: "nove", 10: "dez"}
-        if ref_txt and mx and r["ch"] in nums and nums[r["ch"]] not in norm(" ".join(s["text"] for s in ref_txt)) and str(r["ch"]) not in " ".join(s["text"] for s in ref_txt):
+        if not hdb and ref_txt and mx and r["ch"] in nums and nums[r["ch"]] not in norm(" ".join(s["text"] for s in ref_txt)) and str(r["ch"]) not in " ".join(s["text"] for s in ref_txt):
             bad("BIBLIA", f"cenas biblicas nao citam o capitulo ({r['ch']}) da referencia")
         errs = []; verse = None if offline else fetch_verses(r, getter, errs)
         checks["texto_biblico_verificado"] = bool(verse)
@@ -329,7 +334,7 @@ def review(ep, cfg=None, getter=None, others=None, offline=False):
         if j > 0.45: bad("REPETICAO", f"roteiro muito parecido com {oep} (jaccard {j:.2f})")
         osent = {norm(s.get("text", "")) for s in o.get("scenes", [])}
         for s in sc:
-            if norm(s.get("text", "")) in osent: bad("REPETICAO", f"frase identica a {oep}", s.get("id"))
+            if norm(s.get("text", "")) in osent and not (hdb and s.get("block") == "conclusion"): bad("REPETICAO", f"frase identica a {oep}", s.get("id"))
     # 6 plano visual por cena
     for s in sc:
         v = s.get("visual") or {}

@@ -21,8 +21,8 @@ def extrair(run_id, out):
     parts = {k: {} for k in PAT}; qa = []; placas = {}
     for j in jobs:
         nome_job = j["name"].split(" / ")[-1]   # na linha inteira o job aparece como "Montagem / build"
-        if nome_job in ("build", "cover") and j["conclusion"] not in ("success", "skipped"): print("AVISO job", j["name"], j["conclusion"])
-        if nome_job not in ("build", "cover") or j["conclusion"] == "skipped": continue  # job "build" do vnc-arte tambem
+        if nome_job in ("build", "cover", "lab") and j["conclusion"] not in ("success", "skipped"): print("AVISO job", j["name"], j["conclusion"])
+        if nome_job not in ("build", "cover", "lab") or j["conclusion"] == "skipped": continue  # job "build" do vnc-arte tambem
         p = subprocess.Popen(["gh", "api", f"repos/{REPO}/actions/jobs/{j['id']}/logs"], stdout=subprocess.PIPE, text=True, errors="ignore")
         for l in p.stdout:
             m = PL.search(l)

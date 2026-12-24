@@ -67,16 +67,17 @@ def etapas(ep, root=R):
     add("1 cadastro e roteiro", ([] if nm and "(provisorio)" not in nm else ["sem numero oficial em contracts/vnc_numeracao_v1.json"]) + ([] if cfg else [f"falta episodes/{ep}.json"]) + ([] if not cfg or len(cfg["scenes"]) == 12 else ["o roteiro precisa de 12 cenas"]),
         "IA", f"1) por {ep} em contracts/vnc_numeracao_v1.json (quadro, numero, titulo final, referencia) e rodar python -m agents.vnc_naming doc --write; 2) copiar episodes/_MODELO_EPISODIO.json para episodes/{ep}.json e escrever as 12 cenas; regras em docs/05 e docs/09")
     if not (nm and cfg) or "(provisorio)" in nm: return r
-    lib = not nm.startswith("HIST"); voz = root / f"assets/voice/{ep}.mp3"; pronta = voz.exists() and cfg.get("audio_sha256") == sha(voz)
-    if pronta and nm.startswith("HIST"): r.append(("2 teologia e revisao", NV, "narracao anterior ao fluxo atual; os textos de HISTORIAS tem regra propria (docs/05)", "-", "-"))
+    from agents import vnc_naming as N
+    novo = N.historias(ep, root); antigo = nm.startswith("HIST") and not novo; lib = not nm.startswith("HIST") or N.entry(ep, root)["numero"] in ler(root / "contracts/vnc_voice_v1.json").get("historias_autorizadas", []); voz = root / f"assets/voice/{ep}.mp3"; pronta = voz.exists() and cfg.get("audio_sha256") == sha(voz)
+    if pronta and antigo: r.append(("2 teologia e revisao", NV, "narracao anterior ao fluxo atual; os textos de HISTORIAS tem regra propria (docs/05)", "-", "-"))
     else:
         st, er, _ = TH.check_theology(ep, root) if TH.strict(ep) else ("APROVADO_TEOLOGICO", [], [])
         ok, why = S.revisao_independente(ep, cfg, root)
         add("2 teologia e revisao", (er if st != "APROVADO_TEOLOGICO" else []) + ([] if ok else [f"revisao independente: {why}"]), "IA (revisor diferente de quem escreveu)", f"python -m agents.vnc_prevoice prompt {ep}")
-    add("3 musica", [] if pronta and nm.startswith("HIST") else P.music_check(ep, cfg, root), "MAQUINA", f'run/curate.json {{"episode":"{ep}","mode":"music","nonce":"<novo>"}} e push')
+    add("3 musica", [] if pronta and antigo else P.music_check(ep, cfg, root), "MAQUINA", f'run/curate.json {{"episode":"{ep}","mode":"music","nonce":"<novo>"}} e push')
     pl = root / f"contracts/arte_{ep}.json"; plano = ler(pl) if pl.exists() else {}
     add("4 plano de montagem", G.check_motor(plano, cfg, root) if plano.get("motor") else [f"falta {pl.name} no motor do quadro"], "IA", f"python tools/vnc_linha.py {ep} --pacote; depois python -m motores.travas plano contracts/{pl.name}")
-    add("5 voz", [] if pronta else ["voz ausente" if not voz.exists() else "a voz nao confere com o sha do episodio"], "IA (autorizacao permanente do dono: UMA geracao, so com pre-voz OK)" if lib else "DONO autoriza a voz deste quadro; depois a IA dispara", f"python -m agents.vnc_prevoice {ep} ate OK; depois docs/09, passo da voz. Ao terminar, a montagem dispara sozinha")
+    add("5 voz", [] if pronta else ["voz ausente" if not voz.exists() else "a voz nao confere com o sha do episodio"], "IA (autorizada pelo dono: UMA geracao, so com pre-voz OK)" if lib else "DONO autoriza a voz deste quadro; depois a IA dispara", f"python -m agents.vnc_prevoice {ep} ate OK; depois docs/09, passo da voz. Ao terminar, a montagem dispara sozinha")
     g = registro(ep, root); vale = bool(g.get("impressao")) and g["impressao"] == impressao(ep, root)
     if g.get("estado") == "CANCELADA": return r + [("6 producao", FALTA, "CANCELADA: " + "; ".join(g.get("motivos", [])), "DONO decide", f"python tools/vnc_producao.py retomar {ep}")]
     disparo = f'Actions > "VNC Linha inteira" > Run workflow > {ep} ({ACTIONS}) ou run/linha.json {{"episodio":"{ep}","nonce":"<novo>"}} e push'
@@ -176,7 +177,8 @@ def preparo(env=os.environ, root=R, agora=None):
         elif registro(ep, root).get("cor") and (root / f"contracts/arte_{ep}.json").exists() and ler(root / f"contracts/arte_{ep}.json").get("paleta") != registro(ep, root)["cor"]["paleta"]: nao, auto = f"a cor do plano nao e a escolhida para este episodio ({registro(ep, root)['cor']['paleta']}): a retomada preserva a direcao de cor", False
     if nao: saida(segue="nao", episodio=ep or "", modo="nada"); escrever(f"### Linha nao iniciou\n{nao}"); return 0 if auto or "repetido" in nao else 1
     es = etapas(ep, root); erros = [f"{n}: {d}" for n, s, d, _, _ in es if n[0] in "12345" and s == FALTA]
-    if not erros and not nome(ep, root).startswith("HIST"): erros = G.pre(ep, root)   # portao completo (roteiro, teologia com texto biblico, voz, postagem)
+    from agents import vnc_naming as N
+    if not erros and (N.historias(ep, root) or not nome(ep, root).startswith("HIST")): erros = G.pre(ep, root)   # portao completo (roteiro, teologia com texto biblico, voz, postagem)
     saida(segue="nao" if erros else "sim", episodio=ep, modo="nada" if erros else md, run_montagem=run or "", aceitar="sim" if _quer(env, "aceitar_avisos", root) else "nao")
     escrever(f"### Preparo: {md} ({porque})\n```\n" + painel(ep, root) + "\n```" + ("\n**Parou aqui:**\n" + "\n".join(f"- {e}" for e in erros) if erros else ""))
     return 1 if erros and not auto else 0

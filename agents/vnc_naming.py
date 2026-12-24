@@ -32,6 +32,13 @@ def rotulo(ep, root=ROOT):
     e = entry(ep, root); return f"{load(root)['quadros'][e['quadro']]['curto'].upper()} {e['numero']}"
 
 
+def historias(ep, root=ROOT):
+    """HISTORIAS DA BIBLIA pelo fluxo atual (do 5 em diante): narrativa em terceira pessoa, com regras de texto proprias. 1 a 4 sao anteriores."""
+    try: e = entry(ep, root)
+    except (KeyError, OSError): return False
+    return e["quadro"] == "HDB" and e["numero"] >= 5
+
+
 def kicker(ep, root=ROOT):
     """Linha pequena da capa: 'DORES DA VIDA · EPISÓDIO 4' (sem zero a esquerda; mesmo padrao nos dois quadros)."""
     e = entry(ep, root); return f"{load(root)['quadros'][e['quadro']]['curto'].upper()} · EPISÓDIO {e['numero']}"
