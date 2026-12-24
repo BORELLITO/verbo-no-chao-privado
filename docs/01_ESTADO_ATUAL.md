@@ -18,7 +18,7 @@
 - DORES 18 (DEUS CUIDA DE VOCÊ): refeito em `dores_luz` (run 51482871575), APROVADO pelo dono (23/12 22:43); Drive e hospedagem atualizados, antiga na subpasta.
 - DORES 19 (DEUS É O NOSSO REFÚGIO): refeito em `dores_luz` (run 51488986529), APROVADO pelo dono (24/12 12:10); Drive e hospedagem atualizados, antiga na subpasta.
 - FORA 15 (VIDA EM ABUNDÂNCIA): refeito em `fora_mesa` (run 51624457779), APROVADO pelo dono (24/12 14:15); Drive e hospedagem atualizados, antiga na subpasta.
-- FORA 16 (EIS QUE ESTOU À PORTA): já refeito em `fora_mesa`, aguardando o dono assistir (item 5.2); no Drive ainda está a versão antiga.
+- FORA 16 (EIS QUE ESTOU À PORTA): refeito em `fora_mesa`, cor vinho (run 51654672483), APROVADO pelo dono (24/12 18:12); Drive e hospedagem atualizados. Estoque dos motores novos completo: FORA 15, 16 e 17, DORES 18, 19 e 20, HISTÓRIAS 4.
 - Execuções vigentes de cada vídeo: `data/linha/<EP>.json` (as citadas acima são as da primeira aprovação, antes da troca de legenda).
 - YouTube tem 3 PRIVADOS no visual antigo (FORA 15, DORES 18, FORA 16): não publicar sem decidir a versão.
 
@@ -28,8 +28,8 @@
 
 ## 5. Decisões abertas do dono
 1. HISTÓRIAS DA BÍBLIA nas 4 redes ou só no YouTube.
-2. FORA 16 (EIS QUE ESTOU À PORTA): MONTADO E CONFERIDO em `fora_mesa`, paleta vinho (run 51654672483, 65,6 s, -17,7 LUFS), aguardando o dono assistir; o Drive ainda tem a versão antiga.
-2b. Os cinco remontados com a legenda oficial (FORA 17, DORES 18, 19 e 20, HISTÓRIAS DA BÍBLIA 4) foram APROVADOS pelo dono (24/12 15:53) e estão no Drive e na hospedagem. As versões com legenda baixa (15 arquivos) foram para a LIXEIRA do Drive a pedido dele; somem em 30 dias. As versões ainda mais antigas seguem em VERSÃO ANTIGA - NÃO POSTAR.
+2. (resolvida em 24/12 18:12) FORA 16 aprovado e guardado.
+2b. Todas as versões antigas dos sete episódios (15 de legenda baixa e 26 mais antigas) estão na LIXEIRA do Drive, por ordem do dono; somem em 30 dias. As pastas VERSÃO ANTIGA - NÃO POSTAR ficaram vazias.
 2c. FORA: cor de fundo alterna por episódio, vídeo e capa (dono, 24/12). FORA 15 = papel, FORA 16 = vinho, FORA 17 = petroleo.
 3. Voz ElevenLabs para HISTÓRIAS DA BÍBLIA: a autorização permanente cita DORES, FORA e ORANDO.
 
