@@ -1,5 +1,6 @@
 """Preparo do motor FORA: meio-tom com borda branca, papel rasgado, mesa. So usa motores.nucleo."""
-import cv2, numpy as np
+import cv2, json, numpy as np
+from pathlib import Path
 from PIL import ImageFont
 from motores.nucleo import arte as A
 from motores.nucleo.render import NUC
@@ -34,7 +35,8 @@ def papel(out, w, h, r, rug=6, cor=(247, 250, 252)):
 
 def preparar(plano, obra_path, d):
     r = np.random.default_rng(12); W, H = 2600, 4200
-    n = A.ruido(H, W, ((900, 5), (300, 3), (40, 1.2), (3, 2.2), (1, 2.4)), r); A.jpg(d / "mesa.jpg", (np.array([222, 232, 236]) + n[..., None]).clip(0, 255).astype(np.uint8))
+    n = A.ruido(H, W, ((900, 5), (300, 3), (40, 1.2), (3, 2.2), (1, 2.4)), r); cor = json.loads((Path(__file__).parent / "paletas.json").read_text(encoding="utf8"))[plano.get("paleta", "papel")]; plano["escuro"] = cor["escuro"]
+    A.jpg(d / "mesa.jpg", (np.array(cor["mesa"][::-1]) + n[..., None]).clip(0, 255).astype(np.uint8))
     feitas = {}
     for s, c in plano["cenas"].items():
         for i, e in enumerate(c.get("elementos", [])):

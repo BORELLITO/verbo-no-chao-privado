@@ -247,7 +247,7 @@ def main(ep=None):
     ass_path.write_text(at, encoding="utf8")
     t0 = adur + 0.5
     motor = (report.get("motor") or {}).get("motor")
-    make_logo_layers(adur, T, t0, WORK / "logo_frames", claro=motor in ("dores_luz", "historias_pintura"))
+    make_logo_layers(adur, T, t0, WORK / "logo_frames", claro=bool(motor) and __import__("motores.travas", fromlist=["x"]).fundo_escuro(json.loads(Path(ARTE).read_text(encoding="utf8"))))
     fc = ST.final_filter(adur, T, t0, ass_path)
     lock_errs += ST.check_filter(fc, ass_path, adur, T, t0) + ST.check_logo(WORK / "logo_frames", adur, T)
     report["logo_signature_head"] = ST.logo_signature(WORK / "logo_frames")["boxes"][:3]; report["style_lock_errors"] = lock_errs

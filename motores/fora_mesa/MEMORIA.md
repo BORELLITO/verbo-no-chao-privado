@@ -5,6 +5,7 @@
 - Palavra falada em laranja; frase popular ou versículo muito conhecido; gancho em pergunta.
 - 24/12/2026: legenda na mesma posição e tamanho que já usávamos (ícones dos apps). A do FORA 17 ficou 150 px baixa e menor.
 - FORA 15 (24/12): moeda contra cordeiro; ladrão e pastor lado a lado; a virada vem no fim.
+- 24/12/2026: alternar a cor de fundo a cada episódio, no vídeo e na capa, para não parecer molde (risco de desmonetização).
 ## Erros que não podem voltar
 - A frase final mantinha o erro popular ("a raiz de todo mal") em vez do versículo. Hoje `frase_final` é conferida contra o texto.
 - Tira nova cobriu a antiga na virada: usar `desce` para abrir espaço.
@@ -18,3 +19,4 @@
 - v2 (2026-12-23): Capa no estilo da mesa (capa.py); a capa antiga escura não combinava com o vídeo
 - v3 (2026-12-24): Capa aceita deslocamento proprio das tiras do titulo (titulo comprido saia da area segura)
 - v4 (2026-12-24): Legenda volta a posicao e ao tamanho oficiais (76 px, base em y 1344), pedido do dono por causa dos icones dos apps
+- v5 (2026-12-24): Paletas alternadas: cor de fundo propria por episodio, video e capa

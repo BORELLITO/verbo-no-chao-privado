@@ -6,4 +6,4 @@ def plano_capa(plano, cfg):
     el = [{"e": "etiqueta", "texto": q["kicker"], "x": 86, "y": 335, "em": 0, "rot": -1.2, "z": 70}, rec]; n = len(q["big"])
     for i, t in enumerate(q["big"]): el.append({"e": "tira", "id": f"c{i}", "texto": t, "y": 1040 + i * 165, "dx": dxs[i % len(dxs)], "rot": (-2.2, 1.6, -1.2)[i % 3], "fs": 124, "em": 0, **({"cor": "laranja"} if i == n - 1 else {})})
     y = 1040 + n * 165 + 40; el.append({"e": "etiqueta", "texto": q["tagline"], "x": 150, "y": y, "em": 0, "rot": .8, "z": 71}); el.append({"e": "etiqueta", "texto": cfg["reference"], "x": 150, "y": y + 88, "em": 0, "rot": -.6, "z": 72})
-    return {"motor": plano["motor"], "obras": plano["obras"], "estacoes": {"A": [0, 0]}, "cenas": {"S01": {"estacao": "A", "camera": {"zoom": [1, 1], "giro": 0}, "elementos": el}}}
+    return {"motor": plano["motor"], "paleta": plano.get("paleta", "papel"), "obras": plano["obras"], "estacoes": {"A": [0, 0]}, "cenas": {"S01": {"estacao": "A", "camera": {"zoom": [1, 1], "giro": 0}, "elementos": el}}}

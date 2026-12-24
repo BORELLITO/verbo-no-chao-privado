@@ -14,7 +14,7 @@ ZONA_BAIXA, LOGO_BAIXO = 1540, 315      # 380 px de baixo sao das redes; logo oc
 
 def hash_de(m):
     h = hashlib.sha256()
-    for f in ARQ.get(m, ("motor.js", "motor.css", "preparo.py", "capa.py")):
+    for f in ARQ.get(m, ("motor.js", "motor.css", "preparo.py", "capa.py", "paletas.json")):
         if (R / m / f).exists(): h.update((R / m / f).read_bytes().replace(b"\r\n", b"\n"))
     return h.hexdigest()
 
@@ -27,6 +27,12 @@ def selar(m, motivo):
     assert len(motivo.strip()) > 8, "explique o motivo"; p = R / m / "trava.json"; s = json.loads(p.read_text(encoding="utf8")) if p.exists() else {"versao": 0}
     s.update(versao=s["versao"] + 1, sha256=hash_de(m), motivo=motivo, data=datetime.date.today().isoformat()); p.write_text(json.dumps(s, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
     mem = R / m / "MEMORIA.md"; mem.write_text((mem.read_text(encoding="utf8") if mem.exists() else f"# Memória: {m}\n\n## Versões\n").rstrip("\n") + f"\n- v{s['versao']} ({s['data']}): {motivo}\n", encoding="utf8"); return s
+
+
+def paletas(): return json.loads((R / "fora_mesa/paletas.json").read_text(encoding="utf8"))
+def fundo_escuro(p):
+    """Fundo escuro pede a versao clara da logo. DORES e HISTORIAS sempre; no FORA depende da paleta do episodio."""
+    return p.get("motor") in ("dores_luz", "historias_pintura") or (p.get("motor") == "fora_mesa" and paletas()[p.get("paleta", "papel")]["escuro"])
 
 
 def _n(s): return re.sub(r"[^A-ZÀ-Ú0-9]", "", s.upper())
@@ -103,6 +109,9 @@ def comparar(p, outros):
         for k, t in (o.get("variacao") or {}).items():
             if v.get(k) and difflib.SequenceMatcher(None, _n(v[k]), _n(t)).ratio() > .85: e.append(f"variacao.{k} repete a do episodio {o['episode']}")
         if difflib.SequenceMatcher(None, assinatura(p), assinatura(o)).ratio() > .75: e.append(f"montagem quase igual a do episodio {o['episode']} (mesma sequencia de cenas e movimentos)")
+    if p.get("motor") == "fora_mesa":   # dono 24/12/2026: cor de fundo alterna, video e capa, para nao parecer molde
+        for o in outros[:2]:
+            if p.get("paleta", "papel") == o.get("paleta", "papel"): e.append(f"paleta {p.get('paleta', 'papel')} igual a do episodio {o['episode']}: alternar a cor de fundo")
     if outros and p.get("luz") and max(abs(a - b) for a, b in zip(p["luz"], outros[0]["luz"])) < 90: e.append(f"luz no mesmo lugar do episodio {outros[0]['episode']}: mudar a posicao")
     return e
 
@@ -120,6 +129,7 @@ def completo(p): return validar(p) or cadastro(p) + comparar(p, anteriores(p))
 def _fora(p):
     e = []; vivos = []; verso = _n(p.get("versiculo", ""))
     if not verso: e.append("versiculo obrigatorio")
+    if p.get("paleta") not in paletas(): e.append(f"paleta obrigatoria: uma de {', '.join(paletas())}")
     cs = list(p["cenas"].values())
     if len({tuple(v) for v in p.get("estacoes", {}).values()}) < 5: e.append("menos de 5 estacoes na mesa: fica parado")
     if not any(x["e"] == "pagina" for c in cs for x in c.get("elementos", [])): e.append("falta a pagina com o texto biblico")

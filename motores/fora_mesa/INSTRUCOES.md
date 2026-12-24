@@ -24,6 +24,9 @@
 
 **Entrada das peças:** ao trocar de estação, a peça nova entra pelo lado OPOSTO ao da estação anterior (`de`: esq/dir/cima/baixo), senão cruza a cena que ainda está na tela. **Capa:** título comprido se ajusta com `capa_motor: {"dx": [-90, 0]}`.
 
+## Cor de fundo (dono, 24/12/2026)
+`paleta` obrigatória no plano: papel, petroleo, vinho, musgo ou noite (`paletas.json`). Vale para vídeo e capa. Não pode repetir a dos dois episódios anteriores do quadro; a trava confere. Só a cor alterna: legenda, karaokê laranja, tiras e logo seguem iguais em posição e tamanho (nos fundos escuros a logo usa a versão clara).
+
 ## Não repetir
 Mudar a cada episódio o caminho das estações, o gesto da caneta, a peça que abre e o que cai na virada. A trava compara com os episódios anteriores do quadro.
 

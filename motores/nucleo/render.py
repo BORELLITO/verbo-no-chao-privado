@@ -5,12 +5,11 @@ import copy, importlib, json, os, shutil, subprocess, sys, tempfile
 from pathlib import Path
 NUC = Path(__file__).resolve().parent; RAIZ = NUC.parents[1]
 MOTORES = ("fora_mesa", "dores_luz", "historias_pintura")
-ESCUROS = ("dores_luz", "historias_pintura")   # usam a versao clara da logo oficial
 
 
-def _html(motor):
+def _html(escuro):
     return (f"<!doctype html><meta charset=utf8><link rel=stylesheet href=nucleo.css><link rel=stylesheet href=motor.css><div id=palco></div><div id=leg></div>"
-            f"<canvas id=po width=1080 height=1920></canvas><img id=grao src=grao.png>{"<div id=lgs></div>" if motor in ESCUROS else ""}<img id=logo src=logo.png><script src=nucleo.js></script><script src=motor.js></script>")
+            f"<canvas id=po width=1080 height=1920></canvas><img id=grao src=grao.png>{"<div id=lgs></div>" if escuro else ""}<img id=logo src=logo.png><script src=nucleo.js></script><script src=motor.js></script>")
 
 
 def _chrome():
@@ -31,9 +30,9 @@ def montar(plano, obra_path, d, validar=True):
     for f in ("motor.js", "motor.css"): shutil.copy(RAIZ / "motores" / m / f, d)
     from PIL import Image; import numpy as np
     lg = Image.open(RAIZ / "assets/vnc_logo.png").convert("RGBA")
-    if m in ESCUROS: a = np.asarray(lg).copy(); a[a[..., :3].max(2) < 110, :3] = (236, 232, 250); lg = Image.fromarray(a)
+    if travas.fundo_escuro(plano): a = np.asarray(lg).copy(); a[a[..., :3].max(2) < 110, :3] = (236, 232, 250); lg = Image.fromarray(a)
     n = round(lg.width * .1); c = Image.new("RGBA", (lg.width + 2 * n,) * 2); c.alpha_composite(lg, (n, n)); c.convert("RGBa").resize((252, 252), Image.LANCZOS).convert("RGBA").save(d / "logo.png")
-    (d / "index.html").write_text(_html(m), encoding="utf8"); (d / "plano.json").write_text(json.dumps(plano, ensure_ascii=False), encoding="utf8"); return plano
+    (d / "index.html").write_text(_html(travas.fundo_escuro(plano)), encoding="utf8"); (d / "plano.json").write_text(json.dumps(plano, ensure_ascii=False), encoding="utf8"); return plano
 
 
 class Pagina:
@@ -90,7 +89,7 @@ def avisos(pg, plano, tempos, instantes=()):
     import numpy as np
     from PIL import Image
     f = lambda t: np.asarray(Image.open(io.BytesIO(pg.foto(t))).convert("L"), dtype=float); r = pg.limites(tempos)
-    if plano["motor"] in ESCUROS:
+    if plano["motor"] in ("dores_luz", "historias_pintura"):
         for t in instantes:
             v = f(t)[262:318, 455:625].mean()
             if v > LOGO_MAX: r.append(f"{t:.1f}s: fundo claro ({v:.0f}) apaga a logo; usar gama/claro na cena")

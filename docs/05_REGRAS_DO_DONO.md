@@ -18,6 +18,7 @@
 - Informar o andamento com frequência (aviso ao subir ao Drive/Cloudinary, sem parar o trabalho).
 
 ## Conteúdo e estilo
+- FORA DO CONTEXTO: a cor de fundo alterna a cada episódio, no vídeo e na capa, para não parecer molde (dono, 24/12/2026; `paleta` no plano, com trava).
 - Legenda sempre na mesma posição e tamanho dos Shorts antigos (76 px, base em y 1344), por causa dos ícones dos apps (dono, 24/12/2026; posição confirmada em imagem). Nenhum texto passa sob os ícones da direita.
 - Público majoritariamente idoso: legenda grande, limpa, fora das zonas de ícones; voz natural Johnes Bittar.
 - DORES/FORA — roteiro: gancho emocional com "você", frases e versículos que o público conhece, versículo-âncora inteiro, contexto bíblico fiel (Habacuque com injustiça coletiva), zero promessa milagrosa, sem urgência falsa ("hoje"), 62–72 s.
