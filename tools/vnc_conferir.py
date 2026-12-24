@@ -22,9 +22,11 @@ def legendas(srt):
 
 def medir(v):
     e = _ff("-i", v, "-vf", "blackdetect=d=0.4:pix_th=0.06,freezedetect=n=-60dB:d=2.5", "-an", "-f", "null", "-")
+    # o cabecalho diz a duracao mesmo num arquivo cortado: conta o que foi decodificado de verdade, imagem e som
+    lido = lambda faixa: max([int(x) / 1e6 for x in re.findall(r"out_time_us=(\d+)", subprocess.run([_bin(), "-v", "error", "-nostats", "-progress", "pipe:1", "-i", str(v), "-map", f"0:{faixa}:0", "-c", "copy", "-f", "null", "-"], capture_output=True, text=True, errors="ignore").stdout)] or [0])
     d = re.search(r"Duration: ([\d:.]+)", e); vd = re.search(r"Video: (\w+).*?(yuv\w+).*?, (\d{3,4})x(\d{3,4})", e); fps = re.search(r"([\d.]+) fps", e); au = re.search(r"Audio: (\w+)", e)
     return {"dur": round(_s(d.group(1)), 2) if d else 0, "codec": vd and vd.group(1), "pix": vd and vd.group(2), "tam": [int(vd.group(3)), int(vd.group(4))] if vd else None, "fps": fps and float(fps.group(1)), "audio": au and au.group(1),
-            "preto": [[float(a), float(b)] for a, b in re.findall(r"black_start:([\d.]+) black_end:([\d.]+)", e)], "parado": [float(x) for x in re.findall(r"freeze_start: ([\d.]+)", e)]}
+            "lido_imagem": round(lido("v"), 2), "lido_som": round(lido("a"), 2), "corrompido": len(re.findall(r"Invalid data|partial file|Error (?:submitting|while decoding)|error while decoding", e)), "preto": [[float(a), float(b)] for a, b in re.findall(r"black_start:([\d.]+) black_end:([\d.]+)", e)], "parado": [float(x) for x in re.findall(r"freeze_start: ([\d.]+)", e)]}
 
 
 def avaliar(m, leg):
@@ -33,6 +35,9 @@ def avaliar(m, leg):
     if m["codec"] != "h264" or m["pix"] != "yuv420p": er.append(f"formato {m['codec']}/{m['pix']}, esperado h264/yuv420p")
     if not m["audio"]: er.append("sem audio")
     if not DUR[0] <= m["dur"] <= DUR[1]: er.append(f"duracao {m['dur']} s fora de {DUR[0]:.0f}-{DUR[1]:.0f} s")
+    for k, n in (("lido_imagem", "imagem"), ("lido_som", "som")):
+        if m.get(k, m["dur"]) < m["dur"] - .5: er.append(f"arquivo cortado: {n} so ate {m[k]} s de {m['dur']} s")
+    if m.get("corrompido"): er.append(f"arquivo corrompido: {m['corrompido']} erro(s) ao decodificar")
     if not leg: er.append("legenda vazia")
     for i, (a, b, t) in enumerate(leg):
         if b <= a or b > m["dur"] + .3: er.append(f"legenda {i + 1} com tempo invalido ({a}-{b})")
