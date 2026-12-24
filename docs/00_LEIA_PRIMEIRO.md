@@ -16,7 +16,8 @@ Antes de agir: (1) ler memória e instruções do projeto; (2) ler este arquivo,
 5. `docs/05_REGRAS_DO_DONO.md` — regras permanentes (comunicação, estilo, publicação).
 6. `docs/06_MEMORIA_E_ECONOMIA_DE_TOKENS.md` — onde cada coisa vive e como gastar pouco.
 7. `docs/07_AUDITORIA_20261207.md` — achados da auditoria, conflitos entre documentos.
-8. `docs/INDICE_DOCS_PROJETO.md` — o que vale e o que é histórico nos 110 docs do projeto Claude e nos `docs/*.md` antigos.
+8. `docs/21_ARQUITETURA_V3.md` — arquitetura, agentes, memórias, testes e pendências.
+9. `docs/INDICE_DOCS_PROJETO.md` — o que vale e o que é histórico nos 110 docs do projeto Claude e nos `docs/*.md` antigos.
 Não precisa ler os `docs/*.md` antigos (PHASE_*, PILOT_*, E01_* em `docs/arquivo/`): são histórico.
 
 ## O projeto em 8 linhas

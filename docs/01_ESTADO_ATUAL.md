@@ -34,6 +34,7 @@
 3. Voz ElevenLabs para HISTÓRIAS DA BÍBLIA: a autorização permanente cita DORES, FORA e ORANDO.
 
 ## 6. Outros
+- **V3 (24/12, pedido do dono):** entrada única `python tools/vnc_producao.py`, retomada, 12 cores no FORA, escuta do vídeo final, portão da capa. Relatório, testes e pendências: `docs/21_ARQUITETURA_V3.md`. Falta provar com episódio novo (gasta 1 voz) e o dono aprovar as 7 cores novas.
 - **Linha inteira (24/12):** `docs/20_LINHA_INTEIRA.md`. Testada com o FORA 17: vídeo completo em 13 min sem toque (run 51652586675); plano com defeito parou na prévia (run 51656023265). Falta exercitar: disparo ao fim de uma voz nova, etapa guardar e registro no main.
 - Instruções e descrição do projeto no claude.ai atualizadas e conferidas em 23/12.
 - HISTÓRIAS 4: o texto tem revisão interna (conferido com ressalvas) e aprovação do dono em 14/12; não houve revisor independente. O canto do galo exige crédito na postagem (campo `posting.credito`, já nas 4 redes).
