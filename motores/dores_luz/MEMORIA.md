@@ -11,6 +11,7 @@
 - Pintura inteira com zoom em 9 de 12 cenas: chapado, "cru". Hoje a pessoa vai em camada própria, na frente da luz.
 - "CHÃO" da logo sumia em céu claro: sombra suave fixa atrás da logo e aviso acima de 150 de brilho.
 - Contorno sem recorte fino deixou cabelo quadrado e halo escuro no braço: sempre ver placas_3.
+- DORES 18: duas entradas `escuro` seguidas apagaram a cena inteira de Pedro; rosto claro sobre parede escura ficou mal recortado (melhor sem `perto`); borda da pintura aparecendo na margem; primeira palavra do versículo presa na legenda anterior.
 ## A observar no primeiro episódio inteiro
 - Se 60 s com uma cor só cansam. Recurso previsto: a luz recua depois do versículo e volta plena no fim.
 
