@@ -69,7 +69,7 @@ jobs:
         id: previa
         run: |
           set -o pipefail
-          python tools/vnc_motor_previa.py "${{ steps.cfg.outputs.episode }}" 2>&1 | tee /tmp/previa.log
+          python -u tools/vnc_motor_previa.py "${{ steps.cfg.outputs.episode }}" | tee /tmp/previa.log
           grep -q "VNC_MOTOR_PREVIA_OK" /tmp/previa.log
           grep -E "VNC_MOTOR_AVISO|VNC_MOTOR_CAPA" /tmp/previa.log | grep -v "VNC_MOTOR_CAPA OK" > /tmp/previa_avisos.txt || true
           echo "avisos=$(wc -l < /tmp/previa_avisos.txt | tr -d ' ')" >> "$GITHUB_OUTPUT"

@@ -82,11 +82,13 @@ class Conferencia(unittest.TestCase):
 
 class Modelo(unittest.TestCase):
     def test_falha_passageira_nao_derruba_e_falha_fixa_aparece(self):
-        n = []; 
-        def criar(t):
+        import sys, types; from unittest import mock
+        n = []
+        def criar(t, **k):
             n.append(t)
             if len(n) < 3: raise OSError("429")
             return "ok"
-        self.assertEqual(AL.modelo_whisper("small", criar, lambda s: None), "ok")
-        def ruim(t): raise OSError("429")
-        with self.assertRaises(OSError): AL.modelo_whisper("small", ruim, lambda s: None)
+        def ruim(t, **k): raise OSError("429")
+        with mock.patch.dict(sys.modules, {"faster_whisper": types.SimpleNamespace(WhisperModel=criar)}): self.assertEqual(AL._whisper("small", (0, 0, 0)), "ok")
+        with mock.patch.dict(sys.modules, {"faster_whisper": types.SimpleNamespace(WhisperModel=ruim)}):
+            with self.assertRaises(OSError): AL._whisper("small", (0, 0, 0))

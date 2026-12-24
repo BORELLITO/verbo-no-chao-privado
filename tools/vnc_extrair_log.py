@@ -40,7 +40,8 @@ def extrair(run_id, out):
         if d: (out / nome[k]).write_bytes(base64.b64decode("".join(d[i] for i in sorted(d)))); print("OK", nome[k], (out / nome[k]).stat().st_size, "bytes")
         else: print("AUSENTE", nome[k])
     for si, d in sorted(placas.items()):
-        (out / f"placas_{si}.jpg").write_bytes(base64.b64decode("".join(d[i] for i in sorted(d)))); print("OK", f"placas_{si}.jpg")
+        try: (out / f"placas_{si}.jpg").write_bytes(base64.b64decode("".join(d[i] for i in sorted(d)))); print("OK", f"placas_{si}.jpg")
+        except ValueError: print("CORROMPIDO", f"placas_{si}.jpg: usar o artefato previa-quadros")
     print("\n".join(qa)); return out
 
 

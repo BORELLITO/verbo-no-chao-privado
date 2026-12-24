@@ -20,6 +20,17 @@ class AlignError(RuntimeError):
     pass
 
 
+def _whisper(tamanho, esperas=(20, 60, 120)):
+    """Abre o modelo; se o site recusar por excesso de pedidos (429) ou cair, espera e tenta de novo."""
+    import time
+    from faster_whisper import WhisperModel
+    for k in range(len(esperas) + 1):
+        try: return WhisperModel(tamanho, device="cpu", compute_type="int8")
+        except Exception as e:  # noqa
+            if k == len(esperas): raise
+            print("VNC_WHISPER_ESPERA", esperas[k], repr(e)[:120], flush=True); time.sleep(esperas[k])
+
+
 def words_from_scenes(scenes):
     """scenes: [{"id": "S01", "text": "..."}]. Retorna (palavras canonicas, indice da 1a palavra de cada cena)."""
     if [s["id"] for s in scenes] != SCENE_IDS:
@@ -190,25 +201,13 @@ def decode_mono16k(audio_path):
     return np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768.0, 16000
 
 
-def modelo_whisper(tamanho, criar=None, sleep=None, esperas=(20, 60, 120)):
-    """Baixa/abre o modelo com novas tentativas: em 24/12/2026 um '429 Too Many Requests' do Hugging Face derrubou a montagem do FORA 16."""
-    import time
-    if criar is None:
-        from faster_whisper import WhisperModel
-        criar = lambda t: WhisperModel(t, device="cpu", compute_type="int8")
-    for i, s in enumerate((*esperas, None)):
-        try: return criar(tamanho)
-        except Exception as e:  # noqa
-            if s is None: raise
-            print(f"VNC_MODELO_TENTATIVA {i + 1} falhou ({type(e).__name__}); nova tentativa em {s}s", flush=True); (sleep or time.sleep)(s)
-
-
 def transcribe(audio_path, model_size, initial_prompt=None, condicionar=True):
     """Somente no runner (faster-whisper + ffmpeg do imageio)."""
     import subprocess, numpy as np, imageio_ffmpeg
+    from faster_whisper import WhisperModel
     raw = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-v", "error", "-i", str(audio_path), "-f", "f32le", "-ac", "1", "-ar", "16000", "-"], capture_output=True, check=True).stdout
     audio = np.frombuffer(raw, dtype=np.float32)
-    m = modelo_whisper(model_size)
+    m = _whisper(model_size)
     segs, _ = m.transcribe(audio, language="pt", word_timestamps=True, vad_filter=False, beam_size=5, initial_prompt=initial_prompt, condition_on_previous_text=condicionar)
     return [{"text": w.word.strip(), "key": norm(w.word), "start": float(w.start), "end": float(w.end), "confidence": float(w.probability)} for s in segs for w in s.words if norm(w.word)]
 
@@ -231,7 +230,8 @@ def cortes_nas_pausas(amostras, sr=16000, alvo_s=9.0, min_pausa_s=0.3, limiar_db
 
 def transcribe_blocos(audio_path, model_size):
     """Somente no runner: transcreve bloco a bloco (cortado nas pausas), para o Whisper nao pular trechos. Mesmo formato de transcribe()."""
-    a, sr = decode_mono16k(audio_path); m = modelo_whisper(model_size)
+    from faster_whisper import WhisperModel
+    a, sr = decode_mono16k(audio_path); m = _whisper(model_size)
     c = cortes_nas_pausas(a, sr); out = []
     for ini, fim in zip(c, c[1:]):
         segs, _ = m.transcribe(a[ini:fim], language="pt", word_timestamps=True, vad_filter=False, beam_size=5, condition_on_previous_text=False)
