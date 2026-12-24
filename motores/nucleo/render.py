@@ -52,7 +52,7 @@ class Pagina:
         e = []
         for l in tempos["legendas"]:
             w = tempos["palavras"][l["i0"]:l["i1"]]; r = s.g.evaluate("t=>{quadro(t);const e=document.getElementById('leg');if(!e.innerText.trim())return null;const r=document.createRange();r.selectNodeContents(e);const b=r.getBoundingClientRect();return [b.left,b.right,b.bottom,b.height/parseFloat(getComputedStyle(e).lineHeight),e.innerText]}", (w[0]["ini"] + w[-1]["fim"]) / 2)
-            if r and (r[0] < 60 or r[1] > 1020 or r[2] > 1560 or r[3] > 2.6): e.append(f"legenda fora da area segura: {r[4]!r} (base {r[2]:.0f}, linhas {r[3]:.1f})")
+            if r and (r[0] < 130 or r[1] > 950 or r[2] > 1352 or r[3] > 2.6): e.append(f"legenda fora da area segura: {r[4]!r} (base {r[2]:.0f}, linhas {r[3]:.1f})")
         s.checar(); return e
     def fim(s): s.b.close(); s.pw.stop()
 

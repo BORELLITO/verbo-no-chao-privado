@@ -237,7 +237,7 @@
    "estacao": "A",
    "camera": {
     "zoom": [
-     1.06,
+     1.05,
      1.0
     ],
     "giro": 1
@@ -252,42 +252,42 @@
     {
      "e": "recorte",
      "obra": "E32-honthorst-moeda",
-     "x": 200,
-     "y": 368,
-     "w": 670,
+     "x": 235,
+     "y": 362,
+     "w": 600,
      "rot": 1.2
     },
     {
      "e": "tira",
      "id": "t1",
      "texto": "VIDA",
-     "y": 985,
+     "y": 780,
      "em": "S01:vida",
-     "dx": -285,
+     "dx": -270,
      "rot": -3,
      "desce": {
       "em": "S09+0.1",
-      "dy": 111
+      "dy": 106
      }
     },
     {
      "e": "tira",
      "id": "t2",
      "texto": "EM ABUNDÂNCIA",
-     "y": 1096,
+     "y": 886,
      "em": "S01:em",
      "dx": 30,
      "rot": 1.6,
      "desce": {
       "em": "S09+0.2",
-      "dy": 111
+      "dy": 106
      }
     },
     {
      "e": "tira",
      "id": "t3",
      "texto": "= CONTA CHEIA?",
-     "y": 1207,
+     "y": 992,
      "em": "S01:conta",
      "dx": -20,
      "rot": -1.4,
@@ -324,18 +324,18 @@
     {
      "e": "recorte",
      "obra": "E32-champaigne-jb",
-     "x": 430,
-     "y": 362,
-     "w": 610,
+     "x": 470,
+     "y": 358,
+     "w": 530,
      "rot": 1.6,
      "em": "S02-0.35"
     },
     {
      "e": "recorte",
      "obra": "E32-bruegel-ladrao",
-     "x": 45,
-     "y": 655,
-     "w": 520,
+     "x": 60,
+     "y": 520,
+     "w": 450,
      "rot": -2.4,
      "em": "S02:Jesus",
      "z": 40
@@ -344,21 +344,23 @@
      "e": "tira",
      "id": "b1",
      "texto": "O LADRÃO",
-     "y": 1098,
+     "y": 893,
      "em": "S02:ladrão",
-     "dx": -205,
+     "dx": -225,
      "rot": -2,
-     "z": 60
+     "z": 60,
+     "fs": 76
     },
     {
      "e": "tira",
      "id": "b2",
      "texto": "O PASTOR",
-     "y": 870,
+     "y": 748,
      "em": "S02:Pastor",
      "dx": 215,
      "rot": 1.8,
      "z": 61,
+     "fs": 76,
      "cor": "laranja"
     }
    ]
@@ -394,8 +396,9 @@
       14
      ],
      "marca_em": "S03:vida",
-     "y": 325,
-     "alt": 1180,
+     "y": 328,
+     "alt": 1050,
+     "fs": 76,
      "em": "S03-0.55"
     }
    ]
@@ -405,16 +408,16 @@
    "camera": {
     "zoom": [
      1.0,
-     1.07
+     1.06
     ]
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E32-pastor-porta-ovil",
-     "x": 80,
+     "x": 180,
      "y": 398,
-     "w": 920,
+     "w": 720,
      "rot": -1.3,
      "em": "S04-0.4",
      "de": "baixo"
@@ -422,8 +425,8 @@
     {
      "e": "etiqueta",
      "texto": "JOÃO 10:9",
-     "x": 640,
-     "y": 1005,
+     "x": 610,
+     "y": 812,
      "em": "S04:porta",
      "rot": 1.4,
      "z": 70
@@ -432,7 +435,7 @@
      "e": "tira",
      "id": "d1",
      "texto": "A PORTA",
-     "y": 1090,
+     "y": 890,
      "em": "S04:porta",
      "dx": -190,
      "rot": -2.2
@@ -441,7 +444,7 @@
      "e": "tira",
      "id": "d2",
      "texto": "PASTAGEM",
-     "y": 1205,
+     "y": 996,
      "em": "S04:pastagem",
      "dx": 110,
      "rot": 1.5,
@@ -461,9 +464,9 @@
     {
      "e": "recorte",
      "obra": "E32-champaigne-pastor",
-     "x": 150,
-     "y": 345,
-     "w": 790,
+     "x": 215,
+     "y": 350,
+     "w": 640,
      "rot": -1,
      "em": "S05-0.4",
      "de": "esq"
@@ -472,18 +475,18 @@
      "e": "tira",
      "id": "e1",
      "texto": "O BOM PASTOR",
-     "y": 1105,
+     "y": 878,
      "em": "S05:bom",
      "dx": 0,
      "rot": -1.8,
-     "fs": 98,
+     "fs": 96,
      "cor": "laranja"
     },
     {
      "e": "etiqueta",
      "texto": "JOÃO 10:11",
      "x": 385,
-     "y": 1250,
+     "y": 1022,
      "em": "S05:pastor",
      "rot": 1,
      "z": 70
@@ -495,16 +498,16 @@
    "camera": {
     "zoom": [
      0.97,
-     1.05
+     1.04
     ]
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E32-pastor-e-lobo",
-     "x": 72,
-     "y": 400,
-     "w": 936,
+     "x": 140,
+     "y": 398,
+     "w": 800,
      "rot": 1.4,
      "em": "S06-0.4",
      "de": "esq"
@@ -513,21 +516,22 @@
      "e": "tira",
      "id": "f1",
      "texto": "DÁ A VIDA",
-     "y": 1050,
+     "y": 862,
      "em": "S06:dá",
      "dx": -40,
      "rot": -2.2,
-     "fs": 112,
+     "fs": 106,
      "cor": "laranja"
     },
     {
      "e": "tira",
      "id": "f2",
      "texto": "PELAS OVELHAS",
-     "y": 1200,
+     "y": 1006,
      "em": "S06:pelas",
      "dx": 40,
-     "rot": 1.4
+     "rot": 1.4,
+     "fs": 76
     },
     {
      "e": "caneta",
@@ -552,11 +556,12 @@
      "e": "tira",
      "id": "b3",
      "texto": "TIRA",
-     "y": 1212,
+     "y": 996,
      "em": "S07:tira",
      "dx": -225,
      "rot": 1.8,
-     "z": 62
+     "z": 62,
+     "fs": 76
     },
     {
      "e": "caneta",
@@ -569,11 +574,12 @@
      "e": "tira",
      "id": "b4",
      "texto": "PROTEGE",
-     "y": 982,
+     "y": 850,
      "em": "S07:protege",
-     "dx": 250,
+     "dx": 235,
      "rot": -1.6,
      "z": 63,
+     "fs": 76,
      "cor": "laranja"
     },
     {
@@ -590,7 +596,7 @@
    "camera": {
     "zoom": [
      0.98,
-     1.04
+     1.03
     ],
     "giro": -1
    },
@@ -609,8 +615,8 @@
    "estacao": "A",
    "camera": {
     "zoom": [
-     1.04,
-     1.08
+     1.03,
+     1.05
     ],
     "giro": 0.5
    },
@@ -619,18 +625,18 @@
      "e": "tira",
      "id": "t4",
      "texto": "EU VIM PARA QUE TENHAM",
-     "y": 985,
+     "y": 782,
      "em": "S09:Jesus",
      "dx": 0,
      "rot": -1.4,
-     "fs": 64,
+     "fs": 62,
      "cor": "laranja"
     },
     {
      "e": "tira",
      "id": "t5",
      "texto": "E A TENHAM",
-     "y": 1100,
+     "y": 892,
      "em": "S09:dar",
      "dx": 195,
      "rot": 1.2,
@@ -644,16 +650,16 @@
    "camera": {
     "zoom": [
      1.0,
-     1.08
+     1.06
     ]
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E32-gogh-mesa",
-     "x": 90,
+     "x": 185,
      "y": 398,
-     "w": 900,
+     "w": 710,
      "rot": -1.2,
      "em": "S10-0.4",
      "de": "esq"
@@ -662,7 +668,7 @@
      "e": "tira",
      "id": "g1",
      "texto": "MÊS APERTADO",
-     "y": 1090,
+     "y": 885,
      "em": "S10:mês",
      "dx": -30,
      "rot": -1.8
@@ -671,7 +677,7 @@
      "e": "tira",
      "id": "g2",
      "texto": "E O TEXTO PESOU",
-     "y": 1205,
+     "y": 1000,
      "em": "S10:pesado",
      "dx": 30,
      "rot": 1.4,
@@ -683,7 +689,7 @@
    "estacao": "H",
    "camera": {
     "zoom": [
-     1.04,
+     1.03,
      0.98
     ]
    },
@@ -691,9 +697,9 @@
     {
      "e": "recorte",
      "obra": "E32-bouguereau-cordeiro",
-     "x": 180,
-     "y": 342,
-     "w": 720,
+     "x": 285,
+     "y": 345,
+     "w": 510,
      "rot": 1.2,
      "em": "S11-0.4",
      "de": "dir"
@@ -702,19 +708,21 @@
      "e": "tira",
      "id": "h1",
      "texto": "A CONTA",
-     "y": 985,
+     "y": 818,
      "em": "S11:conta",
      "dx": -200,
-     "rot": -2
+     "rot": -2,
+     "fs": 74
     },
     {
      "e": "tira",
      "id": "h2",
      "texto": "NÃO MEDE",
-     "y": 1092,
+     "y": 910,
      "em": "S11:não",
-     "dx": 90,
-     "rot": 1.5
+     "dx": 100,
+     "rot": 1.5,
+     "fs": 74
     },
     {
      "e": "caneta",
@@ -726,11 +734,11 @@
      "e": "tira",
      "id": "h3",
      "texto": "O CUIDADO DO PASTOR",
-     "y": 1207,
+     "y": 1010,
      "em": "S11:cuidado",
      "dx": 0,
      "rot": -1.2,
-     "fs": 68,
+     "fs": 66,
      "cor": "laranja"
     }
    ]
@@ -740,16 +748,16 @@
    "camera": {
     "zoom": [
      0.97,
-     1.06
+     1.05
     ]
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E32-mauve-pastor",
-     "x": 75,
-     "y": 400,
-     "w": 930,
+     "x": 130,
+     "y": 398,
+     "w": 820,
      "rot": 1.2,
      "em": "S12-0.4",
      "de": "dir"
@@ -758,10 +766,11 @@
      "e": "tira",
      "id": "i1",
      "texto": "O QUE ACUMULA",
-     "y": 1005,
+     "y": 878,
      "em": "S12:acumula",
      "dx": -60,
-     "rot": -1.8
+     "rot": -1.8,
+     "fs": 80
     },
     {
      "e": "caneta",
@@ -773,11 +782,11 @@
      "e": "tira",
      "id": "i2",
      "texto": "QUEM A GENTE SEGUE",
-     "y": 1165,
+     "y": 998,
      "em": "S12:quem",
      "dx": 0,
      "rot": 1.4,
-     "fs": 74,
+     "fs": 72,
      "cor": "laranja"
     },
     {

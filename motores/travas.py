@@ -8,6 +8,7 @@ from pathlib import Path
 R = Path(__file__).resolve().parent
 MOTORES = {"fora_mesa": "FORA DO CONTEXTO", "dores_luz": "DORES DA VIDA", "historias_pintura": "HISTÓRIAS DA BÍBLIA"}
 ARQ = {"nucleo": ("nucleo.js", "nucleo.css", "arte.py", "som.py", "render.py", "sons/galo.wav")}
+LEGENDA_TOPO = 1128      # legenda oficial (dono 24/12/2026): 76 px, 2 linhas, de y 1130 a 1344, igual a dos Shorts antigos
 ZONA_BAIXA, LOGO_BAIXO = 1540, 315      # 380 px de baixo sao das redes; logo ocupa y 105 a 315
 
 
@@ -128,7 +129,7 @@ def _fora(p):
             if x["e"] in ("recorte", "foto", "tira", "pagina", "etiqueta") and x.get("y", 0) < LOGO_BAIXO: e.append(f"{s}: {x['e']} em y={x.get('y')} invade a logo (minimo {LOGO_BAIXO})")
             if x["e"] == "foto" and x.get("y", 0) < 390 and p.get("episode") != "E37": e.append(f"{s}: foto em y={x.get('y')}: a fita encosta na logo (minimo 390)")   # E37 aprovado antes desta trava
             if x["e"] == "tira":
-                if x["y"] > 1290: e.append(f"{s}: tira {x['texto']!r} invade a legenda")
+                if x["y"] > 1290 or (p.get("episode") != "E37" and x["y"] + round(x.get("fs", 86) * 1.3) > LEGENDA_TOPO): e.append(f"{s}: tira {x['texto']!r} invade a legenda (terminar ate y {LEGENDA_TOPO})")   # E37 montado antes da legenda voltar a posicao oficial
                 if x["texto"] != x["texto"].upper(): e.append(f"{s}: tira em maiusculas")
                 vivos.append(x)
     fim = p.get("frase_final")   # o que fica escrito na virada tem de estar no versiculo

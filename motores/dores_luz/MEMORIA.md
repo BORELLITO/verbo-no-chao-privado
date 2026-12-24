@@ -28,3 +28,4 @@
 - v10 (2026-12-23): Margem com emenda mais larga e textura
 - v11 (2026-12-23): Recorte por silhueta: figura escura contra ceu claro (arvore, rocha, gente de costas)
 - DORES 19 (2026-12-23): luz fixa [760, 640]; o mar escurece no abalo e o farol fecha. Corrigidos na prévia: mar lavado pela luz (`recuo`), recorte da pedra e da árvore com bloco borrado (`silhueta` até as bordas).
+- v12 (2026-12-24): Legenda volta a posicao e ao tamanho oficiais (76 px, base em y 1344), pedido do dono por causa dos icones dos apps

@@ -11,3 +11,4 @@ Só encanamento. Mudança aqui afeta os três motores: gerar a prévia dos exemp
 - v5 (2026-12-23): Recorte fino so na regiao do contorno e folha de recortes ampliados na previa
 - v6 (2026-12-23): Sombra da logo mais leve: CHAO legivel no claro sem apagar VERBO
 - v7 (2026-12-23): Canto do galo gravado (CC0/CC BY, credito em sons/LICENCAS.md)
+- v8 (2026-12-24): Legenda volta a posicao e ao tamanho oficiais (76 px, base em y 1344), pedido do dono por causa dos icones dos apps
