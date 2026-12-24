@@ -107,7 +107,7 @@ Teste e reprovado não entram no histórico de cor nem de capa. Mídia: Drive. S
 ## 8. Cores do FORA DO CONTEXTO
 ![12 cores na cena e na capa](img/cores_fora.jpg)
 
-`python tools/vnc_cores.py catalogo` mostra HEX, atmosferas, contraste e uso. As sete novas são **provisórias até o dono ver a prancha**. A escolha: atmosfera > compatíveis > tira as 2 últimas > pesa pelas menos usadas nas 10 últimas > sorteio que se repete igual na retomada.
+`python tools/vnc_cores.py catalogo` mostra HEX, atmosferas, contraste e uso. As sete novas entraram com a junção autorizada pelo dono em 24/12 às 18:08, depois de receber a prancha. A escolha: atmosfera > compatíveis > tira as 2 últimas > pesa pelas menos usadas nas 10 últimas > sorteio que se repete igual na retomada.
 DORES (preto e branco com um ponto dourado) e HISTÓRIAS (cor da pintura) **não usam paleta**: é a identidade aprovada em 23/12.
 
 ## 9. Perfil de edição (valores vigentes; a fonte é o código)
