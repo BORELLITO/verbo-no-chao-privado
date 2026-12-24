@@ -3,6 +3,7 @@
 - 23/12/2026 17:45: não quer "motor que faz edições engessadas e cruas".
 - 23/12/2026: aprovou o estilo, com o nome atrás da figura e a travessia entre pinturas.
 - Regras do quadro continuam em `series/historias-da-biblia/` (roteiro, numeração, direitos).
+- 23/12/2026 21:31: aprovou o HISTÓRIAS DA BÍBLIA 4 (PEDRO NEGOU JESUS), primeiro episódio inteiro deste motor.
 ## Erros que não podem voltar
 - Abertura em preto; borda de escudo que parecia asa em Davi (campo `apagar`); travessia que fechava no olho e escurecia (campo `passa`).
 - Capa com título sobre o rosto: hoje a figura sobe (y 740).

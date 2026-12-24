@@ -11,11 +11,11 @@
 |---|---|---|---|---|
 | FORA DO CONTEXTO | `fora_mesa` | FORA 17 (RAIZ DE TODO MAL?) | pronta | APROVADO pelo dono (16:17) |
 | DORES DA VIDA | `dores_luz` | DORES 20 (O SENHOR É O MEU PASTOR) | pronta | APROVADO pelo dono (23/12 20:08); run 51455463277 |
-| HISTÓRIAS DA BÍBLIA | `historias_pintura` | HISTÓRIAS DA BÍBLIA 4 (PEDRO NEGOU JESUS) | pronta | AGUARDA o dono assistir; run 51467875021; narração de 14/12 reaproveitada, sem crédito |
+| HISTÓRIAS DA BÍBLIA | `historias_pintura` | HISTÓRIAS DA BÍBLIA 4 (PEDRO NEGOU JESUS) | pronta | APROVADO pelo dono (23/12 21:31); run 51467875021; narração de 14/12 reaproveitada, sem crédito |
 
 ## 3. Estoque (Drive ESTOQUE, não publicado)
-- Visual novo: FORA 17 e DORES 20 (aprovados; Drive e hospedagem atualizados; versões antigas na subpasta VERSÃO ANTIGA - NÃO POSTAR).
-- Visual antigo, aprovados antes dos motores: DORES 18 (DEUS CUIDA DE VOCÊ), DORES 19 (DEUS É O NOSSO REFÚGIO), FORA 15 (VIDA EM ABUNDÂNCIA), FORA 16 (EIS QUE ESTOU À PORTA). HISTÓRIAS DA BÍBLIA 4 no Drive ainda é a V4 antiga: trocar só depois da aprovação da versão nova. Refazer ou postar assim = decisão do dono.
+- Visual novo: FORA 17, DORES 20 e HISTÓRIAS DA BÍBLIA 4 (aprovados; Drive e hospedagem atualizados; versões antigas na subpasta VERSÃO ANTIGA - NÃO POSTAR).
+- Visual antigo, aprovados antes dos motores: DORES 18 (DEUS CUIDA DE VOCÊ), DORES 19 (DEUS É O NOSSO REFÚGIO), FORA 15 (VIDA EM ABUNDÂNCIA), FORA 16 (EIS QUE ESTOU À PORTA). Refazer ou postar assim = decisão do dono.
 - YouTube tem 3 PRIVADOS no visual antigo (FORA 15, DORES 18, FORA 16): não publicar sem decidir a versão.
 
 ## 4. Redes
