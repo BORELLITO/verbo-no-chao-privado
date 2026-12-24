@@ -16,7 +16,8 @@
 ## 3. Estoque (Drive ESTOQUE, não publicado)
 - Visual novo: FORA 17, DORES 20 e HISTÓRIAS DA BÍBLIA 4 (aprovados; Drive e hospedagem atualizados; versões antigas na subpasta VERSÃO ANTIGA - NÃO POSTAR).
 - DORES 18 (DEUS CUIDA DE VOCÊ): refeito em `dores_luz` (run 51482871575), APROVADO pelo dono (23/12 22:43); Drive e hospedagem atualizados, antiga na subpasta.
-- Visual antigo, aprovados antes dos motores: DORES 19 (DEUS É O NOSSO REFÚGIO), FORA 15 (VIDA EM ABUNDÂNCIA), FORA 16 (EIS QUE ESTOU À PORTA). Refazer ou postar assim = decisão do dono.
+- DORES 19 (DEUS É O NOSSO REFÚGIO): refeito em `dores_luz` (run 51488986529), APROVADO pelo dono (24/12 12:10); Drive e hospedagem atualizados, antiga na subpasta.
+- Visual antigo, aprovados antes dos motores: FORA 15 (VIDA EM ABUNDÂNCIA), FORA 16 (EIS QUE ESTOU À PORTA). Refazer ou postar assim = decisão do dono.
 - YouTube tem 3 PRIVADOS no visual antigo (FORA 15, DORES 18, FORA 16): não publicar sem decidir a versão.
 
 ## 4. Redes
@@ -25,7 +26,8 @@
 
 ## 5. Decisões abertas do dono
 1. HISTÓRIAS DA BÍBLIA nas 4 redes ou só no YouTube.
-2. Refazer os episódios do estoque no visual antigo, um por vez: DORES 18 feito e aprovado; DORES 19 MONTADO E CONFERIDO no visual novo (run 51488986529, 65 s, -17,2 LUFS), aguardando o dono assistir; o Drive ainda tem a versão antiga e só troca depois do ok; falta a decisão sobre FORA 15 e FORA 16.
+2. Visual antigo no estoque: FORA 15 (VIDA EM ABUNDÂNCIA) MONTADO E CONFERIDO no visual novo (run 51618166097, 65 s, -18,1 LUFS), aguardando o dono assistir; o Drive ainda tem a versão antiga. Falta a decisão sobre FORA 16.
+2b. Legenda (dono, 24/12): mesma posição e tamanho dos Shorts antigos; corrigida nos três motores. FORA 17, DORES 18, 19, 20 e HISTÓRIAS DA BÍBLIA 4 foram montados ANTES, com a legenda ~150 px mais baixa: remontar antes de postar (sem crédito), com ok do dono. No FORA 17 também recompor as tiras (terminar até y 1128).
 3. Voz ElevenLabs para HISTÓRIAS DA BÍBLIA: a autorização permanente cita DORES, FORA e ORANDO.
 
 ## 6. Outros
