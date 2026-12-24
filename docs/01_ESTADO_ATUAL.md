@@ -27,9 +27,9 @@
 
 ## 5. Decisões abertas do dono
 1. HISTÓRIAS DA BÍBLIA nas 4 redes ou só no YouTube.
-2. FORA 16 (EIS QUE ESTOU À PORTA): único ainda no visual antigo; falta o ok do dono para refazer em `fora_mesa`, com paleta diferente de papel e petroleo.
-2b. Remontados em 24/12 com a legenda oficial, enviados no chat, AGUARDANDO O DONO ASSISTIR (o Drive ainda tem a versão com legenda baixa): FORA 17 run 51642844149 (paleta petroleo, capa nova), DORES 18 run 51640089708, DORES 19 run 51644520790, DORES 20 run 51637632984, HISTÓRIAS DA BÍBLIA 4 run 51643164856. Mesma narração, texto e capa (só o FORA 17 mudou de cor). Artefatos duram 3 dias. Ao aprovar: arquivar os ` - ARTE` atuais com sufixo ` - LEGENDA BAIXA` e guardar os novos.
-2c. FORA: cor de fundo alterna por episódio, vídeo e capa (dono, 24/12). FORA 15 = papel, FORA 17 = petroleo.
+2. FORA 16 (EIS QUE ESTOU À PORTA): MONTADO E CONFERIDO em `fora_mesa`, paleta vinho (run 51654672483, 65,6 s, -17,7 LUFS), aguardando o dono assistir; o Drive ainda tem a versão antiga.
+2b. Os cinco remontados com a legenda oficial (FORA 17, DORES 18, 19 e 20, HISTÓRIAS DA BÍBLIA 4) foram APROVADOS pelo dono (24/12 15:53) e estão no Drive e na hospedagem. As versões com legenda baixa (15 arquivos) foram para a LIXEIRA do Drive a pedido dele; somem em 30 dias. As versões ainda mais antigas seguem em VERSÃO ANTIGA - NÃO POSTAR.
+2c. FORA: cor de fundo alterna por episódio, vídeo e capa (dono, 24/12). FORA 15 = papel, FORA 16 = vinho, FORA 17 = petroleo.
 3. Voz ElevenLabs para HISTÓRIAS DA BÍBLIA: a autorização permanente cita DORES, FORA e ORANDO.
 
 ## 6. Outros

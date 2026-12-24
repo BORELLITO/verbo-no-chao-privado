@@ -22,6 +22,8 @@
 
 `em` aceita `"S05:pão"`, `"S05-0.4"`, `"S12:comando@fim"`. Câmera: `zoom [início, fim]`, `giro`, `foco`.
 
+**Ritmo da última palavra:** a câmera sai 0,4 s antes da cena seguinte; a última tira precisa entrar pelo menos 0,8 s antes do fim da cena, e a caneta 0,5 s, senão ninguém lê. A prévia usa tempo estimado: conferir no vídeo montado.
+
 **Entrada das peças:** ao trocar de estação, a peça nova entra pelo lado OPOSTO ao da estação anterior (`de`: esq/dir/cima/baixo), senão cruza a cena que ainda está na tela. **Capa:** título comprido se ajusta com `capa_motor: {"dx": [-90, 0]}`.
 
 ## Cor de fundo (dono, 24/12/2026)
