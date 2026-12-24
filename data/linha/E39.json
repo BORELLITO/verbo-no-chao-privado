@@ -17,41 +17,53 @@
  },
  "episodio": "E39",
  "nome": "HISTÓRIAS DA BÍBLIA 5 — DAVI E GOLIAS",
- "estado": "PAROU_NA_MONTAGEM",
- "parou_em": "PAROU_NA_MONTAGEM",
- "motivos": [
-  "a montagem, a capa ou o audio reprovou: ler o log"
- ],
- "tentativas": 1,
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
+ "tentativas": 0,
  "avisos_previa": 0,
  "modo": "completo",
- "run_id": "51679630883",
- "pedido": "1798151844",
+ "run_id": "51682147318",
+ "pedido": "1798152990",
  "impressao": {
   "roteiro": "4ae596674f015996f8fafbddf70a78fd349e7a4163bb24851ebdc24090785137",
   "voz": "dba8ff0b26b58142fc5f880e61b9bde55578762c6aa355443389e55a1e7d85c4",
   "plano": "9c3e29e06f7fa9e5855ac3d09171abbf737695845121bf08a578ab7ebb5dba03",
-  "capa": "9ead1cca7f1bb7ba5327286b2dfe857420a4bc82e80e7ac97c6ddb3ca59447e7"
+  "capa": "34797dcf2866a95aeb5a3eed4ecf671666847c610fdbf202854611017e3af282"
  },
  "versoes": {
   "nucleo": 11,
   "historias_pintura": 7,
-  "commit": "98bc53ffdaf0"
+  "commit": "ecf6f74de1b9"
  },
  "etapas": {
   "previa": {
    "ok": true,
-   "run": "51679630883",
-   "quando": "2026-12-24T22:47Z"
+   "run": "51682147318",
+   "quando": "2026-12-24T23:09Z"
   },
   "montagem": {
-   "ok": false,
-   "run": "51679630883",
-   "quando": "2026-12-24T22:47Z"
+   "ok": true,
+   "run": "51682147318",
+   "quando": "2026-12-24T23:09Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "51682147318",
+   "quando": "2026-12-24T23:09Z"
   }
  },
- "quando": "2026-12-24T22:47Z",
+ "quando": "2026-12-24T23:09Z",
  "dono_aprovou": false,
  "drive": null,
- "historico": []
+ "historico": [
+  {
+   "estado": "PAROU_NA_MONTAGEM",
+   "run_id": "51679630883",
+   "quando": "2026-12-24T22:47Z",
+   "motivos": [
+    "a montagem, a capa ou o audio reprovou: ler o log"
+   ]
+  }
+ ]
 }
