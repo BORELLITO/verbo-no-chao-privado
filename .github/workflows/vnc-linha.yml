@@ -34,7 +34,7 @@ on:
         type: boolean
         default: false
   push:
-    branches: ["main"]
+    branches: ["v3-teste"]
     paths: ["run/linha.json"]
   workflow_run:
     workflows: ["VNC voz do episodio (privado)", "VNC ingest da voz aprovada (privado)"]

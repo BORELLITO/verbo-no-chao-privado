@@ -1,0 +1,21 @@
+name: TMP V3 laboratorio
+on:
+  push:
+    branches: ["v3-teste"]
+    paths: ["run/lab.json"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  lab:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --disable-pip-version-check -q "imageio-ffmpeg==0.6.0" "pillow==12.3.0" numpy opencv-python-headless playwright "rembg[cpu]" scipy faster-whisper
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -u tools/tmp_lab.py
