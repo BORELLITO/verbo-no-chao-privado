@@ -1,4 +1,4 @@
-# ESTADO ATUAL — 23/12/2026 (só o que vale agora; tudo que passou está em docs/arquivo/ESTADO_HISTORICO_ATE_20261223.md)
+# ESTADO ATUAL — 24/12/2026 (só o que vale agora; tudo que passou está em docs/arquivo/ESTADO_HISTORICO_ATE_20261223.md)
 
 ## 1. Ordens do dono em vigor
 - **Postagem SUSPENSA** (23/12 06:37). Só volta com liberação explícita. Aprovar vídeo, estilo ou grade não libera.
@@ -18,7 +18,8 @@
 - DORES 18 (DEUS CUIDA DE VOCÊ): refeito em `dores_luz` (run 51482871575), APROVADO pelo dono (23/12 22:43); Drive e hospedagem atualizados, antiga na subpasta.
 - DORES 19 (DEUS É O NOSSO REFÚGIO): refeito em `dores_luz` (run 51488986529), APROVADO pelo dono (24/12 12:10); Drive e hospedagem atualizados, antiga na subpasta.
 - FORA 15 (VIDA EM ABUNDÂNCIA): refeito em `fora_mesa` (run 51624457779), APROVADO pelo dono (24/12 14:15); Drive e hospedagem atualizados, antiga na subpasta.
-- Visual antigo, aprovado antes dos motores: FORA 16 (EIS QUE ESTOU À PORTA). Refazer ou postar assim = decisão do dono.
+- FORA 16 (EIS QUE ESTOU À PORTA): já refeito em `fora_mesa`, aguardando o dono assistir (item 5.2); no Drive ainda está a versão antiga.
+- Execuções vigentes de cada vídeo: `data/linha/<EP>.json` (as citadas acima são as da primeira aprovação, antes da troca de legenda).
 - YouTube tem 3 PRIVADOS no visual antigo (FORA 15, DORES 18, FORA 16): não publicar sem decidir a versão.
 
 ## 4. Redes

@@ -1,4 +1,6 @@
 # Banco de pautas (23/12) — pedido do dono: histórias e trechos que todo mundo conhece
+> A máquina lê `data/pautas.json` (mesma lista; é lá que se acrescenta ou rejeita pauta).
+
 Status: PROPOSTO (nada roteirizado, sem voz, sem revisão teológica). Conferir texto e contexto antes de produzir. A ordem é a sugerida.
 
 ## DORES DA VIDA (a partir do 20)
@@ -21,7 +23,7 @@ Status: PROPOSTO (nada roteirizado, sem voz, sem revisão teológica). Conferir 
 7. O CAMELO E O BURACO DA AGULHA — Mateus 19:24
 8. O QUE O HOMEM SEMEAR — Gálatas 6:7
 
-## HISTÓRIAS DA BÍBLIA (já existem 01 José, 02 Nascimento, 03 Simeão e Ana, 04 Pedro, 05 Davi e Golias)
+## HISTÓRIAS DA BÍBLIA (já existem 01 José, 02 Nascimento, 03 Simeão e Ana, 04 Pedro, 05 Davi e Golias, que por ora é só roteiro no Drive)
 Arca de Noé (Gn 6-9); Moisés e o mar (Êx 14); Daniel na cova dos leões (Dn 6); Jonas (Jn 1-3); O filho pródigo (Lc 15); O bom samaritano (Lc 10); Jesus acalma a tempestade (Mc 4); Lázaro (Jo 11).
 
 Referência de popularidade: YouVersion 2025 apontou Isaías 41:10 (já usado) como o mais lido no mundo. As demais escolhas são julgamento editorial, sem métrica.

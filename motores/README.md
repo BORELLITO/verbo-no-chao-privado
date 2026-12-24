@@ -4,7 +4,7 @@
 |---|---|---|---|
 | FORA DO CONTEXTO | `fora_mesa` | Mesa de investigação | FORA 17 inteiro APROVADO pelo dono (23/12) |
 | DORES DA VIDA | `dores_luz` | Uma luz | DORES 20 inteiro APROVADO pelo dono (23/12) |
-| HISTÓRIAS DA BÍBLIA | `historias_pintura` | Dentro da pintura | motor e capa testados; falta 1 episódio inteiro |
+| HISTÓRIAS DA BÍBLIA | `historias_pintura` | Dentro da pintura | HISTÓRIAS 4 inteiro APROVADO pelo dono (23/12 e 24/12) |
 
 ## Como cada motor é formado
 - `INSTRUCOES.md`: como montar um episódio. Ler antes de escrever o plano.
@@ -22,11 +22,12 @@
 3. `python -m motores.travas plano contracts/arte_<EP>.json` até PLANO_OK.
 4. Prévia (~4 min, sem vídeo): `run/arte.json` {"episode":"<EP>","only":"previa","nonce":".."}; `python tools/vnc_extrair_log.py <run_id>`: placas_0 = pinturas com grade; placas_1 = 36 quadros; placas_2 = capa; placas_3 = recortes ampliados. Ler também os `VNC_MOTOR_AVISO` (logo apagada, legenda fora da área, cena parada). Corrigir até ficar limpo.
 5. Vídeo: `run/arte.json` {"episode":"<EP>","nonce":".."}. Sai com voz, trilha licenciada, efeitos, logo, final e QA de áudio.
-6. Olhar 3 quadros por segundo e só então entregar. Drive, docs/01 e FIM_OK como sempre.
+6. Olhar no mínimo 1 quadro por segundo (3 nas passagens) e só então entregar. Drive, docs/01 e FIM_OK como sempre.
 
 ## Travas (valem para os três)
 - **Motor do quadro obrigatório:** plano sem motor, ou com motor de outro quadro, não monta (`travas exigir`, primeiro passo do workflow).
 - **Contra montagem engessada:** compara movimento, passagem e ideias da `variacao` dentro do episódio e com os anteriores do mesmo quadro.
+- **Parâmetro que o motor não lê reprova** (`motores/campos.py`, 24/12/2026): erro de digitação ou ajuste sem efeito não passa em silêncio.
 - **Comparação só com o passado:** episódio novo nunca reprova um antigo aprovado.
 - **Medido na página antes de montar:** legenda até 2 linhas e acima dos botões; texto da capa dentro da área e sem cobrir o rosto.
 - **Desenho real nos testes:** `tests/test_motores_render.py` abre os três motores no Chrome a cada push.

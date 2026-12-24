@@ -24,10 +24,10 @@
 
 **Ritmo da última palavra:** a câmera sai 0,4 s antes da cena seguinte; a última tira precisa entrar pelo menos 0,8 s antes do fim da cena, e a caneta 0,5 s, senão ninguém lê. A prévia usa tempo estimado: conferir no vídeo montado.
 
-**Entrada das peças:** ao trocar de estação, a peça nova entra pelo lado OPOSTO ao da estação anterior (`de`: esq/dir/cima/baixo), senão cruza a cena que ainda está na tela. **Capa:** título comprido se ajusta com `capa_motor: {"dx": [-90, 0]}`.
+**Entrada das peças:** ao trocar de estação, a peça nova entra pelo lado OPOSTO ao da estação anterior (`de`: esq/dir/cima/baixo), senão cruza a cena que ainda está na tela. **Capa:** `capa_motor` aceita `x`, `y`, `w`, `rot`, `caixa` e `dx` (deslocamento das tiras do título).
 
 ## Cor de fundo (dono, 24/12/2026)
-`paleta` obrigatória no plano: papel, petroleo, vinho, musgo ou noite (`paletas.json`). Vale para vídeo e capa. Não pode repetir a dos dois episódios anteriores do quadro; a trava confere. Só a cor alterna: legenda, karaokê laranja, tiras e logo seguem iguais em posição e tamanho (nos fundos escuros a logo usa a versão clara).
+`paleta` obrigatória no plano: uma das 12 de `paletas.json`. Não se escolhe à mão: `python tools/vnc_cores.py escolher <EP> <atmosfera>` sorteia entre as que servem à história, foge das 2 últimas e prefere as menos usadas; `iniciar` já deixa gravada. Quando usar cada uma: `contracts/vnc_cores_v1.json`. Vale para vídeo e capa. Não pode repetir a dos dois episódios anteriores do quadro; a trava confere. Só a cor alterna: legenda, karaokê laranja, tiras e logo seguem iguais em posição e tamanho (nos fundos escuros a logo usa a versão clara).
 
 ## Não repetir
 Mudar a cada episódio o caminho das estações, o gesto da caneta, a peça que abre e o que cai na virada. A trava compara com os episódios anteriores do quadro.
