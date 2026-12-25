@@ -1,0 +1,48 @@
+{
+ "episode": "E51",
+ "protocolo": "v2",
+ "roteiro_sha": "e47af1fcfb8b4a01",
+ "cenas_sha": {
+  "S01": "184266de2ece",
+  "S02": "df19fbd35f4e",
+  "S03": "71ea8f4fd3c1",
+  "S04": "c19fe85b047e",
+  "S05": "22c56ac332cd",
+  "S06": "fb09d53f1ad8",
+  "S07": "1ec08d2a1106",
+  "S08": "bcabdca4a4f9",
+  "S09": "e731e8ca137c",
+  "S10": "30e6cde45c88",
+  "S11": "bc1379699d68",
+  "S12": "832e6174d735"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Salmos 27:1",
+  "texto": "O Senhor é a minha luz e a minha salvação; de quem terei medo? O Senhor é a fortaleza da minha vida; a quem temerei?",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/sl/27/1",
+   "https://www.bible.com/pt/bible/1608/PSA.27.1.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S06",
+   "texto": "Confiar não é deixar de sentir medo. É saber a quem chamar.",
+   "conferida": true
+  },
+  {
+   "cena": "S08",
+   "texto": "O salmo ainda diz: se pai e mãe o deixarem, o Senhor o acolhe.",
+   "conferida": true
+  },
+  {
+   "cena": "S10",
+   "texto": "Se o medo não passa, conte a alguém e procure ajuda.",
+   "conferida": true
+  }
+ ],
+ "nota": "APROVADO_COM_AJUSTES: S06 e postagem (obrigatorio) e S04 (opcional) aplicados com a redacao exata do revisor. Leitura por trechos via ferramenta, nao pela pagina renderizada."
+}

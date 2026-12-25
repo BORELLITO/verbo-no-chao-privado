@@ -1,0 +1,830 @@
+{
+ "episode": "E51",
+ "motor": "dores_luz",
+ "quadro": "DORES DA VIDA",
+ "luz": [
+  830,
+  680
+ ],
+ "amanhecer_dur": 3.2,
+ "variacao": {
+  "objeto_simbolo": "a chama pequena que passa de mão em mão: vela, lanterna, janela e, no fim, o sol dentro da casa",
+  "abertura": "homem de olhos arregalados com a vela na mão; quando a voz diz que a luz se apaga, o mundo escurece e sobra uma única chama na sala",
+  "transicao": "a luz some de verdade na abertura e só volta inteira no fim, com um clarão; o mar da guerra e do clamor deixa o ponto dourado mais fraco",
+  "virada": "da noite de quem vela sozinho para a casa que amanhece com o sol no chão"
+ },
+ "capa": {
+  "top": "E51-davi"
+ },
+ "capa_motor": {
+  "cena": "S03"
+ },
+ "obras": {
+  "E51-homem": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adam_de_Coster_-_Man_and_boy_by_candlelight.jpg?width=3000",
+   "titulo": "Homem com vela (detalhe)",
+   "autor": "Adam de Coster",
+   "lic": "Public domain"
+  },
+  "E51-vela": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Petrus_van_Schendel_Lekt%C3%BCre_bei_Kerzenlicht.jpg?width=3000",
+   "titulo": "Leitura à luz de vela",
+   "autor": "Petrus van Schendel (atribuído)",
+   "lic": "Public domain"
+  },
+  "E51-avo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Grandmother_LACMA_M.77.57.jpg?width=3000",
+   "titulo": "A avó",
+   "autor": "Walter Gilman Page",
+   "lic": "Public domain"
+  },
+  "E51-davi": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/King_David%2C_the_King_of_Israel.jpg?width=3000",
+   "titulo": "O rei Davi",
+   "autor": "Gerard van Honthorst",
+   "lic": "Public domain"
+  },
+  "E51-torre": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivan_aivazovsky_genoese_towers_in_the_black_sea045805%29.jpg?width=3000",
+   "titulo": "Torres no Mar Negro",
+   "autor": "Ivan Aivazovsky",
+   "lic": "Public domain"
+  },
+  "E51-navio": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivan_Aivazovsky_Segelschiff_auf_hoher_See_bei_Mondschein_1840er.jpg?width=3000",
+   "titulo": "Veleiro em mar alto, ao luar",
+   "autor": "Ivan Aivazovsky",
+   "lic": "Public domain"
+  },
+  "E51-leitor": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stom_-_A_Young_Man_Reading_at_Candlelight_reversed.jpg?width=3000",
+   "titulo": "Jovem lendo à luz de vela",
+   "autor": "Matthias Stom",
+   "lic": "Public domain"
+  },
+  "E51-lanterna": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marianne_Stokes_%281855-1927%29_-_Lantern_Light_-_PEZPH%2C_2011.51_-_Penlee_House_Museum_and_Gallery.jpg?width=3000",
+   "titulo": "Luz de lanterna",
+   "autor": "Marianne Stokes",
+   "lic": "Public domain"
+  },
+  "E51-abraco": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Albi%29_Maternit%C3%A9_-_Eug%C3%A8ne_Carri%C3%A8re_1892_Pastel_et_fusain_sur_papier.jpg?width=3000",
+   "titulo": "Maternidade (1892)",
+   "autor": "Eugène Carrière",
+   "lic": "Public domain"
+  },
+  "E51-prece": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/An_Old_Woman_Praying%2C_circa_1655%2C_by_Nicolaes_Maes_%281634-1693%29_-_IMG_7382.JPG?width=3000",
+   "titulo": "Idosa em oração",
+   "autor": "Nicolaes Maes",
+   "lic": "Public domain"
+  },
+  "E51-neto": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grandmother_and_grandson_%28c.1866%29%2C_by_Giovanni_Boldini.jpg?width=3000",
+   "titulo": "Avó e neto",
+   "autor": "Giovanni Boldini",
+   "lic": "Public domain"
+  },
+  "E51-janela": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter_Ilsted_-_Ved_vinduet.png?width=3000",
+   "titulo": "Junto à janela",
+   "autor": "Peter Ilsted",
+   "lic": "Public domain"
+  },
+  "E51-manha": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter_Ilsted_-_Morgensol_-_1913_-_Statens_Museum_for_Kunst_-2020903_KKS9024_%28cropped%29.jpg?width=3000",
+   "titulo": "Sol da manhã (1913)",
+   "autor": "Peter Ilsted",
+   "lic": "Public domain"
+  }
+ },
+ "cenas": {
+  "S01": {
+   "tipo": "paisagem",
+   "obra": "E51-homem",
+   "ponto": [
+    0.7451,
+    0.4343
+   ],
+   "larg": 1.105,
+   "z0": 1.15,
+   "z1": 1.0,
+   "caixa": [
+    0.3,
+    0.005,
+    0.995,
+    0.995
+   ],
+   "margem": [
+    0.35,
+    0.2,
+    0.18,
+    0
+   ],
+   "perto": [
+    [
+     0.257,
+     0.4318
+    ],
+    [
+     0.257,
+     0.3308
+    ],
+    [
+     0.304,
+     0.2635
+    ],
+    [
+     0.3886,
+     0.2214
+    ],
+    [
+     0.4921,
+     0.2298
+    ],
+    [
+     0.5673,
+     0.2971
+    ],
+    [
+     0.5861,
+     0.3729
+    ],
+    [
+     0.6049,
+     0.4402
+    ],
+    [
+     0.746,
+     0.4402
+    ],
+    [
+     0.8729,
+     0.4739
+    ],
+    [
+     0.8777,
+     0.5833
+    ],
+    [
+     0.8777,
+     0.9958
+    ],
+    [
+     0.2382,
+     0.9958
+    ],
+    [
+     0.2382,
+     0.6843
+    ],
+    [
+     0.2852,
+     0.5412
+    ],
+    [
+     0.3228,
+     0.516
+    ],
+    [
+     0.2852,
+     0.4823
+    ]
+   ],
+   "aceso": true,
+   "base": 1,
+   "gama": 0.75,
+   "prof": 1.2,
+   "macio": true
+  },
+  "S01b": {
+   "tipo": "janela",
+   "obra": "E51-vela",
+   "ponto": [
+    0.602,
+    0.4541
+   ],
+   "larg": 1.9444444444444444,
+   "z0": 1.0,
+   "z1": 1.07,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ],
+   "fonte": [
+    0.551,
+    0.3776,
+    0.6531,
+    0.5204
+   ],
+   "corte": 60,
+   "base": 1,
+   "gama": 0.6,
+   "aceso": true,
+   "entra": "piscar",
+   "em": "S01:quando-0.12"
+  },
+  "S02": {
+   "tipo": "paisagem",
+   "obra": "E51-avo",
+   "ponto": [
+    0.7659,
+    0.439
+   ],
+   "larg": 1.299074074074074,
+   "z0": 1.0,
+   "z1": 1.08,
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.99
+   ],
+   "margem": [
+    0,
+    0.18,
+    0.22,
+    0
+   ],
+   "base": 1,
+   "gama": 0.75
+  },
+  "S03": {
+   "tipo": "paisagem",
+   "obra": "E51-davi",
+   "ponto": [
+    0.7383,
+    0.4471
+   ],
+   "larg": 1.1203703703703705,
+   "z0": 1.0,
+   "z1": 1.08,
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.995
+   ],
+   "margem": [
+    0.06,
+    0.16,
+    0.15,
+    0
+   ],
+   "perto": [
+    [
+     0.1456,
+     0.5254
+    ],
+    [
+     0.1205,
+     0.3948
+    ],
+    [
+     0.1539,
+     0.3077
+    ],
+    [
+     0.2124,
+     0.2381
+    ],
+    [
+     0.3376,
+     0.2119
+    ],
+    [
+     0.4628,
+     0.2468
+    ],
+    [
+     0.5212,
+     0.3513
+    ],
+    [
+     0.5463,
+     0.4645
+    ],
+    [
+     0.6298,
+     0.4993
+    ],
+    [
+     0.6465,
+     0.4471
+    ],
+    [
+     0.755,
+     0.4296
+    ],
+    [
+     0.8719,
+     0.4558
+    ],
+    [
+     0.8719,
+     0.9956
+    ],
+    [
+     0.0538,
+     0.9956
+    ],
+    [
+     0.0538,
+     0.6125
+    ]
+   ],
+   "raios": 1,
+   "verso": "S03:O",
+   "base": 1,
+   "gama": 0.85,
+   "prof": 1.25,
+   "macio": true
+  },
+  "S04": {
+   "tipo": "paisagem",
+   "obra": "E51-torre",
+   "ponto": [
+    0.5354,
+    0.4566
+   ],
+   "larg": 1.7592592592592593,
+   "z0": 1.07,
+   "z1": 1.0,
+   "caixa": [
+    0.005,
+    0.01,
+    0.995,
+    0.99
+   ],
+   "margem": [
+    0,
+    0.32,
+    0,
+    0
+   ],
+   "perto": [
+    [
+     0.001,
+     0.5826
+    ],
+    [
+     0.2172,
+     0.5671
+    ],
+    [
+     0.2222,
+     0.3197
+    ],
+    [
+     0.4192,
+     0.3197
+    ],
+    [
+     0.4293,
+     0.6985
+    ],
+    [
+     0.4697,
+     0.8145
+    ],
+    [
+     0.001,
+     0.8531
+    ]
+   ],
+   "dx": -80,
+   "base": 1,
+   "gama": 0.8,
+   "recuo": 0.4,
+   "prof": 1.3,
+   "silhueta": 70
+  },
+  "S05": {
+   "tipo": "paisagem",
+   "obra": "E51-navio",
+   "ponto": [
+    0.4902,
+    0.3553
+   ],
+   "larg": 1.7666666666666666,
+   "z0": 1.0,
+   "z1": 1.08,
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.99
+   ],
+   "margem": [
+    0.06,
+    0,
+    0,
+    0
+   ],
+   "base": 1,
+   "gama": 0.85,
+   "recuo": 0.35
+  },
+  "S06": {
+   "tipo": "janela",
+   "obra": "E51-leitor",
+   "ponto": [
+    0.7288,
+    0.5789
+   ],
+   "larg": 1.15,
+   "z0": 1.1,
+   "z1": 1.0,
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.99
+   ],
+   "margem": [
+    0.1,
+    0.32,
+    0.25,
+    0.25
+   ],
+   "fonte": [
+    0.6988,
+    0.5045,
+    0.7587,
+    0.6274
+   ],
+   "corte": 90,
+   "base": 1,
+   "gama": 0.95
+  },
+  "S07": {
+   "tipo": "janela",
+   "obra": "E51-lanterna",
+   "ponto": [
+    0.6529,
+    0.5515
+   ],
+   "larg": 1.299074074074074,
+   "z0": 1.0,
+   "z1": 1.07,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.985
+   ],
+   "margem": [
+    0.22,
+    0.26,
+    0,
+    0.16
+   ],
+   "fonte": [
+    0.5818,
+    0.6165,
+    0.7324,
+    0.7465
+   ],
+   "corte": 80,
+   "base": 1,
+   "gama": 0.6
+  },
+  "S08": {
+   "tipo": "paisagem",
+   "obra": "E51-abraco",
+   "ponto": [
+    0.741,
+    0.4607
+   ],
+   "larg": 1.2425925925925927,
+   "z0": 1.07,
+   "z1": 1.0,
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.99
+   ],
+   "margem": [
+    0,
+    0.12,
+    0.22,
+    0
+   ],
+   "perto": [
+    [
+     0.1366,
+     0.6012
+    ],
+    [
+     0.1532,
+     0.4289
+    ],
+    [
+     0.2442,
+     0.3474
+    ],
+    [
+     0.3684,
+     0.3564
+    ],
+    [
+     0.3767,
+     0.2658
+    ],
+    [
+     0.4512,
+     0.2114
+    ],
+    [
+     0.592,
+     0.2023
+    ],
+    [
+     0.6831,
+     0.2839
+    ],
+    [
+     0.7079,
+     0.4652
+    ],
+    [
+     0.592,
+     0.5558
+    ],
+    [
+     0.6582,
+     0.7825
+    ],
+    [
+     0.592,
+     0.855
+    ],
+    [
+     0.4926,
+     0.8278
+    ],
+    [
+     0.4512,
+     1.0
+    ],
+    [
+     0.1615,
+     1.0
+    ],
+    [
+     0.178,
+     0.7825
+    ]
+   ],
+   "base": 1,
+   "gama": 0.95,
+   "prof": 1.2,
+   "macio": true,
+   "claro": [
+    190,
+    182,
+    176
+   ]
+  },
+  "S09": {
+   "tipo": "paisagem",
+   "obra": "E51-prece",
+   "ponto": [
+    0.7303,
+    0.4277
+   ],
+   "larg": 1.116666666666667,
+   "z0": 1.0,
+   "z1": 1.07,
+   "caixa": [
+    0.05,
+    0.05,
+    0.72,
+    0.95
+   ],
+   "margem": [
+    0.06,
+    0.13,
+    0.14,
+    0
+   ],
+   "perto": [
+    [
+     0.0624,
+     0.9902
+    ],
+    [
+     0.1122,
+     0.6559
+    ],
+    [
+     0.1744,
+     0.4395
+    ],
+    [
+     0.2863,
+     0.2822
+    ],
+    [
+     0.4356,
+     0.2724
+    ],
+    [
+     0.4978,
+     0.3707
+    ],
+    [
+     0.5102,
+     0.4789
+    ],
+    [
+     0.6097,
+     0.4789
+    ],
+    [
+     0.6595,
+     0.5575
+    ],
+    [
+     0.6097,
+     0.6755
+    ],
+    [
+     0.4853,
+     0.7542
+    ],
+    [
+     0.4107,
+     0.9902
+    ]
+   ],
+   "base": 1,
+   "gama": 0.7,
+   "prof": 1.25,
+   "macio": true
+  },
+  "S10": {
+   "tipo": "paisagem",
+   "obra": "E51-neto",
+   "ponto": [
+    0.7576,
+    0.4847
+   ],
+   "larg": 1.1296296296296295,
+   "z0": 1.08,
+   "z1": 1.0,
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.995
+   ],
+   "margem": [
+    0,
+    0.18,
+    0.22,
+    0
+   ],
+   "perto": [
+    [
+     0.1449,
+     0.6448
+    ],
+    [
+     0.1946,
+     0.5249
+    ],
+    [
+     0.2194,
+     0.3623
+    ],
+    [
+     0.2691,
+     0.2767
+    ],
+    [
+     0.4098,
+     0.251
+    ],
+    [
+     0.5423,
+     0.2852
+    ],
+    [
+     0.6003,
+     0.4051
+    ],
+    [
+     0.6003,
+     0.5249
+    ],
+    [
+     0.6996,
+     0.5934
+    ],
+    [
+     0.8155,
+     0.7047
+    ],
+    [
+     0.8155,
+     0.9957
+    ],
+    [
+     0.0041,
+     0.9957
+    ],
+    [
+     0.0124,
+     0.7646
+    ]
+   ],
+   "base": 1,
+   "gama": 0.85,
+   "prof": 1.25
+  },
+  "S11": {
+   "tipo": "janela",
+   "obra": "E51-janela",
+   "ponto": [
+    0.601,
+    0.4289
+   ],
+   "larg": 1.3888888888888888,
+   "z0": 1.0,
+   "z1": 1.08,
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.99
+   ],
+   "margem": [
+    0,
+    0.12,
+    0,
+    0
+   ],
+   "fonte": [
+    0.399,
+    0.1933,
+    0.803,
+    0.6827
+   ],
+   "corte": 120,
+   "base": 1,
+   "gama": 1.5
+  },
+  "S12": {
+   "tipo": "janela",
+   "obra": "E51-manha",
+   "ponto": [
+    0.7455,
+    0.5577
+   ],
+   "larg": 1.1366666666666667,
+   "z0": 1.08,
+   "z1": 1.0,
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.99
+   ],
+   "margem": [
+    0.08,
+    0.4,
+    0.24,
+    0
+   ],
+   "fonte": [
+    0.7149,
+    0.3256,
+    0.7837,
+    0.6954
+   ],
+   "corte": 90,
+   "base": 1,
+   "entra": "clarao",
+   "raios": 1,
+   "gama": 1.3
+  }
+ }
+}
