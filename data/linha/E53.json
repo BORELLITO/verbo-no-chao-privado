@@ -1,24 +1,4 @@
 {
- "episodio": "E53",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "estoque-20261225-1723",
-  "quando": "2026-12-25T20:24Z",
-  "tema_informado": false
- },
- "motor": "fora_mesa",
- "cadastro": {
-  "quadro": "FORA",
-  "numero": 22,
-  "titulo": "O AMOR TUDO SUPORTA",
-  "referencia": "1 Coríntios 13:7",
-  "nota": "",
-  "atmosferas": [
-   "intimidade",
-   "drama"
-  ],
-  "familiaridade": "HIPÓTESE editorial, sem métrica"
- },
  "cor": {
   "paleta": "vinho",
   "hex": "#5C1E28",
@@ -38,7 +18,63 @@
   "justificativa": "Escuro quente: mesa de casa, conversa seria.",
   "versao": 1
  },
+ "cadastro": {
+  "quadro": "FORA",
+  "numero": 22,
+  "titulo": "O AMOR TUDO SUPORTA",
+  "referencia": "1 Coríntios 13:7",
+  "nota": "",
+  "atmosferas": [
+   "intimidade",
+   "drama"
+  ],
+  "familiaridade": "HIPÓTESE editorial, sem métrica"
+ },
+ "solicitacao": {
+  "id": "estoque-20261225-1723",
+  "quando": "2026-12-25T20:24Z",
+  "tema_informado": false
+ },
+ "episodio": "E53",
+ "nome": "FORA DO CONTEXTO 22 — “O AMOR TUDO SUPORTA”: ATÉ A INJUSTIÇA?",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
  "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "51844967391",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "3422d3fc19c30a9e3a01f54c54d352c513a9f8d987755e4fea2d1c4d500ff052",
+  "voz": "263647aed79eee884b8dc18f2d764a6e099116e8984160a1da02b79c182fee20",
+  "plano": "8cef49380918dee373fc92ed11e9879a62e887007792e8505354a8c08fd5fd57",
+  "capa": "8556af1f55ef133c2e90ea3a0b95b186d5ae59de46c6b285d107412aec991f85"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "fora_mesa": 8,
+  "commit": "429bf530aed7"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "51844967391",
+   "quando": "2026-12-25T20:55Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "51844967391",
+   "quando": "2026-12-25T20:55Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "51844967391",
+   "quando": "2026-12-25T20:55Z"
+  }
+ },
+ "quando": "2026-12-25T20:55Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
