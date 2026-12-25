@@ -1,0 +1,231 @@
+{
+ "id": "E52",
+ "number": 10,
+ "title_lines": [
+  "O filho",
+  "pródigo"
+ ],
+ "reference": "Lucas 15:11-32",
+ "timing": "whisper",
+ "music_page": "https://mixkit.co/free-stock-music/nield-grohm-hanging-1/",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Qual história você quer ver?\\NConte nos comentários."
+ ],
+ "posting": {
+  "hook": "Um filho pediu a herança com o pai ainda vivo.",
+  "resumo": "Ele partiu, gastou tudo e passou fome. Quando voltou, o pai o viu de longe, correu e o abraçou.",
+  "pergunta": "Qual história da Bíblia você quer ver aqui?",
+  "hashtags": [
+   "#historiasdabiblia",
+   "#filhoprodigo",
+   "#parabolas",
+   "#biblia"
+  ],
+  "emoji": "🤍",
+  "ponte": "O pai também saiu para chamar o irmão mais velho.",
+  "chamada": "Compartilhe com alguém que gosta de ouvir a Bíblia contada."
+ },
+ "_instrucoes": "Motor historias_pintura. Nao autoriza publicacao.",
+ "selection": "contracts/e52_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E52.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Um filho pediu a herança com o pai ainda vivo.",
+   "visual": {
+    "meaning": "filho",
+    "meaning_en": "filho",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Jesus contou esta história. O pai repartiu os bens, e o filho mais novo foi embora para longe.",
+   "visual": {
+    "meaning": "partida",
+    "meaning_en": "partida",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Lá, gastou tudo e viveu sem limites.",
+   "visual": {
+    "meaning": "festa",
+    "meaning_en": "festa",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "biblical_reference",
+   "text": "Veio uma grande fome, e ele foi cuidar de porcos.",
+   "visual": {
+    "meaning": "porcos",
+    "meaning_en": "porcos",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "biblical_reference",
+   "text": "Queria comer a comida dos porcos, e ninguém lhe dava nada.",
+   "visual": {
+    "meaning": "fome",
+    "meaning_en": "fome",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Então ele caiu em si: na casa do meu pai há pão de sobra, e eu aqui morrendo de fome.",
+   "visual": {
+    "meaning": "arrependimento",
+    "meaning_en": "arrependimento",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Resolveu voltar, confessar o erro e pedir um lugar de empregado.",
+   "visual": {
+    "meaning": "caminho",
+    "meaning_en": "caminho",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Ele ainda estava longe quando o pai o viu. Teve compaixão, correu e o abraçou.",
+   "visual": {
+    "meaning": "abraço",
+    "meaning_en": "abraço",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "reflection",
+   "text": "O filho disse: pequei. Já não mereço ser chamado de filho.",
+   "visual": {
+    "meaning": "confissão",
+    "meaning_en": "confissão",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Mas o pai mandou trazer a melhor roupa, um anel e sandálias, e fez uma festa.",
+   "visual": {
+    "meaning": "banquete",
+    "meaning_en": "banquete",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "O irmão mais velho não quis entrar. O pai saiu para chamá-lo também. O perdido foi achado.",
+   "visual": {
+    "meaning": "irmão",
+    "meaning_en": "irmão",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Qual história da Bíblia você quer ver aqui? Conta nos comentários e se inscreve no canal.",
+   "visual": {
+    "meaning": "convite",
+    "meaning_en": "convite",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER_NA_INGESTAO",
+ "versiculo_chave": {
+  "ref": "Lucas 15:20",
+  "traducao": "ARA"
+ },
+ "music_inicio": 146.0
+}
