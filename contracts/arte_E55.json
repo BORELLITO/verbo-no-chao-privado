@@ -140,10 +140,10 @@
     ],
     "x0": 540,
     "x1": 540,
-    "y0": 735,
-    "y1": 735,
-    "z0": 1.5,
-    "z1": 1.5,
+    "y0": 885,
+    "y1": 885,
+    "z0": 1.25,
+    "z1": 1.25,
     "passa": 540
    }
   }
@@ -252,15 +252,20 @@
   },
   "E55-entra": {
    "fonte": "Wikimedia Commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gentileschi,_Artemisia_-_Esther_before_Ahasuerus_-_c._1628%E2%80%931635.jpg?width=3000",
-   "titulo": "Ester diante de Assuero",
-   "autor": "Artemisia Gentileschi",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/'Esther_and_Mordecai'_by_Ferdinand_Bol,_1654,_The_Hermitage.JPG?width=3000",
+   "titulo": "Ester e Mordecai",
+   "autor": "Ferdinand Bol",
    "lic": "Public domain",
    "caixa": [
     0.008,
     0.008,
     0.992,
     0.992
+   ],
+   "luz": [
+    0.85,
+    0.02,
+    0.8
    ]
   },
   "E55-cetro": {
@@ -274,6 +279,11 @@
     0.008,
     0.992,
     0.992
+   ],
+   "luz": [
+    0.7,
+    0.02,
+    0.72
    ]
   },
   "E55-banquete": {
@@ -482,10 +492,10 @@
     ],
     "x0": 540,
     "x1": 540,
-    "y0": 760,
-    "y1": 770,
-    "z0": 1.5,
-    "z1": 1.75,
+    "y0": 880,
+    "y1": 885,
+    "z0": 1.22,
+    "z1": 1.4,
     "passa": 540
    }
   },
@@ -530,13 +540,13 @@
    "pontos": [
     [
      0.46,
-     0.17,
-     2.0
+     0.12,
+     2.5
     ],
     [
      0.46,
-     0.17,
-     2.4
+     0.12,
+     2.8
     ]
    ],
    "saida": "fusao"
@@ -566,12 +576,22 @@
     [
      0.35,
      0.28,
-     1.75
+     1.7
+    ],
+    [
+     0.37,
+     0.28,
+     1.8
+    ],
+    [
+     0.71,
+     0.25,
+     1.8
     ],
     [
      0.72,
-     0.27,
-     1.65
+     0.25,
+     1.7
     ]
    ],
    "saida": "fusao",
@@ -599,14 +619,14 @@
    "obra": "E55-entra",
    "pontos": [
     [
-     0.14,
-     0.22,
-     2.1
+     0.66,
+     0.16,
+     2.6
     ],
     [
-     0.18,
-     0.26,
-     1.4
+     0.66,
+     0.16,
+     2.2
     ]
    ],
    "saida": "fusao"
@@ -616,14 +636,24 @@
    "obra": "E55-cetro",
    "pontos": [
     [
-     0.32,
+     0.33,
      0.3,
-     1.8
+     1.7
+    ],
+    [
+     0.36,
+     0.31,
+     1.75
+    ],
+    [
+     0.61,
+     0.36,
+     1.7
     ],
     [
      0.62,
      0.36,
-     1.7
+     1.8
     ]
    ],
    "saida": "fusao",
@@ -634,14 +664,24 @@
    "obra": "E55-banquete",
    "pontos": [
     [
-     0.45,
-     0.35,
-     1.15
+     0.32,
+     0.42,
+     1.5
     ],
     [
-     0.82,
+     0.34,
+     0.4,
+     1.6
+    ],
+    [
+     0.83,
      0.42,
-     1.8
+     1.75
+    ],
+    [
+     0.84,
+     0.42,
+     1.9
     ]
    ],
    "saida": "fusao",
