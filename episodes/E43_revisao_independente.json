@@ -1,0 +1,58 @@
+{
+ "episode": "E43",
+ "protocolo": "v2",
+ "roteiro_sha": "dff60bc7e80a8c01",
+ "cenas_sha": {
+  "S01": "c90df882b9ac",
+  "S02": "a0a94d2c27dd",
+  "S03": "27d0a0329cca",
+  "S04": "4f0cabfde5f0",
+  "S05": "daf9bd5861e4",
+  "S06": "5abf1765f475",
+  "S07": "b476ce2bbc98",
+  "S08": "8bbc7d1532f1",
+  "S09": "ca70a9267cc0",
+  "S10": "443baead8407",
+  "S11": "95209f51b85a",
+  "S12": "9504bde3e32c"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Êxodo 14:14",
+  "texto": "O Senhor pelejará por vós, e vós vos calareis.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/ex/14",
+   "https://www.bible.com/pt/bible/1608/EXO.14.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S03",
+   "texto": "Mas o faraó mudou de ideia e saiu atrás com seus carros de guerra.",
+   "conferida": true
+  },
+  {
+   "cena": "S05",
+   "texto": "E reclamou: era melhor servir aos egípcios do que morrer no deserto.",
+   "conferida": true
+  },
+  {
+   "cena": "S06",
+   "texto": "Moisés respondeu: não tenham medo. O Senhor vai lutar por vocês.",
+   "conferida": true
+  },
+  {
+   "cena": "S08",
+   "texto": "Moisés estendeu a mão. E Deus fez soprar um vento forte a noite toda.",
+   "conferida": true
+  },
+  {
+   "cena": "S10",
+   "texto": "Os egípcios foram atrás. De manhã, as águas voltaram e cobriram o exército.",
+   "conferida": true
+  }
+ ],
+ "nota": "APROVADO_COM_AJUSTES: S03, S05, S08 e postagem aplicados com a redacao exata do revisor. Leitura por resumo do capitulo e trechos literais, nao pelo texto bruto da pagina."
+}
