@@ -29,7 +29,9 @@ def ficha(ep, tp, root=R):
         for x in q.get("elementos", []): ev.append({"t": instante(x.get("em", c["id"]), tp), "o_que": x["e"], "detalhe": x.get("texto") or x.get("forma") or x.get("obra") or x.get("ref") or "", **({"sai": instante(x["sai"], tp)} if x.get("sai") else {})})
         for k in ("verso", "foco", "galo"):
             if q.get(k): ev.append({"t": instante(q[k], tp), "o_que": k, "detalhe": {"verso": "a luz amanhece", "foco": "o foco troca de personagem", "galo": "canto do galo"}[k]})
-        obs = [o for o in [q.get("obra")] + [x.get("obra") for x in q.get("elementos", [])] if o]
+        q2 = p["cenas"].get(c["id"] + "b")   # segunda imagem na mesma fala
+        if q2: ev.append({"t": instante(q2["em"], tp), "o_que": "troca de imagem", "detalhe": q2["obra"]})
+        obs = [o for o in [q.get("obra"), q2 and q2.get("obra")] + [x.get("obra") for x in q.get("elementos", [])] if o]
         out.append({"cena": c["id"], "bloco": BLOCO.get(tx[c["id"]].get("block"), tx[c["id"]].get("block")), "ini": c["ini"], "fim": c["fim"], "dur": round(c["fim"] - c["ini"], 2), "quadro_ini": round(c["ini"] * FPS), "quadro_fim": round(c["fim"] * FPS), "fala": tx[c["id"]]["text"], "camera": mv, "passagem": tr,
                     "obras": [{"id": o, **{k: p["obras"][o].get(k) for k in ("titulo", "autor", "lic", "url")}} for o in dict.fromkeys(obs)], "eventos": sorted(ev, key=lambda x: x["t"]), "legendas": sum(1 for l in tp["legendas"] if tp["palavras"][l["i0"]]["cena"] == c["id"])})
     return {"episodio": ep, "titulo": " ".join(e.get("title_lines", [])), "motor": m, "paleta": p.get("paleta"), "luz": p.get("luz"), "variacao": p["variacao"], "voz_s": tp.get("voz"), "fim_s": tp["fim"], "cenas": out}

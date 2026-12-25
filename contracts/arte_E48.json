@@ -9,8 +9,8 @@
  "amanhecer_dur": 3.2,
  "variacao": {
   "objeto_simbolo": "o anjo que caminha ao lado: na estrada, no deserto, no Getsêmani e no fim",
-  "abertura": "ancião com o cajado, de costas para a luz",
-  "transicao": "o mundo apaga na chegada do anjo e na hora da tentação; um único clarão, guardado para o caminho final",
+  "abertura": "rosto do ancião já aceso no primeiro quadro; aos 1,6 s o mundo pisca, só o ponto dourado fica, e aparece um homem sozinho diante do lago de luz",
+  "transicao": "o mundo pisca na abertura e apaga na hora da tentação; um único clarão, guardado para o caminho final",
   "virada": "a estrada escura do começo volta de dia, com o anjo andando junto"
  },
  "capa": {
@@ -103,6 +103,13 @@
    "titulo": "Tobias e o anjo (Bolonha, século XVII)",
    "autor": "Autor desconhecido",
    "lic": "Public domain"
+  },
+  "E48-lago": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%28john_atkinson_grimshaw_roundhay_park_lake_093450%29.jpg?width=3000",
+   "titulo": "O lago do parque Roundhay",
+   "autor": "John Atkinson Grimshaw",
+   "lic": "Public domain"
   }
  },
  "cenas": {
@@ -114,8 +121,8 @@
     0.3261
    ],
    "larg": 1.1296296296296298,
-   "z0": 1.0,
-   "z1": 1.07,
+   "z0": 1.2,
+   "z1": 1.02,
    "caixa": [
     0.005,
     0.005,
@@ -203,8 +210,38 @@
     ]
    ],
    "base": 1,
-   "gama": 0.85,
-   "prof": 1.3
+   "gama": 0.7,
+   "prof": 1.15,
+   "aceso": true
+  },
+  "S01b": {
+   "tipo": "janela",
+   "obra": "E48-lago",
+   "em": "S01:está-0.12",
+   "ponto": [
+    0.63,
+    0.6
+   ],
+   "larg": 1.75,
+   "z0": 1.0,
+   "z1": 1.07,
+   "caixa": [
+    0.01,
+    0.005,
+    0.99,
+    0.995
+   ],
+   "fonte": [
+    0.3,
+    0.53,
+    0.97,
+    0.7
+   ],
+   "corte": 55,
+   "base": 1,
+   "gama": 0.7,
+   "aceso": true,
+   "entra": "piscar"
   },
   "S02": {
    "tipo": "paisagem",
@@ -315,7 +352,6 @@
      0.4604
     ]
    ],
-   "entra": "escuro",
    "raios": 1,
    "verso": "S03:Porque",
    "base": 1,

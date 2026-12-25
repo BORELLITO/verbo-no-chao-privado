@@ -11,3 +11,17 @@ class Abertura(unittest.TestCase):
     def test_so_avisa(s):
         m = {"tam": [1080, 1920], "codec": "h264", "pix": "yuv420p", "audio": "aac", "dur": 66, "preto": [], "parado": [], "abertura": [1, 4]}; er, av = C.avaliar(m, [(0, 1, ["a"])])
         s.assertEqual(er, []); s.assertEqual(len(av), 2); s.assertEqual(C.avaliar({**m, "abertura": [18, 55]}, [(0, 1, ["a"])])[1], [])
+
+
+class SegundaImagem(unittest.TestCase):
+    def test_so_logo_depois_da_cena_mae_e_no_motor_dores(s):
+        import copy, json
+        from agents import vnc_pipeline_gate as G
+        p = json.loads((C.Path(__file__).resolve().parents[1] / "contracts/arte_E48.json").read_text(encoding="utf8")); cfg = json.loads((C.Path(__file__).resolve().parents[1] / "episodes/E48.json").read_text(encoding="utf8"))
+        def com(em, depois="S01"):
+            q = copy.deepcopy(p); q["cenas"].pop("S01b", None); q["obras"]["E48-x"] = dict(q["obras"]["E48-estrada"]); b = {**q["cenas"]["S02"], "obra": "E48-x", "em": em, "entra": "piscar"}; o = {}
+            for k, v in q["cenas"].items():
+                o[k] = v
+                if k == depois: o["S01b"] = b
+            q["cenas"] = o; return [e for e in G.check_motor(q, cfg) if "S01b" in e or "mesmas cenas" in e]
+        s.assertEqual(com("S01:está-0.1"), []); s.assertTrue(com("S02:caminho")); s.assertTrue(com("S01:está", "S02"))
