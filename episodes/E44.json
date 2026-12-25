@@ -1,0 +1,243 @@
+{
+ "id": "E44",
+ "number": 19,
+ "title_lines": [
+  "“Olho por olho”",
+  "é licença para",
+  "vingança?"
+ ],
+ "reference": "Mateus 5:39",
+ "timing": "whisper",
+ "music_page": "https://mixkit.co/free-stock-music/dreaming-big/",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Qual resposta você pode\\Ndeixar de dar hoje? Conte aqui."
+ ],
+ "posting": {
+  "hook": "“Olho por olho” é licença para vingança?",
+  "resumo": "A frase está na Bíblia, mas servia para limitar a pena, não para autorizar vingança. Em Mateus 5:39, Jesus vai além.",
+  "ponte": "Em Mateus 5:39, Jesus ensina a não pagar ofensa com ofensa. Isso não é aceitar violência: quem corre perigo deve pedir ajuda.",
+  "pergunta": "Qual resposta você pode deixar de dar hoje?",
+  "chamada": "Compartilhe com alguém que precisa ouvir isso.",
+  "hashtags": [
+   "#foradocontexto",
+   "#mateus5",
+   "#palavradedeus",
+   "#fé"
+  ],
+  "emoji": "📖"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e44_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E44.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Mateus 5:39",
+  "texto": "Eu, porém, vos digo: não resistais ao perverso; mas, a qualquer que te ferir na face direita, volta-lhe também a outra.",
+  "traducao": "ARA"
+ },
+ "cover_style": "quadro",
+ "cover_quadro": {
+  "kicker": "FORA DO CONTEXTO · EPISÓDIO 19",
+  "big": [
+   "“OLHO POR OLHO”",
+   "É LICENÇA PARA",
+   "VINGANÇA?"
+  ],
+  "tagline": "O que o texto diz mesmo?"
+ },
+ "karaoke_color": "&H0066B3FF",
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Olho por olho: você já pensou nisso na hora da raiva?",
+   "visual": {
+    "meaning": "raiva",
+    "meaning_en": "raiva",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "A frase está na Bíblia. Mas não era licença para vingança.",
+   "visual": {
+    "meaning": "dúvida",
+    "meaning_en": "dúvida",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Mateus cinco, versículo trinta e nove: Eu, porém, vos digo: não resistais ao perverso; mas, a qualquer que te ferir na face direita, volta-lhe também a outra.",
+   "visual": {
+    "meaning": "sermão do monte",
+    "meaning_en": "sermão do monte",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Na lei de Moisés, ela orientava os juízes: a pena não podia passar do dano.",
+   "visual": {
+    "meaning": "juiz",
+    "meaning_en": "juiz",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Era para frear a vingança, não para alimentar.",
+   "visual": {
+    "meaning": "balança",
+    "meaning_en": "balança",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Só que virou desculpa para revidar.",
+   "visual": {
+    "meaning": "briga",
+    "meaning_en": "briga",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Jesus vai além. Naquele tempo, o tapa na face direita era uma grande humilhação.",
+   "visual": {
+    "meaning": "tapa",
+    "meaning_en": "tapa",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Dar a outra face é não pagar ofensa com ofensa.",
+   "visual": {
+    "meaning": "perdão",
+    "meaning_en": "perdão",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Isso não é aceitar violência. Quem corre perigo deve sair, pedir ajuda e procurar a justiça.",
+   "visual": {
+    "meaning": "proteção",
+    "meaning_en": "proteção",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "No dia a dia, é respirar antes de responder.",
+   "visual": {
+    "meaning": "carta",
+    "meaning_en": "carta",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Quem te feriu não precisa decidir quem você vai ser.",
+   "visual": {
+    "meaning": "rosto",
+    "meaning_en": "rosto",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Qual resposta você pode deixar de dar hoje?",
+   "visual": {
+    "meaning": "silêncio",
+    "meaning_en": "silêncio",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER_NA_INGESTAO"
+}

@@ -1,0 +1,166 @@
+{
+ "episode": "E44",
+ "status": "REPROVADO",
+ "issues": [
+  {
+   "code": "DURACAO",
+   "cena": null,
+   "msg": "video final estimado 73s (154 palavras); regra do dono: 65-70 s (aceita 62-72) = ~135-147 palavras"
+  },
+  {
+   "code": "GANCHO",
+   "cena": "S01",
+   "msg": "gancho sem segunda pessoa (voce): nao conecta com quem assiste"
+  },
+  {
+   "code": "GANCHO",
+   "cena": "S01",
+   "msg": "gancho precisa ser pergunta ou afirmacao de choque (e se/nunca/ninguem...)"
+  },
+  {
+   "code": "TOM",
+   "cena": "S03",
+   "msg": "politica partidaria: 'direita'"
+  },
+  {
+   "code": "TOM",
+   "cena": "S07",
+   "msg": "politica partidaria: 'direita'"
+  },
+  {
+   "code": "ANCORA",
+   "cena": null,
+   "msg": "o versiculo-ancora nao e dito por inteiro no roteiro: 'Eu, porém, vos digo: não resistais ao perverso; mas, a qualquer que te ferir na face direita, volta-lhe também a outra;'"
+  },
+  {
+   "code": "REFERENTE",
+   "cena": "S02",
+   "msg": "S02 abre com pronome sem referente claro (o gancho nao diz o versiculo)"
+  }
+ ],
+ "avisos": [
+  {
+   "code": "VISUAL",
+   "cena": "S01",
+   "msg": "cena sem plano visual (queries/mood)"
+  },
+  {
+   "code": "VISUAL",
+   "cena": "S02",
+   "msg": "cena sem plano visual (queries/mood)"
+  },
+  {
+   "code": "VISUAL",
+   "cena": "S03",
+   "msg": "cena sem plano visual (queries/mood)"
+  },
+  {
+   "code": "VISUAL",
+   "cena": "S04",
+   "msg": "cena sem plano visual (queries/mood)"
+  },
+  {
+   "code": "VISUAL",
+   "cena": "S05",
+   "msg": "cena sem plano visual (queries/mood)"
+  },
+  {
+   "code": "VISUAL",
+   "cena": "S06",
+   "msg": "cena sem plano visual (queries/mood)"
+  },
+  {
+   "code": "VISUAL",
+   "cena": "S07",
+   "msg": "cena sem plano visual (queries/mood)"
+  },
+  {
+   "code": "VISUAL",
+   "cena": "S08",
+   "msg": "cena sem plano visual (queries/mood)"
+  },
+  {
+   "code": "VISUAL",
+   "cena": "S09",
+   "msg": "cena sem plano visual (queries/mood)"
+  },
+  {
+   "code": "VISUAL",
+   "cena": "S10",
+   "msg": "cena sem plano visual (queries/mood)"
+  },
+  {
+   "code": "VISUAL",
+   "cena": "S11",
+   "msg": "cena sem plano visual (queries/mood)"
+  },
+  {
+   "code": "VISUAL",
+   "cena": "S12",
+   "msg": "cena sem plano visual (queries/mood)"
+  }
+ ],
+ "checks": {
+  "cenas": 12,
+  "quadro_historias": false,
+  "duracao_estimada_s": 71.2,
+  "palavras": 154,
+  "duracao_final_estimada_s": 72.6,
+  "gancho": "Olho por olho, dente por dente.",
+  "cautela_presente": true,
+  "referencia": "Mateus 5:39",
+  "texto_biblico_verificado": true,
+  "sobreposicao_lexical_biblia": 0.53,
+  "ancora_texto_conferido": true,
+  "ancora_citada_nos_3_primeiros": false,
+  "roteiro_sha": "ab6912df02bf9c54",
+  "similaridade_E01": 0.06,
+  "similaridade_E02": 0.05,
+  "similaridade_E03": 0.03,
+  "similaridade_E04": 0.05,
+  "similaridade_E05": 0.09,
+  "similaridade_E06": 0.05,
+  "similaridade_E07": 0.07,
+  "similaridade_E08": 0.07,
+  "similaridade_E09": 0.07,
+  "similaridade_E10": 0.03,
+  "similaridade_E11": 0.06,
+  "similaridade_E12": 0.08,
+  "similaridade_E13": 0.04,
+  "similaridade_E14": 0.05,
+  "similaridade_E15": 0.04,
+  "similaridade_E16": 0.05,
+  "similaridade_E17": 0.08,
+  "similaridade_E18": 0.07,
+  "similaridade_E19": 0.04,
+  "similaridade_E20": 0.04,
+  "similaridade_E21": 0.06,
+  "similaridade_E22": 0.04,
+  "similaridade_E23": 0.07,
+  "similaridade_E24": 0.06,
+  "similaridade_E25": 0.05,
+  "similaridade_E26": 0.09,
+  "similaridade_E27": 0.04,
+  "similaridade_E28": 0.06,
+  "similaridade_E29": 0.03,
+  "similaridade_E30": 0.07,
+  "similaridade_E31": 0.07,
+  "similaridade_E32": 0.04,
+  "similaridade_E33": 0.06,
+  "similaridade_E34": 0.04,
+  "similaridade_E35": 0.06,
+  "similaridade_E36": 0.05,
+  "similaridade_E37": 0.06,
+  "similaridade_E38": 0.06,
+  "similaridade_E39": 0.04,
+  "similaridade_E40": 0.04,
+  "similaridade_E41": 0.07,
+  "similaridade_E42": 0.06,
+  "similaridade_E43": 0.03
+ },
+ "limitacoes": [
+  "validacao AUTOMATICA de regras do canal + vinculo lexical com o texto biblico; NAO e revisao teologica independente",
+  "parafrase fiel exige leitura humana/teologica: o agente so detecta ausencia de vinculo, promessas, tom e repeticao",
+  "voz e publicacao seguem dependendo do pedido/autorizacao do dono"
+ ]
+}
