@@ -5,10 +5,10 @@
  "passagem": "Daniel 6",
  "passagem_em": "S04:rei",
  "variacao": {
-  "objeto_simbolo": "o olhar do leão que abre a história e termina de boca fechada",
-  "abertura": "um leão encara quem assiste, com o nome DANIEL atrás da juba",
+  "objeto_simbolo": "a boca do leão: imponente na abertura, fechada pela mão do anjo no fim",
+  "abertura": "perfil de um leão enorme com o nome DANIEL atrás da juba",
   "transicao": "a tela fecha como uma vela quando a pedra cobre a cova e reabre na noite azul",
-  "virada": "do escuro da cova para a voz do rei na beira, de manhã"
+  "virada": "da noite azul para Daniel de rosto erguido, ouvindo a voz do rei"
  },
  "capa": {
   "top": "E46-leao"
@@ -23,59 +23,96 @@
    "corpo": 235,
    "frente": {
     "desfoque": 26,
+    "cheio": true,
     "perto": [
      [
-      0.36,
-      0.2
-     ],
-     [
-      0.4,
-      0.13
-     ],
-     [
-      0.47,
-      0.12
-     ],
-     [
-      0.52,
-      0.18
-     ],
-     [
-      0.53,
+      0.3,
       0.3
      ],
      [
-      0.5,
-      0.42
+      0.33,
+      0.21
      ],
      [
-      0.4,
+      0.42,
+      0.15
+     ],
+     [
+      0.55,
+      0.115
+     ],
+     [
+      0.7,
+      0.12
+     ],
+     [
+      0.84,
+      0.19
+     ],
+     [
+      0.95,
+      0.32
+     ],
+     [
+      1,
       0.45
      ],
      [
+      1,
+      1
+     ],
+     [
+      0.36,
+      1
+     ],
+     [
       0.35,
-      0.36
+      0.86
+     ],
+     [
+      0.24,
+      0.73
+     ],
+     [
+      0.2,
+      0.68
+     ],
+     [
+      0.15,
+      0.6
+     ],
+     [
+      0.145,
+      0.55
+     ],
+     [
+      0.2,
+      0.47
+     ],
+     [
+      0.26,
+      0.38
      ]
     ],
     "ancora": [
-     0.44,
-     0.28
+     0.45,
+     0.45
     ],
-    "x0": 540,
-    "x1": 540,
-    "y0": 800,
-    "y1": 800,
-    "z0": 0.9,
-    "z1": 0.96
+    "x0": 620,
+    "x1": 625,
+    "y0": 890,
+    "y1": 890,
+    "z0": 0.8,
+    "z1": 0.86
    }
   }
  },
  "obras": {
   "E46-leao": {
    "fonte": "Wikimedia Commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_Peter_Paul_Rubens_-_Daniel_in_the_Lions'_Den_-_Google_Art_Project.jpg?width=3000",
-   "titulo": "Daniel na cova dos leões (detalhe)",
-   "autor": "Peter Paul Rubens",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%A9za_Vastagh_-_Study_of_a_Lion.jpg?width=3000",
+   "titulo": "Estudo de um leão",
+   "autor": "Géza Vastagh",
    "lic": "Public domain"
   },
   "E46-palacio": {
@@ -145,17 +182,17 @@
    "autor": "Henry Ossawa Tanner",
    "lic": "Public domain"
   },
-  "E46-manha": {
+  "E46-calmo": {
    "fonte": "Wikimedia Commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dani%C3%ABl_wordt_uit_de_leeuwenkuil_bevrijd_Geschiedenis_van_Dani%C3%ABl,_Bel_en_de_draak_(serietitel),_RP-P-1904-3462.jpg?width=3000",
-   "titulo": "Daniel é tirado da cova dos leões",
-   "autor": "Philips Galle, segundo Maarten van Heemskerck",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dani%C3%ABl_in_de_leeuwenkuil,_RP-P-OB-45.387.jpg?width=3000",
+   "titulo": "Daniel na cova dos leões (gravura)",
+   "autor": "Rijksmuseum",
    "lic": "CC0",
    "caixa": [
-    0.08,
-    0.105,
-    0.92,
-    0.82
+    0.045,
+    0.035,
+    0.955,
+    0.92
    ]
   },
   "E46-anjo": {
@@ -198,14 +235,14 @@
    "obra": "E46-leao",
    "pontos": [
     [
-     0.44,
-     0.33,
-     1.6
+     0.5,
+     0.45,
+     1.0
     ],
     [
-     0.44,
-     0.3,
-     1.75
+     0.5,
+     0.42,
+     1.1
     ]
    ],
    "saida": "fusao",
@@ -213,50 +250,87 @@
    "corpo": 235,
    "frente": {
     "desfoque": 26,
+    "cheio": true,
     "perto": [
      [
-      0.36,
-      0.2
-     ],
-     [
-      0.4,
-      0.13
-     ],
-     [
-      0.47,
-      0.12
-     ],
-     [
-      0.52,
-      0.18
-     ],
-     [
-      0.53,
+      0.3,
       0.3
      ],
      [
-      0.5,
-      0.42
+      0.33,
+      0.21
      ],
      [
-      0.4,
+      0.42,
+      0.15
+     ],
+     [
+      0.55,
+      0.115
+     ],
+     [
+      0.7,
+      0.12
+     ],
+     [
+      0.84,
+      0.19
+     ],
+     [
+      0.95,
+      0.32
+     ],
+     [
+      1,
       0.45
      ],
      [
+      1,
+      1
+     ],
+     [
+      0.36,
+      1
+     ],
+     [
       0.35,
-      0.36
+      0.86
+     ],
+     [
+      0.24,
+      0.73
+     ],
+     [
+      0.2,
+      0.68
+     ],
+     [
+      0.15,
+      0.6
+     ],
+     [
+      0.145,
+      0.55
+     ],
+     [
+      0.2,
+      0.47
+     ],
+     [
+      0.26,
+      0.38
      ]
     ],
     "ancora": [
-     0.44,
-     0.28
+     0.45,
+     0.45
     ],
-    "x0": 540,
-    "x1": 540,
-    "y0": 820,
-    "y1": 805,
-    "z0": 0.9,
-    "z1": 0.96
+    "x0": 620,
+    "x1": 625,
+    "y0": 930,
+    "y1": 915,
+    "z0": 0.8,
+    "z1": 0.86
    }
   },
   "S02": {
@@ -281,14 +355,14 @@
    "obra": "E46-chefes",
    "pontos": [
     [
-     0.3,
-     0.55,
-     1.2
+     0.27,
+     0.6,
+     1.5
     ],
     [
-     0.27,
-     0.55,
-     1.7
+     0.2,
+     0.6,
+     1.95
     ]
    ],
    "saida": "fusao"
@@ -315,9 +389,14 @@
    "obra": "E46-prece",
    "pontos": [
     [
-     0.8,
-     0.22,
-     1.7
+     0.84,
+     0.2,
+     1.8
+    ],
+    [
+     0.32,
+     0.54,
+     1.5
     ],
     [
      0.3,
@@ -325,7 +404,8 @@
      1.4
     ]
    ],
-   "saida": "fusao"
+   "saida": "fusao",
+   "suave": true
   },
   "S06": {
    "tipo": "passeio",
@@ -333,12 +413,12 @@
    "pontos": [
     [
      0.42,
-     0.42,
+     0.38,
      1.35
     ],
     [
      0.42,
-     0.4,
+     0.37,
      1.7
     ]
    ],
@@ -350,8 +430,8 @@
    "pontos": [
     [
      0.2,
-     0.2,
-     2.0
+     0.12,
+     3.1
     ],
     [
      0.66,
@@ -366,31 +446,31 @@
    "obra": "E46-noite",
    "pontos": [
     [
-     0.4,
-     0.5,
-     1.2
+     0.32,
+     0.44,
+     1.15
     ],
     [
      0.3,
-     0.52,
-     1.7
+     0.42,
+     1.55
     ]
    ],
    "saida": "vela"
   },
   "S09": {
    "tipo": "passeio",
-   "obra": "E46-manha",
+   "obra": "E46-resposta",
    "pontos": [
     [
-     0.32,
-     0.22,
-     1.9
+     0.62,
+     0.5,
+     1.35
     ],
     [
-     0.45,
-     0.35,
-     1.45
+     0.26,
+     0.31,
+     1.95
     ]
    ],
    "saida": "fusao"
@@ -400,31 +480,31 @@
    "obra": "E46-anjo",
    "pontos": [
     [
-     0.55,
-     0.3,
-     1.15
+     0.5,
+     0.15,
+     2.3
     ],
     [
-     0.52,
-     0.28,
-     1.6
+     0.5,
+     0.55,
+     1.25
     ]
    ],
    "saida": "fusao"
   },
   "S11": {
    "tipo": "passeio",
-   "obra": "E46-resposta",
+   "obra": "E46-calmo",
    "pontos": [
     [
-     0.55,
-     0.5,
-     1.4
+     0.42,
+     0.42,
+     1.75
     ],
     [
-     0.25,
-     0.42,
-     1.35
+     0.45,
+     0.5,
+     1.15
     ]
    ],
    "saida": "fusao",
@@ -442,14 +522,14 @@
    "obra": "E46-retrato",
    "pontos": [
     [
-     0.5,
-     0.42,
-     1.2
+     0.48,
+     0.3,
+     1.35
     ],
     [
-     0.5,
-     0.42,
-     1.02
+     0.48,
+     0.3,
+     1.18
     ]
    ],
    "saida": "fusao"
