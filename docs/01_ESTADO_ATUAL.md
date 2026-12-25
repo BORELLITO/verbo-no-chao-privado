@@ -5,7 +5,7 @@
 |---|---|
 | Motores (3) | prontos e aprovados; selos em dia; testes passando no main |
 | Linha automática (V3) | no main; provada com episódios novos (FORA 20 montado do início ao fim em 25/12) |
-| Estoque | 18 vídeos aprovados e guardados |
+| Estoque | 20 vídeos aprovados e guardados (conferido no Drive em 25/12: DORES 18 a 24, FORA 16 a 21, HISTÓRIAS 4 a 10) |
 | Em produção | nada. POSTAGEM LIBERADA pelo dono em 25/12 16:05: 1 por dia, 4 redes, pelo Chrome dele (PC BORELLI), 25/12 a 14/01. FORA 15 (VIDA EM ABUNDÂNCIA) no ar nas 4 desde 25/12 16:20 (links em `data/postagens.json`). Próximo: DORES 18, 26/12 18:24 |
 | Últimos aprovados | HISTÓRIAS 10 (O FILHO PRÓDIGO): dono, 25/12 15:27; no Drive ESTOQUE e hospedado (`vnc/hdb10-2d6ab7aac4`, capa `vnc/hdb10-capa-b2135dfa33`, execução 51825149615). DORES 24 (O SENHOR É A MINHA LUZ): dono, 25/12 14:38; no Drive ESTOQUE e hospedado (`vnc/dores24-5e35cefd6e`, capa `vnc/dores24-capa-e213cb7b05`, execução 51820078823). FORA 21 (“EU E A MINHA CASA”: PROMESSA OU ESCOLHA?): dono, 25/12 13:50; no Drive ESTOQUE e hospedado (`vnc/fora21-0f70c21e3f`, capa `vnc/fora21-capa-1eba216f55`, execução 51814181584). NÃO postados |
 | Estilos | aprovados e travados: docs/22 (`python -m motores.identidade check`). Nenhum teste aberto |
@@ -14,41 +14,39 @@
 | Trilha por quadro | regra do dono (docs/05); banco `contracts/vnc_trilhas_v1.json`: livres depois do FORA 21 e do DORES 24: FORA 4, DORES 1, HISTÓRIAS 2 (depois do HISTÓRIAS 10) (procurar mais de DORES antes do DORES 26); aprovadas na medição; trava na pré-voz e na linha (E50 em diante e todo episódio refeito) |
 | Retenção (TikTok Studio, 25/12, 5 vídeos lidos, visual antigo) | tempo médio de 4,2 a 6,7 s; a maioria sai em 0:02; até o fim 0,5% a 4,9% |
 | Postagem | LIBERADA (dono, 25/12 16:05): "Vamos fazer pelo navegador meu, do PC BORELLI… já começa hoje". Como fazer: docs/23. API da Meta fora de uso |
-| Conta Meta | suspensa por segurança em 24/12 18:16; recuperada (relato do dono, 18:28). Sem acesso nosso até ele liberar |
+| Conta Meta | suspensa por segurança em 24/12 18:16; recuperada (relato do dono, 18:28). Postagem pelo Chrome dele, já logado |
 
 ## 2. Motores
 | Quadro | Motor | Ideia | Provado com |
 |---|---|---|---|
-| FORA DO CONTEXTO | `fora_mesa` v8 | Mesa de investigação; cor de fundo alterna (12 cores) | FORA 15 a 20 |
-| DORES DA VIDA | `dores_luz` v13 | Uma luz: preto e branco com um ponto dourado | DORES 18 a 23 |
-| HISTÓRIAS DA BÍBLIA | `historias_pintura` v9 | Dentro da pintura | HISTÓRIAS 4 a 9 |
+| FORA DO CONTEXTO | `fora_mesa` v8 | Mesa de investigação; cor de fundo alterna (12 cores) | FORA 15 a 21 |
+| DORES DA VIDA | `dores_luz` v13 | Uma luz: preto e branco com um ponto dourado | DORES 18 a 24 |
+| HISTÓRIAS DA BÍBLIA | `historias_pintura` v9 | Dentro da pintura | HISTÓRIAS 4 a 10 |
 Código, instruções e memória de cada um: `motores/`. Visual antigo (pintura em tela cheia, paisagem filmada): BLOQUEADO. Arquitetura, testes e manual: `docs/21_ARQUITETURA_V3.md`.
 
-## 3. Vídeos (atualizado em 25/12 10:40)
+## 3. Vídeos (atualizado em 25/12 17:00)
 | Quadro | Postados | No estoque, aprovados | Próximo número |
 |---|---|---|---|
 | DORES DA VIDA | 1 a 17 | 18 DEUS CUIDA DE VOCÊ, 19 DEUS É O NOSSO REFÚGIO, 20 O SENHOR É O MEU PASTOR, 21 a 24 | 25 |
-| FORA DO CONTEXTO | 1 a 14 | 15 VIDA EM ABUNDÂNCIA, 16 EIS QUE ESTOU À PORTA, 17 RAIZ DE TODO MAL?, 18 a 21 | 22 |
+| FORA DO CONTEXTO | 1 a 15 | 16 EIS QUE ESTOU À PORTA, 17 RAIZ DE TODO MAL?, 18 a 21 | 22 |
 | HISTÓRIAS DA BÍBLIA | 1 a 3 | 4 PEDRO NEGOU JESUS, 5 a 10 | 11 (voz: perguntar) |
 | ORANDO COM O VERBO | 1 a 5 | nenhum; fora da grade | parado |
 Execução de cada vídeo: `data/linha/<EP>.json`. Versões antigas: na lixeira do Drive (recuperáveis até 23/01/2027).
 
 ## 4. Regras em vigor sobre redes
 - META: a chave da API caiu (190/467, leitura de 25/12 15:53) e NÃO é mais necessária: Instagram e Facebook saem pelo Chrome do dono. Não rodar `vnc-instagram` nem `vnc-facebook`, não gerar chave.
-- As 4 redes sempre iguais. YouTube e TikTok pelo Chrome do PC do dono; Instagram e Facebook pela API.
+- As 4 redes sempre iguais. Todas pelo Chrome do PC do dono (docs/23).
 - 24/12 19:01: o dono mandou produzir todos os que faltam na grade, um por vez, com voz (HISTÓRIAS 5 a 10 inclusive). HISTÓRIAS 5 (DAVI E GOLIAS): APROVADO pelo dono em 24/12 20:28, no Drive ESTOQUE e hospedado. HISTÓRIAS 6 (A ARCA DE NOÉ): APROVADO pelo dono em 24/12 21:31, no Drive ESTOQUE, vídeo e capa hospedados. FORA 18 (“FAZ A TUA PARTE QUE EU TE AJUDO” ESTÁ NA BÍBLIA?): APROVADO pelo dono em 24/12 22:50, no Drive ESTOQUE, vídeo e capa hospedados. DORES 21 (SE DEUS É POR NÓS, Romanos 8:31): APROVADO pelo dono em 24/12 23:54, no Drive ESTOQUE, vídeo e capa hospedados. HISTÓRIAS 7 (MOISÉS E O MAR, Êxodo 14): APROVADO pelo dono em 25/12 00:31, no Drive ESTOQUE, vídeo e capa hospedados. FORA 19 (“OLHO POR OLHO” É LICENÇA PARA VINGANÇA?, Mateus 5:39): APROVADO pelo dono em 25/12 01:21, no Drive ESTOQUE, vídeo e capa hospedados. DORES 22 (NÃO SE PREOCUPE COM O AMANHÃ, Mateus 6:34): APROVADO pelo dono em 25/12 02:18, no Drive ESTOQUE, vídeo e capa hospedados. HISTÓRIAS 8 (DANIEL NA COVA DOS LEÕES, Daniel 6): APROVADO pelo dono em 25/12 05:20, no Drive ESTOQUE, vídeo e capa hospedados. FORA 20 (“A FÉ MOVE MONTANHAS”: E SE NÃO MOVER?, Mateus 17:20): MONTADO e conferido em 25/12 (71,1 s; execução 51756111246; voz 395 créditos). APROVADO pelo dono em 25/12 06:09, no Drive ESTOQUE, vídeo e capa hospedados. DORES 23 (DARÁ ORDEM AOS SEUS ANJOS, Salmos 91:11): MONTADO e conferido em 25/12 (66,0 s; execução 51765660693; escuta 145 de 146; voz 387 créditos). APROVADO pelo dono em 25/12 07:11, no Drive ESTOQUE, vídeo e capa hospedados. HISTÓRIAS 9 (JONAS E O GRANDE PEIXE, Jonas 1-3): MONTADO e conferido em 25/12 (68,7 s; execução 51772971263; escuta 146 de 147; voz 397 créditos). APROVADO pelo dono em 25/12 08:06, no Drive ESTOQUE, vídeo e capa hospedados. Próximo da grade: FORA 21 (EU E A MINHA CASA), NÃO iniciado: o dono pediu uma opinião antes.
 - Corrigido em 24/12 por causa dele: revisor cobrava de HISTÓRIAS as regras de DORES/FORA; legenda entrava durante a pausa da voz (`tirar_do_silencio`); plano sem `capa.top` montava e quebrava no fim. Nova busca de pinturas livres: `tools/vnc_acervo.py` (docs/09).
 - Grade 25/12 a 14/01 (docs/14): 1 por dia, 4 redes, quadros alternados. Ver: `python tools/vnc_producao.py grade`.
-- Nada agendado dentro das redes (dono, 24/12); o agente posta na hora nas 4: `tools/vnc_postar.py` e docs/23, IMPLEMENTADO e TESTADO em simulação em 25/12; nenhum post real. YouTube Studio e TikTok Studio logados no navegador do Claude em 25/12.
+- Nada agendado dentro das redes (dono, 24/12); o agente posta na hora nas 4: `tools/vnc_postar.py` e docs/23, em uso: 1 post real (FORA 15, 25/12), conferido no ar nas 4 redes às 16:53. YouTube Studio e TikTok Studio logados no navegador do Claude em 25/12.
 
 ## 5. Decisões abertas do dono
-1. FEITO em 25/12 16:05: Meta pelo Chrome do dono, sem chave.
-2. FEITO em 25/12 16:05: postagem liberada. Tarefas agendadas dos 20 vídeos (26/12 a 14/01) autorizadas às 16:36 e criadas (docs/23).
-3. FEITO em 25/12 15:39: HISTÓRIAS DA BÍBLIA vai nas 4 redes.
-4. Voz de HISTÓRIAS do 11 em diante (5 a 10 autorizadas em 24/12).
-5. YouTube tem 3 vídeos PRIVADOS no visual antigo (FORA 15, DORES 18, FORA 16): apagar e subir os novos.
-6. FEITO em 25/12: instruções do projeto no claude.ai trocadas pelo docs/17 e conferidas por releitura.
-7. Logo: "VERBO" em roxo quase some nos fundos escuros do FORA.
+1. Convite "siga nas outras redes" (regra de 02/12, docs/05): NUNCA foi ligado em DORES, FORA e HISTÓRIAS (`posting.convite_redes` ausente nos 52 episódios; só o ORANDO usa). Ligar nos 20 da grade ou manter sem? O FORA 15 saiu sem.
+2. YouTube tem 3 vídeos PRIVADOS no visual antigo (FORA 15, DORES 18, FORA 16): apagar exige ok.
+3. Voz de HISTÓRIAS do 11 em diante (5 a 10 autorizadas em 24/12).
+4. Logo: "VERBO" em roxo quase some nos fundos escuros do FORA.
+Resolvidas em 25/12: Meta sem chave, postagem liberada com 20 tarefas agendadas (16:36), HISTÓRIAS nas 4 redes.
 
 ## 6. Parado, sem urgência
 - HISTÓRIA NO CHÃO EP02 (Davi e Golias, longo): piloto das cenas 1 e 2 entregue em 21/12, não aprovado (docs/10 e 11).

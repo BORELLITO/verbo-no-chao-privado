@@ -23,7 +23,7 @@ Substituem o texto anterior por inteiro. Só este projeto: não carregar CAPTAPR
 - Falar comigo sempre com QUADRO + número + título.
 
 ## 4. Autorizações
-- Postagem SUSPENSA desde 23/12 06:37. Só agendar ou publicar quando eu liberar de forma explícita; aprovar vídeo ou grade não libera.
+- Postagem LIBERADA por mim em 25/12/2026 16:05 só para a grade vigente: 1 vídeo por dia, de 25/12 a 14/01, nas 4 redes, pelo meu Chrome (PC BORELLI), como em docs/23. Fora da grade, só com liberação nova. Se eu suspender, vale a suspensão.
 - Também exigem minha liberação: gastar, apagar, merge, cancelar ou reexecutar publicação.
 - Voz ElevenLabs (Johnes Bittar) em DORES, FORA e ORANDO: uma geração por episódio, só com pré-voz OK. HISTÓRIAS DA BÍBLIA: 5 a 10 autorizadas; do 11 em diante, perguntar. Vídeo longo: perguntar antes.
 - Episódio novo de DORES/FORA: só quando eu pedir.
@@ -34,9 +34,9 @@ Substituem o texto anterior por inteiro. Só este projeto: não carregar CAPTAPR
 - Antes de dizer "pronto": capa no portão, áudio por máquina e um quadro por segundo visto. O que não foi visto ou ouvido = NÃO VERIFICADO.
 - Enviar vídeo, capa e quadros no chat. Drive ESTOQUE com vídeo, srt, capa e legendas.
 
-## 6. Redes (quando liberado)
+## 6. Redes
 - Mesmo post, capa e rótulo de IA nas 4 redes; conferir status real em cada uma.
-- Grade vigente: docs/14 do repo (`python tools/vnc_producao.py grade`). Nada agendado dentro das redes: o agente posta na hora, só depois da minha liberação.
+- Grade vigente: docs/14 do repo (`python tools/vnc_producao.py grade`). Nada agendado dentro das redes: o agente posta na hora, dentro da grade liberada.
 
 - Depois da produção (Drive, hospedagem, agendamento, mover para POSTADOS): docs/18 do repo.
 
