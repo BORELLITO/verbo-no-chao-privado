@@ -12,6 +12,8 @@
 - HISTÓRIAS 5 (24/12): pintura cujo rosto fica no alto (y < .2) cai atrás da logo; recortar a figura (`frente.perto`, contorno só do corpo, sem incluir o vão entre braço e tronco) e descer com `y0`. Travessia ancorada na roupa ou armadura, nunca no olho. Capa: `capa_motor.ajuste.frente` substitui a `frente` inteira da cena, então repetir `perto` e `ancora` ali; o nome atrás não pode ter letra escondida.
 - Obra com nome certo e cena errada (Golias já caindo na hora em que zombava): olhar a pintura, não o título.
 - Folha com vários quadros (Bíblia Morgan): duas cenas seguidas na mesma obra com `grupo` igual; a câmera desce de uma para a outra.
+- 24/12/2026 20:28: dono aprovou o HISTÓRIAS 5 (DAVI E GOLIAS), primeiro episódio novo pela linha automática.
+- HISTÓRIAS 6 (24/12): objeto inteiriço recortado saiu com buracos; usar `cheio`. Nome atrás pode ser a coisa (A ARCA) quando a história é conhecida por ela.
 ## Pendências
 - Voz deste quadro: autorização vigente em docs/05.
 - Redes do quadro (só YouTube ou as 4): decisão do dono em aberto.
