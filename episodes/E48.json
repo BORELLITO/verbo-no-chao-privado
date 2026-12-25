@@ -1,0 +1,232 @@
+{
+ "id": "E48",
+ "number": 23,
+ "title_lines": [
+  "Dará ordem",
+  "aos seus",
+  "anjos"
+ ],
+ "reference": "Salmos 91:11",
+ "timing": "whisper",
+ "music_page": "https://mixkit.co/free-stock-music/we-ll-be-okay/",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Por qual caminho você quer orar hoje?\\NConte nos comentários."
+ ],
+ "posting": {
+  "hook": "Quem cuida de você quando ninguém está por perto?",
+  "resumo": "No Salmo 91:11, quem dá a ordem aos anjos é Deus. A confiança fica nele, também na hora da angústia.",
+  "ponte": "No Salmo 91:11, quem dá a ordem aos anjos é Deus. O texto não promete uma vida sem dor: o mesmo salmo diz que Deus está junto na angústia.",
+  "pergunta": "Por qual caminho você quer orar hoje?",
+  "chamada": "Compartilhe com alguém que vai pegar a estrada.",
+  "hashtags": [
+   "#doresdavida",
+   "#salmo91",
+   "#palavradedeus",
+   "#fé"
+  ],
+  "emoji": "🙏"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e48_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E48.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Salmos 91:11",
+  "texto": "Porque aos seus anjos dará ordens a teu respeito, para que te guardem em todos os teus caminhos.",
+  "traducao": "ARA"
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Quem cuida de você quando ninguém está por perto?",
+   "visual": {
+    "meaning": "solidão",
+    "meaning_en": "solidão",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Tem caminho que a gente faz com medo.",
+   "visual": {
+    "meaning": "caminho à noite",
+    "meaning_en": "caminho à noite",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Salmo noventa e um, versículo onze: Porque aos seus anjos dará ordens a teu respeito, para que te guardem em todos os teus caminhos.",
+   "visual": {
+    "meaning": "anjo que guarda",
+    "meaning_en": "anjo que guarda",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Repare: quem dá a ordem é Deus. Os anjos obedecem.",
+   "visual": {
+    "meaning": "anjo mensageiro",
+    "meaning_en": "anjo mensageiro",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Por isso, a confiança não fica nos anjos. Fica em quem os envia.",
+   "visual": {
+    "meaning": "confiança",
+    "meaning_en": "confiança",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "O mesmo salmo fala de angústia, e ali Deus promete: eu estarei com ele.",
+   "visual": {
+    "meaning": "angústia acompanhada",
+    "meaning_en": "angústia acompanhada",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "application",
+   "text": "Não quer dizer que nada vai doer. Quer dizer que a dor não afasta Deus.",
+   "visual": {
+    "meaning": "dor",
+    "meaning_en": "dor",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "application",
+   "text": "O diabo citou este salmo para Jesus se arriscar, e Jesus disse não.",
+   "visual": {
+    "meaning": "tentação",
+    "meaning_en": "tentação",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Então siga com cuidado, e peça ajuda quando precisar.",
+   "visual": {
+    "meaning": "mão estendida",
+    "meaning_en": "mão estendida",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Senhor, guarda o meu caminho hoje. E fica comigo na angústia.",
+   "visual": {
+    "meaning": "oração",
+    "meaning_en": "oração",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Antes de sair de casa, entregue a Deus o seu trajeto.",
+   "visual": {
+    "meaning": "porta de casa",
+    "meaning_en": "porta de casa",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Você pode não ver os anjos. Mas Deus vê você.",
+   "visual": {
+    "meaning": "amanhecer",
+    "meaning_en": "amanhecer",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER_NA_INGESTAO"
+}
