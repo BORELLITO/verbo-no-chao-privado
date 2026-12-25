@@ -409,6 +409,8 @@ def _make_cues(words: list[dict[str, Any]],
             if _split([w["text"] for w in group]) is None:
                 continue
             c = dp[i] + _segment_cost(group)
+            if group[-1]["end"] - group[0]["start"] < MIN_CUE_DURATION:
+                c += 500          # legenda-relampago: juntar com a vizinha antes de aceitar (DORES 23)
             if c < dp[j]:
                 dp[j] = c; back[j] = i
     check(dp[n] < INF, "caption:cannot_fit_single_word")
@@ -420,7 +422,10 @@ def _make_cues(words: list[dict[str, Any]],
         group = words[i:j]
         start = max(0.0, group[0]["start"])
         end = min(duration, group[-1]["end"])
-        check(end - start >= MIN_CUE_DURATION, "caption:cue_too_short")
+        if end - start < MIN_CUE_DURATION:   # usa so a folga real ate a proxima palavra; o minimo nao muda
+            end = min(start + MIN_CUE_DURATION, duration, words[j]["start"] if j < n else duration)
+        check(end - start >= MIN_CUE_DURATION - 1e-6,
+              f"caption:cue_too_short [{' '.join(w['text'] for w in group)}] {start:.2f}-{end:.2f}")
         cues.append({
             "index": len(cues) + 1, "start": round(start, 3),
             "end": round(end, 3), "lines": cue_lines(group),
