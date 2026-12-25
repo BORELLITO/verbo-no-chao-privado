@@ -37,6 +37,8 @@ if __name__ == "__main__":
     rec = [s for s, c in p["cenas"].items() if c.get("perto") or c.get("tipo") == "figura" or c.get("frente")]   # recortes ampliados: borda ruim nao aparece no quadro pequeno
     if rec:
         tp = tempos(ep); ts = [c["ini"] + (c["fim"] - c["ini"]) * .55 for c in tp["cenas"] if c["id"] in rec]; g = Path("/tmp/recortes.jpg"); M.previa(p, tp, lambda i: q / f"{i}.jpg", g, ts, larg=432); emitir(Image.open(g), 3)
+    if "S01b" in p["cenas"]:   # abertura com segunda imagem: tira dos primeiros segundos, onde a maioria sai
+        g = Path("/tmp/abertura.jpg"); M.previa(p, tempos(ep), lambda i: q / f"{i}.jpg", g, [.01, .35, .7, 1, 1.25, 1.5, 1.7, 1.9, 2.1, 2.4, 2.7, 3, 3.2, 3.4, 3.6, 3.8, 4, 4.4]); emitir(Image.open(g), 4)
     if M.tem_capa(p):   # capa junto na previa: evita uma rodada so para ela
         c, er = M.capa(p, json.loads((R / f"episodes/{ep}.json").read_text(encoding="utf8")), lambda i: q / f"{i}.jpg"); c.convert("RGB").save("/tmp/previa_capa.jpg", quality=88); emitir(c.resize((540, 960)), 2); print("VNC_MOTOR_CAPA", er or "OK")
     print("VNC_MOTOR_PREVIA_OK", ep, p["motor"])
