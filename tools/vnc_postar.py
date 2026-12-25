@@ -94,6 +94,7 @@ def ensaio(ep, agora, saida=None, root=R):
 def armar(ep, agora, root=R):
     e = liberacao(grade(root)) + conteudo(ep, root) + vez(ep, agora, root)
     if e: raise Trava("BLOQUEADO: " + " | ".join(e))
+    if str(grade(root).get("via") or "").startswith("navegador"): raise Trava("BLOQUEADO: as 4 redes saem pelo navegador do dono; nao armar a API")
     g = gatilhos(ep, root)
     for r, v in g.items(): gravar(root / f"run/{r}.json", v)
     return sorted(g)

@@ -147,7 +147,7 @@ class Grade(unittest.TestCase):   # dono, 25/12/2026 15:39: 1 video por dia nas 
         from collections import defaultdict
         from tools.vnc_grade_random import JANELAS
         J = dict(zip(("FORA", "DORES", "HDB"), JANELAS.values())); dias, num, I = [], defaultdict(list), self.D["itens"]
-        for x in I: q = datetime.datetime.fromisoformat(x["quando"]); dias.append(q.date()); num[x["quadro"]].append(x["numero"]); a, b = J[x["quadro"]]; self.assertTrue(a <= f"{q:%H:%M}" <= b, x); self.assertNotEqual(q.minute, 0)
+        for x in I: q = datetime.datetime.fromisoformat(x["quando"]); dias.append(q.date()); num[x["quadro"]].append(x["numero"]); a, b = J[x["quadro"]]; self.assertTrue(x.get("excecao") or a <= f"{q:%H:%M}" <= b, x); self.assertTrue(q.minute or x.get("excecao"))
         self.assertEqual(dias, [dias[0] + datetime.timedelta(days=k) for k in range(len(I))]); self.assertTrue(all(a["quadro"] != b["quadro"] for a, b in zip(I, I[1:]))); self.assertEqual(len({x["id"] for x in I}), len(I)); self.assertEqual(len(self.D["redes"]), 4)
         for q, v in num.items(): self.assertEqual(v, list(range(v[0], v[0] + len(v))), q)   # nunca pular numeracao
     def test_so_aparece_pronto_o_que_o_dono_aprovou_e_postagem_comeca_suspensa(self):

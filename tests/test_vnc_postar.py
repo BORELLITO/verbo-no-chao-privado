@@ -13,7 +13,7 @@ class Postar(unittest.TestCase):
         for d in ("data/linha", "publicacao/capas_arte"): shutil.copytree(R / d, self.r / d)
         g = P.grade(R); self.I = g["itens"]
         for x in self.I: x.pop("postado", None); shutil.copy(R / f"episodes/{x['id']}.json", self.r / "episodes")
-        g.update(postagem_liberada_pelo_dono=False, meta_liberada_pelo_dono=False, liberacao={"frase": None, "quando": None}); self.g = g; self.salva(); self.a = self.I[0]["id"]; self.h = dt.datetime.fromisoformat(self.I[0]["quando"])
+        g.update(postagem_liberada_pelo_dono=False, meta_liberada_pelo_dono=False, via="", liberacao={"frase": None, "quando": None}); self.g = g; self.salva(); self.a = self.I[0]["id"]; self.h = dt.datetime.fromisoformat(self.I[0]["quando"])
     def salva(self): P.gravar(self.r / "data/grade_atual.json", self.g)
     def abre(self, meta=True): self.g.update(postagem_liberada_pelo_dono=True, meta_liberada_pelo_dono=meta, liberacao={"frase": "teste", "quando": "teste"}); self.salva()
     def arm(self, ep=None, h=None): return P.armar(ep or self.a, h or self.h, self.r)
