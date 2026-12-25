@@ -9,7 +9,7 @@
  "amanhecer_dur": 3.2,
  "variacao": {
   "objeto_simbolo": "a chama pequena que passa de mão em mão: vela, lanterna, janela e, no fim, o sol dentro da casa",
-  "abertura": "homem de olhos arregalados com a vela na mão; quando a voz diz que a luz se apaga, o mundo escurece e sobra uma única chama na sala",
+  "abertura": "homem de olhos arregalados com a vela na mão; quando a voz diz que a luz se apaga, o mundo escurece e sobra uma única chama, no mesmo lugar da tela",
   "transicao": "a luz some de verdade na abertura e só volta inteira no fim, com um clarão; o mar da guerra e do clamor deixa o ponto dourado mais fraco",
   "virada": "da noite de quem vela sozinho para a casa que amanhece com o sol no chão"
  },
@@ -25,13 +25,6 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adam_de_Coster_-_Man_and_boy_by_candlelight.jpg?width=3000",
    "titulo": "Homem com vela (detalhe)",
    "autor": "Adam de Coster",
-   "lic": "Public domain"
-  },
-  "E51-vela": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Petrus_van_Schendel_Lekt%C3%BCre_bei_Kerzenlicht.jpg?width=3000",
-   "titulo": "Leitura à luz de vela",
-   "autor": "Petrus van Schendel (atribuído)",
    "lic": "Public domain"
   },
   "E51-avo": {
@@ -83,6 +76,13 @@
    "autor": "Eugène Carrière",
    "lic": "Public domain"
   },
+  "E51-pastores": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Correggio_005.jpg?width=3000",
+   "titulo": "A noite santa (detalhe dos pastores)",
+   "autor": "Correggio",
+   "lic": "Public domain"
+  },
   "E51-prece": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/An_Old_Woman_Praying%2C_circa_1655%2C_by_Nicolaes_Maes_%281634-1693%29_-_IMG_7382.JPG?width=3000",
@@ -118,7 +118,7 @@
    "obra": "E51-homem",
    "ponto": [
     0.7451,
-    0.4343
+    0.4242
    ],
    "larg": 1.105,
    "z0": 1.15,
@@ -213,29 +213,35 @@
   },
   "S01b": {
    "tipo": "janela",
-   "obra": "E51-vela",
+   "obra": "E51-leitor",
    "ponto": [
-    0.602,
-    0.4541
+    0.7288,
+    0.5789
    ],
-   "larg": 1.9444444444444444,
+   "larg": 1.15,
    "z0": 1.0,
-   "z1": 1.07,
+   "z1": 1.1,
    "caixa": [
-    0.01,
-    0.01,
-    0.99,
+    0.005,
+    0.005,
+    0.995,
     0.99
    ],
-   "fonte": [
-    0.551,
-    0.3776,
-    0.6531,
-    0.5204
+   "margem": [
+    0.1,
+    0.32,
+    0.25,
+    0.25
    ],
-   "corte": 60,
+   "fonte": [
+    0.6988,
+    0.5045,
+    0.7587,
+    0.6274
+   ],
+   "corte": 90,
    "base": 1,
-   "gama": 0.6,
+   "gama": 0.8,
    "aceso": true,
    "entra": "piscar",
    "em": "S01:quando-0.12"
@@ -245,7 +251,7 @@
    "obra": "E51-avo",
    "ponto": [
     0.7659,
-    0.439
+    0.4351
    ],
    "larg": 1.299074074074074,
    "z0": 1.0,
@@ -258,12 +264,60 @@
    ],
    "margem": [
     0,
-    0.18,
+    0.24,
     0.22,
     0
    ],
+   "perto": [
+    [
+     0.0008,
+     0.4842
+    ],
+    [
+     0.0787,
+     0.386
+    ],
+    [
+     0.327,
+     0.2959
+    ],
+    [
+     0.6499,
+     0.2222
+    ],
+    [
+     0.6831,
+     0.4351
+    ],
+    [
+     0.7079,
+     0.5988
+    ],
+    [
+     0.6748,
+     0.6643
+    ],
+    [
+     0.7824,
+     0.7462
+    ],
+    [
+     0.8155,
+     0.8444
+    ],
+    [
+     0.8155,
+     1.0
+    ],
+    [
+     0.0008,
+     1.0
+    ]
+   ],
    "base": 1,
-   "gama": 0.75
+   "gama": 0.75,
+   "prof": 1.2,
+   "macio": true
   },
   "S03": {
    "tipo": "paisagem",
@@ -442,14 +496,14 @@
    "recuo": 0.35
   },
   "S06": {
-   "tipo": "janela",
-   "obra": "E51-leitor",
+   "tipo": "paisagem",
+   "obra": "E51-pastores",
    "ponto": [
-    0.7288,
-    0.5789
+    0.7559,
+    0.5014
    ],
-   "larg": 1.15,
-   "z0": 1.1,
+   "larg": 1.2425925925925927,
+   "z0": 1.09,
    "z1": 1.0,
    "caixa": [
     0.005,
@@ -458,27 +512,92 @@
     0.99
    ],
    "margem": [
-    0.1,
-    0.32,
-    0.25,
-    0.25
+    0,
+    0.13,
+    0.22,
+    0
    ],
-   "fonte": [
-    0.6988,
-    0.5045,
-    0.7587,
-    0.6274
+   "perto": [
+    [
+     0.0008,
+     1.0
+    ],
+    [
+     0.0008,
+     0.2004
+    ],
+    [
+     0.0952,
+     0.1285
+    ],
+    [
+     0.178,
+     0.2004
+    ],
+    [
+     0.2277,
+     0.3801
+    ],
+    [
+     0.3436,
+     0.3801
+    ],
+    [
+     0.3602,
+     0.2723
+    ],
+    [
+     0.4512,
+     0.2273
+    ],
+    [
+     0.5589,
+     0.2633
+    ],
+    [
+     0.6085,
+     0.3801
+    ],
+    [
+     0.6582,
+     0.3262
+    ],
+    [
+     0.7245,
+     0.3441
+    ],
+    [
+     0.7245,
+     0.4879
+    ],
+    [
+     0.6582,
+     0.5598
+    ],
+    [
+     0.6582,
+     0.6676
+    ],
+    [
+     0.7824,
+     0.8293
+    ],
+    [
+     0.8155,
+     1.0
+    ]
    ],
-   "corte": 90,
    "base": 1,
-   "gama": 0.95
+   "gama": 0.75,
+   "prof": 1.2,
+   "macio": true
   },
   "S07": {
    "tipo": "janela",
    "obra": "E51-lanterna",
    "ponto": [
     0.6529,
-    0.5515
+    0.5541
    ],
    "larg": 1.299074074074074,
    "z0": 1.0,
@@ -491,26 +610,26 @@
    ],
    "margem": [
     0.22,
-    0.26,
+    0.3,
     0,
-    0.16
+    0.13
    ],
    "fonte": [
     0.5818,
-    0.6165,
+    0.6401,
     0.7324,
-    0.7465
+    0.7692
    ],
    "corte": 80,
    "base": 1,
-   "gama": 0.6
+   "gama": 0.5
   },
   "S08": {
    "tipo": "paisagem",
    "obra": "E51-abraco",
    "ponto": [
     0.741,
-    0.4607
+    0.4533
    ],
    "larg": 1.2425925925925927,
    "z0": 1.07,
@@ -523,62 +642,62 @@
    ],
    "margem": [
     0,
-    0.12,
+    0.17,
     0.22,
     0
    ],
    "perto": [
     [
      0.1366,
-     0.6012
+     0.6182
     ],
     [
      0.1532,
-     0.4289
+     0.4533
     ],
     [
      0.2442,
-     0.3474
+     0.3752
     ],
     [
      0.3684,
-     0.3564
+     0.3839
     ],
     [
      0.3767,
-     0.2658
+     0.2971
     ],
     [
      0.4512,
-     0.2114
+     0.2451
     ],
     [
      0.592,
-     0.2023
+     0.2364
     ],
     [
      0.6831,
-     0.2839
+     0.3145
     ],
     [
      0.7079,
-     0.4652
+     0.488
     ],
     [
      0.592,
-     0.5558
+     0.5748
     ],
     [
      0.6582,
-     0.7825
+     0.7917
     ],
     [
      0.592,
-     0.855
+     0.8612
     ],
     [
      0.4926,
-     0.8278
+     0.8351
     ],
     [
      0.4512,
@@ -590,7 +709,7 @@
     ],
     [
      0.178,
-     0.7825
+     0.7917
     ]
    ],
    "base": 1,
@@ -608,7 +727,7 @@
    "obra": "E51-prece",
    "ponto": [
     0.7303,
-    0.4277
+    0.4253
    ],
    "larg": 1.116666666666667,
    "z0": 1.0,
@@ -621,64 +740,12 @@
    ],
    "margem": [
     0.06,
-    0.13,
+    0.16,
     0.14,
     0
    ],
-   "perto": [
-    [
-     0.0624,
-     0.9902
-    ],
-    [
-     0.1122,
-     0.6559
-    ],
-    [
-     0.1744,
-     0.4395
-    ],
-    [
-     0.2863,
-     0.2822
-    ],
-    [
-     0.4356,
-     0.2724
-    ],
-    [
-     0.4978,
-     0.3707
-    ],
-    [
-     0.5102,
-     0.4789
-    ],
-    [
-     0.6097,
-     0.4789
-    ],
-    [
-     0.6595,
-     0.5575
-    ],
-    [
-     0.6097,
-     0.6755
-    ],
-    [
-     0.4853,
-     0.7542
-    ],
-    [
-     0.4107,
-     0.9902
-    ]
-   ],
    "base": 1,
-   "gama": 0.7,
-   "prof": 1.25,
-   "macio": true
+   "gama": 0.8
   },
   "S10": {
    "tipo": "paisagem",
@@ -790,7 +857,7 @@
    ],
    "corte": 120,
    "base": 1,
-   "gama": 1.5
+   "gama": 1.1
   },
   "S12": {
    "tipo": "janela",
@@ -799,7 +866,7 @@
     0.7455,
     0.5577
    ],
-   "larg": 1.1366666666666667,
+   "larg": 1.2466666666666668,
    "z0": 1.08,
    "z1": 1.0,
    "caixa": [
@@ -820,11 +887,11 @@
     0.7837,
     0.6954
    ],
-   "corte": 90,
+   "corte": 60,
    "base": 1,
    "entra": "clarao",
    "raios": 1,
-   "gama": 1.3
+   "gama": 0.75
   }
  }
 }
