@@ -12,6 +12,8 @@ REDES = ("youtube", "tiktok", "instagram", "facebook"); META = ("instagram", "fa
 ESTADOS = ("publicado", "falhou", "nao_verificado"); BRT = dt.timezone(dt.timedelta(hours=-3))
 ANTES, DEPOIS = dt.timedelta(minutes=40), dt.timedelta(minutes=90); LIMITE = {"tiktok": 2200, "instagram": 2200, "facebook": 2200, "youtube": 5000}
 
+SEM_CONVITE = {"E32"}   # FORA 15: saiu em 25/12 16:20, antes de o dono confirmar o convite (17:05)
+
 
 class Trava(RuntimeError): pass
 
@@ -44,6 +46,7 @@ def conteudo(ep, root=R):
     if not ler(root / f"data/linha/{ep}.json", {}).get("dono_aprovou"): e.append("video sem aprovacao do dono")
     if not m["public_ids"].get(ep): e.append("video fora da hospedagem")
     if not m["capas"].get(ep) or not (root / f"publicacao/capas_arte/{ep}.jpg").exists(): e.append("capa fora da hospedagem ou do repo")
+    if ep not in SEM_CONVITE and (ler(root / f"episodes/{ep}.json").get("posting") or {}).get("convite_redes") is not True: e.append("legenda sem o convite para seguir as outras redes (posting.convite_redes: true)")
     t = textos(ep, root)
     if len(t["youtube"]["titulo"]) > 100: e.append("titulo do YouTube passa de 100 caracteres")
     for r in REDES:

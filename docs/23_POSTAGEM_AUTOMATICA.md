@@ -22,3 +22,6 @@ Uma por vídeo, 26/12 a 14/01, 20 min antes da hora, na mesma conversa do Claude
 
 ## Limites
 PC ligado, Chrome aberto com a extensão e as 4 contas logadas. Login caído, verificação de segurança ou CAPTCHA: parar e avisar; nunca digitar senha. Vídeo para Instagram e Facebook precisa estar no ambiente do Claude (os 20 restantes foram separados em 25/12 nesta sessão).
+
+## Convite com @ na legenda (dono, 25/12 17:05)
+Toda legenda termina com "Siga a gente também no…", e cada rede convida as outras três. O "@" pode abrir a lista de sugestões de perfis em TikTok, Instagram e Facebook: fechar a lista sem escolher ninguém e, antes de publicar, reler a legenda inteira na tela e comparar com o pacote do `ensaio`. Facebook tem texto próprio (não usar o do Instagram).

@@ -42,11 +42,10 @@ Execução de cada vídeo: `data/linha/<EP>.json`. Versões antigas: na lixeira 
 - Nada agendado dentro das redes (dono, 24/12); o agente posta na hora nas 4: `tools/vnc_postar.py` e docs/23, em uso: 1 post real (FORA 15, 25/12), conferido no ar nas 4 redes às 16:53. YouTube Studio e TikTok Studio logados no navegador do Claude em 25/12.
 
 ## 5. Decisões abertas do dono
-1. Convite "siga nas outras redes" (regra de 02/12, docs/05): NUNCA foi ligado em DORES, FORA e HISTÓRIAS (`posting.convite_redes` ausente nos 52 episódios; só o ORANDO usa). Ligar nos 20 da grade ou manter sem? O FORA 15 saiu sem.
-2. YouTube tem 3 vídeos PRIVADOS no visual antigo (FORA 15, DORES 18, FORA 16): apagar exige ok.
-3. Voz de HISTÓRIAS do 11 em diante (5 a 10 autorizadas em 24/12).
-4. Logo: "VERBO" em roxo quase some nos fundos escuros do FORA.
-Resolvidas em 25/12: Meta sem chave, postagem liberada com 20 tarefas agendadas (16:36), HISTÓRIAS nas 4 redes.
+1. YouTube tem 3 vídeos PRIVADOS no visual antigo (FORA 15, DORES 18, FORA 16): apagar exige ok.
+2. Voz de HISTÓRIAS do 11 em diante (5 a 10 autorizadas em 24/12).
+3. Logo: "VERBO" em roxo quase some nos fundos escuros do FORA.
+Resolvidas em 25/12: Meta sem chave, postagem liberada com 20 tarefas agendadas (16:36), HISTÓRIAS nas 4 redes; convite "siga nas outras redes" ligado nas legendas dos 20 da grade (17:05; o FORA 15 saiu sem). As LEGENDAS DE POSTAGEM .txt no Drive desses 20 são a versão sem o convite: vale o texto de `vnc_postar.py ensaio`.
 
 ## 6. Parado, sem urgência
 - HISTÓRIA NO CHÃO EP02 (Davi e Golias, longo): piloto das cenas 1 e 2 entregue em 21/12, não aprovado (docs/10 e 11).

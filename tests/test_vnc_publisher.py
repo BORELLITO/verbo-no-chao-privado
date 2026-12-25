@@ -41,7 +41,8 @@ class Publisher(unittest.TestCase):
     def test_legendas_dentro_dos_limites(self):
         for x in self.pk["episodios"]:
             l = x["legendas"]
-            self.assertLessEqual(len(l["tiktok"]), 400, x["id"])
+            self.assertLessEqual(len(l["tiktok"].replace("\n\n" + convite_redes("tiktok"), "")), 400, x["id"])   # texto do episodio curto; o convite fixo fica fora da conta
+            self.assertLessEqual(len(l["tiktok"]), 2200, x["id"])
             self.assertLessEqual(len(l["youtube_titulo"]), 100, x["id"])
             self.assertLessEqual(len(re.findall(r"#\w+", l["tiktok"])), 5, x["id"])
 
