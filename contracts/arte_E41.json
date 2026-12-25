@@ -168,10 +168,10 @@
    "autor": "Théodore Géricault",
    "lic": "Public domain",
    "caixa": [
-    0.04,
-    0.08,
+    0.03,
+    0.05,
     0.98,
-    0.78
+    0.74
    ]
   },
   "E41-rendeira": {
@@ -535,22 +535,22 @@
    },
    "elementos": [
     {
-     "e": "recorte",
+     "e": "foto",
      "obra": "E41-cavalo",
-     "x": 215,
-     "y": 372,
-     "w": 600,
-     "rot": 1,
+     "x": 130,
+     "y": 398,
+     "w": 620,
+     "rot": -1.2,
      "em": "S08-0.4",
      "de": "dir"
     },
     {
      "e": "etiqueta",
      "texto": "PROVÉRBIOS 21:31",
-     "x": 66,
-     "y": 345,
+     "x": 560,
+     "y": 470,
      "em": "S08:Provérbios",
-     "rot": -1.5,
+     "rot": 1.6,
      "z": 70
     },
     {
@@ -749,8 +749,8 @@
    "estacao": "A",
    "camera": {
     "zoom": [
-     0.98,
-     1.08
+     0.97,
+     1.02
     ],
     "giro": -0.8
    },
@@ -769,10 +769,10 @@
      "e": "tira",
      "id": "a5",
      "texto": "NÃO TEMAS,",
-     "y": 340,
+     "y": 354,
      "em": "S12:lembre",
      "rot": -1.6,
-     "fs": 96,
+     "fs": 86,
      "cor": "laranja",
      "de": "dir"
     },
