@@ -73,8 +73,9 @@ Próximo: FORA DO CONTEXTO 22 (horários: docs/14)
 | HISTÓRIAS DA BÍBLIA 7 | MOISÉS E O MAR | Êxodo 14 | E43 |
 | HISTÓRIAS DA BÍBLIA 8 | DANIEL NA COVA DOS LEÕES | Daniel 6 | E46 |
 | HISTÓRIAS DA BÍBLIA 9 | JONAS E O GRANDE PEIXE | Jonas 1-3 | E49 |
+| HISTÓRIAS DA BÍBLIA 10 | O FILHO PRÓDIGO | Lucas 15:11-32 | E52 |
 
-Próximo: HISTÓRIAS DA BÍBLIA 10 (horários: docs/14)
+Próximo: HISTÓRIAS DA BÍBLIA 11 (horários: docs/14)
 
 ## Padrão de nomes no Drive
 
