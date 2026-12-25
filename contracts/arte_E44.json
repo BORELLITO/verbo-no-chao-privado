@@ -1,0 +1,829 @@
+{
+ "episode": "E44",
+ "motor": "fora_mesa",
+ "paleta": "noite",
+ "quadro": "FORA DO CONTEXTO",
+ "versiculo": "Eu, porém, vos digo: não resistais ao perverso; mas, a qualquer que te ferir na face direita, volta-lhe também a outra.",
+ "frase_final": "VOLTA-LHE TAMBÉM A OUTRA",
+ "variacao": {
+  "objeto_simbolo": "a mão: punho erguido no começo, mão que ensina no fim",
+  "abertura": "rosto furioso com o punho no ar e OLHO POR OLHO embaixo dele",
+  "transicao": "o caminho anda de trás para a frente, da direita para a esquerda, e dá a volta por baixo",
+  "virada": "no mesmo lugar do punho entra a mão de Jesus; OLHO POR OLHO é riscado e dá lugar à outra face"
+ },
+ "estacoes": {
+  "A": [
+   2,
+   1
+  ],
+  "B": [
+   2,
+   0
+  ],
+  "C": [
+   1,
+   0
+  ],
+  "D": [
+   1,
+   1
+  ],
+  "E": [
+   0,
+   1
+  ],
+  "F": [
+   0,
+   2
+  ],
+  "G": [
+   1,
+   2
+  ],
+  "H": [
+   2,
+   2
+  ],
+  "I": [
+   3,
+   2
+  ],
+  "J": [
+   3,
+   1
+  ]
+ },
+ "capa": {
+  "top": "E44-marte"
+ },
+ "capa_motor": {
+  "x": 130,
+  "w": 820,
+  "y": 420,
+  "dx": [
+   0,
+   0,
+   0
+  ]
+ },
+ "obras": {
+  "E44-marte": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joachim_von_Sandrart_-_Mars%2C_Venus_and_Cupid_-_WGA20733.jpg?width=3000",
+   "titulo": "Marte (detalhe)",
+   "autor": "Jacques de l'Ange",
+   "lic": "Public domain",
+   "caixa": [
+    0.08,
+    0.05,
+    0.98,
+    0.51
+   ]
+  },
+  "E44-sermao": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas-Auguste_Hesse_-_Esquisse_pour_l%27%C3%A9glise_Sainte-Elisabeth_-_Le_Sermon_sur_la_montagne_-_PDUT1454_-_Mus%C3%A9e_des_Beaux-Arts_de_la_ville_de_Paris_-_2.jpg?width=3000",
+   "titulo": "O sermão da montanha (esboço)",
+   "autor": "Nicolas-Auguste Hesse",
+   "lic": "CC0",
+   "caixa": [
+    0.06,
+    0.12,
+    0.72,
+    0.6
+   ]
+  },
+  "E44-moises": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mozes_Icones_Prophetarum_Veteris_Testamenti_%28serietitel%29%2C_RP-P-1963-207.jpg?width=3000",
+   "titulo": "Moisés (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.22,
+    0.09,
+    0.82,
+    0.66
+   ]
+  },
+  "E44-salomao": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Blake_-_The_Judgment_of_Solomon.jpg?width=3000",
+   "titulo": "O julgamento de Salomão",
+   "autor": "William Blake",
+   "lic": "Public domain",
+   "caixa": [
+    0.16,
+    0.04,
+    0.9,
+    0.74
+   ]
+  },
+  "E44-briga": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adriaen_Brouwer%2C_Bauernrauferei_beim_Kartenspiel_%28c._1630%E2%80%931640%29.jpg?width=3000",
+   "titulo": "Briga de camponeses no jogo de cartas (detalhe)",
+   "autor": "Adriaen Brouwer",
+   "lic": "Public domain",
+   "caixa": [
+    0.14,
+    0.08,
+    0.76,
+    0.6
+   ]
+  },
+  "E44-caifas": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio_della_Corna_-_Christ_Before_Caiaphas_-_Walters_37481.jpg?width=3000",
+   "titulo": "Cristo diante de Caifás (detalhe)",
+   "autor": "Antonio della Corna",
+   "lic": "Public domain",
+   "caixa": [
+    0.0,
+    0.24,
+    0.98,
+    0.7
+   ]
+  },
+  "E44-manso": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cesare_Ligari._Christus_vor_Caiaphas._%C3%96l_auf_Leinwand%2C_doubliert%2C_ca._27_x_22_cm.png?width=3000",
+   "titulo": "Cristo diante de Caifás",
+   "autor": "Cesare Ligari",
+   "lic": "Public domain",
+   "caixa": [
+    0.22,
+    0.12,
+    0.98,
+    0.54
+   ]
+  },
+  "E44-samaritano": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Harmensz._van_Rijn_033.jpg?width=3000",
+   "titulo": "O bom samaritano (detalhe)",
+   "autor": "Rembrandt",
+   "lic": "Public domain",
+   "caixa": [
+    0.12,
+    0.32,
+    0.96,
+    0.84
+   ]
+  },
+  "E44-moliere": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles-Antoine_Coypel_-_Portrait_of_Moli%C3%A8re.jpg?width=3000",
+   "titulo": "Retrato de Molière",
+   "autor": "Charles-Antoine Coypel",
+   "lic": "Public domain",
+   "caixa": [
+    0.06,
+    0.1,
+    0.96,
+    0.78
+   ]
+  },
+  "E44-elmo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A_tronie_of_a_young_man_wearing_a_helmet_%28by_Circle_of_Rembrandt%29.jpg?width=3000",
+   "titulo": "Rapaz de elmo",
+   "autor": "círculo de Rembrandt",
+   "lic": "Public domain",
+   "caixa": [
+    0.08,
+    0.02,
+    0.98,
+    0.66
+   ]
+  },
+  "E44-jesus": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Bloch_-_The_Sermon_on_the_Mount.jpg?width=3000",
+   "titulo": "O sermão da montanha (detalhe)",
+   "autor": "Carl Bloch",
+   "lic": "Public domain",
+   "caixa": [
+    0.4,
+    0.12,
+    1,
+    0.5
+   ]
+  }
+ },
+ "cenas": {
+  "S01": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.05,
+     0.99
+    ],
+    "giro": 1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E44-marte",
+     "x": 160,
+     "y": 398,
+     "w": 760,
+     "rot": -1.2,
+     "sai": "S12-0.1"
+    },
+    {
+     "e": "tira",
+     "id": "a1",
+     "texto": "OLHO POR OLHO",
+     "y": 915,
+     "em": "S01:Olho",
+     "rot": -1.4,
+     "fs": 84,
+     "sai": "S12:pode",
+     "x": 24
+    },
+    {
+     "e": "tira",
+     "id": "a2",
+     "texto": "NA HORA DA RAIVA",
+     "y": 1022,
+     "em": "S01:nisso",
+     "rot": 1.3,
+     "fs": 73,
+     "sai": "S02-0.1",
+     "x": 27
+    }
+   ]
+  },
+  "S02": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "giro": -0.8
+   },
+   "elementos": [
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "a1",
+     "em": "S02:Bíblia",
+     "dur": 0.5,
+     "sai": "S03-0.1"
+    },
+    {
+     "e": "tira",
+     "id": "a3",
+     "texto": "LICENÇA PARA VINGANÇA",
+     "y": 1034,
+     "em": "S02:Mas",
+     "rot": 1.4,
+     "fs": 54,
+     "sai": "S03-0.1",
+     "x": 24
+    },
+    {
+     "e": "caneta",
+     "forma": "x",
+     "alvo": "a3",
+     "em": "S02:era",
+     "sai": "S03-0.1"
+    }
+   ]
+  },
+  "S03": {
+   "estacao": "B",
+   "camera": {
+    "zoom": [
+     0.98,
+     1.03
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E44-sermao",
+     "x": 150,
+     "y": 398,
+     "w": 780,
+     "rot": 1.1,
+     "em": "S03-0.4",
+     "de": "cima",
+     "sai": "S03:Eu-0.45"
+    },
+    {
+     "e": "etiqueta",
+     "texto": "MATEUS 5:39",
+     "x": 396,
+     "y": 1040,
+     "em": "S03:versículo",
+     "rot": -1.2,
+     "z": 70,
+     "sai": "S03:Eu-0.4"
+    },
+    {
+     "e": "pagina",
+     "cena": "S03",
+     "apos": 6,
+     "ref": "MATEUS 5:39",
+     "ref_em": "S03:Eu-0.1",
+     "linhas": [
+      4,
+      4,
+      4,
+      3,
+      2,
+      4
+     ],
+     "marca": [
+      17,
+      20
+     ],
+     "marca_em": "S03:também",
+     "y": 328,
+     "alt": 900,
+     "fs": 78,
+     "em": "S03:Eu-0.4",
+     "de": "cima"
+    }
+   ]
+  },
+  "S04": {
+   "estacao": "C",
+   "camera": {
+    "zoom": [
+     1.04,
+     0.98
+    ],
+    "giro": 1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E44-moises",
+     "x": 120,
+     "y": 398,
+     "w": 560,
+     "rot": -1.3,
+     "em": "S04-0.4",
+     "de": "esq"
+    },
+    {
+     "e": "etiqueta",
+     "texto": "ÊXODO 21:24",
+     "x": 600,
+     "y": 500,
+     "em": "S04:Moisés",
+     "rot": 1.6,
+     "z": 70
+    },
+    {
+     "e": "tira",
+     "id": "c1",
+     "texto": "PARA OS JUÍZES",
+     "y": 905,
+     "em": "S04:orientava",
+     "rot": -1.5,
+     "fs": 84,
+     "x": 32
+    },
+    {
+     "e": "tira",
+     "id": "c2",
+     "texto": "NÃO PASSAR DO DANO",
+     "y": 1016,
+     "em": "S04:não-0.2",
+     "rot": 1.2,
+     "fs": 62,
+     "cor": "laranja",
+     "x": 26
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "c2",
+     "em": "S04:passar",
+     "dur": 0.6
+    }
+   ]
+  },
+  "S05": {
+   "estacao": "D",
+   "camera": {
+    "zoom": [
+     0.97,
+     1.06
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E44-salomao",
+     "x": 110,
+     "y": 405,
+     "w": 860,
+     "rot": 1.2,
+     "em": "S05-0.4",
+     "de": "baixo"
+    },
+    {
+     "e": "tira",
+     "id": "d1",
+     "texto": "FREAR",
+     "y": 890,
+     "em": "S05:frear-0.25",
+     "rot": 1.6,
+     "fs": 100,
+     "cor": "laranja",
+     "x": 35
+    },
+    {
+     "e": "tira",
+     "id": "d2",
+     "texto": "ALIMENTAR",
+     "y": 1008,
+     "em": "S05:não-0.2",
+     "rot": -1.5,
+     "fs": 92,
+     "x": 170
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": "d2",
+     "em": "S05:alimentá-la-0.05",
+     "dur": 0.5
+    }
+   ]
+  },
+  "S06": {
+   "estacao": "E",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "giro": 1.2
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E44-briga",
+     "x": 140,
+     "y": 398,
+     "w": 800,
+     "rot": -1.1,
+     "em": "S06-0.4",
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "e1",
+     "texto": "DESCULPA PARA REVIDAR",
+     "y": 1000,
+     "em": "S06:Só",
+     "rot": 1.4,
+     "fs": 54,
+     "x": 26
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "e1",
+     "em": "S06:desculpa",
+     "dur": 0.7
+    }
+   ]
+  },
+  "S07": {
+   "estacao": "F",
+   "camera": {
+    "zoom": [
+     1.06,
+     0.98
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E44-caifas",
+     "x": 80,
+     "y": 410,
+     "w": 920,
+     "rot": 1,
+     "em": "S07-0.4",
+     "de": "baixo"
+    },
+    {
+     "e": "tira",
+     "id": "f1",
+     "texto": "O TAPA",
+     "y": 898,
+     "em": "S07:tapa-0.2",
+     "rot": -1.8,
+     "fs": 92,
+     "x": 63
+    },
+    {
+     "e": "tira",
+     "id": "f2",
+     "texto": "HUMILHAÇÃO",
+     "y": 1006,
+     "em": "S07:uma-0.2",
+     "rot": 1.4,
+     "fs": 92,
+     "cor": "laranja",
+     "x": 80
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "f2",
+     "em": "S07:humilhação",
+     "dur": 0.5
+    }
+   ]
+  },
+  "S08": {
+   "estacao": "G",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "giro": 1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E44-manso",
+     "x": 170,
+     "y": 398,
+     "w": 740,
+     "rot": -1.2,
+     "em": "S08-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "g1",
+     "texto": "A OUTRA FACE",
+     "y": 890,
+     "em": "S08:outra-0.2",
+     "rot": 1.4,
+     "fs": 90,
+     "cor": "laranja",
+     "x": 35
+    },
+    {
+     "e": "tira",
+     "id": "g2",
+     "texto": "OFENSA COM OFENSA",
+     "y": 1006,
+     "em": "S08:não",
+     "rot": -1.4,
+     "fs": 63,
+     "x": 33
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": "g2",
+     "em": "S08:com",
+     "dur": 0.5
+    }
+   ]
+  },
+  "S09": {
+   "estacao": "H",
+   "camera": {
+    "zoom": [
+     0.97,
+     1.04
+    ],
+    "giro": -0.8
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E44-samaritano",
+     "x": 170,
+     "y": 398,
+     "w": 740,
+     "rot": 1.3,
+     "em": "S09-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "h0",
+     "texto": "ACEITAR VIOLÊNCIA",
+     "y": 985,
+     "em": "S09:Isso+0.1",
+     "rot": -1.4,
+     "fs": 69,
+     "sai": "S09:Quem-0.05",
+     "x": 26
+    },
+    {
+     "e": "caneta",
+     "forma": "x",
+     "alvo": "h0",
+     "em": "S09:aceitar",
+     "dur": 0.5,
+     "sai": "S09:Quem-0.05"
+    },
+    {
+     "e": "tira",
+     "id": "h1",
+     "texto": "SAIR",
+     "y": 868,
+     "em": "S09:pode",
+     "rot": -1.6,
+     "fs": 74,
+     "x": 22
+    },
+    {
+     "e": "tira",
+     "id": "h2",
+     "texto": "PEDIR AJUDA",
+     "y": 952,
+     "em": "S09:pedir",
+     "rot": 1.3,
+     "fs": 74,
+     "x": 91
+    },
+    {
+     "e": "tira",
+     "id": "h3",
+     "texto": "PROCURAR JUSTIÇA",
+     "y": 1036,
+     "em": "S09:procurar",
+     "rot": -1.1,
+     "fs": 68,
+     "cor": "laranja",
+     "x": 24
+    }
+   ]
+  },
+  "S10": {
+   "estacao": "I",
+   "camera": {
+    "zoom": [
+     1.05,
+     0.98
+    ],
+    "giro": 1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E44-moliere",
+     "x": 190,
+     "y": 398,
+     "w": 700,
+     "rot": -1.3,
+     "em": "S10-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "i1",
+     "texto": "RESPIRAR",
+     "y": 905,
+     "em": "S10:respirar-0.1",
+     "rot": -1.6,
+     "fs": 96,
+     "cor": "laranja",
+     "x": 203
+    },
+    {
+     "e": "tira",
+     "id": "i2",
+     "texto": "ANTES DE RESPONDER",
+     "y": 1018,
+     "em": "S10:antes",
+     "rot": 1.2,
+     "fs": 61,
+     "x": 26
+    }
+   ]
+  },
+  "S11": {
+   "estacao": "J",
+   "camera": {
+    "zoom": [
+     0.98,
+     1.06
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E44-elmo",
+     "x": 190,
+     "y": 398,
+     "w": 700,
+     "rot": 1.2,
+     "em": "S11-0.4",
+     "de": "cima"
+    },
+    {
+     "e": "tira",
+     "id": "j1",
+     "texto": "QUEM TE FERIU",
+     "y": 905,
+     "em": "S11:Quem",
+     "rot": 1.5,
+     "fs": 88,
+     "x": 31
+    },
+    {
+     "e": "tira",
+     "id": "j2",
+     "texto": "NÃO TE DEFINE",
+     "y": 1010,
+     "em": "S11:decidir-0.2",
+     "rot": -1.3,
+     "fs": 88,
+     "cor": "laranja",
+     "x": 37
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "j2",
+     "em": "S11:você",
+     "dur": 0.6
+    }
+   ]
+  },
+  "S12": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.03,
+     0.98
+    ],
+    "giro": 0.8
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E44-jesus",
+     "x": 160,
+     "y": 398,
+     "w": 760,
+     "rot": 1.2,
+     "em": "S12+0.05",
+     "de": "esq"
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": "a1",
+     "em": "S12:resposta",
+     "dur": 0.5,
+     "sai": "S12:pode"
+    },
+    {
+     "e": "tira",
+     "id": "a5",
+     "texto": "VOLTA-LHE",
+     "y": 915,
+     "em": "S12:deixar-0.1",
+     "rot": -1.5,
+     "fs": 96,
+     "cor": "laranja",
+     "de": "dir",
+     "x": 70
+    },
+    {
+     "e": "tira",
+     "id": "a6",
+     "texto": "TAMBÉM A OUTRA",
+     "y": 1024,
+     "em": "S12:de",
+     "rot": 1.2,
+     "fs": 77,
+     "cor": "laranja",
+     "de": "dir",
+     "x": 26
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "a5",
+     "em": "S12:hoje@fim",
+     "dur": 0.8
+    }
+   ]
+  }
+ }
+}
