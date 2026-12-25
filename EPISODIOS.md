@@ -28,8 +28,9 @@ O **id interno** (`E01`…) é só a chave estável de arquivos, hashes e regist
 | DORES DA VIDA 18 | DEUS CUIDA DE VOCÊ | 1 Pedro 5:7 | E33 |
 | DORES DA VIDA 19 | DEUS É O NOSSO REFÚGIO | Salmos 46:1 | E34 |
 | DORES DA VIDA 20 | O SENHOR É O MEU PASTOR | Salmos 23:1 | E36 |
+| DORES DA VIDA 21 | SE DEUS É POR NÓS | Romanos 8:31 | E42 |
 
-Próximo: DORES DA VIDA 21 (horários: docs/14)
+Próximo: DORES DA VIDA 22 (horários: docs/14)
 
 ## QUADRO - FORA DO CONTEXTO
 

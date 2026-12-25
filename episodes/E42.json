@@ -1,0 +1,232 @@
+{
+ "id": "E42",
+ "number": 21,
+ "title_lines": [
+  "Se Deus",
+  "é por",
+  "nós"
+ ],
+ "reference": "Romanos 8:31",
+ "timing": "whisper",
+ "music_page": "https://mixkit.co/free-stock-music/the-farewell/",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "O que parece estar contra você?\\NConte nos comentários."
+ ],
+ "posting": {
+  "hook": "Já sentiu que está tudo contra você?",
+  "resumo": "Romanos 8:31 não promete vida sem oposição: lembra que nada pode nos separar do amor de Cristo.",
+  "ponte": "Romanos 8:31 não promete vida sem oposição: lembra que nada pode nos separar do amor de Cristo.",
+  "pergunta": "O que parece estar contra você hoje?",
+  "chamada": "Compartilhe com alguém que precisa ouvir isso.",
+  "hashtags": [
+   "#doresdavida",
+   "#romanos8",
+   "#palavradedeus",
+   "#fé"
+  ],
+  "emoji": "🙏"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e42_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E42.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Romanos 8:31",
+  "texto": "Se Deus é por nós, quem será contra nós?",
+  "traducao": "ARA"
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Quantas vezes você já sentiu que está tudo contra você?",
+   "visual": {
+    "meaning": "solidão",
+    "meaning_en": "solidão",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "A porta fecha, alguém vira as costas, e o problema só cresce.",
+   "visual": {
+    "meaning": "porta fechada",
+    "meaning_en": "porta fechada",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Romanos oito, versículo trinta e um: Se Deus é por nós, quem será contra nós?",
+   "visual": {
+    "meaning": "amanhecer",
+    "meaning_en": "amanhecer",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Isso não quer dizer que ninguém vai se levantar contra você.",
+   "visual": {
+    "meaning": "tempestade",
+    "meaning_en": "tempestade",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Logo depois, a carta fala de angústia, perseguição, fome e perigo.",
+   "visual": {
+    "meaning": "perigo",
+    "meaning_en": "perigo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Paulo, que escreveu isso, já tinha sido preso e apedrejado.",
+   "visual": {
+    "meaning": "prisão",
+    "meaning_en": "prisão",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "E qual é a prova que ele dá? Deus não poupou o próprio Filho.",
+   "visual": {
+    "meaning": "cruz",
+    "meaning_en": "cruz",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "application",
+   "text": "O amor de Deus não se mede pelo tamanho do problema.",
+   "visual": {
+    "meaning": "consolo",
+    "meaning_en": "consolo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Senhor, quando tudo parecer contra mim, lembra-me de que tu estás comigo.",
+   "visual": {
+    "meaning": "oração",
+    "meaning_en": "oração",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Hoje, talvez você ainda tenha que enfrentar aquela conversa ou aquela conta.",
+   "visual": {
+    "meaning": "carta",
+    "meaning_en": "carta",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Dê um passo só, e peça a alguém para ir junto.",
+   "visual": {
+    "meaning": "companhia",
+    "meaning_en": "companhia",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Muitas coisas podem vir contra você. Nenhuma pode nos separar do amor de Cristo.",
+   "visual": {
+    "meaning": "caminho",
+    "meaning_en": "caminho",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER_NA_INGESTAO"
+}
