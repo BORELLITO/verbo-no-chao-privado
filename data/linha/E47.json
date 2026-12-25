@@ -1,24 +1,4 @@
 {
- "episodio": "E47",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "329416e92679",
-  "quando": "2026-12-25T08:21Z",
-  "tema_informado": true
- },
- "motor": "fora_mesa",
- "cadastro": {
-  "quadro": "FORA",
-  "numero": 20,
-  "titulo": "A FÉ MOVE MONTANHAS",
-  "referencia": "Mateus 17:20",
-  "nota": "",
-  "atmosferas": [
-   "grandiosidade",
-   "superacao"
-  ],
-  "familiaridade": "HIPÓTESE editorial, sem métrica"
- },
  "cor": {
   "paleta": "ameixa",
   "hex": "#4E2A58",
@@ -39,7 +19,63 @@
   "justificativa": "Escuro nobre: rei, poder, julgamento.",
   "versao": 1
  },
+ "cadastro": {
+  "quadro": "FORA",
+  "numero": 20,
+  "titulo": "A FÉ MOVE MONTANHAS",
+  "referencia": "Mateus 17:20",
+  "nota": "",
+  "atmosferas": [
+   "grandiosidade",
+   "superacao"
+  ],
+  "familiaridade": "HIPÓTESE editorial, sem métrica"
+ },
+ "solicitacao": {
+  "id": "329416e92679",
+  "quando": "2026-12-25T08:21Z",
+  "tema_informado": true
+ },
+ "episodio": "E47",
+ "nome": "FORA DO CONTEXTO 20 — “A FÉ MOVE MONTANHAS”: E SE NÃO MOVER?",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
  "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "51756111246",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "2c54c4c8e759456b5886923800a57a07f24d78a38a6923d22edb828b37cba875",
+  "voz": "840c7fd213203a0b899332f7f19a99f04bf59c827c6aa87197390000d5e5fbe2",
+  "plano": "a85c28026faf0b558d8551f8df7eb0644cd6d67db1b2013c3f12a0655e0fbfe6",
+  "capa": "1db2308011ac9c55d8a4c2867eabde0da200467be9a379c75f8598ba58325074"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "fora_mesa": 7,
+  "commit": "a26a3dda0b2b"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "51756111246",
+   "quando": "2026-12-25T08:50Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "51756111246",
+   "quando": "2026-12-25T08:50Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "51756111246",
+   "quando": "2026-12-25T08:50Z"
+  }
+ },
+ "quando": "2026-12-25T08:50Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
