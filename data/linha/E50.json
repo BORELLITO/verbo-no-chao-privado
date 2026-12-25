@@ -41,8 +41,8 @@
  "tentativas": 0,
  "avisos_previa": 0,
  "modo": "completo",
- "run_id": "51811434418",
- "pedido": null,
+ "run_id": "51814181584",
+ "pedido": "ref-1798215900",
  "impressao": {
   "roteiro": "d3e98f59c5a7ec63e16ec85d5bf7249d987919546de47889c6c8a0fb468bba1e",
   "voz": "79e766e03f5556ccc031e4bf9f1d24ea5a862fcb7f2a44e5b297d9a9c142170a",
@@ -52,27 +52,34 @@
  "versoes": {
   "nucleo": 11,
   "fora_mesa": 8,
-  "commit": "c12239cbeb70"
+  "commit": "1a80019d9a93"
  },
  "etapas": {
   "previa": {
    "ok": true,
-   "run": "51811434418",
-   "quando": "2026-12-25T16:17Z"
+   "run": "51814181584",
+   "quando": "2026-12-25T16:35Z"
   },
   "montagem": {
    "ok": true,
-   "run": "51811434418",
-   "quando": "2026-12-25T16:17Z"
+   "run": "51814181584",
+   "quando": "2026-12-25T16:35Z"
   },
   "conferencia": {
    "ok": true,
-   "run": "51811434418",
-   "quando": "2026-12-25T16:17Z"
+   "run": "51814181584",
+   "quando": "2026-12-25T16:35Z"
   }
  },
- "quando": "2026-12-25T16:17Z",
+ "quando": "2026-12-25T16:35Z",
  "dono_aprovou": false,
  "drive": null,
- "historico": []
+ "historico": [
+  {
+   "estado": "PRONTO_PARA_ASSISTIR",
+   "run_id": "51811434418",
+   "quando": "2026-12-25T16:17Z",
+   "motivos": []
+  }
+ ]
 }
