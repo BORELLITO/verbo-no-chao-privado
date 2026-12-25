@@ -74,9 +74,30 @@ def _pt_notation_inputs(canon, asr):
     return matching_canon, normalized
 
 
+def por_extenso(n):
+    """1 a 199 em palavras, como o roteiro escreve capitulos e versiculos."""
+    u = "zero um dois tres quatro cinco seis sete oito nove dez onze doze treze quatorze quinze dezesseis dezessete dezoito dezenove".split()
+    d = {2: "vinte", 3: "trinta", 4: "quarenta", 5: "cinquenta", 6: "sessenta", 7: "setenta", 8: "oitenta", 9: "noventa"}
+    if n < 20: return [u[n]]
+    if n < 100: return [d[n // 10]] + (["e", u[n % 10]] if n % 10 else [])
+    return ["cem"] if n == 100 else ["cento", "e"] + por_extenso(n - 100)
+
+
+def abrir_numeros(canon, asr):
+    """O Whisper escreve '41' onde a voz disse 'quarenta e um'. Abre o algarismo em palavras SO quando o roteiro tem exatamente essa sequencia; o tempo ouvido e dividido pelo tamanho de cada palavra."""
+    ks = [norm(c["text"]) for c in canon]; out = []
+    for w in asr:
+        k = w["key"]; seq = [norm(x) for x in por_extenso(int(k))] if k.isdigit() and 0 < int(k) < 200 else []
+        if not seq or not any(ks[i:i + len(seq)] == seq for i in range(len(ks) - len(seq) + 1)): out.append(w); continue
+        t, tot = w["start"], sum(map(len, seq))
+        for x in seq: f = t + (w["end"] - w["start"]) * len(x) / tot; out.append({**w, "text": x, "key": x, "start": t, "end": f}); t = f
+    return out
+
+
 def align(canon, asr, duration, strict=True, pt_notation=False):
     """canon: palavras do roteiro; asr: [{"text","key","start","end"}]. Retorna (palavras com tempo, resumo)."""
     asr = [dict(w, key=w.get("key") or norm(w["text"])) for w in asr if norm(w["text"])]
+    asr = abrir_numeros(canon, asr)
     match_canon, match_asr = _pt_notation_inputs(canon, asr) if pt_notation else (canon, asr)
     got = align_once(match_canon, match_asr)
     out, missing = [], 0

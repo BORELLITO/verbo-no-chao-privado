@@ -98,6 +98,16 @@ class TirarDoSilencio(unittest.TestCase):   # HISTORIAS 5, 24/12/2026: "Davi" en
 
 
 
+class NumeroPorExtenso(unittest.TestCase):
+    def test_algarismo_ouvido_vira_as_palavras_do_roteiro(self):
+        from agents import vnc_align as A
+        self.assertEqual((A.por_extenso(41), A.por_extenso(13), A.por_extenso(121), A.por_extenso(30)), (["quarenta", "e", "um"], ["treze"], ["cento", "e", "vinte", "e", "um"], ["trinta"]))
+        c = [{"text": t, "key": A.norm(t)} for t in "Isaías quarenta e um, versículo treze:".split()]
+        asr = [{"text": t, "key": A.norm(t), "start": i, "end": i + .9} for i, t in enumerate("Isaías 41, versículo 13.".split())]
+        r = A.abrir_numeros(c, asr); self.assertEqual([w["key"] for w in r], [w["key"] for w in c]); self.assertAlmostEqual(r[3]["end"], 1.9); self.assertTrue(all(a["end"] <= b["start"] + 1e-6 for a, b in zip(r, r[1:])))
+        self.assertEqual([w["key"] for w in A.abrir_numeros(c, [{"text": "42", "key": "42", "start": 0, "end": 1}])], ["42"])   # numero trocado pela voz continua acusando erro
+
+
 if __name__ == "__main__":
     unittest.main()
 
