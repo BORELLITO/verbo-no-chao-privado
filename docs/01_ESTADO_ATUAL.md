@@ -9,8 +9,8 @@
 | Em produção | nada |
 | Estilos | aprovados e travados: docs/22 (`python -m motores.identidade check`). Nenhum teste aberto |
 | Trocados com abertura e trilha novas | HISTÓRIAS 9 (dono, 25/12 12:15; execução 51802521991; volta: `vnc/hdb9-2c9b9edd9b`, execução 51772971263). DORES 23 (dono, 25/12 11:21; execução 51794818071; volta: `vnc/dores23-dcb143b282`, execução 51765660693). FORA 20 (“A FÉ MOVE MONTANHAS”) com abertura e trilha novas: APROVADO pelo dono em 25/12 10:13, trocado no Drive ESTOQUE e na hospedagem (mesmo arquivo, sha conferido; execução 51786810992). Volta, se precisar: versão anterior na hospedagem `vnc/fora20-3b31a22a63`, execução 51756111246. FORA 21 não iniciado |
-| Abertura nova | aprovada; padrão para episódios novos (docs/05). Aprovada nos três quadros. Os outros 15 do estoque estão com a abertura e a trilha antigas: refazer é decisão do dono (sem gasto de voz) |
-| Trilha por quadro | regra do dono (docs/05); banco `contracts/vnc_trilhas_v1.json`: FORA 5, DORES 2, HISTÓRIAS 3 livres; ampliar antes de refazer os 15 e aprovadas na medição; trava na pré-voz e na linha (E50 em diante e todo episódio refeito) |
+| Abertura nova | aprovada; padrão para episódios novos (docs/05). Aprovada nos três quadros. Os outros 15 do estoque FICAM COMO ESTÃO, com a abertura e a trilha antigas (dono, 25/12 12:34): não refazer nem propor de novo; o padrão novo vale para episódios novos |
+| Trilha por quadro | regra do dono (docs/05); banco `contracts/vnc_trilhas_v1.json`: FORA 5, DORES 2, HISTÓRIAS 3 livres; aprovadas na medição; trava na pré-voz e na linha (E50 em diante e todo episódio refeito) |
 | Retenção (TikTok Studio, 25/12, 5 vídeos lidos, visual antigo) | tempo médio de 4,2 a 6,7 s; a maioria sai em 0:02; até o fim 0,5% a 4,9% |
 | Postagem | SUSPENSA (dono, 23/12 06:37). Aprovar vídeo ou grade não libera |
 | Conta Meta | suspensa por segurança em 24/12 18:16; recuperada (relato do dono, 18:28). Sem acesso nosso até ele liberar |
