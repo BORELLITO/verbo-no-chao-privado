@@ -1,0 +1,747 @@
+{
+ "episode": "E41",
+ "motor": "fora_mesa",
+ "paleta": "papel",
+ "quadro": "FORA DO CONTEXTO",
+ "versiculo": "Porque eu, o Senhor, teu Deus, te tomo pela tua mão direita e te digo: Não temas, que eu te ajudo.",
+ "frase_final": "NÃO TEMAS, QUE EU TE AJUDO",
+ "variacao": {
+  "objeto_simbolo": "o vão que fica quando a primeira metade da frase cai",
+  "abertura": "frase popular no alto e a forja de um ferreiro embaixo",
+  "transicao": "a mesa sobe e desce em zigue-zague, com duas voltas à forja",
+  "virada": "metade da frase popular cai no começo; o lugar fica vazio até NÃO TEMAS entrar na última cena"
+ },
+ "estacoes": {
+  "A": [
+   1,
+   1
+  ],
+  "B": [
+   1,
+   0
+  ],
+  "C": [
+   2,
+   0
+  ],
+  "D": [
+   2,
+   1
+  ],
+  "E": [
+   2,
+   2
+  ],
+  "F": [
+   3,
+   2
+  ],
+  "G": [
+   3,
+   1
+  ],
+  "H": [
+   3,
+   0
+  ],
+  "I": [
+   4,
+   0
+  ]
+ },
+ "capa": {
+  "top": "E41-forja"
+ },
+ "capa_motor": {
+  "x": 130,
+  "w": 820,
+  "y": 420,
+  "dx": [
+   0,
+   0,
+   0
+  ]
+ },
+ "obras": {
+  "E41-forja": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis_Le_Nain_004.jpg?width=3000",
+   "titulo": "A forja",
+   "autor": "Louis Le Nain",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.07,
+    1,
+    0.62
+   ]
+  },
+  "E41-isaias": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1%D0%BD%D0%B2_ugolino-nerio-isaiah-London_NG.jpg?width=3000",
+   "titulo": "O profeta Isaías",
+   "autor": "Ugolino di Nerio",
+   "lic": "Public domain",
+   "caixa": [
+    0.06,
+    0.28,
+    0.96,
+    1
+   ]
+  },
+  "E41-exilio": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jews_Mourning_in_Exile_-_Eduard_Bendemann_-_Wallraf-Richartz-Museum_%26_Fondation_Corboud-6071_%28without_frame%29.jpg?width=3000",
+   "titulo": "Os judeus em luto no exílio",
+   "autor": "Eduard Bendemann",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.12,
+    0.98,
+    0.84
+   ]
+  },
+  "E41-tobias": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tobias_and_the_Angel_-_Filippino_Lippi.jpg?width=3000",
+   "titulo": "Tobias e o anjo (detalhe)",
+   "autor": "Filippino Lippi",
+   "lic": "Public domain",
+   "caixa": [
+    0.08,
+    0.08,
+    0.98,
+    0.58
+   ]
+  },
+  "E41-bracos": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Wright_-_An_Iron_Forge_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "A forja de ferro (detalhe)",
+   "autor": "Joseph Wright of Derby",
+   "lic": "Public domain",
+   "caixa": [
+    0.43,
+    0.4,
+    0.7,
+    0.64
+   ],
+   "gama": 0.7
+  },
+  "E41-cavalo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%A9ricault-%C3%A9tude_de_cheval_gris.jpg?width=3000",
+   "titulo": "Estudo de cavalo cinza",
+   "autor": "Théodore Géricault",
+   "lic": "Public domain",
+   "caixa": [
+    0.04,
+    0.08,
+    0.98,
+    0.7
+   ]
+  },
+  "E41-rendeira": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La_Dentelli%C3%A8re%2C_Johannes_Vermeer%2C_1669-1670.jpg?width=3000",
+   "titulo": "A rendeira",
+   "autor": "Johannes Vermeer",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.03,
+    0.98,
+    0.86
+   ]
+  },
+  "E41-vinha": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gelijkenis_van_de_arbeiders_in_de_wijngaard%2C_RP-P-OB-43.387.jpg?width=3000",
+   "titulo": "A parábola dos trabalhadores na vinha (gravura)",
+   "autor": "segundo Rembrandt (Rijksmuseum)",
+   "lic": "CC0",
+   "caixa": [
+    0.36,
+    0.3,
+    0.8,
+    0.6
+   ]
+  },
+  "E41-filosofo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Study_of_a_Philosopher.jpg?width=3000",
+   "titulo": "Estudo de um filósofo",
+   "autor": "Joseph Wright of Derby",
+   "lic": "Public domain",
+   "caixa": [
+    0.08,
+    0.05,
+    1,
+    0.86
+   ]
+  },
+  "E41-pedro": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eero_J%C3%A4rnefelt_Kristus_k%C3%A4y_vetten_p%C3%A4%C3%A4%C3%A4ll%C3%A4_luonnos_1891.jpg?width=3000",
+   "titulo": "Cristo anda sobre as águas (esboço, 1891)",
+   "autor": "Eero Järnefelt",
+   "lic": "Public domain",
+   "caixa": [
+    0.12,
+    0.13,
+    0.98,
+    0.72
+   ]
+  }
+ },
+ "cenas": {
+  "S01": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.04,
+     0.98
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E41-forja",
+     "x": 130,
+     "y": 598,
+     "w": 820,
+     "rot": 1.1,
+     "sai": "S12-0.1"
+    },
+    {
+     "e": "tira",
+     "id": "a1",
+     "texto": "FAZ A TUA PARTE",
+     "y": 340,
+     "em": "S01:Faz",
+     "rot": -1.6,
+     "fs": 89,
+     "sai": "S04:antes+0.35"
+    },
+    {
+     "e": "tira",
+     "id": "a2",
+     "texto": "QUE EU TE AJUDO",
+     "y": 462,
+     "em": "S01:que",
+     "rot": 1.2,
+     "fs": 85
+    }
+   ]
+  },
+  "S02": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "giro": 0.8
+   },
+   "elementos": [
+    {
+     "e": "tira",
+     "id": "a3",
+     "texto": "É VERSÍCULO?",
+     "y": 985,
+     "em": "S02:versículo-0.15",
+     "rot": -1.8,
+     "fs": 96,
+     "sai": "S03-0.1",
+     "x": 24
+    },
+    {
+     "e": "caneta",
+     "forma": "x",
+     "alvo": "a3",
+     "em": "S02:não",
+     "sai": "S03-0.1"
+    }
+   ]
+  },
+  "S03": {
+   "estacao": "B",
+   "camera": {
+    "zoom": [
+     0.98,
+     1.03
+    ],
+    "giro": 1
+   },
+   "elementos": [
+    {
+     "e": "recorte",
+     "obra": "E41-isaias",
+     "x": 220,
+     "y": 372,
+     "w": 640,
+     "rot": -1.2,
+     "em": "S03-0.4",
+     "de": "cima",
+     "sai": "S03:Porque-0.45"
+    },
+    {
+     "e": "etiqueta",
+     "texto": "ISAÍAS 41:13",
+     "x": 380,
+     "y": 1010,
+     "em": "S03:um",
+     "rot": 1.2,
+     "z": 70,
+     "sai": "S03:Porque-0.4"
+    },
+    {
+     "e": "pagina",
+     "cena": "S03",
+     "apos": 6,
+     "ref": "ISAÍAS 41:13",
+     "ref_em": "S03:Porque-0.1",
+     "linhas": [
+      4,
+      4,
+      4,
+      3,
+      2,
+      4
+     ],
+     "marca": [
+      15,
+      20
+     ],
+     "marca_em": "S03:Não",
+     "y": 328,
+     "alt": 900,
+     "fs": 78,
+     "em": "S03:Porque-0.4",
+     "de": "cima"
+    }
+   ]
+  },
+  "S04": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.07
+    ],
+    "giro": -0.8
+   },
+   "elementos": [
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "a2",
+     "em": "S04:ajudo",
+     "dur": 0.5
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": "a1",
+     "em": "S04:cobrança",
+     "dur": 0.6,
+     "sai": "S04:antes+0.4"
+    }
+   ]
+  },
+  "S05": {
+   "estacao": "C",
+   "camera": {
+    "zoom": [
+     1.05,
+     0.98
+    ],
+    "giro": 1
+   },
+   "elementos": [
+    {
+     "e": "recorte",
+     "obra": "E41-exilio",
+     "x": 110,
+     "y": 372,
+     "w": 860,
+     "rot": -1,
+     "em": "S05-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "etiqueta",
+     "texto": "ISAÍAS 41:14",
+     "x": 66,
+     "y": 345,
+     "em": "S05:Deus",
+     "rot": -1.5,
+     "z": 70
+    },
+    {
+     "e": "tira",
+     "id": "c1",
+     "texto": "ISRAEL",
+     "y": 862,
+     "em": "S05:Israel-0.1",
+     "rot": -2,
+     "fs": 104,
+     "x": 292
+    },
+    {
+     "e": "tira",
+     "id": "c2",
+     "texto": "PEQUENO E COM MEDO",
+     "y": 988,
+     "em": "S05:pequeno",
+     "rot": 1.2,
+     "fs": 60,
+     "cor": "laranja",
+     "x": 25
+    }
+   ]
+  },
+  "S06": {
+   "estacao": "D",
+   "camera": {
+    "zoom": [
+     0.97,
+     1.07
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E41-tobias",
+     "x": 150,
+     "y": 398,
+     "w": 780,
+     "rot": 1.2,
+     "em": "S06-0.4",
+     "de": "baixo"
+    },
+    {
+     "e": "tira",
+     "id": "d1",
+     "texto": "1º  A MÃO",
+     "y": 890,
+     "em": "S06:mão-0.25",
+     "rot": -1.8,
+     "fs": 92,
+     "x": 22
+    },
+    {
+     "e": "tira",
+     "id": "d2",
+     "texto": "2º  NÃO TEMAS",
+     "y": 1000,
+     "em": "S06:não-0.3",
+     "rot": 1.4,
+     "fs": 92,
+     "cor": "laranja",
+     "x": 37
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "d2",
+     "em": "S06:temas",
+     "dur": 0.5
+    }
+   ]
+  },
+  "S07": {
+   "estacao": "E",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "giro": 1.2
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E41-bracos",
+     "x": 190,
+     "y": 398,
+     "w": 700,
+     "rot": -1.3,
+     "em": "S07-0.4",
+     "de": "cima"
+    },
+    {
+     "e": "tira",
+     "id": "e1",
+     "texto": "CRUZAR OS BRAÇOS",
+     "y": 985,
+     "em": "S07:cruzar",
+     "rot": 1.4,
+     "fs": 68,
+     "x": 24
+    },
+    {
+     "e": "caneta",
+     "forma": "x",
+     "alvo": "e1",
+     "em": "S07:braços",
+     "dur": 0.6
+    }
+   ]
+  },
+  "S08": {
+   "estacao": "F",
+   "camera": {
+    "zoom": [
+     1.05,
+     0.98
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "recorte",
+     "obra": "E41-cavalo",
+     "x": 190,
+     "y": 372,
+     "w": 720,
+     "rot": 1,
+     "em": "S08-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "etiqueta",
+     "texto": "PROVÉRBIOS 21:31",
+     "x": 66,
+     "y": 345,
+     "em": "S08:Provérbios",
+     "rot": -1.5,
+     "z": 70
+    },
+    {
+     "e": "tira",
+     "id": "f1",
+     "texto": "PREPARE O CAVALO",
+     "y": 862,
+     "em": "S08:prepara",
+     "rot": -1.6,
+     "fs": 70,
+     "x": 33
+    },
+    {
+     "e": "tira",
+     "id": "f2",
+     "texto": "A VITÓRIA VEM DO SENHOR",
+     "y": 985,
+     "em": "S08:vitória",
+     "rot": 1.1,
+     "fs": 50,
+     "cor": "laranja",
+     "x": 28
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "f2",
+     "em": "S08:Senhor",
+     "dur": 0.7
+    }
+   ]
+  },
+  "S09": {
+   "estacao": "G",
+   "camera": {
+    "zoom": [
+     0.97,
+     1.05
+    ],
+    "giro": 1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E41-rendeira",
+     "x": 420,
+     "y": 398,
+     "w": 560,
+     "rot": 1.6,
+     "em": "S09-0.4",
+     "de": "baixo"
+    },
+    {
+     "e": "tira",
+     "id": "g1",
+     "texto": "TRABALHE",
+     "y": 800,
+     "em": "S09:trabalhe",
+     "rot": -2,
+     "fs": 88,
+     "x": 22
+    },
+    {
+     "e": "tira",
+     "id": "g2",
+     "texto": "ESTUDE",
+     "y": 905,
+     "em": "S09:estude",
+     "rot": 1.6,
+     "fs": 88,
+     "x": 22
+    },
+    {
+     "e": "tira",
+     "id": "g3",
+     "texto": "PROCURE AJUDA",
+     "y": 1008,
+     "em": "S09:procure",
+     "rot": -1.2,
+     "fs": 82,
+     "cor": "laranja",
+     "x": 24
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "g3",
+     "em": "S09:cuide",
+     "dur": 0.5
+    }
+   ]
+  },
+  "S10": {
+   "estacao": "H",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.07
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E41-vinha",
+     "x": 100,
+     "y": 410,
+     "w": 880,
+     "rot": -1.2,
+     "em": "S10-0.4",
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "h1",
+     "texto": "AJUDA DE DEUS",
+     "y": 880,
+     "em": "S10:ajuda",
+     "rot": -1.6,
+     "fs": 87,
+     "cor": "laranja",
+     "x": 28
+    },
+    {
+     "e": "tira",
+     "id": "h2",
+     "texto": "SALÁRIO",
+     "y": 1000,
+     "em": "S10:como-0.4",
+     "rot": 1.8,
+     "fs": 96,
+     "x": 145
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": "h2",
+     "em": "S10:salário+0.2",
+     "dur": 0.5
+    }
+   ]
+  },
+  "S11": {
+   "estacao": "I",
+   "camera": {
+    "zoom": [
+     1.06,
+     0.98
+    ],
+    "giro": 1
+   },
+   "elementos": [
+    {
+     "e": "recorte",
+     "obra": "E41-filosofo",
+     "x": 230,
+     "y": 372,
+     "w": 640,
+     "rot": 1,
+     "em": "S11-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "i1",
+     "texto": "JÁ FEZ DE TUDO",
+     "y": 878,
+     "em": "S11:feito",
+     "rot": -1.8,
+     "fs": 85,
+     "x": 28
+    },
+    {
+     "e": "tira",
+     "id": "i2",
+     "texto": "E AINDA TEM MEDO",
+     "y": 995,
+     "em": "S11:ainda",
+     "rot": 1.3,
+     "fs": 72,
+     "x": 26
+    }
+   ]
+  },
+  "S12": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     0.98,
+     1.08
+    ],
+    "giro": -0.8
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E41-pedro",
+     "x": 265,
+     "y": 590,
+     "w": 550,
+     "rot": -1.1,
+     "em": "S12+0.1",
+     "de": "baixo"
+    },
+    {
+     "e": "tira",
+     "id": "a5",
+     "texto": "NÃO TEMAS,",
+     "y": 340,
+     "em": "S12:lembre",
+     "rot": -1.6,
+     "fs": 96,
+     "cor": "laranja",
+     "de": "dir"
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "a5",
+     "em": "S12:mão@fim",
+     "dur": 0.9
+    }
+   ]
+  }
+ }
+}

@@ -21,3 +21,4 @@
 - v4 (2026-12-24): Legenda volta a posicao e ao tamanho oficiais (76 px, base em y 1344), pedido do dono por causa dos icones dos apps
 - v5 (2026-12-24): Paletas alternadas: cor de fundo propria por episodio, video e capa
 - v6 (2026-12-24): Doze cores de fundo com direcao automatica (contracts/vnc_cores_v1.json); capa passa a respeitar capa_motor.y
+- v7 (2026-12-24): Capa: titulo de 3 linhas sobe para caber na area segura (FORA 18)

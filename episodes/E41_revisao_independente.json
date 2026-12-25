@@ -1,0 +1,58 @@
+{
+ "episode": "E41",
+ "protocolo": "v2",
+ "roteiro_sha": "fd8b241d2fc631ee",
+ "cenas_sha": {
+  "S01": "22298b334d81",
+  "S02": "5d8c5051f852",
+  "S03": "7de61175ac3e",
+  "S04": "e0c0954d671a",
+  "S05": "99b389104da5",
+  "S06": "cb43be182f64",
+  "S07": "51e970025667",
+  "S08": "e119d7e544a2",
+  "S09": "53ce19873d5b",
+  "S10": "dde5b6e228ea",
+  "S11": "6530720e57a6",
+  "S12": "cf18436a8392"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Isaías 41:13",
+  "texto": "Porque eu, o Senhor, teu Deus, te tomo pela tua mão direita e te digo: Não temas, que eu te ajudo.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/is/41",
+   "https://www.bible.com/pt/bible/1608/ISA.41.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S02",
+   "texto": "Muita gente repete como versículo, mas ela não está na Bíblia.",
+   "conferida": true
+  },
+  {
+   "cena": "S04",
+   "texto": "Repara: o eu te ajudo está lá. A cobrança antes dele, não.",
+   "conferida": true
+  },
+  {
+   "cena": "S05",
+   "texto": "Deus falava com Israel, um povo pequeno e com medo.",
+   "conferida": true
+  },
+  {
+   "cena": "S06",
+   "texto": "Primeiro ele segura a mão. Depois diz: não temas.",
+   "conferida": true
+  },
+  {
+   "cena": "S08",
+   "texto": "Provérbios vinte e um lembra: prepara-se o cavalo para a batalha, mas a vitória vem do Senhor.",
+   "conferida": true
+  }
+ ],
+ "nota": "APROVADO_COM_AJUSTES: roteiro sem mudanca de texto; unica troca na pergunta da postagem, aplicada com a redacao exata do revisor. S08 e parafrase (sem aspas nem rotulo ARA). Conferencia por copia armazenada da pagina, nao pelo HTML bruto."
+}
