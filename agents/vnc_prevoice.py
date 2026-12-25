@@ -56,6 +56,8 @@ def capa_check(cfg, root=ROOT, ts=124, max_px=950):
     f = ImageFont.truetype(str(Path(root) / "assets/fonts/AtkinsonHyperlegibleNext-Bold.ttf"), ts)
     d = ImageDraw.Draw(Image.new("RGB", (8, 8)))
     if not cfg.get("cover"): return ["CAPA: 'cover' (top/bottom) nao definido no episodio"]
+    plano = Path(root) / "contracts" / f"arte_{cfg.get('id')}.json"   # a mesa desenha cover_quadro (tiras que encolhem ate caber) e mede a capa na previa: title_lines nao aparece
+    if plano.exists() and json.loads(plano.read_text(encoding="utf8")).get("motor") == "fora_mesa": return []
     return [f"CAPA: linha do titulo '{ln}' tem {int(d.textlength(ln, font=f))}px > {max_px}px (quebre em linhas curtas)"
             for ln in cfg.get("title_lines", []) if d.textlength(ln, font=f) > max_px]
 
