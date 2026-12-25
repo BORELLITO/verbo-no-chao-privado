@@ -29,3 +29,4 @@
 - v6 (2026-12-23): Legenda desde a primeira frase (selo abaixo dela) e camera suave por cena
 - v7 (2026-12-24): Legenda volta a posicao e ao tamanho oficiais (76 px, base em y 1344), pedido do dono por causa dos icones dos apps
 - v8 (2026-12-24): Recorte cheio para objeto inteirico (arca com buracos na cabine)
+- v9 (2026-12-25): Abertura nova: segunda imagem na primeira fala (S01b), nome aceso no quadro 0 e fundo sombreado atras da figura

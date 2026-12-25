@@ -7,7 +7,14 @@
   "sha256": "76b46f2e5677b6a97063e367d8934e7ceb424116306989e13add30dadd69b23b",
   "aprovado": "24/12/2026: legenda na posição e no tamanho oficiais"
  },
- "em_teste": null,
+ "em_teste": {
+  "quadro": "HDB",
+  "episodio": "E49",
+  "motivo": "abertura nova: figura e nome acesos no quadro 0, segunda imagem (S01b) dentro da primeira fala, travessia para dentro do peixe",
+  "motores": [
+   "historias_pintura"
+  ]
+ },
  "quadros": {
   "FORA": {
    "motor": "fora_mesa",

@@ -41,4 +41,4 @@ Legenda 76 px com base em y 1344, logo no topo, público idoso (letra grande, ro
 ## Se precisar mudar um estilo
 1. `python -m motores.identidade testar <QUADRO> <EP> "o que muda"` (um por vez). 2. Montar e mostrar o antes e agora. 3. Só com o ok do dono: `aprovar` com a frase dele. Sem ok: `encerrar` e voltar o código.
 
-**Teste aberto agora:** nenhum.
+**Teste aberto agora:** HDB em E49: abertura nova: figura e nome acesos no quadro 0, segunda imagem (S01b) dentro da primeira fala, travessia para dentro do peixe
