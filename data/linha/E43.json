@@ -1,12 +1,4 @@
 {
- "episodio": "E43",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "11a56d32f95a",
-  "quando": "2026-12-25T02:55Z",
-  "tema_informado": true
- },
- "motor": "historias_pintura",
  "cadastro": {
   "quadro": "HDB",
   "numero": 7,
@@ -18,7 +10,51 @@
   ],
   "familiaridade": "HIPÓTESE editorial, sem métrica"
  },
+ "solicitacao": {
+  "id": "11a56d32f95a",
+  "quando": "2026-12-25T02:55Z",
+  "tema_informado": true
+ },
+ "episodio": "E43",
+ "nome": "HISTÓRIAS DA BÍBLIA 7 — MOISÉS E O MAR",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
  "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "51715336386",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "ec006b69a00a4ce201a2a4694d637d37eabb71bd3966acaff0dcb2b370f6904a",
+  "voz": "eeac3992813b225ddf81c83ca5a687e8c45a19251a25103ee6e7b00397dcf15b",
+  "plano": "67e4462e0319c32128e5511c46f62dc024e9e1312840899c089a7b22ced07aa5",
+  "capa": "dc53c710acef6288fcec725fa54d3aa41a3e6bb948ae46e97eab192730ade90c"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "historias_pintura": 8,
+  "commit": "d4c50d1aa069"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "51715336386",
+   "quando": "2026-12-25T03:29Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "51715336386",
+   "quando": "2026-12-25T03:29Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "51715336386",
+   "quando": "2026-12-25T03:29Z"
+  }
+ },
+ "quando": "2026-12-25T03:29Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
