@@ -74,10 +74,10 @@
    "autor": "Hans Barthelmeß",
    "lic": "Public domain",
    "caixa": [
-    0.03,
     0.02,
-    0.97,
-    0.7
+    0.01,
+    0.98,
+    0.8
    ]
   },
   "E53-dor": {
@@ -217,10 +217,10 @@
    "autor": "Peter Ilsted",
    "lic": "Public domain",
    "caixa": [
-    0.1,
-    0.12,
-    0.92,
-    0.84
+    0.05,
+    0.33,
+    0.95,
+    0.9
    ]
   }
  },
@@ -254,9 +254,9 @@
     {
      "e": "foto",
      "obra": "E53-dama",
-     "x": 110,
-     "y": 406,
-     "w": 860,
+     "x": 140,
+     "y": 400,
+     "w": 800,
      "rot": 1.0,
      "em": "S01",
      "de": "dir",
@@ -267,29 +267,29 @@
      "e": "tira",
      "id": "a1",
      "texto": "O AMOR TUDO",
-     "y": 722,
+     "y": 812,
      "em": "S01-0.5",
      "rot": 1.4,
-     "fs": 98,
+     "fs": 84,
      "sai": "S01:já-0.36",
-     "x": 24
+     "x": 51
     },
     {
      "e": "tira",
      "id": "a2",
      "texto": "SUPORTA",
-     "y": 838,
+     "y": 908,
      "em": "S01-0.5",
      "rot": -1.3,
-     "fs": 104,
+     "fs": 84,
      "sai": "S01:já-0.3",
-     "x": 185
+     "x": 257
     },
     {
      "e": "tira",
      "id": "a0",
      "texto": "ATÉ A INJUSTIÇA?",
-     "y": 962,
+     "y": 1004,
      "em": "S01+0.45",
      "rot": 1.3,
      "fs": 76,
@@ -657,14 +657,14 @@
     {
      "e": "tira",
      "id": "g2",
-     "texto": "ESCONDER A VIOLÊNCIA",
-     "y": 996,
+     "texto": "ESCONDER",
+     "y": 979,
      "em": "S08:nem",
      "rot": -1.3,
-     "fs": 57,
+     "fs": 96,
      "cor": "laranja",
      "de": "dir",
-     "x": 26
+     "x": 119
     },
     {
      "e": "caneta",
@@ -767,7 +767,7 @@
      "em": "S10:Isso-0.1",
      "rot": -1.3,
      "fs": 84,
-     "de": "dir",
+     "de": "esq",
      "x": 49
     },
     {
@@ -844,9 +844,9 @@
     {
      "e": "foto",
      "obra": "E53-porta",
-     "x": 170,
+     "x": 110,
      "y": 398,
-     "w": 740,
+     "w": 860,
      "rot": 1.0,
      "em": "S12+0.05",
      "de": "esq"
@@ -855,23 +855,23 @@
      "e": "tira",
      "id": "a5",
      "texto": "O AMOR",
-     "y": 786,
+     "y": 812,
      "em": "S12:você",
      "rot": -1.3,
-     "fs": 86,
+     "fs": 78,
      "de": "dir",
-     "x": 61
+     "x": 64
     },
     {
      "e": "tira",
      "id": "a6",
      "texto": "NÃO SE ALEGRA",
-     "y": 892,
+     "y": 904,
      "em": "S12:que",
      "rot": 1.2,
-     "fs": 86,
+     "fs": 82,
      "de": "esq",
-     "x": 26
+     "x": 44
     },
     {
      "e": "tira",
