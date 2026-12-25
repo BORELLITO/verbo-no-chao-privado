@@ -4,7 +4,7 @@
 |---|---|---|---|
 | FORA DO CONTEXTO | `fora_mesa` | Mesa de investigação | FORA 17 inteiro APROVADO pelo dono (23/12); abertura e trilha novas APROVADAS no FORA 20 (25/12) |
 | DORES DA VIDA | `dores_luz` | Uma luz | DORES 20 inteiro APROVADO pelo dono (23/12); abertura e trilha novas APROVADAS no DORES 23 (25/12) |
-| HISTÓRIAS DA BÍBLIA | `historias_pintura` | Dentro da pintura | HISTÓRIAS 4 inteiro APROVADO pelo dono (23/12 e 24/12) |
+| HISTÓRIAS DA BÍBLIA | `historias_pintura` | Dentro da pintura | HISTÓRIAS 4 inteiro APROVADO pelo dono (23/12 e 24/12); abertura e trilha novas APROVADAS no HISTÓRIAS 9 (25/12) |
 
 ## Como cada motor é formado
 - `INSTRUCOES.md`: como montar um episódio. Ler antes de escrever o plano.
