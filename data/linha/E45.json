@@ -1,12 +1,4 @@
 {
- "episodio": "E45",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "1160c1652b11",
-  "quando": "2026-12-25T04:23Z",
-  "tema_informado": false
- },
- "motor": "dores_luz",
  "cadastro": {
   "quadro": "DORES",
   "numero": 22,
@@ -18,7 +10,51 @@
   ],
   "familiaridade": "HIPÓTESE editorial, sem métrica"
  },
+ "solicitacao": {
+  "id": "1160c1652b11",
+  "quando": "2026-12-25T04:23Z",
+  "tema_informado": false
+ },
+ "episodio": "E45",
+ "nome": "DORES DA VIDA 22 — NÃO SE PREOCUPE COM O AMANHÃ",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
  "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "51727206245",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "1ca9dd5844290e48a4ee81b4a46ec482d707d56e7595503aa21b485ba19ef5fd",
+  "voz": "bb341b8ed13877c308f4cd6351e67f5d7f3396c22f5e6fa8ca43c2e0a1188126",
+  "plano": "c1320966d5544ebbb963978d4de3085bc352b0c884849eb7f54558901e6f5e2c",
+  "capa": "2c2722430fa3c0614fdbd5544ade35802a2654fbcee6edccdd794a5e7a4608e2"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "dores_luz": 12,
+  "commit": "1d1f7c476246"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "51727206245",
+   "quando": "2026-12-25T05:04Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "51727206245",
+   "quando": "2026-12-25T05:04Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "51727206245",
+   "quando": "2026-12-25T05:04Z"
+  }
+ },
+ "quando": "2026-12-25T05:04Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
