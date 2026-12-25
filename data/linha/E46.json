@@ -1,12 +1,4 @@
 {
- "episodio": "E46",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "0ff5fbb23544",
-  "quando": "2026-12-25T05:21Z",
-  "tema_informado": true
- },
- "motor": "historias_pintura",
  "cadastro": {
   "quadro": "HDB",
   "numero": 8,
@@ -18,7 +10,51 @@
   ],
   "familiaridade": "HIPÓTESE editorial, sem métrica"
  },
+ "solicitacao": {
+  "id": "0ff5fbb23544",
+  "quando": "2026-12-25T05:21Z",
+  "tema_informado": true
+ },
+ "episodio": "E46",
+ "nome": "HISTÓRIAS DA BÍBLIA 8 — DANIEL NA COVA DOS LEÕES",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
  "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "51733275235",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "008c39747ba134abff7d04be1898ebd8808193f027d410b311175f48b11da6f9",
+  "voz": "ab5dfc7b0e83b28a7fda86797578104b8897dbe902346badc40a3b8ff9d506e7",
+  "plano": "c6f04a2af26faf4dfa3539712f97b4c30a54cd5d6814bd2d490aa5e38b7bf723",
+  "capa": "797611103b253fc6d53d0f586c86c48f5020f48cb9c26817a56749696aaee125"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "historias_pintura": 8,
+  "commit": "f30bc733d032"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "51733275235",
+   "quando": "2026-12-25T05:48Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "51733275235",
+   "quando": "2026-12-25T05:48Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "51733275235",
+   "quando": "2026-12-25T05:48Z"
+  }
+ },
+ "quando": "2026-12-25T05:48Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
