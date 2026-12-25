@@ -1,0 +1,63 @@
+{
+ "episode": "E47",
+ "protocolo": "v2",
+ "roteiro_sha": "98e8ebc68c7c50a3",
+ "cenas_sha": {
+  "S01": "0a701f3b47f7",
+  "S02": "8e4b3d100330",
+  "S03": "d55ba6aecd35",
+  "S04": "12fb02e3e285",
+  "S05": "35115f38ebed",
+  "S06": "1382eeaf45cf",
+  "S07": "0ab1df1501a5",
+  "S08": "98b26cf20fce",
+  "S09": "206b505e4125",
+  "S10": "7c5210e7026c",
+  "S11": "00a93c35f938",
+  "S12": "7d336fc7359b"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Mateus 17:20",
+  "texto": "Se tiverdes fé como um grão de mostarda, direis a este monte: Passa daqui para acolá, e ele passará. Nada vos será impossível.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/mt/17/20",
+   "https://www.bible.com/pt/bible/1608/MAT.17.20.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S02",
+   "texto": "Nessa hora, muitos ouvem que a fé foi pouca.",
+   "conferida": true
+  },
+  {
+   "cena": "S05",
+   "texto": "Ali, Jesus apontou a pouca fé deles. Mas bastava um grão de mostarda.",
+   "conferida": true
+  },
+  {
+   "cena": "S06",
+   "texto": "Ele não pediu uma fé gigante, e sim uma fé posta em Deus.",
+   "conferida": true
+  },
+  {
+   "cena": "S07",
+   "texto": "Mover montanhas era um jeito de falar do impossível.",
+   "conferida": true
+  },
+  {
+   "cena": "S09",
+   "texto": "Paulo orou três vezes, e Deus não tirou o sofrimento dele. Deu graça.",
+   "conferida": true
+  },
+  {
+   "cena": "S10",
+   "texto": "Deus nem sempre responde como pedimos. Não culpe quem ainda espera.",
+   "conferida": true
+  }
+ ],
+ "nota": "APROVADO_COM_AJUSTES: S05 e S10 (obrigatorios), S02 e postagem aplicados com a redacao exata do revisor. Na ARA o 'se' e minusculo. Leitura por trechos via ferramenta, nao pela pagina bruta."
+}
