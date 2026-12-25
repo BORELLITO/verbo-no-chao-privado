@@ -1,0 +1,721 @@
+{
+ "episode": "E55",
+ "motor": "historias_pintura",
+ "quadro": "HISTÓRIAS DA BÍBLIA",
+ "passagem": "Ester 2-9",
+ "passagem_em": "S02:Mordecai",
+ "variacao": {
+  "objeto_simbolo": "a carta: na mão de Ester na abertura, a ordem de Hamã no meio e a carta que ela escreve no fim",
+  "abertura": "Ester de pé com a carta na mão e o nome atrás; na palavra entrar a câmera a atravessa e cai na sala do trono",
+  "transicao": "atravessa Ester na abertura; a luz se fecha nos três dias de jejum e reabre com ela diante do rei",
+  "virada": "o dedo do rei aponta: a câmera vai dele até Hamã"
+ },
+ "capa": {
+  "top": "E55-ester"
+ },
+ "capa_motor": {
+  "linhas": [
+   "A rainha"
+  ],
+  "ajuste": {
+   "titulo": "ESTER",
+   "corpo": 300,
+   "frente": {
+    "desfoque": 14,
+    "sombra": 0.5,
+    "cheio": true,
+    "perto": [
+     [
+      0.44,
+      0.045
+     ],
+     [
+      0.52,
+      0.052
+     ],
+     [
+      0.58,
+      0.1
+     ],
+     [
+      0.575,
+      0.15
+     ],
+     [
+      0.6,
+      0.21
+     ],
+     [
+      0.66,
+      0.265
+     ],
+     [
+      0.74,
+      0.33
+     ],
+     [
+      0.77,
+      0.365
+     ],
+     [
+      0.81,
+      0.42
+     ],
+     [
+      0.83,
+      0.5
+     ],
+     [
+      0.79,
+      0.56
+     ],
+     [
+      0.765,
+      0.6
+     ],
+     [
+      0.755,
+      0.72
+     ],
+     [
+      0.83,
+      0.82
+     ],
+     [
+      0.9,
+      0.985
+     ],
+     [
+      0.2,
+      0.985
+     ],
+     [
+      0.22,
+      0.85
+     ],
+     [
+      0.26,
+      0.68
+     ],
+     [
+      0.28,
+      0.6
+     ],
+     [
+      0.255,
+      0.52
+     ],
+     [
+      0.28,
+      0.42
+     ],
+     [
+      0.29,
+      0.35
+     ],
+     [
+      0.34,
+      0.28
+     ],
+     [
+      0.41,
+      0.24
+     ],
+     [
+      0.408,
+      0.17
+     ],
+     [
+      0.41,
+      0.12
+     ],
+     [
+      0.42,
+      0.07
+     ]
+    ],
+    "ancora": [
+     0.47,
+     0.16
+    ],
+    "x0": 540,
+    "x1": 540,
+    "y0": 735,
+    "y1": 735,
+    "z0": 1.5,
+    "z1": 1.5,
+    "passa": 540
+   }
+  }
+ },
+ "obras": {
+  "E55-ester": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gottlieb_Biermann_K%C3%B6nigin_Esther.jpg?width=3000",
+   "titulo": "Rainha Ester",
+   "autor": "Gottlieb Biermann",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ],
+   "luz": [
+    0.8,
+    0.02,
+    0.8
+   ]
+  },
+  "E55-trono": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Esther_devant_Assu%C3%A9rus_-_Poussin_-_Hermitage.jpg?width=3000",
+   "titulo": "Ester diante de Assuero",
+   "autor": "Nicolas Poussin",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ]
+  },
+  "E55-rainha": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Queen_Esther_-_Edwin_Long_-_National_Gallery_of_Victoria.jpg?width=3000",
+   "titulo": "Rainha Ester",
+   "autor": "Edwin Long",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ]
+  },
+  "E55-segredo": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2021_CKS_20111_0069_000(georges_hugues_merle_esther125500).jpg?width=3000",
+   "titulo": "Ester",
+   "autor": "Georges Hugues Merle",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ],
+   "luz": [
+    0.75,
+    0.03,
+    0.75
+   ]
+  },
+  "E55-hama": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahasveros_geeft_zijn_ring_aan_Haman_Geschiedenis_van_Ester_(serietitel)_Thesaurus_sacrarum_historiarum_veteris_testamenti_(..)_(serietitel),_RP-P-1988-308.jpg?width=3000",
+   "titulo": "Assuero dá o anel a Hamã (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.02,
+    0.03,
+    0.97,
+    0.89
+   ]
+  },
+  "E55-primo": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aert_de_Gelder_004.jpg?width=3000",
+   "titulo": "Ester e Mordecai",
+   "autor": "Arent de Gelder",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ]
+  },
+  "E55-jejum": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Esther_en_haar_vrouwen_weeklagen_over_het_bevel_de_Joden_te_doden,_RP-P-OB-45.924.jpg?width=3000",
+   "titulo": "Ester e suas servas lamentam o decreto (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.03,
+    0.04,
+    0.97,
+    0.95
+   ]
+  },
+  "E55-entra": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gentileschi,_Artemisia_-_Esther_before_Ahasuerus_-_c._1628%E2%80%931635.jpg?width=3000",
+   "titulo": "Ester diante de Assuero",
+   "autor": "Artemisia Gentileschi",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ]
+  },
+  "E55-cetro": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Guercino_-_Esther_before_Ahasuerus_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Ester diante de Assuero",
+   "autor": "Guercino",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ]
+  },
+  "E55-banquete": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Esther_and_Haman_before_Ahasuerus_-_Jan_Victors_-_Wallraf-Richartz_Museum_-_Cologne_-_Germany_2017.jpg?width=3000",
+   "titulo": "Ester e Hamã diante de Assuero",
+   "autor": "Jan Victors",
+   "lic": "Public domain",
+   "caixa": [
+    0.01,
+    0.02,
+    0.99,
+    0.975
+   ]
+  },
+  "E55-sentenca": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anton_Petter_-_K%C3%B6nig_Ahasver_verurteilt_Haman_zum_Tode_-_6283_-_%C3%96sterreichische_Galerie_Belvedere.jpg?width=3000",
+   "titulo": "O rei Assuero condena Hamã",
+   "autor": "Anton Petter",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ]
+  },
+  "E55-rolo": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Esther_Scroll_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Rolo de Ester",
+   "autor": "autor desconhecido",
+   "lic": "Public domain",
+   "caixa": [
+    0.04,
+    0.05,
+    0.96,
+    0.93
+   ]
+  },
+  "E55-carta": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aert_de_Gelder_(after)_-_Esther_and_Mordecai.jpg?width=3000",
+   "titulo": "Ester e Mordecai escrevem a carta",
+   "autor": "segundo Arent de Gelder",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ]
+  },
+  "E55-fim": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aert_de_Gelder_003.jpg?width=3000",
+   "titulo": "Ester se prepara",
+   "autor": "Arent de Gelder",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ]
+  }
+ },
+ "cenas": {
+  "S01": {
+   "tipo": "revelar",
+   "obra": "E55-ester",
+   "aceso": true,
+   "titulo": "ESTER",
+   "corpo": 300,
+   "pontos": [
+    [
+     0.47,
+     0.2,
+     1.3
+    ],
+    [
+     0.47,
+     0.2,
+     1.45
+    ]
+   ],
+   "saida": "atravessar",
+   "frente": {
+    "desfoque": 14,
+    "sombra": 0.5,
+    "cheio": true,
+    "perto": [
+     [
+      0.44,
+      0.045
+     ],
+     [
+      0.52,
+      0.052
+     ],
+     [
+      0.58,
+      0.1
+     ],
+     [
+      0.575,
+      0.15
+     ],
+     [
+      0.6,
+      0.21
+     ],
+     [
+      0.66,
+      0.265
+     ],
+     [
+      0.74,
+      0.33
+     ],
+     [
+      0.77,
+      0.365
+     ],
+     [
+      0.81,
+      0.42
+     ],
+     [
+      0.83,
+      0.5
+     ],
+     [
+      0.79,
+      0.56
+     ],
+     [
+      0.765,
+      0.6
+     ],
+     [
+      0.755,
+      0.72
+     ],
+     [
+      0.83,
+      0.82
+     ],
+     [
+      0.9,
+      0.985
+     ],
+     [
+      0.2,
+      0.985
+     ],
+     [
+      0.22,
+      0.85
+     ],
+     [
+      0.26,
+      0.68
+     ],
+     [
+      0.28,
+      0.6
+     ],
+     [
+      0.255,
+      0.52
+     ],
+     [
+      0.28,
+      0.42
+     ],
+     [
+      0.29,
+      0.35
+     ],
+     [
+      0.34,
+      0.28
+     ],
+     [
+      0.41,
+      0.24
+     ],
+     [
+      0.408,
+      0.17
+     ],
+     [
+      0.41,
+      0.12
+     ],
+     [
+      0.42,
+      0.07
+     ]
+    ],
+    "ancora": [
+     0.47,
+     0.16
+    ],
+    "x0": 540,
+    "x1": 540,
+    "y0": 760,
+    "y1": 770,
+    "z0": 1.5,
+    "z1": 1.75,
+    "passa": 540
+   }
+  },
+  "S01b": {
+   "tipo": "passeio",
+   "obra": "E55-trono",
+   "pontos": [
+    [
+     0.8,
+     0.24,
+     2.0
+    ],
+    [
+     0.7,
+     0.32,
+     1.6
+    ]
+   ],
+   "saida": "fusao",
+   "em": "S01:entrar-0.1"
+  },
+  "S02": {
+   "tipo": "passeio",
+   "obra": "E55-rainha",
+   "pontos": [
+    [
+     0.64,
+     0.4,
+     1.9
+    ],
+    [
+     0.62,
+     0.45,
+     1.35
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S03": {
+   "tipo": "passeio",
+   "obra": "E55-segredo",
+   "pontos": [
+    [
+     0.46,
+     0.17,
+     2.0
+    ],
+    [
+     0.46,
+     0.17,
+     2.4
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S04": {
+   "tipo": "passeio",
+   "obra": "E55-hama",
+   "pontos": [
+    [
+     0.33,
+     0.25,
+     1.8
+    ],
+    [
+     0.53,
+     0.5,
+     1.8
+    ]
+   ],
+   "saida": "fusao",
+   "suave": true
+  },
+  "S05": {
+   "tipo": "passeio",
+   "obra": "E55-primo",
+   "pontos": [
+    [
+     0.35,
+     0.28,
+     1.75
+    ],
+    [
+     0.72,
+     0.27,
+     1.65
+    ]
+   ],
+   "saida": "fusao",
+   "suave": true
+  },
+  "S06": {
+   "tipo": "passeio",
+   "obra": "E55-jejum",
+   "pontos": [
+    [
+     0.45,
+     0.4,
+     1.2
+    ],
+    [
+     0.42,
+     0.37,
+     1.95
+    ]
+   ],
+   "saida": "vela"
+  },
+  "S07": {
+   "tipo": "passeio",
+   "obra": "E55-entra",
+   "pontos": [
+    [
+     0.14,
+     0.22,
+     2.1
+    ],
+    [
+     0.18,
+     0.26,
+     1.4
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S08": {
+   "tipo": "passeio",
+   "obra": "E55-cetro",
+   "pontos": [
+    [
+     0.32,
+     0.3,
+     1.8
+    ],
+    [
+     0.62,
+     0.36,
+     1.7
+    ]
+   ],
+   "saida": "fusao",
+   "suave": true
+  },
+  "S09": {
+   "tipo": "passeio",
+   "obra": "E55-banquete",
+   "pontos": [
+    [
+     0.45,
+     0.35,
+     1.15
+    ],
+    [
+     0.82,
+     0.42,
+     1.8
+    ]
+   ],
+   "saida": "fusao",
+   "suave": true
+  },
+  "S10": {
+   "tipo": "passeio",
+   "obra": "E55-sentenca",
+   "pontos": [
+    [
+     0.68,
+     0.27,
+     1.9
+    ],
+    [
+     0.24,
+     0.45,
+     1.8
+    ]
+   ],
+   "saida": "fusao",
+   "suave": true
+  },
+  "S11": {
+   "tipo": "passeio",
+   "obra": "E55-rolo",
+   "pontos": [
+    [
+     0.35,
+     0.45,
+     1.5
+    ],
+    [
+     0.35,
+     0.5,
+     2.0
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S11b": {
+   "tipo": "passeio",
+   "obra": "E55-carta",
+   "pontos": [
+    [
+     0.62,
+     0.3,
+     1.7
+    ],
+    [
+     0.33,
+     0.3,
+     1.6
+    ]
+   ],
+   "saida": "vela",
+   "em": "S11:Mesmo-0.15"
+  },
+  "S12": {
+   "tipo": "passeio",
+   "obra": "E55-fim",
+   "pontos": [
+    [
+     0.4,
+     0.36,
+     1.8
+    ],
+    [
+     0.42,
+     0.4,
+     1.4
+    ]
+   ],
+   "saida": "fusao"
+  }
+ }
+}

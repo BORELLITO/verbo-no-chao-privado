@@ -1,0 +1,63 @@
+{
+ "episode": "E55",
+ "protocolo": "v2",
+ "roteiro_sha": "5ac6261b35981e1b",
+ "cenas_sha": {
+  "S01": "2e809f4c675e",
+  "S02": "01c1830a6a4a",
+  "S03": "7c96eea3e060",
+  "S04": "8154ccdffd7c",
+  "S05": "3404c7f364ac",
+  "S06": "fa5535feaf1d",
+  "S07": "aaf32583b8f8",
+  "S08": "8ea78ffa8e38",
+  "S09": "b89b19a6b0b4",
+  "S10": "898e2ca4d5d5",
+  "S11": "7109caaadcd5",
+  "S12": "9504bde3e32c"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Ester 4:14",
+  "texto": "Porque, se de todo te calares agora, de outra parte se levantará para os judeus socorro e livramento, mas tu e a casa de teu pai perecereis; e quem sabe se para conjuntura como esta é que foste elevada a rainha?",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/et/4",
+   "https://www.bible.com/pt/bible/1608/EST.4.14.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S01",
+   "texto": "Ester podia morrer só por entrar na sala do rei.",
+   "conferida": true
+  },
+  {
+   "cena": "S05",
+   "texto": "Mordecai mandou dizer: quem sabe você virou rainha para uma hora como esta?",
+   "conferida": true
+  },
+  {
+   "cena": "S06",
+   "texto": "Se entrasse sem ser chamada, podia morrer. Pediu três dias de jejum.",
+   "conferida": true
+  },
+  {
+   "cena": "S08",
+   "texto": "O rei estendeu o cetro de ouro. Naquela hora, ela foi poupada.",
+   "conferida": true
+  },
+  {
+   "cena": "S10",
+   "texto": "O rei mandou matar Hamã, e uma nova ordem deixou os judeus se defenderem.",
+   "conferida": true
+  },
+  {
+   "cena": "S11",
+   "texto": "No texto hebraico, o livro não cita o nome de Deus. Mesmo assim, o povo sobreviveu.",
+   "conferida": true
+  }
+ ],
+ "nota": "Duas rodadas: APROVADO_COM_AJUSTES e depois APROVADO; S06 na redacao opcional exata dele. O revisor conferiu a frase final de 4:14; o versiculo inteiro foi lido pelo orquestrador no YouVersion. O versiculo nao vai na tela."
+}

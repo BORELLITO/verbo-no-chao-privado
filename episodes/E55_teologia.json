@@ -1,0 +1,288 @@
+{
+ "episode": "E55",
+ "referencia": "Ester 2-9",
+ "pesquisado_em": "2026-12-25",
+ "revisor": "Pesquisa do orquestrador; revisão independente separada",
+ "parecer": "APROVADO",
+ "posicoes_adotadas": {
+  "limite": "Conta a história sem prometer livramento a quem assiste; a frase sobre o nome de Deus vale para o texto hebraico."
+ },
+ "autoria_consenso": [],
+ "alegacoes": [
+  {
+   "id": "F01",
+   "cenas": [
+    "S01",
+    "S06"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Entrar sem ser chamada podia custar a vida; Ester pede três dias de jejum.",
+   "versiculos": [
+    "Ester 4:11",
+    "Ester 4:16"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Ester 4 — Bíblia Online, ARA",
+     "url": "https://www.bibliaonline.com.br/ara/et/4",
+     "tipo": "biblia",
+     "nota": "Aviso de Mordecai, lei do cetro, jejum."
+    },
+    {
+     "titulo": "GotQuestions — Livro de Ester",
+     "url": "https://www.gotquestions.org/Portugues/Livro-de-Ester.html",
+     "tipo": "comentario",
+     "nota": "Nome de Deus ausente; jejum de três dias."
+    }
+   ],
+   "risco": "Dizer que a morte era certa.",
+   "mitigacao": "'Podia', porque o cetro era a exceção."
+  },
+  {
+   "id": "F02",
+   "cenas": [
+    "S02",
+    "S03"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Órfã, judia, criada pelo primo Mordecai; vira rainha e guarda segredo a pedido dele.",
+   "versiculos": [
+    "Ester 2:7",
+    "Ester 2:10",
+    "Ester 2:17"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Ester 2 — Bíblia Online, ARA",
+     "url": "https://www.bibliaonline.com.br/ara/et/2",
+     "tipo": "biblia",
+     "nota": "Órfã, criada por Mordecai, rainha, segredo do povo."
+    },
+    {
+     "titulo": "BibleProject — Guia de Ester",
+     "url": "https://bibleproject.com/pt-br/guides/ester/",
+     "tipo": "comentario",
+     "nota": "Deus não é mencionado; contradecreto."
+    }
+   ],
+   "risco": "Parentesco errado (tio).",
+   "mitigacao": "2:7 diz filha do tio dele: primo."
+  },
+  {
+   "id": "F03",
+   "cenas": [
+    "S04"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Hamã consegue a ordem para matar todos os judeus.",
+   "versiculos": [
+    "Ester 3:1",
+    "Ester 3:6",
+    "Ester 3:13"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Ester 3 — Bíblia Online, ARA",
+     "url": "https://www.bibliaonline.com.br/ara/et/3",
+     "tipo": "biblia",
+     "nota": "Hamã e o decreto."
+    },
+    {
+     "titulo": "BibleProject — Guia de Ester",
+     "url": "https://bibleproject.com/pt-br/guides/ester/",
+     "tipo": "comentario",
+     "nota": "Deus não é mencionado; contradecreto."
+    }
+   ],
+   "risco": "Culpar um povo inteiro.",
+   "mitigacao": "A ordem é atribuída só a Hamã."
+  },
+  {
+   "id": "F04",
+   "cenas": [
+    "S05"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Mordecai manda dizer que talvez ela seja rainha para aquela hora.",
+   "versiculos": [
+    "Ester 4:14"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Ester 4 — Bíblia Online, ARA",
+     "url": "https://www.bibliaonline.com.br/ara/et/4",
+     "tipo": "biblia",
+     "nota": "Aviso de Mordecai, lei do cetro, jejum."
+    },
+    {
+     "titulo": "Ester 4:14 — YouVersion, ARA",
+     "url": "https://www.bible.com/pt/bible/1608/EST.4.14.ARA",
+     "tipo": "biblia",
+     "nota": "Texto inteiro do v.14."
+    }
+   ],
+   "risco": "Paráfrase soar como citação.",
+   "mitigacao": "Sem aspas e sem referência do versículo na tela."
+  },
+  {
+   "id": "F05",
+   "cenas": [
+    "S07",
+    "S08"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "No terceiro dia ela entra com trajes reais e o rei estende o cetro.",
+   "versiculos": [
+    "Ester 5:1-2"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Ester 5 — Bíblia Online, ARA",
+     "url": "https://www.bibliaonline.com.br/ara/et/5",
+     "tipo": "biblia",
+     "nota": "Terceiro dia, trajes reais, cetro."
+    },
+    {
+     "titulo": "BibleProject — Guia de Ester",
+     "url": "https://bibleproject.com/pt-br/guides/ester/",
+     "tipo": "comentario",
+     "nota": "Deus não é mencionado; contradecreto."
+    }
+   ],
+   "risco": "Dar a história como resolvida.",
+   "mitigacao": "'Naquela hora, ela foi poupada', só a entrada."
+  },
+  {
+   "id": "F06",
+   "cenas": [
+    "S09"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "No banquete, Ester revela seu povo e acusa Hamã.",
+   "versiculos": [
+    "Ester 7:3-6"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Ester 7 — Bíblia Online, ARA",
+     "url": "https://www.bibliaonline.com.br/ara/et/7",
+     "tipo": "biblia",
+     "nota": "Revelação e morte de Hamã."
+    },
+    {
+     "titulo": "BibleProject — Guia de Ester",
+     "url": "https://bibleproject.com/pt-br/guides/ester/",
+     "tipo": "comentario",
+     "nota": "Deus não é mencionado; contradecreto."
+    }
+   ],
+   "risco": "Omitir que foi o segundo banquete.",
+   "mitigacao": "'Num banquete' é verdadeiro e basta no tempo."
+  },
+  {
+   "id": "F07",
+   "cenas": [
+    "S10"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "O rei manda matar Hamã; nova ordem permite a defesa.",
+   "versiculos": [
+    "Ester 7:9-10",
+    "Ester 8:11"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Ester 7 — Bíblia Online, ARA",
+     "url": "https://www.bibliaonline.com.br/ara/et/7",
+     "tipo": "biblia",
+     "nota": "Revelação e morte de Hamã."
+    },
+    {
+     "titulo": "Ester 8 — Bíblia Online, ARA",
+     "url": "https://www.bibliaonline.com.br/ara/et/8",
+     "tipo": "biblia",
+     "nota": "Nova ordem de defesa."
+    },
+    {
+     "titulo": "BibleProject — Guia de Ester",
+     "url": "https://bibleproject.com/pt-br/guides/ester/",
+     "tipo": "comentario",
+     "nota": "Deus não é mencionado; contradecreto."
+    }
+   ],
+   "risco": "Suavizar ou detalhar violência.",
+   "mitigacao": "Diz o fato sem descrever a execução."
+  },
+  {
+   "id": "F08",
+   "cenas": [
+    "S11"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "O texto hebraico não cita o nome de Deus; o povo sobrevive.",
+   "versiculos": [
+    "Ester 9:1",
+    "Ester 9:16"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Ester 9 — Bíblia Online, ARA",
+     "url": "https://www.bibliaonline.com.br/ara/et/9",
+     "tipo": "biblia",
+     "nota": "O povo sobrevive."
+    },
+    {
+     "titulo": "GotQuestions — Livro de Ester",
+     "url": "https://www.gotquestions.org/Portugues/Livro-de-Ester.html",
+     "tipo": "comentario",
+     "nota": "Nome de Deus ausente; jejum de três dias."
+    },
+    {
+     "titulo": "Aleteia — The only book that doesn't mention God",
+     "url": "https://aleteia.org/2021/07/04/the-only-book-in-the-bible-that-doesnt-mention-god",
+     "tipo": "comentario",
+     "nota": "Acréscimos gregos nas Bíblias católicas citam Deus (aberto pelo revisor)."
+    }
+   ],
+   "risco": "Ser falso para quem lê Bíblia católica.",
+   "mitigacao": "'No texto hebraico', ajuste obrigatório do revisor."
+  }
+ ],
+ "omissoes_de_contexto": [
+  {
+   "item": "Combates do capítulo 9",
+   "decisao": "ressalvar",
+   "justificativa": "Corte por tempo; S10 já diz que houve defesa e o vídeo não afirma que foi sem luta."
+  }
+ ],
+ "cenas_hash": {
+  "S01": "2e809f4c675e60a8",
+  "S02": "01c1830a6a4a8f07",
+  "S03": "7c96eea3e0600e8b",
+  "S04": "8154ccdffd7c1397",
+  "S05": "3404c7f364ac9dea",
+  "S06": "fa5535feaf1db8d8",
+  "S07": "aaf32583b8f82095",
+  "S08": "8ea78ffa8e380eeb",
+  "S09": "b89b19a6b0b407a5",
+  "S10": "898e2ca4d5d54229",
+  "S11": "7109caaadcd5afcd",
+  "S12": "9504bde3e32ca591"
+ }
+}
