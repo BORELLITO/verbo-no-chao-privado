@@ -14,6 +14,7 @@
 - Folha com vários quadros (Bíblia Morgan): duas cenas seguidas na mesma obra com `grupo` igual; a câmera desce de uma para a outra.
 - 24/12/2026 20:28: dono aprovou o HISTÓRIAS 5 (DAVI E GOLIAS), primeiro episódio novo pela linha automática.
 - HISTÓRIAS 6 (24/12): objeto inteiriço recortado saiu com buracos; usar `cheio`. Nome atrás pode ser a coisa (A ARCA) quando a história é conhecida por ela.
+- HISTÓRIAS 8 (25/12): a abertura pode ser o animal da história (leão de perfil, `cheio`) em vez do personagem. Câmera que desce de um rosto passa com ele atrás da logo: usar um ponto do meio deslocado para o lado. Obra com licença "No restrictions" é barrada: escolher Public domain ou CC0.
 ## Pendências
 - Voz deste quadro: autorização vigente em docs/05.
 - Redes do quadro (só YouTube ou as 4): decisão do dono em aberto.
