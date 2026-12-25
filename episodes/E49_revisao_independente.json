@@ -1,0 +1,58 @@
+{
+ "episode": "E49",
+ "protocolo": "v2",
+ "roteiro_sha": "7eb374e6456ed3b4",
+ "cenas_sha": {
+  "S01": "8749edc4fc3f",
+  "S02": "2408cd1ce1f2",
+  "S03": "cd3eb0a083e5",
+  "S04": "64a3a44d0e02",
+  "S05": "1d41f0a74510",
+  "S06": "24026ac359b5",
+  "S07": "f48a6e67f5eb",
+  "S08": "840711d848c5",
+  "S09": "d3234f128e00",
+  "S10": "4ad239599a81",
+  "S11": "b1e7888f8335",
+  "S12": "9504bde3e32c"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Jonas 1:17",
+  "texto": "Deparou o SENHOR um grande peixe, para que tragasse a Jonas; e esteve Jonas três dias e três noites no ventre do peixe.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/jn/1",
+   "https://www.bible.com/pt/bible/1608/JON.1.17.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S01",
+   "texto": "Jonas fugiu de Deus e foi parar dentro de um peixe.",
+   "conferida": true
+  },
+  {
+   "cena": "S06",
+   "texto": "Jonas disse: me lancem ao mar, e o mar se acalma. Eles remaram para a terra, mas não conseguiram.",
+   "conferida": true
+  },
+  {
+   "cena": "S08",
+   "texto": "Mas Deus salvou Jonas: mandou um grande peixe, que o engoliu.",
+   "conferida": true
+  },
+  {
+   "cena": "S09",
+   "texto": "Jonas ficou ali três dias e três noites, e orou.",
+   "conferida": true
+  },
+  {
+   "cena": "S11",
+   "texto": "Deus o chamou de novo, e ele foi a Nínive. O povo creu, mudou de vida, e Deus poupou a cidade.",
+   "conferida": true
+  }
+ ],
+ "nota": "APROVADO_COM_AJUSTES: aplicada a Opcao B do revisor, palavra por palavra (S06 e S09 obrigatorios; S02, S03, S04, S08, S10, S11 recomendados) e o emoji de peixe. Leitura por trechos via ferramenta, nao pela pagina bruta."
+}
