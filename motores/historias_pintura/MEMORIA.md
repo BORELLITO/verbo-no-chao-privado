@@ -15,6 +15,7 @@
 - 24/12/2026 20:28: dono aprovou o HISTÓRIAS 5 (DAVI E GOLIAS), primeiro episódio novo pela linha automática.
 - HISTÓRIAS 6 (24/12): objeto inteiriço recortado saiu com buracos; usar `cheio`. Nome atrás pode ser a coisa (A ARCA) quando a história é conhecida por ela.
 - HISTÓRIAS 8 (25/12): a abertura pode ser o animal da história (leão de perfil, `cheio`) em vez do personagem. Câmera que desce de um rosto passa com ele atrás da logo: usar um ponto do meio deslocado para o lado. Obra com licença "No restrictions" é barrada: escolher Public domain ou CC0.
+- HISTÓRIAS 9 (25/12): personagem nu na pintura famosa (Lastman): usar só o detalhe que serve (a cabeça do peixe) com `caixa`. Nome curto atrás de figura à direita: figura menor (z .62) e baixa, para nenhuma letra sumir. Close de rosto alto: zoom a partir de 1.2 com y .28 deixa a cabeça abaixo do logo; conferir isso na prévia, antes da voz.
 ## Pendências
 - Voz deste quadro: autorização vigente em docs/05.
 - Redes do quadro (só YouTube ou as 4): decisão do dono em aberto.
