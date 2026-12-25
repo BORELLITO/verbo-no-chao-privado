@@ -7,7 +7,7 @@
 | 2 Skills | docs/skills/ (cópia; a ativa fica na conta do Claude) | implementado |
 | 3 Produção | `vnc-arte` + motor do quadro (`motores/`) | em uso (FORA 17, DORES 20) |
 | 4 Travas | testes em cada push, inclusive desenho real dos 3 motores no Chrome; motor do quadro obrigatório; repetição e montagem engessada; pré-voz; capa; áudio; licença no Commons; obra repetida | licença: testada no CI em 23/12 (runs 51340682920 e 51340887642) |
-| 5 Publicação | agentes IG/FB, navegador no YouTube/TikTok | SUSPENSA (ordem de 23/12 06:37); IG_TOKEN NÃO VERIFICADO desde a suspensão da Meta em 24/12 |
+| 5 Publicação | agentes IG/FB, navegador no YouTube/TikTok | SUSPENSA (ordem de 23/12 06:37); IG_TOKEN INVÁLIDO em 25/12 (190/467), falta chave nova |
 | 6 Prova final | sessão nova reproduz um episódio só lendo o `main` | pendente |
 
 ## Regras que precisam estar em qualquer assistente

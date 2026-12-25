@@ -1,6 +1,6 @@
 # 18 — Operação depois da produção (Drive, hospedagem, agendamento, conferência)
 
-> IG_TOKEN: renovado em 23/12, mas NÃO VERIFICADO desde a suspensão da conta em 24/12. Instagram e Facebook parados até o dono liberar (docs/01, parte 4).
+> IG_TOKEN: INVÁLIDO em 25/12 (190/467, leitura autorizada pelo dono). Instagram e Facebook parados até a chave nova (docs/01).
 
 Vale a partir de 23/12/2026. Ordem única; a produção em si está em docs/09. Nada aqui publica sem liberação explícita do dono.
 

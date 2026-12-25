@@ -21,6 +21,6 @@ Uma tarefa agendada abre uma sessão cerca de 30 min antes da hora. Nada fica ag
 5. Drive para POSTADOS (docs/18), `vnc_neutralizar`, docs/01, avisar o dono com os 4 links.
 
 ## Não verificado
-- Acesso da Meta (parado desde 24/12) e o modo `publicar` do Facebook contra a rede real.
-- Sessão agendada operando o navegador sem ninguém por perto.
+- Meta: chave INVÁLIDA em 25/12 (190/467); falta chave nova. Também sem teste: o modo `publicar` do Facebook contra a rede real.
+- Sessão agendada operando o navegador sem ninguém por perto: ensaio só de leitura marcado para 26/12 12:32 (dono, 25/12 15:52).
 - Rótulo de IA do Facebook pela web.
