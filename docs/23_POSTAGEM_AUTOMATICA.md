@@ -17,5 +17,8 @@ O arquivo tem de bater com o sha do `public_id`. Legenda digitada pelo teclado, 
 ## Depois
 Conferir nas 4: público, título e capa; `registrar <EP> <rede> publicado <link>`; Drive para POSTADOS (docs/18); docs/01; neutralizar; avisar o dono com os 4 links. Uma rede falhou = completar a mesma, nunca pular para o próximo.
 
+## Tarefas agendadas (dono, 25/12 16:36)
+Uma por vídeo, 26/12 a 14/01, 20 min antes da hora, na mesma conversa do Claude em que os arquivos estão (`/home/claude/verbo-estoque/<EP>.mp4`). Suspender a postagem = cancelar essas tarefas também. Remarcar a grade = remarcar as tarefas.
+
 ## Limites
 PC ligado, Chrome aberto com a extensão e as 4 contas logadas. Login caído, verificação de segurança ou CAPTCHA: parar e avisar; nunca digitar senha. Vídeo para Instagram e Facebook precisa estar no ambiente do Claude (os 20 restantes foram separados em 25/12 nesta sessão).

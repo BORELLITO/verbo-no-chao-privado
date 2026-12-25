@@ -43,7 +43,7 @@ Execução de cada vídeo: `data/linha/<EP>.json`. Versões antigas: na lixeira 
 
 ## 5. Decisões abertas do dono
 1. FEITO em 25/12 16:05: Meta pelo Chrome do dono, sem chave.
-2. FEITO em 25/12 16:05: postagem liberada. Falta autorizar as tarefas agendadas dos próximos dias.
+2. FEITO em 25/12 16:05: postagem liberada. Tarefas agendadas dos 20 vídeos (26/12 a 14/01) autorizadas às 16:36 e criadas (docs/23).
 3. FEITO em 25/12 15:39: HISTÓRIAS DA BÍBLIA vai nas 4 redes.
 4. Voz de HISTÓRIAS do 11 em diante (5 a 10 autorizadas em 24/12).
 5. YouTube tem 3 vídeos PRIVADOS no visual antigo (FORA 15, DORES 18, FORA 16): apagar e subir os novos.
