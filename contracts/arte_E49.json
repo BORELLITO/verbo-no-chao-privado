@@ -6,8 +6,8 @@
  "passagem_em": "S02:mandou",
  "variacao": {
   "objeto_simbolo": "o peixe: assustador na abertura, abrigo no meio, porta de saída no fim",
-  "abertura": "Jonas de olhos arregalados com o nome atrás, já no primeiro quadro; aos 2 s a câmera atravessa Jonas e dá de cara com o peixe",
-  "transicao": "a câmera atravessa Jonas, depois atravessa o peixe na palavra peixe; a luz se fecha quando ele engole Jonas e reabre na oração",
+  "abertura": "a cabeça enorme do peixe com o nome JONAS atrás",
+  "transicao": "a câmera entra no peixe na abertura; a luz se fecha quando ele engole Jonas e reabre na oração",
   "virada": "da boca do peixe para a praia escura de Doré, com Jonas já de pé"
  },
  "capa": {
@@ -133,21 +133,8 @@
     "z0": 0.62,
     "z1": 0.65,
     "passa": 540
-   },
-   "pontos": [
-    [
-     0.5,
-     0.4,
-     1.0
-    ],
-    [
-     0.5,
-     0.38,
-     1.1
-    ]
-   ]
-  },
-  "cena": "S01b"
+   }
+  }
  },
  "obras": {
   "E49-peixe": {
@@ -310,66 +297,12 @@
     0.99,
     0.7
    ]
-  },
-  "E49-fim": {
-   "fonte": "Wikimedia Commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Salvator_Rosa_-_Jonah_Preaching_to_the_People_of_Niniveh_-_KMSsp57_-_Statens_Museum_for_Kunst.jpg?width=3000",
-   "titulo": "Jonas prega ao povo de Nínive",
-   "autor": "Salvator Rosa",
-   "lic": "Public domain",
-   "caixa": [
-    0.02,
-    0.02,
-    0.98,
-    0.98
-   ],
-   "luz": [
-    0.62,
-    0.03,
-    0.7
-   ]
   }
  },
  "cenas": {
   "S01": {
    "tipo": "revelar",
-   "obra": "E49-retrato",
-   "aceso": true,
-   "titulo": "JONAS",
-   "corpo": 268,
-   "pontos": [
-    [
-     0.52,
-     0.25,
-     1.28
-    ],
-    [
-     0.52,
-     0.25,
-     1.42
-    ]
-   ],
-   "saida": "atravessar",
-   "frente": {
-    "desfoque": 14,
-    "sombra": 0.5,
-    "ancora": [
-     0.52,
-     0.25
-    ],
-    "x0": 540,
-    "x1": 540,
-    "y0": 752,
-    "y1": 760,
-    "z0": 1.02,
-    "z1": 1.24,
-    "passa": 540
-   }
-  },
-  "S01b": {
-   "tipo": "passeio",
    "obra": "E49-peixe",
-   "em": "S01:parar-0.1",
    "pontos": [
     [
      0.5,
@@ -379,10 +312,12 @@
     [
      0.5,
      0.38,
-     1.05
+     1.1
     ]
    ],
    "saida": "atravessar",
+   "titulo": "JONAS",
+   "corpo": 268,
    "frente": {
     "desfoque": 24,
     "cheio": true,
@@ -488,12 +423,12 @@
      0.55,
      0.6
     ],
-    "x0": 640,
-    "x1": 620,
-    "y0": 990,
-    "y1": 970,
-    "z0": 0.98,
-    "z1": 1.14,
+    "x0": 780,
+    "x1": 772,
+    "y0": 1085,
+    "y1": 1075,
+    "z0": 0.62,
+    "z1": 0.65,
     "passa": 540
    }
   },
@@ -682,21 +617,20 @@
   },
   "S12": {
    "tipo": "passeio",
-   "obra": "E49-fim",
+   "obra": "E49-retrato",
    "pontos": [
     [
-     0.45,
-     0.45,
-     1.35
+     0.52,
+     0.25,
+     1.75
     ],
     [
-     0.55,
-     0.26,
-     2.0
+     0.52,
+     0.25,
+     1.6
     ]
    ],
-   "saida": "fusao",
-   "suave": true
+   "saida": "fusao"
   }
  }
 }
