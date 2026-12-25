@@ -8,8 +8,8 @@ CAMPOS = {
     "fora_mesa": {
         "topo": TOPO | {"paleta", "estacoes", "versiculo", "frase_final"}, "obra": INFO | {"caixa", "apagar", "limiar", "gama"},
         "cena": {"estacao", "camera", "elementos", "sem_legenda"}, "camera": {"zoom", "giro", "foco"}, "capa_motor": {"x", "y", "w", "dx", "caixa", "rot"},
-        "elemento": {"recorte": _P | {"obra", "w", "caixa", "limiar", "apagar", "gama", "desce"}, "foto": _P | {"obra", "w", "caixa", "gama", "desce"}, "tira": _P | {"texto", "dx", "fs", "cor", "desce"},
-                     "pagina": _P | {"fs", "alt", "cena", "apos", "linhas", "marca", "marca_em", "ref", "ref_em"}, "caneta": {"e", "forma", "alvo", "de", "ate", "em", "dur", "sai"}, "etiqueta": _P | {"texto"}}},
+        "elemento": {"recorte": _P | {"obra", "w", "caixa", "limiar", "apagar", "gama", "desce"}, "foto": _P | {"obra", "w", "caixa", "gama", "desce", "som", "som_sai"}, "tira": _P | {"texto", "dx", "fs", "cor", "desce", "som", "som_sai"},
+                     "pagina": _P | {"fs", "alt", "cena", "apos", "linhas", "marca", "marca_em", "ref", "ref_em"}, "caneta": {"e", "forma", "alvo", "caixa", "de", "ate", "em", "dur", "sai"}, "etiqueta": _P | {"texto"}}},
     "dores_luz": {
         "topo": TOPO | {"luz", "amanhecer_dur"}, "obra": INFO | {"caixa"}, "capa_motor": {"cena", "ajuste"},
         "cena": {"obra", "tipo", "verso", "entra", "caixa", "gama", "claro", "margem", "limiar", "apagar", "perto", "silhueta", "macio", "prof", "fonte", "corte", "halo", "base", "larg", "ponto", "x", "x1", "y", "cx", "cy", "dx", "dy", "z0", "z1", "recuo", "raios", "contraluz"}},
