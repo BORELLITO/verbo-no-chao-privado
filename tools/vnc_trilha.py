@@ -27,7 +27,8 @@ def nota(m, p):
     """0 a 100 contra o perfil do quadro, e o que saiu do perfil."""
     n, fora = 100.0, []
     for k in ("bpm", "ataques_s", "percussao", "arco_db"):
-        a, b = p[k]; v = m[k]; d = max(a - v, v - b, 0)
+        a, b = p[k]; v = m[k] / 2 if k == "bpm" and m[k] > 130 else m[k]   # em musica lenta o medidor conta o pulso em dobro
+        v = round(v, 3); d = max(a - v, v - b, 0)
         if d: n -= min(35, 12 + 60 * d / (b - a)); fora.append(f"{k} {v} fora de {a}-{b}")
     if m["voz"] > p["voz_max"]: n -= min(30, 200 * (m["voz"] - p["voz_max"])); fora.append(f"ocupa a faixa da voz ({m['voz']})")
     if p["menor"] and not m["menor"]: n -= 15; fora.append("tom maior")
@@ -78,7 +79,11 @@ def gravar(log, root=R):
     b = ler(root / BANCO); n = 0
     for l in Path(log).read_text(encoding="utf8", errors="ignore").splitlines():
         m = re.search(r"VNC_TRILHA (\{.*\})", l)
-        if m: d = json.loads(m[1]); b["faixas"][d["slug"]]["medida"] = d["medida"]; n += 1
+        if not m: continue
+        d = json.loads(m[1]); m = d["medida"]; f = b["faixas"].get(d["slug"]); n += 1
+        if m and f: f["medida"] = d["medida"]
+    for f in b["faixas"].values():   # nota sempre recalculada com o perfil vigente
+        if f.get("medida"): f["medida"]["nota"], f["medida"]["fora"] = nota(f["medida"], b["perfis"][f["quadro"]]["medida"])
     (root / BANCO).write_text(json.dumps(b, ensure_ascii=False, indent=1) + "\n", encoding="utf8"); return n
 
 

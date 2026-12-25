@@ -43,7 +43,7 @@
     ],
     "ataques_s": [
      0.3,
-     2.8
+     4.6
     ],
     "percussao": [
      0,
@@ -249,10 +249,8 @@
     ],
     "id": "73",
     "sha256": "1235607b51e5b94d",
-    "nota": 68,
-    "fora": [
-     "bpm 143.6 fora de 70-125"
-    ]
+    "nota": 100,
+    "fora": []
    }
   },
   "minimalist-jazz": {
@@ -385,16 +383,6 @@
     "fora": []
    }
   },
-  "classical-5": {
-   "titulo": "Classical 5",
-   "quadro": "DORES",
-   "autor": "",
-   "dur": "3:36",
-   "genero": "Film Score",
-   "clima": "melancólico, esperançoso",
-   "instrumentos": "piano",
-   "etiquetas": "drama humano, documentário"
-  },
   "singing-bowl-meditation": {
    "titulo": "Singing Bowl Meditation",
    "quadro": "DORES",
@@ -403,7 +391,39 @@
    "genero": "Film Score",
    "clima": "melancólico, reflexivo",
    "instrumentos": "violão, baixo",
-   "etiquetas": "drama humano"
+   "etiquetas": "drama humano",
+   "medida": {
+    "inicio": 32.0,
+    "dur_total": 131.6,
+    "bpm": 161.5,
+    "ataques_s": 2.19,
+    "percussao": 0.029,
+    "menor": false,
+    "voz": 0.111,
+    "brilho_hz": 572,
+    "arco_db": 0.6,
+    "buraco_db": -6.5,
+    "entrada_db": -0.1,
+    "acento": null,
+    "curva": [
+     1.3,
+     1.9,
+     3.2,
+     -4.5,
+     2.7,
+     -1.9,
+     -1.4,
+     -2.1,
+     -3.7,
+     -1.5,
+     5.0,
+     -0.6
+    ],
+    "id": "18",
+    "sha256": "76fe94868149c01a",
+    "nota": 100,
+    "fora": []
+   }
   },
   "home": {
    "titulo": "Home",
@@ -413,7 +433,41 @@
    "genero": "Dream Pop",
    "clima": "melancólico, esperançoso",
    "instrumentos": "guitarra limpa, piano",
-   "etiquetas": "documentário"
+   "etiquetas": "documentário",
+   "medida": {
+    "inicio": 69.0,
+    "dur_total": 147.9,
+    "bpm": 161.5,
+    "ataques_s": 4.53,
+    "percussao": 0.3,
+    "menor": true,
+    "voz": 0.262,
+    "brilho_hz": 1556,
+    "arco_db": 1.4,
+    "buraco_db": -3.1,
+    "entrada_db": -0.2,
+    "acento": null,
+    "curva": [
+     -0.5,
+     -1.8,
+     0.5,
+     -1.2,
+     1.3,
+     -0.7,
+     -0.6,
+     -0.4,
+     0.4,
+     0.7,
+     0.5,
+     0.1
+    ],
+    "id": "5",
+    "sha256": "73f8fa95c7fa9f83",
+    "nota": 66,
+    "fora": [
+     "percussao 0.3 fora de 0-0.22"
+    ]
+   }
   },
   "loving-you-is-easy": {
    "titulo": "Loving You Is Easy",
@@ -423,7 +477,39 @@
    "genero": "Dream Pop",
    "clima": "melancólico, esperançoso",
    "instrumentos": "guitarra limpa, sintetizador",
-   "etiquetas": "documentário"
+   "etiquetas": "documentário",
+   "medida": {
+    "inicio": 37.0,
+    "dur_total": 115.9,
+    "bpm": 117.5,
+    "ataques_s": 4.56,
+    "percussao": 0.011,
+    "menor": false,
+    "voz": 0.563,
+    "brilho_hz": 1099,
+    "arco_db": 0.9,
+    "buraco_db": -4.0,
+    "entrada_db": -1.0,
+    "acento": null,
+    "curva": [
+     -0.2,
+     1.0,
+     1.6,
+     0.8,
+     -2.9,
+     -0.6,
+     -2.7,
+     2.9,
+     0.0,
+     0.9,
+     -0.2,
+     2.5
+    ],
+    "id": "1006",
+    "sha256": "dfd833c52132c156",
+    "nota": 100,
+    "fora": []
+   }
   },
   "sonor-07": {
    "titulo": "Sonor 07",
@@ -433,7 +519,41 @@
    "genero": "New Age",
    "clima": "esperançoso, reflexivo",
    "instrumentos": "violão, sintetizador",
-   "etiquetas": "documentário"
+   "etiquetas": "documentário",
+   "medida": {
+    "inicio": 37.0,
+    "dur_total": 237.9,
+    "bpm": 172.3,
+    "ataques_s": 4.92,
+    "percussao": 0.019,
+    "menor": true,
+    "voz": 0.225,
+    "brilho_hz": 507,
+    "arco_db": 1.5,
+    "buraco_db": -2.1,
+    "entrada_db": -1.6,
+    "acento": null,
+    "curva": [
+     -1.6,
+     -0.4,
+     1.0,
+     0.3,
+     0.9,
+     1.9,
+     1.6,
+     1.2,
+     1.3,
+     1.1,
+     3.9,
+     -0.4
+    ],
+    "id": "585",
+    "sha256": "698d99717772c071",
+    "nota": 84,
+    "fora": [
+     "ataques_s 4.92 fora de 0.3-4.6"
+    ]
+   }
   },
   "charlotte": {
    "titulo": "Charlotte",
@@ -443,7 +563,42 @@
    "genero": "Ambient",
    "clima": "calmo, consolador",
    "instrumentos": "guitarra limpa, piano",
-   "etiquetas": "relaxamento"
+   "etiquetas": "relaxamento",
+   "medida": {
+    "inicio": 37.0,
+    "dur_total": 225.0,
+    "bpm": 99.4,
+    "ataques_s": 2.28,
+    "percussao": 0.013,
+    "menor": false,
+    "voz": 0.53,
+    "brilho_hz": 770,
+    "arco_db": 7.8,
+    "buraco_db": -17.9,
+    "entrada_db": 3.9,
+    "acento": null,
+    "curva": [
+     6.6,
+     -19.5,
+     -2.9,
+     -1.6,
+     -17.7,
+     -19.5,
+     -0.0,
+     -6.1,
+     3.6,
+     -1.1,
+     1.6,
+     -0.8
+    ],
+    "id": "586",
+    "sha256": "58aa3c2b9c6f3619",
+    "nota": 68,
+    "fora": [
+     "arco_db 7.8 fora de -3-7",
+     "some no meio (-17.9 dB)"
+    ]
+   }
   },
   "relaxing-in-nature": {
    "titulo": "Relaxing in Nature",
@@ -453,7 +608,39 @@
    "genero": "Electronica",
    "clima": "melancólico, etéreo",
    "instrumentos": "baixo, percussão",
-   "etiquetas": "drama"
+   "etiquetas": "drama",
+   "medida": {
+    "inicio": 1.0,
+    "dur_total": 97.0,
+    "bpm": 123.0,
+    "ataques_s": 4.07,
+    "percussao": 0.219,
+    "menor": true,
+    "voz": 0.433,
+    "brilho_hz": 2303,
+    "arco_db": 1.1,
+    "buraco_db": -4.3,
+    "entrada_db": 0.2,
+    "acento": null,
+    "curva": [
+     -0.3,
+     -2.5,
+     -1.2,
+     1.6,
+     0.8,
+     0.5,
+     -1.4,
+     1.6,
+     1.6,
+     1.3,
+     2.0,
+     -0.4
+    ],
+    "id": "522",
+    "sha256": "69499048b1727e7a",
+    "nota": 100,
+    "fora": []
+   }
   },
   "finding-myself": {
    "titulo": "Finding Myself",
@@ -463,7 +650,39 @@
    "genero": "Ambient, New Age",
    "clima": "meditativo",
    "instrumentos": "sintetizador",
-   "etiquetas": "documentário"
+   "etiquetas": "documentário",
+   "medida": {
+    "inicio": 2.0,
+    "dur_total": 134.1,
+    "bpm": 143.6,
+    "ataques_s": 3.06,
+    "percussao": 0.023,
+    "menor": false,
+    "voz": 0.795,
+    "brilho_hz": 1628,
+    "arco_db": 5.4,
+    "buraco_db": -7.7,
+    "entrada_db": -0.0,
+    "acento": null,
+    "curva": [
+     -2.1,
+     -2.4,
+     -4.8,
+     -7.7,
+     -4.8,
+     -1.3,
+     -1.7,
+     -1.2,
+     0.8,
+     1.1,
+     2.2,
+     1.5
+    ],
+    "id": "993",
+    "sha256": "e60f27845f799717",
+    "nota": 100,
+    "fora": []
+   }
   },
   "epic-games": {
    "titulo": "Epic Games",
@@ -473,17 +692,39 @@
    "genero": "Film Score",
    "clima": "dramático, sério",
    "instrumentos": "metais, cordas",
-   "etiquetas": "drama, catástrofe"
-  },
-  "training": {
-   "titulo": "Training",
-   "quadro": "HDB",
-   "autor": "",
-   "dur": "1:41",
-   "genero": "Film Score",
-   "clima": "dramático, sério",
-   "instrumentos": "cordas",
-   "etiquetas": "drama, trailer"
+   "etiquetas": "drama, catástrofe",
+   "medida": {
+    "inicio": 26.0,
+    "dur_total": 98.6,
+    "bpm": 103.4,
+    "ataques_s": 2.46,
+    "percussao": 0.086,
+    "menor": true,
+    "voz": 0.477,
+    "brilho_hz": 1584,
+    "arco_db": -0.1,
+    "buraco_db": -4.0,
+    "entrada_db": 0.8,
+    "acento": null,
+    "curva": [
+     1.7,
+     0.0,
+     0.6,
+     2.2,
+     1.1,
+     2.0,
+     -0.0,
+     -0.9,
+     -1.3,
+     1.2,
+     0.5,
+     1.9
+    ],
+    "id": "76",
+    "sha256": "5ee6dea9ed1f1cd2",
+    "nota": 100,
+    "fora": []
+   }
   },
   "epical-drums-04": {
    "titulo": "Epical Drums 04",
@@ -493,7 +734,41 @@
    "genero": "Orchestral Hybrid",
    "clima": "dramático",
    "instrumentos": "metais, cordas, tambores",
-   "etiquetas": "cinema, oriente"
+   "etiquetas": "cinema, oriente",
+   "medida": {
+    "inicio": 23.0,
+    "dur_total": 121.0,
+    "bpm": 123.0,
+    "ataques_s": 6.21,
+    "percussao": 0.22,
+    "menor": false,
+    "voz": 0.234,
+    "brilho_hz": 1546,
+    "arco_db": 1.6,
+    "buraco_db": -5.7,
+    "entrada_db": 1.5,
+    "acento": null,
+    "curva": [
+     1.7,
+     -1.5,
+     -2.3,
+     1.6,
+     -1.3,
+     -0.1,
+     -1.5,
+     -0.8,
+     2.3,
+     2.6,
+     1.0,
+     0.0
+    ],
+    "id": "679",
+    "sha256": "48f5c9ec04499e9b",
+    "nota": 79,
+    "fora": [
+     "ataques_s 6.21 fora de 0.8-5.5"
+    ]
+   }
   },
   "epical-drums-05": {
    "titulo": "Epical Drums 05",
@@ -503,7 +778,41 @@
    "genero": "Orchestral Hybrid",
    "clima": "dramático",
    "instrumentos": "metais, cordas, tambores",
-   "etiquetas": "cinema"
+   "etiquetas": "cinema",
+   "medida": {
+    "inicio": 17.0,
+    "dur_total": 102.4,
+    "bpm": 152.0,
+    "ataques_s": 5.61,
+    "percussao": 0.158,
+    "menor": false,
+    "voz": 0.242,
+    "brilho_hz": 1678,
+    "arco_db": 2.1,
+    "buraco_db": -3.0,
+    "entrada_db": 0.0,
+    "acento": null,
+    "curva": [
+     -0.3,
+     0.6,
+     -1.2,
+     -0.2,
+     -0.4,
+     -2.6,
+     -0.5,
+     -0.5,
+     2.3,
+     1.5,
+     1.6,
+     0.7
+    ],
+    "id": "680",
+    "sha256": "bb2ba182bcf8ac8a",
+    "nota": 87,
+    "fora": [
+     "ataques_s 5.61 fora de 0.8-5.5"
+    ]
+   }
   },
   "indian-meditations": {
    "titulo": "Indian Meditations",
@@ -513,7 +822,41 @@
    "genero": "World, Traditional",
    "clima": "místico, melancólico",
    "instrumentos": "flauta, percussão",
-   "etiquetas": "viagem, história"
+   "etiquetas": "viagem, história",
+   "medida": {
+    "inicio": 4.0,
+    "dur_total": 168.0,
+    "bpm": 117.5,
+    "ataques_s": 1.03,
+    "percussao": 0.039,
+    "menor": true,
+    "voz": 0.933,
+    "brilho_hz": 2255,
+    "arco_db": 0.9,
+    "buraco_db": -8.3,
+    "entrada_db": 0.2,
+    "acento": null,
+    "curva": [
+     0.9,
+     -0.5,
+     0.6,
+     -1.6,
+     1.3,
+     -1.5,
+     0.5,
+     0.2,
+     1.4,
+     -0.7,
+     0.6,
+     -0.6
+    ],
+    "id": "21",
+    "sha256": "72a0641fca8f9ef7",
+    "nota": 73,
+    "fora": [
+     "ocupa a faixa da voz (0.933)"
+    ]
+   }
   },
   "between-two-evils": {
    "titulo": "Between Two Evils",
@@ -523,7 +866,39 @@
    "genero": "World",
    "clima": "insistente, sério",
    "instrumentos": "violão, tambores",
-   "etiquetas": "viagem, deserto"
+   "etiquetas": "viagem, deserto",
+   "medida": {
+    "inicio": 13.0,
+    "dur_total": 147.1,
+    "bpm": 89.1,
+    "ataques_s": 5.22,
+    "percussao": 0.407,
+    "menor": true,
+    "voz": 0.31,
+    "brilho_hz": 2684,
+    "arco_db": 1.7,
+    "buraco_db": -2.2,
+    "entrada_db": -1.7,
+    "acento": null,
+    "curva": [
+     -2.5,
+     -1.5,
+     -0.7,
+     -0.8,
+     -0.6,
+     -0.6,
+     0.6,
+     -2.1,
+     1.5,
+     0.7,
+     0.6,
+     0.7
+    ],
+    "id": "1020",
+    "sha256": "362ea4d9a55fd672",
+    "nota": 100,
+    "fora": []
+   }
   },
   "nield-grohm-hanging-1": {
    "titulo": "Nield Grohm Hanging 1",
@@ -533,7 +908,39 @@
    "genero": "World Fusion",
    "clima": "misterioso",
    "instrumentos": "harpa, percussão",
-   "etiquetas": "documentário, mistério"
+   "etiquetas": "documentário, mistério",
+   "medida": {
+    "inicio": 146.0,
+    "dur_total": 222.0,
+    "bpm": 86.1,
+    "ataques_s": 2.47,
+    "percussao": 0.05,
+    "menor": true,
+    "voz": 0.123,
+    "brilho_hz": 938,
+    "arco_db": 2.2,
+    "buraco_db": -8.2,
+    "entrada_db": -0.1,
+    "acento": null,
+    "curva": [
+     2.3,
+     5.3,
+     2.7,
+     -5.0,
+     -0.5,
+     2.1,
+     -3.0,
+     2.2,
+     2.7,
+     0.6,
+     2.7,
+     0.0
+    ],
+    "id": "538",
+    "sha256": "e4ca57d07ed67ae1",
+    "nota": 100,
+    "fora": []
+   }
   }
  }
 }

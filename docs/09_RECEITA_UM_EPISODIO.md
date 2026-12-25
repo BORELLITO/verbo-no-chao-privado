@@ -5,7 +5,7 @@
 |---|---|---|---|
 | 1 | Escolher tema (docs/13), cadastrar número e título oficial, versículo-âncora ARA (2 fontes), `episodes/<EP>.json` com 12 cenas | `python -m agents.vnc_naming doc --write` | numeração |
 | 2 | Teologia + revisão de roteiro + revisor independente (texto, direitos, decoro) com título final | agents.vnc_theology_gate, agents.vnc_script_review, agents.vnc_prevoice | selo por hash |
-| 3 | Música livre: `music_page` no config; `run/curate.json` {"episode":..,"mode":"music","nonce":..} | push | sem reuso |
+| 3 | Trilha do quadro: `python tools/vnc_trilha.py sortear <EP>` (grava `music_page` e `music_inicio`, o melhor trecho); depois `run/curate.json` {"episode":..,"mode":"music","nonce":..}. Banco baixo: `run/qa.json` {"task":"trilha","quadro":"FORA","max":8,"acento_s":2.0} e `gravar` | push | faixa do quadro, nota 70+, sem reuso |
 | 4 | `python -m agents.vnc_prevoice <EP>` até OK | local | pré-voz |
 | 5 | Plano do MOTOR do quadro em `contracts/arte_<EP>.json` (campos `motor`, `quadro`, `variacao`, `obras`, `cenas`): ler `motores/README.md` + INSTRUCOES e MEMORIA do motor | `python -m motores.travas plano contracts/arte_<EP>.json` = PLANO_OK (quadro certo, sem repetir episódio anterior, câmera e transições variadas) | licença no Commons (só links do Commons; museus: conferir à mão) |
 | 6 | Voz: 1 geração (Johnes Bittar). No config: `audio_link_file`="run/audio_link_<EP>.txt" e `audio_sha256`="PREENCHER". Depois do link, `run/ingest_voice.json` {"episode":..} | conector ElevenLabs + push; o link é temporário e o repo é público | sha |
