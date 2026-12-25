@@ -1,23 +1,4 @@
 {
- "episodio": "E50",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "e791a508fe33",
-  "quando": "2026-12-25T15:39Z",
-  "tema_informado": true
- },
- "motor": "fora_mesa",
- "cadastro": {
-  "quadro": "FORA",
-  "numero": 21,
-  "titulo": "EU E A MINHA CASA",
-  "referencia": "Josué 24:15",
-  "nota": "",
-  "atmosferas": [
-   "intimidade"
-  ],
-  "familiaridade": "HIPÓTESE editorial, sem métrica"
- },
  "cor": {
   "paleta": "cafe",
   "hex": "#4E3222",
@@ -36,7 +17,62 @@
   "justificativa": "Madeira de mesa: assunto de familia e trabalho.",
   "versao": 1
  },
+ "cadastro": {
+  "quadro": "FORA",
+  "numero": 21,
+  "titulo": "EU E A MINHA CASA",
+  "referencia": "Josué 24:15",
+  "nota": "",
+  "atmosferas": [
+   "intimidade"
+  ],
+  "familiaridade": "HIPÓTESE editorial, sem métrica"
+ },
+ "solicitacao": {
+  "id": "e791a508fe33",
+  "quando": "2026-12-25T15:39Z",
+  "tema_informado": true
+ },
+ "episodio": "E50",
+ "nome": "FORA DO CONTEXTO 21 — “EU E A MINHA CASA”: PROMESSA OU ESCOLHA?",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
  "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "51811434418",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "d3e98f59c5a7ec63e16ec85d5bf7249d987919546de47889c6c8a0fb468bba1e",
+  "voz": "79e766e03f5556ccc031e4bf9f1d24ea5a862fcb7f2a44e5b297d9a9c142170a",
+  "plano": "4d654df9093a045dcf7e3e49710a8dcdf0d35d13f22175966be2e0cf7f9d8fbf",
+  "capa": "43be863f232772de3ed527d18887b23663f4a73168fbd1a16271bf7fdf450368"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "fora_mesa": 8,
+  "commit": "c12239cbeb70"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "51811434418",
+   "quando": "2026-12-25T16:17Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "51811434418",
+   "quando": "2026-12-25T16:17Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "51811434418",
+   "quando": "2026-12-25T16:17Z"
+  }
+ },
+ "quando": "2026-12-25T16:17Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
