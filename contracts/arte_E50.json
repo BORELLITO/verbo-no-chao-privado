@@ -1,0 +1,881 @@
+{
+ "episode": "E50",
+ "motor": "fora_mesa",
+ "paleta": "cafe",
+ "quadro": "FORA DO CONTEXTO",
+ "versiculo": "Escolhei, hoje, a quem sirvais (...) Eu e a minha casa serviremos ao Senhor.",
+ "frase_final": "EU E A MINHA CASA SERVIREMOS AO SENHOR",
+ "variacao": {
+  "objeto_simbolo": "a mesa cheia da família, que no fim vira a mesa de uma idosa sozinha em oração",
+  "abertura": "família inteira à mesa com EU E A MINHA CASA; aos 2 s a mesa some e ficam duas mulheres de olhar preocupado",
+  "transicao": "a câmera dá a volta completa em torno da casa, no sentido do relógio, e só no fim entra de novo pela porta",
+  "virada": "a palavra PROMESSA cai e a frase popular, que parava no meio, ganha o verbo que faltava: SERVIREMOS AO SENHOR"
+ },
+ "estacoes": {
+  "A": [
+   1,
+   1
+  ],
+  "B": [
+   1,
+   0
+  ],
+  "C": [
+   2,
+   0
+  ],
+  "D": [
+   3,
+   0
+  ],
+  "E": [
+   3,
+   1
+  ],
+  "F": [
+   3,
+   2
+  ],
+  "G": [
+   2,
+   2
+  ],
+  "H": [
+   1,
+   2
+  ],
+  "I": [
+   0,
+   2
+  ],
+  "J": [
+   0,
+   1
+  ]
+ },
+ "capa": {
+  "top": "E50-mesa"
+ },
+ "capa_motor": {
+  "x": 110,
+  "w": 860,
+  "y": 420,
+  "dx": [
+   0,
+   0,
+   0
+  ]
+ },
+ "obras": {
+  "E50-mesa": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Welvarende_calvinistische_familie_Familieportret%2C_SK-A-4469.jpg?width=3000",
+   "titulo": "Família à mesa",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.07,
+    0.1,
+    0.97,
+    0.93
+   ]
+  },
+  "E50-maes": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Two_heads_of_old_women%2C_mother_and_daughter_%28unknown_date%29%2C_by_Guillaume_Bodinier.jpg?width=3000",
+   "titulo": "Duas mulheres, mãe e filha",
+   "autor": "Guillaume Bodinier",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.0,
+    0.98,
+    0.98
+   ]
+  },
+  "E50-josue": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Collection_Motais_de_Narbonne_-_Josu%C3%A9_arr%C3%A8te_la_course_du_soleil_-_Carlo_Maratta.jpg?width=3000",
+   "titulo": "Josué",
+   "autor": "Carlo Maratta",
+   "lic": "Public domain",
+   "caixa": [
+    0.18,
+    0.02,
+    0.95,
+    0.56
+   ]
+  },
+  "E50-povo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jozua_beveelt_de_zon_en_de_maan_stil_te_staan%2C_RP-P-OB-45.318.jpg?width=3000",
+   "titulo": "Josué diante de Israel (gravura)",
+   "autor": "Jan Luyken (Rijksmuseum)",
+   "lic": "CC0",
+   "caixa": [
+    0.3,
+    0.36,
+    0.97,
+    0.88
+   ]
+  },
+  "E50-idolo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adoration_of_the_Golden_Calf--engraving_by_Jean-Baptiste_de_Poilly_after_a_painting_by_Nicolas_Poussin.jpg?width=3000",
+   "titulo": "Adoração do bezerro de ouro (gravura)",
+   "autor": "Jean-Baptiste de Poilly",
+   "lic": "Public domain",
+   "caixa": [
+    0.08,
+    0.12,
+    0.92,
+    0.85
+   ]
+  },
+  "E50-chefe": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jozua_beveelt_de_zon_en_maan_om_stil_te_staan%2C_RP-P-OB-45.833.jpg?width=3000",
+   "titulo": "Josué e seus homens (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.02,
+    0.1,
+    0.52,
+    0.72
+   ]
+  },
+  "E50-maos": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht_D%C3%BCrer_-_Praying_Hands%2C_1508_-_Google_Art_Project_%28cropped_4x5%29.jpg?width=3000",
+   "titulo": "Mãos em oração",
+   "autor": "Albrecht Dürer",
+   "lic": "Public domain",
+   "caixa": [
+    0.03,
+    0.0,
+    0.97,
+    0.9
+   ]
+  },
+  "E50-casa": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A_Korzukhin_42.jpg?width=3000",
+   "titulo": "Antes da despedida",
+   "autor": "Alexei Korzukhin",
+   "lic": "Public domain",
+   "caixa": [
+    0.17,
+    0.12,
+    0.86,
+    0.93
+   ]
+  },
+  "E50-partida": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraham_Solomon_-_Second_Class_-_The_Parting._%22Thus_part_we_rich_in_sorrow%2C_parting_poor.%22_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "A despedida",
+   "autor": "Abraham Solomon",
+   "lic": "Public domain",
+   "caixa": [
+    0.2,
+    0.12,
+    0.8,
+    0.82
+   ]
+  },
+  "E50-ensina": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Philippe_Mercier_-_The_Bible_Lesson%2C_or_L%27instruction_Maternelle.jpg?width=3000",
+   "titulo": "A lição da Bíblia",
+   "autor": "Philippe Mercier",
+   "lic": "Public domain",
+   "caixa": [
+    0.1,
+    0.05,
+    0.98,
+    0.98
+   ]
+  },
+  "E50-porta": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Hols%C3%B8e_-_Interi%C3%B8r_med_syende_kvinde_ved_vinduet_og_en_%C3%A5ben_d%C3%B8r.png?width=3000",
+   "titulo": "Interior com porta aberta",
+   "autor": "Carl Holsøe",
+   "lic": "Public domain",
+   "caixa": [
+    0.22,
+    0.25,
+    0.98,
+    0.97
+   ]
+  },
+  "E50-ora": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolaes_Maes_-_Oude_vrouw_in_gebed.jpg?width=3000",
+   "titulo": "Oração de uma idosa",
+   "autor": "Nicolaes Maes",
+   "lic": "Public domain",
+   "caixa": [
+    0.1,
+    0.12,
+    0.95,
+    0.78
+   ]
+  }
+ },
+ "cenas": {
+  "S01": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.1,
+     1.1
+    ],
+    "giro": 1,
+    "foco": [
+     {
+      "em": "S01",
+      "x": 540,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.75
+     },
+     {
+      "em": "S01:quem-0.4",
+      "x": 540,
+      "y": 830,
+      "z": 1.05,
+      "dur": 3.4
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E50-mesa",
+     "x": 110,
+     "y": 410,
+     "w": 860,
+     "rot": -1.0,
+     "em": "S01",
+     "de": "cima",
+     "sai": "S01:quem-0.42",
+     "som_sai": 0.75
+    },
+    {
+     "e": "tira",
+     "id": "a1",
+     "texto": "EU E A",
+     "y": 716,
+     "em": "S01-0.5",
+     "rot": -1.5,
+     "fs": 100,
+     "sai": "S12-0.05",
+     "x": 62
+    },
+    {
+     "e": "tira",
+     "id": "a2",
+     "texto": "MINHA CASA",
+     "y": 832,
+     "em": "S01-0.5",
+     "rot": 1.2,
+     "fs": 104,
+     "sai": "S12-0.05",
+     "x": 51
+    },
+    {
+     "e": "tira",
+     "id": "a0",
+     "texto": "PROMESSA OU ESCOLHA?",
+     "y": 960,
+     "em": "S01+0.45",
+     "rot": -1.4,
+     "fs": 54,
+     "cor": "laranja",
+     "de": "esq",
+     "sai": "S01:quem-0.36",
+     "som": 1.8,
+     "x": 26
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "a0",
+     "em": "S01+1.0",
+     "dur": 0.45,
+     "sai": "S01:quem-0.38"
+    },
+    {
+     "e": "foto",
+     "obra": "E50-maes",
+     "x": 110,
+     "y": 402,
+     "w": 860,
+     "rot": 1.2,
+     "em": "S01:quem-0.4",
+     "de": "dir",
+     "som": 2.6,
+     "sai": "S12-0.1"
+    },
+    {
+     "e": "tira",
+     "id": "a7",
+     "texto": "AINDA NÃO CRÊ?",
+     "y": 960,
+     "em": "S01:ainda-0.2",
+     "rot": 1.4,
+     "fs": 82,
+     "cor": "laranja",
+     "sai": "S02:promessa-0.3",
+     "som": 1.5,
+     "x": 29
+    }
+   ]
+  },
+  "S02": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "giro": -0.8
+   },
+   "elementos": [
+    {
+     "e": "tira",
+     "id": "a3",
+     "texto": "PROMESSA",
+     "y": 960,
+     "em": "S02:promessa-0.1",
+     "rot": -1.4,
+     "fs": 92,
+     "sai": "S12-0.05",
+     "x": 129
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "a3",
+     "em": "S02:família",
+     "dur": 0.6,
+     "sai": "S12-0.25"
+    }
+   ]
+  },
+  "S03": {
+   "estacao": "B",
+   "camera": {
+    "zoom": [
+     0.98,
+     1.03
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E50-josue",
+     "x": 130,
+     "y": 398,
+     "w": 820,
+     "rot": 1.1,
+     "em": "S03-0.4",
+     "de": "cima",
+     "sai": "S03:Eu-0.45"
+    },
+    {
+     "e": "etiqueta",
+     "texto": "JOSUÉ 24:15",
+     "x": 600,
+     "y": 430,
+     "em": "S03:versículo",
+     "rot": 1.3,
+     "z": 70,
+     "sai": "S03:Eu-0.4"
+    },
+    {
+     "e": "tira",
+     "id": "b1",
+     "texto": "ESCOLHEI, HOJE,",
+     "y": 856,
+     "em": "S03:Escolhei-0.15",
+     "rot": -1.4,
+     "fs": 81,
+     "de": "dir",
+     "sai": "S03:Eu-0.4",
+     "x": 23
+    },
+    {
+     "e": "tira",
+     "id": "b2",
+     "texto": "A QUEM SIRVAIS",
+     "y": 984,
+     "em": "S03:quem-0.1",
+     "rot": 1.2,
+     "fs": 84,
+     "cor": "laranja",
+     "de": "esq",
+     "sai": "S03:Eu-0.4",
+     "x": 34
+    },
+    {
+     "e": "pagina",
+     "cena": "S03",
+     "apos": 14,
+     "ref": "JOSUÉ 24:15",
+     "ref_em": "S03:Eu-0.1",
+     "linhas": [
+      3,
+      2,
+      1,
+      2
+     ],
+     "marca": [
+      5,
+      7
+     ],
+     "marca_em": "S03:serviremos",
+     "y": 340,
+     "alt": 780,
+     "fs": 112,
+     "em": "S03:Eu-0.4",
+     "de": "cima"
+    }
+   ]
+  },
+  "S04": {
+   "estacao": "C",
+   "camera": {
+    "zoom": [
+     1.04,
+     0.98
+    ],
+    "giro": 1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E50-povo",
+     "x": 120,
+     "y": 400,
+     "w": 840,
+     "rot": -1.1,
+     "em": "S04-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "c1",
+     "texto": "JOSUÉ, JÁ IDOSO",
+     "y": 860,
+     "em": "S04:Josué",
+     "rot": -1.4,
+     "fs": 80,
+     "x": 26
+    },
+    {
+     "e": "tira",
+     "id": "c2",
+     "texto": "UMA DECISÃO SÉRIA",
+     "y": 992,
+     "em": "S04:para-0.1",
+     "rot": 1.3,
+     "fs": 67,
+     "cor": "laranja",
+     "x": 31
+    }
+   ]
+  },
+  "S05": {
+   "estacao": "D",
+   "camera": {
+    "zoom": [
+     0.97,
+     1.06
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E50-idolo",
+     "x": 90,
+     "y": 402,
+     "w": 900,
+     "rot": 1.1,
+     "em": "S05-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "d1",
+     "texto": "OUTROS DEUSES",
+     "y": 864,
+     "em": "S05:outros-0.2",
+     "rot": 1.4,
+     "fs": 82,
+     "x": 24
+    },
+    {
+     "e": "caneta",
+     "forma": "x",
+     "alvo": "d1",
+     "em": "S05:eles+0.1",
+     "dur": 0.5
+    },
+    {
+     "e": "tira",
+     "id": "d2",
+     "texto": "A ESCOLHA",
+     "y": 974,
+     "em": "S05:escolha-0.4",
+     "rot": -1.3,
+     "fs": 100,
+     "cor": "laranja",
+     "x": 122
+    }
+   ]
+  },
+  "S06": {
+   "estacao": "E",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "giro": 1.1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E50-chefe",
+     "x": 130,
+     "y": 398,
+     "w": 820,
+     "rot": -1.2,
+     "em": "S06-0.4",
+     "de": "baixo"
+    },
+    {
+     "e": "tira",
+     "id": "e1",
+     "texto": "ANTES DA RESPOSTA",
+     "y": 866,
+     "em": "S06:antes",
+     "rot": -1.4,
+     "fs": 66,
+     "de": "dir",
+     "x": 28
+    },
+    {
+     "e": "tira",
+     "id": "e2",
+     "texto": "DEU A SUA",
+     "y": 974,
+     "em": "S06:deu-0.1",
+     "rot": 1.4,
+     "fs": 100,
+     "cor": "laranja",
+     "de": "esq",
+     "x": 154
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "e2",
+     "em": "S06:eu",
+     "dur": 0.6
+    }
+   ]
+  },
+  "S07": {
+   "estacao": "F",
+   "camera": {
+    "zoom": [
+     1.05,
+     0.98
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E50-maos",
+     "x": 190,
+     "y": 398,
+     "w": 700,
+     "rot": 1,
+     "em": "S07-0.4",
+     "de": "baixo"
+    },
+    {
+     "e": "tira",
+     "id": "f1",
+     "texto": "COMPROMISSO COM DEUS",
+     "y": 872,
+     "em": "S07:compromisso-0.1",
+     "rot": -1.3,
+     "fs": 53,
+     "cor": "laranja",
+     "de": "esq",
+     "x": 28
+    },
+    {
+     "e": "tira",
+     "id": "f2",
+     "texto": "PROMESSA",
+     "y": 984,
+     "em": "S07:promessa-0.3",
+     "rot": 1.5,
+     "fs": 92,
+     "de": "dir",
+     "x": 186
+    },
+    {
+     "e": "caneta",
+     "forma": "x",
+     "alvo": "f2",
+     "em": "S07:sobre",
+     "dur": 0.5
+    }
+   ]
+  },
+  "S08": {
+   "estacao": "G",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "giro": 1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E50-casa",
+     "x": 130,
+     "y": 398,
+     "w": 820,
+     "rot": -1,
+     "em": "S08-0.4",
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "g1",
+     "texto": "FÉ NÃO SE FORÇA",
+     "y": 980,
+     "em": "S08-0.05",
+     "rot": -1.3,
+     "fs": 78,
+     "cor": "laranja",
+     "de": "dir",
+     "x": 23
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "g1",
+     "em": "S08:nem",
+     "dur": 0.5
+    }
+   ]
+  },
+  "S09": {
+   "estacao": "H",
+   "camera": {
+    "zoom": [
+     0.97,
+     1.05
+    ],
+    "giro": -0.8
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E50-partida",
+     "x": 100,
+     "y": 402,
+     "w": 880,
+     "rot": 1.2,
+     "em": "S09-0.4",
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "h1",
+     "texto": "NÃO ACUSA VOCÊ",
+     "y": 984,
+     "em": "S09:não-0.35",
+     "rot": -1.3,
+     "fs": 78,
+     "cor": "laranja",
+     "de": "dir",
+     "x": 28
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "h1",
+     "em": "S09:você-0.1",
+     "dur": 0.6
+    }
+   ]
+  },
+  "S10": {
+   "estacao": "I",
+   "camera": {
+    "zoom": [
+     1.05,
+     0.99
+    ],
+    "giro": 1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E50-ensina",
+     "x": 130,
+     "y": 398,
+     "w": 820,
+     "rot": -1.1,
+     "em": "S10-0.4",
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "i1",
+     "texto": "SERVIR",
+     "y": 796,
+     "em": "S10:servir-0.1",
+     "rot": 1.5,
+     "fs": 86,
+     "de": "dir",
+     "x": 22
+    },
+    {
+     "e": "tira",
+     "id": "i2",
+     "texto": "AMAR",
+     "y": 900,
+     "em": "S10:amar-0.1",
+     "rot": -1.4,
+     "fs": 86,
+     "de": "dir",
+     "x": 236
+    },
+    {
+     "e": "tira",
+     "id": "i3",
+     "texto": "DAR EXEMPLO",
+     "y": 995,
+     "em": "S10:dar-0.15",
+     "rot": 1.2,
+     "fs": 84,
+     "cor": "laranja",
+     "de": "dir",
+     "x": 103
+    }
+   ]
+  },
+  "S11": {
+   "estacao": "J",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E50-porta",
+     "x": 180,
+     "y": 398,
+     "w": 720,
+     "rot": 1.0,
+     "em": "S11-0.4",
+     "de": "cima"
+    },
+    {
+     "e": "tira",
+     "id": "j1",
+     "texto": "CONTINUE ORANDO",
+     "y": 870,
+     "em": "S11:Continue",
+     "rot": 1.4,
+     "fs": 70,
+     "x": 25
+    },
+    {
+     "e": "tira",
+     "id": "j2",
+     "texto": "A PORTA ABERTA",
+     "y": 999,
+     "em": "S11:deixe",
+     "rot": -1.2,
+     "fs": 81,
+     "cor": "laranja",
+     "x": 28
+    }
+   ]
+  },
+  "S12": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.03,
+     0.98
+    ],
+    "giro": 0.8
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E50-ora",
+     "x": 160,
+     "y": 398,
+     "w": 760,
+     "rot": -1.1,
+     "em": "S12+0.05",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "a5",
+     "texto": "EU E A MINHA CASA",
+     "y": 872,
+     "em": "S12:Quem+0.15",
+     "rot": -1.3,
+     "fs": 70,
+     "de": "esq",
+     "x": 25
+    },
+    {
+     "e": "tira",
+     "id": "a6",
+     "texto": "SERVIREMOS AO SENHOR",
+     "y": 1000,
+     "em": "S12:casa-0.1",
+     "rot": 1.2,
+     "fs": 54,
+     "cor": "laranja",
+     "de": "dir",
+     "som": 1.6,
+     "x": 32
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "a6",
+     "em": "S12:oração",
+     "dur": 0.8
+    }
+   ]
+  }
+ }
+}
