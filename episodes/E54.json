@@ -1,0 +1,234 @@
+{
+ "id": "E54",
+ "number": 25,
+ "title_lines": [
+  "Confia",
+  "no",
+  "Senhor"
+ ],
+ "reference": "Provérbios 3:5-6",
+ "timing": "whisper",
+ "music_page": "https://mixkit.co/free-stock-music/finding-myself/",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Compartilhe com alguém\\Nque precisa decidir algo."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "E quando você não entende o que Deus está fazendo?",
+  "resumo": "Em Provérbios 3:5-6, confiar em Deus é não se apoiar só no próprio entendimento.",
+  "ponte": "Provérbios 3:5-6 não manda parar de pensar, nem promete estrada sem pedra. Chama a gente a não se apoiar só em si.",
+  "pergunta": "O que você ainda não entende e quer entregar a Deus?",
+  "chamada": "Compartilhe com alguém que está para tomar uma decisão.",
+  "hashtags": [
+   "#doresdavida",
+   "#proverbios3",
+   "#palavradedeus",
+   "#fé"
+  ],
+  "emoji": "🙏"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e54_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E54.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Provérbios 3:5-6",
+  "texto": "Confia no Senhor de todo o teu coração e não te estribes no teu próprio entendimento. Reconhece-o em todos os teus caminhos, e ele endireitará as tuas veredas.",
+  "traducao": "ARA"
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "E quando você não entende o que Deus está fazendo?",
+   "visual": {
+    "meaning": "não entender",
+    "meaning_en": "não entender",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Tem noite em que a gente refaz as contas, e nada fecha.",
+   "visual": {
+    "meaning": "noite",
+    "meaning_en": "noite",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Provérbios três, versículos cinco e seis: Confia no Senhor de todo o teu coração e não te estribes no teu próprio entendimento. Reconhece-o em todos os teus caminhos, e ele endireitará as tuas veredas.",
+   "visual": {
+    "meaning": "caminho",
+    "meaning_en": "caminho",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Estribar-se é se apoiar, como quem se firma num cajado.",
+   "visual": {
+    "meaning": "cajado",
+    "meaning_en": "cajado",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "O texto não manda parar de pensar. Manda não se apoiar só em si.",
+   "visual": {
+    "meaning": "pensar",
+    "meaning_en": "pensar",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "É conselho de pai para filho.",
+   "visual": {
+    "meaning": "pai e filho",
+    "meaning_en": "pai e filho",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "application",
+   "text": "Talvez o caminho ainda tenha pedra. Mas você não anda sem direção.",
+   "visual": {
+    "meaning": "pedra no caminho",
+    "meaning_en": "pedra no caminho",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "application",
+   "text": "Reconhecer Deus é contar com ele antes de decidir.",
+   "visual": {
+    "meaning": "contar com Deus",
+    "meaning_en": "contar com Deus",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Conte a ele o que você não entende, do seu jeito.",
+   "visual": {
+    "meaning": "oração",
+    "meaning_en": "oração",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Senhor, eu não entendo tudo. Segura a minha mão.",
+   "visual": {
+    "meaning": "mão",
+    "meaning_en": "mão",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Ouça também gente sábia, que quer o seu bem.",
+   "visual": {
+    "meaning": "conselho",
+    "meaning_en": "conselho",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Você não precisa ver a estrada inteira para dar o próximo passo.",
+   "visual": {
+    "meaning": "estrada",
+    "meaning_en": "estrada",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER",
+ "music_inicio": 2.0
+}
