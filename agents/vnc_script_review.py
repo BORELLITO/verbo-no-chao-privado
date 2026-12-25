@@ -28,7 +28,7 @@ FORBIDDEN = [
     (r"\b(milagre|milagres|milagroso)\b", "promessa/ideia milagrosa"), (r"\bgarant\w+", "garantia"), (r"\bcertamente (vai|ira|irá)", "certeza de resultado"),
     (r"\bdeus (vai|ira|irá) (resolver|curar|abrir|mudar|dar|libertar|restaurar)", "promessa de intervencao especifica"), (r"\bvoce (vai|ira|irá) (vencer|prosperar|receber|ser curad)", "promessa a pessoa"),
     (r"\b(prosperidade|enriquec|riqueza|dinheiro|bençao financeira|bencao financeira)", "prosperidade/dinheiro"), (r"\b(decrete|declare|reivindique|determine) (a|sua|vitoria|bencao)", "teologia da prosperidade"),
-    (r"\b(cura|curado|curada)\b", "promessa de cura"), (r"\b(culpa sua|voce e culpado|falta de fe)\b", "culpabilizacao"), (r"\b(partido|eleicao|presidente|esquerda|direita|bolsonaro|lula)\b", "politica partidaria"),
+    (r"\b(cura|curado|curada)\b", "promessa de cura"), (r"\b(culpa sua|voce e culpado|falta de fe)\b", "culpabilizacao"), (r"\b(partido|eleicao|presidente|(?<!mao )esquerda|(?<!mao )direita|bolsonaro|lula)\b", "politica partidaria"),
     (r"\b(compartilhe|marque \d+ pessoas|ou vai)\b.*\b(azar|maldicao)\b", "chantagem espiritual"), (r"\bdeixe de (tomar|usar) (remedio|medicamento)", "risco medico"),
 ]
 WARN = {"VISUAL"}
