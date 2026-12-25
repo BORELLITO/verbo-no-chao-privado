@@ -23,6 +23,8 @@ class Postar(unittest.TestCase):
         self.abre(meta=False); self.assertRaisesRegex(P.Trava, "META", self.arm); self.abre(); self.g["liberacao"]["frase"] = " "; self.salva(); self.assertRaisesRegex(P.Trava, "SUSPENSA", self.arm)
     def test_os_21_videos_tem_conteudo_pronto(self):
         for x in self.I: self.assertEqual(P.conteudo(x["id"], self.r), [], x)
+    def test_legenda_sem_convite_nao_passa(self):
+        ep = self.I[1]["id"]; f = self.r / f"episodes/{ep}.json"; c = json.loads(f.read_text()); c["posting"].pop("convite_redes"); P.gravar(f, c); self.assertIn("convite", " ".join(P.conteudo(ep, self.r)))
     def test_ordem_e_horario(self):
         self.abre(); self.assertRaisesRegex(P.Trava, "fora de ordem", self.arm, self.I[1]["id"]); self.assertRaisesRegex(P.Trava, "cedo", self.arm, None, self.h - dt.timedelta(hours=2)); self.assertRaisesRegex(P.Trava, "passou", self.arm, None, self.h + dt.timedelta(hours=2)); self.assertEqual(self.arm(), ["facebook", "instagram"])
     def test_so_conta_postado_com_as_4_e_nao_repete(self):

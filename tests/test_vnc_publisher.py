@@ -2,6 +2,7 @@ import datetime as dt
 import json, re, subprocess, sys, tempfile, unittest
 from zoneinfo import ZoneInfo
 from pathlib import Path
+from agents.vnc_pipeline_gate import convite_redes
 R = Path(__file__).resolve().parent.parent
 PK = R / "publicacao/pacote_v1.json"; REG = R / "contracts/vnc_publicados_v1.json"; NUM = R / "contracts/vnc_numeracao_v1.json"
 TODAY = dt.datetime.now(ZoneInfo("America/Sao_Paulo")).date()
