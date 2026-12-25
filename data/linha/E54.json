@@ -1,12 +1,4 @@
 {
- "episodio": "E54",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "estoque-20261225-1811",
-  "quando": "2026-12-25T21:12Z",
-  "tema_informado": false
- },
- "motor": "dores_luz",
  "cadastro": {
   "quadro": "DORES",
   "numero": 25,
@@ -18,7 +10,51 @@
   ],
   "familiaridade": "HIPÓTESE editorial, sem métrica"
  },
+ "solicitacao": {
+  "id": "estoque-20261225-1811",
+  "quando": "2026-12-25T21:12Z",
+  "tema_informado": false
+ },
+ "episodio": "E54",
+ "nome": "DORES DA VIDA 25 — CONFIA NO SENHOR",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
  "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "51853746636",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "164e1c187705bacc2252f77f8a92325ac4acadc634ab05e8d81701206b290372",
+  "voz": "ef4eccf40737a4580801b807d64e4c392cdfbdb7db224f2570aadebb75b76dcf",
+  "plano": "2ea5bbed791a0457a28bef92887ae545ce75233e9de3db7dcca0b62d53e80900",
+  "capa": "18ad33c456e6a12d30cfbb4f06081311e312d9ffd4b976e270797cc922e1c7d9"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "dores_luz": 13,
+  "commit": "e4afa0a212eb"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "51853746636",
+   "quando": "2026-12-25T22:15Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "51853746636",
+   "quando": "2026-12-25T22:15Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "51853746636",
+   "quando": "2026-12-25T22:15Z"
+  }
+ },
+ "quando": "2026-12-25T22:15Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
