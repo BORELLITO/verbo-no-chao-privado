@@ -1,0 +1,63 @@
+{
+ "episode": "E52",
+ "protocolo": "v2",
+ "roteiro_sha": "a7ad10c2eba10c37",
+ "cenas_sha": {
+  "S01": "cebb9df10d9e",
+  "S02": "dfca8e5fa963",
+  "S03": "4ca0ca258faf",
+  "S04": "46be3a61002f",
+  "S05": "c55421b6c0c0",
+  "S06": "c12af1637a7c",
+  "S07": "e462c5283e0e",
+  "S08": "476f80820edc",
+  "S09": "b0eda1222cae",
+  "S10": "d644bd0c98c2",
+  "S11": "4a1e99f0cb88",
+  "S12": "9504bde3e32c"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Lucas 15:20",
+  "texto": "E, levantando-se, foi para seu pai. Vinha ele ainda longe, quando seu pai o avistou, e, compadecido dele, correndo, o abraçou, e beijou.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/lc/15",
+   "https://www.bible.com/pt/bible/1608/LUK.15.20.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S01",
+   "texto": "Um filho pediu a herança com o pai ainda vivo.",
+   "conferida": true
+  },
+  {
+   "cena": "S06",
+   "texto": "Caiu em si: na casa do pai sobrava pão, e ele ali com fome.",
+   "conferida": true
+  },
+  {
+   "cena": "S08",
+   "texto": "O filho ainda estava longe quando o pai o viu, teve compaixão, correu e o abraçou.",
+   "conferida": true
+  },
+  {
+   "cena": "S09",
+   "texto": "O filho disse: pequei, já não mereço ser chamado de filho.",
+   "conferida": true
+  },
+  {
+   "cena": "S10",
+   "texto": "Mas o pai mandou trazer a melhor roupa, anel e sandálias, e fez festa: o perdido foi achado.",
+   "conferida": true
+  },
+  {
+   "cena": "S11",
+   "texto": "O irmão mais velho não quis entrar, e o pai saiu para chamá-lo também.",
+   "conferida": true
+  }
+ ],
+ "nota": "APROVADO_COM_AJUSTES: aplicado o roteiro resultante do revisor, palavra por palavra (contagem, S06 e S08 obrigatorios; S02, S03, S09, S10 recomendados) e a parabola citada no texto da postagem. Leitura por trechos via ferramenta, nao pela pagina bruta."
+}
