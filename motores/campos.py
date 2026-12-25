@@ -12,7 +12,7 @@ CAMPOS = {
                      "pagina": _P | {"fs", "alt", "cena", "apos", "linhas", "marca", "marca_em", "ref", "ref_em"}, "caneta": {"e", "forma", "alvo", "caixa", "de", "ate", "em", "dur", "sai"}, "etiqueta": _P | {"texto"}}},
     "dores_luz": {
         "topo": TOPO | {"luz", "amanhecer_dur"}, "obra": INFO | {"caixa"}, "capa_motor": {"cena", "ajuste"},
-        "cena": {"obra", "tipo", "verso", "entra", "caixa", "gama", "claro", "margem", "limiar", "apagar", "perto", "silhueta", "macio", "prof", "fonte", "corte", "halo", "base", "larg", "ponto", "x", "x1", "y", "cx", "cy", "dx", "dy", "z0", "z1", "recuo", "raios", "contraluz"}},
+        "cena": {"obra", "tipo", "verso", "entra", "em", "aceso", "caixa", "gama", "claro", "margem", "limiar", "apagar", "perto", "silhueta", "macio", "prof", "fonte", "corte", "halo", "base", "larg", "ponto", "x", "x1", "y", "cx", "cy", "dx", "dy", "z0", "z1", "recuo", "raios", "contraluz"}},
     "historias_pintura": {
         "topo": TOPO | {"passagem", "passagem_em", "selo_ate"}, "obra": INFO | {"caixa", "luz"}, "capa_motor": {"cena", "ajuste", "linhas"},
         "cena": {"obra", "tipo", "titulo", "corpo", "pontos", "suave", "saida", "frente", "foco", "fogo", "galo", "galo_vol", "harpa", "verso", "caixa", "sx", "sy", "grupo"}}}   # grupo: cenas seguidas dentro da MESMA obra (lido pela trava de repeticao)

@@ -27,3 +27,9 @@ class Trava(unittest.TestCase):
         s.assertTrue(s._c("E48", "we-ll-be-okay", 0)); s.assertTrue(s._c("E48", "epic-games", 26.0))   # refeito: fora do banco e quadro errado
         s.assertEqual(s._c("E48", "finding-myself", 2.0), [])
     def test_aprovado_do_dia_25_continua_valendo(s): s.assertEqual(s._c("E47", "fallen-asper", 94.97), [])
+
+
+class Nome(unittest.TestCase):
+    def test_nome_da_faixa_nao_constrange_o_canal(s):
+        ruim = ("meditation", "yoga", "buddha", "zen", "horror", "vampire", "halloween", "sexy", "devil", "acid", "ganja", "kill")
+        s.assertEqual([f["titulo"] for f in T.ler(T.R / T.BANCO)["faixas"].values() if any(r in f["titulo"].lower() for r in ruim)], [])

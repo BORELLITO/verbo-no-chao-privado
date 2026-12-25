@@ -411,6 +411,8 @@ def _make_cues(words: list[dict[str, Any]],
             c = dp[i] + _segment_cost(group)
             if group[-1]["end"] - group[0]["start"] < MIN_CUE_DURATION:
                 c += 500          # legenda-relampago: juntar com a vizinha antes de aceitar (DORES 23)
+            if i == 0 and j < n and group[-1]["end"] - group[0]["start"] < .9:
+                c += 400          # a 1a legenda e o gancho de quem ve sem som: tem de dar para ler (25/12/2026)
             if c < dp[j]:
                 dp[j] = c; back[j] = i
     check(dp[n] < INF, "caption:cannot_fit_single_word")
