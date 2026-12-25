@@ -1,12 +1,4 @@
 {
- "episodio": "E52",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "dono, 25/12/2026 14:38",
-  "quando": "2026-12-25T17:39Z",
-  "tema_informado": true
- },
- "motor": "historias_pintura",
  "cadastro": {
   "quadro": "HDB",
   "numero": 10,
@@ -18,7 +10,51 @@
   ],
   "familiaridade": "HIPÓTESE editorial, sem métrica"
  },
+ "solicitacao": {
+  "id": "dono, 25/12/2026 14:38",
+  "quando": "2026-12-25T17:39Z",
+  "tema_informado": true
+ },
+ "episodio": "E52",
+ "nome": "HISTÓRIAS DA BÍBLIA 10 — O FILHO PRÓDIGO",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
  "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "51825149615",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "9a00916d5127f6caaab9f6c8642ee3da5798dfd2caa203ffa6a81b8466635045",
+  "voz": "ec50fe186aefbc4a6502ced1f4ce7c3a47ab6b95d09110ffe7d447bf37d15ab5",
+  "plano": "7bb041f4b37332fdaeec9eb4cc01d4a86718fed7b2eee4dfe2597dafab4319df",
+  "capa": "5bd49b4305ede533c99bc3f573bb4a48af9033f2318a6fa06e323070ae40df9f"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "historias_pintura": 9,
+  "commit": "8b4f81b25810"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "51825149615",
+   "quando": "2026-12-25T18:05Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "51825149615",
+   "quando": "2026-12-25T18:05Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "51825149615",
+   "quando": "2026-12-25T18:05Z"
+  }
+ },
+ "quando": "2026-12-25T18:05Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
