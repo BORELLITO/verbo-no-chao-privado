@@ -1,0 +1,41 @@
+{
+ "episodio": "E55",
+ "nome": "HISTÓRIAS DA BÍBLIA 11 — A RAINHA ESTER",
+ "estado": "PAROU_NA_MONTAGEM",
+ "parou_em": "PAROU_NA_MONTAGEM",
+ "motivos": [
+  "a montagem, a capa ou o audio reprovou: ler o log"
+ ],
+ "tentativas": 1,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "51859890854",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "96c4263a441ab79df0ae53947e78d4f08b2a59d7aeb3c22f855ba15e20e0e752",
+  "voz": "0b7637d3a6a2c70c0a32be7285c0f2b0b5ac13ebbebe7337babe621b74c3437c",
+  "plano": "d40b14990c6441587dd42486c7f70cc80d0b17ed7f0fa82c33d42d6475b424e3",
+  "capa": "693999e1f32ede63e4fbe6d98de5c74b7defba545166c069670f4fab3eb91050"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "historias_pintura": 9,
+  "commit": "59e554669ff2"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "51859890854",
+   "quando": "2026-12-25T22:54Z"
+  },
+  "montagem": {
+   "ok": false,
+   "run": "51859890854",
+   "quando": "2026-12-25T22:54Z"
+  }
+ },
+ "quando": "2026-12-25T22:54Z",
+ "dono_aprovou": false,
+ "drive": null,
+ "historico": []
+}
