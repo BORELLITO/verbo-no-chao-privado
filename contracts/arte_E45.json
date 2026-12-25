@@ -1,0 +1,1197 @@
+{
+ "episode": "E45",
+ "motor": "dores_luz",
+ "quadro": "DORES DA VIDA",
+ "luz": [
+  400,
+  580
+ ],
+ "amanhecer_dur": 3.2,
+ "variacao": {
+  "objeto_simbolo": "a vela da madrugada que vira janela, porta aberta e sol nascendo",
+  "abertura": "ancião acordado ao lado da vela, olhando para quem assiste",
+  "transicao": "o mundo apaga antes do versículo e antes do fardo; clarão quando a porta se abre e no caminho final",
+  "virada": "a chama pequena do quarto dá lugar à manhã, e quem velava sozinho termina com Jesus ao lado"
+ },
+ "capa": {
+  "top": "E45-emaus"
+ },
+ "capa_motor": {
+  "cena": "S12"
+ },
+ "obras": {
+  "E45-vela": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anciano_leyendo_a_la_luz_de_una_vela.jpg?width=3000",
+   "titulo": "Ancião à luz de uma vela",
+   "autor": "Godfried Schalcken",
+   "lic": "Public domain"
+  },
+  "E45-luar": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Munch_-_Moonlight._Night_in_Saint-Cloud%2C_MM.G.00012-29.jpg?width=3000",
+   "titulo": "Luar, noite em Saint-Cloud (gravura)",
+   "autor": "Edvard Munch",
+   "lic": "Public domain"
+  },
+  "E45-aurora": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dahl%2C_Johan_Christian_Claussen_%E2%80%94_Morgen_nach_einer_Sturmnacht_%E2%80%94_1819.JPG?width=3000",
+   "titulo": "Manhã depois de uma noite de tempestade (1819)",
+   "autor": "Johan Christian Dahl",
+   "lic": "Public domain"
+  },
+  "E45-lenha": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Sillem_Lidderdale_The_young_faggot-gatherer_1894.jpg?width=3000",
+   "titulo": "A jovem que junta lenha (1894)",
+   "autor": "Charles Sillem Lidderdale",
+   "lic": "Public domain"
+  },
+  "E45-sopa": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert_Anker_Bauer_beim_Suppe_essen_1907.jpg?width=3000",
+   "titulo": "Camponês tomando sopa (1907)",
+   "autor": "Albert Anker",
+   "lic": "Public domain"
+  },
+  "E45-pombas": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Feeding_the_birds_%28Venice%2C_1857%29%2C_by_Antonio_Rotta.jpg?width=3000",
+   "titulo": "Alimentando as pombas (Veneza, 1857)",
+   "autor": "Antonio Rotta",
+   "lic": "Public domain"
+  },
+  "E45-fardo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emanuel_A._Petersen_-_Sollys_over_Gr%C3%B8nland_med_en_kvinde%2C_der_b%C3%A6rer_br%C3%A6nde.png?width=3000",
+   "titulo": "Luz do sol na Groenlândia, com mulher carregando lenha",
+   "autor": "Emanuel A. Petersen",
+   "lic": "Public domain"
+  },
+  "E45-casal": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne_Laermans_-_Old_Couple_-_1925-D_-_Museum_of_Fine_Arts_Ghent_%28MSK%29.jpg?width=3000",
+   "titulo": "Casal idoso",
+   "autor": "Eugène Laermans",
+   "lic": "Public domain"
+  },
+  "E45-prece": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gerard_dou%2C_la_preghiera_della_filatrice_1.JPG?width=3000",
+   "titulo": "A oração da fiandeira",
+   "autor": "Gerrit Dou",
+   "lic": "Public domain"
+  },
+  "E45-escrita": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans_van_Mieris_-_A_Young_Woman_Writing_a_Letter_-_FM-124_-_Leiden_Collection.jpg?width=3000",
+   "titulo": "Jovem escrevendo uma carta",
+   "autor": "Frans van Mieris, o Velho",
+   "lic": "Public domain"
+  },
+  "E45-sono": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Herpfer_-_Schlafendes_Bauernm%C3%A4dchen.jpg?width=3000",
+   "titulo": "Camponesa adormecida",
+   "autor": "Carl Herpfer",
+   "lic": "Public domain"
+  },
+  "E45-emaus": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gebhard_Fugel_Jesus_und_der_Gang_nach_Emmaus.jpg?width=3000",
+   "titulo": "Jesus no caminho de Emaús",
+   "autor": "Gebhard Fugel",
+   "lic": "Public domain"
+  }
+ },
+ "cenas": {
+  "S01": {
+   "tipo": "janela",
+   "obra": "E45-vela",
+   "ponto": [
+    0.3427,
+    0.462
+   ],
+   "larg": 1.1333333333333333,
+   "z0": 1.0,
+   "z1": 1.1,
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.99
+   ],
+   "margem": [
+    0.36,
+    0.17,
+    0,
+    0
+   ],
+   "perto": [
+    [
+     0.4987,
+     1.0087
+    ],
+    [
+     0.4838,
+     0.7917
+    ],
+    [
+     0.5061,
+     0.6182
+    ],
+    [
+     0.4838,
+     0.488
+    ],
+    [
+     0.4987,
+     0.3579
+    ],
+    [
+     0.5284,
+     0.2538
+    ],
+    [
+     0.5952,
+     0.2104
+    ],
+    [
+     0.6695,
+     0.2191
+    ],
+    [
+     0.7215,
+     0.2885
+    ],
+    [
+     0.7438,
+     0.4013
+    ],
+    [
+     0.7809,
+     0.5054
+    ],
+    [
+     0.8923,
+     0.5748
+    ],
+    [
+     1.0037,
+     0.6616
+    ],
+    [
+     1.0037,
+     1.0087
+    ]
+   ],
+   "fonte": [
+    0.2981,
+    0.3579,
+    0.4021,
+    0.5748
+   ],
+   "corte": 70,
+   "base": 1,
+   "gama": 0.6,
+   "prof": 1.4,
+   "macio": true
+  },
+  "S02": {
+   "tipo": "janela",
+   "obra": "E45-luar",
+   "ponto": [
+    0.4012,
+    0.3197
+   ],
+   "larg": 1.3425925925925926,
+   "z0": 1.1,
+   "z1": 1.0,
+   "caixa": [
+    0.085,
+    0.07,
+    0.92,
+    0.84
+   ],
+   "margem": [
+    0,
+    0.05,
+    0,
+    0
+   ],
+   "fonte": [
+    0.3293,
+    0.06,
+    0.497,
+    0.4063
+   ],
+   "corte": 70,
+   "gama": 0.95
+  },
+  "S03": {
+   "tipo": "paisagem",
+   "obra": "E45-aurora",
+   "ponto": [
+    0.5347,
+    0.4752
+   ],
+   "larg": 1.3425925925925926,
+   "z0": 1.0,
+   "z1": 1.09,
+   "caixa": [
+    0.01,
+    0.03,
+    0.99,
+    0.99
+   ],
+   "margem": [
+    0,
+    0.06,
+    0,
+    0.25
+   ],
+   "entra": "escuro",
+   "raios": 1,
+   "verso": "S03:Portanto",
+   "gama": 1.6,
+   "claro": [
+    182,
+    170,
+    164
+   ],
+   "base": 1
+  },
+  "S04": {
+   "tipo": "paisagem",
+   "obra": "E45-lenha",
+   "ponto": [
+    0.3506,
+    0.3645
+   ],
+   "larg": 1.1018518518518519,
+   "z0": 1.1,
+   "z1": 1.0,
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.99
+   ],
+   "margem": [
+    0.19,
+    0.08,
+    0,
+    0
+   ],
+   "perto": [
+    [
+     0.2658,
+     0.3044
+    ],
+    [
+     0.2912,
+     0.2668
+    ],
+    [
+     0.3761,
+     0.3514
+    ],
+    [
+     0.427,
+     0.3514
+    ],
+    [
+     0.4355,
+     0.2574
+    ],
+    [
+     0.4949,
+     0.1963
+    ],
+    [
+     0.5798,
+     0.1775
+    ],
+    [
+     0.6647,
+     0.201
+    ],
+    [
+     0.7156,
+     0.2762
+    ],
+    [
+     0.7326,
+     0.3796
+    ],
+    [
+     0.8005,
+     0.4454
+    ],
+    [
+     0.8599,
+     0.5582
+    ],
+    [
+     0.8599,
+     0.6898
+    ],
+    [
+     0.9194,
+     0.8214
+    ],
+    [
+     0.9618,
+     1.0094
+    ],
+    [
+     0.2827,
+     1.0094
+    ],
+    [
+     0.2573,
+     0.8214
+    ],
+    [
+     0.2912,
+     0.6334
+    ],
+    [
+     0.2997,
+     0.4924
+    ],
+    [
+     0.3422,
+     0.4172
+    ],
+    [
+     0.2827,
+     0.342
+    ]
+   ],
+   "base": 1,
+   "gama": 1.1,
+   "prof": 1.5
+  },
+  "S05": {
+   "tipo": "paisagem",
+   "obra": "E45-sopa",
+   "ponto": [
+    0.3732,
+    0.3927
+   ],
+   "larg": 1.037037037037037,
+   "z0": 1.0,
+   "z1": 1.1,
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.99
+   ],
+   "margem": [
+    0.12,
+    0.1,
+    0,
+    0
+   ],
+   "perto": [
+    [
+     0.4273,
+     0.3355
+    ],
+    [
+     0.4363,
+     0.2709
+    ],
+    [
+     0.4995,
+     0.197
+    ],
+    [
+     0.6077,
+     0.174
+    ],
+    [
+     0.7159,
+     0.197
+    ],
+    [
+     0.761,
+     0.2524
+    ],
+    [
+     0.779,
+     0.3447
+    ],
+    [
+     0.752,
+     0.4186
+    ],
+    [
+     0.7339,
+     0.4739
+    ],
+    [
+     0.7971,
+     0.5016
+    ],
+    [
+     0.8061,
+     0.5478
+    ],
+    [
+     0.7339,
+     0.6031
+    ],
+    [
+     0.752,
+     0.6954
+    ],
+    [
+     0.8241,
+     0.7139
+    ],
+    [
+     0.9594,
+     0.7323
+    ],
+    [
+     1.0045,
+     0.8708
+    ],
+    [
+     1.0045,
+     1.0092
+    ],
+    [
+     0.1026,
+     1.0092
+    ],
+    [
+     0.1026,
+     0.6401
+    ],
+    [
+     0.1748,
+     0.5478
+    ],
+    [
+     0.283,
+     0.437
+    ],
+    [
+     0.4003,
+     0.3909
+    ]
+   ],
+   "base": 1,
+   "gama": 1.05,
+   "prof": 1.4
+  },
+  "S06": {
+   "tipo": "paisagem",
+   "obra": "E45-pombas",
+   "ponto": [
+    0.3745,
+    0.3228
+   ],
+   "larg": 1.25,
+   "z0": 1.05,
+   "z1": 1.05,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ],
+   "margem": [
+    0.08,
+    0.06,
+    0,
+    0
+   ],
+   "perto": [
+    [
+     0.4898,
+     0.3358
+    ],
+    [
+     0.4992,
+     0.2395
+    ],
+    [
+     0.537,
+     0.1817
+    ],
+    [
+     0.6032,
+     0.1673
+    ],
+    [
+     0.6788,
+     0.201
+    ],
+    [
+     0.6977,
+     0.2876
+    ],
+    [
+     0.6882,
+     0.3454
+    ],
+    [
+     0.7638,
+     0.3935
+    ],
+    [
+     0.8016,
+     0.509
+    ],
+    [
+     0.7921,
+     0.6438
+    ],
+    [
+     0.7638,
+     0.769
+    ],
+    [
+     0.7638,
+     1.0096
+    ],
+    [
+     0.4048,
+     1.0096
+    ],
+    [
+     0.4237,
+     0.769
+    ],
+    [
+     0.4048,
+     0.5764
+    ],
+    [
+     0.4142,
+     0.4128
+    ]
+   ],
+   "dx": -110,
+   "base": 1,
+   "gama": 1.35,
+   "prof": 1.4
+  },
+  "S07": {
+   "tipo": "paisagem",
+   "obra": "E45-fardo",
+   "ponto": [
+    0.5444,
+    0.4728
+   ],
+   "larg": 2.8703703703703702,
+   "z0": 1.0,
+   "z1": 1.06,
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.98
+   ],
+   "perto": [
+    [
+     0.5455,
+     0.4769
+    ],
+    [
+     0.5606,
+     0.4359
+    ],
+    [
+     0.601,
+     0.4256
+    ],
+    [
+     0.6162,
+     0.3897
+    ],
+    [
+     0.6414,
+     0.3846
+    ],
+    [
+     0.6667,
+     0.4051
+    ],
+    [
+     0.6717,
+     0.4462
+    ],
+    [
+     0.7172,
+     0.5077
+    ],
+    [
+     0.7222,
+     0.5692
+    ],
+    [
+     0.6919,
+     0.6308
+    ],
+    [
+     0.6667,
+     0.6513
+    ],
+    [
+     0.6717,
+     0.7744
+    ],
+    [
+     0.601,
+     0.7744
+    ],
+    [
+     0.601,
+     0.6308
+    ],
+    [
+     0.5556,
+     0.6103
+    ],
+    [
+     0.5505,
+     0.5385
+    ]
+   ],
+   "base": 1,
+   "gama": 1.9,
+   "claro": [
+    190,
+    178,
+    172
+   ],
+   "entra": "escuro",
+   "prof": 1.3
+  },
+  "S08": {
+   "tipo": "paisagem",
+   "obra": "E45-casal",
+   "ponto": [
+    0.3244,
+    0.3465
+   ],
+   "larg": 1.2055555555555555,
+   "z0": 1.08,
+   "z1": 1.0,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ],
+   "margem": [
+    0.24,
+    0.2,
+    0,
+    0
+   ],
+   "perto": [
+    [
+     0.4075,
+     0.3282
+    ],
+    [
+     0.4157,
+     0.2432
+    ],
+    [
+     0.4733,
+     0.2219
+    ],
+    [
+     0.5474,
+     0.2432
+    ],
+    [
+     0.5721,
+     0.3112
+    ],
+    [
+     0.6215,
+     0.3027
+    ],
+    [
+     0.6544,
+     0.2687
+    ],
+    [
+     0.7202,
+     0.256
+    ],
+    [
+     0.7696,
+     0.2857
+    ],
+    [
+     0.786,
+     0.3452
+    ],
+    [
+     0.8683,
+     0.3963
+    ],
+    [
+     0.9259,
+     0.5408
+    ],
+    [
+     0.9589,
+     0.8384
+    ],
+    [
+     0.9589,
+     1.0085
+    ],
+    [
+     0.2512,
+     1.0085
+    ],
+    [
+     0.2512,
+     0.5833
+    ],
+    [
+     0.3005,
+     0.4303
+    ],
+    [
+     0.3499,
+     0.3707
+    ]
+   ],
+   "base": 1,
+   "gama": 1.4,
+   "prof": 1.4
+  },
+  "S09": {
+   "tipo": "janela",
+   "obra": "E45-prece",
+   "ponto": [
+    0.2711,
+    0.5
+   ],
+   "larg": 1.4,
+   "z0": 1.0,
+   "z1": 1.09,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ],
+   "margem": [
+    0.26,
+    0,
+    0,
+    0
+   ],
+   "perto": [
+    [
+     0.4412,
+     0.5204
+    ],
+    [
+     0.4655,
+     0.4184
+    ],
+    [
+     0.5141,
+     0.3827
+    ],
+    [
+     0.5627,
+     0.4184
+    ],
+    [
+     0.5708,
+     0.5
+    ],
+    [
+     0.5789,
+     0.551
+    ],
+    [
+     0.6032,
+     0.602
+    ],
+    [
+     0.6842,
+     0.602
+    ],
+    [
+     0.7004,
+     0.6837
+    ],
+    [
+     0.7651,
+     0.7245
+    ],
+    [
+     0.7651,
+     1.0102
+    ],
+    [
+     0.4007,
+     1.0102
+    ],
+    [
+     0.3602,
+     0.7551
+    ],
+    [
+     0.3845,
+     0.6224
+    ],
+    [
+     0.4169,
+     0.5612
+    ]
+   ],
+   "fonte": [
+    0.2225,
+    0.3061,
+    0.3359,
+    0.7041
+   ],
+   "corte": 90,
+   "base": 1,
+   "gama": 0.85,
+   "prof": 1.4
+  },
+  "S10": {
+   "tipo": "janela",
+   "obra": "E45-escrita",
+   "ponto": [
+    0.2937,
+    0.4283
+   ],
+   "larg": 1.3138888888888889,
+   "z0": 1.09,
+   "z1": 1.0,
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.99
+   ],
+   "margem": [
+    0.29,
+    0.03,
+    0,
+    0
+   ],
+   "perto": [
+    [
+     0.4558,
+     0.379
+    ],
+    [
+     0.4715,
+     0.2706
+    ],
+    [
+     0.5028,
+     0.1918
+    ],
+    [
+     0.5654,
+     0.1523
+    ],
+    [
+     0.6437,
+     0.1622
+    ],
+    [
+     0.6907,
+     0.2213
+    ],
+    [
+     0.6985,
+     0.3002
+    ],
+    [
+     0.769,
+     0.3495
+    ],
+    [
+     0.863,
+     0.4382
+    ],
+    [
+     0.8943,
+     0.5663
+    ],
+    [
+     0.8786,
+     0.7634
+    ],
+    [
+     0.8473,
+     1.0099
+    ],
+    [
+     0.4949,
+     1.0099
+    ],
+    [
+     0.3775,
+     0.7634
+    ],
+    [
+     0.3383,
+     0.6747
+    ],
+    [
+     0.3775,
+     0.6156
+    ],
+    [
+     0.4558,
+     0.5663
+    ],
+    [
+     0.5341,
+     0.517
+    ],
+    [
+     0.5498,
+     0.4185
+    ],
+    [
+     0.5184,
+     0.3889
+    ]
+   ],
+   "fonte": [
+    0.26,
+    0.3593,
+    0.3305,
+    0.4973
+   ],
+   "corte": 90,
+   "base": 1,
+   "gama": 0.8,
+   "prof": 1.3,
+   "macio": true
+  },
+  "S11": {
+   "tipo": "janela",
+   "obra": "E45-sono",
+   "ponto": [
+    0.4184,
+    0.3785
+   ],
+   "larg": 1.0648148148148149,
+   "z0": 1.0,
+   "z1": 1.08,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ],
+   "margem": [
+    0,
+    0.1,
+    0,
+    0
+   ],
+   "perto": [
+    [
+     0.6633,
+     0.4527
+    ],
+    [
+     0.6684,
+     0.3599
+    ],
+    [
+     0.7041,
+     0.3321
+    ],
+    [
+     0.7653,
+     0.3321
+    ],
+    [
+     0.8061,
+     0.3878
+    ],
+    [
+     0.8673,
+     0.3599
+    ],
+    [
+     0.9388,
+     0.3785
+    ],
+    [
+     0.9592,
+     0.6382
+    ],
+    [
+     0.9592,
+     1.0093
+    ],
+    [
+     0.5,
+     1.0093
+    ],
+    [
+     0.5,
+     0.7495
+    ],
+    [
+     0.449,
+     0.6568
+    ],
+    [
+     0.5,
+     0.5918
+    ],
+    [
+     0.5816,
+     0.564
+    ],
+    [
+     0.6224,
+     0.4991
+    ]
+   ],
+   "fonte": [
+    0.2959,
+    0.2161,
+    0.5561,
+    0.5779
+   ],
+   "corte": 110,
+   "base": 1,
+   "entra": "clarao",
+   "gama": 1.1,
+   "prof": 1.4
+  },
+  "S12": {
+   "tipo": "paisagem",
+   "obra": "E45-emaus",
+   "ponto": [
+    0.5013,
+    0.3487
+   ],
+   "larg": 1.3194444444444446,
+   "z0": 1.09,
+   "z1": 1.0,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.985
+   ],
+   "margem": [
+    0,
+    0,
+    0.14,
+    0
+   ],
+   "perto": [
+    [
+     0.0985,
+     1.0154
+    ],
+    [
+     0.1164,
+     0.6051
+    ],
+    [
+     0.1253,
+     0.4205
+    ],
+    [
+     0.2148,
+     0.3692
+    ],
+    [
+     0.2685,
+     0.2974
+    ],
+    [
+     0.3312,
+     0.2872
+    ],
+    [
+     0.3759,
+     0.3077
+    ],
+    [
+     0.4386,
+     0.3179
+    ],
+    [
+     0.4654,
+     0.4
+    ],
+    [
+     0.5102,
+     0.4615
+    ],
+    [
+     0.5639,
+     0.441
+    ],
+    [
+     0.5729,
+     0.359
+    ],
+    [
+     0.5997,
+     0.2769
+    ],
+    [
+     0.6534,
+     0.2513
+    ],
+    [
+     0.7071,
+     0.2769
+    ],
+    [
+     0.7429,
+     0.3487
+    ],
+    [
+     0.8235,
+     0.4205
+    ],
+    [
+     0.8414,
+     0.6051
+    ],
+    [
+     0.7966,
+     1.0154
+    ]
+   ],
+   "entra": "clarao",
+   "raios": 1,
+   "base": 1,
+   "gama": 1.7,
+   "claro": [
+    190,
+    178,
+    172
+   ],
+   "prof": 1.3
+  }
+ }
+}
