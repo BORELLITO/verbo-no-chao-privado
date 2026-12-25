@@ -446,7 +446,7 @@
      "id": "d2",
      "texto": "ALIMENTAR",
      "y": 1008,
-     "em": "S05:não-0.2",
+     "em": "S05:não-0.3",
      "rot": -1.5,
      "fs": 92,
      "x": 170
@@ -455,7 +455,7 @@
      "e": "caneta",
      "forma": "risco",
      "alvo": "d2",
-     "em": "S05:alimentá-la-0.05",
+     "em": "S05:não+0.4",
      "dur": 0.5
     }
    ]
