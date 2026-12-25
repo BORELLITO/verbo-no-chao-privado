@@ -1,0 +1,231 @@
+{
+ "id": "E46",
+ "number": 8,
+ "title_lines": [
+  "Daniel",
+  "na cova",
+  "dos leões"
+ ],
+ "reference": "Daniel 6",
+ "timing": "whisper",
+ "music_page": "https://mixkit.co/free-stock-music/tapis/",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Qual história você quer ver?\\NConte nos comentários."
+ ],
+ "posting": {
+  "hook": "Fecharam Daniel numa cova com leões, por causa de uma oração.",
+  "resumo": "Uma lei proibiu orar a Deus por trinta dias. Daniel continuou orando, foi jogado na cova dos leões, e Deus mandou o seu anjo.",
+  "pergunta": "Qual história da Bíblia você quer ver aqui?",
+  "hashtags": [
+   "#historiasdabiblia",
+   "#daniel",
+   "#covadosleoes",
+   "#biblia"
+  ],
+  "emoji": "🦁",
+  "ponte": "Daniel continuou orando, como sempre fazia.",
+  "chamada": "Compartilhe com alguém que gosta de ouvir a Bíblia contada."
+ },
+ "_instrucoes": "Motor historias_pintura. Nao autoriza publicacao.",
+ "selection": "contracts/e46_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E46.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Fecharam Daniel numa cova com leões. E foi por causa de uma oração.",
+   "visual": {
+    "meaning": "leões",
+    "meaning_en": "leões",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Ele era um dos homens mais importantes do reino.",
+   "visual": {
+    "meaning": "palácio",
+    "meaning_en": "palácio",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Os outros chefes procuraram um erro nele. Não acharam nenhum.",
+   "visual": {
+    "meaning": "conspiração",
+    "meaning_en": "conspiração",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "biblical_reference",
+   "text": "Então convenceram o rei: por trinta dias, ninguém podia pedir nada a Deus, só ao rei.",
+   "visual": {
+    "meaning": "decreto",
+    "meaning_en": "decreto",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "biblical_reference",
+   "text": "Daniel soube, e continuou orando em casa, três vezes ao dia, como sempre.",
+   "visual": {
+    "meaning": "oração",
+    "meaning_en": "oração",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "biblical_reference",
+   "text": "O rei tentou salvar Daniel, mas a lei não podia mudar.",
+   "visual": {
+    "meaning": "rei aflito",
+    "meaning_en": "rei aflito",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Jogaram Daniel na cova e fecharam a entrada com uma pedra.",
+   "visual": {
+    "meaning": "cova",
+    "meaning_en": "cova",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Naquela noite, o rei não comeu nem dormiu.",
+   "visual": {
+    "meaning": "noite",
+    "meaning_en": "noite",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "reflection",
+   "text": "De manhã, correu até a cova e gritou: Daniel, o seu Deus livrou você?",
+   "visual": {
+    "meaning": "manhã",
+    "meaning_en": "manhã",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Ele respondeu: o meu Deus mandou o anjo e fechou a boca dos leões.",
+   "visual": {
+    "meaning": "anjo",
+    "meaning_en": "anjo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Daniel saiu sem nenhum ferimento, porque confiou no seu Deus.",
+   "visual": {
+    "meaning": "saída",
+    "meaning_en": "saída",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Qual história da Bíblia você quer ver aqui? Conta nos comentários e se inscreve no canal.",
+   "visual": {
+    "meaning": "convite",
+    "meaning_en": "convite",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER_NA_INGESTAO",
+ "versiculo_chave": {
+  "ref": "Daniel 6:22",
+  "traducao": "ARA"
+ }
+}
