@@ -1,0 +1,58 @@
+{
+ "episode": "E46",
+ "protocolo": "v2",
+ "roteiro_sha": "85b911770e01adfa",
+ "cenas_sha": {
+  "S01": "68d4d6941fd9",
+  "S02": "63b505a0aacb",
+  "S03": "9fc6414186f2",
+  "S04": "32ffe6ee469a",
+  "S05": "0133ab6331e6",
+  "S06": "dde297dd6bfb",
+  "S07": "894ac139b5a7",
+  "S08": "b4a5699f8f08",
+  "S09": "6bdf87fbaf06",
+  "S10": "3cbb69613e77",
+  "S11": "f87ff619650d",
+  "S12": "9504bde3e32c"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Daniel 6:22",
+  "texto": "O meu Deus enviou o seu anjo e fechou a boca aos leões",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/dn/6",
+   "https://www.bible.com/pt/bible/1608/DAN.6.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S04",
+   "texto": "Então convenceram o rei: por trinta dias, ninguém podia pedir nada a nenhum deus, só ao rei.",
+   "conferida": true
+  },
+  {
+   "cena": "S05",
+   "texto": "Daniel soube, e continuou orando em casa, três vezes ao dia, como sempre.",
+   "conferida": true
+  },
+  {
+   "cena": "S09",
+   "texto": "De manhã, correu até a cova e gritou, aflito: Daniel, o seu Deus livrou você?",
+   "conferida": true
+  },
+  {
+   "cena": "S10",
+   "texto": "Daniel respondeu: o meu Deus mandou um anjo e fechou a boca dos leões.",
+   "conferida": true
+  },
+  {
+   "cena": "S11",
+   "texto": "Daniel saiu sem nenhum ferimento, porque tinha confiado em Deus.",
+   "conferida": true
+  }
+ ],
+ "nota": "APROVADO_COM_AJUSTES: S04 (obrigatorio), S01, S09, S10, S11 e postagem aplicados com a redacao exata do revisor. Trecho do v.22 continua depois de virgula. Leitura por trechos via ferramenta, nao pela pagina bruta."
+}
