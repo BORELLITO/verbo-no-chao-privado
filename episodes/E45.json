@@ -1,0 +1,232 @@
+{
+ "id": "E45",
+ "number": 22,
+ "title_lines": [
+  "Não se",
+  "preocupe com",
+  "o amanhã"
+ ],
+ "reference": "Mateus 6:34",
+ "timing": "whisper",
+ "music_page": "https://mixkit.co/free-stock-music/valley-sunset/",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "O que tem tirado o seu sono?\\NConte nos comentários."
+ ],
+ "posting": {
+  "hook": "Já perdeu o sono pensando no amanhã?",
+  "resumo": "Em Mateus 6:34, Jesus não promete um amanhã fácil. Ele ensina a viver o peso de hoje, um dia de cada vez.",
+  "ponte": "Em Mateus 6:34, Jesus não promete um amanhã fácil. Ele ensina a viver o peso de hoje. Se a ansiedade não passa, procure ajuda.",
+  "pergunta": "O que tem tirado o seu sono?",
+  "chamada": "Compartilhe com alguém que precisa ouvir isso.",
+  "hashtags": [
+   "#doresdavida",
+   "#mateus6",
+   "#palavradedeus",
+   "#fé"
+  ],
+  "emoji": "🙏"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e45_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E45.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Mateus 6:34",
+  "texto": "Portanto, não vos inquieteis com o dia de amanhã, pois o amanhã trará os seus cuidados; basta ao dia o seu próprio mal.",
+  "traducao": "ARA"
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Você já perdeu o sono pensando no que pode acontecer amanhã?",
+   "visual": {
+    "meaning": "insônia",
+    "meaning_en": "insônia",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "A casa dorme, mas a cabeça não para.",
+   "visual": {
+    "meaning": "noite",
+    "meaning_en": "noite",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Mateus seis, versículo trinta e quatro: Portanto, não vos inquieteis com o dia de amanhã, pois o amanhã trará os seus cuidados; basta ao dia o seu próprio mal.",
+   "visual": {
+    "meaning": "amanhecer",
+    "meaning_en": "amanhecer",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Jesus não disse que o amanhã seria fácil. Disse que hoje já tem seu peso.",
+   "visual": {
+    "meaning": "peso",
+    "meaning_en": "peso",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Ele falava de comida e de roupa, preocupações bem reais.",
+   "visual": {
+    "meaning": "mesa simples",
+    "meaning_en": "mesa simples",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "E apontou as aves: o Pai as sustenta, e você vale mais.",
+   "visual": {
+    "meaning": "aves",
+    "meaning_en": "aves",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "application",
+   "text": "Planejar é bom. Só não carregue hoje o peso de amanhã.",
+   "visual": {
+    "meaning": "fardo",
+    "meaning_en": "fardo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "application",
+   "text": "E, se a ansiedade não passa, procurar ajuda também é cuidado.",
+   "visual": {
+    "meaning": "companhia",
+    "meaning_en": "companhia",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Senhor, eu te entrego o amanhã. Dá-me força para hoje.",
+   "visual": {
+    "meaning": "oração",
+    "meaning_en": "oração",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Antes de dormir, escreva a preocupação e um passo só.",
+   "visual": {
+    "meaning": "escrita à luz de vela",
+    "meaning_en": "escrita à luz de vela",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "O resto pode esperar a luz do dia.",
+   "visual": {
+    "meaning": "descanso",
+    "meaning_en": "descanso",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "O amanhã ainda não chegou. E hoje você não está sozinho.",
+   "visual": {
+    "meaning": "manhã",
+    "meaning_en": "manhã",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER_NA_INGESTAO"
+}
