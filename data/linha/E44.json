@@ -1,24 +1,4 @@
 {
- "episodio": "E44",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "bd02e11c32d8",
-  "quando": "2026-12-25T03:31Z",
-  "tema_informado": false
- },
- "motor": "fora_mesa",
- "cadastro": {
-  "quadro": "FORA",
-  "numero": 19,
-  "titulo": "OLHO POR OLHO",
-  "referencia": "Mateus 5:38-39",
-  "nota": "",
-  "atmosferas": [
-   "tensao",
-   "drama"
-  ],
-  "familiaridade": "HIPÓTESE editorial, sem métrica"
- },
  "cor": {
   "paleta": "noite",
   "hex": "#202A4E",
@@ -39,7 +19,63 @@
   "justificativa": "Noite antes da resposta.",
   "versao": 1
  },
+ "cadastro": {
+  "quadro": "FORA",
+  "numero": 19,
+  "titulo": "OLHO POR OLHO",
+  "referencia": "Mateus 5:38-39",
+  "nota": "",
+  "atmosferas": [
+   "tensao",
+   "drama"
+  ],
+  "familiaridade": "HIPÓTESE editorial, sem métrica"
+ },
+ "solicitacao": {
+  "id": "bd02e11c32d8",
+  "quando": "2026-12-25T03:31Z",
+  "tema_informado": false
+ },
+ "episodio": "E44",
+ "nome": "FORA DO CONTEXTO 19 — “OLHO POR OLHO” É LICENÇA PARA VINGANÇA?",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
  "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "51719912902",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "a4ede3b3ea2029a81c34064f27beb1ac03f29c9d76429bf0e4c6929bd09689c7",
+  "voz": "584858e384db03be6bdf57c77dabac056b09cb463481f4f0179c817ec800b396",
+  "plano": "9880be7455b2d498e6f9c9e708d311e5ac00147f5993517fbb148aa0873a23b1",
+  "capa": "59fe84f97f9cdac2543059bd96351722169ec46b2c6dd12d4be09772b9d3d68f"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "fora_mesa": 7,
+  "commit": "f7413b17d795"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "51719912902",
+   "quando": "2026-12-25T04:04Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "51719912902",
+   "quando": "2026-12-25T04:04Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "51719912902",
+   "quando": "2026-12-25T04:04Z"
+  }
+ },
+ "quando": "2026-12-25T04:04Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
