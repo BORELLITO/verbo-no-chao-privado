@@ -74,10 +74,10 @@
    "autor": "Rijksmuseum",
    "lic": "CC0",
    "caixa": [
-    0.07,
-    0.1,
-    0.97,
-    0.93
+    0.2,
+    0.12,
+    0.95,
+    0.95
    ]
   },
   "E50-maes": {
@@ -113,10 +113,10 @@
    "autor": "Jan Luyken (Rijksmuseum)",
    "lic": "CC0",
    "caixa": [
-    0.3,
-    0.36,
+    0.42,
+    0.38,
     0.97,
-    0.88
+    0.86
    ]
   },
   "E50-idolo": {
@@ -126,10 +126,10 @@
    "autor": "Jean-Baptiste de Poilly",
    "lic": "Public domain",
    "caixa": [
-    0.08,
-    0.12,
-    0.92,
-    0.85
+    0.04,
+    0.18,
+    0.66,
+    0.84
    ]
   },
   "E50-chefe": {
@@ -271,7 +271,7 @@
      "em": "S01-0.5",
      "rot": -1.5,
      "fs": 100,
-     "sai": "S12-0.05",
+     "sai": "S01:quem-0.36",
      "x": 62
     },
     {
@@ -282,7 +282,7 @@
      "em": "S01-0.5",
      "rot": 1.2,
      "fs": 104,
-     "sai": "S12-0.05",
+     "sai": "S01:quem-0.3",
      "x": 51
     },
     {
@@ -401,10 +401,10 @@
      "id": "b1",
      "texto": "ESCOLHEI, HOJE,",
      "y": 856,
-     "em": "S03:Escolhei-0.15",
+     "em": "S03:Escolhei-0.3",
      "rot": -1.4,
      "fs": 81,
-     "de": "dir",
+     "de": "esq",
      "sai": "S03:Eu-0.4",
      "x": 23
     },
@@ -439,8 +439,8 @@
      ],
      "marca_em": "S03:serviremos",
      "y": 340,
-     "alt": 780,
-     "fs": 112,
+     "alt": 840,
+     "fs": 108,
      "em": "S03:Eu-0.4",
      "de": "cima"
     }
@@ -614,11 +614,11 @@
     {
      "e": "tira",
      "id": "f1",
-     "texto": "COMPROMISSO COM DEUS",
+     "texto": "COMPROMISSO",
      "y": 872,
      "em": "S07:compromisso-0.1",
      "rot": -1.3,
-     "fs": 53,
+     "fs": 92,
      "cor": "laranja",
      "de": "esq",
      "x": 28
@@ -848,7 +848,7 @@
      "e": "tira",
      "id": "a5",
      "texto": "EU E A MINHA CASA",
-     "y": 872,
+     "y": 786,
      "em": "S12:Quem+0.15",
      "rot": -1.3,
      "fs": 70,
@@ -858,15 +858,27 @@
     {
      "e": "tira",
      "id": "a6",
-     "texto": "SERVIREMOS AO SENHOR",
-     "y": 1000,
+     "texto": "SERVIREMOS",
+     "y": 892,
      "em": "S12:casa-0.1",
      "rot": 1.2,
-     "fs": 54,
+     "fs": 92,
      "cor": "laranja",
      "de": "dir",
      "som": 1.6,
-     "x": 32
+     "x": 55
+    },
+    {
+     "e": "tira",
+     "id": "a8",
+     "texto": "AO SENHOR",
+     "y": 990,
+     "em": "S12:quer",
+     "rot": -1.0,
+     "fs": 88,
+     "cor": "laranja",
+     "de": "esq",
+     "x": 169
     },
     {
      "e": "caneta",

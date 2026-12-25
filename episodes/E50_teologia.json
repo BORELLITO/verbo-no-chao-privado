@@ -179,7 +179,7 @@
     }
    ],
    "risco": "Trocar a ordem.",
-   "mitigacao": "v.15 antes do v.16."
+   "mitigacao": "A cena segue a ordem do texto: declaração no v.15, resposta do povo no v.16."
   },
   {
    "id": "F06",
@@ -301,5 +301,19 @@
    "decisao": "ressalvar",
    "justificativa": "Outro texto, ao carcereiro; o roteiro fala só de Josué 24:15."
   }
- ]
+ ],
+ "cenas_hash": {
+  "S01": "c253dfcea65717c4",
+  "S02": "a2449b5b0d5f4a08",
+  "S03": "232a6e9f1ec9dfaa",
+  "S04": "7c11b79fedf324cb",
+  "S05": "6148b78be9b9e307",
+  "S06": "e2d8a6f8366c2a47",
+  "S07": "a90a2706bb8daa75",
+  "S08": "43e19a61889fdb8e",
+  "S09": "0214a4e489611d90",
+  "S10": "a9a383343d7ed899",
+  "S11": "3d14f31983727276",
+  "S12": "d2deaa7290772fbb"
+ }
 }
