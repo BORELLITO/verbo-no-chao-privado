@@ -46,7 +46,7 @@ Execução de cada vídeo: `data/linha/<EP>.json`. Versões antigas: na lixeira 
 3. HISTÓRIAS DA BÍBLIA nas 4 redes ou só no YouTube.
 4. Voz de HISTÓRIAS do 11 em diante (5 a 10 autorizadas em 24/12).
 5. YouTube tem 3 vídeos PRIVADOS no visual antigo (FORA 15, DORES 18, FORA 16): apagar e subir os novos.
-6. Trocar as instruções do projeto no claude.ai pelo docs/17 (o texto de lá ainda cita a grade vencida de 24–30/12 e não tem abertura nem trilha).
+6. FEITO em 25/12: instruções do projeto no claude.ai trocadas pelo docs/17 e conferidas por releitura.
 7. Logo: "VERBO" em roxo quase some nos fundos escuros do FORA.
 
 ## 6. Parado, sem urgência
