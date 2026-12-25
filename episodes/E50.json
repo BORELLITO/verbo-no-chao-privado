@@ -1,0 +1,244 @@
+{
+ "id": "E50",
+ "number": 21,
+ "title_lines": [
+  "“Eu e a",
+  "minha casa”:",
+  "promessa ou escolha?"
+ ],
+ "reference": "Josué 24:15",
+ "timing": "whisper",
+ "music_page": "https://mixkit.co/free-stock-music/pianinni/",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Quem da sua casa você quer\\Ncolocar em oração? Conte aqui."
+ ],
+ "posting": {
+  "hook": "Eu e a minha casa: e quem, na sua casa, ainda não crê?",
+  "resumo": "Em Josué 24:15, Josué assume um compromisso diante de Israel. Não é garantia sobre a fé de cada pessoa da família.",
+  "ponte": "Em Josué 24:15, Josué põe uma escolha diante do povo e dá a própria resposta. Não use o versículo para culpar quem ora por um filho que se afastou.",
+  "pergunta": "Quem da sua casa você quer colocar em oração hoje?",
+  "chamada": "Compartilhe com alguém que ora pela família.",
+  "hashtags": [
+   "#foradocontexto",
+   "#josue24",
+   "#palavradedeus",
+   "#família"
+  ],
+  "emoji": "🏠"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e50_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E50.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Josué 24:15",
+  "texto": "Eu e a minha casa serviremos ao Senhor.",
+  "traducao": "ARA"
+ },
+ "cover_style": "quadro",
+ "cover_quadro": {
+  "kicker": "FORA DO CONTEXTO · EPISÓDIO 21",
+  "big": [
+   "“EU E A",
+   "MINHA CASA”:",
+   "PROMESSA OU ESCOLHA?"
+  ],
+  "tagline": "O que o texto diz mesmo?"
+ },
+ "karaoke_color": "&H0066B3FF",
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Eu e a minha casa: e quem, na sua casa, ainda não crê?",
+   "visual": {
+    "meaning": "casa",
+    "meaning_en": "casa",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Muita gente ouve essa frase como garantia de que a família toda vai crer.",
+   "visual": {
+    "meaning": "família",
+    "meaning_en": "família",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Josué vinte e quatro, versículo quinze: Escolhei, hoje, a quem sirvais. E termina assim: Eu e a minha casa serviremos ao Senhor.",
+   "visual": {
+    "meaning": "Josué",
+    "meaning_en": "Josué",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Josué, já idoso, reuniu Israel para uma decisão séria.",
+   "visual": {
+    "meaning": "povo reunido",
+    "meaning_en": "povo reunido",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Ainda havia outros deuses entre eles. Ele pôs a escolha diante do povo.",
+   "visual": {
+    "meaning": "ídolos",
+    "meaning_en": "ídolos",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "E, antes da resposta deles, deu a sua: eu e a minha casa.",
+   "visual": {
+    "meaning": "Josué responde",
+    "meaning_en": "Josué responde",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "É um compromisso com Deus. Não é garantia sobre a fé de cada pessoa da família.",
+   "visual": {
+    "meaning": "compromisso",
+    "meaning_en": "compromisso",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Fé não se força, nem dentro de casa.",
+   "visual": {
+    "meaning": "mesa",
+    "meaning_en": "mesa",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Se um filho se afastou, esse versículo não é uma acusação contra você.",
+   "visual": {
+    "meaning": "mãe que espera",
+    "meaning_en": "mãe que espera",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "O que cabe a você é servir a Deus, amar e dar exemplo.",
+   "visual": {
+    "meaning": "cuidado",
+    "meaning_en": "cuidado",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Continue orando, e deixe a porta aberta.",
+   "visual": {
+    "meaning": "porta",
+    "meaning_en": "porta",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Quem da sua casa você quer colocar em oração hoje?",
+   "visual": {
+    "meaning": "oração",
+    "meaning_en": "oração",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER_NA_INGESTAO",
+ "music_inicio": 0.28
+}
