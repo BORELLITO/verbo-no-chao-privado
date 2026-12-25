@@ -1,0 +1,242 @@
+{
+ "id": "E41",
+ "number": 18,
+ "title_lines": [
+  "“Faz a tua parte",
+  "que eu te ajudo”",
+  "está na Bíblia?"
+ ],
+ "reference": "Isaías 41:13",
+ "timing": "whisper",
+ "music_page": "https://mixkit.co/free-stock-music/dreaming-big/",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "O que você já fez e\\Nainda te dá medo? Conte aqui."
+ ],
+ "posting": {
+  "hook": "“Faz a tua parte que eu te ajudo” está na Bíblia?",
+  "resumo": "A frase é popular, mas não é versículo. Em Isaías 41:13, Deus diz a Israel: não temas, que eu te ajudo.",
+  "ponte": "Em Isaías 41:13, Deus diz a Israel: não temas, que eu te ajudo.",
+  "pergunta": "O que você já fez e ainda te dá medo?",
+  "chamada": "Compartilhe com alguém que precisa ouvir isso.",
+  "hashtags": [
+   "#foradocontexto",
+   "#isaias41",
+   "#palavradedeus",
+   "#fé"
+  ],
+  "emoji": "📖"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e41_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E41.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Isaías 41:13",
+  "texto": "Porque eu, o Senhor, teu Deus, te tomo pela tua mão direita e te digo: Não temas, que eu te ajudo.",
+  "traducao": "ARA"
+ },
+ "cover_style": "quadro",
+ "cover_quadro": {
+  "kicker": "FORA DO CONTEXTO · EPISÓDIO 18",
+  "big": [
+   "“FAZ A TUA PARTE",
+   "QUE EU TE AJUDO”",
+   "ESTÁ NA BÍBLIA?"
+  ],
+  "tagline": "O que o texto diz mesmo?"
+ },
+ "karaoke_color": "&H0066B3FF",
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Você já ouviu: faz a tua parte que eu te ajudo?",
+   "visual": {
+    "meaning": "trabalho",
+    "meaning_en": "trabalho",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Muita gente repete como versículo, mas essa frase não está na Bíblia.",
+   "visual": {
+    "meaning": "dúvida",
+    "meaning_en": "dúvida",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Isaías quarenta e um, versículo treze: Porque eu, o Senhor, teu Deus, te tomo pela tua mão direita e te digo: Não temas, que eu te ajudo.",
+   "visual": {
+    "meaning": "Isaías",
+    "meaning_en": "Isaías",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Repara: o eu te ajudo está lá. A cobrança antes dele, não.",
+   "visual": {
+    "meaning": "mesa",
+    "meaning_en": "mesa",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Deus falava com Israel, um povo pequeno e com medo.",
+   "visual": {
+    "meaning": "exílio",
+    "meaning_en": "exílio",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Primeiro ele segura a mão. Depois diz: não temas.",
+   "visual": {
+    "meaning": "mão",
+    "meaning_en": "mão",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Isso não é cruzar os braços.",
+   "visual": {
+    "meaning": "braços cruzados",
+    "meaning_en": "braços cruzados",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Provérbios vinte e um lembra: o cavalo se prepara para a batalha, mas a vitória vem do Senhor.",
+   "visual": {
+    "meaning": "cavalo",
+    "meaning_en": "cavalo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Então trabalhe, estude, procure ajuda, cuide do que está ao seu alcance.",
+   "visual": {
+    "meaning": "ofício",
+    "meaning_en": "ofício",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Só não trate a ajuda de Deus como salário pelo seu esforço.",
+   "visual": {
+    "meaning": "pagamento",
+    "meaning_en": "pagamento",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Talvez você já tenha feito tudo o que podia e ainda esteja com medo.",
+   "visual": {
+    "meaning": "cansaço",
+    "meaning_en": "cansaço",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Antes de medir se fez o bastante, lembre quem segura a sua mão.",
+   "visual": {
+    "meaning": "mão",
+    "meaning_en": "mão",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ]
+}
