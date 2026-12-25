@@ -33,4 +33,4 @@
 - v8 (2026-12-24): Recorte cheio para objeto inteirico (arca com buracos na cabine)
 - v9 (2026-12-25): Abertura nova: segunda imagem na primeira fala (S01b), nome aceso no quadro 0 e fundo sombreado atras da figura
 
-- HISTÓRIAS 11 (25/12, ainda sem aprovação do dono): nome próprio dito na voz tem de cair sobre a pessoa certa da pintura (na gravura do anel, Hamã é o ajoelhado; o de pé é o rei). Travessia entre dois rostos distantes: 4 pontos (dois em cada rosto), para a câmera não parar no vazio. Nome atrás da figura: cabeça baixa (y0 885, z 1.25) deixa todas as letras visíveis. Nome que o Whisper grafa em inglês (Esther, Hamam): lista explícita em `agents/e01_v2_caption_pipeline.py`.
+- HISTÓRIAS 11 (25/12, aprovado pelo dono às 20:34): nome próprio dito na voz tem de cair sobre a pessoa certa da pintura (na gravura do anel, Hamã é o ajoelhado; o de pé é o rei). Travessia entre dois rostos distantes: 4 pontos (dois em cada rosto), para a câmera não parar no vazio. Nome atrás da figura: cabeça baixa (y0 885, z 1.25) deixa todas as letras visíveis. Nome que o Whisper grafa em inglês (Esther, Hamam): lista explícita em `agents/e01_v2_caption_pipeline.py`.
