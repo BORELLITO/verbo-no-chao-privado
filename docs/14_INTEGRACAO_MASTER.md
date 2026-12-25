@@ -37,7 +37,7 @@ Fonte única: `data/grade_atual.json`. Ver a situação na hora: `python tools/v
 | 31/12 qui | 11:48 · 18 “FAZ A TUA PARTE QUE EU TE AJUDO” ESTÁ NA BÍBLIA? | 18:53 · 21 SE DEUS É POR NÓS | 22:40 · 7 MOISÉS E O MAR |
 | 01/01 sex | 12:55 · 19 OLHO POR OLHO | 19:44 · 22 NÃO SE PREOCUPE COM O AMANHÃ | 20:59 · 8 DANIEL NA COVA DOS LEÕES |
 | 02/01 sab | 12:10 · 20 A FÉ MOVE MONTANHAS | 18:56 · 23 DARÁ ORDEM AOS SEUS ANJOS | 21:22 · 9 JONAS |
-| 03/01 dom | 12:24 · 21 EU E A MINHA CASA (a produzir) | 19:38 · 24 O SENHOR É A MINHA LUZ (a produzir) | 22:31 · 10 O FILHO PRÓDIGO (a produzir) |
+| 03/01 dom | 12:24 · 21 “EU E A MINHA CASA”: PROMESSA OU ESCOLHA? | 19:38 · 24 O SENHOR É A MINHA LUZ | 22:31 · 10 O FILHO PRÓDIGO |
 Situação PROPOSTA: ainda sem o ok do dono, e a recomendação de 25/12 é 1 por dia até a retenção melhorar. Títulos "a produzir" são previstos: mudam se a revisão pedir. Janelas: FORA 11:40–13:20, DORES 18:10–19:50, Histórias 20:50–22:40. Sorteio: `python tools/vnc_grade_random.py 2026-12-28 --semente 2812`.
 **Como se posta (dono, 24/12 18:46 e 18:51):** nada fica agendado dentro das redes; na hora, o agente posta nas 4 e confere. O dono não posta nada.
 
