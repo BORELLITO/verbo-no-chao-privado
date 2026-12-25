@@ -1,0 +1,231 @@
+{
+ "id": "E43",
+ "number": 7,
+ "title_lines": [
+  "Moisés",
+  "e o",
+  "mar"
+ ],
+ "reference": "Êxodo 14",
+ "timing": "whisper",
+ "music_page": "https://mixkit.co/free-stock-music/driving-ambition/",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Qual história você quer ver?\\NConte nos comentários."
+ ],
+ "posting": {
+  "hook": "Atrás vinha o exército do faraó. Na frente, só o mar.",
+  "resumo": "O povo teve medo e reclamou. Moisés disse que o Senhor lutaria por eles, e um vento forte soprou a noite toda até o mar se abrir.",
+  "pergunta": "Qual história da Bíblia você quer ver aqui?",
+  "hashtags": [
+   "#historiasdabiblia",
+   "#moises",
+   "#exodo",
+   "#marvermelho"
+  ],
+  "emoji": "🌊",
+  "ponte": "Moisés disse que o Senhor lutaria por eles.",
+  "chamada": "Compartilhe com alguém que gosta de ouvir a Bíblia contada."
+ },
+ "_instrucoes": "Motor historias_pintura. Nao autoriza publicacao.",
+ "selection": "contracts/e43_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E43.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Atrás vinha o exército do faraó. Na frente, só o mar.",
+   "visual": {
+    "meaning": "Moisés",
+    "meaning_en": "Moisés",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Moisés tinha acabado de tirar Israel da escravidão no Egito.",
+   "visual": {
+    "meaning": "saída do Egito",
+    "meaning_en": "saída do Egito",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Mas o faraó se arrependeu e saiu atrás com seus carros de guerra.",
+   "visual": {
+    "meaning": "carros",
+    "meaning_en": "carros",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "biblical_reference",
+   "text": "O povo viu os egípcios chegando e teve muito medo.",
+   "visual": {
+    "meaning": "medo",
+    "meaning_en": "medo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "biblical_reference",
+   "text": "E reclamou: era melhor servir no Egito do que morrer no deserto.",
+   "visual": {
+    "meaning": "reclamação",
+    "meaning_en": "reclamação",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "biblical_reference",
+   "text": "Moisés respondeu: não tenham medo. O Senhor vai lutar por vocês.",
+   "visual": {
+    "meaning": "Moisés fala",
+    "meaning_en": "Moisés fala",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "A nuvem que guiava o povo ficou entre os dois acampamentos.",
+   "visual": {
+    "meaning": "nuvem",
+    "meaning_en": "nuvem",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Moisés estendeu a mão. E um vento forte soprou a noite toda.",
+   "visual": {
+    "meaning": "vento",
+    "meaning_en": "vento",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "reflection",
+   "text": "O mar se abriu, e Israel passou em terra seca.",
+   "visual": {
+    "meaning": "travessia",
+    "meaning_en": "travessia",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Os egípcios foram atrás. De manhã, as águas voltaram e cobriram o exército.",
+   "visual": {
+    "meaning": "águas",
+    "meaning_en": "águas",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Do outro lado, o povo viu o que Deus fez, e confiou nele.",
+   "visual": {
+    "meaning": "outra margem",
+    "meaning_en": "outra margem",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Qual história da Bíblia você quer ver aqui? Conta nos comentários e se inscreve no canal.",
+   "visual": {
+    "meaning": "convite",
+    "meaning_en": "convite",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER_NA_INGESTAO",
+ "versiculo_chave": {
+  "ref": "Êxodo 14:14",
+  "traducao": "ARA"
+ }
+}
