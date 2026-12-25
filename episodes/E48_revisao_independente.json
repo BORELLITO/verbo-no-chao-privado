@@ -1,0 +1,63 @@
+{
+ "episode": "E48",
+ "protocolo": "v2",
+ "roteiro_sha": "d03adfd9fac1ca39",
+ "cenas_sha": {
+  "S01": "90d813b90f16",
+  "S02": "877239dd3adf",
+  "S03": "869c926577ad",
+  "S04": "768acaab07a1",
+  "S05": "ddce59575170",
+  "S06": "72ca414abe62",
+  "S07": "4e2894fbe821",
+  "S08": "42098d02364f",
+  "S09": "bf47f6dd9723",
+  "S10": "73c87001f0bd",
+  "S11": "747e3b1d095c",
+  "S12": "e205afd0a899"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Salmos 91:11",
+  "texto": "Porque aos seus anjos dará ordens a teu respeito, para que te guardem em todos os teus caminhos.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/sl/91",
+   "https://www.bible.com/pt/bible/1608/PSA.91.11.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S04",
+   "texto": "Repare: quem dá a ordem é Deus. Os anjos obedecem.",
+   "conferida": true
+  },
+  {
+   "cena": "S05",
+   "texto": "Por isso, a nossa confiança está em Deus, que envia os anjos.",
+   "conferida": true
+  },
+  {
+   "cena": "S06",
+   "texto": "O mesmo salmo fala de angústia: Deus promete estar com quem o chama.",
+   "conferida": true
+  },
+  {
+   "cena": "S07",
+   "texto": "Não quer dizer que nada vai doer. Quer dizer que a dor não afasta Deus.",
+   "conferida": true
+  },
+  {
+   "cena": "S08",
+   "texto": "O diabo citou este salmo para Jesus saltar do templo, e Jesus disse não.",
+   "conferida": true
+  },
+  {
+   "cena": "S12",
+   "texto": "Você pode não ver os anjos. Mas Deus vê você.",
+   "conferida": true
+  }
+ ],
+ "nota": "APROVADO_COM_AJUSTES: postagem (obrigatorio) e S05, S06, S08 (recomendados) aplicados com a redacao exata do revisor. Titulo mantido na forma da ARC, aceito pelo revisor. Leitura por trechos via ferramenta, nao pela pagina bruta."
+}
