@@ -6,10 +6,10 @@
  "versiculo": "Se tiverdes fé como um grão de mostarda, direis a este monte: Passa daqui para acolá, e ele passará. Nada vos será impossível.",
  "frase_final": "FÉ COMO UM GRÃO DE MOSTARDA",
  "variacao": {
-  "objeto_simbolo": "a montanha que sai da mesa aos 2 s, trocada no fim pela semente na mão do semeador",
-  "abertura": "título inteiro no primeiro quadro, SEMPRE? em laranja antes de 1 s e a montanha saindo da mesa para dar lugar a um homem que ora",
+  "objeto_simbolo": "a montanha enorme do começo, trocada pela semente na mão do semeador",
+  "abertura": "o Matterhorn sozinho com A FÉ MOVE MONTANHAS cravado na encosta",
   "transicao": "a mesa sobe em degraus como quem escala, chega ao topo no meio e desce do outro lado",
-  "virada": "o homem que ora e a pergunta FOI POUCA FÉ caem; entra o semeador com a medida de Jesus"
+  "virada": "no lugar da montanha entra o semeador; a frase popular cai e a medida de Jesus aparece"
  },
  "estacoes": {
   "A": [
@@ -209,19 +209,6 @@
     0.95,
     0.8
    ]
-  },
-  "E47-orando": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacek_Malczewski_-_Praying_man_-_MP_1906_MNW_-_National_Museum_in_Warsaw.jpg?width=3000",
-   "titulo": "Homem em oração (1906)",
-   "autor": "Jacek Malczewski",
-   "lic": "Public domain",
-   "caixa": [
-    0.07,
-    0.02,
-    0.93,
-    0.74
-   ]
   }
  },
  "cenas": {
@@ -230,7 +217,7 @@
    "camera": {
     "zoom": [
      1.05,
-     1.0
+     0.99
     ],
     "giro": 1
    },
@@ -242,19 +229,17 @@
      "y": 398,
      "w": 780,
      "rot": -1.0,
-     "em": "S01",
-     "de": "cima",
-     "sai": "S01:e-0.42"
+     "sai": "S12-0.1"
     },
     {
      "e": "tira",
      "id": "a1",
      "texto": "A FÉ MOVE",
      "y": 748,
-     "em": "S01-0.5",
+     "em": "S01:fé",
      "rot": -1.5,
      "fs": 96,
-     "sai": "S01:e-0.36",
+     "sai": "S12+0.35",
      "x": 63
     },
     {
@@ -262,66 +247,11 @@
      "id": "a2",
      "texto": "MONTANHAS",
      "y": 866,
-     "em": "S01-0.5",
+     "em": "S01:montanhas-0.3",
      "rot": 1.3,
      "fs": 100,
-     "sai": "S01:e-0.3",
+     "sai": "S12+0.2",
      "x": 67
-    },
-    {
-     "e": "tira",
-     "id": "a0",
-     "texto": "SEMPRE?",
-     "y": 979,
-     "em": "S01+0.6",
-     "rot": -2.2,
-     "fs": 96,
-     "cor": "laranja",
-     "de": "baixo",
-     "sai": "S01:e-0.36",
-     "x": 106
-    },
-    {
-     "e": "caneta",
-     "forma": "circulo",
-     "alvo": "a0",
-     "em": "S01+1.05",
-     "dur": 0.5,
-     "sai": "S01:e-0.36"
-    },
-    {
-     "e": "foto",
-     "obra": "E47-orando",
-     "x": 150,
-     "y": 398,
-     "w": 780,
-     "rot": 1.3,
-     "em": "S01:e-0.4",
-     "de": "dir",
-     "sai": "S12-0.1"
-    },
-    {
-     "e": "tira",
-     "id": "a4",
-     "texto": "VOCÊ OROU",
-     "y": 868,
-     "em": "S01:você",
-     "rot": -1.4,
-     "fs": 92,
-     "sai": "S02:muitos-0.15",
-     "x": 68
-    },
-    {
-     "e": "tira",
-     "id": "a7",
-     "texto": "E NADA MUDOU?",
-     "y": 995,
-     "em": "S01:nada-0.15",
-     "rot": 1.4,
-     "fs": 84,
-     "cor": "laranja",
-     "sai": "S02:muitos-0.1",
-     "x": 26
     }
    ]
   },
@@ -330,7 +260,7 @@
    "camera": {
     "zoom": [
      1.0,
-     1.05
+     1.04
     ],
     "giro": -0.8
    },
@@ -339,12 +269,12 @@
      "e": "tira",
      "id": "a3",
      "texto": "FOI POUCA FÉ?",
-     "y": 930,
+     "y": 1000,
      "em": "S02:muitos",
      "rot": -1.2,
-     "fs": 92,
-     "sai": "S12+0.25",
-     "x": 25
+     "fs": 80,
+     "sai": "S03-0.1",
+     "x": 66
     },
     {
      "e": "caneta",
@@ -352,7 +282,7 @@
      "alvo": "a3",
      "em": "S02:fé",
      "dur": 0.6,
-     "sai": "S12+0.2"
+     "sai": "S03-0.1"
     }
    ]
   },
