@@ -87,7 +87,7 @@ def abrir_numeros(canon, asr):
     """O Whisper escreve '41' onde a voz disse 'quarenta e um'. Abre o algarismo em palavras SO quando o roteiro tem exatamente essa sequencia; o tempo ouvido e dividido pelo tamanho de cada palavra."""
     ks = [norm(c["text"]) for c in canon]; out = []
     for w in asr:
-        k = w["key"]; seq = [norm(x) for x in por_extenso(int(k))] if k.isdigit() and 0 < int(k) < 200 else []
+        k = w["key"]; seq = [norm(x) for x in por_extenso(int(k))] if k.isdigit() and 9 < int(k) < 200 else []   # de 1 a 9 segue opcional (pt_notation)
         if not seq or not any(ks[i:i + len(seq)] == seq for i in range(len(ks) - len(seq) + 1)): out.append(w); continue
         t, tot = w["start"], sum(map(len, seq))
         for x in seq: f = t + (w["end"] - w["start"]) * len(x) / tot; out.append({**w, "text": x, "key": x, "start": t, "end": f}); t = f
