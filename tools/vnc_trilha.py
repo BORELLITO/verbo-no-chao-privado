@@ -67,6 +67,8 @@ def medir(cfg, root=R):
         try:
             d = Path("/tmp") / f"{s}.mp3"; x = fetch_music(d, PAG % s); m = medir_faixa(d, cfg.get("segundos", 72), cfg.get("acento_s"))
             if "erro" in m: print("VNC_TRILHA_FORA", s, m["erro"]); continue
+            mi, se = f["dur"].split(":")
+            if abs(m["dur_total"] - int(mi) * 60 - int(se)) > 4: print("VNC_TRILHA_FORA", s, f"duracao {m['dur_total']} s nao bate com a ficha {f['dur']}: e outra faixa"); continue
             m["id"] = x["mixkit_id"]; m["sha256"] = x["sha256"][:16]; m["nota"], m["fora"] = nota(m, p); print("VNC_TRILHA", json.dumps({"slug": s, "medida": m}, ensure_ascii=False))
         except Exception as e: print("VNC_TRILHA_FORA", s, repr(e)[:160])   # noqa
     print("VNC_TRILHA_FIM", cfg["quadro"], len(fila))

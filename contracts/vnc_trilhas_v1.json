@@ -91,7 +91,39 @@
    "genero": "Atmospheres, Film Score",
    "clima": "misterioso, sério",
    "instrumentos": "baixo, percussão",
-   "etiquetas": "documentário, mistério"
+   "etiquetas": "documentário, mistério",
+   "medida": {
+    "inicio": 94.97,
+    "dur_total": 294.9,
+    "bpm": 112.3,
+    "ataques_s": 3.14,
+    "percussao": 0.037,
+    "menor": true,
+    "voz": 0.258,
+    "brilho_hz": 1190,
+    "arco_db": 3.7,
+    "buraco_db": -4.7,
+    "entrada_db": 2.2,
+    "acento": 1.25,
+    "curva": [
+     4.3,
+     -4.3,
+     -3.2,
+     -2.1,
+     -1.7,
+     -5.6,
+     -1.3,
+     -0.6,
+     -4.8,
+     -0.3,
+     4.5,
+     0.8
+    ],
+    "id": "565",
+    "sha256": "3d1d4ee42d13c167",
+    "nota": 100,
+    "fora": []
+   }
   },
   "masking-the-masters": {
    "titulo": "Masking the Masters",
@@ -101,17 +133,41 @@
    "genero": "Orchestral Hybrid",
    "clima": "hipnótico, sério",
    "instrumentos": "baixo, percussão",
-   "etiquetas": "documentário, investigação"
-  },
-  "relax": {
-   "titulo": "Relax",
-   "quadro": "FORA",
-   "autor": "Francisco Alvear",
-   "dur": "2:30",
-   "genero": "Traditional",
-   "clima": "misterioso, atmosférico",
-   "instrumentos": "teclado, marimba",
-   "etiquetas": "mistério, investigação"
+   "etiquetas": "documentário, investigação",
+   "medida": {
+    "inicio": 127.73,
+    "dur_total": 220.0,
+    "bpm": 99.4,
+    "ataques_s": 5.35,
+    "percussao": 0.126,
+    "menor": true,
+    "voz": 0.409,
+    "brilho_hz": 2009,
+    "arco_db": 4.5,
+    "buraco_db": -4.9,
+    "entrada_db": -0.6,
+    "acento": 0.76,
+    "curva": [
+     1.0,
+     0.2,
+     -1.4,
+     -2.5,
+     0.4,
+     1.7,
+     2.7,
+     1.5,
+     1.5,
+     2.9,
+     4.2,
+     2.6
+    ],
+    "id": "552",
+    "sha256": "4a25af9231e40f1a",
+    "nota": 74,
+    "fora": [
+     "ataques_s 5.35 fora de 0.8-4.5"
+    ]
+   }
   },
   "pianinni": {
    "titulo": "Pianinni",
@@ -121,7 +177,39 @@
    "genero": "Corporate Music",
    "clima": "misterioso",
    "instrumentos": "baixo, percussão",
-   "etiquetas": "drama, investigação"
+   "etiquetas": "drama, investigação",
+   "medida": {
+    "inicio": 0.28,
+    "dur_total": 117.7,
+    "bpm": 80.7,
+    "ataques_s": 2.47,
+    "percussao": 0.43,
+    "menor": true,
+    "voz": 0.353,
+    "brilho_hz": 1848,
+    "arco_db": 1.5,
+    "buraco_db": -5.1,
+    "entrada_db": -0.5,
+    "acento": 1.16,
+    "curva": [
+     1.3,
+     0.1,
+     1.6,
+     3.4,
+     3.4,
+     0.2,
+     2.6,
+     3.0,
+     1.9,
+     2.9,
+     2.4,
+     1.0
+    ],
+    "id": "165",
+    "sha256": "edfc6a22f3848dad",
+    "nota": 100,
+    "fora": []
+   }
   },
   "torn-threads": {
    "titulo": "Torn Threads",
@@ -131,7 +219,41 @@
    "genero": "Electronica",
    "clima": "misterioso",
    "instrumentos": "baixo, percussão",
-   "etiquetas": "drama, investigação"
+   "etiquetas": "drama, investigação",
+   "medida": {
+    "inicio": 42.19,
+    "dur_total": 116.0,
+    "bpm": 143.6,
+    "ataques_s": 2.04,
+    "percussao": 0.12,
+    "menor": true,
+    "voz": 0.133,
+    "brilho_hz": 1720,
+    "arco_db": 5.4,
+    "buraco_db": -12.2,
+    "entrada_db": 2.7,
+    "acento": 1.37,
+    "curva": [
+     1.8,
+     0.5,
+     -7.3,
+     -6.0,
+     -7.3,
+     -9.6,
+     -12.4,
+     -8.3,
+     1.5,
+     1.5,
+     4.1,
+     0.8
+    ],
+    "id": "73",
+    "sha256": "1235607b51e5b94d",
+    "nota": 68,
+    "fora": [
+     "bpm 143.6 fora de 70-125"
+    ]
+   }
   },
   "minimalist-jazz": {
    "titulo": "Minimalist Jazz",
@@ -141,7 +263,39 @@
    "genero": "World",
    "clima": "misterioso, sério",
    "instrumentos": "contrabaixo, percussão",
-   "etiquetas": "cinema"
+   "etiquetas": "cinema",
+   "medida": {
+    "inicio": 79.32,
+    "dur_total": 164.4,
+    "bpm": 112.3,
+    "ataques_s": 3.11,
+    "percussao": 0.086,
+    "menor": true,
+    "voz": 0.107,
+    "brilho_hz": 975,
+    "arco_db": 0.8,
+    "buraco_db": -5.4,
+    "entrada_db": -1.2,
+    "acento": 1.05,
+    "curva": [
+     -0.1,
+     0.6,
+     0.6,
+     -0.1,
+     -2.1,
+     -2.2,
+     -1.1,
+     1.7,
+     1.5,
+     1.5,
+     1.8,
+     2.2
+    ],
+    "id": "651",
+    "sha256": "4d760a7cb70b4316",
+    "nota": 100,
+    "fora": []
+   }
   },
   "feedback-dreams": {
    "titulo": "Feedback Dreams",
@@ -151,7 +305,43 @@
    "genero": "Ambient, Atmospheres",
    "clima": "misterioso, atmosférico",
    "instrumentos": "sintetizador",
-   "etiquetas": "documentário, investigação"
+   "etiquetas": "documentário, investigação",
+   "medida": {
+    "inicio": 15.53,
+    "dur_total": 149.3,
+    "bpm": 129.2,
+    "ataques_s": 1.56,
+    "percussao": 0.023,
+    "menor": true,
+    "voz": 0.996,
+    "brilho_hz": 887,
+    "arco_db": 6.9,
+    "buraco_db": -13.4,
+    "entrada_db": -2.5,
+    "acento": 0.27,
+    "curva": [
+     -3.9,
+     -4.6,
+     -0.3,
+     -1.9,
+     -0.5,
+     4.0,
+     7.6,
+     1.9,
+     5.6,
+     4.9,
+     -3.9,
+     3.2
+    ],
+    "id": "588",
+    "sha256": "13dff735e4cc2cc0",
+    "nota": 41,
+    "fora": [
+     "bpm 129.2 fora de 70-125",
+     "percussao 0.023 fora de 0.03-0.6",
+     "ocupa a faixa da voz (0.996)"
+    ]
+   }
   },
   "moon-walk": {
    "titulo": "Moon Walk",
@@ -161,7 +351,39 @@
    "genero": "Electronica",
    "clima": "sério, tenso",
    "instrumentos": "baixo, sintetizador",
-   "etiquetas": "cinema, investigação"
+   "etiquetas": "cinema, investigação",
+   "medida": {
+    "inicio": 28.19,
+    "dur_total": 204.7,
+    "bpm": 99.4,
+    "ataques_s": 2.99,
+    "percussao": 0.057,
+    "menor": true,
+    "voz": 0.049,
+    "brilho_hz": 599,
+    "arco_db": 5.2,
+    "buraco_db": -2.7,
+    "entrada_db": 2.4,
+    "acento": 0.3,
+    "curva": [
+     0.0,
+     -1.7,
+     -2.4,
+     -3.2,
+     -2.7,
+     -4.9,
+     -3.2,
+     -3.4,
+     4.0,
+     1.4,
+     4.1,
+     3.1
+    ],
+    "id": "609",
+    "sha256": "72980d92ff6fe560",
+    "nota": 100,
+    "fora": []
+   }
   },
   "classical-5": {
    "titulo": "Classical 5",

@@ -4,7 +4,7 @@
   python -m agents.vnc_prevoice review-write <EP> --revisor T --veredito APROVADO|REPROVADO --ara-texto "..." --pontuacao sim|nao
                                 --fonte URL [--fonte URL] --sensiveis S02,S05 [--nota T]
 O review-write recusa gravar APROVADO se o ARA digitado difere do contrato, se a pontuacao nao foi conferida ou se faltam 2 frases sensiveis."""
-import json, sys
+import json, re, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RATE = 0.397          # s/palavra da voz real (medido)
@@ -44,7 +44,16 @@ def music_check(ep, cfg, root=ROOT):
     if not mine: return ["MUSICA: trilha nao registrada para o episodio (modo music da curadoria)"]
     ids = {str(m.get("mixkit_id") or m.get("id")) for m in mine}
     outros = [m for m in reg.get("music_used", []) if m.get("episode") != ep and str(m.get("mixkit_id") or m.get("id")) in ids]
-    return [f"MUSICA: trilha {sorted(ids)} ja usada em {o.get('episode')}" for o in outros]
+    return [f"MUSICA: trilha {sorted(ids)} ja usada em {o.get('episode')}" for o in outros] + trilha_do_quadro(ep, cfg, root)
+
+
+def trilha_do_quadro(ep, cfg, root=ROOT):
+    """Dono, 25/12/2026: cada quadro tem o seu som. Do E50 em diante a trilha sai do sorteio (tools/vnc_trilha.py), medida no perfil do quadro."""
+    if not re.fullmatch(r"E\d+", ep) or int(ep[1:]) < 50 or not (root / "contracts/vnc_trilhas_v1.json").exists(): return []
+    from agents import vnc_naming as N
+    q = (N.entry(ep, root) or {}).get("quadro"); f = json.loads((root / "contracts/vnc_trilhas_v1.json").read_text(encoding="utf8"))["faixas"].get(cfg["music_page"].rstrip("/").split("/")[-1])
+    if not f: return ["MUSICA: trilha fora do banco por quadro; usar python tools/vnc_trilha.py sortear " + ep]
+    return [] if f["quadro"] == q and (f.get("medida") or {}).get("nota", 0) >= 70 else [f"MUSICA: trilha e do quadro {f['quadro']} (nota {(f.get('medida') or {}).get('nota')}), o episodio e {q}: sortear de novo"]
 
 
 def capa_check(cfg, root=ROOT, ts=124, max_px=950):
