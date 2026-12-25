@@ -11,7 +11,7 @@ Pedido do dono: "Prompt Master V3.0" (24/12/2026 17:03). Guia curto: `AGENTS.md`
 ## 2. Os três motores: especializações por quadro, não etapas em sequência
 | | FORA DO CONTEXTO | DORES DA VIDA | HISTÓRIAS DA BÍBLIA |
 |---|---|---|---|
-| Motor | `fora_mesa` v8 | `dores_luz` v12 | `historias_pintura` v8 |
+| Motor | `fora_mesa` v8 | `dores_luz` v13 | `historias_pintura` v8 |
 | Ideia | Mesa de investigação | Uma luz | Dentro da pintura |
 | Entrada | `contracts/arte_<EP>.json` + palavras com tempo + obras | igual | igual |
 | Saída | vídeo mudo, efeitos, capa | igual | igual |

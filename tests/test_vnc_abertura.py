@@ -23,5 +23,5 @@ class SegundaImagem(unittest.TestCase):
             for k, v in q["cenas"].items():
                 o[k] = v
                 if k == depois: o["S01b"] = b
-            q["cenas"] = o; return [e for e in G.check_motor(q, cfg) if "S01b" in e or "mesmas cenas" in e]
+            q["cenas"] = o; return [e for e in G.check_motor(q, cfg) if "segunda imagem" in e or "mesmas cenas" in e]
         s.assertEqual(com("S01:está-0.1"), []); s.assertTrue(com("S02:caminho")); s.assertTrue(com("S01:está", "S02"))

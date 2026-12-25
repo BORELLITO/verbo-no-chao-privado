@@ -16,6 +16,7 @@
 - DORES 21 (24/12): luz [300, 560]. Cabelo solto sobre fundo escuro sai com pontas no recorte comum: `macio` com contorno justo resolve. Contorno que não inclui o cabelo inteiro cria orelha falsa. Casal pequeno sobre mar escuro: sem `perto` (a silhueta deixa riscos). Luz ao lado da cabeça, nunca em cima dela.
 - DORES 22 (25/12): luz [400, 580]. Vela, janela e porta como `janela` com a pessoa ao lado já na pintura funcionam muito bem de noite. Figura diante de parede clara: sem `perto` (o fundo refeito deixa mancha).
 - DORES 23 (25/12): luz [740, 480]. Porta pálida como `janela` vira a cena mais forte. Pintura de asas brancas: `claro` por volta de 158 e plano mais aberto, senão as asas somem na luz. Pintura pequena e pastosa (Uhde) não aguenta recorte: o rosto some; trocar a obra. A voz curta demais numa palavra parava a montagem (`cue_too_short`): corrigido na divisão das legendas, com teste.
+- DORES 23, teste de abertura (25/12, espera o dono): a abertura antiga nascia escura, só trocava aos 3 s e apagava tudo aos 5,5 s (`escuro` antes do versículo). Figura pequena na segunda imagem some no celular: `larg` perto de 1.75. Primeira legenda de menos de 0,9 s não dá para ler: corrigido na divisão das legendas.
 ## A observar no primeiro episódio inteiro
 - Se 60 s com uma cor só cansam. Recurso previsto: a luz recua depois do versículo e volta plena no fim.
 
