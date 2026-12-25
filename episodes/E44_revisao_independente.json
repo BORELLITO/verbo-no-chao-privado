@@ -1,0 +1,58 @@
+{
+ "episode": "E44",
+ "protocolo": "v2",
+ "roteiro_sha": "b30111f64b5dd988",
+ "cenas_sha": {
+  "S01": "4a7898b9510c",
+  "S02": "46119d64709d",
+  "S03": "4c4a846519f1",
+  "S04": "4d813182e653",
+  "S05": "e19d81be57b1",
+  "S06": "c27141deff3d",
+  "S07": "169e7c4a62a5",
+  "S08": "1b1fb3604ca1",
+  "S09": "ff2c99133f7b",
+  "S10": "5f15128ef90c",
+  "S11": "2eac41b01d24",
+  "S12": "04ae79d53ba2"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Mateus 5:39",
+  "texto": "Eu, porém, vos digo: não resistais ao perverso; mas, a qualquer que te ferir na face direita, volta-lhe também a outra.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/mt/5",
+   "https://www.bible.com/pt/bible/1608/MAT.5.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S02",
+   "texto": "A frase está na Bíblia. Mas não era licença para vingança.",
+   "conferida": true
+  },
+  {
+   "cena": "S04",
+   "texto": "Na lei de Moisés, essa frase orientava os juízes: a pena não podia passar do dano.",
+   "conferida": true
+  },
+  {
+   "cena": "S06",
+   "texto": "Só que virou desculpa para revidar.",
+   "conferida": true
+  },
+  {
+   "cena": "S07",
+   "texto": "Jesus vai além. Naquele tempo, o tapa na face direita era uma grande humilhação.",
+   "conferida": true
+  },
+  {
+   "cena": "S09",
+   "texto": "Isso não é aceitar violência. Quem corre perigo pode sair, pedir ajuda e procurar a justiça.",
+   "conferida": true
+  }
+ ],
+ "nota": "APROVADO_COM_AJUSTES: S04 (obrigatorio), S05, S09 e postagem aplicados com a redacao exata do revisor. Na ARA o v.39 termina em ponto e virgula. Leitura por trechos via ferramenta, nao pela pagina bruta; Exodo 21, Levitico 24 e Deuteronomio 19 nao podem ir entre aspas na tela."
+}
