@@ -37,4 +37,4 @@
 - v13 (2026-12-25): Troca de imagem dentro da frase (cena S01b com em), passagem piscar e cena que ja comeca acesa; opcionais
 - DORES 24 (aprovado pelo dono em 25/12 14:38): na abertura, a obra do piscar deve ter uma chama real no MESMO ponto da luz do episódio (a vela responde ao "a luz se apaga"). Se a chama da obra fica do outro lado, trocar de obra. Obra escura e detalhada vai como `paisagem`, sem `perto`: recorte solto ali vira borrão. Cabeça a 40 px ou mais abaixo do logo.
 
-- DORES 25 (25/12, ainda sem aprovação do dono): `janela` com chão claro na base deixa uma linha reta no fim da pintura; usar margem de baixo (m = 0,.06,0,.14). Contorno de `perto` cortando chapéu, touca ou auréola cria faixa clara na cabeça: contornar por fora do cabelo. Homem pequeno contra o céu: `silhueta` 105 (80 comeu o corpo).
+- DORES 25 (25/12, aprovado pelo dono às 19:23): `janela` com chão claro na base deixa uma linha reta no fim da pintura; usar margem de baixo (m = 0,.06,0,.14). Contorno de `perto` cortando chapéu, touca ou auréola cria faixa clara na cabeça: contornar por fora do cabelo. Homem pequeno contra o céu: `silhueta` 105 (80 comeu o corpo).

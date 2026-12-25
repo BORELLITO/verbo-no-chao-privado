@@ -1,0 +1,231 @@
+{
+ "id": "E55",
+ "number": 11,
+ "title_lines": [
+  "A",
+  "rainha",
+  "Ester"
+ ],
+ "reference": "Ester 2-8",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Qual história você quer ver?\\NConte nos comentários."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "Ester podia morrer só por entrar na sala do rei.",
+  "resumo": "Ester era órfã, judia e rainha da Pérsia. Quando uma ordem condenou o seu povo, ela arriscou a vida para falar com o rei.",
+  "pergunta": "Qual história da Bíblia você quer ver aqui?",
+  "hashtags": [
+   "#historiasdabiblia",
+   "#rainhaester",
+   "#ester",
+   "#biblia"
+  ],
+  "emoji": "👑",
+  "ponte": "O livro de Ester não cita o nome de Deus nenhuma vez.",
+  "chamada": "Compartilhe com alguém que gosta de ouvir a Bíblia contada."
+ },
+ "_instrucoes": "Motor historias_pintura. Nao autoriza publicacao.",
+ "selection": "contracts/e55_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E55.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Ester podia morrer só por entrar na sala do rei.",
+   "visual": {
+    "meaning": "coragem",
+    "meaning_en": "coragem",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Órfã, judia, criada pelo primo Mordecai, ela virou rainha da Pérsia.",
+   "visual": {
+    "meaning": "coroa",
+    "meaning_en": "coroa",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "A pedido dele, não contou qual era o seu povo.",
+   "visual": {
+    "meaning": "segredo",
+    "meaning_en": "segredo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "biblical_reference",
+   "text": "Hamã, homem forte do reino, conseguiu uma ordem para matar todos os judeus.",
+   "visual": {
+    "meaning": "ordem",
+    "meaning_en": "ordem",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "biblical_reference",
+   "text": "Mordecai avisou a rainha: quem sabe você não chegou aí para uma hora como esta?",
+   "visual": {
+    "meaning": "aviso",
+    "meaning_en": "aviso",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Mas quem ia até o rei sem ser chamado podia morrer. Ester pediu três dias de jejum.",
+   "visual": {
+    "meaning": "jejum",
+    "meaning_en": "jejum",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Depois se vestiu de rainha e entrou.",
+   "visual": {
+    "meaning": "entrada",
+    "meaning_en": "entrada",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "O rei a viu e estendeu o cetro de ouro. Ela estava salva.",
+   "visual": {
+    "meaning": "cetro",
+    "meaning_en": "cetro",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "reflection",
+   "text": "Num banquete, Ester contou a verdade: o povo condenado era o dela, e o inimigo era Hamã.",
+   "visual": {
+    "meaning": "banquete",
+    "meaning_en": "banquete",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Hamã foi condenado, e uma nova ordem deixou os judeus se defenderem.",
+   "visual": {
+    "meaning": "virada",
+    "meaning_en": "virada",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "O livro de Ester não cita o nome de Deus. Mesmo assim, o povo viveu.",
+   "visual": {
+    "meaning": "livro",
+    "meaning_en": "livro",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Qual história da Bíblia você quer ver aqui? Conta nos comentários e se inscreve no canal.",
+   "visual": {
+    "meaning": "convite",
+    "meaning_en": "convite",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER_NA_INGESTAO",
+ "versiculo_chave": {
+  "ref": "Ester 4:14",
+  "traducao": "ARA"
+ }
+}

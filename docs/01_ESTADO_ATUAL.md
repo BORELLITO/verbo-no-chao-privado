@@ -5,9 +5,9 @@
 |---|---|
 | Motores (3) | prontos e aprovados; selos em dia; testes passando no main |
 | Linha automática (V3) | no main; provada com episódios novos (FORA 20 montado do início ao fim em 25/12) |
-| Estoque | 21 vídeos aprovados e guardados (DORES 18 a 24, FORA 16 a 22, HISTÓRIAS 4 a 10). FORA 22 está FORA da grade de postagem liberada (vai até 14/01): só entra com liberação nova |
-| Em produção | DORES 25 (CONFIA NO SENHOR, Provérbios 3:5-6): PRONTO PARA ASSISTIR (execução 51853746636, 69,07 s), espera o dono; não está no Drive nem hospedado. Dono, 25/12 17:23: aumentar o estoque, um por vez. Ordem: FORA 22, DORES 25, HISTÓRIAS 11 (voz: perguntar). POSTAGEM LIBERADA pelo dono em 25/12 16:05: 1 por dia, 4 redes, pelo Chrome dele (PC BORELLI), 25/12 a 14/01. FORA 15 (VIDA EM ABUNDÂNCIA) no ar nas 4 desde 25/12 16:20 (links em `data/postagens.json`). Próximo: DORES 18, 26/12 18:24 |
-| Últimos aprovados | FORA 22 (“O AMOR TUDO SUPORTA”: ATÉ A INJUSTIÇA?): dono, 25/12 18:11; no Drive ESTOQUE e hospedado (`vnc/fora22-4c874c845b`, capa `vnc/fora22-capa-630868d5d2`, execução 51846864870). HISTÓRIAS 10 (O FILHO PRÓDIGO): dono, 25/12 15:27; no Drive ESTOQUE e hospedado (`vnc/hdb10-2d6ab7aac4`, capa `vnc/hdb10-capa-b2135dfa33`, execução 51825149615). DORES 24 (O SENHOR É A MINHA LUZ): dono, 25/12 14:38; no Drive ESTOQUE e hospedado (`vnc/dores24-5e35cefd6e`, capa `vnc/dores24-capa-e213cb7b05`, execução 51820078823). FORA 21 (“EU E A MINHA CASA”: PROMESSA OU ESCOLHA?): dono, 25/12 13:50; no Drive ESTOQUE e hospedado (`vnc/fora21-0f70c21e3f`, capa `vnc/fora21-capa-1eba216f55`, execução 51814181584). NÃO postados |
+| Estoque | 22 vídeos aprovados e guardados (DORES 18 a 25, FORA 16 a 22, HISTÓRIAS 4 a 10). FORA 22 e DORES 25 estão FORA da grade de postagem liberada (vai até 14/01): só entram com liberação nova |
+| Em produção | HISTÓRIAS 11 (A RAINHA ESTER, Ester 2-8): roteiro em curso; uma geração de voz autorizada pelo dono em 25/12 19:23. Dono, 25/12 17:23: aumentar o estoque, um por vez. Ordem: FORA 22, DORES 25, HISTÓRIAS 11 (voz: perguntar). POSTAGEM LIBERADA pelo dono em 25/12 16:05: 1 por dia, 4 redes, pelo Chrome dele (PC BORELLI), 25/12 a 14/01. FORA 15 (VIDA EM ABUNDÂNCIA) no ar nas 4 desde 25/12 16:20 (links em `data/postagens.json`). Próximo: DORES 18, 26/12 18:24 |
+| Últimos aprovados | DORES 25 (CONFIA NO SENHOR): dono, 25/12 19:23; no Drive ESTOQUE e hospedado (`vnc/dores25-1536ed2bfa`, capa `vnc/dores25-capa-1549d77da9`, execução 51853746636). FORA 22 (“O AMOR TUDO SUPORTA”: ATÉ A INJUSTIÇA?): dono, 25/12 18:11; no Drive ESTOQUE e hospedado (`vnc/fora22-4c874c845b`, capa `vnc/fora22-capa-630868d5d2`, execução 51846864870). HISTÓRIAS 10 (O FILHO PRÓDIGO): dono, 25/12 15:27; no Drive ESTOQUE e hospedado (`vnc/hdb10-2d6ab7aac4`, capa `vnc/hdb10-capa-b2135dfa33`, execução 51825149615). DORES 24 (O SENHOR É A MINHA LUZ): dono, 25/12 14:38; no Drive ESTOQUE e hospedado (`vnc/dores24-5e35cefd6e`, capa `vnc/dores24-capa-e213cb7b05`, execução 51820078823). FORA 21 (“EU E A MINHA CASA”: PROMESSA OU ESCOLHA?): dono, 25/12 13:50; no Drive ESTOQUE e hospedado (`vnc/fora21-0f70c21e3f`, capa `vnc/fora21-capa-1eba216f55`, execução 51814181584). NÃO postados |
 | Estilos | aprovados e travados: docs/22 (`python -m motores.identidade check`). Nenhum teste aberto |
 | Trocados com abertura e trilha novas | HISTÓRIAS 9 (dono, 25/12 12:15; execução 51802521991; volta: `vnc/hdb9-2c9b9edd9b`, execução 51772971263). DORES 23 (dono, 25/12 11:21; execução 51794818071; volta: `vnc/dores23-dcb143b282`, execução 51765660693). FORA 20 (“A FÉ MOVE MONTANHAS”) com abertura e trilha novas: APROVADO pelo dono em 25/12 10:13, trocado no Drive ESTOQUE e na hospedagem (mesmo arquivo, sha conferido; execução 51786810992). Volta, se precisar: versão anterior na hospedagem `vnc/fora20-3b31a22a63`, execução 51756111246. FORA 21 não iniciado |
 | Abertura nova | aprovada; padrão para episódios novos (docs/05). Aprovada nos três quadros. Os outros 15 do estoque FICAM COMO ESTÃO, com a abertura e a trilha antigas (dono, 25/12 12:34): não refazer nem propor de novo; o padrão novo vale para episódios novos |
@@ -20,16 +20,16 @@
 | Quadro | Motor | Ideia | Provado com |
 |---|---|---|---|
 | FORA DO CONTEXTO | `fora_mesa` v8 | Mesa de investigação; cor de fundo alterna (12 cores) | FORA 15 a 22 |
-| DORES DA VIDA | `dores_luz` v13 | Uma luz: preto e branco com um ponto dourado | DORES 18 a 24 |
+| DORES DA VIDA | `dores_luz` v13 | Uma luz: preto e branco com um ponto dourado | DORES 18 a 25 |
 | HISTÓRIAS DA BÍBLIA | `historias_pintura` v9 | Dentro da pintura | HISTÓRIAS 4 a 10 |
 Código, instruções e memória de cada um: `motores/`. Visual antigo (pintura em tela cheia, paisagem filmada): BLOQUEADO. Arquitetura, testes e manual: `docs/21_ARQUITETURA_V3.md`.
 
 ## 3. Vídeos (atualizado em 25/12 17:00)
 | Quadro | Postados | No estoque, aprovados | Próximo número |
 |---|---|---|---|
-| DORES DA VIDA | 1 a 17 | 18 DEUS CUIDA DE VOCÊ, 19 DEUS É O NOSSO REFÚGIO, 20 O SENHOR É O MEU PASTOR, 21 a 24 | 25 |
+| DORES DA VIDA | 1 a 17 | 18 DEUS CUIDA DE VOCÊ, 19 DEUS É O NOSSO REFÚGIO, 20 O SENHOR É O MEU PASTOR, 21 a 25 | 26 |
 | FORA DO CONTEXTO | 1 a 15 | 16 EIS QUE ESTOU À PORTA, 17 RAIZ DE TODO MAL?, 18 a 22 | 23 |
-| HISTÓRIAS DA BÍBLIA | 1 a 3 | 4 PEDRO NEGOU JESUS, 5 a 10 | 11 (voz: perguntar) |
+| HISTÓRIAS DA BÍBLIA | 1 a 3 | 4 PEDRO NEGOU JESUS, 5 a 10 | 11 em produção (voz autorizada) |
 | ORANDO COM O VERBO | 1 a 5 | nenhum; fora da grade | parado |
 Execução de cada vídeo: `data/linha/<EP>.json`. Versões antigas: na lixeira do Drive (recuperáveis até 23/01/2027).
 
