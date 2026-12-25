@@ -6,7 +6,8 @@
 | Motores (3) | prontos e aprovados; selos em dia; testes passando no main |
 | Linha automática (V3) | no main; provada com episódios novos (FORA 20 montado do início ao fim em 25/12) |
 | Estoque | 18 vídeos aprovados e guardados |
-| Em produção | nada; FORA 21 espera a conversa com o dono |
+| Em produção | TESTE de abertura do FORA 20 (dono, 25/12 08:27, só 1 vídeo): MONTADO (execução 51780253329, mesma voz, sem crédito), esperando o dono assistir. Plano em `prototipos/abertura_FORA20_teste.json`; o aprovado segue valendo (Drive, hospedagem e `contracts/`). FORA 21 não iniciado |
+| Retenção (TikTok Studio, 25/12, 5 vídeos lidos, visual antigo) | tempo médio de 4,2 a 6,7 s; a maioria sai em 0:02; até o fim 0,5% a 4,9% |
 | Postagem | SUSPENSA (dono, 23/12 06:37). Aprovar vídeo ou grade não libera |
 | Conta Meta | suspensa por segurança em 24/12 18:16; recuperada (relato do dono, 18:28). Sem acesso nosso até ele liberar |
 
