@@ -6,14 +6,14 @@
 | Motores (3) | prontos e aprovados; selos em dia; testes passando no main |
 | Linha automática (V3) | no main; provada com episódios novos (FORA 20 montado do início ao fim em 25/12) |
 | Estoque | 18 vídeos aprovados e guardados |
-| Em produção | nada. Grade de 1 por dia (28/12 a 17/01): 21 vídeos aprovados, no Drive e hospedados. Postagem automática montada em modo de teste (docs/23). Falta o dono liberar a postagem e a Meta |
+| Em produção | nada. POSTAGEM LIBERADA pelo dono em 25/12 16:05: 1 por dia, 4 redes, pelo Chrome dele (PC BORELLI), 25/12 a 14/01. FORA 15 (VIDA EM ABUNDÂNCIA) no ar nas 4 desde 25/12 16:20 (links em `data/postagens.json`). Próximo: DORES 18, 26/12 18:24 |
 | Últimos aprovados | HISTÓRIAS 10 (O FILHO PRÓDIGO): dono, 25/12 15:27; no Drive ESTOQUE e hospedado (`vnc/hdb10-2d6ab7aac4`, capa `vnc/hdb10-capa-b2135dfa33`, execução 51825149615). DORES 24 (O SENHOR É A MINHA LUZ): dono, 25/12 14:38; no Drive ESTOQUE e hospedado (`vnc/dores24-5e35cefd6e`, capa `vnc/dores24-capa-e213cb7b05`, execução 51820078823). FORA 21 (“EU E A MINHA CASA”: PROMESSA OU ESCOLHA?): dono, 25/12 13:50; no Drive ESTOQUE e hospedado (`vnc/fora21-0f70c21e3f`, capa `vnc/fora21-capa-1eba216f55`, execução 51814181584). NÃO postados |
 | Estilos | aprovados e travados: docs/22 (`python -m motores.identidade check`). Nenhum teste aberto |
 | Trocados com abertura e trilha novas | HISTÓRIAS 9 (dono, 25/12 12:15; execução 51802521991; volta: `vnc/hdb9-2c9b9edd9b`, execução 51772971263). DORES 23 (dono, 25/12 11:21; execução 51794818071; volta: `vnc/dores23-dcb143b282`, execução 51765660693). FORA 20 (“A FÉ MOVE MONTANHAS”) com abertura e trilha novas: APROVADO pelo dono em 25/12 10:13, trocado no Drive ESTOQUE e na hospedagem (mesmo arquivo, sha conferido; execução 51786810992). Volta, se precisar: versão anterior na hospedagem `vnc/fora20-3b31a22a63`, execução 51756111246. FORA 21 não iniciado |
 | Abertura nova | aprovada; padrão para episódios novos (docs/05). Aprovada nos três quadros. Os outros 15 do estoque FICAM COMO ESTÃO, com a abertura e a trilha antigas (dono, 25/12 12:34): não refazer nem propor de novo; o padrão novo vale para episódios novos |
 | Trilha por quadro | regra do dono (docs/05); banco `contracts/vnc_trilhas_v1.json`: livres depois do FORA 21 e do DORES 24: FORA 4, DORES 1, HISTÓRIAS 2 (depois do HISTÓRIAS 10) (procurar mais de DORES antes do DORES 26); aprovadas na medição; trava na pré-voz e na linha (E50 em diante e todo episódio refeito) |
 | Retenção (TikTok Studio, 25/12, 5 vídeos lidos, visual antigo) | tempo médio de 4,2 a 6,7 s; a maioria sai em 0:02; até o fim 0,5% a 4,9% |
-| Postagem | SUSPENSA (dono, 23/12 06:37). Aprovar vídeo ou grade não libera |
+| Postagem | LIBERADA (dono, 25/12 16:05): "Vamos fazer pelo navegador meu, do PC BORELLI… já começa hoje". Como fazer: docs/23. API da Meta fora de uso |
 | Conta Meta | suspensa por segurança em 24/12 18:16; recuperada (relato do dono, 18:28). Sem acesso nosso até ele liberar |
 
 ## 2. Motores
@@ -34,16 +34,16 @@ Código, instruções e memória de cada um: `motores/`. Visual antigo (pintura 
 Execução de cada vídeo: `data/linha/<EP>.json`. Versões antigas: na lixeira do Drive (recuperáveis até 23/01/2027).
 
 ## 4. Regras em vigor sobre redes
-- META: em 25/12 15:53 o dono autorizou UMA leitura em cada rede. Resultado: IG_TOKEN INVÁLIDO nas duas (erro 190/467, sessão encerrada por saída da conta). Instagram e Facebook NÃO postam até haver chave nova. Não repetir a leitura, não abrir as duas redes e não gerar chave sem o ok dele. Em 19/12 já tinha caído (190/460). Recomendado: chave de usuário do sistema, que não depende do login dele.
+- META: a chave da API caiu (190/467, leitura de 25/12 15:53) e NÃO é mais necessária: Instagram e Facebook saem pelo Chrome do dono. Não rodar `vnc-instagram` nem `vnc-facebook`, não gerar chave.
 - As 4 redes sempre iguais. YouTube e TikTok pelo Chrome do PC do dono; Instagram e Facebook pela API.
 - 24/12 19:01: o dono mandou produzir todos os que faltam na grade, um por vez, com voz (HISTÓRIAS 5 a 10 inclusive). HISTÓRIAS 5 (DAVI E GOLIAS): APROVADO pelo dono em 24/12 20:28, no Drive ESTOQUE e hospedado. HISTÓRIAS 6 (A ARCA DE NOÉ): APROVADO pelo dono em 24/12 21:31, no Drive ESTOQUE, vídeo e capa hospedados. FORA 18 (“FAZ A TUA PARTE QUE EU TE AJUDO” ESTÁ NA BÍBLIA?): APROVADO pelo dono em 24/12 22:50, no Drive ESTOQUE, vídeo e capa hospedados. DORES 21 (SE DEUS É POR NÓS, Romanos 8:31): APROVADO pelo dono em 24/12 23:54, no Drive ESTOQUE, vídeo e capa hospedados. HISTÓRIAS 7 (MOISÉS E O MAR, Êxodo 14): APROVADO pelo dono em 25/12 00:31, no Drive ESTOQUE, vídeo e capa hospedados. FORA 19 (“OLHO POR OLHO” É LICENÇA PARA VINGANÇA?, Mateus 5:39): APROVADO pelo dono em 25/12 01:21, no Drive ESTOQUE, vídeo e capa hospedados. DORES 22 (NÃO SE PREOCUPE COM O AMANHÃ, Mateus 6:34): APROVADO pelo dono em 25/12 02:18, no Drive ESTOQUE, vídeo e capa hospedados. HISTÓRIAS 8 (DANIEL NA COVA DOS LEÕES, Daniel 6): APROVADO pelo dono em 25/12 05:20, no Drive ESTOQUE, vídeo e capa hospedados. FORA 20 (“A FÉ MOVE MONTANHAS”: E SE NÃO MOVER?, Mateus 17:20): MONTADO e conferido em 25/12 (71,1 s; execução 51756111246; voz 395 créditos). APROVADO pelo dono em 25/12 06:09, no Drive ESTOQUE, vídeo e capa hospedados. DORES 23 (DARÁ ORDEM AOS SEUS ANJOS, Salmos 91:11): MONTADO e conferido em 25/12 (66,0 s; execução 51765660693; escuta 145 de 146; voz 387 créditos). APROVADO pelo dono em 25/12 07:11, no Drive ESTOQUE, vídeo e capa hospedados. HISTÓRIAS 9 (JONAS E O GRANDE PEIXE, Jonas 1-3): MONTADO e conferido em 25/12 (68,7 s; execução 51772971263; escuta 146 de 147; voz 397 créditos). APROVADO pelo dono em 25/12 08:06, no Drive ESTOQUE, vídeo e capa hospedados. Próximo da grade: FORA 21 (EU E A MINHA CASA), NÃO iniciado: o dono pediu uma opinião antes.
 - Corrigido em 24/12 por causa dele: revisor cobrava de HISTÓRIAS as regras de DORES/FORA; legenda entrava durante a pausa da voz (`tirar_do_silencio`); plano sem `capa.top` montava e quebrava no fim. Nova busca de pinturas livres: `tools/vnc_acervo.py` (docs/09).
-- Grade 28/12 a 17/01 (docs/14): 1 por dia, 4 redes, quadros alternados, APROVADA pelo dono em 25/12 15:39; os 21 vídeos prontos. Ver: `python tools/vnc_producao.py grade`.
+- Grade 25/12 a 14/01 (docs/14): 1 por dia, 4 redes, quadros alternados. Ver: `python tools/vnc_producao.py grade`.
 - Nada agendado dentro das redes (dono, 24/12); o agente posta na hora nas 4: `tools/vnc_postar.py` e docs/23, IMPLEMENTADO e TESTADO em simulação em 25/12; nenhum post real. YouTube Studio e TikTok Studio logados no navegador do Claude em 25/12.
 
 ## 5. Decisões abertas do dono
-1. Conta Meta: autorizar a chave nova (a atual caiu). Sem ela, a estreia de 28/12 13:02 não sai nas 4 redes.
-2. Liberar a postagem (o ritmo foi decidido em 25/12 15:39: 1 por dia).
+1. FEITO em 25/12 16:05: Meta pelo Chrome do dono, sem chave.
+2. FEITO em 25/12 16:05: postagem liberada. Falta autorizar as tarefas agendadas dos próximos dias.
 3. FEITO em 25/12 15:39: HISTÓRIAS DA BÍBLIA vai nas 4 redes.
 4. Voz de HISTÓRIAS do 11 em diante (5 a 10 autorizadas em 24/12).
 5. YouTube tem 3 vídeos PRIVADOS no visual antigo (FORA 15, DORES 18, FORA 16): apagar e subir os novos.

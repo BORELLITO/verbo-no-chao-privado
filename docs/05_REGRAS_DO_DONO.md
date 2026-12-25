@@ -1,8 +1,8 @@
 # VIGENTE EM 23/12/2026 (prevalece sobre qualquer texto mais antigo)
 - Visual: um motor independente por quadro (`motores/`), aprovado às 14:55 e confirmado às 17:45. O dono não quer motor que faça "edições engessadas e cruas": cada episódio tem montagem própria.
 - Produção sem desvio: um vídeo por vez até o fim.
-- Postagem suspensa (06:37) até liberação explícita. Aprovar vídeo, estilo ou grade não libera.
-- Grade: 1 vídeo por dia nas 4 redes, quadros alternados, HISTÓRIAS DA BÍBLIA incluída, 28/12 a 17/01, horários sorteados (dono, 25/12 15:39; docs/14 e docs/23; substitui os 3 por dia de 24/12). Nada fica agendado dentro das redes: o agente posta na hora, nas 4 redes, e o dono não posta nada (dono, 24/12 18:46 e 18:51). ORANDO fora da grade.
+- Postagem LIBERADA pelo dono em 25/12/2026 16:05, 1 vídeo por dia da grade, nas 4 redes, pelo Chrome dele no PC BORELLI. Vídeo fora da grade continua exigindo liberação.
+- Grade: 1 vídeo por dia nas 4 redes, quadros alternados, HISTÓRIAS DA BÍBLIA incluída, 25/12 a 14/01, horários sorteados (dono, 25/12 15:39; docs/14 e docs/23; substitui os 3 por dia de 24/12). Nada fica agendado dentro das redes: o agente posta na hora, nas 4 redes, e o dono não posta nada (dono, 24/12 18:46 e 18:51). ORANDO fora da grade.
 - Episódio novo de DORES/FORA: só quando o dono pedir.
 
 # REGRAS PERMANENTES DO DONO (revisão de 23/12/2026)
@@ -33,7 +33,7 @@
 - HISTÓRIAS DA BÍBLIA (curto, não o longo): antes de produzir, conferir último número, aprovação e fontes no GitHub e no Drive. Revisão bíblica/editorial antes de usar créditos de voz. Gancho com entrega no próprio episódio, desfecho completo e depois CTA separado: comentar a próxima história e se inscrever. Visual no motor `historias_pintura`, com licença verificada; logo transparente discreta, legenda grande em área segura. Capas originais por episódio. Conferir imagem, narração, legenda, cortes, ortografia e direitos na versão exata antes de enviar ao dono.
 
 ## Publicação
-- Grade vigente em docs/14 (3 quadros, horários variados). Postagem suspensa até liberação explícita. A regra de 14/12 (só HISTÓRIAS, só YouTube, a cada 48 h) foi superada para DORES e FORA pela grade de 23/12; HISTÓRIAS vai nas 4 redes (dono, 25/12 15:39).
+- Grade vigente em docs/14 (3 quadros, horários variados). Postagem liberada em 25/12 16:05. A regra de 14/12 (só HISTÓRIAS, só YouTube, a cada 48 h) foi superada para DORES e FORA pela grade de 23/12; HISTÓRIAS vai nas 4 redes (dono, 25/12 15:39).
 - Aprovação teológica/estética do texto é do Claude com revisor independente; a aprovação final do vídeo é do dono, assistindo.
 - Drive VERBO NO CHÃO: `ESTOQUE/QUADRO - …` para episódios prontos não publicados; `POSTADOS/QUADRO - …` para os já publicados conforme confirmação do escopo aplicável. Vídeo final e capa na pasta do episódio; materiais internos ficam separados. Para HISTÓRIAS DA BÍBLIA, mover a pasta por publicação confirmada ou relatada pelo dono no destino previsto e registrar também quais redes faltam; mover no Drive não prova sincronia. Casos sem evidência não entram no saldo de inéditos prontos.
 - Verificar frames (folha de contato) e áudio (máquina) antes de dizer "pronto"; nunca devolver "não vi/ouvi" como pendência.

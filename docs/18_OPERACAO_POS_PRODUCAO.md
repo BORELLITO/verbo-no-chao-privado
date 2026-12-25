@@ -1,6 +1,6 @@
 # 18 — Operação depois da produção (Drive, hospedagem, agendamento, conferência)
 
-> IG_TOKEN: INVÁLIDO em 25/12 (190/467, leitura autorizada pelo dono). Instagram e Facebook parados até a chave nova (docs/01).
+> API da Meta fora de uso (chave caiu em 25/12): as 4 redes saem pelo Chrome do dono, docs/23.
 
 Vale a partir de 23/12/2026. Ordem única; a produção em si está em docs/09. Nada aqui publica sem liberação explícita do dono.
 
