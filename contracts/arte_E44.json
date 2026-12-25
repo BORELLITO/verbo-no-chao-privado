@@ -235,7 +235,7 @@
      "e": "tira",
      "id": "a1",
      "texto": "OLHO POR OLHO",
-     "y": 898,
+     "y": 872,
      "em": "S01:Olho",
      "rot": -1.4,
      "fs": 84,
@@ -267,7 +267,7 @@
    "elementos": [
     {
      "e": "caneta",
-     "forma": "sublinhado",
+     "forma": "circulo",
      "alvo": "a1",
      "em": "S02:Bíblia",
      "dur": 0.5,
@@ -277,7 +277,7 @@
      "e": "tira",
      "id": "a3",
      "texto": "LICENÇA PARA VINGANÇA",
-     "y": 1034,
+     "y": 1018,
      "em": "S02:Mas",
      "rot": 1.4,
      "fs": 54,
@@ -346,7 +346,7 @@
      "marca_em": "S03:também",
      "y": 328,
      "alt": 900,
-     "fs": 78,
+     "fs": 74,
      "em": "S03:Eu-0.4",
      "de": "cima"
     }
@@ -797,19 +797,19 @@
      "e": "tira",
      "id": "a5",
      "texto": "VOLTA-LHE",
-     "y": 896,
+     "y": 868,
      "em": "S12:deixar-0.1",
      "rot": -1.5,
-     "fs": 96,
+     "fs": 92,
      "cor": "laranja",
      "de": "dir",
-     "x": 70
+     "x": 76
     },
     {
      "e": "tira",
      "id": "a6",
      "texto": "TAMBÉM A OUTRA",
-     "y": 1004,
+     "y": 1000,
      "em": "S12:de",
      "rot": 1.2,
      "fs": 77,
