@@ -1,12 +1,4 @@
 {
- "episodio": "E51",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "c1fbf7047384",
-  "quando": "2026-12-25T16:51Z",
-  "tema_informado": true
- },
- "motor": "dores_luz",
  "cadastro": {
   "quadro": "DORES",
   "numero": 24,
@@ -18,7 +10,51 @@
   ],
   "familiaridade": "HIPÓTESE editorial, sem métrica"
  },
+ "solicitacao": {
+  "id": "c1fbf7047384",
+  "quando": "2026-12-25T16:51Z",
+  "tema_informado": true
+ },
+ "episodio": "E51",
+ "nome": "DORES DA VIDA 24 — O SENHOR É A MINHA LUZ",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
  "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "51820078823",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "f347d2f79547ca6a94a8154c32f3ababf2dbdc595abe2cec5c54b171464dabfc",
+  "voz": "951adb8dc5e941d5dd6a8db8aaa7e9563a0e76164516e1d9db13807f79de4713",
+  "plano": "379f42e5d83aa37ab9ea44ffec7468152f8fb0d61898f2bdfec6791ef39c08b0",
+  "capa": "6c1b30b5f5008e9c72571a904f6ecf795ba087f9987b78a2b4d5e0243f862217"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "dores_luz": 13,
+  "commit": "20861c9db315"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "51820078823",
+   "quando": "2026-12-25T17:30Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "51820078823",
+   "quando": "2026-12-25T17:30Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "51820078823",
+   "quando": "2026-12-25T17:30Z"
+  }
+ },
+ "quando": "2026-12-25T17:30Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
