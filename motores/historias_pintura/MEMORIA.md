@@ -17,6 +17,7 @@
 - HISTÓRIAS 8 (25/12): a abertura pode ser o animal da história (leão de perfil, `cheio`) em vez do personagem. Câmera que desce de um rosto passa com ele atrás da logo: usar um ponto do meio deslocado para o lado. Obra com licença "No restrictions" é barrada: escolher Public domain ou CC0.
 - HISTÓRIAS 9 (25/12): personagem nu na pintura famosa (Lastman): usar só o detalhe que serve (a cabeça do peixe) com `caixa`. Nome curto atrás de figura à direita: figura menor (z .62) e baixa, para nenhuma letra sumir. Close de rosto alto: zoom a partir de 1.2 com y .28 deixa a cabeça abaixo do logo; conferir isso na prévia, antes da voz.
 - HISTÓRIAS 9 (25/12 12:15): dono APROVOU ("APROVADÍSSIMO") a abertura e a trilha novas. Jonas de Watts no quadro 0 e, aos 1,9 s, a câmera o atravessa e cai no peixe. Fundo dourado apagava o nome: usar `frente.sombra`. Jonas de Michelangelo não serve de fecho (rosto virado e atrás da logo).
+- HISTÓRIAS 10 (25/12, espera o dono): parábola com muita arte própria: dá para contar tudo só com obras da mesma história. Nome atrás pode ser o começo do título (O FILHO) e a linha de baixo o resto (pródigo). Obra com vários rostos (Rembrandt): uma cena só, a câmera vai do irmão ao pai. Rosto no alto da pintura (y < .2): zoom de 1.9 a 2.3 com y .2 tira do logo.
 ## Pendências
 - Voz deste quadro: autorização vigente em docs/05.
 - Redes do quadro (só YouTube ou as 4): decisão do dono em aberto.
