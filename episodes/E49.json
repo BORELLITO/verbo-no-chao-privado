@@ -1,0 +1,231 @@
+{
+ "id": "E49",
+ "number": 9,
+ "title_lines": [
+  "Jonas",
+  "e o grande",
+  "peixe"
+ ],
+ "reference": "Jonas 1-3",
+ "timing": "whisper",
+ "music_page": "https://mixkit.co/free-stock-music/the-journey/",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Qual história você quer ver?\\NConte nos comentários."
+ ],
+ "posting": {
+  "hook": "Jonas passou três dias dentro de um peixe, depois de fugir de Deus.",
+  "resumo": "Deus mandou Jonas a Nínive, e ele fugiu para o lado oposto. Veio a tempestade, o grande peixe e uma segunda chance de obedecer.",
+  "pergunta": "Qual história da Bíblia você quer ver aqui?",
+  "hashtags": [
+   "#historiasdabiblia",
+   "#jonas",
+   "#ninive",
+   "#biblia"
+  ],
+  "emoji": "🐋",
+  "ponte": "Deus chamou Jonas outra vez, e Nínive ouviu.",
+  "chamada": "Compartilhe com alguém que gosta de ouvir a Bíblia contada."
+ },
+ "_instrucoes": "Motor historias_pintura. Nao autoriza publicacao.",
+ "selection": "contracts/e49_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E49.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Jonas passou três dias dentro de um peixe. Tudo começou quando ele fugiu de Deus.",
+   "visual": {
+    "meaning": "fuga",
+    "meaning_en": "fuga",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Deus mandou Jonas avisar Nínive, uma cidade enorme e cheia de maldade.",
+   "visual": {
+    "meaning": "cidade",
+    "meaning_en": "cidade",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Mas Jonas pegou um navio para o lado oposto.",
+   "visual": {
+    "meaning": "porto",
+    "meaning_en": "porto",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "biblical_reference",
+   "text": "Veio uma tempestade tão forte que o navio quase se partiu. E Jonas dormia no porão.",
+   "visual": {
+    "meaning": "tempestade",
+    "meaning_en": "tempestade",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "biblical_reference",
+   "text": "Os marinheiros descobriram que era por causa dele.",
+   "visual": {
+    "meaning": "marinheiros",
+    "meaning_en": "marinheiros",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "biblical_reference",
+   "text": "Jonas disse: me lancem ao mar, e ele vai se acalmar. Eles ainda remaram para a terra, mas não conseguiram.",
+   "visual": {
+    "meaning": "remos",
+    "meaning_en": "remos",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Então lançaram Jonas ao mar, e a tempestade parou.",
+   "visual": {
+    "meaning": "mar",
+    "meaning_en": "mar",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Só que Deus mandou um grande peixe, que engoliu Jonas.",
+   "visual": {
+    "meaning": "peixe",
+    "meaning_en": "peixe",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "reflection",
+   "text": "Lá dentro, por três dias e três noites, Jonas orou.",
+   "visual": {
+    "meaning": "oração",
+    "meaning_en": "oração",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Deus deu a ordem, e o peixe devolveu Jonas em terra firme.",
+   "visual": {
+    "meaning": "terra firme",
+    "meaning_en": "terra firme",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Dessa vez, ele foi a Nínive. O povo ouviu, mudou de vida, e Deus poupou a cidade.",
+   "visual": {
+    "meaning": "pregação",
+    "meaning_en": "pregação",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Qual história da Bíblia você quer ver aqui? Conta nos comentários e se inscreve no canal.",
+   "visual": {
+    "meaning": "convite",
+    "meaning_en": "convite",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER_NA_INGESTAO",
+ "versiculo_chave": {
+  "ref": "Jonas 1:17",
+  "traducao": "ARA"
+ }
+}
