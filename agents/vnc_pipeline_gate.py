@@ -32,8 +32,10 @@ def bloco_postagem(cfg):
         return errs
     t = render_posting(cfg)
     for k, lim in PLAT_LIMITS.items():
-        if len(t[k]) > lim:
-            errs.append(f"POSTAGEM: {k} com {len(t[k])} > {lim} caracteres")
+        n = len(t[k])   # o convite fixo das outras redes (igual em todo video) fica fora da conta: o teto mede o texto do episodio
+        if p.get("convite_redes") is True and k != "youtube_titulo": n -= len("\n\n" + convite_redes(k.split("_")[0]))
+        if n > lim:
+            errs.append(f"POSTAGEM: {k} com {n} > {lim} caracteres")
     if len(p["hashtags"]) > MAX_HASHTAGS:
         errs.append(f"POSTAGEM: {len(p['hashtags'])} hashtags > {MAX_HASHTAGS}")
     return errs

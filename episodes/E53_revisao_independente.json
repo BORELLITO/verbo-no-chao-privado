@@ -1,0 +1,48 @@
+{
+ "episode": "E53",
+ "protocolo": "v2",
+ "roteiro_sha": "fa8bf123ca6591b6",
+ "cenas_sha": {
+  "S01": "155f442eea4f",
+  "S02": "37cdb8c99f5d",
+  "S03": "9881306aa59d",
+  "S04": "cc4d8b6eda4a",
+  "S05": "95aea92dd04e",
+  "S06": "cab7287e7179",
+  "S07": "f0ce9306fffa",
+  "S08": "effa9520a660",
+  "S09": "037d430608ea",
+  "S10": "8d1d14454572",
+  "S11": "486e6920c319",
+  "S12": "cdfecb817c43"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "1 Coríntios 13:7",
+  "texto": "tudo sofre, tudo crê, tudo espera, tudo suporta.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara+asv+niv/1co/13/6,7",
+   "https://www.bible.com/pt/bible/1608/1CO.13.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S07",
+   "texto": "Suportar, ali, é não desistir de amar quando fica difícil.",
+   "conferida": true
+  },
+  {
+   "cena": "S08",
+   "texto": "Não é chamar o mal de amor, nem esconder a violência.",
+   "conferida": true
+  },
+  {
+   "cena": "S10",
+   "texto": "Se alguém fere você, talvez seja hora de pedir ajuda. Isso não é falta de amor.",
+   "conferida": true
+  }
+ ],
+ "nota": "Narracao aprovada; S01 e S08 na redacao exata que ele sugeriu como opcional; ajuste obrigatorio da legenda aplicado (nao contar detalhes em publico). Leitura por extracao da ferramenta, nao pela pagina renderizada."
+}
