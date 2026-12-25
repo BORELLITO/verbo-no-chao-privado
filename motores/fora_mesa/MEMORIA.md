@@ -12,6 +12,7 @@
 - Voz cortada no meio da frase; legenda na área dos botões; rosto e mão cortados no recorte.
 - Mulher de costas recortada ficou estranha: figura de costas ou pintura escura vai em `foto`, não em `recorte`.
 - FORA 18 (24/12): frase de cena curta entra na 1ª palavra e o X na palavra seguinte, senão a câmera já saiu. Animal recortado saiu com o queixo serrilhado: usar `foto`. Tira nunca sobre o detalhe que a fala cita (as mãos). Zoom final acima de 1.02 empurra o círculo do alto para a logo.
+- FORA 19 (25/12): versículo de 21 palavras pede `pagina` com fs 74 e 7 linhas (`linhas` com até 19 letras cada); com fs 78 a última linha sai do papel. Duas tiras juntas: a de cima até y 872 e a de baixo perto de 1000, senão uma cobre a outra. Palavra com hífen não serve de referência em `em` (usar a palavra anterior com +tempo).
 ## Pendências
 - (resolvido) Fita da `foto` na base da logo: a trava exige y 390 ou mais.
 
