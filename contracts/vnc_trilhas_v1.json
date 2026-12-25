@@ -1,0 +1,317 @@
+{
+ "versao": 1,
+ "ordem_do_dono": "25/12/2026 09:33: cada quadro tem trilha propria, combinando com o tom; sempre sorteada e nunca reutilizada.",
+ "regras": [
+  "uma faixa pertence a UM quadro so",
+  "usada uma vez (contracts/vnc_clip_registry_v1.json > music_used), nunca mais, nem em outro quadro",
+  "sorteio so entre as MEDIDAS e aprovadas no perfil; nao repete o autor do episodio anterior do quadro se houver outra",
+  "baixar poucas finalistas por vez: os termos do Mixkit proibem baixar o acervo em massa por robo"
+ ],
+ "licenca": "Mixkit Stock Music Free License: YouTube, redes sociais e anuncios online, sem credito obrigatorio; proibido CD, DVD, jogo, TV e radio (conferido em 25/12/2026 em mixkit.co)",
+ "perfis": {
+  "FORA": {
+   "nome": "FORA DO CONTEXTO",
+   "ideia": "Investigação: curiosidade e tensão contida, pulso constante e baixo, nada de casamento, vitória ou trap. A pergunta fica no ar e o fim respira.",
+   "medida": {
+    "bpm": [
+     70,
+     125
+    ],
+    "ataques_s": [
+     0.8,
+     4.5
+    ],
+    "percussao": [
+     0.03,
+     0.6
+    ],
+    "menor": true,
+    "voz_max": 0.72,
+    "arco_db": [
+     -3,
+     8
+    ]
+   }
+  },
+  "DORES": {
+   "nome": "DORES DA VIDA",
+   "ideia": "Colo: um instrumento perto (piano, violão, guitarra limpa), lento, com espaço para a voz; melancólico que termina em esperança. Sem bateria marcada, sem suspense.",
+   "medida": {
+    "bpm": [
+     50,
+     125
+    ],
+    "ataques_s": [
+     0.3,
+     2.8
+    ],
+    "percussao": [
+     0,
+     0.22
+    ],
+    "menor": null,
+    "voz_max": 0.85,
+    "arco_db": [
+     -3,
+     7
+    ]
+   }
+  },
+  "HDB": {
+   "nome": "HISTÓRIAS DA BÍBLIA",
+   "ideia": "Narrativa de cinema: cordas, metais, tambores graves, flauta e harpa; cresce até a virada da história. Sem eletrônico moderno.",
+   "medida": {
+    "bpm": [
+     60,
+     150
+    ],
+    "ataques_s": [
+     0.8,
+     5.5
+    ],
+    "percussao": [
+     0.03,
+     0.75
+    ],
+    "menor": null,
+    "voz_max": 0.8,
+    "arco_db": [
+     -1,
+     14
+    ]
+   }
+  }
+ },
+ "faixas": {
+  "fallen-asper": {
+   "titulo": "Fallen (Asper)",
+   "quadro": "FORA",
+   "autor": "Eugenio Mininni",
+   "dur": "4:55",
+   "genero": "Atmospheres, Film Score",
+   "clima": "misterioso, sério",
+   "instrumentos": "baixo, percussão",
+   "etiquetas": "documentário, mistério"
+  },
+  "masking-the-masters": {
+   "titulo": "Masking the Masters",
+   "quadro": "FORA",
+   "autor": "Eugenio Mininni",
+   "dur": "3:40",
+   "genero": "Orchestral Hybrid",
+   "clima": "hipnótico, sério",
+   "instrumentos": "baixo, percussão",
+   "etiquetas": "documentário, investigação"
+  },
+  "relax": {
+   "titulo": "Relax",
+   "quadro": "FORA",
+   "autor": "Francisco Alvear",
+   "dur": "2:30",
+   "genero": "Traditional",
+   "clima": "misterioso, atmosférico",
+   "instrumentos": "teclado, marimba",
+   "etiquetas": "mistério, investigação"
+  },
+  "pianinni": {
+   "titulo": "Pianinni",
+   "quadro": "FORA",
+   "autor": "Alejandro Magaña",
+   "dur": "1:58",
+   "genero": "Corporate Music",
+   "clima": "misterioso",
+   "instrumentos": "baixo, percussão",
+   "etiquetas": "drama, investigação"
+  },
+  "torn-threads": {
+   "titulo": "Torn Threads",
+   "quadro": "FORA",
+   "autor": "Ahjay Stelino",
+   "dur": "1:56",
+   "genero": "Electronica",
+   "clima": "misterioso",
+   "instrumentos": "baixo, percussão",
+   "etiquetas": "drama, investigação"
+  },
+  "minimalist-jazz": {
+   "titulo": "Minimalist Jazz",
+   "quadro": "FORA",
+   "autor": "",
+   "dur": "2:44",
+   "genero": "World",
+   "clima": "misterioso, sério",
+   "instrumentos": "contrabaixo, percussão",
+   "etiquetas": "cinema"
+  },
+  "feedback-dreams": {
+   "titulo": "Feedback Dreams",
+   "quadro": "FORA",
+   "autor": "Eugenio Mininni",
+   "dur": "2:29",
+   "genero": "Ambient, Atmospheres",
+   "clima": "misterioso, atmosférico",
+   "instrumentos": "sintetizador",
+   "etiquetas": "documentário, investigação"
+  },
+  "moon-walk": {
+   "titulo": "Moon Walk",
+   "quadro": "FORA",
+   "autor": "Eugenio Mininni",
+   "dur": "3:25",
+   "genero": "Electronica",
+   "clima": "sério, tenso",
+   "instrumentos": "baixo, sintetizador",
+   "etiquetas": "cinema, investigação"
+  },
+  "classical-5": {
+   "titulo": "Classical 5",
+   "quadro": "DORES",
+   "autor": "",
+   "dur": "3:36",
+   "genero": "Film Score",
+   "clima": "melancólico, esperançoso",
+   "instrumentos": "piano",
+   "etiquetas": "drama humano, documentário"
+  },
+  "singing-bowl-meditation": {
+   "titulo": "Singing Bowl Meditation",
+   "quadro": "DORES",
+   "autor": "",
+   "dur": "2:12",
+   "genero": "Film Score",
+   "clima": "melancólico, reflexivo",
+   "instrumentos": "violão, baixo",
+   "etiquetas": "drama humano"
+  },
+  "home": {
+   "titulo": "Home",
+   "quadro": "DORES",
+   "autor": "",
+   "dur": "2:26",
+   "genero": "Dream Pop",
+   "clima": "melancólico, esperançoso",
+   "instrumentos": "guitarra limpa, piano",
+   "etiquetas": "documentário"
+  },
+  "loving-you-is-easy": {
+   "titulo": "Loving You Is Easy",
+   "quadro": "DORES",
+   "autor": "",
+   "dur": "1:56",
+   "genero": "Dream Pop",
+   "clima": "melancólico, esperançoso",
+   "instrumentos": "guitarra limpa, sintetizador",
+   "etiquetas": "documentário"
+  },
+  "sonor-07": {
+   "titulo": "Sonor 07",
+   "quadro": "DORES",
+   "autor": "",
+   "dur": "3:58",
+   "genero": "New Age",
+   "clima": "esperançoso, reflexivo",
+   "instrumentos": "violão, sintetizador",
+   "etiquetas": "documentário"
+  },
+  "charlotte": {
+   "titulo": "Charlotte",
+   "quadro": "DORES",
+   "autor": "",
+   "dur": "3:45",
+   "genero": "Ambient",
+   "clima": "calmo, consolador",
+   "instrumentos": "guitarra limpa, piano",
+   "etiquetas": "relaxamento"
+  },
+  "relaxing-in-nature": {
+   "titulo": "Relaxing in Nature",
+   "quadro": "DORES",
+   "autor": "",
+   "dur": "1:37",
+   "genero": "Electronica",
+   "clima": "melancólico, etéreo",
+   "instrumentos": "baixo, percussão",
+   "etiquetas": "drama"
+  },
+  "finding-myself": {
+   "titulo": "Finding Myself",
+   "quadro": "DORES",
+   "autor": "",
+   "dur": "2:14",
+   "genero": "Ambient, New Age",
+   "clima": "meditativo",
+   "instrumentos": "sintetizador",
+   "etiquetas": "documentário"
+  },
+  "epic-games": {
+   "titulo": "Epic Games",
+   "quadro": "HDB",
+   "autor": "",
+   "dur": "1:39",
+   "genero": "Film Score",
+   "clima": "dramático, sério",
+   "instrumentos": "metais, cordas",
+   "etiquetas": "drama, catástrofe"
+  },
+  "training": {
+   "titulo": "Training",
+   "quadro": "HDB",
+   "autor": "",
+   "dur": "1:41",
+   "genero": "Film Score",
+   "clima": "dramático, sério",
+   "instrumentos": "cordas",
+   "etiquetas": "drama, trailer"
+  },
+  "epical-drums-04": {
+   "titulo": "Epical Drums 04",
+   "quadro": "HDB",
+   "autor": "Grigoriy Nuzhny",
+   "dur": "2:01",
+   "genero": "Orchestral Hybrid",
+   "clima": "dramático",
+   "instrumentos": "metais, cordas, tambores",
+   "etiquetas": "cinema, oriente"
+  },
+  "epical-drums-05": {
+   "titulo": "Epical Drums 05",
+   "quadro": "HDB",
+   "autor": "Grigoriy Nuzhny",
+   "dur": "1:42",
+   "genero": "Orchestral Hybrid",
+   "clima": "dramático",
+   "instrumentos": "metais, cordas, tambores",
+   "etiquetas": "cinema"
+  },
+  "indian-meditations": {
+   "titulo": "Indian Meditations",
+   "quadro": "HDB",
+   "autor": "",
+   "dur": "2:48",
+   "genero": "World, Traditional",
+   "clima": "místico, melancólico",
+   "instrumentos": "flauta, percussão",
+   "etiquetas": "viagem, história"
+  },
+  "between-two-evils": {
+   "titulo": "Between Two Evils",
+   "quadro": "HDB",
+   "autor": "",
+   "dur": "2:27",
+   "genero": "World",
+   "clima": "insistente, sério",
+   "instrumentos": "violão, tambores",
+   "etiquetas": "viagem, deserto"
+  },
+  "nield-grohm-hanging-1": {
+   "titulo": "Nield Grohm Hanging 1",
+   "quadro": "HDB",
+   "autor": "Eugenio Mininni",
+   "dur": "3:42",
+   "genero": "World Fusion",
+   "clima": "misterioso",
+   "instrumentos": "harpa, percussão",
+   "etiquetas": "documentário, mistério"
+  }
+ }
+}

@@ -1,5 +1,5 @@
 name: VNC Laboratorio de QA (somente leitura)
-# Entrada: run/qa.json {"task":"vision_calibrate|audio_audit|acervo","nonce":"x"} (acervo = busca de pinturas livres no Commons, tools/vnc_acervo.py). Mede e imprime; NAO escreve no repo, NAO publica, NAO gasta.
+# Entrada: run/qa.json {"task":"vision_calibrate|audio_audit|acervo|trilha","nonce":"x"} (acervo = busca de pinturas livres no Commons, tools/vnc_acervo.py). Mede e imprime; NAO escreve no repo, NAO publica, NAO gasta.
 on:
   push:
     branches: ["main"]
@@ -46,3 +46,8 @@ jobs:
         run: |
           python -m pip install --disable-pip-version-check "pillow==12.3.0"
           python tools/vnc_acervo.py run/qa.json
+      - name: Trilha (mede ate 8 finalistas do quadro, sem baixar o acervo)
+        if: steps.cfg.outputs.task == 'trilha'
+        run: |
+          python -m pip install --disable-pip-version-check -q "pillow==12.3.0" "imageio-ffmpeg==0.6.0" numpy librosa
+          python -u tools/vnc_trilha.py medir run/qa.json

@@ -235,7 +235,7 @@ def main(ep=None):
     print("VNC_TIME concat_video", round(time.time() - _T0), "s", flush=True)
     final = WORK / "master.mp4"
     T = adur + TAIL_HOLD + TAIL_BLACK
-    music = fetch_music(WORK / "music.mp3", cfg["music_page"]); mp = probe(WORK / "music.mp3"); music["seconds"] = round(mp["dur"], 2); report["music"] = music
+    music = fetch_music(WORK / "music.mp3", cfg["music_page"]); aparar_trilha(WORK / "music.mp3", cfg.get("music_inicio")); music["inicio"] = cfg.get("music_inicio") or 0; mp = probe(WORK / "music.mp3"); music["seconds"] = round(mp["dur"], 2); report["music"] = music
     print("VNC_TIME musica baixada", round(time.time() - _T0), "s", flush=True)
     if mp["dur"] < T + 0.5: print("VNC_MASTER_ABORT music_too_short", mp["dur"]); sys.exit(5)
     at = ass_path.read_text(encoding="utf8")
@@ -294,6 +294,12 @@ def main(ep=None):
 
 
 def motor_plano(p): return bool(p) and bool(json.loads(Path(p).read_text(encoding="utf8")).get("motor"))
+
+
+def aparar_trilha(mp3, inicio):
+    """music_inicio (s): comeca a trilha no trecho escolhido por tools/vnc_trilha.py, e nao sempre na introducao da faixa. Copia sem recomprimir."""
+    if not inicio: return
+    t = mp3.with_name("music_trecho.mp3"); subprocess.run([FF, "-v", "error", "-y", "-ss", f"{float(inicio):.2f}", "-i", str(mp3), "-map", "0:a", "-c", "copy", str(t)], check=True); t.replace(mp3)
 
 
 def misturar_efeitos(final, wav, T):
