@@ -36,3 +36,9 @@ Mudar a cada episódio o caminho das estações, o gesto da caneta, a peça que 
 
 ## Não fazer
 Mais de um laranja por ideia; tira repetindo a legenda inteira; paráfrase apresentada como citação (usar etiqueta com a referência, sem aspas); recorte que corta queixo, mão ou topo da cabeça.
+
+## Abertura (padrão aprovado pelo dono em 25/12/2026, FORA 20)
+No TikTok, a maioria saía aos 2 s. Todo episódio novo: (1) quadro 0 já com imagem forte e título ou frase legível, e com câmera em movimento; (2) algo novo na tela antes de 1 s; (3) **troca de imagem perto de 2 s**, na pausa da voz, com som; (4) o fim responde à abertura. Texto na tela só do roteiro ou do título revisado. Muda a ideia a cada episódio: o padrão é o ritmo, não o truque. A conferência mede (`abertura`) e avisa.
+Como fazer aqui: tiras do título com `em: "S01-0.5"`, câmera com `foco` de zoom 1.1 para 1.0 em 0,75 s, tira laranja em +0,45 s, `foto` nova em `"S01:palavra-0.4"` com `som`, e a antiga com `sai` e `som_sai`.
+
+**Trilha:** a do quadro, por `python tools/vnc_trilha.py sortear <EP>` (docs/05). Nunca pelo nome da faixa.

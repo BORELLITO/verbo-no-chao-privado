@@ -6,7 +6,7 @@ Pedido do dono: terminou um passo, o próximo dispara; qualquer IA consegue toca
 |---|---|---|---|---|---|---|
 | 1 | Cadastro e roteiro | IA | pauta (docs/13), regras (docs/05) | `episodes/<EP>.json`, 12 cenas | numeração, 12 cenas | o painel aponta |
 | 2 | Teologia e revisão | IA diferente de quem escreveu | roteiro | dossiê e revisão, selados por hash | mudou o texto, cai a revisão | o painel aponta |
-| 3 | Música | máquina | `music_page` | trilha registrada | sem repetir trilha | o painel aponta |
+| 3 | Trilha do quadro | máquina | `tools/vnc_trilha.py sortear <EP>` → `music_page` + `music_inicio` | trilha registrada | do quadro, nota 70+, sem repetir | o painel aponta |
 | 4 | Plano de montagem | IA | `--pacote` | `contracts/arte_<EP>.json` | PLANO_OK | o painel aponta |
 | 5 | Voz | IA (DORES e FORA: autorização permanente, 1 geração, pré-voz OK); **HISTÓRIAS: dono autoriza** | tudo acima OK | `assets/voice/<EP>.mp3` | pré-voz | **dispara a 6 sozinha** |
 | 6a | Preparo | máquina | texto, voz, plano | segue ou para com o motivo | portão completo | automático |

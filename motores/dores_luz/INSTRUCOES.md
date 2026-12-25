@@ -34,3 +34,9 @@
 
 ## Não fazer
 Segunda cor de destaque; cabeça atrás da logo; rosto ilegível de tão escuro (a prévia tem de ser lida no celular); prometer cura ou solução.
+
+## Abertura (padrão aprovado pelo dono em 25/12/2026, FORA 20)
+No TikTok, a maioria saía aos 2 s. Todo episódio novo: (1) quadro 0 já com imagem forte e título ou frase legível, e com câmera em movimento; (2) algo novo na tela antes de 1 s; (3) **troca de imagem perto de 2 s**, na pausa da voz, com som; (4) o fim responde à abertura. Texto na tela só do roteiro ou do título revisado. Muda a ideia a cada episódio: o padrão é o ritmo, não o truque. A conferência mede (`abertura`) e avisa.
+Como fazer aqui, sem quebrar a calma: rosto claro e perto já no quadro 0, a primeira cena curta (cerca de 2 s) e a passagem para a segunda com o ponto de luz. Ainda NÃO testado neste motor: fazer 1 episódio e mostrar ao dono antes de repetir.
+
+**Trilha:** a do quadro, por `python tools/vnc_trilha.py sortear <EP>` (docs/05). Nunca pelo nome da faixa.

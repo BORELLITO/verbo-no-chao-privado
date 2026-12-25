@@ -11,7 +11,7 @@ Pedido do dono: "Prompt Master V3.0" (24/12/2026 17:03). Guia curto: `AGENTS.md`
 ## 2. Os três motores: especializações por quadro, não etapas em sequência
 | | FORA DO CONTEXTO | DORES DA VIDA | HISTÓRIAS DA BÍBLIA |
 |---|---|---|---|
-| Motor | `fora_mesa` v6 | `dores_luz` v12 | `historias_pintura` v7 |
+| Motor | `fora_mesa` v8 | `dores_luz` v12 | `historias_pintura` v8 |
 | Ideia | Mesa de investigação | Uma luz | Dentro da pintura |
 | Entrada | `contracts/arte_<EP>.json` + palavras com tempo + obras | igual | igual |
 | Saída | vídeo mudo, efeitos, capa | igual | igual |
@@ -98,7 +98,7 @@ PRONTO_PARA_ASSISTIR é o "PRONTO_PARA_ENTREGA" do pedido; o nome lembra que fal
 | Institucional | `docs/05`, `docs/17`, `CLAUDE.md` | regra nova do dono |
 | Editorial | `contracts/vnc_numeracao_v1.json`, `data/pautas.json`, `episodes/*_revisao_independente.json` | cadastro, rejeição (`rejeitada`: motivo) |
 | Visual e cinematográfica | `motores/<m>/MEMORIA.md`, `contracts/arte_*.json`, `contracts/vnc_cores_v1.json`, `publicacao/capas_arte/` | cada episódio ou decisão |
-| Sonora | `contracts/vnc_voice_policy_v1.json`, `contracts/vnc_clip_registry_v1.json` (trilhas usadas) | trilha registrada |
+| Sonora | `contracts/vnc_voice_policy_v1.json`, `contracts/vnc_trilhas_v1.json` (banco e perfil por quadro), `contracts/vnc_clip_registry_v1.json` (trilhas usadas) | trilha do quadro, registrada |
 | Técnica | `motores/*/trava.json`, este documento | código mudou |
 | Qualidade | `motores/*/MEMORIA.md` (erros que não voltam), `tests/` | defeito corrigido vira teste |
 | Execução | `data/linha/<EP>.json`: estado, etapas, versões, tentativas, histórico | a cada execução, pela máquina |

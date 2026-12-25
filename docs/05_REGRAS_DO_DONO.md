@@ -23,6 +23,7 @@
 - Público majoritariamente idoso: legenda grande, limpa, fora das zonas de ícones; voz natural Johnes Bittar.
 - DORES/FORA — roteiro: gancho emocional com "você", frases e versículos que o público conhece, versículo-âncora inteiro, contexto bíblico fiel (Habacuque com injustiça coletiva), zero promessa milagrosa, sem urgência falsa ("hoje"), 62–72 s.
 - Visual dos Shorts: motor do quadro em `motores/` (FORA Mesa de investigação, DORES Uma luz, HISTÓRIAS Dentro da pintura). Pinturas e gravuras de domínio público/CC0, 1 obra = 1 vez por vídeo, sem pés, sem nudez, rosto fora da logo, sem repetir trilha.
+- ABERTURA (aprovada pelo dono em 25/12/2026 10:13, no FORA 20): quadro 0 já em movimento e com título, novidade antes de 1 s, troca de imagem perto de 2 s com som, e o fim responde ao começo. Vale para episódios novos; como fazer em cada motor: `INSTRUCOES.md`.
 - TRILHA POR QUADRO (dono, 25/12/2026 09:33): cada quadro tem trilha própria, que combine com o tom do vídeo; sempre sorteada e nunca reutilizada. Perfis, banco e licença: `contracts/vnc_trilhas_v1.json`; ferramenta: `tools/vnc_trilha.py` (`banco`, `medir`, `sortear`). Nunca escolher pelo nome da faixa.
 - Capa a melhor possível, sem repetição, só vertical. Título da postagem: gancho TODO EM MAIÚSCULAS com emoji; descrição normal; convite para seguir as outras redes só nos agendamentos novos.
 - HISTÓRIA NO CHÃO (longo): legenda v4 sem karaokê (Atkinson Hyperlegible Next Bold branca, ≤2 linhas), rostos visíveis, sem repetir imagem, parallax/2.5D, trilha em 3 faixas Mixkit com fade, CTA próprio.

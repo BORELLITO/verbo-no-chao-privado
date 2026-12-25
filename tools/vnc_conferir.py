@@ -29,8 +29,19 @@ def medir(v):
             "lido_imagem": round(lido("v"), 2), "lido_som": round(lido("a"), 2), "corrompido": len(re.findall(r"Invalid data|partial file|Error (?:submitting|while decoding)|error while decoding", e)), "preto": [[float(a), float(b)] for a, b in re.findall(r"black_start:([\d.]+) black_end:([\d.]+)", e)], "parado": [float(x) for x in re.findall(r"freeze_start: ([\d.]+)", e)]}
 
 
+def abertura(v):
+    """Quanto a tela muda no comeco (0 a 255, media por ponto, em 0,3 s): [maior no 1o meio segundo, maior ate 2,6 s]. Dono, 25/12/2026: no TikTok a maioria saia aos 2 s."""
+    import numpy as np
+    b = subprocess.run([_bin(), "-v", "error", "-t", "3.2", "-i", str(v), "-vf", "fps=10,scale=108:192:flags=area,format=gray", "-f", "rawvideo", "-"], capture_output=True).stdout
+    a = np.frombuffer(b[:len(b) // 20736 * 20736], np.uint8).reshape(-1, 192, 108).astype(float); d = [float(np.abs(a[i] - a[i - 3]).mean()) for i in range(3, len(a))]
+    return [round(max(d[:3]), 1), round(max(d[:24]), 1)] if len(d) >= 3 else None
+
+
 def avaliar(m, leg):
     er, av = [], []
+    ab = m.get("abertura")
+    if ab and ab[0] < 3: av.append(f"abertura parada no primeiro meio segundo ({ab[0]}, minimo 3): dar camera ou titulo desde o quadro 0")
+    if ab and ab[1] < 14: av.append(f"nada forte muda na tela ate 2,6 s ({ab[1]}, referencia 14; FORA 20 aprovado = 55): trocar a imagem perto de 2 s")
     if m["tam"] != [1080, 1920]: er.append(f"tamanho {m['tam']}, esperado 1080x1920")
     if m["codec"] != "h264" or m["pix"] != "yuv420p": er.append(f"formato {m['codec']}/{m['pix']}, esperado h264/yuv420p")
     if not m["audio"]: er.append("sem audio")
@@ -50,7 +61,7 @@ def avaliar(m, leg):
 
 
 if __name__ == "__main__":
-    v, s = sys.argv[1:3]; m = medir(v); er, av = avaliar(m, legendas(Path(s).read_text(encoding="utf8")))
+    v, s = sys.argv[1:3]; m = medir(v); m["abertura"] = abertura(v); er, av = avaliar(m, legendas(Path(s).read_text(encoding="utf8")))
     print("VNC_CONFERENCIA", json.dumps(m)); [print("VNC_CONFERENCIA_ERRO", x) for x in er]; [print("VNC_CONFERENCIA_AVISO", x) for x in av]
     if len(sys.argv) > 3: _ff("-y", "-i", v, "-vf", "fps=1,scale=180:320,tile=8x10", "-frames:v", "1", "-q:v", "3", sys.argv[3])
     print("VNC_CONFERENCIA_STATUS", "REPROVADO" if er else "APROVADO"); sys.exit(1 if er else 0)

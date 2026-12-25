@@ -32,7 +32,7 @@ FORA DO CONTEXTO às 13h, DORES DA VIDA às 18h30 e HISTÓRIAS DA BÍBLIA às 22
 - Há tarefas agendadas "IG armar …" no Claude (trigger); a outra IA deve armar o Instagram por conta própria (push de run/instagram.json) ou o dono pede para refazer.
 
 ## PIPELINE (resumo; detalhe em docs/09)
-roteiro + ARA + revisão independente -> curadoria (tools/vnc_preflight.py, run/curate.json) -> música -> pré-voz (python -m agents.vnc_prevoice <EP>) -> voz -> runflow (stages gates,build,cover JUNTOS) -> tools/vnc_extrair_log.py <run_id> -> conferir folha e QA de áudio -> enviar ao dono -> Drive ESTOQUE -> após aprovação, agendar nas 4 redes -> conferir as quatro e reconciliar POSTADOS conforme docs/05, com situação por rede.
+roteiro + ARA + revisão independente -> curadoria (tools/vnc_preflight.py, run/curate.json) -> trilha do quadro (tools/vnc_trilha.py sortear) -> pré-voz (python -m agents.vnc_prevoice <EP>) -> voz -> runflow (stages gates,build,cover JUNTOS) -> tools/vnc_extrair_log.py <run_id> -> conferir folha e QA de áudio -> enviar ao dono -> Drive ESTOQUE -> após aprovação, agendar nas 4 redes -> conferir as quatro e reconciliar POSTADOS conforme docs/05, com situação por rede.
 
 ## HISTÓRICO — ESTADO EM 10/12 ~15:40 (não é fila vigente)
 Ver docs/01_ESTADO_ATUAL.md (fonte). Pontos abertos: IG DORES 14 armado para 19:00; conferir capas YouTube/Facebook/Instagram; ORANDO 4 e 5 com capas novas (aprovadas 15:32) a reagendar; duas tarefas "IG armar DORES 16" duplicadas no Claude (risco de postar 2x: manter só uma); vídeo longo EP2 em curadoria de arte (45 obras, sem P&B, imagem única, sem nudez).

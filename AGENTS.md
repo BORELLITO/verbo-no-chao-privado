@@ -13,6 +13,7 @@ Dono: Victor. Responda em português do Brasil, conclusão primeiro, curto. Repo
 | Retomar | `python tools/vnc_producao.py retomar <EP>` (faz só o que falta) |
 | Refazer | `... refazer <EP> previa`, `capa` ou `montagem` |
 | Cancelar | `... cancelar <EP> "motivo"` (não apaga nada) |
+| Trilha do quadro | `python tools/vnc_trilha.py sortear <EP>` (nunca escolher pelo nome; nunca repetir) |
 | Conferir / onde está | `... validar`, `... resultado <EP>` |
 
 Detalhe: `docs/20_LINHA_INTEIRA.md`. Arquitetura, agentes, memórias e testes: `docs/21_ARQUITETURA_V3.md`.
