@@ -219,9 +219,13 @@ def refine_trailing(words, samples, sr, duration):
 def tirar_do_silencio(words, samples, sr, duration, minimo=.35):
     """Palavra que o ASR (ou a interpolacao) comecou dentro de uma pausa vai para onde a voz realmente volta, medido na energia. Sem isso a legenda entra antes da fala (HISTORIAS 5: ate 1,5 s)."""
     sp = voiced_spans(samples, sr, 0, duration); n = 0
-    for a, b in ((x[1], y[0]) for x, y in zip(sp, sp[1:]) if y[0] - x[1] >= minimo):
+    for v, a, b in ((x[0], x[1], y[0]) for x, y in zip(sp, sp[1:]) if y[0] - x[1] >= minimo):
         dentro = [i for i, w in enumerate(words) if w.get("start") is not None and (a - .05 <= w["start"] < b - .05 or (a - .15 <= w["start"] < a and w["end"] >= b - .05))]   # ou a palavra "atravessa" a pausa inteira
         if not dentro: continue
+        i = dentro[0]   # ultima palavra da frase marcada tarde: se o som logo antes da pausa nao e de nenhuma palavra, ele e dela (FORA 21: "cre?" acendia 0,8 s depois de falada)
+        if i and words[i - 1].get("end") is not None and words[i - 1]["end"] <= v + .05 and words[i - 1]["start"] < v - .05 and a - v >= .08 and words[i]["start"] <= a + .3 and words[i]["text"][-1] in ".,:;?!":
+            words[i]["start"], words[i]["end"] = round(v, 3), round(a, 3); n += 1; dentro = dentro[1:]
+            if not dentro: continue
         fim = next((w["start"] for w in words[dentro[-1] + 1:] if w.get("start") is not None and w["start"] > b), max(words[dentro[-1]]["end"], b + .3)); passo = min(.45, (fim - b) / len(dentro))
         for k, i in enumerate(dentro): words[i]["start"], words[i]["end"] = round(b + k * passo, 3), round(min(duration, b + (k + 1) * passo), 3); n += 1
     return words, {"tiradas_do_silencio": n}

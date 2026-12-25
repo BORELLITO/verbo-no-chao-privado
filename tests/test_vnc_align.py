@@ -96,6 +96,12 @@ class TirarDoSilencio(unittest.TestCase):   # HISTORIAS 5, 24/12/2026: "Davi" en
         r, m = A.tirar_do_silencio(w, s, sr, 3.5); self.assertEqual(m["tiradas_do_silencio"], 1); self.assertAlmostEqual(r[1]["start"], 2.5, delta=.03); self.assertLessEqual(r[1]["end"], 2.81); self.assertEqual((r[0]["start"], r[2]["start"]), (.5, 2.8))
         w = [{"text": "Mas", "start": .93, "end": 2.6}, {"text": "Deus", "start": 2.7, "end": 3.0}]; self.assertAlmostEqual(A.tirar_do_silencio(w, s, sr, 3.5)[0][0]["start"], 2.5, delta=.03)   # palavra que atravessa a pausa
 
+    def test_fim_de_frase_marcado_tarde_volta_para_a_voz(self):   # FORA 21, 25/12/2026: "cre?" acendia 0,8 s depois
+        from agents import vnc_align as A
+        sr = 16000; s = [.2] * int(.7 * sr) + [0.0] * int(.1 * sr) + [.2] * int(.2 * sr) + [0.0] * int(.6 * sr) + [.2] * sr   # nao 0-0,7 | cre 0,8-1,0 | pausa | Ha 1,6
+        w = [{"text": "não", "start": .4, "end": .7}, {"text": "crê?", "start": 1.0, "end": 1.2}, {"text": "Há", "start": 1.6, "end": 1.8}]
+        r, m = A.tirar_do_silencio(w, s, sr, 2.6); self.assertAlmostEqual(r[1]["start"], .8, delta=.03); self.assertAlmostEqual(r[1]["end"], 1.0, delta=.03); self.assertEqual(r[2]["start"], 1.6)
+
 
 
 class NumeroPorExtenso(unittest.TestCase):
