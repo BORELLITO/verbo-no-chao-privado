@@ -44,35 +44,39 @@
       0.05
      ],
      [
-      0.58,
-      0.065
+      0.6,
+      0.055
      ],
      [
-      0.66,
-      0.11
+      0.72,
+      0.1
      ],
      [
-      0.69,
+      0.8,
       0.18
      ],
      [
-      0.69,
-      0.3
+      0.82,
+      0.27
      ],
      [
-      0.69,
-      0.42
+      0.79,
+      0.37
      ],
      [
-      0.63,
-      0.47
+      0.72,
+      0.43
      ],
      [
-      0.6,
-      0.6
+      0.67,
+      0.52
      ],
      [
-      0.6,
+      0.64,
+      0.62
+     ],
+     [
+      0.62,
       0.75
      ],
      [
@@ -151,12 +155,18 @@
    "autor": "Círculo de Juan de la Corte",
    "lic": "Public domain"
   },
-  "E43-palma": {
+  "E43-medo": {
    "fonte": "Wikimedia Commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/San_Giacomo_dall'Orio_(Venice)_-_Passaggio_del_Mar_Rosso_-_Palma_il_giovane.jpg?width=3000",
-   "titulo": "A passagem do Mar Vermelho",
-   "autor": "Palma il Giovane",
-   "lic": "Public domain"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Passage_de_la_mer_Rouge_LCCN2004669582.jpg?width=3000",
+   "titulo": "Passagem do Mar Vermelho (litografia)",
+   "autor": "autor não identificado (Library of Congress)",
+   "lic": "Public domain",
+   "caixa": [
+    0.115,
+    0.14,
+    0.895,
+    0.785
+   ]
   },
   "E43-cranach": {
    "fonte": "Wikimedia Commons",
@@ -276,35 +286,39 @@
       0.05
      ],
      [
-      0.58,
-      0.065
+      0.6,
+      0.055
      ],
      [
-      0.66,
-      0.11
+      0.72,
+      0.1
      ],
      [
-      0.69,
+      0.8,
       0.18
      ],
      [
-      0.69,
-      0.3
+      0.82,
+      0.27
      ],
      [
-      0.69,
-      0.42
+      0.79,
+      0.37
      ],
      [
-      0.63,
-      0.47
+      0.72,
+      0.43
      ],
      [
-      0.6,
-      0.6
+      0.67,
+      0.52
      ],
      [
-      0.6,
+      0.64,
+      0.62
+     ],
+     [
+      0.62,
       0.75
      ],
      [
@@ -396,17 +410,17 @@
   },
   "S04": {
    "tipo": "passeio",
-   "obra": "E43-palma",
+   "obra": "E43-medo",
    "pontos": [
     [
      0.42,
-     0.42,
-     1.35
+     0.55,
+     1.55
     ],
     [
-     0.34,
-     0.42,
-     1.02
+     0.4,
+     0.5,
+     1.2
     ]
    ],
    "saida": "fusao"
@@ -445,7 +459,7 @@
    ],
    "saida": "atravessar",
    "frente": {
-    "desfoque": 0,
+    "desfoque": 7,
     "perto": [
      [
       0.545,
