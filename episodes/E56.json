@@ -1,0 +1,245 @@
+{
+ "id": "E56",
+ "number": 23,
+ "title_lines": [
+  "O camelo e",
+  "a agulha: era",
+  "uma porta?"
+ ],
+ "reference": "Mateus 19:24",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Já tinha ouvido a história\\Nda porta? Comente."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "O buraco da agulha era uma porta em Jerusalém?",
+  "resumo": "Muita gente aprendeu que a agulha era uma portinha. Não há prova disso no tempo de Jesus.",
+  "ponte": "Em Mateus 19, Jesus fala do impossível para os homens e do que só Deus pode fazer.",
+  "pergunta": "Você já tinha ouvido a história da porta?",
+  "chamada": "Compartilhe com alguém que aprendeu assim.",
+  "hashtags": [
+   "#foradocontexto",
+   "#mateus19",
+   "#palavradedeus",
+   "#biblia"
+  ],
+  "emoji": "🐪"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e56_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E56.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Mateus 19:24",
+  "texto": "E ainda vos digo que é mais fácil passar um camelo pelo fundo de uma agulha do que entrar um rico no reino de Deus.",
+  "traducao": "ARA"
+ },
+ "cover_style": "quadro",
+ "cover_quadro": {
+  "kicker": "FORA DO CONTEXTO · EPISÓDIO 23",
+  "big": [
+   "O CAMELO E",
+   "A AGULHA: ERA",
+   "UMA PORTA?"
+  ],
+  "tagline": "O que o texto diz mesmo?"
+ },
+ "karaoke_color": "&H0066B3FF",
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "O buraco da agulha era uma porta em Jerusalém?",
+   "visual": {
+    "meaning": "porta",
+    "meaning_en": "porta",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Muita gente aprendeu que ali o camelo passava ajoelhado, sem a carga.",
+   "visual": {
+    "meaning": "camelo ajoelhado",
+    "meaning_en": "camelo ajoelhado",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Mateus dezenove, versículo vinte e quatro, diz: E ainda vos digo que é mais fácil passar um camelo pelo fundo de uma agulha do que entrar um rico no reino de Deus.",
+   "visual": {
+    "meaning": "agulha",
+    "meaning_en": "agulha",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Não há prova dessa porta no tempo de Jesus. A história aparece cerca de mil anos depois.",
+   "visual": {
+    "meaning": "sem prova",
+    "meaning_en": "sem prova",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Era agulha mesmo: o maior animal dali e um furo minúsculo.",
+   "visual": {
+    "meaning": "camelo e agulha",
+    "meaning_en": "camelo e agulha",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Um moço rico tinha acabado de ir embora triste, porque tinha muitos bens.",
+   "visual": {
+    "meaning": "moço rico triste",
+    "meaning_en": "moço rico triste",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Os discípulos se espantaram: então, quem pode ser salvo?",
+   "visual": {
+    "meaning": "discípulos espantados",
+    "meaning_en": "discípulos espantados",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Se fosse só uma porta apertada, bastava esforço.",
+   "visual": {
+    "meaning": "porta apertada",
+    "meaning_en": "porta apertada",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Mas Jesus respondeu: Isto é impossível aos homens, mas para Deus tudo é possível.",
+   "visual": {
+    "meaning": "Jesus responde",
+    "meaning_en": "Jesus responde",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Ele não condena todo rico, nem salva alguém só por ser pobre.",
+   "visual": {
+    "meaning": "rico e pobre",
+    "meaning_en": "rico e pobre",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "A salvação não se compra. Ela vem de Deus.",
+   "visual": {
+    "meaning": "salvação",
+    "meaning_en": "salvação",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "E você, já tinha ouvido a história da porta?",
+   "visual": {
+    "meaning": "pergunta",
+    "meaning_en": "pergunta",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER",
+ "music_page": "https://mixkit.co/free-stock-music/moon-walk/",
+ "music_inicio": 28.19
+}
