@@ -1,0 +1,233 @@
+{
+ "id": "E51",
+ "number": 24,
+ "title_lines": [
+  "O Senhor",
+  "é a",
+  "minha luz"
+ ],
+ "reference": "Salmos 27:1",
+ "timing": "whisper",
+ "music_page": "https://mixkit.co/free-stock-music/sonor-07/",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Qual medo você quer entregar a Deus?\\NConte nos comentários."
+ ],
+ "posting": {
+  "hook": "Do que você tem medo quando a luz se apaga?",
+  "resumo": "No Salmo 27, quem diz que o Senhor é a sua luz também clama e pede para não ser abandonado. Confiar não é nunca sentir medo.",
+  "ponte": "No Salmo 27, quem diz que o Senhor é a sua luz também clama e pede para não ser abandonado. Se o medo não passa, converse com alguém de confiança e procure um profissional de saúde.",
+  "pergunta": "Qual medo você quer entregar a Deus hoje?",
+  "chamada": "Compartilhe com alguém que está passando por uma noite difícil.",
+  "hashtags": [
+   "#doresdavida",
+   "#salmo27",
+   "#palavradedeus",
+   "#fé"
+  ],
+  "emoji": "🕯️"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e51_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E51.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Salmos 27:1",
+  "texto": "O Senhor é a minha luz e a minha salvação; de quem terei medo? O Senhor é a fortaleza da minha vida; a quem temerei?",
+  "traducao": "ARA"
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Do que você tem medo quando a luz se apaga?",
+   "visual": {
+    "meaning": "noite",
+    "meaning_en": "noite",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Às vezes, a noite é lá fora. Às vezes, é dentro da gente.",
+   "visual": {
+    "meaning": "solidão",
+    "meaning_en": "solidão",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Salmo vinte e sete, versículo um: O Senhor é a minha luz e a minha salvação; de quem terei medo? O Senhor é a fortaleza da minha vida; a quem temerei?",
+   "visual": {
+    "meaning": "Davi",
+    "meaning_en": "Davi",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Esse não é um salmo de dia tranquilo. Ele fala de inimigos e de guerra.",
+   "visual": {
+    "meaning": "acampamento",
+    "meaning_en": "acampamento",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "E, no mesmo salmo, Davi clama e pede que Deus não o abandone.",
+   "visual": {
+    "meaning": "clamor",
+    "meaning_en": "clamor",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Confiar não é nunca sentir medo. É saber a quem chamar.",
+   "visual": {
+    "meaning": "vela",
+    "meaning_en": "vela",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "application",
+   "text": "Uma luz não acaba com a noite. Mas mostra onde pisar.",
+   "visual": {
+    "meaning": "lanterna",
+    "meaning_en": "lanterna",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "application",
+   "text": "E o salmo diz: mesmo se pai e mãe o deixarem, o Senhor o acolhe.",
+   "visual": {
+    "meaning": "acolhida",
+    "meaning_en": "acolhida",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Senhor, sê a minha luz nesta noite. Fica perto de mim.",
+   "visual": {
+    "meaning": "oração",
+    "meaning_en": "oração",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Se o medo não passa, conte a alguém de confiança e procure ajuda.",
+   "visual": {
+    "meaning": "companhia",
+    "meaning_en": "companhia",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Espere no Senhor, um dia de cada vez.",
+   "visual": {
+    "meaning": "janela",
+    "meaning_en": "janela",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "A luz da casa pode se apagar. A do Senhor continua acesa.",
+   "visual": {
+    "meaning": "amanhecer",
+    "meaning_en": "amanhecer",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER_NA_INGESTAO",
+ "music_inicio": 37.0
+}

@@ -31,8 +31,9 @@ O **id interno** (`E01`…) é só a chave estável de arquivos, hashes e regist
 | DORES DA VIDA 21 | SE DEUS É POR NÓS | Romanos 8:31 | E42 |
 | DORES DA VIDA 22 | NÃO SE PREOCUPE COM O AMANHÃ | Mateus 6:34 | E45 |
 | DORES DA VIDA 23 | DARÁ ORDEM AOS SEUS ANJOS | Salmos 91:11 | E48 |
+| DORES DA VIDA 24 | O SENHOR É A MINHA LUZ | Salmos 27:1 | E51 |
 
-Próximo: DORES DA VIDA 24 (horários: docs/14)
+Próximo: DORES DA VIDA 25 (horários: docs/14)
 
 ## QUADRO - FORA DO CONTEXTO
 
