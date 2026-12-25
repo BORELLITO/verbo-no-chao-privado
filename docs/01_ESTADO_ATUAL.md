@@ -1,36 +1,36 @@
-# ESTADO ATUAL — 24/12/2026 (painel único; só o que vale agora. O que passou: docs/arquivo/ESTADO_HISTORICO_ATE_20261223.md)
+# ESTADO ATUAL — 25/12/2026 (painel único; só o que vale agora. O que passou: docs/arquivo/ESTADO_HISTORICO_ATE_20261223.md)
 
 ## 1. Em uma olhada
 | Parte | Situação |
 |---|---|
 | Motores (3) | prontos e aprovados; selos em dia; testes passando no main |
-| Linha automática (V3) | no main; falta provar com um episódio NOVO (gasta 1 voz) |
-| Estoque | 7 vídeos aprovados e guardados |
-| Em produção | nada |
+| Linha automática (V3) | no main; provada com episódios novos (FORA 20 montado do início ao fim em 25/12) |
+| Estoque | 15 vídeos aprovados e guardados |
+| Em produção | FORA 20 A FÉ MOVE MONTANHAS: montado e conferido, aguardando a aprovação do dono |
 | Postagem | SUSPENSA (dono, 23/12 06:37). Aprovar vídeo ou grade não libera |
 | Conta Meta | suspensa por segurança em 24/12 18:16; recuperada (relato do dono, 18:28). Sem acesso nosso até ele liberar |
 
 ## 2. Motores
 | Quadro | Motor | Ideia | Provado com |
 |---|---|---|---|
-| FORA DO CONTEXTO | `fora_mesa` v6 | Mesa de investigação; cor de fundo alterna (12 cores) | FORA 15 (papel), 16 (vinho), 17 (petróleo) |
+| FORA DO CONTEXTO | `fora_mesa` v7 | Mesa de investigação; cor de fundo alterna (12 cores) | FORA 15 (papel), 16 (vinho), 17 (petróleo) |
 | DORES DA VIDA | `dores_luz` v12 | Uma luz: preto e branco com um ponto dourado | DORES 18, 19, 20 |
-| HISTÓRIAS DA BÍBLIA | `historias_pintura` v7 | Dentro da pintura | HISTÓRIAS 4 |
+| HISTÓRIAS DA BÍBLIA | `historias_pintura` v8 | Dentro da pintura | HISTÓRIAS 4 |
 Código, instruções e memória de cada um: `motores/`. Visual antigo (pintura em tela cheia, paisagem filmada): BLOQUEADO. Arquitetura, testes e manual: `docs/21_ARQUITETURA_V3.md`.
 
-## 3. Vídeos (conferido no Drive em 24/12 18:35)
+## 3. Vídeos (atualizado em 25/12 06:00)
 | Quadro | Postados | No estoque, aprovados | Próximo número |
 |---|---|---|---|
-| DORES DA VIDA | 1 a 17 | 18 DEUS CUIDA DE VOCÊ, 19 DEUS É O NOSSO REFÚGIO, 20 O SENHOR É O MEU PASTOR | 21 |
-| FORA DO CONTEXTO | 1 a 14 | 15 VIDA EM ABUNDÂNCIA, 16 EIS QUE ESTOU À PORTA, 17 RAIZ DE TODO MAL? | 18 |
-| HISTÓRIAS DA BÍBLIA | 1 a 3 | 4 PEDRO NEGOU JESUS | 6 (o 5 está reservado a Davi e Golias, só roteiro) |
+| DORES DA VIDA | 1 a 17 | 18 DEUS CUIDA DE VOCÊ, 19 DEUS É O NOSSO REFÚGIO, 20 O SENHOR É O MEU PASTOR, 21 e 22 | 23 |
+| FORA DO CONTEXTO | 1 a 14 | 15 VIDA EM ABUNDÂNCIA, 16 EIS QUE ESTOU À PORTA, 17 RAIZ DE TODO MAL?, 18 e 19 | 20 (em aprovação) |
+| HISTÓRIAS DA BÍBLIA | 1 a 3 | 4 PEDRO NEGOU JESUS, 5 a 8 | 9 |
 | ORANDO COM O VERBO | 1 a 5 | nenhum; fora da grade | parado |
 Execução de cada vídeo: `data/linha/<EP>.json`. Versões antigas: na lixeira do Drive (recuperáveis até 23/01/2027).
 
 ## 4. Regras em vigor sobre redes
 - Não abrir Instagram nem Facebook, não rodar `vnc-instagram` nem `vnc-facebook` (nem probe) e não gerar chave nova até o dono liberar. IG_TOKEN: NÃO VERIFICADO desde a suspensão (em 19/12 ele caiu, erro 190/460).
 - As 4 redes sempre iguais. YouTube e TikTok pelo Chrome do PC do dono; Instagram e Facebook pela API.
-- 24/12 19:01: o dono mandou produzir todos os que faltam na grade, um por vez, com voz (HISTÓRIAS 5 a 10 inclusive). HISTÓRIAS 5 (DAVI E GOLIAS): APROVADO pelo dono em 24/12 20:28, no Drive ESTOQUE e hospedado. HISTÓRIAS 6 (A ARCA DE NOÉ): APROVADO pelo dono em 24/12 21:31, no Drive ESTOQUE, vídeo e capa hospedados. FORA 18 (“FAZ A TUA PARTE QUE EU TE AJUDO” ESTÁ NA BÍBLIA?): APROVADO pelo dono em 24/12 22:50, no Drive ESTOQUE, vídeo e capa hospedados. DORES 21 (SE DEUS É POR NÓS, Romanos 8:31): APROVADO pelo dono em 24/12 23:54, no Drive ESTOQUE, vídeo e capa hospedados. HISTÓRIAS 7 (MOISÉS E O MAR, Êxodo 14): APROVADO pelo dono em 25/12 00:31, no Drive ESTOQUE, vídeo e capa hospedados. FORA 19 (“OLHO POR OLHO” É LICENÇA PARA VINGANÇA?, Mateus 5:39): APROVADO pelo dono em 25/12 01:21, no Drive ESTOQUE, vídeo e capa hospedados. DORES 22 (NÃO SE PREOCUPE COM O AMANHÃ, Mateus 6:34): APROVADO pelo dono em 25/12 02:18, no Drive ESTOQUE, vídeo e capa hospedados. HISTÓRIAS 8 (DANIEL NA COVA DOS LEÕES, Daniel 6): APROVADO pelo dono em 25/12 05:20, no Drive ESTOQUE, vídeo e capa hospedados. FORA 20 (“A FÉ MOVE MONTANHAS”: E SE NÃO MOVER?, Mateus 17:20): em produção.
+- 24/12 19:01: o dono mandou produzir todos os que faltam na grade, um por vez, com voz (HISTÓRIAS 5 a 10 inclusive). HISTÓRIAS 5 (DAVI E GOLIAS): APROVADO pelo dono em 24/12 20:28, no Drive ESTOQUE e hospedado. HISTÓRIAS 6 (A ARCA DE NOÉ): APROVADO pelo dono em 24/12 21:31, no Drive ESTOQUE, vídeo e capa hospedados. FORA 18 (“FAZ A TUA PARTE QUE EU TE AJUDO” ESTÁ NA BÍBLIA?): APROVADO pelo dono em 24/12 22:50, no Drive ESTOQUE, vídeo e capa hospedados. DORES 21 (SE DEUS É POR NÓS, Romanos 8:31): APROVADO pelo dono em 24/12 23:54, no Drive ESTOQUE, vídeo e capa hospedados. HISTÓRIAS 7 (MOISÉS E O MAR, Êxodo 14): APROVADO pelo dono em 25/12 00:31, no Drive ESTOQUE, vídeo e capa hospedados. FORA 19 (“OLHO POR OLHO” É LICENÇA PARA VINGANÇA?, Mateus 5:39): APROVADO pelo dono em 25/12 01:21, no Drive ESTOQUE, vídeo e capa hospedados. DORES 22 (NÃO SE PREOCUPE COM O AMANHÃ, Mateus 6:34): APROVADO pelo dono em 25/12 02:18, no Drive ESTOQUE, vídeo e capa hospedados. HISTÓRIAS 8 (DANIEL NA COVA DOS LEÕES, Daniel 6): APROVADO pelo dono em 25/12 05:20, no Drive ESTOQUE, vídeo e capa hospedados. FORA 20 (“A FÉ MOVE MONTANHAS”: E SE NÃO MOVER?, Mateus 17:20): MONTADO e conferido em 25/12 (71,1 s; execução 51756111246; escuta 140 de 145; voz 395 créditos), aguardando a aprovação do dono.
 - Corrigido em 24/12 por causa dele: revisor cobrava de HISTÓRIAS as regras de DORES/FORA; legenda entrava durante a pausa da voz (`tirar_do_silencio`); plano sem `capa.top` montava e quebrava no fim. Nova busca de pinturas livres: `tools/vnc_acervo.py` (docs/09).
 - Grade 28/12 a 03/01 montada em 24/12 (docs/14): 21 vídeos, 8 aprovados, 1 esperando o dono e 12 a produzir (FORA 4, DORES 4, HISTÓRIAS 4). Ver: `python tools/vnc_producao.py grade`.
 - Decisão do dono (24/12): nada agendado dentro das redes; o agente posta na hora nas 4. A automação disso ainda NÃO foi construída.
