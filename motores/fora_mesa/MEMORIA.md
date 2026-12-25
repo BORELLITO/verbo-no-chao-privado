@@ -15,6 +15,7 @@
 - FORA 19 (25/12): versículo de 21 palavras pede `pagina` com fs 74 e 7 linhas (`linhas` com até 19 letras cada); com fs 78 a última linha sai do papel. Duas tiras juntas: a de cima até y 872 e a de baixo perto de 1000, senão uma cobre a outra. Palavra com hífen não serve de referência em `em` (usar a palavra anterior com +tempo).
 - FORA 20 (25/12 10:13): dono APROVOU a nova abertura e a trilha de investigação (Fallen Asper, trecho a partir de 94,97 s); virou padrão da abertura. Lições: título pronto no quadro 0 sem câmera ficou MAIS parado que o antigo; usar `foco` de 1.1 para 1.0 em 0,75 s. Pintura solta (Malczewski) vira mancha no meio-tom: preferir desenho ou figura contra fundo claro. Texto novo na tela sai do título já revisado, nunca inventado. `de: baixo` faz a tira cruzar a legenda: usar esq/dir. Círculo de caneta sai 0,2 s antes da peça cair.
 - `run/arte.json` monta sem conferir: a escuta do vídeo final só roda pela linha (`run/linha.json`).
+- FORA 21 (25/12, espera o dono): versículo com salto no meio: os trechos de fora da `pagina` vão em tiras e a página mostra só o fim (`apos` pula as palavras; ela sempre mostra até o fim da cena). A virada completa a frase popular com o verbo que faltava. Título de capa com linha comprida fica abaixo de 64 px: quebrar em 3 linhas parecidas.
 ## Pendências
 - (resolvido) Fita da `foto` na base da logo: a trava exige y 390 ou mais.
 
