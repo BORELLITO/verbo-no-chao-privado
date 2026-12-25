@@ -14,6 +14,7 @@
 - Contorno sem recorte fino deixou cabelo quadrado e halo escuro no braço: sempre ver placas_3.
 - DORES 18: duas entradas `escuro` seguidas apagaram a cena inteira de Pedro; rosto claro sobre parede escura ficou mal recortado (melhor sem `perto`); borda da pintura aparecendo na margem; primeira palavra do versículo presa na legenda anterior.
 - DORES 21 (24/12): luz [300, 560]. Cabelo solto sobre fundo escuro sai com pontas no recorte comum: `macio` com contorno justo resolve. Contorno que não inclui o cabelo inteiro cria orelha falsa. Casal pequeno sobre mar escuro: sem `perto` (a silhueta deixa riscos). Luz ao lado da cabeça, nunca em cima dela.
+- DORES 22 (25/12): luz [400, 580]. Vela, janela e porta como `janela` com a pessoa ao lado já na pintura funcionam muito bem de noite. Figura diante de parede clara: sem `perto` (o fundo refeito deixa mancha).
 ## A observar no primeiro episódio inteiro
 - Se 60 s com uma cor só cansam. Recurso previsto: a luz recua depois do versículo e volta plena no fim.
 

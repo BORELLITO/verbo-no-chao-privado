@@ -42,6 +42,6 @@ def ouvir(ep, video):
 
 if __name__ == "__main__":
     from tools.vnc_conferir import legendas
-    ep, v, s = sys.argv[1:4]; ws = ouvir(ep, v); er, m = avaliar(ws, legendas(Path(s).read_text(encoding="utf8"))); print("VNC_ESCUTA", json.dumps(m)); [print("VNC_ESCUTA_ERRO", x) for x in er]
+    ep, v, s = sys.argv[1:4]; ws = ouvir(ep, v); er, m = avaliar(ws, legendas(Path(s).read_text(encoding="utf8"))); print("VNC_ESCUTA", json.dumps(m)); print("VNC_ESCUTA_NAO_RECONHECIDAS", "; ".join(f"{w['scene']}: {w['text']}" for w in ws if w["start"] is None) or "nenhuma"); [print("VNC_ESCUTA_ERRO", x) for x in er]
     if len(sys.argv) > 4: Path(sys.argv[4]).write_text(json.dumps(ws, ensure_ascii=False), encoding="utf8")
     print("VNC_ESCUTA_STATUS", "REPROVADO" if er else "APROVADO"); sys.exit(1 if er else 0)
