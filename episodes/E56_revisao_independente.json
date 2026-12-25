@@ -1,0 +1,58 @@
+{
+ "episode": "E56",
+ "protocolo": "v2",
+ "roteiro_sha": "47d9b978785b3bfd",
+ "cenas_sha": {
+  "S01": "962801d88753",
+  "S02": "dc647e3e2ea9",
+  "S03": "0660b8a92e38",
+  "S04": "9b4879d962f7",
+  "S05": "ff31f21463e7",
+  "S06": "91c511551ce6",
+  "S07": "608144457c1c",
+  "S08": "2e9d0b9ae37d",
+  "S09": "89371c7a2840",
+  "S10": "4f6c0936a1ab",
+  "S11": "4dc10e0e529f",
+  "S12": "db1f91db1cef"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Mateus 19:24",
+  "texto": "E ainda vos digo que é mais fácil passar um camelo pelo fundo de uma agulha do que entrar um rico no reino de Deus.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/mt/19",
+   "https://www.bible.com/pt/bible/1608/MAT.19.24.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S04",
+   "texto": "Não há prova dessa porta no tempo de Jesus. A história aparece muitos séculos depois.",
+   "conferida": true
+  },
+  {
+   "cena": "S08",
+   "texto": "Se fosse só uma porta apertada, seria difícil, mas não impossível.",
+   "conferida": true
+  },
+  {
+   "cena": "S09",
+   "texto": "Mas Jesus respondeu: Isto é impossível aos homens, mas para Deus tudo é possível.",
+   "conferida": true
+  },
+  {
+   "cena": "S10",
+   "texto": "O alerta aos ricos é sério, mas nem todo rico está perdido.",
+   "conferida": true
+  },
+  {
+   "cena": "S11",
+   "texto": "A salvação não se compra. Ela vem de Deus.",
+   "conferida": true
+  }
+ ],
+ "nota": "Duas rodadas: APROVADO_COM_AJUSTES (S08 obrigatorio; S04 e S10 recomendados, aplicados) e APROVADO na redacao final."
+}
