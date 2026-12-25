@@ -1,16 +1,14 @@
 {
  "episodio": "E55",
  "nome": "HISTÓRIAS DA BÍBLIA 11 — A RAINHA ESTER",
- "estado": "PAROU_NA_MONTAGEM",
- "parou_em": "PAROU_NA_MONTAGEM",
- "motivos": [
-  "a montagem, a capa ou o audio reprovou: ler o log"
- ],
- "tentativas": 1,
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
+ "tentativas": 0,
  "avisos_previa": 0,
- "modo": "completo",
- "run_id": "51859890854",
- "pedido": null,
+ "modo": "sem_previa",
+ "run_id": "51860914770",
+ "pedido": "e55-r2",
  "impressao": {
   "roteiro": "96c4263a441ab79df0ae53947e78d4f08b2a59d7aeb3c22f855ba15e20e0e752",
   "voz": "0b7637d3a6a2c70c0a32be7285c0f2b0b5ac13ebbebe7337babe621b74c3437c",
@@ -20,7 +18,7 @@
  "versoes": {
   "nucleo": 11,
   "historias_pintura": 9,
-  "commit": "59e554669ff2"
+  "commit": "e70b3932c388"
  },
  "etapas": {
   "previa": {
@@ -29,13 +27,27 @@
    "quando": "2026-12-25T22:54Z"
   },
   "montagem": {
-   "ok": false,
-   "run": "51859890854",
-   "quando": "2026-12-25T22:54Z"
+   "ok": true,
+   "run": "51860914770",
+   "quando": "2026-12-25T23:10Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "51860914770",
+   "quando": "2026-12-25T23:10Z"
   }
  },
- "quando": "2026-12-25T22:54Z",
+ "quando": "2026-12-25T23:10Z",
  "dono_aprovou": false,
  "drive": null,
- "historico": []
+ "historico": [
+  {
+   "estado": "PAROU_NA_MONTAGEM",
+   "run_id": "51859890854",
+   "quando": "2026-12-25T22:54Z",
+   "motivos": [
+    "a montagem, a capa ou o audio reprovou: ler o log"
+   ]
+  }
+ ]
 }
