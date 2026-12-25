@@ -1,0 +1,58 @@
+{
+ "episode": "E45",
+ "protocolo": "v2",
+ "roteiro_sha": "b6f8c310bfd53d23",
+ "cenas_sha": {
+  "S01": "42d7d8794480",
+  "S02": "f9523f7af25d",
+  "S03": "58e45ad3ee79",
+  "S04": "a8ef7b82e520",
+  "S05": "9d589f674490",
+  "S06": "fc18427b7014",
+  "S07": "10106f90079c",
+  "S08": "ea0d4048394b",
+  "S09": "8da8524ed115",
+  "S10": "7d660b8af172",
+  "S11": "96b658717f08",
+  "S12": "426b76109b0d"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Mateus 6:34",
+  "texto": "Portanto, não vos inquieteis com o dia de amanhã, pois o amanhã trará os seus cuidados; basta ao dia o seu próprio mal.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/mt/6",
+   "https://www.bible.com/pt/bible/1608/MAT.6.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S04",
+   "texto": "Jesus não disse que o amanhã seria fácil. Disse que hoje já tem seu peso.",
+   "conferida": true
+  },
+  {
+   "cena": "S06",
+   "texto": "E apontou as aves: o Pai as sustenta, e você vale mais.",
+   "conferida": true
+  },
+  {
+   "cena": "S07",
+   "texto": "Planejar é bom. Mas não precisa carregar hoje o peso de amanhã.",
+   "conferida": true
+  },
+  {
+   "cena": "S08",
+   "texto": "E, se a ansiedade não passa, procurar ajuda também é cuidado.",
+   "conferida": true
+  },
+  {
+   "cena": "S12",
+   "texto": "O amanhã ainda não chegou. E hoje você não está sozinho.",
+   "conferida": true
+  }
+ ],
+ "nota": "APROVADO sem ajuste obrigatorio; recomendacoes de S07, S10 e postagem aplicadas com a redacao exata do revisor. Leitura por trechos via ferramenta, nao pela pagina bruta."
+}
