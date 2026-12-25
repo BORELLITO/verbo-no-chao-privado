@@ -615,7 +615,7 @@
      "e": "tira",
      "id": "f1",
      "texto": "COMPROMISSO",
-     "y": 872,
+     "y": 856,
      "em": "S07:compromisso-0.1",
      "rot": -1.3,
      "fs": 92,
@@ -882,10 +882,10 @@
     },
     {
      "e": "caneta",
-     "forma": "circulo",
-     "alvo": "a6",
+     "forma": "sublinhado",
+     "alvo": "a8",
      "em": "S12:oração",
-     "dur": 0.8
+     "dur": 0.6
     }
    ]
   }
