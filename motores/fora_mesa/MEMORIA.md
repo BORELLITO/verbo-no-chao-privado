@@ -16,6 +16,7 @@
 - FORA 20 (25/12 10:13): dono APROVOU a nova abertura e a trilha de investigação (Fallen Asper, trecho a partir de 94,97 s); virou padrão da abertura. Lições: título pronto no quadro 0 sem câmera ficou MAIS parado que o antigo; usar `foco` de 1.1 para 1.0 em 0,75 s. Pintura solta (Malczewski) vira mancha no meio-tom: preferir desenho ou figura contra fundo claro. Texto novo na tela sai do título já revisado, nunca inventado. `de: baixo` faz a tira cruzar a legenda: usar esq/dir. Círculo de caneta sai 0,2 s antes da peça cair.
 - `run/arte.json` monta sem conferir: a escuta do vídeo final só roda pela linha (`run/linha.json`).
 - FORA 21 (aprovado pelo dono em 25/12 13:50): versículo com salto no meio: os trechos de fora da `pagina` vão em tiras e a página mostra só o fim (`apos` pula as palavras; ela sempre mostra até o fim da cena). A virada completa a frase popular com o verbo que faltava. Título de capa com linha comprida fica abaixo de 64 px: quebrar em 3 linhas parecidas.
+- FORA 22 (25/12, ainda sem aprovação do dono): três tiras na abertura: com fs 84, usar y 792 / 886 / 1004, senão a laranja corta o pé da segunda. Rosto da abertura acima de y 790. Versículo que dá a resposta (o de antes) vai na `pagina`; o famoso vai em tiras.
 ## Pendências
 - (resolvido) Fita da `foto` na base da logo: a trava exige y 390 ou mais.
 
