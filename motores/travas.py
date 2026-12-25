@@ -163,5 +163,7 @@ if __name__ == "__main__":
         if not f.exists(): print(f"VNC_MOTOR_TRAVA falta o plano {f.name}"); sys.exit(1)
         p = json.loads(f.read_text(encoding="utf8"))
         x = completo(p) if p.get("motor") else ["plano sem motor: e o visual antigo (pintura em tela cheia), bloqueado desde 23/12/2026. Escrever o plano no motor do quadro (motores/README.md)"]
+        if not x:
+            from motores import identidade; c = R.parent / f"episodes/{a[1]}.json"; x = identidade.conferir_plano(p, json.loads(c.read_text(encoding="utf8")) if c.exists() else {})
         print("\n".join("VNC_MOTOR_TRAVA " + i for i in x) or f"MOTOR_OK {p['motor']}"); sys.exit(bool(x))
     else: sys.exit(__doc__)

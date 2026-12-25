@@ -1,0 +1,107 @@
+{
+ "versao": 1,
+ "ordem_do_dono": "25/12/2026 11:21: nunca se perder nem desviar dos estilos visuais durante as produções.",
+ "regra": "O estilo de cada quadro é o que está aqui e na prancha-modelo. Motor com código diferente do aprovado NÃO monta, a não ser no único episódio aberto em `em_teste`. Só o ok do dono, com a frase dele, muda o aprovado.",
+ "nucleo": {
+  "versao": 11,
+  "sha256": "76b46f2e5677b6a97063e367d8934e7ceb424116306989e13add30dadd69b23b",
+  "aprovado": "24/12/2026: legenda na posição e no tamanho oficiais"
+ },
+ "em_teste": null,
+ "quadros": {
+  "FORA": {
+   "motor": "fora_mesa",
+   "modelo": "E47",
+   "aprovado": "25/12/2026 10:13, \"Aprovado\", FORA 20",
+   "versao": 8,
+   "sha256": "e16109afa26a8c1754fbd192b5ca63ad46ce0de47f3472014123c5d2ec51abbe",
+   "nome": "FORA DO CONTEXTO",
+   "estilo": "Mesa de investigação",
+   "prancha": "docs/img/modelo_FORA.jpg",
+   "fixo": [
+    "foto em preto e branco com meio-tom, borda branca e fita",
+    "tiras de papel rasgado em maiúsculas",
+    "caneta vermelha",
+    "uma tira laranja por ideia",
+    "página de papel com o versículo e marca-texto",
+    "legenda em cartão claro, palavra falada em laranja"
+   ],
+   "varia": [
+    "cor de fundo (12 paletas, sorteada)",
+    "objeto-símbolo",
+    "caminho das estações",
+    "gesto da caneta",
+    "o que cai na virada",
+    "trilha"
+   ],
+   "nunca": [
+    "pintura colorida ou em tela cheia",
+    "paisagem filmada",
+    "fundo sempre branco",
+    "tira que repete a legenda inteira"
+   ],
+   "abertura": "aprovada"
+  },
+  "DORES": {
+   "motor": "dores_luz",
+   "modelo": "E48",
+   "aprovado": "25/12/2026 11:21, \"APROVADO\", DORES 23",
+   "versao": 13,
+   "sha256": "7bb712ba655491cd8f01024f0f3c75f2de74d2a10240b2e7e407b2a863ea0f08",
+   "nome": "DORES DA VIDA",
+   "estilo": "Uma luz",
+   "prancha": "docs/img/modelo_DORES.jpg",
+   "fixo": [
+    "mundo em preto e branco frio",
+    "um único ponto dourado, sempre no mesmo lugar da tela",
+    "a luz amanhece no versículo",
+    "pessoa na frente da luz, com profundidade",
+    "versículo em letra serifada; o resto em letra lisa",
+    "legenda branca, palavra falada em lilás"
+   ],
+   "varia": [
+    "posição da luz a cada episódio",
+    "fonte do ouro (água, porta, janela, vela)",
+    "câmera e passagens",
+    "trilha"
+   ],
+   "nunca": [
+    "segunda cor de destaque",
+    "papel, tiras ou caneta",
+    "tela preta nos primeiros 10 s",
+    "rosto escuro demais para o celular"
+   ],
+   "abertura": "aprovada"
+  },
+  "HDB": {
+   "motor": "historias_pintura",
+   "modelo": "E49",
+   "aprovado": "25/12/2026 08:06, \"Aprovado\", HISTÓRIAS 9",
+   "versao": 8,
+   "sha256": "55573f41a6bd4f80bb5cbddd4a22f41ca5cff11a66cd27e3bd76652a9f7faacf",
+   "nome": "HISTÓRIAS DA BÍBLIA",
+   "estilo": "Dentro da pintura",
+   "prancha": "docs/img/modelo_HISTORIAS.jpg",
+   "fixo": [
+    "pintura em cor plena ou gravura da própria história",
+    "câmera que entra e atravessa a figura",
+    "nome grande dourado atrás da figura na abertura",
+    "legenda branca, palavra falada em dourado",
+    "história em terceira pessoa"
+   ],
+   "varia": [
+    "figura da abertura",
+    "caminho da câmera",
+    "travessias e saídas",
+    "sons ligados à cena",
+    "trilha"
+   ],
+   "nunca": [
+    "preto e branco com ponto dourado (é do DORES)",
+    "papel e tiras (é do FORA)",
+    "personagem de outra história com o nome trocado"
+   ],
+   "abertura": "em estudo"
+  }
+ }
+}

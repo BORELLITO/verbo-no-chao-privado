@@ -5,7 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "echo '=== PROTOCOLO VNC: leia e siga antes de agir ==='; cat CLAUDE.md docs/00_LEIA_PRIMEIRO.md docs/01_ESTADO_ATUAL.md docs/05_REGRAS_DO_DONO.md"
+            "command": "echo '=== PROTOCOLO VNC: leia e siga antes de agir ==='; cat CLAUDE.md docs/00_LEIA_PRIMEIRO.md docs/01_ESTADO_ATUAL.md docs/05_REGRAS_DO_DONO.md docs/22_IDENTIDADE_DOS_QUADROS.md"
           }
         ]
       }

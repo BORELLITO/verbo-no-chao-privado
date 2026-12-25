@@ -1,3 +1,5 @@
+> **HISTÓRICO, NÃO SEGUIR (25/12/2026):** é do visual ou do fluxo antigo. Vale: docs/22 (identidade dos quadros), docs/05 (regras), docs/09 (receita).
+
 # Pipeline Driver v1
 
 `contracts/e01_pipeline_v1.json` declara a ordem canônica das etapas do episódio e, para cada uma, o contrato de evidência e as condições de DONE. `python -m orchestrator.pipeline` lê as evidências (somente leitura, fail-closed) e informa o estado de cada etapa (`DONE`, `READY`, `WAITING`, `HUMAN_ACTION`), a próxima etapa e o workflow a disparar.

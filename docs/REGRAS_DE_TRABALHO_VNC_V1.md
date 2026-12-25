@@ -1,3 +1,5 @@
+> **Atenção (25/12/2026):** texto de novembro. No que falar de visual, clipe, posição ou tamanho da legenda, vale docs/22 e docs/05. O resto continua.
+
 # Regras de trabalho permanentes — VERBO NO CHÃO (v1, 20/11/2026)
 
 Definidas pelo dono do projeto. Valem para todo episódio e toda etapa. Fonte versionada: `contracts/vnc_working_rules_v1.json`; verificação: `tests/test_vnc_working_rules.py`.

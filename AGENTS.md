@@ -13,6 +13,7 @@ Dono: Victor. Responda em português do Brasil, conclusão primeiro, curto. Repo
 | Retomar | `python tools/vnc_producao.py retomar <EP>` (faz só o que falta) |
 | Refazer | `... refazer <EP> previa`, `capa` ou `montagem` |
 | Cancelar | `... cancelar <EP> "motivo"` (não apaga nada) |
+| Estilo do quadro | `docs/22_IDENTIDADE_DOS_QUADROS.md` + prancha, ANTES do plano e antes de entregar; `python -m motores.identidade check`. Nunca mudar estilo sem o ok do dono |
 | Trilha do quadro | `python tools/vnc_trilha.py sortear <EP>` (nunca escolher pelo nome; nunca repetir) |
 | Conferir / onde está | `... validar`, `... resultado <EP>` |
 

@@ -1,6 +1,8 @@
+> **HISTÓRICO, NÃO SEGUIR (25/12/2026):** é do visual ou do fluxo antigo. Vale: docs/22 (identidade dos quadros), docs/05 (regras), docs/09 (receita).
+
 # Padrão de harmonia visual — Verbo no Chão
 
-Estado: APROVADO — regra editorial vigente
+Estado: era a regra em 17/11/2026; substituída em 23/12/2026
 Data da aprovação: 2026-11-17 (America/Sao_Paulo)
 
 ## Objetivo

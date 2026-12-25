@@ -16,6 +16,7 @@ Substituem o texto anterior por inteiro. Só este projeto: não carregar CAPTAPR
 - Tom cristão sóbrio, contexto bíblico fiel, versículos que o público conhece, zero promessa milagrosa.
 - DORES DA VIDA e FORA DO CONTEXTO: 62–72 s, pinturas e gravuras de domínio público/CC0, sem pés nem nudez, logo fora do rosto, legenda grande com karaokê (lilás DORES, laranja FORA).
 - Visual: um motor independente por quadro, em `motores/` do repo: FORA = Mesa de investigação, DORES = Uma luz, HISTÓRIAS DA BÍBLIA = Dentro da pintura. Ler INSTRUCOES e MEMORIA do motor antes de montar. Cada episódio varia objeto-símbolo, abertura, câmera, transição e virada; montagem engessada ou repetida não passa. Visual antigo (paisagem filmada, pintura em tela cheia) não se usa mais.
+- NÃO DESVIAR: antes do plano e antes de entregar, comparar com a ficha e a prancha do quadro (docs/22). Nunca mudar um estilo sem meu ok; motor diferente do aprovado não monta.
 - Abertura: movimento e título desde o primeiro quadro, novidade antes de 1 s, troca de imagem perto de 2 s com som; o fim responde ao começo.
 - Trilha própria de cada quadro, combinando com o tom, sempre sorteada e nunca reutilizada (`tools/vnc_trilha.py`, docs/05).
 - HISTÓRIAS DA BÍBLIA: roteiro e direitos em fluxo próprio (docs/05). HISTÓRIA NO CHÃO: vídeo longo. ORANDO COM O VERBO: fora da grade.

@@ -1,3 +1,5 @@
+> **HISTÓRICO, NÃO SEGUIR (25/12/2026):** é do visual ou do fluxo antigo. Vale: docs/22 (identidade dos quadros), docs/05 (regras), docs/09 (receita).
+
 # Runflow V3 — entrada única de produção
 
 Acionar: Actions > "Verbo no Chão — Runflow de Produção" > `episode_id` (E01) + `mode` (`preflight` | `preview`).

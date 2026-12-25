@@ -1,3 +1,5 @@
+> **Atenção (25/12/2026):** texto de novembro. No que falar de visual, clipe, posição ou tamanho da legenda, vale docs/22 e docs/05. O resto continua.
+
 # REGRAS PERMANENTES DE LEGENDA — VERBO NO CHÃO (v1, 20/11/2026)
 
 Valem para TODOS os próximos vídeos. Prioridade alta: pontuação, espaçamento, quebra de linha, posicionamento e simetria.

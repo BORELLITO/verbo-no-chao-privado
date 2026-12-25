@@ -1,6 +1,6 @@
 # VERBO NO CHÃO — LEIA PRIMEIRO (entrada única, ~2 min)
 
-Atualizado: 23/12/2026. Repositório BORELLITO/verbo-no-chao-privado, branch `main`. **O repositório é PÚBLICO** (decisão do dono em 25/11, para o GitHub Actions voltar): nunca commitar segredo, token, dado pessoal ou mídia com direitos pendentes. O nome "privado" é só histórico.
+Atualizado: 25/12/2026. Repositório BORELLITO/verbo-no-chao-privado, branch `main`. **O repositório é PÚBLICO** (decisão do dono em 25/11, para o GitHub Actions voltar): nunca commitar segredo, token, dado pessoal ou mídia com direitos pendentes. O nome "privado" é só histórico.
 
 ## PROTOCOLO DE INÍCIO (obrigatório, autorizado pelo dono em 07/12)
 Antes de agir: (1) ler memória e instruções do projeto; (2) ler este arquivo, `01_ESTADO_ATUAL.md` e `05_REGRAS_DO_DONO.md`; (3) `git pull` e revalidar o estado real; (4) só então executar. Divergência entre memória, instruções e repo = parar e expor. Ao fim: atualizar `01` no `main`. Nunca se perder: o `main` é a fonte única.
@@ -10,7 +10,7 @@ Antes de agir: (1) ler memória e instruções do projeto; (2) ler este arquivo,
 ## Ordem de leitura (economiza tokens: pare quando tiver o que precisa)
 1. Este arquivo.
 2. `docs/01_ESTADO_ATUAL.md` — o que está pronto, pendente e NÃO VERIFICADO agora.
-3. Só se for produzir: `docs/09_RECEITA_UM_EPISODIO.md` (ordem única, tempos) e `docs/02_FLUXO_DE_PRODUCAO.md` (checklists, travas, lições).
+3. Só se for produzir: **`docs/22_IDENTIDADE_DOS_QUADROS.md` (os 3 estilos aprovados, com prancha; não desviar)**, `docs/09_RECEITA_UM_EPISODIO.md` (ordem única, tempos) e `docs/02_FLUXO_DE_PRODUCAO.md` (checklists, travas, lições).
 3b. Só se for vídeo LONGO (HISTÓRIA NO CHÃO): `docs/11_REGRAS_UNIVERSAIS_VIDEOS_LONGOS.md` (regras que valem para todo episódio) e `docs/10_VIDEOS_LONGOS_V2.md` (V2.0 + conflitos). Spec integral no repo historia-no-chao-render.
 4. Só se for mexer em código/segurança: `docs/03_AGENTES_E_PAPEIS.md`, `docs/04_TRAVAS_E_SEGURANCA.md`.
 5. `docs/05_REGRAS_DO_DONO.md` — regras permanentes (comunicação, estilo, publicação).

@@ -1,3 +1,5 @@
+> **HISTÓRICO, NÃO SEGUIR (25/12/2026):** é do visual ou do fluxo antigo. Vale: docs/22 (identidade dos quadros), docs/05 (regras), docs/09 (receita).
+
 # Fluxo automático de produção de vídeo — Verbo no Chão
 
 ## Decisão aprovada

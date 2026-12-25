@@ -35,7 +35,9 @@ def motores():
     """Motores em dia: selo do codigo e planos vigentes sem erro (quadro certo, sem repeticao, sem montagem engessada)."""
     sys.path.insert(0, str(ROOT))
     from motores import travas as T
-    r = list(T.conferir())
+    from motores import identidade as I
+    r = list(T.conferir()) + I.pendencias()
+    if (ROOT / I.DOC).read_text(encoding="utf8") != I.ficha(): r.append("docs/22 fora de dia: python -m motores.identidade gerar")
     for f in sorted((ROOT / "contracts").glob("arte_E*.json")):
         p = json.loads(f.read_text(encoding="utf8"))
         if p.get("motor"): r += [f"{f.name}: {x}" for x in T.completo(p)]
@@ -85,6 +87,7 @@ def painel():
     from tools import vnc_trilha as T
     print("trilhas livres e aprovadas por quadro:", ", ".join(f"{q} {sum(1 for f in T.livres(q).values() if (f.get('medida') or {}).get('nota', 0) >= 70)}" for q in T.ler(T.R / T.BANCO)["perfis"]), "| sortear: python tools/vnc_trilha.py sortear <EP>")
     m = motores(); print("motores por quadro: FORA=fora_mesa DORES=dores_luz HISTORIAS=historias_pintura |", "PROBLEMA: " + "; ".join(m) if m else "selos e planos em dia")
+    print("ESTILO (nao desviar): FORA = Mesa de investigacao | DORES = Uma luz | HISTORIAS = Dentro da pintura. Ficha e pranchas: docs/22_IDENTIDADE_DOS_QUADROS.md")
     print("receita: docs/09_RECEITA_UM_EPISODIO.md | extrair video/folha/capa: python tools/vnc_extrair_log.py <run_id>")
     return 0
 

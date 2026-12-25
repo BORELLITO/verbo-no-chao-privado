@@ -1,0 +1,44 @@
+# 22. Identidade dos quadros (ficha única)
+
+> Gerada de `contracts/vnc_identidade_v1.json` por `python -m motores.identidade`. Não editar à mão.
+
+**Ordem do dono:** 25/12/2026 11:21: nunca se perder nem desviar dos estilos visuais durante as produções.
+
+**Regra:** O estilo de cada quadro é o que está aqui e na prancha-modelo. Motor com código diferente do aprovado NÃO monta, a não ser no único episódio aberto em `em_teste`. Só o ok do dono, com a frase dele, muda o aprovado.
+
+**Antes de escrever qualquer plano:** abrir a prancha do quadro, ler esta ficha e as INSTRUCOES do motor. **Antes de entregar:** pôr os quadros do vídeo ao lado da prancha. Se parecer outro quadro, está errado.
+
+## FORA DO CONTEXTO: "Mesa de investigação"
+![modelo](img/modelo_FORA.jpg)
+
+- **Motor:** `fora_mesa` v8. Aprovado: 25/12/2026 10:13, "Aprovado", FORA 20. Episódio-modelo: `contracts/arte_E47.json`.
+- **Sempre igual:** foto em preto e branco com meio-tom, borda branca e fita; tiras de papel rasgado em maiúsculas; caneta vermelha; uma tira laranja por ideia; página de papel com o versículo e marca-texto; legenda em cartão claro, palavra falada em laranja.
+- **Muda a cada episódio:** cor de fundo (12 paletas, sorteada); objeto-símbolo; caminho das estações; gesto da caneta; o que cai na virada; trilha.
+- **Nunca:** pintura colorida ou em tela cheia; paisagem filmada; fundo sempre branco; tira que repete a legenda inteira.
+- **Abertura:** padrão aprovado, com trava (INSTRUCOES do motor).
+
+## DORES DA VIDA: "Uma luz"
+![modelo](img/modelo_DORES.jpg)
+
+- **Motor:** `dores_luz` v13. Aprovado: 25/12/2026 11:21, "APROVADO", DORES 23. Episódio-modelo: `contracts/arte_E48.json`.
+- **Sempre igual:** mundo em preto e branco frio; um único ponto dourado, sempre no mesmo lugar da tela; a luz amanhece no versículo; pessoa na frente da luz, com profundidade; versículo em letra serifada; o resto em letra lisa; legenda branca, palavra falada em lilás.
+- **Muda a cada episódio:** posição da luz a cada episódio; fonte do ouro (água, porta, janela, vela); câmera e passagens; trilha.
+- **Nunca:** segunda cor de destaque; papel, tiras ou caneta; tela preta nos primeiros 10 s; rosto escuro demais para o celular.
+- **Abertura:** padrão aprovado, com trava (INSTRUCOES do motor).
+
+## HISTÓRIAS DA BÍBLIA: "Dentro da pintura"
+![modelo](img/modelo_HISTORIAS.jpg)
+
+- **Motor:** `historias_pintura` v8. Aprovado: 25/12/2026 08:06, "Aprovado", HISTÓRIAS 9. Episódio-modelo: `contracts/arte_E49.json`.
+- **Sempre igual:** pintura em cor plena ou gravura da própria história; câmera que entra e atravessa a figura; nome grande dourado atrás da figura na abertura; legenda branca, palavra falada em dourado; história em terceira pessoa.
+- **Muda a cada episódio:** figura da abertura; caminho da câmera; travessias e saídas; sons ligados à cena; trilha.
+- **Nunca:** preto e branco com ponto dourado (é do DORES); papel e tiras (é do FORA); personagem de outra história com o nome trocado.
+- **Abertura:** a nova ainda NÃO foi testada neste quadro; fazer um episódio e mostrar ao dono.
+
+## Igual nos três
+Legenda 76 px com base em y 1344, logo no topo, público idoso (letra grande, rosto legível), sem pés, sem nudez, obra de domínio público usada uma vez, final padrão, trilha própria do quadro e nunca repetida.
+
+## Se precisar mudar um estilo
+1. `python -m motores.identidade testar <QUADRO> <EP> "o que muda"` (um por vez). 2. Montar e mostrar o antes e agora. 3. Só com o ok do dono: `aprovar` com a frase dele. Sem ok: `encerrar` e voltar o código.
+
+**Teste aberto agora:** nenhum.

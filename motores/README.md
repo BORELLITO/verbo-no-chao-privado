@@ -3,7 +3,7 @@
 | Quadro | Motor | Ideia | Estado |
 |---|---|---|---|
 | FORA DO CONTEXTO | `fora_mesa` | Mesa de investigação | FORA 17 inteiro APROVADO pelo dono (23/12); abertura e trilha novas APROVADAS no FORA 20 (25/12) |
-| DORES DA VIDA | `dores_luz` | Uma luz | DORES 20 inteiro APROVADO pelo dono (23/12) |
+| DORES DA VIDA | `dores_luz` | Uma luz | DORES 20 inteiro APROVADO pelo dono (23/12); abertura e trilha novas APROVADAS no DORES 23 (25/12) |
 | HISTÓRIAS DA BÍBLIA | `historias_pintura` | Dentro da pintura | HISTÓRIAS 4 inteiro APROVADO pelo dono (23/12 e 24/12) |
 
 ## Como cada motor é formado
@@ -40,4 +40,4 @@
 - Atkinson na narração; serifada só para texto bíblico. Karaokê só na palavra falada.
 - `variacao` obrigatória: objeto-símbolo, abertura, transição e virada próprios de cada episódio (política de conteúdo inautêntico do YouTube).
 - Obra só com licença conferida; mesma obra só volta na mesma estação ou no mesmo grupo.
-- Mudou um motor: testar, `python -m motores.travas selar <motor> "motivo"`. Mudou o núcleo: rever os três.
+- Mudou um motor: abrir teste (`python -m motores.identidade testar`), `python -m motores.travas selar <motor> "motivo"`, montar, mostrar ao dono e só com o ok dele `aprovar`. Selar NÃO é aprovar. Mudou o núcleo: rever os três e pedir o ok.
