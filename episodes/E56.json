@@ -10,14 +10,14 @@
  "timing": "whisper",
  "cta": [
   "Curta, compartilhe\\Ne inscreva-se no canal",
-  "Já tinha ouvido a história\\Nda porta? Comente."
+  "Como você ouviu\\Nessa história? Comente."
  ],
  "posting": {
   "convite_redes": true,
-  "hook": "O buraco da agulha era uma porta em Jerusalém?",
+  "hook": "O buraco da agulha era mesmo uma porta em Jerusalém?",
   "resumo": "Muita gente aprendeu que a agulha era uma portinha. Não há prova disso no tempo de Jesus.",
   "ponte": "Em Mateus 19, Jesus fala do impossível para os homens e do que só Deus pode fazer.",
-  "pergunta": "Você já tinha ouvido a história da porta?",
+  "pergunta": "Como você ouviu essa história?",
   "chamada": "Compartilhe com alguém que aprendeu assim.",
   "hashtags": [
    "#foradocontexto",
@@ -61,7 +61,7 @@
   {
    "id": "S01",
    "block": "opening",
-   "text": "O buraco da agulha era uma porta em Jerusalém?",
+   "text": "Você aprendeu que o buraco da agulha era uma porta em Jerusalém?",
    "visual": {
     "meaning": "porta",
     "meaning_en": "porta",
@@ -76,7 +76,7 @@
   {
    "id": "S02",
    "block": "connection",
-   "text": "Muita gente aprendeu que ali o camelo passava ajoelhado, sem a carga.",
+   "text": "Dizem que ali o camelo passava ajoelhado, sem a carga.",
    "visual": {
     "meaning": "camelo ajoelhado",
     "meaning_en": "camelo ajoelhado",
@@ -91,7 +91,7 @@
   {
    "id": "S03",
    "block": "biblical_reference",
-   "text": "Mateus dezenove, versículo vinte e quatro, diz: E ainda vos digo que é mais fácil passar um camelo pelo fundo de uma agulha do que entrar um rico no reino de Deus.",
+   "text": "Mateus dezenove, versículo vinte e quatro: E ainda vos digo que é mais fácil passar um camelo pelo fundo de uma agulha do que entrar um rico no reino de Deus.",
    "visual": {
     "meaning": "agulha",
     "meaning_en": "agulha",
@@ -106,7 +106,7 @@
   {
    "id": "S04",
    "block": "reflection",
-   "text": "Não há prova dessa porta no tempo de Jesus. A história aparece cerca de mil anos depois.",
+   "text": "Não há prova dessa porta no tempo de Jesus. A história aparece muitos séculos depois.",
    "visual": {
     "meaning": "sem prova",
     "meaning_en": "sem prova",
@@ -121,7 +121,7 @@
   {
    "id": "S05",
    "block": "reflection",
-   "text": "Era agulha mesmo: o maior animal dali e um furo minúsculo.",
+   "text": "Era agulha mesmo: o maior animal dali num furo minúsculo.",
    "visual": {
     "meaning": "camelo e agulha",
     "meaning_en": "camelo e agulha",
@@ -136,7 +136,7 @@
   {
    "id": "S06",
    "block": "reflection",
-   "text": "Um moço rico tinha acabado de ir embora triste, porque tinha muitos bens.",
+   "text": "Um moço rico tinha saído triste, porque tinha muitos bens.",
    "visual": {
     "meaning": "moço rico triste",
     "meaning_en": "moço rico triste",
@@ -166,7 +166,7 @@
   {
    "id": "S08",
    "block": "reflection",
-   "text": "Se fosse só uma porta apertada, bastava esforço.",
+   "text": "Se fosse só uma porta apertada, seria difícil, mas não impossível.",
    "visual": {
     "meaning": "porta apertada",
     "meaning_en": "porta apertada",
@@ -196,7 +196,7 @@
   {
    "id": "S10",
    "block": "application",
-   "text": "Ele não condena todo rico, nem salva alguém só por ser pobre.",
+   "text": "O alerta aos ricos é sério, mas nem todo rico está perdido.",
    "visual": {
     "meaning": "rico e pobre",
     "meaning_en": "rico e pobre",
@@ -226,7 +226,7 @@
   {
    "id": "S12",
    "block": "conclusion",
-   "text": "E você, já tinha ouvido a história da porta?",
+   "text": "Como você ouviu essa história?",
    "visual": {
     "meaning": "pergunta",
     "meaning_en": "pergunta",
