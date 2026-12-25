@@ -1,0 +1,702 @@
+{
+ "episode": "E49",
+ "motor": "historias_pintura",
+ "quadro": "HISTÓRIAS DA BÍBLIA",
+ "passagem": "Jonas 1-3",
+ "passagem_em": "S02:mandou",
+ "variacao": {
+  "objeto_simbolo": "o peixe: assustador na abertura, abrigo no meio, porta de saída no fim",
+  "abertura": "Jonas de olhos arregalados com o nome atrás, já no primeiro quadro; aos 2 s a câmera atravessa Jonas e dá de cara com o peixe",
+  "transicao": "a câmera atravessa Jonas, depois atravessa o peixe na palavra peixe; a luz se fecha quando ele engole Jonas e reabre na oração",
+  "virada": "da boca do peixe para a praia escura de Doré, com Jonas já de pé"
+ },
+ "capa": {
+  "top": "E49-peixe"
+ },
+ "capa_motor": {
+  "linhas": [
+   "e o grande",
+   "peixe"
+  ],
+  "ajuste": {
+   "titulo": "JONAS",
+   "corpo": 268,
+   "frente": {
+    "desfoque": 24,
+    "cheio": true,
+    "perto": [
+     [
+      0.5,
+      0.3
+     ],
+     [
+      0.57,
+      0.25
+     ],
+     [
+      0.58,
+      0.22
+     ],
+     [
+      0.6,
+      0.25
+     ],
+     [
+      0.71,
+      0.24
+     ],
+     [
+      0.72,
+      0.29
+     ],
+     [
+      0.85,
+      0.26
+     ],
+     [
+      0.87,
+      0.3
+     ],
+     [
+      1,
+      0.31
+     ],
+     [
+      1,
+      0.93
+     ],
+     [
+      0.7,
+      0.905
+     ],
+     [
+      0.5,
+      0.885
+     ],
+     [
+      0.35,
+      0.865
+     ],
+     [
+      0.25,
+      0.83
+     ],
+     [
+      0.22,
+      0.78
+     ],
+     [
+      0.1,
+      0.74
+     ],
+     [
+      0.17,
+      0.68
+     ],
+     [
+      0.07,
+      0.61
+     ],
+     [
+      0.13,
+      0.57
+     ],
+     [
+      0.1,
+      0.51
+     ],
+     [
+      0.19,
+      0.55
+     ],
+     [
+      0.22,
+      0.46
+     ],
+     [
+      0.35,
+      0.38
+     ],
+     [
+      0.47,
+      0.345
+     ]
+    ],
+    "ancora": [
+     0.55,
+     0.6
+    ],
+    "x0": 780,
+    "x1": 772,
+    "y0": 1072,
+    "y1": 1072,
+    "z0": 0.62,
+    "z1": 0.65,
+    "passa": 540
+   },
+   "pontos": [
+    [
+     0.5,
+     0.4,
+     1.0
+    ],
+    [
+     0.5,
+     0.38,
+     1.1
+    ]
+   ]
+  },
+  "cena": "S01b"
+ },
+ "obras": {
+  "E49-peixe": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter_Lastman_-_Jonah_and_the_Whale_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Jonas e o peixe (detalhe)",
+   "autor": "Pieter Lastman",
+   "lic": "Public domain",
+   "caixa": [
+    0.006,
+    0.006,
+    0.335,
+    0.99
+   ]
+  },
+  "E49-ninive": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jona_voorspelt_de_ondergang_van_Nineve_Prediking_van_Jonas_te_Niniv%C3%A9_(titel_op_object),_RP-P-OB-67.902.jpg?width=3000",
+   "titulo": "Jonas prega em Nínive (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.02,
+    0.025,
+    0.98,
+    0.97
+   ]
+  },
+  "E49-porto": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/F0087_Louvre_Gellee_port_au_soleil_couchant-_INV4715_rwk.jpg?width=3000",
+   "titulo": "Porto ao pôr do sol",
+   "autor": "Claude Lorrain",
+   "lic": "Public domain",
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.99
+   ]
+  },
+  "E49-tempestade": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Een_schip_in_volle_zee_bij_vliegende_storm,_bekend_als_%E2%80%98De_windstoot%E2%80%99_Rijksmuseum_SK-A-1848.jpeg?width=3000",
+   "titulo": "A rajada de vento",
+   "autor": "Willem van de Velde, o Jovem",
+   "lic": "Public domain",
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.99
+   ]
+  },
+  "E49-rosto": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Church_of_Panagia_tou_Arakos,_nave,_center_bay,_drum,_wall_paintings,_Lagoudera,_Cyprus_-_Prophet_Jonah,_detail_of_head_-_MSBZ004_BF_S_1979_2012D_-_Dumbarton_Oaks.jpg?width=3000",
+   "titulo": "O profeta Jonas (afresco, Lagoudera, Chipre)",
+   "autor": "oficina bizantina, século XII",
+   "lic": "CC0",
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.99
+   ]
+  },
+  "E49-terra": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Willem_van_de_Velde_the_Younger,_Ships_in_a_Gale,_1660,_NGA_112264.jpg?width=3000",
+   "titulo": "Navios na tempestade (1660)",
+   "autor": "Willem van de Velde, o Jovem",
+   "lic": "Public domain",
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.99
+   ]
+  },
+  "E49-lancado": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adrien_Manglard_Storm_Boat.jpg?width=3000",
+   "titulo": "Jonas lançado ao mar",
+   "autor": "Adrien Manglard",
+   "lic": "Public domain",
+   "caixa": [
+    0.005,
+    0.005,
+    0.99,
+    0.93
+   ]
+  },
+  "E49-engole": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zeegezicht_met_Jona_en_de_walvis_Landschappen,_zeegezichten_en_fantasierijke_stadsgezichten_(serietitel),_RP-P-1993-100.jpg?width=3000",
+   "titulo": "Paisagem marinha com Jonas e o peixe (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.035,
+    0.045,
+    0.955,
+    0.945
+   ]
+  },
+  "E49-ora": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_Brueghel_the_Elder_-_Jonas_entsteigt_dem_Rachen_des_Walfisches_-_mit_Rahmen.jpg?width=3000",
+   "titulo": "Jonas sai da boca do peixe",
+   "autor": "Jan Brueghel, o Velho",
+   "lic": "Public domain",
+   "caixa": [
+    0.128,
+    0.14,
+    0.882,
+    0.838
+   ]
+  },
+  "E49-praia": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jonah_and_the_whale_(89471723).jpg?width=3000",
+   "titulo": "Jonas em terra firme (gravura)",
+   "autor": "Gustave Doré",
+   "lic": "Public domain",
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.985
+   ],
+   "luz": [
+    0.72,
+    0.02,
+    0.8
+   ]
+  },
+  "E49-prega": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jona_voorspelt_de_ondergang_van_Nineve,_RP-P-OB-45.071.jpg?width=3000",
+   "titulo": "Jonas anuncia em Nínive (gravura)",
+   "autor": "Jan Luyken (Rijksmuseum)",
+   "lic": "CC0",
+   "caixa": [
+    0.025,
+    0.03,
+    0.98,
+    0.96
+   ]
+  },
+  "E49-retrato": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Frederic_Watts_-_Jonah_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Jonas",
+   "autor": "George Frederic Watts",
+   "lic": "Public domain",
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.7
+   ]
+  },
+  "E49-fim": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Salvator_Rosa_-_Jonah_Preaching_to_the_People_of_Niniveh_-_KMSsp57_-_Statens_Museum_for_Kunst.jpg?width=3000",
+   "titulo": "Jonas prega ao povo de Nínive",
+   "autor": "Salvator Rosa",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ],
+   "luz": [
+    0.62,
+    0.03,
+    0.7
+   ]
+  }
+ },
+ "cenas": {
+  "S01": {
+   "tipo": "revelar",
+   "obra": "E49-retrato",
+   "aceso": true,
+   "titulo": "JONAS",
+   "corpo": 268,
+   "pontos": [
+    [
+     0.52,
+     0.25,
+     1.28
+    ],
+    [
+     0.52,
+     0.25,
+     1.42
+    ]
+   ],
+   "saida": "atravessar",
+   "frente": {
+    "desfoque": 14,
+    "sombra": 0.5,
+    "ancora": [
+     0.52,
+     0.25
+    ],
+    "x0": 540,
+    "x1": 540,
+    "y0": 752,
+    "y1": 760,
+    "z0": 1.02,
+    "z1": 1.24,
+    "passa": 540
+   }
+  },
+  "S01b": {
+   "tipo": "passeio",
+   "obra": "E49-peixe",
+   "em": "S01:parar-0.1",
+   "pontos": [
+    [
+     0.5,
+     0.4,
+     1.0
+    ],
+    [
+     0.5,
+     0.38,
+     1.05
+    ]
+   ],
+   "saida": "atravessar",
+   "frente": {
+    "desfoque": 24,
+    "cheio": true,
+    "perto": [
+     [
+      0.5,
+      0.3
+     ],
+     [
+      0.57,
+      0.25
+     ],
+     [
+      0.58,
+      0.22
+     ],
+     [
+      0.6,
+      0.25
+     ],
+     [
+      0.71,
+      0.24
+     ],
+     [
+      0.72,
+      0.29
+     ],
+     [
+      0.85,
+      0.26
+     ],
+     [
+      0.87,
+      0.3
+     ],
+     [
+      1,
+      0.31
+     ],
+     [
+      1,
+      0.93
+     ],
+     [
+      0.7,
+      0.905
+     ],
+     [
+      0.5,
+      0.885
+     ],
+     [
+      0.35,
+      0.865
+     ],
+     [
+      0.25,
+      0.83
+     ],
+     [
+      0.22,
+      0.78
+     ],
+     [
+      0.1,
+      0.74
+     ],
+     [
+      0.17,
+      0.68
+     ],
+     [
+      0.07,
+      0.61
+     ],
+     [
+      0.13,
+      0.57
+     ],
+     [
+      0.1,
+      0.51
+     ],
+     [
+      0.19,
+      0.55
+     ],
+     [
+      0.22,
+      0.46
+     ],
+     [
+      0.35,
+      0.38
+     ],
+     [
+      0.47,
+      0.345
+     ]
+    ],
+    "ancora": [
+     0.55,
+     0.6
+    ],
+    "x0": 640,
+    "x1": 620,
+    "y0": 990,
+    "y1": 970,
+    "z0": 0.98,
+    "z1": 1.14,
+    "passa": 540
+   }
+  },
+  "S02": {
+   "tipo": "passeio",
+   "obra": "E49-ninive",
+   "pontos": [
+    [
+     0.45,
+     0.38,
+     1.75
+    ],
+    [
+     0.42,
+     0.4,
+     1.12
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S03": {
+   "tipo": "passeio",
+   "obra": "E49-porto",
+   "pontos": [
+    [
+     0.45,
+     0.5,
+     1.05
+    ],
+    [
+     0.8,
+     0.55,
+     1.5
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S04": {
+   "tipo": "passeio",
+   "obra": "E49-tempestade",
+   "pontos": [
+    [
+     0.66,
+     0.66,
+     1.65
+    ],
+    [
+     0.55,
+     0.5,
+     1.0
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S05": {
+   "tipo": "passeio",
+   "obra": "E49-rosto",
+   "pontos": [
+    [
+     0.5,
+     0.28,
+     1.2
+    ],
+    [
+     0.5,
+     0.28,
+     1.27
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S06": {
+   "tipo": "passeio",
+   "obra": "E49-terra",
+   "pontos": [
+    [
+     0.42,
+     0.62,
+     1.35
+    ],
+    [
+     0.75,
+     0.62,
+     1.45
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S07": {
+   "tipo": "passeio",
+   "obra": "E49-lancado",
+   "pontos": [
+    [
+     0.65,
+     0.54,
+     1.7
+    ],
+    [
+     0.59,
+     0.5,
+     1.1
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S08": {
+   "tipo": "passeio",
+   "obra": "E49-engole",
+   "pontos": [
+    [
+     0.72,
+     0.4,
+     1.15
+    ],
+    [
+     0.42,
+     0.74,
+     1.6
+    ]
+   ],
+   "saida": "vela"
+  },
+  "S09": {
+   "tipo": "passeio",
+   "obra": "E49-ora",
+   "pontos": [
+    [
+     0.6,
+     0.5,
+     1.1
+    ],
+    [
+     0.67,
+     0.78,
+     1.85
+    ]
+   ],
+   "saida": "vela",
+   "harpa": [
+    57,
+    60,
+    64,
+    69,
+    72,
+    76
+   ]
+  },
+  "S10": {
+   "tipo": "passeio",
+   "obra": "E49-praia",
+   "pontos": [
+    [
+     0.66,
+     0.5,
+     1.3
+    ],
+    [
+     0.69,
+     0.5,
+     1.8
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S11": {
+   "tipo": "passeio",
+   "obra": "E49-prega",
+   "pontos": [
+    [
+     0.7,
+     0.38,
+     1.75
+    ],
+    [
+     0.5,
+     0.55,
+     1.2
+    ],
+    [
+     0.25,
+     0.75,
+     1.6
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S12": {
+   "tipo": "passeio",
+   "obra": "E49-fim",
+   "pontos": [
+    [
+     0.45,
+     0.45,
+     1.35
+    ],
+    [
+     0.55,
+     0.26,
+     2.0
+    ]
+   ],
+   "saida": "fusao",
+   "suave": true
+  }
+ }
+}

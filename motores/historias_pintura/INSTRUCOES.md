@@ -27,6 +27,6 @@ Nome de personagem em pintura de outra história; repetir obra com recorte difer
 
 ## Abertura (padrão aprovado pelo dono em 25/12/2026, FORA 20)
 No TikTok, a maioria saía aos 2 s. Todo episódio novo: (1) quadro 0 já com imagem forte e título ou frase legível, e com câmera em movimento; (2) algo novo na tela antes de 1 s; (3) **troca de imagem perto de 2 s**, na pausa da voz, com som; (4) o fim responde à abertura. Texto na tela só do roteiro ou do título revisado. Muda a ideia a cada episódio: o padrão é o ritmo, não o truque. A conferência mede (`abertura`) e avisa.
-Como fazer aqui: figura e nome visíveis já no quadro 0 (sem surgir do escuro) e a câmera atravessando para a segunda pintura perto de 2 s. Ainda NÃO testado neste motor: fazer 1 episódio e mostrar ao dono antes de repetir.
+Como fazer aqui (v9, montado no HISTÓRIAS 9 em 25/12, ESPERA o ok do dono): `S01` com `aceso: true` (nome e figura prontos no quadro 0), `frente.sombra: .5` (escurece o fundo para o nome dourado ler) e `saida: atravessar`; logo depois `S01b`, com outra obra e `em: "S01:palavra-0.1"` na pausa da voz. A pessoa abre, o assunto da frase entra em seguida. A capa pode continuar com outra cena: `capa_motor.cena`.
 
 **Trilha:** a do quadro, por `python tools/vnc_trilha.py sortear <EP>` (docs/05). Nunca pelo nome da faixa.

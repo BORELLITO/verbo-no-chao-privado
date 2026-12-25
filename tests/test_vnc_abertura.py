@@ -25,3 +25,13 @@ class SegundaImagem(unittest.TestCase):
                 if k == depois: o["S01b"] = b
             q["cenas"] = o; return [e for e in G.check_motor(q, cfg) if "segunda imagem" in e or "mesmas cenas" in e]
         s.assertEqual(com("S01:está-0.1"), []); s.assertTrue(com("S02:caminho")); s.assertTrue(com("S01:está", "S02"))
+
+
+def test_historias_aceita_segunda_imagem_so_com_instante():
+    import copy, json
+    from pathlib import Path
+    from agents import vnc_pipeline_gate as G
+    R = Path(__file__).resolve().parents[1]; le = lambda f: json.loads((R / f).read_text(encoding="utf8"))
+    p, c = le("prototipos/abertura_HISTORIAS9_teste.json"), le("prototipos/abertura_HISTORIAS9_episodio.json")
+    assert not [e for e in G.check_motor(p, c) if "segunda imagem" in e or "mesmas cenas" in e]
+    q = copy.deepcopy(p); q["cenas"]["S01b"].pop("em"); assert any("segunda imagem" in e for e in G.check_motor(q, c))
