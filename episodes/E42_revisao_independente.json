@@ -1,0 +1,58 @@
+{
+ "episode": "E42",
+ "protocolo": "v2",
+ "roteiro_sha": "912e8da2fa2177e0",
+ "cenas_sha": {
+  "S01": "ede6a2c61cc0",
+  "S02": "660e9eb99d0e",
+  "S03": "9eb15f917784",
+  "S04": "c4c312d86002",
+  "S05": "abadac501e1a",
+  "S06": "8fe091661996",
+  "S07": "abcf7f4cbab6",
+  "S08": "794255bb8395",
+  "S09": "d72516d2cdc4",
+  "S10": "965f1ef11f33",
+  "S11": "bfc858dd5399",
+  "S12": "3a16708a5dc5"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Romanos 8:31",
+  "texto": "Se Deus é por nós, quem será contra nós?",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/rm/8",
+   "https://www.bible.com/pt/bible/1608/ROM.8.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S04",
+   "texto": "Isso não quer dizer que ninguém vai se levantar contra você.",
+   "conferida": true
+  },
+  {
+   "cena": "S05",
+   "texto": "Logo depois, a carta fala de angústia, perseguição, fome e perigo.",
+   "conferida": true
+  },
+  {
+   "cena": "S06",
+   "texto": "Paulo, que escreveu isso, já tinha sido preso e apedrejado.",
+   "conferida": true
+  },
+  {
+   "cena": "S07",
+   "texto": "E qual é a prova que ele dá? Deus não poupou o próprio Filho, mas o entregou por todos nós.",
+   "conferida": true
+  },
+  {
+   "cena": "S12",
+   "texto": "Muitas coisas podem vir contra você. Nenhuma pode nos separar do amor de Cristo.",
+   "conferida": true
+  }
+ ],
+ "nota": "APROVADO_COM_AJUSTES: ajuste obrigatorio da postagem e ajuste recomendado de S07 aplicados com a redacao exata do revisor; S12 mantida (aceita por ele). Leitura por transcricao da pagina, nao pelo HTML bruto."
+}
