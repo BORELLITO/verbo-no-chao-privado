@@ -58,6 +58,8 @@ def validar(p):
     if m == "fora_mesa": e += _fora(p)
     if m == "dores_luz":
         if not p.get("luz") or len(p["luz"]) != 2: e.append("luz [x,y] obrigatoria: o ponto dourado tem posicao fixa")
+        for k, c in p["cenas"].items():
+            if c.get("tipo") == "janela" and c.get("perto"): e.append(f"{k}: 'janela' nao desenha a figura de 'perto' (a pessoa some): tirar o perto ou usar 'paisagem'")
         if not any(c.get("verso") for c in p["cenas"].values()): e.append("falta cena com verso: o amanhecer acontece no versiculo")
     if m == "historias_pintura":
         t = [c.get("tipo") for c in p["cenas"].values()]
