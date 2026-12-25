@@ -11,6 +11,7 @@
 - Tira nova cobriu a antiga na virada: usar `desce` para abrir espaço.
 - Voz cortada no meio da frase; legenda na área dos botões; rosto e mão cortados no recorte.
 - Mulher de costas recortada ficou estranha: figura de costas ou pintura escura vai em `foto`, não em `recorte`.
+- FORA 18 (24/12): frase de cena curta entra na 1ª palavra e o X na palavra seguinte, senão a câmera já saiu. Animal recortado saiu com o queixo serrilhado: usar `foto`. Tira nunca sobre o detalhe que a fala cita (as mãos). Zoom final acima de 1.02 empurra o círculo do alto para a logo.
 ## Pendências
 - (resolvido) Fita da `foto` na base da logo: a trava exige y 390 ou mais.
 
