@@ -1,12 +1,4 @@
 {
- "episodio": "E42",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "473f5beaed1d",
-  "quando": "2026-12-25T01:51Z",
-  "tema_informado": true
- },
- "motor": "dores_luz",
  "cadastro": {
   "quadro": "DORES",
   "numero": 21,
@@ -18,7 +10,51 @@
   ],
   "familiaridade": "HIPÓTESE editorial, sem métrica"
  },
+ "solicitacao": {
+  "id": "473f5beaed1d",
+  "quando": "2026-12-25T01:51Z",
+  "tema_informado": true
+ },
+ "episodio": "E42",
+ "nome": "DORES DA VIDA 21 — SE DEUS É POR NÓS",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
  "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "51707231445",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "9231086bce3e81f96fcd4b8554d41d839117546f5c3a61df40a09456d567b3ad",
+  "voz": "472f655b55d7aafed5324ce2286beab7867036114cc0b11e1bacf246b183e6ce",
+  "plano": "f89bd2a66e6cfe6ed94ddf27af99431ac4ef28cb6936f130585b4b17426e18f1",
+  "capa": "fcf07093c092fb6736ae30c4ced62113586011f939ff51b83fd598e564a34cda"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "dores_luz": 12,
+  "commit": "91c0ac7479b1"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "51707231445",
+   "quando": "2026-12-25T02:25Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "51707231445",
+   "quando": "2026-12-25T02:25Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "51707231445",
+   "quando": "2026-12-25T02:25Z"
+  }
+ },
+ "quando": "2026-12-25T02:25Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
