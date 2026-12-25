@@ -19,6 +19,6 @@ class Identidade(unittest.TestCase):
         real = T.hash_de
         with mock.patch.object(T, "hash_de", lambda m: "x" if m == "nucleo" else real(m)): s.assertTrue(all(I.conferir_plano(*P(e)) for e in ("E47", "E48", "E49")))
     def test_abertura_antiga_nao_passa_em_episodio_novo(s):
-        for e in ("E44", "E45"): p, c = P(e); s.assertEqual(I.conferir_plano(p, c), []); s.assertTrue(I.conferir_plano({**p, "episode": "E50"}, c), e)
+        for e in ("E44", "E45", "E46"): p, c = P(e); s.assertEqual(I.conferir_plano(p, c), []); s.assertTrue(I.conferir_plano({**p, "episode": "E50"}, c), e)
     def test_aprovar_exige_a_frase_do_dono(s):
         with s.assertRaises(AssertionError): I.aprovar("FORA", "E47", "ficou bom")

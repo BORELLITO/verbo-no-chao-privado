@@ -44,6 +44,12 @@ def abertura(p):
         if "S01b" not in p.get("cenas", {}): e.append("abertura: falta S01b, a segunda imagem dentro da primeira fala")
         if not c.get("aceso"): e.append("abertura: S01 nasce escura (usar aceso: true)")
         if any((p["cenas"].get(s) or {}).get("entra") == "escuro" for s in ("S02", "S03")): e.append("abertura: tela preta nos primeiros segundos (S02 ou S03 com entra escuro)")
+    if m == "historias_pintura":
+        b = p.get("cenas", {}).get("S01b")
+        if not b: e.append("abertura: falta S01b, a segunda imagem dentro da primeira fala")
+        elif b.get("obra") == c.get("obra"): e.append("abertura: S01b tem de ser outra pintura")
+        if not c.get("aceso") or not c.get("titulo"): e.append("abertura: nome e figura prontos no quadro 0 (S01 com titulo e aceso: true)")
+        if c.get("saida") != "atravessar": e.append("abertura: a camera atravessa a figura da S01 e cai na S01b (saida: atravessar)")
     return e
 
 

@@ -6,11 +6,11 @@
 | Motores (3) | prontos e aprovados; selos em dia; testes passando no main |
 | Linha automática (V3) | no main; provada com episódios novos (FORA 20 montado do início ao fim em 25/12) |
 | Estoque | 18 vídeos aprovados e guardados |
-| Em produção | TESTE no HISTÓRIAS 9 (autorizado 25/12 11:39): abertura e trilha novas, montado e conferido (execução 51802521991), ESPERA o dono assistir. O aprovado segue no Drive, na hospedagem e em contracts/; o teste está em `prototipos/abertura_HISTORIAS9_*` |
-| Estilos | aprovados e travados: docs/22 (`python -m motores.identidade check`). Teste aberto: HISTÓRIAS 9, motor v9 (sem ok do dono, `identidade encerrar` e voltar o código para a v8) |
-| Trocados com abertura e trilha novas | DORES 23 (dono, 25/12 11:21; execução 51794818071; volta: `vnc/dores23-dcb143b282`, execução 51765660693). FORA 20 (“A FÉ MOVE MONTANHAS”) com abertura e trilha novas: APROVADO pelo dono em 25/12 10:13, trocado no Drive ESTOQUE e na hospedagem (mesmo arquivo, sha conferido; execução 51786810992). Volta, se precisar: versão anterior na hospedagem `vnc/fora20-3b31a22a63`, execução 51756111246. FORA 21 não iniciado |
-| Abertura nova | aprovada; padrão para episódios novos (docs/05). Provada no FORA e no DORES; HISTÓRIAS sem teste. Os outros 16 do estoque estão com a abertura e a trilha antigas: refazer é decisão do dono (sem gasto de voz) |
-| Trilha por quadro | regra do dono (docs/05); banco `contracts/vnc_trilhas_v1.json`: FORA 5, DORES 2, HISTÓRIAS 4 livres (uma saiu pelo nome); ampliar antes de refazer os 16 e aprovadas na medição; trava na pré-voz e na linha (E50 em diante e todo episódio refeito) |
+| Em produção | nada |
+| Estilos | aprovados e travados: docs/22 (`python -m motores.identidade check`). Nenhum teste aberto |
+| Trocados com abertura e trilha novas | HISTÓRIAS 9 (dono, 25/12 12:15; execução 51802521991; volta: `vnc/hdb9-2c9b9edd9b`, execução 51772971263). DORES 23 (dono, 25/12 11:21; execução 51794818071; volta: `vnc/dores23-dcb143b282`, execução 51765660693). FORA 20 (“A FÉ MOVE MONTANHAS”) com abertura e trilha novas: APROVADO pelo dono em 25/12 10:13, trocado no Drive ESTOQUE e na hospedagem (mesmo arquivo, sha conferido; execução 51786810992). Volta, se precisar: versão anterior na hospedagem `vnc/fora20-3b31a22a63`, execução 51756111246. FORA 21 não iniciado |
+| Abertura nova | aprovada; padrão para episódios novos (docs/05). Aprovada nos três quadros. Os outros 15 do estoque estão com a abertura e a trilha antigas: refazer é decisão do dono (sem gasto de voz) |
+| Trilha por quadro | regra do dono (docs/05); banco `contracts/vnc_trilhas_v1.json`: FORA 5, DORES 2, HISTÓRIAS 3 livres; ampliar antes de refazer os 15 e aprovadas na medição; trava na pré-voz e na linha (E50 em diante e todo episódio refeito) |
 | Retenção (TikTok Studio, 25/12, 5 vídeos lidos, visual antigo) | tempo médio de 4,2 a 6,7 s; a maioria sai em 0:02; até o fim 0,5% a 4,9% |
 | Postagem | SUSPENSA (dono, 23/12 06:37). Aprovar vídeo ou grade não libera |
 | Conta Meta | suspensa por segurança em 24/12 18:16; recuperada (relato do dono, 18:28). Sem acesso nosso até ele liberar |
@@ -20,7 +20,7 @@
 |---|---|---|---|
 | FORA DO CONTEXTO | `fora_mesa` v8 | Mesa de investigação; cor de fundo alterna (12 cores) | FORA 15 a 20 |
 | DORES DA VIDA | `dores_luz` v13 | Uma luz: preto e branco com um ponto dourado | DORES 18 a 23 |
-| HISTÓRIAS DA BÍBLIA | `historias_pintura` v9 em teste (v8 aprovada) | Dentro da pintura | HISTÓRIAS 4 a 9 |
+| HISTÓRIAS DA BÍBLIA | `historias_pintura` v9 | Dentro da pintura | HISTÓRIAS 4 a 9 |
 Código, instruções e memória de cada um: `motores/`. Visual antigo (pintura em tela cheia, paisagem filmada): BLOQUEADO. Arquitetura, testes e manual: `docs/21_ARQUITETURA_V3.md`.
 
 ## 3. Vídeos (atualizado em 25/12 10:40)

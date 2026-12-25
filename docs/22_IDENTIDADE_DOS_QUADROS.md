@@ -29,11 +29,11 @@
 ## HISTÓRIAS DA BÍBLIA: "Dentro da pintura"
 ![modelo](img/modelo_HISTORIAS.jpg)
 
-- **Motor:** `historias_pintura` v8. Aprovado: 25/12/2026 08:06, "Aprovado", HISTÓRIAS 9. Episódio-modelo: `contracts/arte_E49.json`.
+- **Motor:** `historias_pintura` v9. Aprovado: 25/12/2026 12:15, "APROVADÍSSIMO", HISTÓRIAS 9 (abertura e trilha novas). Episódio-modelo: `contracts/arte_E49.json`.
 - **Sempre igual:** pintura em cor plena ou gravura da própria história; câmera que entra e atravessa a figura; nome grande dourado atrás da figura na abertura; legenda branca, palavra falada em dourado; história em terceira pessoa.
-- **Muda a cada episódio:** figura da abertura; caminho da câmera; travessias e saídas; sons ligados à cena; trilha.
+- **Muda a cada episódio:** figura da abertura e a segunda pintura em que a câmera cai; caminho da câmera; travessias e saídas; sons ligados à cena; trilha.
 - **Nunca:** preto e branco com ponto dourado (é do DORES); papel e tiras (é do FORA); personagem de outra história com o nome trocado.
-- **Abertura:** a nova ainda NÃO foi testada neste quadro; fazer um episódio e mostrar ao dono.
+- **Abertura:** padrão aprovado, com trava (INSTRUCOES do motor).
 
 ## Igual nos três
 Legenda 76 px com base em y 1344, logo no topo, público idoso (letra grande, rosto legível), sem pés, sem nudez, obra de domínio público usada uma vez, final padrão, trilha própria do quadro e nunca repetida.
@@ -41,4 +41,4 @@ Legenda 76 px com base em y 1344, logo no topo, público idoso (letra grande, ro
 ## Se precisar mudar um estilo
 1. `python -m motores.identidade testar <QUADRO> <EP> "o que muda"` (um por vez). 2. Montar e mostrar o antes e agora. 3. Só com o ok do dono: `aprovar` com a frase dele. Sem ok: `encerrar` e voltar o código.
 
-**Teste aberto agora:** HDB em E49: abertura nova: figura e nome acesos no quadro 0, segunda imagem (S01b) dentro da primeira fala, travessia para dentro do peixe
+**Teste aberto agora:** nenhum.

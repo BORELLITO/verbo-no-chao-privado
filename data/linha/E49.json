@@ -21,44 +21,50 @@
  "tentativas": 0,
  "avisos_previa": 0,
  "modo": "completo",
- "run_id": "51772971263",
- "pedido": "r1-e49",
+ "run_id": "51802521991",
+ "pedido": "ab-1798210264",
  "impressao": {
-  "roteiro": "b37a833e3d0b528d7d89df82682d0b330bc71b22c1d1a003b7033107d025c6c9",
+  "roteiro": "9f6e38530d283adfcd4d3d66d4b25315d7194b5aafcde31116f0acb2867eeddb",
   "voz": "92154ac0d3e011bab7ab3f8897d418ddec92910053a644a8a4e05a030d2bf6e4",
-  "plano": "4bb3dead265421ff51e6ebcf3fd2e974820f7b6b0168c8d178161b7c4bc55895",
-  "capa": "a83bd12c786eadd23dd2d810fb302b43fad0828baa0073b31d65e4839e4b8e53"
+  "plano": "e8a486bc6765a032e0e63f7ec60b08e1c1e93be90d03630354d8783714cc5800",
+  "capa": "65e36a7f8f271d9d7fdfa37f3fcc979ee8666b01cbd1461ef4834290120c93ce"
  },
  "versoes": {
   "nucleo": 11,
-  "historias_pintura": 8,
-  "commit": "33ef54808261"
+  "historias_pintura": 9,
+  "commit": "999a27255010"
  },
  "etapas": {
   "previa": {
    "ok": true,
-   "run": "51772971263",
-   "quando": "2026-12-25T11:02Z"
+   "run": "51802521991",
+   "quando": "2026-12-25T15:05Z"
   },
   "montagem": {
    "ok": true,
-   "run": "51772971263",
-   "quando": "2026-12-25T11:02Z"
+   "run": "51802521991",
+   "quando": "2026-12-25T15:05Z"
   },
   "conferencia": {
    "ok": true,
-   "run": "51772971263",
-   "quando": "2026-12-25T11:02Z"
+   "run": "51802521991",
+   "quando": "2026-12-25T15:05Z"
   }
  },
- "quando": "2026-12-25T11:02Z",
+ "quando": "2026-12-25T15:05Z",
  "dono_aprovou": true,
- "drive": "pedido",
+ "drive": null,
  "historico": [
   {
    "estado": "PRONTO_PARA_ASSISTIR",
    "run_id": "51771101521",
    "quando": "2026-12-25T10:47Z",
+   "motivos": []
+  },
+  {
+   "estado": "PRONTO_PARA_ASSISTIR",
+   "run_id": "51772971263",
+   "quando": "2026-12-25T11:02Z",
    "motivos": []
   }
  ]

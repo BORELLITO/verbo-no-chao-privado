@@ -7,14 +7,7 @@
   "sha256": "76b46f2e5677b6a97063e367d8934e7ceb424116306989e13add30dadd69b23b",
   "aprovado": "24/12/2026: legenda na posição e no tamanho oficiais"
  },
- "em_teste": {
-  "quadro": "HDB",
-  "episodio": "E49",
-  "motivo": "abertura nova: figura e nome acesos no quadro 0, segunda imagem (S01b) dentro da primeira fala, travessia para dentro do peixe",
-  "motores": [
-   "historias_pintura"
-  ]
- },
+ "em_teste": null,
  "quadros": {
   "FORA": {
    "motor": "fora_mesa",
@@ -83,9 +76,9 @@
   "HDB": {
    "motor": "historias_pintura",
    "modelo": "E49",
-   "aprovado": "25/12/2026 08:06, \"Aprovado\", HISTÓRIAS 9",
-   "versao": 8,
-   "sha256": "55573f41a6bd4f80bb5cbddd4a22f41ca5cff11a66cd27e3bd76652a9f7faacf",
+   "aprovado": "25/12/2026 12:15, \"APROVADÍSSIMO\", HISTÓRIAS 9 (abertura e trilha novas)",
+   "versao": 9,
+   "sha256": "c9d23f879da6b094a96233420783fae5e773deaa865d79d1e9a537ce5aac5d7f",
    "nome": "HISTÓRIAS DA BÍBLIA",
    "estilo": "Dentro da pintura",
    "prancha": "docs/img/modelo_HISTORIAS.jpg",
@@ -97,7 +90,7 @@
     "história em terceira pessoa"
    ],
    "varia": [
-    "figura da abertura",
+    "figura da abertura e a segunda pintura em que a câmera cai",
     "caminho da câmera",
     "travessias e saídas",
     "sons ligados à cena",
@@ -108,7 +101,7 @@
     "papel e tiras (é do FORA)",
     "personagem de outra história com o nome trocado"
    ],
-   "abertura": "em estudo"
+   "abertura": "aprovada"
   }
  }
 }
