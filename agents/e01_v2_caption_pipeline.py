@@ -66,6 +66,8 @@ MIN_CUE_DURATION = 0.28
 ALIGNMENT_ALIASES = {
     "habacuque": {"abacuque", "abacook"},
     "um": {"1"},
+    # HISTORIAS 11: o Whisper grafa em ingles nomes que a voz disse certo
+    "ester": {"esther"}, "orfa": {"orphan"}, "hama": {"hamam"},
 }
 
 

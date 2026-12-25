@@ -181,3 +181,10 @@ class PortugueseNotation(unittest.TestCase):
         self.assertEqual(A.align(canon, asr, 2.0, strict=False, pt_notation=True)[1]["unmatched"], 3)
         with self.assertRaises(A.AlignError):
             A.align(canon, asr, 2.0, pt_notation=True)
+
+    def test_nomes_grafados_em_ingles_valem_so_para_o_mesmo_nome(self):
+        canon = self.words("Ester", "Órfã,", "Hamã,")
+        timed, report = A.align(canon, self.timed("Esther", "Orphan,", "Hamam,"), 1.0)
+        self.assertEqual(report["interpolated"], 0)
+        self.assertEqual([w["text"] for w in timed], ["Ester", "Órfã,", "Hamã,"])
+        self.assertEqual(A.align(canon, self.timed("Rute", "viúva", "Amom"), 1.0, strict=False)[1]["unmatched"], 3)
