@@ -6,7 +6,8 @@
 | Motores (3) | prontos e aprovados; selos em dia; testes passando no main |
 | Linha automática (V3) | no main; provada com episódios novos (FORA 20 montado do início ao fim em 25/12) |
 | Estoque | 18 vídeos aprovados e guardados |
-| Em produção | TESTE MASTER de abertura do FORA 20 (dono, 25/12): linha completa OK (execução 51783624988, escuta 140 de 145, mesma voz, sem crédito), esperando o dono assistir. Plano e registro em `prototipos/abertura_FORA20_*.json`; o aprovado segue valendo (Drive, hospedagem, `contracts/`, `data/linha`). Se aprovar: copiar os dois para `contracts/arte_E47.json` e `data/linha/E47.json` e rodar guardar + hospedar. FORA 21 não iniciado |
+| Em produção | TESTE do FORA 20 (dono, 25/12 09:33: visual ok, faltava a trilha). Três trilhas do banco FORA montadas: 1 Fallen (Asper), linha completa OK (execução 51786810992); 2 Moon Walk (51786972257); 3 Minimalist Jazz (51786883438). Esperando o dono escolher. Arquivos em `prototipos/abertura_FORA20_*.json` (plano, episódio, linha); o aprovado segue valendo. Se aprovar a 1: copiar os três para `contracts/arte_E47.json`, `episodes/E47.json`, `data/linha/E47.json`, registrar a trilha (`mode: music`), guardar e hospedar. Se 2 ou 3: rodar a linha com ela. FORA 21 não iniciado |
+| Trilha por quadro | regra do dono (docs/05); banco `contracts/vnc_trilhas_v1.json`: FORA 6, DORES 5, HISTÓRIAS 6 aprovadas na medição; trava na pré-voz do E50 em diante. Os outros 17 do estoque ainda têm a trilha antiga (decisão do dono) |
 | Retenção (TikTok Studio, 25/12, 5 vídeos lidos, visual antigo) | tempo médio de 4,2 a 6,7 s; a maioria sai em 0:02; até o fim 0,5% a 4,9% |
 | Postagem | SUSPENSA (dono, 23/12 06:37). Aprovar vídeo ou grade não libera |
 | Conta Meta | suspensa por segurança em 24/12 18:16; recuperada (relato do dono, 18:28). Sem acesso nosso até ele liberar |
