@@ -1,0 +1,245 @@
+{
+ "id": "E53",
+ "number": 22,
+ "title_lines": [
+  "“O amor tudo",
+  "suporta”: até",
+  "a injustiça?"
+ ],
+ "reference": "1 Coríntios 13:7",
+ "timing": "whisper",
+ "music_page": "https://mixkit.co/free-stock-music/minimalist-jazz/",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "O que o amor nunca deveria\\Nexigir? Conte aqui."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "O amor tudo suporta: até quem machuca você?",
+  "resumo": "Em 1 Coríntios 13, o amor que tudo suporta é o mesmo que não se alegra com a injustiça.",
+  "ponte": "Um versículo antes, em 1 Coríntios 13:6, Paulo diz que o amor não se alegra com a injustiça. Não use a frase para pedir que alguém aceite violência. Ligue 180 (mulheres), Disque 100 ou, no perigo imediato, 190.",
+  "pergunta": "Para você, o que o amor nunca deveria exigir?",
+  "chamada": "Compartilhe com alguém que precisa ouvir isso.",
+  "hashtags": [
+   "#foradocontexto",
+   "#1corintios13",
+   "#palavradedeus",
+   "#amor"
+  ],
+  "emoji": "📖"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e53_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E53.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "1 Coríntios 13:7",
+  "texto": "tudo sofre, tudo crê, tudo espera, tudo suporta.",
+  "traducao": "ARA"
+ },
+ "cover_style": "quadro",
+ "cover_quadro": {
+  "kicker": "FORA DO CONTEXTO · EPISÓDIO 22",
+  "big": [
+   "“O AMOR TUDO",
+   "SUPORTA”: ATÉ",
+   "A INJUSTIÇA?"
+  ],
+  "tagline": "O que o texto diz mesmo?"
+ },
+ "karaoke_color": "&H0066B3FF",
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "O amor tudo suporta: já disseram isso para você sofrer em silêncio?",
+   "visual": {
+    "meaning": "silêncio",
+    "meaning_en": "silêncio",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Há quem use essa frase para pedir que alguém aceite ser ferido.",
+   "visual": {
+    "meaning": "aceitar ser ferido",
+    "meaning_en": "aceitar ser ferido",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Primeira Coríntios treze, versículo sete, fala do amor: Tudo sofre, tudo crê, tudo espera, tudo suporta.",
+   "visual": {
+    "meaning": "Paulo",
+    "meaning_en": "Paulo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Só que a frase não começa aí. Um versículo antes, Paulo diz que o amor",
+   "visual": {
+    "meaning": "Paulo escreve",
+    "meaning_en": "Paulo escreve",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "não se alegra com a injustiça, mas regozija-se com a verdade.",
+   "visual": {
+    "meaning": "verdade e justiça",
+    "meaning_en": "verdade e justiça",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Ele escrevia a uma igreja dividida, onde havia orgulho e brigas.",
+   "visual": {
+    "meaning": "igreja dividida",
+    "meaning_en": "igreja dividida",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Suportar, ali, é não desistir de amar quando fica difícil.",
+   "visual": {
+    "meaning": "cuidado",
+    "meaning_en": "cuidado",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Não é chamar o mal de amor, nem encobrir quem machuca.",
+   "visual": {
+    "meaning": "mal encoberto",
+    "meaning_en": "mal encoberto",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "O amor é paciente, mas fica do lado da verdade.",
+   "visual": {
+    "meaning": "paciência",
+    "meaning_en": "paciência",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Se alguém fere você, talvez seja hora de pedir ajuda. Isso não é falta de amor.",
+   "visual": {
+    "meaning": "pedir ajuda",
+    "meaning_en": "pedir ajuda",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Fale com alguém de confiança. Para mulheres, o Ligue cento e oitenta atende dia e noite.",
+   "visual": {
+    "meaning": "conversa de confiança",
+    "meaning_en": "conversa de confiança",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Para você, o que o amor nunca deveria exigir?",
+   "visual": {
+    "meaning": "amor",
+    "meaning_en": "amor",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER",
+ "music_inicio": 79.32
+}
