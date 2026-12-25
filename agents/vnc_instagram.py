@@ -80,6 +80,10 @@ def legenda(ep):
     for e in pac["episodios"]:
         if e["id"] == ep:
             return e["legendas"]["instagram"], e["rotulo"], e["titulo"]
+    x = next((i for i in json.load(open(ROOT / "data/grade_atual.json", encoding="utf8"))["itens"] if i["id"] == ep), None)
+    if x:  # video da grade nova: legenda sai do registro do proprio episodio
+        from agents.vnc_pipeline_gate import render_posting
+        return render_posting(json.load(open(ROOT / f"episodes/{ep}.json", encoding="utf8")))["instagram"], f"{x['quadro']} {x['numero']}", x["titulo"]
     raise IGError(f"episodio {ep} sem pacote")
 
 

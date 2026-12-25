@@ -141,15 +141,15 @@ class ArquivoReal(unittest.TestCase):   # T07: arquivo invalido nao vira aprovac
         (d / "c.mp4").write_bytes(b[:len(b) // 2]); self.assertTrue(any("cortado" in e for e in er(d / "c.mp4")), er(d / "c.mp4")); (d / "z.mp4").write_bytes(b""); self.assertTrue(er(d / "z.mp4")); self.assertTrue(er(d / "nada.mp4"))
 
 
-class Grade(unittest.TestCase):   # pedido do dono em 24/12/2026: 7 dias, 1 video de cada quadro por dia, horarios sorteados
+class Grade(unittest.TestCase):   # dono, 25/12/2026 15:39: 1 video por dia nas 4 redes, quadros alternados, horarios sorteados
     D = json.loads((R / "data/grade_atual.json").read_text(encoding="utf8"))
-    def test_um_de_cada_quadro_por_dia_em_ordem_e_dentro_da_janela(self):
+    def test_um_por_dia_alternando_em_ordem_e_dentro_da_janela(self):
         from collections import defaultdict
         from tools.vnc_grade_random import JANELAS
-        J = dict(zip(("FORA", "DORES", "HDB"), JANELAS.values())); dias = defaultdict(list); num = defaultdict(list)
-        for x in self.D["itens"]: q = datetime.datetime.fromisoformat(x["quando"]); dias[q.date()].append(x["quadro"]); num[x["quadro"]].append(x["numero"]); a, b = J[x["quadro"]]; self.assertTrue(a <= f"{q:%H:%M}" <= b, x); self.assertNotEqual(q.minute, 0)
-        self.assertEqual(len(dias), 7); self.assertTrue(all(sorted(v) == ["DORES", "FORA", "HDB"] for v in dias.values()))
-        for q, v in num.items(): self.assertEqual(v, list(range(v[0], v[0] + 7)), q)   # nunca pular numeracao
+        J = dict(zip(("FORA", "DORES", "HDB"), JANELAS.values())); dias, num, I = [], defaultdict(list), self.D["itens"]
+        for x in I: q = datetime.datetime.fromisoformat(x["quando"]); dias.append(q.date()); num[x["quadro"]].append(x["numero"]); a, b = J[x["quadro"]]; self.assertTrue(a <= f"{q:%H:%M}" <= b, x); self.assertNotEqual(q.minute, 0)
+        self.assertEqual(dias, [dias[0] + datetime.timedelta(days=k) for k in range(len(I))]); self.assertTrue(all(a["quadro"] != b["quadro"] for a, b in zip(I, I[1:]))); self.assertEqual(len({x["id"] for x in I}), len(I)); self.assertEqual(len(self.D["redes"]), 4)
+        for q, v in num.items(): self.assertEqual(v, list(range(v[0], v[0] + len(v))), q)   # nunca pular numeracao
     def test_so_aparece_pronto_o_que_o_dono_aprovou_e_postagem_comeca_suspensa(self):
         for x, (_, _, s) in zip(self.D["itens"], P.grade()):
             if s == "PRONTO": self.assertTrue(L.registro(x["id"])["dono_aprovou"])

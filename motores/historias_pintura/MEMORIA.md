@@ -20,7 +20,7 @@
 - HISTÓRIAS 10 (aprovado pelo dono em 25/12 15:27): parábola com muita arte própria: dá para contar tudo só com obras da mesma história. Nome atrás pode ser o começo do título (O FILHO) e a linha de baixo o resto (pródigo). Obra com vários rostos (Rembrandt): uma cena só, a câmera vai do irmão ao pai. Rosto no alto da pintura (y < .2): zoom de 1.9 a 2.3 com y .2 tira do logo.
 ## Pendências
 - Voz deste quadro: autorização vigente em docs/05.
-- Redes do quadro (só YouTube ou as 4): decisão do dono em aberto.
+- Redes do quadro: as 4 (dono, 25/12/2026 15:39).
 
 ## Versões
 - v1 (2026-12-23): Primeira versão, a partir do modelo aprovado pelo dono em 23/12/2026

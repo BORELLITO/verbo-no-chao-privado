@@ -4,6 +4,7 @@ Modos (run/facebook.json {"mode": ..., "nonce": ...}):
   listar    leitura: Reels/videos agendados e publicados recentes da Pagina.
   capas     envia a capa (Cloudinary) como thumbnail preferida de reels ja criados. itens: [{episodio, video_id}].
   cancelar  apaga posts agendados ainda nao publicados (itens: [{post_id}]).
+  publicar  publica 1 Reel na hora: {"episodio","publicar_em":"...Z","liberado_pelo_dono":true}; espera ate 45 min, recusa legenda repetida.
   agendar   agenda Reels na Pagina. Exige "liberado_pelo_dono": true e "itens": [{"episodio": "E01", "quando": "2026-11-24T05:00:00-03:00"}].
             Opcional por item: "video_public_id". Nada e publicado sem liberacao explicita; agendar != publicar.
 Legenda do Facebook = legenda curta do Instagram sem hashtags extras alem das 5 do pacote (ver legenda())."""
@@ -14,6 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 GRAPH = "https://graph.facebook.com/v21.0"
 PAGE_ID = "1388285187712035"
+MAX_ESPERA_FB_S = 45 * 60  # espera maxima do modo publicar
 
 
 class FBError(RuntimeError):
@@ -88,7 +90,9 @@ def legenda(ep):
     for e in pac["episodios"]:
         if e["id"] == ep:
             return e["legendas"].get("facebook") or e["legendas"]["instagram"], e["rotulo"], e["titulo"]
-    raise FBError(f"episodio {ep} sem pacote")
+    from agents import vnc_instagram as IG
+    try: return IG.legenda(ep)
+    except IG.IGError as e: raise FBError(str(e)) from None
 
 
 def epoch(quando):
@@ -112,6 +116,42 @@ def agendar_um(ptoken, item, opener=urllib.request.urlopen, agora=time.time):
               "description": texto, "title": titulo}
     fin = _call("POST", f"{PAGE_ID}/video_reels", ptoken, params, opener)
     return {"episodio": f"{rotulo}, {titulo}", "quando": quando, "video_id": vid, "resposta": fin, "video": video, "capa_disponivel": bool(capa)}
+
+
+def publicar(token, cfg, opener=urllib.request.urlopen, sleep=time.sleep, agora=None):
+    """Publica 1 Reel NA HORA (nada fica agendado na rede; dono, 24/12/2026 18:46). Envia antes, espera a hora aqui e so entao publica."""
+    from agents import vnc_instagram as IG
+    if cfg.get("liberado_pelo_dono") is not True:
+        raise FBError("BLOQUEADO: falta liberado_pelo_dono=true")
+    ep = cfg.get("episodio")
+    if not ep or not cfg.get("publicar_em"):
+        raise FBError("falta 'episodio' ou 'publicar_em'")
+    clock = agora or (lambda: datetime.now(timezone.utc))
+    try: falta = IG.validar_janela_publicacao(cfg, clock())
+    except IG.IGError as e: raise FBError(str(e)) from None
+    if falta > MAX_ESPERA_FB_S:
+        raise FBError("publicar_em muito distante; nada publicado")
+    if cfg.get("dry_run") is True:
+        return {"dry_run": True, "episodio": ep, "nada_publicado": True}
+    video, capa = montar_urls(ep, cfg)
+    if not capa:
+        raise FBError(f"{ep}: sem capa hospedada")
+    texto, rotulo, titulo = legenda(ep)
+    _, _, ptoken, _ = token_da_pagina(token, opener)
+    if not ptoken:
+        raise FBError("sem token de Pagina")
+    rec = _call("GET", f"{PAGE_ID}/video_reels", ptoken, {"fields": "id,description", "limit": "25"}, opener).get("data", [])
+    if any((r.get("description") or "").strip() == texto.strip() for r in rec):
+        raise FBError(f"{ep}: ja existe Reel com esta legenda; nada publicado")
+    ini = _call("POST", f"{PAGE_ID}/video_reels", ptoken, {"upload_phase": "start"}, opener)
+    vid = ini["video_id"]
+    _call("POST", ini["upload_url"], ptoken, {}, opener, headers={"file_url": video, "Content-Type": "application/octet-stream"})
+    try:
+        while (falta := IG.validar_janela_publicacao(cfg, clock())) > 0: sleep(falta)
+    except IG.IGError as e: raise FBError(str(e)) from None
+    try: fin = _call("POST", f"{PAGE_ID}/video_reels", ptoken, {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED", "description": texto, "title": titulo}, opener)
+    except FBError as e: raise FBError(f"PUBLICACAO_NAO_CONFIRMADA video={vid}: conferir a Pagina antes de repetir ({e})") from None
+    return {"episodio": f"{rotulo}, {titulo}", "video_id": vid, "resposta": fin, "falta": "capa (modo capas), rotulo de IA pela web e conferir o post"}
 
 
 def agendar(token, cfg, opener=urllib.request.urlopen):
@@ -187,7 +227,7 @@ def listar(token, opener=urllib.request.urlopen):
     return {"agendados": ag.get("data", []), "reels": rd.get("data", [])}
 
 
-MODOS = ("probe", "listar", "agendar", "capas", "cancelar")  # fonte unica dos modos (o workflow le daqui)
+MODOS = ("probe", "listar", "agendar", "publicar", "capas", "cancelar")  # fonte unica dos modos (o workflow le daqui)
 
 
 def main(argv=None):
@@ -198,7 +238,7 @@ def main(argv=None):
     if not token:
         print("IG_TOKEN ausente"); return 2
     try:
-        fn = {"probe": lambda: probe(token), "listar": lambda: listar(token), "agendar": lambda: agendar(token, cfg), "capas": lambda: capas(token, cfg), "cancelar": lambda: cancelar(token, cfg)}.get(mode)
+        fn = {"probe": lambda: probe(token), "listar": lambda: listar(token), "agendar": lambda: agendar(token, cfg), "publicar": lambda: publicar(token, cfg), "capas": lambda: capas(token, cfg), "cancelar": lambda: cancelar(token, cfg)}.get(mode)
         if fn is None:
             print("modo desconhecido"); return 2
         print(json.dumps(fn(), ensure_ascii=False, indent=1))

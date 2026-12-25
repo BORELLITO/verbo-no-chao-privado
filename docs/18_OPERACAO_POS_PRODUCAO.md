@@ -20,6 +20,8 @@ Vale a partir de 23/12/2026. Ordem única; a produção em si está em docs/09. 
 3. Listar o que já está agendado ou publicado (sem duplicar, sem pular número).
 4. Horários: docs/14 (grade). Data já passada = sortear de novo com `tools/vnc_grade_random.py` e mostrar ao dono.
 
+> Desde 25/12/2026 a postagem dos Shorts é na hora, por docs/23. A seção 4 fica como técnica de cada rede.
+
 ## 4. Agendar as 4 redes no mesmo ato (mesma capa, legenda, horário e rótulo de IA)
 - YouTube e TikTok: navegador, técnica em docs/12.
 - Facebook: `run/facebook.json` {"mode":"agendar","liberado_pelo_dono":true,"itens":[{"episodio":..,"quando":"AAAA-MM-DDTHH:MM:00-03:00"}],"nonce":..}; rótulo de IA pela web logo depois.

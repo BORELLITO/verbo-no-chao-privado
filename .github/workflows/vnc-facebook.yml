@@ -1,5 +1,5 @@
 name: VNC Facebook (API oficial da Meta; agenda so com liberacao do dono)
-# Entrada: run/facebook.json {"mode":"probe|listar|agendar|capas|cancelar","nonce":"..."}. Usa IG_TOKEN. Sem cron.
+# Entrada: run/facebook.json {"mode":"probe|listar|agendar|publicar|capas|cancelar","nonce":"..."}. Usa IG_TOKEN. Sem cron.
 on:
   push:
     branches: ["main"]
@@ -12,7 +12,7 @@ concurrency:
 jobs:
   facebook:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 65  # modo publicar espera ate 45 min
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
       - uses: actions/setup-python@v5
