@@ -14,6 +14,7 @@ Gancho com o nome atrás da figura, escalada, virada, desfecho completo e só en
 - Capa: sai sozinha (`capa.py`): rosto da abertura com o nome atrás e `title_lines` embaixo. Ajuste fino em `capa_motor`.
 - `frente`: limiar, faixa, fecho, apagar, ancora, x0, x1, y0, y1, z0, z1, passa.
 - `fogo` (true ou força 0 a 1), `harpa` (notas), `galo` (instante; exige `posting.credito`): som ligado ao que se vê.
+- `frente.cheio: true` (com `perto`): barco, casa ou outro objeto inteiriço; o miolo do contorno nunca fica vazado. O contorno tem de estar certo.
 - Pintura escura: `luz` na obra ([gama, preto, branco], ex. [.7,.09,.6]) abre a figura sem lavar o fundo.
 - `suave: true` na cena: câmera acelera e freia entre os pontos (passar rápido com o rosto pelo logo).
 - Rosto entre y 390 e 1000; se encostar no logo, aumentar o zoom com o ponto mais alto (y perto de .28).
