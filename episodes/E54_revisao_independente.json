@@ -1,0 +1,53 @@
+{
+ "episode": "E54",
+ "protocolo": "v2",
+ "roteiro_sha": "775951de2379e9a3",
+ "cenas_sha": {
+  "S01": "a728d7d88030",
+  "S02": "d8462d94d502",
+  "S03": "90325106969b",
+  "S04": "2c1876505b10",
+  "S05": "8c268753434c",
+  "S06": "320c40fd9667",
+  "S07": "57cf6b02265a",
+  "S08": "708db4705505",
+  "S09": "58a9f743dad5",
+  "S10": "5e611295f8b5",
+  "S11": "a42af47eff3f",
+  "S12": "5aea58d34e8c"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Provérbios 3:5-6",
+  "texto": "Confia no Senhor de todo o teu coração e não te estribes no teu próprio entendimento. Reconhece-o em todos os teus caminhos, e ele endireitará as tuas veredas.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/pv/3",
+   "https://www.bible.com/pt/bible/1608/PRO.3.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S05",
+   "texto": "O texto não manda parar de pensar. Manda não se apoiar só em si.",
+   "conferida": true
+  },
+  {
+   "cena": "S07",
+   "texto": "Talvez o caminho ainda tenha pedra. Mas você não anda sem direção.",
+   "conferida": true
+  },
+  {
+   "cena": "S08",
+   "texto": "Reconhecer Deus é contar com ele em cada decisão.",
+   "conferida": true
+  },
+  {
+   "cena": "S11",
+   "texto": "Ouça também gente sábia, que quer o seu bem.",
+   "conferida": true
+  }
+ ],
+ "nota": "Narracao aprovada sem ajuste obrigatorio; S08 na redacao opcional dele. Leitura por extracao da ferramenta."
+}
