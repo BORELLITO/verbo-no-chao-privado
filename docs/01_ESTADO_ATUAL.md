@@ -6,7 +6,7 @@
 | Motores (3) | prontos e aprovados; selos em dia; testes passando no main |
 | Linha automática (V3) | no main; provada com episódios novos (FORA 20 montado do início ao fim em 25/12) |
 | Estoque | 18 vídeos aprovados e guardados |
-| Em produção | FORA 21 (“EU E A MINHA CASA”: PROMESSA OU ESCOLHA?, Josué 24:15): voz gerada 1 vez, montado e conferido em 25/12 (execução 51811434418); ESPERA o dono assistir. Faltam só o ok, Drive e hospedagem |
+| Em produção | FORA 21 (“EU E A MINHA CASA”: PROMESSA OU ESCOLHA?, Josué 24:15): voz gerada 1 vez, montado e conferido em 25/12 (execução 51814181584); ESPERA o dono assistir. Faltam só o ok, Drive e hospedagem |
 | Estilos | aprovados e travados: docs/22 (`python -m motores.identidade check`). Nenhum teste aberto |
 | Trocados com abertura e trilha novas | HISTÓRIAS 9 (dono, 25/12 12:15; execução 51802521991; volta: `vnc/hdb9-2c9b9edd9b`, execução 51772971263). DORES 23 (dono, 25/12 11:21; execução 51794818071; volta: `vnc/dores23-dcb143b282`, execução 51765660693). FORA 20 (“A FÉ MOVE MONTANHAS”) com abertura e trilha novas: APROVADO pelo dono em 25/12 10:13, trocado no Drive ESTOQUE e na hospedagem (mesmo arquivo, sha conferido; execução 51786810992). Volta, se precisar: versão anterior na hospedagem `vnc/fora20-3b31a22a63`, execução 51756111246. FORA 21 não iniciado |
 | Abertura nova | aprovada; padrão para episódios novos (docs/05). Aprovada nos três quadros. Os outros 15 do estoque FICAM COMO ESTÃO, com a abertura e a trilha antigas (dono, 25/12 12:34): não refazer nem propor de novo; o padrão novo vale para episódios novos |
