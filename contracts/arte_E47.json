@@ -6,10 +6,10 @@
  "versiculo": "Se tiverdes fé como um grão de mostarda, direis a este monte: Passa daqui para acolá, e ele passará. Nada vos será impossível.",
  "frase_final": "FÉ COMO UM GRÃO DE MOSTARDA",
  "variacao": {
-  "objeto_simbolo": "a montanha enorme do começo, trocada pela semente na mão do semeador",
-  "abertura": "o Matterhorn sozinho com A FÉ MOVE MONTANHAS cravado na encosta",
+  "objeto_simbolo": "a montanha que sai da mesa aos 2 s, trocada no fim pela semente na mão do semeador",
+  "abertura": "título inteiro no primeiro quadro, E SE NÃO MOVER? em laranja antes de 1 s e a montanha saindo da mesa para dar lugar a um homem que ora",
   "transicao": "a mesa sobe em degraus como quem escala, chega ao topo no meio e desce do outro lado",
-  "virada": "no lugar da montanha entra o semeador; a frase popular cai e a medida de Jesus aparece"
+  "virada": "o homem que ora e a pergunta FOI POUCA FÉ caem; entra o semeador com a medida de Jesus"
  },
  "estacoes": {
   "A": [
@@ -209,6 +209,19 @@
     0.95,
     0.8
    ]
+  },
+  "E47-orando": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%27Old_Man_Praying%27%2C_drawing_by_Vincent_van_Gogh.jpg?width=3000",
+   "titulo": "Velho orando (desenho)",
+   "autor": "Vincent van Gogh",
+   "lic": "Public domain",
+   "caixa": [
+    0.31,
+    0.07,
+    0.99,
+    0.51
+   ]
   }
  },
  "cenas": {
@@ -216,10 +229,26 @@
    "estacao": "A",
    "camera": {
     "zoom": [
-     1.05,
-     0.99
+     1.1,
+     1.1
     ],
-    "giro": 1
+    "giro": 1,
+    "foco": [
+     {
+      "em": "S01",
+      "x": 540,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.75
+     },
+     {
+      "em": "S01:e-0.4",
+      "x": 540,
+      "y": 830,
+      "z": 1.05,
+      "dur": 3.4
+     }
+    ]
    },
    "elementos": [
     {
@@ -229,29 +258,79 @@
      "y": 398,
      "w": 780,
      "rot": -1.0,
-     "sai": "S12-0.1"
+     "em": "S01",
+     "de": "cima",
+     "sai": "S01:e-0.42",
+     "som_sai": 0.75
     },
     {
      "e": "tira",
      "id": "a1",
      "texto": "A FÉ MOVE",
-     "y": 748,
-     "em": "S01:fé",
+     "y": 716,
+     "em": "S01-0.5",
      "rot": -1.5,
      "fs": 96,
-     "sai": "S12+0.35",
+     "sai": "S01:e-0.36",
      "x": 63
     },
     {
      "e": "tira",
      "id": "a2",
      "texto": "MONTANHAS",
-     "y": 866,
-     "em": "S01:montanhas-0.3",
+     "y": 832,
+     "em": "S01-0.5",
      "rot": 1.3,
      "fs": 100,
-     "sai": "S12+0.2",
+     "sai": "S01:e-0.3",
      "x": 67
+    },
+    {
+     "e": "tira",
+     "id": "a0",
+     "texto": "E SE NÃO MOVER?",
+     "y": 952,
+     "em": "S01+0.45",
+     "rot": -1.6,
+     "fs": 77,
+     "cor": "laranja",
+     "de": "baixo",
+     "sai": "S01:e-0.36",
+     "som": 1.8,
+     "x": 24
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "a0",
+     "em": "S01+1.0",
+     "dur": 0.45,
+     "sai": "S01:e-0.36"
+    },
+    {
+     "e": "foto",
+     "obra": "E47-orando",
+     "x": 150,
+     "y": 398,
+     "w": 780,
+     "rot": 1.3,
+     "em": "S01:e-0.4",
+     "de": "dir",
+     "som": 2.6,
+     "sai": "S12-0.1"
+    },
+    {
+     "e": "tira",
+     "id": "a7",
+     "texto": "E NADA MUDOU?",
+     "y": 952,
+     "em": "S01:nada-0.2",
+     "rot": 1.4,
+     "fs": 84,
+     "cor": "laranja",
+     "sai": "S02:muitos-0.1",
+     "som": 1.5,
+     "x": 26
     }
    ]
   },
@@ -259,8 +338,8 @@
    "estacao": "A",
    "camera": {
     "zoom": [
-     1.0,
-     1.04
+     1.05,
+     1.0
     ],
     "giro": -0.8
    },
@@ -269,12 +348,12 @@
      "e": "tira",
      "id": "a3",
      "texto": "FOI POUCA FÉ?",
-     "y": 1000,
+     "y": 940,
      "em": "S02:muitos",
      "rot": -1.2,
-     "fs": 80,
-     "sai": "S03-0.1",
-     "x": 66
+     "fs": 92,
+     "sai": "S12-0.05",
+     "x": 28
     },
     {
      "e": "caneta",
@@ -282,7 +361,7 @@
      "alvo": "a3",
      "em": "S02:fé",
      "dur": 0.6,
-     "sai": "S03-0.1"
+     "sai": "S12-0.2"
     }
    ]
   },
@@ -342,6 +421,42 @@
      "fs": 70,
      "em": "S03:Se-0.4",
      "de": "cima"
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "caixa": [
+      208,
+      800,
+      395,
+      66
+     ],
+     "em": "S03:monte-0.1",
+     "dur": 0.5
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "caixa": [
+      272,
+      992,
+      280,
+      66
+     ],
+     "em": "S03:passará",
+     "dur": 0.5
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "caixa": [
+      462,
+      1092,
+      350,
+      72
+     ],
+     "em": "S03:impossível-0.15",
+     "dur": 0.55
     }
    ]
   },
