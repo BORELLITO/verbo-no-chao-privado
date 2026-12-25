@@ -1,0 +1,243 @@
+{
+ "id": "E47",
+ "number": 20,
+ "title_lines": [
+  "“A fé move",
+  "montanhas”:",
+  "e se não mover?"
+ ],
+ "reference": "Mateus 17:20",
+ "timing": "whisper",
+ "music_page": "https://mixkit.co/free-stock-music/we-will-get-it/",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Qual montanha você quer\\Nentregar a Deus? Conte aqui."
+ ],
+ "posting": {
+  "hook": "A fé move montanhas. E se a sua não saiu do lugar?",
+  "resumo": "Em Mateus 17:20, Jesus fala de fé do tamanho de um grão de mostarda. Não é uma fé gigante: é fé posta em Deus.",
+  "ponte": "Em Mateus 17:20, Jesus fala de fé como um grão de mostarda, posta em Deus. Não use o versículo para culpar quem ora e ainda espera.",
+  "pergunta": "Qual montanha você quer entregar a Deus hoje?",
+  "chamada": "Compartilhe com alguém que precisa ouvir isso.",
+  "hashtags": [
+   "#foradocontexto",
+   "#mateus17",
+   "#palavradedeus",
+   "#fé"
+  ],
+  "emoji": "⛰️"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e47_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E47.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Mateus 17:20",
+  "texto": "Se tiverdes fé como um grão de mostarda, direis a este monte: Passa daqui para acolá, e ele passará. Nada vos será impossível.",
+  "traducao": "ARA"
+ },
+ "cover_style": "quadro",
+ "cover_quadro": {
+  "kicker": "FORA DO CONTEXTO · EPISÓDIO 20",
+  "big": [
+   "“A FÉ MOVE",
+   "MONTANHAS”:",
+   "E SE NÃO MOVER?"
+  ],
+  "tagline": "O que o texto diz mesmo?"
+ },
+ "karaoke_color": "&H0066B3FF",
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "A fé move montanhas. Então a sua não saiu por falta de fé?",
+   "visual": {
+    "meaning": "montanha",
+    "meaning_en": "montanha",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Muita gente ouviu isso na pior hora.",
+   "visual": {
+    "meaning": "dor",
+    "meaning_en": "dor",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Mateus dezessete, versículo vinte: Se tiverdes fé como um grão de mostarda, direis a este monte: Passa daqui para acolá, e ele passará. Nada vos será impossível.",
+   "visual": {
+    "meaning": "Jesus ensina",
+    "meaning_en": "Jesus ensina",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Os discípulos não conseguiram curar um menino, e perguntaram por quê.",
+   "visual": {
+    "meaning": "discípulos",
+    "meaning_en": "discípulos",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Jesus apontou a pouca fé deles. E deu a medida: um grão de mostarda.",
+   "visual": {
+    "meaning": "semente",
+    "meaning_en": "semente",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Ele não pediu uma fé gigante. Pediu fé de verdade, posta em Deus.",
+   "visual": {
+    "meaning": "mãos",
+    "meaning_en": "mãos",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Mover montanhas era um jeito de falar de vencer o que parece impossível.",
+   "visual": {
+    "meaning": "caminho na montanha",
+    "meaning_en": "caminho na montanha",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "E quem move é Deus. Fé não é dar ordens a ele.",
+   "visual": {
+    "meaning": "oração",
+    "meaning_en": "oração",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "reflection",
+   "text": "Paulo orou três vezes, e Deus não tirou o sofrimento dele. Deu graça.",
+   "visual": {
+    "meaning": "Paulo",
+    "meaning_en": "Paulo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Então não culpe quem ora e ainda espera.",
+   "visual": {
+    "meaning": "espera",
+    "meaning_en": "espera",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Ore, procure ajuda e dê o próximo passo.",
+   "visual": {
+    "meaning": "ajuda",
+    "meaning_en": "ajuda",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Qual montanha você quer entregar a Deus hoje?",
+   "visual": {
+    "meaning": "semeador",
+    "meaning_en": "semeador",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER_NA_INGESTAO"
+}
