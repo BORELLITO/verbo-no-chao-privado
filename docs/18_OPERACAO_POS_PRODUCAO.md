@@ -1,12 +1,12 @@
 # 18 — Operação depois da produção (Drive, hospedagem, agendamento, conferência)
 
-> IG_TOKEN renovado em 23/12 (vence 21/02/2027). Instagram e Facebook seguem pelos workflows abaixo.
+> IG_TOKEN: renovado em 23/12, mas NÃO VERIFICADO desde a suspensão da conta em 24/12. Instagram e Facebook parados até o dono liberar (docs/01, parte 4).
 
 Vale a partir de 23/12/2026. Ordem única; a produção em si está em docs/09. Nada aqui publica sem liberação explícita do dono.
 
 ## 1. Guardar (automático, assim que o vídeo fica pronto)
 - Drive: `VERBO NO CHÃO/ESTOQUE/QUADRO - <NOME>/<QUADRO n - TÍTULO>/` com vídeo, .srt, capa e LEGENDAS DE POSTAGEM (docs/09, passo 11). Conferir a pasta.
-- Versão antiga que não se posta: subpasta `VERSÃO ANTIGA - NÃO POSTAR`. Nunca apagar nem sobrescrever o aprovado.
+- Versão antiga que não se posta: subpasta `VERSÃO ANTIGA - NÃO POSTAR`. Nunca apagar nem sobrescrever o aprovado, salvo quando o dono aprova a troca daquele vídeo: aí o arquivo novo entra no lugar e o caminho de volta (run e `public_id` anteriores) fica em docs/01.
 
 ## 2. Hospedar (o artefato da montagem expira em 3 dias; fazer no mesmo dia)
 - Copiar a capa conferida para `publicacao/capas_arte/<EP>.jpg` (ela sai do log: `tools/vnc_extrair_log.py`).

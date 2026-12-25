@@ -48,8 +48,8 @@ def music_check(ep, cfg, root=ROOT):
 
 
 def trilha_do_quadro(ep, cfg, root=ROOT):
-    """Dono, 25/12/2026: cada quadro tem o seu som. Do E50 em diante a trilha sai do sorteio (tools/vnc_trilha.py), medida no perfil do quadro."""
-    if not re.fullmatch(r"E\d+", ep) or int(ep[1:]) < 50 or not (root / "contracts/vnc_trilhas_v1.json").exists(): return []
+    """Dono, 25/12/2026: cada quadro tem o seu som. Do E50 em diante, e em todo episodio refeito com `music_inicio`, a trilha sai do sorteio (tools/vnc_trilha.py), medida no perfil do quadro."""
+    if not re.fullmatch(r"E\d+", ep) or (int(ep[1:]) < 50 and cfg.get("music_inicio") is None) or not (root / "contracts/vnc_trilhas_v1.json").exists(): return []
     from agents import vnc_naming as N
     q = (N.entry(ep, root) or {}).get("quadro"); f = json.loads((root / "contracts/vnc_trilhas_v1.json").read_text(encoding="utf8"))["faixas"].get(cfg["music_page"].rstrip("/").split("/")[-1])
     if not f: return ["MUSICA: trilha fora do banco por quadro; usar python tools/vnc_trilha.py sortear " + ep]

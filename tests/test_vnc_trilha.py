@@ -18,3 +18,12 @@ class Trilha(unittest.TestCase):
         if not [f for f in T.livres("FORA").values() if (f.get("medida") or {}).get("nota", 0) >= 70]: s.skipTest("banco FORA esgotado")
         a = T.sortear(ep, nonce="x"); s.assertEqual(a["slug"], T.sortear(ep, nonce="x")["slug"]); s.assertEqual(a["quadro"], "FORA")
         s.assertGreaterEqual(len({T.sortear(ep, nonce=str(i))["slug"] for i in range(40)}), min(2, len(a["entre"])))
+
+
+class Trava(unittest.TestCase):
+    def _c(s, ep, slug, ini=None): from agents import vnc_prevoice as P; return P.trilha_do_quadro(ep, {"music_page": T.PAG % slug, **({} if ini is None else {"music_inicio": ini})})
+    def test_antigo_intocado_passa_e_refeito_e_conferido(s):
+        s.assertEqual(s._c("E48", "we-ll-be-okay"), [])                       # aprovado antes da regra: nao mexe
+        s.assertTrue(s._c("E48", "we-ll-be-okay", 0)); s.assertTrue(s._c("E48", "epic-games", 26.0))   # refeito: fora do banco e quadro errado
+        s.assertEqual(s._c("E48", "finding-myself", 2.0), [])
+    def test_aprovado_do_dia_25_continua_valendo(s): s.assertEqual(s._c("E47", "fallen-asper", 94.97), [])

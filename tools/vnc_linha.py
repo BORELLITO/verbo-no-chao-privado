@@ -74,7 +74,7 @@ def etapas(ep, root=R):
         st, er, _ = TH.check_theology(ep, root) if TH.strict(ep) else ("APROVADO_TEOLOGICO", [], [])
         ok, why = S.revisao_independente(ep, cfg, root)
         add("2 teologia e revisao", (er if st != "APROVADO_TEOLOGICO" else []) + ([] if ok else [f"revisao independente: {why}"]), "IA (revisor diferente de quem escreveu)", f"python -m agents.vnc_prevoice prompt {ep}")
-    add("3 musica", [] if pronta and antigo else P.music_check(ep, cfg, root), "MAQUINA", f'run/curate.json {{"episode":"{ep}","mode":"music","nonce":"<novo>"}} e push')
+    add("3 musica", [] if pronta and antigo else P.music_check(ep, cfg, root), "MAQUINA", f'python tools/vnc_trilha.py sortear {ep} (trilha do quadro, nunca pelo nome); depois run/curate.json {{"episode":"{ep}","mode":"music","nonce":"<novo>"}} e push')
     pl = root / f"contracts/arte_{ep}.json"; plano = ler(pl) if pl.exists() else {}
     add("4 plano de montagem", G.check_motor(plano, cfg, root) if plano.get("motor") else [f"falta {pl.name} no motor do quadro"], "IA", f"python tools/vnc_linha.py {ep} --pacote; depois python -m motores.travas plano contracts/{pl.name}")
     add("5 voz", [] if pronta else ["voz ausente" if not voz.exists() else "a voz nao confere com o sha do episodio"], "IA (autorizada pelo dono: UMA geracao, so com pre-voz OK)" if lib else "DONO autoriza a voz deste quadro; depois a IA dispara", f"python -m agents.vnc_prevoice {ep} ate OK; depois docs/09, passo da voz. Ao terminar, a montagem dispara sozinha")

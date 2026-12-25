@@ -12,7 +12,7 @@
 | Alinhamento | `vnc_align.py` | Whisper small × base; máx. 3 palavras de borda; 0 interpoladas |
 | Áudio | `vnc_audio_qa.py` | −19 a −12 LUFS, true peak ≤ −0,5 dB, silêncio ≤ 1,6 s |
 | Anti-repetição | `vnc_memory.py`, `contracts/vnc_media_ledger_v1.json`, `vnc_clip_registry_v1.json` | clipe/trilha nunca repete entre episódios; dúvida = bloqueia; só override humano versionado libera |
-| Trilha do quadro | `tools/vnc_trilha.py`, `contracts/vnc_trilhas_v1.json`, `vnc_prevoice.trilha_do_quadro` | do E50 em diante, trilha de outro quadro, sem medição ou com nota abaixo de 70 bloqueia a voz |
+| Trilha do quadro | `tools/vnc_trilha.py`, `contracts/vnc_trilhas_v1.json`, `vnc_prevoice.trilha_do_quadro` | do E50 em diante e em todo episódio refeito com trilha nova, trilha de outro quadro, sem medição ou com nota abaixo de 70 bloqueia a voz |
 | Abertura | `tools/vnc_conferir.py` (`abertura`) | mede a mudança na tela no primeiro meio segundo e até 2,6 s; abaixo da referência, AVISO |
 | Capas | `vnc_cover_gate.py`, `vnc_cover_registry_v1.json` | sem repetição; quadros da capa são clipes da seleção |
 | Numeração | `vnc_numeracao_v1.json` | dono só vê QUADRO + número + título |

@@ -6,9 +6,9 @@
 | Motores (3) | prontos e aprovados; selos em dia; testes passando no main |
 | Linha automática (V3) | no main; provada com episódios novos (FORA 20 montado do início ao fim em 25/12) |
 | Estoque | 18 vídeos aprovados e guardados |
-| Em produção | nada. FORA 20 (“A FÉ MOVE MONTANHAS”) com abertura e trilha novas: APROVADO pelo dono em 25/12 10:13, trocado no Drive ESTOQUE e na hospedagem (mesmo arquivo, sha conferido; execução 51786810992). FORA 21 não iniciado |
+| Em produção | nada. FORA 20 (“A FÉ MOVE MONTANHAS”) com abertura e trilha novas: APROVADO pelo dono em 25/12 10:13, trocado no Drive ESTOQUE e na hospedagem (mesmo arquivo, sha conferido; execução 51786810992). Volta, se precisar: versão anterior na hospedagem `vnc/fora20-3b31a22a63`, execução 51756111246. FORA 21 não iniciado |
 | Abertura nova | aprovada; padrão para episódios novos (docs/05). Provada só no FORA; DORES e HISTÓRIAS ainda sem teste. Os outros 17 do estoque estão com a abertura e a trilha antigas: refazer é decisão do dono (sem gasto de voz) |
-| Trilha por quadro | regra do dono (docs/05); banco `contracts/vnc_trilhas_v1.json`: FORA 5, DORES 5, HISTÓRIAS 6 livres e aprovadas na medição; trava na pré-voz do E50 em diante |
+| Trilha por quadro | regra do dono (docs/05); banco `contracts/vnc_trilhas_v1.json`: FORA 5, DORES 5, HISTÓRIAS 6 livres e aprovadas na medição; trava na pré-voz e na linha (E50 em diante e todo episódio refeito) |
 | Retenção (TikTok Studio, 25/12, 5 vídeos lidos, visual antigo) | tempo médio de 4,2 a 6,7 s; a maioria sai em 0:02; até o fim 0,5% a 4,9% |
 | Postagem | SUSPENSA (dono, 23/12 06:37). Aprovar vídeo ou grade não libera |
 | Conta Meta | suspensa por segurança em 24/12 18:16; recuperada (relato do dono, 18:28). Sem acesso nosso até ele liberar |
@@ -17,11 +17,11 @@
 | Quadro | Motor | Ideia | Provado com |
 |---|---|---|---|
 | FORA DO CONTEXTO | `fora_mesa` v8 | Mesa de investigação; cor de fundo alterna (12 cores) | FORA 15 a 20 |
-| DORES DA VIDA | `dores_luz` v12 | Uma luz: preto e branco com um ponto dourado | DORES 18, 19, 20 |
-| HISTÓRIAS DA BÍBLIA | `historias_pintura` v8 | Dentro da pintura | HISTÓRIAS 4 |
+| DORES DA VIDA | `dores_luz` v12 | Uma luz: preto e branco com um ponto dourado | DORES 18 a 23 |
+| HISTÓRIAS DA BÍBLIA | `historias_pintura` v8 | Dentro da pintura | HISTÓRIAS 4 a 9 |
 Código, instruções e memória de cada um: `motores/`. Visual antigo (pintura em tela cheia, paisagem filmada): BLOQUEADO. Arquitetura, testes e manual: `docs/21_ARQUITETURA_V3.md`.
 
-## 3. Vídeos (atualizado em 25/12 06:00)
+## 3. Vídeos (atualizado em 25/12 10:40)
 | Quadro | Postados | No estoque, aprovados | Próximo número |
 |---|---|---|---|
 | DORES DA VIDA | 1 a 17 | 18 DEUS CUIDA DE VOCÊ, 19 DEUS É O NOSSO REFÚGIO, 20 O SENHOR É O MEU PASTOR, 21 a 23 | 24 |
@@ -35,16 +35,17 @@ Execução de cada vídeo: `data/linha/<EP>.json`. Versões antigas: na lixeira 
 - As 4 redes sempre iguais. YouTube e TikTok pelo Chrome do PC do dono; Instagram e Facebook pela API.
 - 24/12 19:01: o dono mandou produzir todos os que faltam na grade, um por vez, com voz (HISTÓRIAS 5 a 10 inclusive). HISTÓRIAS 5 (DAVI E GOLIAS): APROVADO pelo dono em 24/12 20:28, no Drive ESTOQUE e hospedado. HISTÓRIAS 6 (A ARCA DE NOÉ): APROVADO pelo dono em 24/12 21:31, no Drive ESTOQUE, vídeo e capa hospedados. FORA 18 (“FAZ A TUA PARTE QUE EU TE AJUDO” ESTÁ NA BÍBLIA?): APROVADO pelo dono em 24/12 22:50, no Drive ESTOQUE, vídeo e capa hospedados. DORES 21 (SE DEUS É POR NÓS, Romanos 8:31): APROVADO pelo dono em 24/12 23:54, no Drive ESTOQUE, vídeo e capa hospedados. HISTÓRIAS 7 (MOISÉS E O MAR, Êxodo 14): APROVADO pelo dono em 25/12 00:31, no Drive ESTOQUE, vídeo e capa hospedados. FORA 19 (“OLHO POR OLHO” É LICENÇA PARA VINGANÇA?, Mateus 5:39): APROVADO pelo dono em 25/12 01:21, no Drive ESTOQUE, vídeo e capa hospedados. DORES 22 (NÃO SE PREOCUPE COM O AMANHÃ, Mateus 6:34): APROVADO pelo dono em 25/12 02:18, no Drive ESTOQUE, vídeo e capa hospedados. HISTÓRIAS 8 (DANIEL NA COVA DOS LEÕES, Daniel 6): APROVADO pelo dono em 25/12 05:20, no Drive ESTOQUE, vídeo e capa hospedados. FORA 20 (“A FÉ MOVE MONTANHAS”: E SE NÃO MOVER?, Mateus 17:20): MONTADO e conferido em 25/12 (71,1 s; execução 51756111246; voz 395 créditos). APROVADO pelo dono em 25/12 06:09, no Drive ESTOQUE, vídeo e capa hospedados. DORES 23 (DARÁ ORDEM AOS SEUS ANJOS, Salmos 91:11): MONTADO e conferido em 25/12 (66,0 s; execução 51765660693; escuta 145 de 146; voz 387 créditos). APROVADO pelo dono em 25/12 07:11, no Drive ESTOQUE, vídeo e capa hospedados. HISTÓRIAS 9 (JONAS E O GRANDE PEIXE, Jonas 1-3): MONTADO e conferido em 25/12 (68,7 s; execução 51772971263; escuta 146 de 147; voz 397 créditos). APROVADO pelo dono em 25/12 08:06, no Drive ESTOQUE, vídeo e capa hospedados. Próximo da grade: FORA 21 (EU E A MINHA CASA), NÃO iniciado: o dono pediu uma opinião antes.
 - Corrigido em 24/12 por causa dele: revisor cobrava de HISTÓRIAS as regras de DORES/FORA; legenda entrava durante a pausa da voz (`tirar_do_silencio`); plano sem `capa.top` montava e quebrava no fim. Nova busca de pinturas livres: `tools/vnc_acervo.py` (docs/09).
-- Grade 28/12 a 03/01 montada em 24/12 (docs/14): 21 vídeos, 8 aprovados, 1 esperando o dono e 12 a produzir (FORA 4, DORES 4, HISTÓRIAS 4). Ver: `python tools/vnc_producao.py grade`.
+- Grade 28/12 a 03/01 (docs/14): 21 vídeos, 18 prontos e 3 a produzir (FORA 21, DORES 24, HISTÓRIAS 10). É PROPOSTA, sem o ok do dono; recomendação de 25/12: 1 por dia até a retenção melhorar. Ver: `python tools/vnc_producao.py grade`.
 - Decisão do dono (24/12): nada agendado dentro das redes; o agente posta na hora nas 4. A automação disso ainda NÃO foi construída.
 
 ## 5. Decisões abertas do dono
 1. Conta Meta: conferir aparelhos conectados e liberar nosso acesso.
-2. Aprovar a grade de 28/12 a 03/01 e, depois, liberar a postagem.
+2. Ritmo de postagem: a grade de 3 por dia (28/12 a 03/01) ou 1 por dia; depois, liberar a postagem.
 3. HISTÓRIAS DA BÍBLIA nas 4 redes ou só no YouTube.
 4. Voz de HISTÓRIAS do 11 em diante (5 a 10 autorizadas em 24/12).
 5. YouTube tem 3 vídeos PRIVADOS no visual antigo (FORA 15, DORES 18, FORA 16): apagar e subir os novos.
-6. Logo: "VERBO" em roxo quase some nos fundos escuros do FORA.
+6. Trocar as instruções do projeto no claude.ai pelo docs/17 (o texto de lá ainda cita a grade vencida de 24–30/12 e não tem abertura nem trilha).
+7. Logo: "VERBO" em roxo quase some nos fundos escuros do FORA.
 
 ## 6. Parado, sem urgência
 - HISTÓRIA NO CHÃO EP02 (Davi e Golias, longo): piloto das cenas 1 e 2 entregue em 21/12, não aprovado (docs/10 e 11).

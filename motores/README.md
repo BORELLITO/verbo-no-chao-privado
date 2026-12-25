@@ -26,7 +26,7 @@
 
 ## Travas (valem para os três)
 - **Abertura (dono, 25/12/2026):** movimento desde o quadro 0, novidade antes de 1 s e troca de imagem perto de 2 s. Como fazer em cada motor: seção Abertura das INSTRUCOES. A conferência mede e avisa.
-- **Trilha por quadro (dono, 25/12/2026):** sorteada no banco do quadro (`tools/vnc_trilha.py`), nunca reutilizada; do E50 em diante a pré-voz barra trilha de fora.
+- **Trilha por quadro (dono, 25/12/2026):** sorteada no banco do quadro (`tools/vnc_trilha.py`), nunca reutilizada; do E50 em diante, e em todo episódio refeito, a pré-voz e a linha barram trilha de fora.
 - **Motor do quadro obrigatório:** plano sem motor, ou com motor de outro quadro, não monta (`travas exigir`, primeiro passo do workflow).
 - **Contra montagem engessada:** compara movimento, passagem e ideias da `variacao` dentro do episódio e com os anteriores do mesmo quadro.
 - **Parâmetro que o motor não lê reprova** (`motores/campos.py`, 24/12/2026): erro de digitação ou ajuste sem efeito não passa em silêncio.

@@ -24,7 +24,7 @@ Substituem o texto anterior por inteiro. Só este projeto: não carregar CAPTAPR
 ## 4. Autorizações
 - Postagem SUSPENSA desde 23/12 06:37. Só agendar ou publicar quando eu liberar de forma explícita; aprovar vídeo ou grade não libera.
 - Também exigem minha liberação: gastar, apagar, merge, cancelar ou reexecutar publicação.
-- Voz ElevenLabs (Johnes Bittar) em DORES, FORA e ORANDO: uma geração por episódio, só com pré-voz OK. Vídeo longo: perguntar antes.
+- Voz ElevenLabs (Johnes Bittar) em DORES, FORA e ORANDO: uma geração por episódio, só com pré-voz OK. HISTÓRIAS DA BÍBLIA: 5 a 10 autorizadas; do 11 em diante, perguntar. Vídeo longo: perguntar antes.
 - Episódio novo de DORES/FORA: só quando eu pedir.
 
 ## 5. Qualidade
@@ -35,7 +35,7 @@ Substituem o texto anterior por inteiro. Só este projeto: não carregar CAPTAPR
 
 ## 6. Redes (quando liberado)
 - Mesmo post, capa e rótulo de IA nas 4 redes; conferir status real em cada uma.
-- Grade 24–30/12 aprovada em docs/14 do repo (horários variados).
+- Grade vigente: docs/14 do repo (`python tools/vnc_producao.py grade`). Nada agendado dentro das redes: o agente posta na hora, só depois da minha liberação.
 
 - Depois da produção (Drive, hospedagem, agendamento, mover para POSTADOS): docs/18 do repo.
 

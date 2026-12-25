@@ -7,7 +7,7 @@
 | 2 Skills | docs/skills/ (cópia; a ativa fica na conta do Claude) | implementado |
 | 3 Produção | `vnc-arte` + motor do quadro (`motores/`) | em uso (FORA 17, DORES 20) |
 | 4 Travas | testes em cada push, inclusive desenho real dos 3 motores no Chrome; motor do quadro obrigatório; repetição e montagem engessada; pré-voz; capa; áudio; licença no Commons; obra repetida | licença: testada no CI em 23/12 (runs 51340682920 e 51340887642) |
-| 5 Publicação | agentes IG/FB, navegador no YouTube/TikTok | SUSPENSA (ordem de 23/12 06:37); IG_TOKEN renovado e testado |
+| 5 Publicação | agentes IG/FB, navegador no YouTube/TikTok | SUSPENSA (ordem de 23/12 06:37); IG_TOKEN NÃO VERIFICADO desde a suspensão da Meta em 24/12 |
 | 6 Prova final | sessão nova reproduz um episódio só lendo o `main` | pendente |
 
 ## Regras que precisam estar em qualquer assistente
@@ -32,13 +32,13 @@ Fonte única: `data/grade_atual.json`. Ver a situação na hora: `python tools/v
 | Dia | Fora do Contexto | Dores da Vida | Histórias da Bíblia |
 |---|---|---|---|
 | 28/12 seg | 13:02 · 15 VIDA EM ABUNDÂNCIA | 18:24 · 18 DEUS CUIDA DE VOCÊ | 22:20 · 4 PEDRO NEGOU JESUS |
-| 29/12 ter | 11:53 · 16 EIS QUE ESTOU À PORTA | 19:05 · 19 DEUS É O NOSSO REFÚGIO | 21:49 · 5 DAVI E GOLIAS (a produzir) |
-| 30/12 qua | 12:30 · 17 RAIZ DE TODO MAL? | 18:15 · 20 O SENHOR É O MEU PASTOR | 22:14 · 6 A ARCA DE NOÉ (a produzir) |
-| 31/12 qui | 11:48 · 18 “FAZ A TUA PARTE QUE EU TE AJUDO” ESTÁ NA BÍBLIA? (a produzir) | 18:53 · 21 SE DEUS É POR NÓS (a produzir) | 22:40 · 7 MOISÉS E O MAR (a produzir) |
-| 01/01 sex | 12:55 · 19 OLHO POR OLHO (a produzir) | 19:44 · 22 NÃO SE PREOCUPE COM O AMANHÃ (a produzir) | 20:59 · 8 DANIEL NA COVA DOS LEÕES (a produzir) |
-| 02/01 sab | 12:10 · 20 A FÉ MOVE MONTANHAS (a produzir) | 18:56 · 23 DARÁ ORDEM AOS SEUS ANJOS (a produzir) | 21:22 · 9 JONAS (a produzir) |
+| 29/12 ter | 11:53 · 16 EIS QUE ESTOU À PORTA | 19:05 · 19 DEUS É O NOSSO REFÚGIO | 21:49 · 5 DAVI E GOLIAS |
+| 30/12 qua | 12:30 · 17 RAIZ DE TODO MAL? | 18:15 · 20 O SENHOR É O MEU PASTOR | 22:14 · 6 A ARCA DE NOÉ |
+| 31/12 qui | 11:48 · 18 “FAZ A TUA PARTE QUE EU TE AJUDO” ESTÁ NA BÍBLIA? | 18:53 · 21 SE DEUS É POR NÓS | 22:40 · 7 MOISÉS E O MAR |
+| 01/01 sex | 12:55 · 19 OLHO POR OLHO | 19:44 · 22 NÃO SE PREOCUPE COM O AMANHÃ | 20:59 · 8 DANIEL NA COVA DOS LEÕES |
+| 02/01 sab | 12:10 · 20 A FÉ MOVE MONTANHAS | 18:56 · 23 DARÁ ORDEM AOS SEUS ANJOS | 21:22 · 9 JONAS |
 | 03/01 dom | 12:24 · 21 EU E A MINHA CASA (a produzir) | 19:38 · 24 O SENHOR É A MINHA LUZ (a produzir) | 22:31 · 10 O FILHO PRÓDIGO (a produzir) |
-Títulos "a produzir" são previstos: mudam se a revisão pedir. Janelas: FORA 11:40–13:20, DORES 18:10–19:50, Histórias 20:50–22:40. Sorteio: `python tools/vnc_grade_random.py 2026-12-28 --semente 2812`.
+Situação PROPOSTA: ainda sem o ok do dono, e a recomendação de 25/12 é 1 por dia até a retenção melhorar. Títulos "a produzir" são previstos: mudam se a revisão pedir. Janelas: FORA 11:40–13:20, DORES 18:10–19:50, Histórias 20:50–22:40. Sorteio: `python tools/vnc_grade_random.py 2026-12-28 --semente 2812`.
 **Como se posta (dono, 24/12 18:46 e 18:51):** nada fica agendado dentro das redes; na hora, o agente posta nas 4 e confere. O dono não posta nada.
 
 ## Instruções para qualquer assistente
