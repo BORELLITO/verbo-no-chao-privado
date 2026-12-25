@@ -88,7 +88,7 @@ class FalsoAlarme(unittest.TestCase):
     def test_mao_direita_e_livro_por_extenso(self):
         import re; from agents import vnc_script_review as R, vnc_theology_gate as T
         rx = next(p for p, n in R.PROIBIDO if n == "politica partidaria") if hasattr(R, "PROIBIDO") else next(p for v in vars(R).values() if isinstance(v, (list, tuple)) for x in v if isinstance(x, tuple) and len(x) == 2 and x[1] == "politica partidaria" for p in [x[0]])
-        self.assertIsNone(re.search(rx, "te tomo pela tua mao direita")); self.assertIsNotNone(re.search(rx, "vote na direita"))
+        self.assertIsNone(re.search(rx, "te tomo pela tua mao direita")); self.assertIsNone(re.search(rx, "te ferir na face direita")); self.assertIsNotNone(re.search(rx, "vote na direita"))
         self.assertIsNone(re.search(T.AUTORES, "isaias quarenta e um")); self.assertIsNotNone(re.search(T.AUTORES, "isaias escreveu"))
 
 
