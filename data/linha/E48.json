@@ -17,16 +17,14 @@
  },
  "episodio": "E48",
  "nome": "DORES DA VIDA 23 — DARÁ ORDEM AOS SEUS ANJOS",
- "estado": "PAROU_NA_MONTAGEM",
- "parou_em": "PAROU_NA_MONTAGEM",
- "motivos": [
-  "a montagem, a capa ou o audio reprovou: ler o log"
- ],
- "tentativas": 1,
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
+ "tentativas": 0,
  "avisos_previa": 0,
  "modo": "completo",
- "run_id": "51764823645",
- "pedido": null,
+ "run_id": "51765660693",
+ "pedido": "r1-e48",
  "impressao": {
   "roteiro": "c59d145718bc9b7ed948dc9cfc9f8a81539486a655976fdabd3038b34c0d9de3",
   "voz": "3ab323ce9cd4a3ed1e76ce097f1cdb664186dec7d54bcf3e106c05d2f7773401",
@@ -36,22 +34,36 @@
  "versoes": {
   "nucleo": 11,
   "dores_luz": 12,
-  "commit": "80a65384451c"
+  "commit": "e0f3ea2ce452"
  },
  "etapas": {
   "previa": {
    "ok": true,
-   "run": "51764823645",
-   "quando": "2026-12-25T09:47Z"
+   "run": "51765660693",
+   "quando": "2026-12-25T10:04Z"
   },
   "montagem": {
-   "ok": false,
-   "run": "51764823645",
-   "quando": "2026-12-25T09:47Z"
+   "ok": true,
+   "run": "51765660693",
+   "quando": "2026-12-25T10:04Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "51765660693",
+   "quando": "2026-12-25T10:04Z"
   }
  },
- "quando": "2026-12-25T09:47Z",
+ "quando": "2026-12-25T10:04Z",
  "dono_aprovou": false,
  "drive": null,
- "historico": []
+ "historico": [
+  {
+   "estado": "PAROU_NA_MONTAGEM",
+   "run_id": "51764823645",
+   "quando": "2026-12-25T09:47Z",
+   "motivos": [
+    "a montagem, a capa ou o audio reprovou: ler o log"
+   ]
+  }
+ ]
 }
