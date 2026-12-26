@@ -1,0 +1,884 @@
+{
+ "episode": "E58",
+ "motor": "fora_mesa",
+ "paleta": "nevoa",
+ "quadro": "FORA DO CONTEXTO",
+ "versiculo": "Não vos enganeis: de Deus não se zomba; pois aquilo que o homem semear, isso também ceifará. (...) E não nos cansemos de fazer o bem, porque a seu tempo ceifaremos, se não desfalecermos.",
+ "frase_final": "NÃO NOS CANSEMOS DE FAZER O BEM",
+ "variacao": {
+  "objeto_simbolo": "a mão que semeia: na abertura ela é usada como ameaça; no fim, volta como convite para fazer o bem",
+  "abertura": "rosto de cólera recortado com o título; aos 2 s ele sai e entra um camponês semeando, com VAI COLHER O QUE PLANTOU circulado",
+  "transicao": "a mesa anda como arado: vai até o fim do sulco, desce uma linha e volta no sentido contrário",
+  "virada": "a ameaça e o camponês caem; no lugar entra outro semeador com o versículo 9: NÃO NOS CANSEMOS DE FAZER O BEM"
+ },
+ "estacoes": {
+  "A": [
+   0,
+   0
+  ],
+  "B": [
+   1,
+   0
+  ],
+  "C": [
+   2,
+   0
+  ],
+  "D": [
+   2,
+   1
+  ],
+  "E": [
+   1,
+   1
+  ],
+  "F": [
+   0,
+   1
+  ],
+  "G": [
+   0,
+   2
+  ],
+  "H": [
+   1,
+   2
+  ],
+  "I": [
+   2,
+   2
+  ],
+  "J": [
+   3,
+   2
+  ],
+  "K": [
+   3,
+   1
+  ]
+ },
+ "capa": {
+  "top": "E58-colera"
+ },
+ "capa_motor": {
+  "x": 190,
+  "w": 700,
+  "y": 400,
+  "dx": [
+   0,
+   0,
+   0
+  ]
+ },
+ "obras": {
+  "E58-colera": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Woede%2C_RP-P-OB-41.555.jpg?width=3000",
+   "titulo": "A cólera (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.25,
+    0.23,
+    0.76,
+    0.71
+   ]
+  },
+  "E58-campones": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Auguste_Louis_Lep%C3%A8re_-_Paysan_russe_-_1974.166_-_Cleveland_Museum_of_Art.jpg?width=3000",
+   "titulo": "Camponês semeando (xilogravura)",
+   "autor": "Auguste-Louis Lepère",
+   "lic": "CC0",
+   "caixa": [
+    0.02,
+    0.04,
+    0.47,
+    0.74
+   ]
+  },
+  "E58-dedos": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Linnell_-_Job_Rebuked_by_His_Friends_-_B1992.8.7%2811%29_-_Yale_Center_for_British_Art.jpg?width=3000",
+   "titulo": "Os amigos acusam Jó",
+   "autor": "John Linnell, segundo William Blake",
+   "lic": "CC0",
+   "caixa": [
+    0.42,
+    0.02,
+    0.98,
+    0.74
+   ]
+  },
+  "E58-foice": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rusiecki-%C5%BBniwiarka.jpg?width=3000",
+   "titulo": "A ceifeira",
+   "autor": "Kanuty Rusiecki",
+   "lic": "Public domain",
+   "caixa": [
+    0.08,
+    0.02,
+    0.96,
+    0.62
+   ]
+  },
+  "E58-brandura": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christus_en_de_overspelige_vrouw%2C_RP-P-OB-75.871_%28cropped%29.jpg?width=3000",
+   "titulo": "Cristo e a mulher acusada (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.38,
+    0.12,
+    0.99,
+    0.86
+   ]
+  },
+  "E58-carga": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Print%2C_Via_Crucis_-_Station_V%2C_Simon_of_Cyrene_Helps_Him_to_Carry_the_Cross%2C_ca._1749_%28CH_18328445%29.jpg?width=3000",
+   "titulo": "Simão de Cirene ajuda a levar a cruz (gravura)",
+   "autor": "Giovanni Domenico Tiepolo",
+   "lic": "Public domain",
+   "caixa": [
+    0.13,
+    0.15,
+    0.93,
+    0.66
+   ]
+  },
+  "E58-caveira": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/British_17th_Century%2C_Vanitas%2C_NGA_79349.jpg?width=3000",
+   "titulo": "Vanitas (gravura)",
+   "autor": "autor inglês do século 17",
+   "lic": "CC0",
+   "caixa": [
+    0.04,
+    0.05,
+    0.97,
+    0.76
+   ]
+  },
+  "E58-oracao": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drawing%2C_A_Praying_Monk%2C_1800%E2%80%931830_%28CH_18116735%29.jpg?width=3000",
+   "titulo": "Monge em oração (desenho)",
+   "autor": "autor não identificado",
+   "lic": "Public domain",
+   "caixa": [
+    0.22,
+    0.1,
+    0.93,
+    0.56
+   ]
+  },
+  "E58-jo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/119.Job_Speaks_with_His_Friends.jpg?width=3000",
+   "titulo": "Jó fala com os amigos",
+   "autor": "Gustave Doré",
+   "lic": "Public domain",
+   "caixa": [
+    0.1,
+    0.16,
+    0.93,
+    0.62
+   ]
+  },
+  "E58-cansada": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Young_gleaner_%281898%29%2C_by_Jules_Breton.jpg?width=3000",
+   "titulo": "Jovem respigadora",
+   "autor": "Jules Breton",
+   "lic": "Public domain",
+   "caixa": [
+    0.12,
+    0.03,
+    0.95,
+    0.64
+   ]
+  },
+  "E58-planta": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent_van_Gogh_-_Peasant_Woman_Planting_Potatoes_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Camponesa plantando",
+   "autor": "Vincent van Gogh",
+   "lic": "Public domain",
+   "caixa": [
+    0.08,
+    0.1,
+    0.98,
+    0.9
+   ]
+  },
+  "E58-semeador": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/De_Zaaier_Le_semeur%2C_RP-P-1953-499.jpg?width=3000",
+   "titulo": "O semeador (litografia)",
+   "autor": "segundo Jean-François Millet",
+   "lic": "CC0",
+   "caixa": [
+    0.1,
+    0.07,
+    0.93,
+    0.74
+   ]
+  }
+ },
+ "cenas": {
+  "S01": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.1,
+     1.1
+    ],
+    "giro": 1,
+    "foco": [
+     {
+      "em": "S01",
+      "x": 540,
+      "y": 820,
+      "z": 1.0,
+      "dur": 0.75
+     },
+     {
+      "em": "S01:você-0.3",
+      "x": 540,
+      "y": 820,
+      "z": 1.04,
+      "dur": 3.0
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "recorte",
+     "obra": "E58-colera",
+     "x": 170,
+     "y": 378,
+     "w": 730,
+     "rot": 1.0,
+     "em": "S01",
+     "de": "esq",
+     "sai": "S01:você-0.3"
+    },
+    {
+     "e": "tira",
+     "id": "a1",
+     "texto": "O QUE O HOMEM",
+     "y": 800,
+     "em": "S01-0.5",
+     "rot": 1.2,
+     "fs": 82,
+     "sai": "S01:você-0.25",
+     "x": 28
+    },
+    {
+     "e": "tira",
+     "id": "a2",
+     "texto": "SEMEAR: É PRAGA",
+     "y": 894,
+     "em": "S01-0.5",
+     "rot": -1.2,
+     "fs": 76,
+     "sai": "S01:você-0.2",
+     "x": 27
+    },
+    {
+     "e": "tira",
+     "id": "a0",
+     "texto": "PARA OS OUTROS?",
+     "y": 1006,
+     "em": "S01+0.45",
+     "rot": 1.2,
+     "fs": 75,
+     "cor": "laranja",
+     "de": "dir",
+     "sai": "S01:vai-0.2",
+     "som": 1.8,
+     "x": 24
+    },
+    {
+     "e": "foto",
+     "obra": "E58-campones",
+     "x": 130,
+     "y": 400,
+     "w": 820,
+     "rot": -1.0,
+     "em": "S01:você-0.3",
+     "de": "esq",
+     "som": 2.6,
+     "sai": "S12-0.1"
+    },
+    {
+     "e": "tira",
+     "id": "a3",
+     "texto": "VAI COLHER",
+     "y": 866,
+     "em": "S01:vai-0.1",
+     "rot": -1.3,
+     "fs": 94,
+     "de": "dir",
+     "sai": "S12-0.15",
+     "x": 110
+    },
+    {
+     "e": "tira",
+     "id": "a4",
+     "texto": "O QUE PLANTOU",
+     "y": 994,
+     "em": "S01:que-0.1",
+     "rot": 1.2,
+     "fs": 85,
+     "cor": "laranja",
+     "de": "esq",
+     "sai": "S12-0.05",
+     "x": 25
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "a4",
+     "em": "S01:plantou+0.1",
+     "dur": 0.45,
+     "sai": "S12-0.25"
+    }
+   ]
+  },
+  "S02": {
+   "estacao": "B",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E58-dedos",
+     "x": 110,
+     "y": 400,
+     "w": 860,
+     "rot": 1.2,
+     "em": "S02-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "b1",
+     "texto": "COMO PRAGA",
+     "y": 866,
+     "em": "S02:praga-0.35",
+     "rot": -1.3,
+     "fs": 96,
+     "cor": "laranja",
+     "de": "esq",
+     "x": 37
+    },
+    {
+     "e": "tira",
+     "id": "b2",
+     "texto": "O TOMBO DO OUTRO",
+     "y": 996,
+     "em": "S02:tombo-0.3",
+     "rot": 1.2,
+     "fs": 68,
+     "de": "dir",
+     "x": 29
+    }
+   ]
+  },
+  "S03": {
+   "estacao": "C",
+   "camera": {
+    "zoom": [
+     0.98,
+     1.05
+    ],
+    "giro": 0.8
+   },
+   "elementos": [
+    {
+     "e": "pagina",
+     "cena": "S03",
+     "apos": 4,
+     "ref": "GÁLATAS 6:7",
+     "ref_em": "S03:versículo",
+     "linhas": [
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      1
+     ],
+     "marca": [
+      0,
+      2
+     ],
+     "marca_em": "S03:enganeis",
+     "y": 336,
+     "alt": 880,
+     "fs": 76,
+     "em": "S03-0.4",
+     "de": "dir"
+    }
+   ]
+  },
+  "S04": {
+   "estacao": "D",
+   "camera": {
+    "zoom": [
+     1.05,
+     0.99
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E58-foice",
+     "x": 130,
+     "y": 398,
+     "w": 820,
+     "rot": -1.1,
+     "em": "S04-0.4",
+     "de": "baixo"
+    },
+    {
+     "e": "tira",
+     "id": "d1",
+     "texto": "CEIFAR É COLHER",
+     "y": 866,
+     "em": "S04-0.1",
+     "rot": 1.3,
+     "fs": 78,
+     "de": "esq",
+     "x": 27
+    },
+    {
+     "e": "tira",
+     "id": "d2",
+     "texto": "PRIMEIRO A QUEM LÊ",
+     "y": 996,
+     "em": "S04:primeiro-0.2",
+     "rot": -1.2,
+     "fs": 65,
+     "cor": "laranja",
+     "de": "dir",
+     "x": 29
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "d2",
+     "em": "S04:lê",
+     "dur": 0.5
+    }
+   ]
+  },
+  "S05": {
+   "estacao": "E",
+   "camera": {
+    "zoom": [
+     0.98,
+     1.05
+    ],
+    "giro": 1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E58-brandura",
+     "x": 110,
+     "y": 400,
+     "w": 860,
+     "rot": 1.0,
+     "em": "S05-0.4",
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "e1",
+     "texto": "CORRIGIR",
+     "y": 866,
+     "em": "S05:corrigir-0.2",
+     "rot": -1.3,
+     "fs": 94,
+     "de": "dir",
+     "x": 153
+    },
+    {
+     "e": "tira",
+     "id": "e2",
+     "texto": "COM BRANDURA",
+     "y": 994,
+     "em": "S05:com-0.15",
+     "rot": 1.2,
+     "fs": 85,
+     "cor": "laranja",
+     "de": "esq",
+     "x": 23
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "e2",
+     "em": "S05:quem",
+     "dur": 0.5
+    }
+   ]
+  },
+  "S06": {
+   "estacao": "F",
+   "camera": {
+    "zoom": [
+     1.04,
+     0.98
+    ],
+    "giro": -0.9
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E58-carga",
+     "x": 100,
+     "y": 402,
+     "w": 880,
+     "rot": -1.0,
+     "em": "S06-0.4",
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "f1",
+     "texto": "AS CARGAS",
+     "y": 866,
+     "em": "S06:cargas-0.35",
+     "rot": 1.3,
+     "fs": 96,
+     "de": "esq",
+     "x": 146
+    },
+    {
+     "e": "tira",
+     "id": "f2",
+     "texto": "UNS DOS OUTROS",
+     "y": 996,
+     "em": "S06:uns-0.2",
+     "rot": -1.2,
+     "fs": 78,
+     "cor": "laranja",
+     "de": "dir",
+     "x": 24
+    }
+   ]
+  },
+  "S07": {
+   "estacao": "G",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "giro": 1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E58-caveira",
+     "x": 150,
+     "y": 398,
+     "w": 780,
+     "rot": 1.1,
+     "em": "S07-0.4",
+     "de": "baixo"
+    },
+    {
+     "e": "tira",
+     "id": "g1",
+     "texto": "PARA A CARNE",
+     "y": 866,
+     "em": "S07:para-0.1",
+     "rot": -1.3,
+     "fs": 92,
+     "de": "esq",
+     "x": 39
+    },
+    {
+     "e": "tira",
+     "id": "g2",
+     "texto": "CORRUPÇÃO",
+     "y": 977,
+     "em": "S07:corrupção-0.35",
+     "rot": 1.3,
+     "fs": 98,
+     "cor": "laranja",
+     "de": "dir",
+     "x": 68
+    }
+   ]
+  },
+  "S08": {
+   "estacao": "H",
+   "camera": {
+    "zoom": [
+     1.05,
+     0.99
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E58-oracao",
+     "x": 150,
+     "y": 398,
+     "w": 780,
+     "rot": -1.1,
+     "em": "S08-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "h1",
+     "texto": "PARA O ESPÍRITO",
+     "y": 866,
+     "em": "S08:para-0.1",
+     "rot": 1.2,
+     "fs": 81,
+     "de": "dir",
+     "x": 24
+    },
+    {
+     "e": "tira",
+     "id": "h2",
+     "texto": "VIDA ETERNA",
+     "y": 977,
+     "em": "S08:vida-0.25",
+     "rot": -1.2,
+     "fs": 98,
+     "cor": "laranja",
+     "de": "esq",
+     "x": 60
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "h2",
+     "em": "S08:eterna",
+     "dur": 0.45
+    }
+   ]
+  },
+  "S09": {
+   "estacao": "I",
+   "camera": {
+    "zoom": [
+     0.98,
+     1.05
+    ],
+    "giro": 0.9
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E58-jo",
+     "x": 110,
+     "y": 400,
+     "w": 860,
+     "rot": 1.1,
+     "em": "S09-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "i1",
+     "texto": "NEM SEMPRE",
+     "y": 866,
+     "em": "S09:nem-0.1",
+     "rot": -1.3,
+     "fs": 96,
+     "cor": "laranja",
+     "de": "esq",
+     "x": 52
+    },
+    {
+     "e": "tira",
+     "id": "i2",
+     "texto": "LEMBRE DE JÓ",
+     "y": 982,
+     "em": "S09:Lembre-0.1",
+     "rot": 1.2,
+     "fs": 94,
+     "de": "dir",
+     "x": 31
+    }
+   ]
+  },
+  "S10": {
+   "estacao": "J",
+   "camera": {
+    "zoom": [
+     1.04,
+     0.98
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E58-cansada",
+     "x": 150,
+     "y": 398,
+     "w": 780,
+     "rot": -1.0,
+     "em": "S10-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "j1",
+     "texto": "NÃO SE CANSE",
+     "y": 866,
+     "em": "S10:não-0.15",
+     "rot": 1.3,
+     "fs": 92,
+     "de": "esq",
+     "x": 32
+    },
+    {
+     "e": "tira",
+     "id": "j2",
+     "texto": "SE NÃO DESISTIRMOS",
+     "y": 996,
+     "em": "S10:se+3.4",
+     "rot": -1.2,
+     "fs": 64,
+     "cor": "laranja",
+     "de": "dir",
+     "x": 24
+    }
+   ]
+  },
+  "S11": {
+   "estacao": "K",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "giro": 1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E58-planta",
+     "x": 110,
+     "y": 400,
+     "w": 860,
+     "rot": 1.0,
+     "em": "S11-0.4",
+     "de": "cima"
+    },
+    {
+     "e": "tira",
+     "id": "k1",
+     "texto": "A ROÇA DO OUTRO",
+     "y": 866,
+     "em": "S11:roça-0.2",
+     "rot": -1.3,
+     "fs": 74,
+     "de": "dir",
+     "x": 32
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": "k1",
+     "em": "S11:olhe-0.2",
+     "dur": 0.4
+    },
+    {
+     "e": "tira",
+     "id": "k2",
+     "texto": "A SUA SEMENTE",
+     "y": 992,
+     "em": "S11:sua-0.15",
+     "rot": 1.3,
+     "fs": 86,
+     "cor": "laranja",
+     "de": "esq",
+     "x": 25
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "k2",
+     "em": "S11:semente",
+     "dur": 0.45
+    }
+   ]
+  },
+  "S12": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.04,
+     0.99
+    ],
+    "giro": -0.8
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E58-semeador",
+     "x": 130,
+     "y": 398,
+     "w": 820,
+     "rot": 1.0,
+     "em": "S12+0.05",
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "a5",
+     "texto": "NÃO NOS CANSEMOS",
+     "y": 880,
+     "em": "S12:que-0.1",
+     "rot": -1.2,
+     "fs": 66,
+     "de": "dir",
+     "x": 28
+    },
+    {
+     "e": "tira",
+     "id": "a6",
+     "texto": "DE FAZER O BEM",
+     "y": 995,
+     "em": "S12:quer",
+     "rot": 1.2,
+     "fs": 84,
+     "cor": "laranja",
+     "de": "esq",
+     "som": 1.6,
+     "x": 26
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "a6",
+     "em": "S12:plantar",
+     "dur": 0.5
+    }
+   ]
+  }
+ }
+}
