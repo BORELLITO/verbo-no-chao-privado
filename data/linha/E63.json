@@ -35,16 +35,16 @@
  },
  "episodio": "E63",
  "nome": "FORA DO CONTEXTO 27 — DEUS DEU, DEUS TIROU: CALA O LUTO?",
- "estado": "PAROU_NA_CONFERENCIA",
- "parou_em": "PAROU_NA_CONFERENCIA",
+ "estado": "PAROU_NA_MONTAGEM",
+ "parou_em": "PAROU_NA_MONTAGEM",
  "motivos": [
-  "o video reprovou na conferencia: ler conferencia.txt"
+  "a montagem, a capa ou o audio reprovou: ler o log"
  ],
- "tentativas": 2,
+ "tentativas": 1,
  "avisos_previa": 0,
  "modo": "completo",
- "run_id": "51989997851",
- "pedido": "e63-2",
+ "run_id": "51992648458",
+ "pedido": null,
  "impressao": {
   "roteiro": "527d461c8ae53dcfebc0bcd2d10a856373c6cbc2f1c1aa422b38512f943fb306",
   "voz": "b4825a7b137d7c64ece5b3acebbd72864e526d353528cdf9b28d194468c56577",
@@ -54,21 +54,21 @@
  "versoes": {
   "nucleo": 11,
   "fora_mesa": 8,
-  "commit": "a09db48b6d82"
+  "commit": "6119757df274"
  },
  "etapas": {
   "previa": {
    "ok": true,
-   "run": "51989997851",
-   "quando": "2026-12-26T18:50Z"
+   "run": "51992648458",
+   "quando": "2026-12-26T19:09Z"
   },
   "montagem": {
-   "ok": true,
-   "run": "51989997851",
-   "quando": "2026-12-26T18:50Z"
+   "ok": false,
+   "run": "51992648458",
+   "quando": "2026-12-26T19:09Z"
   }
  },
- "quando": "2026-12-26T18:50Z",
+ "quando": "2026-12-26T19:09Z",
  "dono_aprovou": false,
  "drive": null,
  "historico": [
@@ -76,6 +76,14 @@
    "estado": "PAROU_NA_CONFERENCIA",
    "run_id": "51987969978",
    "quando": "2026-12-26T18:24Z",
+   "motivos": [
+    "o video reprovou na conferencia: ler conferencia.txt"
+   ]
+  },
+  {
+   "estado": "PAROU_NA_CONFERENCIA",
+   "run_id": "51989997851",
+   "quando": "2026-12-26T18:50Z",
    "motivos": [
     "o video reprovou na conferencia: ler conferencia.txt"
    ]
