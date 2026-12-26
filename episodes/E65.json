@@ -10,14 +10,14 @@
  "timing": "whisper",
  "cta": [
   "Curta, compartilhe\\Ne inscreva-se no canal",
-  "Para onde você\\Nquer voltar? Comente."
+  "Onde você viu a\\Nbondade de Deus?"
  ],
  "posting": {
   "convite_redes": true,
   "hook": "“Quem não vem pelo amor vem pela dor” está na Bíblia?",
   "resumo": "Não é versículo. Em Romanos 2:4, o que conduz ao arrependimento é a bondade de Deus.",
-  "ponte": "Deus corrige quem ama, como um pai. Mas ninguém pode olhar a dor do outro e dizer que foi Deus cobrando. Leia Romanos 2:1-4, Lucas 15:11-24, João 9:1-3 e Hebreus 12:5-11.",
-  "pergunta": "Para onde você precisa voltar hoje?",
+  "ponte": "Deus corrige quem ama, como um pai. Mas ninguém pode olhar a dor do outro e dizer que foi Deus cobrando. Leia Romanos 2:1-4, Lucas 13:1-5, Lucas 15:11-24, João 9:1-3 e Hebreus 12:5-11.",
+  "pergunta": "Onde você já viu a bondade de Deus na sua vida?",
   "chamada": "Compartilhe com quem já ouviu essa frase na dor.",
   "hashtags": [
    "#foradocontexto",
@@ -76,7 +76,7 @@
   {
    "id": "S02",
    "block": "connection",
-   "text": "Nenhum versículo diz isso. E, em quem sofre, o ditado machuca.",
+   "text": "Nenhum versículo diz isso. E o ditado pode machucar quem sofre.",
    "visual": {
     "meaning": "não é versículo",
     "meaning_en": "não é versículo",
@@ -166,7 +166,7 @@
   {
    "id": "S08",
    "block": "reflection",
-   "text": "E o pai não esperou com castigo. Correu e abraçou.",
+   "text": "E o pai não o recebeu com castigo: correu e abraçou.",
    "visual": {
     "meaning": "abraço",
     "meaning_en": "abraço",
@@ -181,7 +181,7 @@
   {
    "id": "S09",
    "block": "application",
-   "text": "Deus corrige quem ama, sim, como um pai.",
+   "text": "Deus corrige, sim, os filhos que ama.",
    "visual": {
     "meaning": "correção de pai",
     "meaning_en": "correção de pai",
@@ -196,7 +196,7 @@
   {
    "id": "S10",
    "block": "application",
-   "text": "Só que ninguém pode olhar a dor do outro e dizer: foi Deus cobrando.",
+   "text": "Mas nenhum de nós pode olhar a dor do outro e dizer: foi Deus cobrando.",
    "visual": {
     "meaning": "não julgar a dor",
     "meaning_en": "não julgar a dor",
@@ -226,10 +226,10 @@
   {
    "id": "S12",
    "block": "conclusion",
-   "text": "Para onde você precisa voltar hoje?",
+   "text": "Onde você já viu a bondade de Deus na sua vida?",
    "visual": {
-    "meaning": "voltar",
-    "meaning_en": "voltar",
+    "meaning": "bondade vista",
+    "meaning_en": "bondade vista",
     "emotion": "",
     "mood": "mid",
     "queries": [],

@@ -15,8 +15,8 @@
  "posting": {
   "convite_redes": true,
   "hook": "“Deus deu, Deus tirou”: é para dizer a quem está de luto?",
-  "resumo": "Quem disse isso foi Jó, no dia em que perdeu os filhos. A dor e a fé couberam no mesmo homem.",
-  "ponte": "No começo, os amigos sentaram com Jó no chão, em silêncio. O erro veio quando quiseram explicar a dor dele. Leia Jó 1:13-22, 2:11-13, 3:1-26 e 42:7.",
+  "resumo": "Quem disse isso foi Jó, no dia em que perdeu os filhos. E não pecou: dor e fé couberam no mesmo homem.",
+  "ponte": "No começo, os amigos sentaram com Jó no chão, em silêncio. O erro veio quando disseram que a culpa era dele. Leia Jó 1:13-22, 2:11-13, 3:1-26 e 42:7.",
   "pergunta": "Quem precisa hoje da sua companhia?",
   "chamada": "Compartilhe com quem quer consolar alguém.",
   "hashtags": [
@@ -76,7 +76,7 @@
   {
    "id": "S02",
    "block": "connection",
-   "text": "Quem diz quer consolar, mas pode soar como: não chore.",
+   "text": "Quem diz quer consolar, mas quem ouve pode entender: não chore.",
    "visual": {
     "meaning": "consolo que cala",
     "meaning_en": "consolo que cala",
@@ -136,7 +136,7 @@
   {
    "id": "S06",
    "block": "reflection",
-   "text": "A dor e a fé couberam no mesmo homem.",
+   "text": "E não pecou: dor e fé couberam no mesmo homem.",
    "visual": {
     "meaning": "dor e fé",
     "meaning_en": "dor e fé",
@@ -151,6 +151,21 @@
   {
    "id": "S07",
    "block": "reflection",
+   "text": "Os amigos sentaram com ele no chão, sete dias, em silêncio.",
+   "visual": {
+    "meaning": "amigos em silêncio",
+    "meaning_en": "amigos em silêncio",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
    "text": "Depois, Jó lamentou muito, com palavras duras.",
    "visual": {
     "meaning": "lamento",
@@ -164,27 +179,12 @@
    }
   },
   {
-   "id": "S08",
-   "block": "reflection",
-   "text": "No começo, os amigos sentaram com ele no chão, sete dias, em silêncio.",
-   "visual": {
-    "meaning": "amigos em silêncio",
-    "meaning_en": "amigos em silêncio",
-    "emotion": "",
-    "mood": "mid",
-    "queries": [],
-    "prefer": [],
-    "avoid": [],
-    "shot": "gravura ou pintura"
-   }
-  },
-  {
    "id": "S09",
    "block": "application",
-   "text": "O erro veio quando quiseram explicar a dor.",
+   "text": "Aí os amigos erraram: disseram que a culpa era dele.",
    "visual": {
-    "meaning": "explicar a dor",
-    "meaning_en": "explicar a dor",
+    "meaning": "amigos acusam",
+    "meaning_en": "amigos acusam",
     "emotion": "",
     "mood": "mid",
     "queries": [],
@@ -196,7 +196,7 @@
   {
    "id": "S10",
    "block": "application",
-   "text": "Essa frase é oração de quem sofre, e não ordem para quem chora.",
+   "text": "Deus deu, Deus tirou é oração de quem sofre, não ordem para quem chora.",
    "visual": {
     "meaning": "oração de quem sofre",
     "meaning_en": "oração de quem sofre",

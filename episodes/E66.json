@@ -15,7 +15,7 @@
  "posting": {
   "convite_redes": true,
   "hook": "“Nem só de pão vive o homem”: você sabe como termina?",
-  "resumo": "Jesus estava com fome no deserto quando disse isso. A frase é sobre confiar em Deus na falta.",
+  "resumo": "Jesus estava com fome no deserto quando disse isso. Viver da palavra é depender de Deus na falta.",
   "ponte": "Ele repetiu palavras de Moisés sobre o maná. E o mesmo Jesus deu pão à multidão. Leia Mateus 4:1-11, Deuteronômio 8:2-5 e Mateus 15:32-38.",
   "pergunta": "Que atalho você precisa deixar de lado hoje?",
   "chamada": "Compartilhe com quem conhece só o começo da frase.",
@@ -181,22 +181,7 @@
   {
    "id": "S09",
    "block": "application",
-   "text": "A frase é sobre confiar em Deus na falta, sem pegar atalho.",
-   "visual": {
-    "meaning": "confiar sem atalho",
-    "meaning_en": "confiar sem atalho",
-    "emotion": "",
-    "mood": "mid",
-    "queries": [],
-    "prefer": [],
-    "avoid": [],
-    "shot": "gravura ou pintura"
-   }
-  },
-  {
-   "id": "S10",
-   "block": "application",
-   "text": "E não pode servir para negar comida a quem tem fome.",
+   "text": "Por isso, a frase não pode servir para negar comida a quem tem fome.",
    "visual": {
     "meaning": "quem tem fome",
     "meaning_en": "quem tem fome",
@@ -209,12 +194,27 @@
    }
   },
   {
-   "id": "S11",
+   "id": "S10",
    "block": "application",
    "text": "O mesmo Jesus teve compaixão e deu pão à multidão.",
    "visual": {
     "meaning": "pão à multidão",
     "meaning_en": "pão à multidão",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Viver da palavra é depender de Deus na falta, sem pegar atalho.",
+   "visual": {
+    "meaning": "depender sem atalho",
+    "meaning_en": "depender sem atalho",
     "emotion": "",
     "mood": "mid",
     "queries": [],
