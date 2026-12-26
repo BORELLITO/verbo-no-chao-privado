@@ -1,23 +1,4 @@
 {
- "episodio": "E65",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "dono 26/12 13:36: fazer ate o FORA 30 (QUEM NÃO VEM PELO AMOR VEM PELA DOR?)",
-  "quando": "2026-12-26T18:12Z",
-  "tema_informado": true
- },
- "motor": "fora_mesa",
- "cadastro": {
-  "quadro": "FORA",
-  "numero": 29,
-  "titulo": "QUEM NÃO VEM PELO AMOR VEM PELA DOR?",
-  "referencia": "Romanos 2:4",
-  "nota": "não é versículo; Romanos 2:4 diz que a bondade de Deus conduz ao arrependimento",
-  "atmosferas": [
-   "esperanca"
-  ],
-  "familiaridade": "HIPÓTESE editorial, sem métrica"
- },
  "cor": {
   "paleta": "salvia",
   "hex": "#B0BEA4",
@@ -37,7 +18,62 @@
   "justificativa": "Verde claro: descanso, cura do mal-entendido.",
   "versao": 1
  },
+ "cadastro": {
+  "quadro": "FORA",
+  "numero": 29,
+  "titulo": "QUEM NÃO VEM PELO AMOR VEM PELA DOR?",
+  "referencia": "Romanos 2:4",
+  "nota": "não é versículo; Romanos 2:4 diz que a bondade de Deus conduz ao arrependimento",
+  "atmosferas": [
+   "esperanca"
+  ],
+  "familiaridade": "HIPÓTESE editorial, sem métrica"
+ },
+ "solicitacao": {
+  "id": "dono 26/12 13:36: fazer ate o FORA 30 (QUEM NÃO VEM PELO AMOR VEM PELA DOR?)",
+  "quando": "2026-12-26T18:12Z",
+  "tema_informado": true
+ },
+ "episodio": "E65",
+ "nome": "FORA DO CONTEXTO 29 — QUEM NÃO VEM PELO AMOR VEM PELA DOR?",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
  "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "51991262188",
+ "pedido": "e63-2",
+ "impressao": {
+  "roteiro": "48239fa9396e15dd0e2cb94b3e913553243170eedcb49751bbc974800cd1ca5b",
+  "voz": "c6c002b4ccbbeb452b6259a6d9caedc1dd4cff28d317e052dde38a700adc640d",
+  "plano": "8f008ddf5d0bc53bbfaab75884f9e4b6ef3862ed16b2f4cce95faa226e93873c",
+  "capa": "9a7ea91755221f4a07e90c665437753cf6d8e3867cf60b7efd96bf36a1223488"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "fora_mesa": 8,
+  "commit": "6a87a28648a7"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "51991262188",
+   "quando": "2026-12-26T19:05Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "51991262188",
+   "quando": "2026-12-26T19:05Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "51991262188",
+   "quando": "2026-12-26T19:05Z"
+  }
+ },
+ "quando": "2026-12-26T19:05Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
