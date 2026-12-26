@@ -1,0 +1,245 @@
+{
+ "id": "E58",
+ "number": 24,
+ "title_lines": [
+  "O que o homem",
+  "semear: é praga",
+  "para os outros?"
+ ],
+ "reference": "Gálatas 6:7",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "O que você quer\\Nplantar hoje? Comente."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "“Vai colher o que plantou” é praga ou é aviso para mim?",
+  "resumo": "Muita gente usa Gálatas 6:7 contra os outros. O texto fala primeiro com quem lê.",
+  "ponte": "No mesmo capítulo, Paulo manda corrigir com brandura, levar as cargas uns dos outros e não se cansar de fazer o bem.",
+  "pergunta": "O que você quer plantar hoje?",
+  "chamada": "Compartilhe com quem está cansado de fazer o bem.",
+  "hashtags": [
+   "#foradocontexto",
+   "#galatas6",
+   "#palavradedeus",
+   "#biblia"
+  ],
+  "emoji": "🌱"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e58_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E58.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Gálatas 6:7",
+  "texto": "Não vos enganeis: de Deus não se zomba; pois aquilo que o homem semear, isso também ceifará.",
+  "traducao": "ARA"
+ },
+ "cover_style": "quadro",
+ "cover_quadro": {
+  "kicker": "FORA DO CONTEXTO · EPISÓDIO 24",
+  "big": [
+   "O QUE O HOMEM",
+   "SEMEAR: É PRAGA",
+   "PARA OS OUTROS?"
+  ],
+  "tagline": "O que o texto diz mesmo?"
+ },
+ "karaoke_color": "&H0066B3FF",
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Você já disse que alguém ia colher o que plantou?",
+   "visual": {
+    "meaning": "dedo apontado",
+    "meaning_en": "dedo apontado",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Muita gente usa essa frase como praga, torcendo pelo tombo do outro.",
+   "visual": {
+    "meaning": "praga",
+    "meaning_en": "praga",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Gálatas seis, versículo sete: Não vos enganeis: de Deus não se zomba; pois aquilo que o homem semear, isso também ceifará.",
+   "visual": {
+    "meaning": "página",
+    "meaning_en": "página",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Ceifar é colher. E o aviso é primeiro a quem lê: não vos enganeis.",
+   "visual": {
+    "meaning": "ceifar",
+    "meaning_en": "ceifar",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Pouco antes, Paulo manda corrigir com brandura quem caiu.",
+   "visual": {
+    "meaning": "corrigir com brandura",
+    "meaning_en": "corrigir com brandura",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "E manda levar as cargas uns dos outros.",
+   "visual": {
+    "meaning": "levar cargas",
+    "meaning_en": "levar cargas",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Depois explica: quem semeia para a própria carne colhe corrupção.",
+   "visual": {
+    "meaning": "semear para a carne",
+    "meaning_en": "semear para a carne",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Quem semeia para o Espírito, do Espírito colhe vida eterna.",
+   "visual": {
+    "meaning": "semear para o Espírito",
+    "meaning_en": "semear para o Espírito",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Mas nem todo sofrimento é colheita de um erro. Lembre de Jó.",
+   "visual": {
+    "meaning": "Jó",
+    "meaning_en": "Jó",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "E Paulo anima: não se canse de fazer o bem. No tempo certo colheremos, se não desistirmos.",
+   "visual": {
+    "meaning": "colheita",
+    "meaning_en": "colheita",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Antes de olhar a roça do outro, olhe a sua semente.",
+   "visual": {
+    "meaning": "própria semente",
+    "meaning_en": "própria semente",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "O que você quer plantar hoje?",
+   "visual": {
+    "meaning": "plantar hoje",
+    "meaning_en": "plantar hoje",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER",
+ "music_page": "https://mixkit.co/free-stock-music/torn-threads/",
+ "music_inicio": 42.19
+}
