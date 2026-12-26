@@ -1,0 +1,44 @@
+{
+ "episodio": "E56",
+ "nome": "FORA DO CONTEXTO 23 — O CAMELO E A AGULHA: ERA UMA PORTA?",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
+ "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "51867215877",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "c9e8011760090b748db0c60259d110af845fdd6d90d102332127cf8ae7e5f639",
+  "voz": "190d29f04cfdbc1461dd6b5a8107e87d0858f5b9f56c66b3db97967c274f0245",
+  "plano": "7ff9493abbd4bd8e4102451b6bce224832d0ac2479b5e1e8ac464fa8715fe7e2",
+  "capa": "64b2bf66c6879a78b3d660c5fbc6cf09b4aa8648a4e5ff5ebddc99e5a49e13d2"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "fora_mesa": 8,
+  "commit": "54314f585ea4"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "51867215877",
+   "quando": "2026-12-26T00:09Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "51867215877",
+   "quando": "2026-12-26T00:09Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "51867215877",
+   "quando": "2026-12-26T00:09Z"
+  }
+ },
+ "quando": "2026-12-26T00:09Z",
+ "dono_aprovou": false,
+ "drive": null,
+ "historico": []
+}
