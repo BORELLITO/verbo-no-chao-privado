@@ -1,0 +1,145 @@
+{
+ "episode": "E58",
+ "status": "APROVADO_AUTOMATICO",
+ "issues": [],
+ "avisos": [
+  {
+   "code": "VISUAL",
+   "cena": "S01",
+   "msg": "cena sem plano visual (queries/mood)"
+  },
+  {
+   "code": "VISUAL",
+   "cena": "S02",
+   "msg": "cena sem plano visual (queries/mood)"
+  },
+  {
+   "code": "VISUAL",
+   "cena": "S03",
+   "msg": "cena sem plano visual (queries/mood)"
+  },
+  {
+   "code": "VISUAL",
+   "cena": "S04",
+   "msg": "cena sem plano visual (queries/mood)"
+  },
+  {
+   "code": "VISUAL",
+   "cena": "S05",
+   "msg": "cena sem plano visual (queries/mood)"
+  },
+  {
+   "code": "VISUAL",
+   "cena": "S06",
+   "msg": "cena sem plano visual (queries/mood)"
+  },
+  {
+   "code": "VISUAL",
+   "cena": "S07",
+   "msg": "cena sem plano visual (queries/mood)"
+  },
+  {
+   "code": "VISUAL",
+   "cena": "S08",
+   "msg": "cena sem plano visual (queries/mood)"
+  },
+  {
+   "code": "VISUAL",
+   "cena": "S09",
+   "msg": "cena sem plano visual (queries/mood)"
+  },
+  {
+   "code": "VISUAL",
+   "cena": "S10",
+   "msg": "cena sem plano visual (queries/mood)"
+  },
+  {
+   "code": "VISUAL",
+   "cena": "S11",
+   "msg": "cena sem plano visual (queries/mood)"
+  },
+  {
+   "code": "VISUAL",
+   "cena": "S12",
+   "msg": "cena sem plano visual (queries/mood)"
+  }
+ ],
+ "checks": {
+  "cenas": 12,
+  "quadro_historias": false,
+  "duracao_estimada_s": 66.6,
+  "palavras": 142,
+  "duracao_final_estimada_s": 67.7,
+  "gancho": "Quando alguém te magoa, você pensa: vai colher o que plantou?",
+  "cautela_presente": true,
+  "referencia": "Gálatas 6:7",
+  "texto_biblico_verificado": true,
+  "sobreposicao_lexical_biblia": 0.31,
+  "ancora_texto_conferido": true,
+  "ancora_citada_nos_3_primeiros": true,
+  "roteiro_sha": "6c4b784a5a113ab7",
+  "similaridade_E01": 0.05,
+  "similaridade_E02": 0.06,
+  "similaridade_E03": 0.04,
+  "similaridade_E04": 0.04,
+  "similaridade_E05": 0.05,
+  "similaridade_E06": 0.07,
+  "similaridade_E07": 0.08,
+  "similaridade_E08": 0.16,
+  "similaridade_E09": 0.06,
+  "similaridade_E10": 0.07,
+  "similaridade_E11": 0.06,
+  "similaridade_E12": 0.08,
+  "similaridade_E13": 0.07,
+  "similaridade_E14": 0.06,
+  "similaridade_E15": 0.05,
+  "similaridade_E16": 0.07,
+  "similaridade_E17": 0.07,
+  "similaridade_E18": 0.1,
+  "similaridade_E19": 0.05,
+  "similaridade_E20": 0.07,
+  "similaridade_E21": 0.05,
+  "similaridade_E22": 0.06,
+  "similaridade_E23": 0.08,
+  "similaridade_E24": 0.06,
+  "similaridade_E25": 0.05,
+  "similaridade_E26": 0.11,
+  "similaridade_E27": 0.1,
+  "similaridade_E28": 0.08,
+  "similaridade_E29": 0.05,
+  "similaridade_E30": 0.07,
+  "similaridade_E31": 0.09,
+  "similaridade_E32": 0.08,
+  "similaridade_E33": 0.07,
+  "similaridade_E34": 0.06,
+  "similaridade_E35": 0.07,
+  "similaridade_E36": 0.04,
+  "similaridade_E37": 0.08,
+  "similaridade_E38": 0.07,
+  "similaridade_E39": 0.07,
+  "similaridade_E40": 0.06,
+  "similaridade_E41": 0.08,
+  "similaridade_E42": 0.08,
+  "similaridade_E43": 0.03,
+  "similaridade_E44": 0.06,
+  "similaridade_E45": 0.06,
+  "similaridade_E46": 0.05,
+  "similaridade_E47": 0.08,
+  "similaridade_E48": 0.06,
+  "similaridade_E49": 0.03,
+  "similaridade_E50": 0.08,
+  "similaridade_E51": 0.07,
+  "similaridade_E52": 0.03,
+  "similaridade_E53": 0.08,
+  "similaridade_E54": 0.06,
+  "similaridade_E55": 0.03,
+  "similaridade_E56": 0.07,
+  "similaridade_E57": 0.08,
+  "revisao_independente": "ok"
+ },
+ "limitacoes": [
+  "validacao AUTOMATICA de regras do canal + vinculo lexical com o texto biblico; NAO e revisao teologica independente",
+  "parafrase fiel exige leitura humana/teologica: o agente so detecta ausencia de vinculo, promessas, tom e repeticao",
+  "voz e publicacao seguem dependendo do pedido/autorizacao do dono"
+ ]
+}

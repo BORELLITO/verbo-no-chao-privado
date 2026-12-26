@@ -1,0 +1,58 @@
+{
+ "episode": "E58",
+ "protocolo": "v2",
+ "roteiro_sha": "6c4b784a5a113ab7",
+ "cenas_sha": {
+  "S01": "d5c7a34818da",
+  "S02": "02fbab00a643",
+  "S03": "c123ff6629f3",
+  "S04": "4c9baf46f964",
+  "S05": "34358050fdcd",
+  "S06": "ab66499158f0",
+  "S07": "f41f581a0f4d",
+  "S08": "d57625899a47",
+  "S09": "c97c4877219f",
+  "S10": "315b2816026d",
+  "S11": "ab9d7bbfd994",
+  "S12": "5fb4d8b8340f"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Gálatas 6:7",
+  "texto": "Não vos enganeis: de Deus não se zomba; pois aquilo que o homem semear, isso também ceifará.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/gl/6",
+   "https://www.bible.com/pt/bible/1608/GAL.6.7.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S04",
+   "texto": "Ceifar é colher. E o aviso é primeiro a quem lê: não vos enganeis.",
+   "conferida": true
+  },
+  {
+   "cena": "S07",
+   "texto": "Depois explica: quem semeia para a própria carne colhe corrupção.",
+   "conferida": true
+  },
+  {
+   "cena": "S08",
+   "texto": "Quem semeia para o Espírito, do Espírito colhe vida eterna.",
+   "conferida": true
+  },
+  {
+   "cena": "S09",
+   "texto": "Mas nem sempre o sofrimento é colheita de um erro. Lembre de Jó.",
+   "conferida": true
+  },
+  {
+   "cena": "S10",
+   "texto": "E Paulo anima: não se canse de fazer o bem. No tempo certo colheremos, se não desistirmos.",
+   "conferida": true
+  }
+ ],
+ "nota": "Quatro rodadas: 1) APROVADO_COM_AJUSTES (S10 obrigatorio; S04, S07, S08, S09 e chamada do post recomendados, todos aplicados); 2) APROVADO; 3) APROVADO com S01 e S09 trocadas; 4) APROVADO com a S01 final (Quando alguem te magoa...), depois de vista pelo revisor."
+}
