@@ -1,12 +1,4 @@
 {
- "episodio": "E59",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "780dc092f7b6",
-  "quando": "2026-12-26T02:55Z",
-  "tema_informado": false
- },
- "motor": "dores_luz",
  "cadastro": {
   "quadro": "DORES",
   "numero": 27,
@@ -18,7 +10,51 @@
   ],
   "familiaridade": "HIPÓTESE editorial, sem métrica"
  },
+ "solicitacao": {
+  "id": "780dc092f7b6",
+  "quando": "2026-12-26T02:55Z",
+  "tema_informado": false
+ },
+ "episodio": "E59",
+ "nome": "DORES DA VIDA 27 — DEUS AMOU O MUNDO",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
  "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "51892775436",
+ "pedido": "e59-r1",
+ "impressao": {
+  "roteiro": "8cefd049052b9052ec6c4757fab5de842cc7f6280e811d0fb6e83a077baf4f54",
+  "voz": "6b42aadcd02c9744d24c8a7dbd483cc03ff9424603118727f18b3855b1ae4d60",
+  "plano": "f0d310b38308f6cc5fb31a6cc798969e3ede02b18a09581fd696c2fa6e0fa095",
+  "capa": "be42df1f4950ada9748b763ec5b1ffa39f60d4b1c01e34f221ba1d784ff8a6f4"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "dores_luz": 13,
+  "commit": "2ad01c9455bd"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "51892775436",
+   "quando": "2026-12-26T04:11Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "51892775436",
+   "quando": "2026-12-26T04:11Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "51892775436",
+   "quando": "2026-12-26T04:11Z"
+  }
+ },
+ "quando": "2026-12-26T04:11Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
