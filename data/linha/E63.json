@@ -40,11 +40,11 @@
  "motivos": [
   "o video reprovou na conferencia: ler conferencia.txt"
  ],
- "tentativas": 1,
+ "tentativas": 2,
  "avisos_previa": 0,
  "modo": "completo",
- "run_id": "51987969978",
- "pedido": null,
+ "run_id": "51989997851",
+ "pedido": "e63-2",
  "impressao": {
   "roteiro": "527d461c8ae53dcfebc0bcd2d10a856373c6cbc2f1c1aa422b38512f943fb306",
   "voz": "b4825a7b137d7c64ece5b3acebbd72864e526d353528cdf9b28d194468c56577",
@@ -54,22 +54,31 @@
  "versoes": {
   "nucleo": 11,
   "fora_mesa": 8,
-  "commit": "1d6a4516c9b9"
+  "commit": "a09db48b6d82"
  },
  "etapas": {
   "previa": {
    "ok": true,
-   "run": "51987969978",
-   "quando": "2026-12-26T18:24Z"
+   "run": "51989997851",
+   "quando": "2026-12-26T18:50Z"
   },
   "montagem": {
    "ok": true,
-   "run": "51987969978",
-   "quando": "2026-12-26T18:24Z"
+   "run": "51989997851",
+   "quando": "2026-12-26T18:50Z"
   }
  },
- "quando": "2026-12-26T18:24Z",
+ "quando": "2026-12-26T18:50Z",
  "dono_aprovou": false,
  "drive": null,
- "historico": []
+ "historico": [
+  {
+   "estado": "PAROU_NA_CONFERENCIA",
+   "run_id": "51987969978",
+   "quando": "2026-12-26T18:24Z",
+   "motivos": [
+    "o video reprovou na conferencia: ler conferencia.txt"
+   ]
+  }
+ ]
 }
