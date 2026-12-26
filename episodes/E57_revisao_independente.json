@@ -1,0 +1,63 @@
+{
+ "episode": "E57",
+ "protocolo": "v2",
+ "roteiro_sha": "b0296dae68b522ee",
+ "cenas_sha": {
+  "S01": "da928d3dd29f",
+  "S02": "36f789720c23",
+  "S03": "7461dc2039d3",
+  "S04": "0105d8bd7520",
+  "S05": "918d977206bf",
+  "S06": "8d14650019a6",
+  "S07": "f57864c16d47",
+  "S08": "5cf7774e242b",
+  "S09": "f98813d4abdd",
+  "S10": "7fcd4300b8aa",
+  "S11": "9ef0067bb81a",
+  "S12": "b8f9f33f9052"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Mateus 5:4",
+  "texto": "Bem-aventurados os que choram, porque serão consolados.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/mt/5",
+   "https://www.bible.com/pt/bible/1608/MAT.5.4.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S04",
+   "texto": "Bem-aventurado quer dizer feliz. Mas Jesus não disse que chorar é bom.",
+   "conferida": true
+  },
+  {
+   "cena": "S05",
+   "texto": "Cabe aqui quem chora pelo próprio pecado, e também quem chora de dor.",
+   "conferida": true
+  },
+  {
+   "cena": "S06",
+   "texto": "Jesus promete consolo. Não diz que a dor some na hora.",
+   "conferida": true
+  },
+  {
+   "cena": "S07",
+   "texto": "O próprio Jesus chorou a caminho do túmulo de um amigo.",
+   "conferida": true
+  },
+  {
+   "cena": "S09",
+   "texto": "Talvez o consolo ainda não tenha chegado aí. Isso não quer dizer que Deus esqueceu você.",
+   "conferida": true
+  },
+  {
+   "cena": "S11",
+   "texto": "Se está pesado demais, fale com alguém de confiança ou um profissional de saúde.",
+   "conferida": true
+  }
+ ],
+ "nota": "Duas rodadas: APROVADO_COM_AJUSTES (S07 e postagem obrigatorios; S05, S06, S09, S11 e legenda recomendados, aplicados) e APROVADO na redacao final."
+}
