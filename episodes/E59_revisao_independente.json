@@ -1,0 +1,68 @@
+{
+ "episode": "E59",
+ "protocolo": "v2",
+ "roteiro_sha": "401f19450a17a154",
+ "cenas_sha": {
+  "S01": "1d831effd88b",
+  "S02": "168170084b40",
+  "S03": "074a02bca875",
+  "S04": "f97429274f90",
+  "S05": "cf8c2ea94068",
+  "S06": "288d2e364ae2",
+  "S07": "722e956119a9",
+  "S08": "8880310e35c3",
+  "S09": "2641b4f39116",
+  "S10": "878e2848892c",
+  "S11": "17156bcf359e",
+  "S12": "65b377d45e29"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "João 3:16",
+  "texto": "Porque Deus amou ao mundo de tal maneira que deu o seu Filho unigênito, para que todo o que nele crê não pereça, mas tenha a vida eterna.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/jo/3",
+   "https://www.bible.com/pt/bible/1608/JHN.3.16.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S02",
+   "texto": "Tem gente que carrega culpa antiga e pensa: não tem mais perdão.",
+   "conferida": true
+  },
+  {
+   "cena": "S04",
+   "texto": "Essas palavras aparecem na história de Nicodemos, que procurou Jesus de noite.",
+   "conferida": true
+  },
+  {
+   "cena": "S06",
+   "texto": "Repare: Deus amou primeiro. Não esperou ninguém merecer.",
+   "conferida": true
+  },
+  {
+   "cena": "S07",
+   "texto": "O Filho não veio para julgar o mundo, mas para salvar.",
+   "conferida": true
+  },
+  {
+   "cena": "S08",
+   "texto": "Crer não muda o passado. Mas quem crê não é condenado.",
+   "conferida": true
+  },
+  {
+   "cena": "S09",
+   "texto": "Todo o que nele crê. Nessa frase cabe você.",
+   "conferida": true
+  },
+  {
+   "cena": "S11",
+   "texto": "Se a culpa pesa demais, procure alguém de confiança ou um profissional de saúde.",
+   "conferida": true
+  }
+ ],
+ "nota": "Tres rodadas: 1) APROVADO_COM_AJUSTES (S01, S02 e S08 obrigatorios; S04, S10, S11, S12 e post recomendados, aplicados); 2) APROVADO; 3) APROVADO com os cortes por tempo de S02, S05 e S07."
+}

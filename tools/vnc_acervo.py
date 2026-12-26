@@ -31,8 +31,11 @@ def serve(p, ja, minimo=1000):
 def api(**k):
     u = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": 480, "iiextmetadatafilter": "LicenseShortName|Artist|ObjectName", **k})
     for t in range(4):
-        try: return list((json.loads(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60).read()).get("query") or {}).get("pages", {}).values())
-        except Exception as e: print("VNC_ACERVO_ERRO", str(e)[:120]); time.sleep(4 * (t + 1))   # noqa
+        try:
+            r = json.loads(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60).read())
+            if "error" in r: raise RuntimeError("Commons recusou: " + str(r["error"].get("code") or r["error"]))   # antes virava "nada encontrado"
+            time.sleep(.6); return list((r.get("query") or {}).get("pages", {}).values())
+        except Exception as e: print("VNC_ACERVO_ERRO", str(e)[:120]); time.sleep(6 * (t + 1))   # noqa
     return []
 
 
@@ -48,7 +51,7 @@ def main(cfg):
     ja = usadas(); si = 0
     for tema, termos in cfg["buscas"].items():
         vistos, ok = set(), []
-        por = [buscar(t) for t in termos]; ordem = [l[i] for i in range(max(map(len, por), default=0)) for l in por if i < len(l)]   # intercala as buscas: nenhuma domina a prancha
+        por = [buscar(t) for t in termos]; print("VNC_ACERVO_BUSCA", tema, [len(x) for x in por]); ordem = [l[i] for i in range(max(map(len, por), default=0)) for l in por if i < len(l)]   # intercala as buscas: nenhuma domina a prancha
         for p in ordem:
             if p["title"] in vistos: continue
             vistos.add(p["title"])
