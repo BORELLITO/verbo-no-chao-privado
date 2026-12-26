@@ -1,0 +1,63 @@
+{
+ "episode": "E63",
+ "protocolo": "v2",
+ "roteiro_sha": "1cd2107a0d291f77",
+ "cenas_sha": {
+  "S01": "84e368ce8bb7",
+  "S02": "1fa472690b47",
+  "S03": "7e2f4d4c2930",
+  "S04": "f2e4d8302ff5",
+  "S05": "aee90b07eed7",
+  "S06": "89ac96e1c617",
+  "S07": "23c4d1ff7252",
+  "S08": "4a528b664a94",
+  "S09": "045141ee2f50",
+  "S10": "56ac449a5393",
+  "S11": "33044071cf7f",
+  "S12": "faef6b608481"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Jó 1:21",
+  "texto": "Nu saí do ventre de minha mãe e nu voltarei; o Senhor o deu e o Senhor o tomou; bendito seja o nome do Senhor!",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/j%C3%B3/1",
+   "https://www.bible.com/pt/bible/1608/JOB.1.21.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S02",
+   "texto": "Quem diz quer consolar, mas quem ouve pode entender: não chore.",
+   "conferida": true
+  },
+  {
+   "cena": "S06",
+   "texto": "E não pecou: dor e fé couberam no mesmo homem.",
+   "conferida": true
+  },
+  {
+   "cena": "S08",
+   "texto": "Depois, Jó lamentou muito, com palavras duras.",
+   "conferida": true
+  },
+  {
+   "cena": "S09",
+   "texto": "Aí os amigos erraram: disseram que a culpa era dele.",
+   "conferida": true
+  },
+  {
+   "cena": "S10",
+   "texto": "Deus deu, Deus tirou é oração de quem sofre, não ordem para quem chora.",
+   "conferida": true
+  },
+  {
+   "cena": "S11",
+   "texto": "Num velório, às vezes basta sentar ao lado e ficar.",
+   "conferida": true
+  }
+ ],
+ "nota": "Duas rodadas: 1) APROVADO_COM_AJUSTES, obrigatorios e opcionais aplicados; 2) APROVADO para a redacao final."
+}

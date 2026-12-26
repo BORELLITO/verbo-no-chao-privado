@@ -1,0 +1,63 @@
+{
+ "episode": "E66",
+ "protocolo": "v2",
+ "roteiro_sha": "2ce6e877349a16f9",
+ "cenas_sha": {
+  "S01": "8df4d4ec0ca0",
+  "S02": "21b1a8952f7f",
+  "S03": "427c17f81653",
+  "S04": "7fffd3b6cba5",
+  "S05": "d3b236c10993",
+  "S06": "c0b6d09cc4aa",
+  "S07": "2cd8b3efc2bf",
+  "S08": "207588627ca4",
+  "S09": "3959f299f979",
+  "S10": "cb2f6245b92a",
+  "S11": "536bc74757bf",
+  "S12": "654ec0fcc929"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Mateus 4:4",
+  "texto": "Não só de pão viverá o homem, mas de toda palavra que procede da boca de Deus.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/mt/4",
+   "https://www.bible.com/pt/bible/1608/MAT.4.4.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S06",
+   "texto": "Jesus não disse que o pão não importa. A fome dele era de verdade.",
+   "conferida": true
+  },
+  {
+   "cena": "S07",
+   "texto": "Ele repetiu palavras de Moisés, que lembravam o maná no deserto.",
+   "conferida": true
+  },
+  {
+   "cena": "S08",
+   "texto": "Quando faltou pão, Deus sustentou o povo dia após dia.",
+   "conferida": true
+  },
+  {
+   "cena": "S09",
+   "texto": "Por isso, a frase não pode servir para negar comida a quem tem fome.",
+   "conferida": true
+  },
+  {
+   "cena": "S10",
+   "texto": "O mesmo Jesus teve compaixão e deu pão à multidão.",
+   "conferida": true
+  },
+  {
+   "cena": "S11",
+   "texto": "Viver da palavra é depender de Deus na falta, sem pegar atalho.",
+   "conferida": true
+  }
+ ],
+ "nota": "Duas rodadas: 1) APROVADO_COM_AJUSTES, obrigatorios e opcionais aplicados; 2) APROVADO para a redacao final."
+}

@@ -1,0 +1,73 @@
+{
+ "episode": "E64",
+ "protocolo": "v2",
+ "roteiro_sha": "ecacc73d1de01815",
+ "cenas_sha": {
+  "S01": "04962255068e",
+  "S02": "a0ed7b8968e8",
+  "S03": "75f7009885cb",
+  "S04": "6936379bf607",
+  "S05": "18ee92497b64",
+  "S06": "6da650903519",
+  "S07": "fa6e5bb00840",
+  "S08": "523f65a52818",
+  "S09": "bdbd8242a2ef",
+  "S10": "e5358e29f720",
+  "S11": "135f780dae6f",
+  "S12": "9e8d2a07e185"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Salmos 105:15",
+  "texto": "Não toqueis nos meus ungidos, nem maltrateis os meus profetas.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/sl/105",
+   "https://www.bible.com/pt/bible/1608/PSA.105.15.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S02",
+   "texto": "Muita gente ouve: não toque no ungido, e se cala, com medo.",
+   "conferida": true
+  },
+  {
+   "cena": "S04",
+   "texto": "O salmo fala de Abraão, Isaque e Jacó, os pais do povo de Israel.",
+   "conferida": true
+  },
+  {
+   "cena": "S06",
+   "texto": "O aviso era para reis, que podiam fazer mal a eles.",
+   "conferida": true
+  },
+  {
+   "cena": "S07",
+   "texto": "Tocar, ali, é ferir, é fazer mal. Não é fazer pergunta.",
+   "conferida": true
+  },
+  {
+   "cena": "S08",
+   "texto": "Na própria Bíblia, líder também foi corrigido. Paulo corrigiu Pedro, na frente de todos.",
+   "conferida": true
+  },
+  {
+   "cena": "S09",
+   "texto": "Em Bereia, o povo conferia nas Escrituras o que Paulo pregava.",
+   "conferida": true
+  },
+  {
+   "cena": "S10",
+   "texto": "Líder fiel merece honra, e discordar não é desculpa para ofender.",
+   "conferida": true
+  },
+  {
+   "cena": "S11",
+   "texto": "Mas quem foi ferido por um líder pode falar e procurar ajuda.",
+   "conferida": true
+  }
+ ],
+ "nota": "Duas rodadas: 1) APROVADO_COM_AJUSTES, obrigatorios e opcionais aplicados; 2) APROVADO para a redacao final , inclusive a S02 usada aqui."
+}

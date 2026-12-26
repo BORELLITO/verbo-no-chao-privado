@@ -1,0 +1,242 @@
+{
+ "episode": "E64",
+ "referencia": "Salmos 105:15",
+ "pesquisado_em": "2026-12-26",
+ "revisor": "Pesquisa do orquestrador; revisão independente separada",
+ "parecer": "APROVADO",
+ "posicoes_adotadas": {
+  "limite": "Não proíbe honra ao líder nem incentiva ofensa; mostra só de quem e para quem o salmo fala."
+ },
+ "autoria_consenso": [
+  "Paulo"
+ ],
+ "alegacoes": [
+  {
+   "id": "F01",
+   "cenas": [
+    "S01",
+    "S02"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "A frase é usada para encerrar perguntas a líderes.",
+   "versiculos": [
+    "Salmos 105:15"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Salmo 105 — Bíblia Online, ARA",
+     "url": "https://www.bibliaonline.com.br/ara/sl/105",
+     "tipo": "biblia",
+     "nota": "v.8-15; v.15 igual ao roteiro, sem 'dizendo:'."
+    },
+    {
+     "titulo": "Comentários de Salmo 105:15 — BibleHub",
+     "url": "https://biblehub.com/commentaries/psalms/105-15.htm",
+     "tipo": "comentario",
+     "nota": "Ungidos = os patriarcas; tocar = ferir (Poole: 'hurt not')."
+    }
+   ],
+   "risco": "Atacar igrejas ou pastores.",
+   "mitigacao": "'Muita gente ouve', sem apontar grupo; S10 pede honra."
+  },
+  {
+   "id": "F02",
+   "cenas": [
+    "S03"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Salmo 105:15 na ARA.",
+   "versiculos": [
+    "Salmos 105:15"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Salmo 105 — Bíblia Online, ARA",
+     "url": "https://www.bibliaonline.com.br/ara/sl/105",
+     "tipo": "biblia",
+     "nota": "v.8-15; v.15 igual ao roteiro, sem 'dizendo:'."
+    },
+    {
+     "titulo": "Salmo 105:15 — YouVersion, ARA",
+     "url": "https://www.bible.com/pt/bible/1608/PSA.105.15.ARA",
+     "tipo": "biblia",
+     "nota": "Segunda fonte ARA."
+    },
+    {
+     "titulo": "Comentários de Salmo 105:15 — BibleHub",
+     "url": "https://biblehub.com/commentaries/psalms/105-15.htm",
+     "tipo": "comentario",
+     "nota": "Ungidos = os patriarcas; tocar = ferir (Poole: 'hurt not')."
+    }
+   ],
+   "risco": "Erro de citação.",
+   "mitigacao": "Duas fontes ARA; só a ligação 'dizendo' sai."
+  },
+  {
+   "id": "F03",
+   "cenas": [
+    "S04",
+    "S05"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "O salmo fala de Abraão, Isaque e Jacó, poucos e estrangeiros.",
+   "versiculos": [
+    "Salmos 105:9-13"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Salmo 105 — Bíblia Online, ARA",
+     "url": "https://www.bibliaonline.com.br/ara/sl/105",
+     "tipo": "biblia",
+     "nota": "v.8-15; v.15 igual ao roteiro, sem 'dizendo:'."
+    },
+    {
+     "titulo": "Comentários de Salmo 105:15 — BibleHub",
+     "url": "https://biblehub.com/commentaries/psalms/105-15.htm",
+     "tipo": "comentario",
+     "nota": "Ungidos = os patriarcas; tocar = ferir (Poole: 'hurt not')."
+    }
+   ],
+   "risco": "Simplificar quem é ungido em outros textos.",
+   "mitigacao": "Fala só deste salmo."
+  },
+  {
+   "id": "F04",
+   "cenas": [
+    "S06",
+    "S07"
+   ],
+   "tipo": "interpretativa",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "O aviso foi a reis; tocar é ferir.",
+   "versiculos": [
+    "Salmos 105:14",
+    "Gênesis 26:11"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Salmo 105 — Bíblia Online, ARA",
+     "url": "https://www.bibliaonline.com.br/ara/sl/105",
+     "tipo": "biblia",
+     "nota": "v.8-15; v.15 igual ao roteiro, sem 'dizendo:'."
+    },
+    {
+     "titulo": "Comentários de Salmo 105:15 — BibleHub",
+     "url": "https://biblehub.com/commentaries/psalms/105-15.htm",
+     "tipo": "comentario",
+     "nota": "Ungidos = os patriarcas; tocar = ferir (Poole: 'hurt not')."
+    },
+    {
+     "titulo": "Comentários de Salmo 105:14 — BibleHub",
+     "url": "https://biblehub.com/commentaries/psalms/105-14.htm",
+     "tipo": "comentario",
+     "nota": "Reis repreendidos: faraó e Abimeleque."
+    }
+   ],
+   "risco": "Inferir demais.",
+   "mitigacao": "Limita com 'ali'."
+  },
+  {
+   "id": "F05",
+   "cenas": [
+    "S08",
+    "S09"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Paulo corrigiu Pedro em público; os bereanos conferiam as Escrituras.",
+   "versiculos": [
+    "Gálatas 2:11-14",
+    "Atos 17:11"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Gálatas 2 — Bíblia Online, ARA",
+     "url": "https://www.bibliaonline.com.br/ara/gl/2",
+     "tipo": "biblia",
+     "nota": "v.11-14: Paulo resiste a Pedro."
+    },
+    {
+     "titulo": "Comentários de Gálatas 2:14 — BibleHub",
+     "url": "https://biblehub.com/commentaries/galatians/2-14.htm",
+     "tipo": "comentario",
+     "nota": "Falta pública, correção pública."
+    },
+    {
+     "titulo": "Atos 17 — Bíblia Online, ARA",
+     "url": "https://www.bibliaonline.com.br/ara/atos/17",
+     "tipo": "biblia",
+     "nota": "v.11: conferiam nas Escrituras."
+    },
+    {
+     "titulo": "Comentários de Atos 17:11 — BibleHub",
+     "url": "https://biblehub.com/commentaries/acts/17-11.htm",
+     "tipo": "comentario",
+     "nota": "Nem a palavra de um apóstolo se aceita sem exame."
+    }
+   ],
+   "risco": "Usar para humilhar líderes.",
+   "mitigacao": "S10 vem logo depois: discordar não é ofender."
+  },
+  {
+   "id": "F06",
+   "cenas": [
+    "S10",
+    "S11",
+    "S12"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Honra a líder fiel; quem foi ferido pode falar e buscar ajuda.",
+   "versiculos": [
+    "1 Timóteo 5:17-20"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "1 Timóteo 5 — YouVersion, ARA",
+     "url": "https://www.bible.com/pt/bible/1608/1TI.5.ARA",
+     "tipo": "biblia",
+     "nota": "Honra e correção de presbíteros."
+    },
+    {
+     "titulo": "Comentários de Gálatas 2:14 — BibleHub",
+     "url": "https://biblehub.com/commentaries/galatians/2-14.htm",
+     "tipo": "comentario",
+     "nota": "Falta pública, correção pública."
+    }
+   ],
+   "risco": "Incentivar acusação leviana.",
+   "mitigacao": "Separa discordar, ofender e pedir ajuda."
+  }
+ ],
+ "omissoes_de_contexto": [
+  {
+   "item": "Davi e Saul, 'ungido do Senhor' (1 Samuel 24)",
+   "decisao": "ressalvar",
+   "justificativa": "Corte por tempo; está nas leituras do post, e Davi questiona Saul sem feri-lo."
+  }
+ ],
+ "cenas_hash": {
+  "S01": "04962255068e1c82",
+  "S02": "a0ed7b8968e8f816",
+  "S03": "75f7009885cb61f4",
+  "S04": "6936379bf6073371",
+  "S05": "18ee92497b645c8f",
+  "S06": "6da650903519351b",
+  "S07": "fa6e5bb00840e682",
+  "S08": "523f65a52818f96f",
+  "S09": "bdbd8242a2ef559d",
+  "S10": "e5358e29f7209e1f",
+  "S11": "135f780dae6fa00e",
+  "S12": "9e8d2a07e18562c4"
+ }
+}
