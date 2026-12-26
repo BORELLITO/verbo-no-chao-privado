@@ -10,15 +10,15 @@
  "timing": "whisper",
  "cta": [
   "Curta, compartilhe\\Ne inscreva-se no canal",
-  "Compartilhe com alguém\\Nque tem chorado."
+  "Compartilhe com quem\\Nprecisa ouvir isso."
  ],
  "posting": {
   "convite_redes": true,
   "hook": "Você tem chorado escondido, e ninguém percebeu?",
   "resumo": "Jesus chamou de bem-aventurados os que choram. Ele não disse que chorar é bom: prometeu consolo.",
-  "ponte": "O próprio Jesus chorou diante do túmulo de um amigo.",
+  "ponte": "O próprio Jesus chorou a caminho do túmulo de um amigo. Se está pesado demais, o CVV atende de graça, 24 horas, no 188.",
   "pergunta": "Quer deixar um amém por quem está chorando?",
-  "chamada": "Compartilhe com alguém que tem chorado.",
+  "chamada": "Compartilhe com quem precisa ouvir isso.",
   "hashtags": [
    "#doresdavida",
    "#mateus5",
@@ -110,10 +110,10 @@
   {
    "id": "S05",
    "block": "reflection",
-   "text": "Perto dele havia gente doente e sofrida, que vinha de longe.",
+   "text": "Cabe aqui quem chora pelo próprio pecado, e também quem chora de dor.",
    "visual": {
-    "meaning": "multidão que sofre",
-    "meaning_en": "multidão que sofre",
+    "meaning": "quem chora",
+    "meaning_en": "quem chora",
     "emotion": "",
     "mood": "mid",
     "queries": [],
@@ -125,7 +125,7 @@
   {
    "id": "S06",
    "block": "reflection",
-   "text": "A promessa é de consolo. Não é de que a dor some na hora.",
+   "text": "Jesus promete consolo. Não diz que a dor some na hora.",
    "visual": {
     "meaning": "consolo",
     "meaning_en": "consolo",
@@ -140,7 +140,7 @@
   {
    "id": "S07",
    "block": "application",
-   "text": "O próprio Jesus chorou diante do túmulo de um amigo.",
+   "text": "O próprio Jesus chorou a caminho do túmulo de um amigo.",
    "visual": {
     "meaning": "Jesus chora",
     "meaning_en": "Jesus chora",
@@ -155,7 +155,7 @@
   {
    "id": "S08",
    "block": "application",
-   "text": "Chorar não é falta de fé.",
+   "text": "Quem ama também chora.",
    "visual": {
     "meaning": "fé e lágrimas",
     "meaning_en": "fé e lágrimas",
@@ -170,7 +170,7 @@
   {
    "id": "S09",
    "block": "application",
-   "text": "Talvez o consolo ainda não tenha chegado aí. Isso não quer dizer que Deus esqueceu.",
+   "text": "Talvez o consolo ainda não tenha chegado aí. Isso não quer dizer que Deus esqueceu você.",
    "visual": {
     "meaning": "espera",
     "meaning_en": "espera",
@@ -200,7 +200,7 @@
   {
    "id": "S11",
    "block": "application",
-   "text": "Se o peso não passa, procure alguém de confiança ou um profissional.",
+   "text": "Se está pesado demais, fale com alguém de confiança ou um profissional de saúde.",
    "visual": {
     "meaning": "ajuda",
     "meaning_en": "ajuda",
@@ -228,5 +228,7 @@
    }
   }
  ],
- "audio_sha256": "PREENCHER"
+ "audio_sha256": "PREENCHER",
+ "music_page": "https://mixkit.co/free-stock-music/my-little-prince/",
+ "music_inicio": 43.0
 }
