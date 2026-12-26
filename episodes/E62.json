@@ -1,0 +1,244 @@
+{
+ "id": "E62",
+ "number": 26,
+ "title_lines": [
+  "Deus escreve",
+  "certo por",
+  "linhas tortas?"
+ ],
+ "reference": "Romanos 11:33",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "O que você ainda\\Nnão entende? Comente."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "“Deus escreve certo por linhas tortas” está na Bíblia?",
+  "resumo": "É um ditado popular, não um versículo. Em Romanos 11:33, Paulo fala dos caminhos de Deus, que passam do que a gente entende.",
+  "ponte": "José viveu isso: Deus transformou em bem o mal que os irmãos planejaram, e o mal continuou sendo mal. Leia Romanos 11:32-36, Gênesis 50:15-21 e Deuteronômio 32:4.",
+  "pergunta": "Que parte da sua vida você ainda não entende?",
+  "chamada": "Compartilhe com quem já ouviu essa frase.",
+  "hashtags": [
+   "#foradocontexto",
+   "#romanos11",
+   "#palavradedeus",
+   "#biblia"
+  ],
+  "emoji": "✍️"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e62_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E62.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Romanos 11:33",
+  "texto": "Ó profundidade da riqueza, tanto da sabedoria como do conhecimento de Deus! Quão insondáveis são os seus juízos, e quão inescrutáveis, os seus caminhos!",
+  "traducao": "ARA"
+ },
+ "cover_style": "quadro",
+ "cover_quadro": {
+  "kicker": "FORA DO CONTEXTO · EPISÓDIO 26",
+  "big": [
+   "DEUS ESCREVE",
+   "CERTO POR",
+   "LINHAS TORTAS?"
+  ],
+  "tagline": "O que o texto diz mesmo?"
+ },
+ "karaoke_color": "&H0066B3FF",
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Deus escreve certo por linhas tortas. Você já procurou isso na Bíblia?",
+   "visual": {
+    "meaning": "ditado",
+    "meaning_en": "ditado",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "É um ditado popular. Esse versículo não existe.",
+   "visual": {
+    "meaning": "não existe",
+    "meaning_en": "não existe",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Romanos onze, versículo trinta e três: Ó profundidade da riqueza, tanto da sabedoria como do conhecimento de Deus! Quão insondáveis são os seus juízos, e quão inescrutáveis, os seus caminhos!",
+   "visual": {
+    "meaning": "página",
+    "meaning_en": "página",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Paulo falava da misericórdia de Deus, e terminou louvando.",
+   "visual": {
+    "meaning": "Paulo louva",
+    "meaning_en": "Paulo louva",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Os caminhos de Deus passam do que a gente entende. Tortos, eles não são.",
+   "visual": {
+    "meaning": "caminhos de Deus",
+    "meaning_en": "caminhos de Deus",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Veja José. Os próprios irmãos o venderam.",
+   "visual": {
+    "meaning": "José vendido",
+    "meaning_en": "José vendido",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Anos depois, ele disse: Deus transformou em bem o mal que vocês planejaram.",
+   "visual": {
+    "meaning": "José perdoa",
+    "meaning_en": "José perdoa",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "O mal continuou sendo mal, e a culpa era dos irmãos.",
+   "visual": {
+    "meaning": "culpa dos irmãos",
+    "meaning_en": "culpa dos irmãos",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Por isso, o ditado não serve de desculpa para quem machuca.",
+   "visual": {
+    "meaning": "não é desculpa",
+    "meaning_en": "não é desculpa",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Nem para dizer a quem sofre que a dor foi boa.",
+   "visual": {
+    "meaning": "respeito à dor",
+    "meaning_en": "respeito à dor",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Você pode não entender o caminho e ainda confiar em Deus.",
+   "visual": {
+    "meaning": "confiar",
+    "meaning_en": "confiar",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Que parte da sua vida você ainda não entende?",
+   "visual": {
+    "meaning": "pergunta",
+    "meaning_en": "pergunta",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER",
+ "asr_pt_notation": true
+}
