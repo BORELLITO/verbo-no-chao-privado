@@ -41,3 +41,4 @@
 - Fila de montagens: nunca pôr outro `run/linha.json` enquanto uma montagem roda (o registro colide). Usar o botão da linha (workflow_dispatch).
 - v9 (2026-12-26): Seis montagens no mesmo estilo (mesa, julgamento, quebra-cabeca, mural, uma pintura so, dossie), sempre sorteadas; a mesa continua igual
 - v10 (2026-12-26): Acabamento: nas montagens de folhas a foto ja vem colada na pagina (no Dossie ela passava por cima da logo)
+- v11 (2026-12-26): Quebra-cabeca: a foto da abertura volta a chegar em pedacos (regressao da v10)

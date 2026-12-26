@@ -46,4 +46,14 @@ class Desenho(G.Fumaca):
         from tools.vnc_motor_previa import tempos
         for m in M[1:]:
             with self.subTest(m): self.rodar(P(m), tempos("E66")); self.capa(P(m), ler(R / "episodes/E66.json"))
+    def test_abertura_do_quebracabeca_chega_em_pedacos(self):   # regressao de 26/12: a foto nascia ja montada
+        import tempfile
+        from pathlib import Path
+        from unittest import mock
+        from motores.nucleo import render as N
+        from tools.vnc_motor_previa import tempos
+        p = P("quebracabeca"); d = Path(tempfile.mkdtemp())
+        with mock.patch.multiple("motores.nucleo.arte", mascara=G._mascara, _isnet_na_regiao=lambda *a: None): pg = N.Pagina(d, N.montar(p, lambda i: self.t / "o.jpg", d), tempos("E66"))
+        try: g = lambda t: pg.g.evaluate("t=>{quadro(t);return [...document.querySelectorAll('.ped>div')].map(x=>Math.abs(new DOMMatrix(getComputedStyle(x).transform).e))}", t); self.assertGreater(min(g(.01)), 60); self.assertLess(max(g(1.2)), 1)
+        finally: pg.fim()
 for n in [n for n in dir(G.Fumaca) if n.startswith("test_")]: setattr(Desenho, n, None)   # so herda as ferramentas, nao repete os testes
