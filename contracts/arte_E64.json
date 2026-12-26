@@ -1,0 +1,877 @@
+{
+ "episode": "E64",
+ "motor": "fora_mesa",
+ "paleta": "papel",
+ "quadro": "FORA DO CONTEXTO",
+ "versiculo": "Não toqueis nos meus ungidos, nem maltrateis os meus profetas.",
+ "frase_final": "NEM MALTRATEIS",
+ "variacao": {
+  "objeto_simbolo": "o púlpito e o livro aberto: no começo só um fala do alto; no fim uma jovem lê a Bíblia com as próprias mãos",
+  "abertura": "pregador de dedo erguido no púlpito, com o título; perto de 2 s ele sai e entram os rostos de quem ouve, com NO UNGIDO? circulado",
+  "transicao": "a mesa dá a volta por fora e vai fechando até o centro, como quem cerca uma pergunta",
+  "virada": "TOCAR É FERIR é circulado; em seguida Paulo corrige Pedro"
+ },
+ "estacoes": {
+  "A": [
+   0,
+   0
+  ],
+  "B": [
+   1,
+   0
+  ],
+  "C": [
+   2,
+   0
+  ],
+  "D": [
+   3,
+   0
+  ],
+  "E": [
+   3,
+   1
+  ],
+  "F": [
+   3,
+   2
+  ],
+  "G": [
+   2,
+   2
+  ],
+  "H": [
+   1,
+   2
+  ],
+  "I": [
+   0,
+   2
+  ],
+  "J": [
+   0,
+   1
+  ],
+  "K": [
+   1,
+   1
+  ],
+  "L": [
+   2,
+   1
+  ]
+ },
+ "capa": {
+  "top": "E64-pulpito"
+ },
+ "capa_motor": {
+  "x": 150,
+  "w": 780,
+  "y": 392,
+  "dx": [
+   0,
+   0,
+   0
+  ]
+ },
+ "obras": {
+  "E64-pulpito": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint_Bernardino_Preaching_from_a_Pulpit_MET_DT3612.jpg?width=3000",
+   "titulo": "São Bernardino prega no púlpito",
+   "autor": "Francesco di Giorgio",
+   "lic": "CC0",
+   "caixa": [
+    0.06,
+    0.05,
+    0.95,
+    0.72
+   ]
+  },
+  "E64-ouvintes": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucas_Cranach_d.%C3%84._-_Reformationsaltar%2C_St._Marien_zu_Wittenberg_-_Predella_-_Detail_links.jpg?width=3000",
+   "titulo": "Os que ouvem a pregação (detalhe)",
+   "autor": "Lucas Cranach e oficina",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.02,
+    0.98,
+    0.6
+   ]
+  },
+  "E64-cala": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_-_Portrait_of_an_Old_Man_in_a_Beret_-_DP143183.jpg?width=3000",
+   "titulo": "Velho de boina",
+   "autor": "seguidor de Rembrandt",
+   "lic": "Public domain",
+   "caixa": [
+    0.04,
+    0.08,
+    0.96,
+    0.8
+   ]
+  },
+  "E64-abraao": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraham_en_Isaak%2C_RP-P-OB-12.296.jpg?width=3000",
+   "titulo": "Abraão e Isaque (gravura)",
+   "autor": "Rembrandt",
+   "lic": "CC0",
+   "caixa": [
+    0.1,
+    0.2,
+    0.96,
+    0.76
+   ]
+  },
+  "E64-viagem": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reis_van_Jakob_naar_Egypte_Iacob_sur_ses_vieux_jours_quitte_sans_fascherie_pour_son_filz_Ioseph%2C_se_terre_et_sa_patrie_%28titel_op_object%29%2C_RP-P-OB-34.277.jpg?width=3000",
+   "titulo": "A viagem de Jacó (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.03,
+    0.12,
+    0.98,
+    0.94
+   ]
+  },
+  "E64-rei": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sara_wordt_teruggegeven_aan_Abraham_Sara_aan_Abraham_wedergegeven_%28titel_op_object%29%2C_RP-P-OB-66.267.jpg?width=3000",
+   "titulo": "Sara é devolvida a Abraão (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.1,
+    0.28,
+    0.92,
+    0.88
+   ]
+  },
+  "E64-conversa": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bondgenootschap_tussen_Abraham_en_Abimelech%2C_RP-P-1886-A-11034.jpg?width=3000",
+   "titulo": "Abraão questiona o rei Abimeleque (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.32,
+    0.12,
+    0.98,
+    0.88
+   ]
+  },
+  "E64-paulopedro": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paulus_en_Petrus%2C_RP-P-OB-32.237.jpg?width=3000",
+   "titulo": "Paulo e Pedro conversam (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.02,
+    0.04,
+    0.98,
+    0.66
+   ]
+  },
+  "E64-leitura": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bijbellezen_Rijksmuseum_SK-C-307.jpeg?width=3000",
+   "titulo": "A leitura da Bíblia",
+   "autor": "Eduard Pistorius",
+   "lic": "Public domain",
+   "caixa": [
+    0.24,
+    0.24,
+    0.95,
+    0.9
+   ]
+  },
+  "E64-fiel": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Heilige_Petrus_met_sleutels_S._Petrvs_%28titel_op_object%29_Christus%2C_Paulus_en_twaalf_apostelen_%28serietitel%29%2C_RP-P-BI-2512.jpg?width=3000",
+   "titulo": "O apóstolo Pedro (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.06,
+    0.04,
+    0.96,
+    0.84
+   ]
+  },
+  "E64-ouve": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Bloch%2C_To_koner%2C_der_taler_sammen%2C_1874%2C_0072NMK%2C_Nivaagaards_Malerisamling.jpg?width=3000",
+   "titulo": "Duas mulheres que conversam (1874)",
+   "autor": "Carl Bloch",
+   "lic": "CC0",
+   "caixa": [
+    0.16,
+    0.17,
+    0.86,
+    0.72
+   ]
+  },
+  "E64-moca": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elisabeth_Jerichau_Baumann_-_En_ung_bedende_kvinde_i_Hedebodragt_l%C3%A6ser_i_Biblen.png?width=3000",
+   "titulo": "Jovem lê a Bíblia junto à janela",
+   "autor": "Elisabeth Jerichau Baumann",
+   "lic": "Public domain",
+   "caixa": [
+    0.04,
+    0.06,
+    0.98,
+    0.72
+   ]
+  }
+ },
+ "cenas": {
+  "S01": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.1,
+     1.1
+    ],
+    "giro": 1,
+    "foco": [
+     {
+      "em": "S01",
+      "x": 540,
+      "y": 820,
+      "z": 1.0,
+      "dur": 0.75
+     },
+     {
+      "em": "S01:está-0.2",
+      "x": 540,
+      "y": 820,
+      "z": 1.04,
+      "dur": 3.0
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E64-pulpito",
+     "x": 150,
+     "y": 392,
+     "w": 780,
+     "rot": -1.0,
+     "em": "S01",
+     "de": "esq",
+     "sai": "S01:está-0.2"
+    },
+    {
+     "e": "tira",
+     "id": "a1",
+     "texto": "NÃO TOQUEIS",
+     "y": 776,
+     "em": "S01-0.5",
+     "rot": -1.2,
+     "fs": 84,
+     "sai": "S01:está-0.15",
+     "x": 55
+    },
+    {
+     "e": "tira",
+     "id": "a2",
+     "texto": "NOS UNGIDOS:",
+     "y": 876,
+     "em": "S01-0.5",
+     "rot": 1.2,
+     "fs": 84,
+     "sai": "S01:está-0.10",
+     "x": 79
+    },
+    {
+     "e": "tira",
+     "id": "a0",
+     "texto": "QUEM SÃO ELES?",
+     "y": 984,
+     "em": "S01+0.45",
+     "rot": -1.2,
+     "fs": 80,
+     "cor": "laranja",
+     "de": "dir",
+     "sai": "S01:está-0.02",
+     "som": 1.8,
+     "x": 26
+    },
+    {
+     "e": "foto",
+     "obra": "E64-ouvintes",
+     "x": 110,
+     "y": 396,
+     "w": 860,
+     "rot": 1.2,
+     "em": "S01:está-0.2",
+     "de": "dir",
+     "som": 2.6
+    },
+    {
+     "e": "tira",
+     "id": "a3",
+     "texto": "TOCANDO",
+     "y": 866,
+     "em": "S01:tocando-0.15",
+     "rot": 1.3,
+     "fs": 90,
+     "de": "esq",
+     "x": 193
+    },
+    {
+     "e": "tira",
+     "id": "a4",
+     "texto": "NO UNGIDO?",
+     "y": 982,
+     "em": "S01:ungido-0.3",
+     "rot": -1.2,
+     "fs": 94,
+     "cor": "laranja",
+     "de": "esq",
+     "x": 82
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "a4",
+     "em": "S01:ungido+0.25",
+     "dur": 0.35
+    }
+   ]
+  },
+  "S02": {
+   "estacao": "B",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E64-cala",
+     "x": 150,
+     "y": 392,
+     "w": 780,
+     "rot": 1.0,
+     "em": "S02-0.4",
+     "de": "cima"
+    },
+    {
+     "e": "tira",
+     "id": "b1",
+     "texto": "NÃO TOQUE",
+     "y": 866,
+     "em": "S02:toque-0.35",
+     "rot": -1.2,
+     "fs": 94,
+     "de": "esq",
+     "x": 61
+    },
+    {
+     "e": "tira",
+     "id": "b2",
+     "texto": "E SE CALA",
+     "y": 979,
+     "em": "S02:cala-0.3",
+     "rot": 1.2,
+     "fs": 96,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 193
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "b2",
+     "em": "S02:medo-0.1",
+     "dur": 0.35
+    }
+   ]
+  },
+  "S03": {
+   "estacao": "C",
+   "camera": {
+    "zoom": [
+     0.98,
+     1.05
+    ],
+    "giro": 0.8
+   },
+   "elementos": [
+    {
+     "e": "pagina",
+     "cena": "S03",
+     "apos": 6,
+     "ref": "SALMO 105:15",
+     "ref_em": "S03:versículo",
+     "linhas": [
+      2,
+      3,
+      2,
+      3
+     ],
+     "marca": [
+      2,
+      5
+     ],
+     "marca_em": "S03:ungidos-0.4",
+     "y": 336,
+     "alt": 900,
+     "fs": 78,
+     "em": "S03-0.4",
+     "de": "cima"
+    }
+   ]
+  },
+  "S04": {
+   "estacao": "D",
+   "camera": {
+    "zoom": [
+     1.05,
+     0.99
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E64-abraao",
+     "x": 120,
+     "y": 396,
+     "w": 840,
+     "rot": 1.1,
+     "em": "S04-0.4",
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "d1",
+     "texto": "ABRAÃO, ISAQUE",
+     "y": 866,
+     "em": "S04:abraão-0.2",
+     "rot": -1.2,
+     "fs": 81,
+     "de": "esq",
+     "x": 27
+    },
+    {
+     "e": "tira",
+     "id": "d2",
+     "texto": "E JACÓ",
+     "y": 977,
+     "em": "S04:jacó-0.3",
+     "rot": 1.2,
+     "fs": 98,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 252
+    }
+   ]
+  },
+  "S05": {
+   "estacao": "E",
+   "camera": {
+    "zoom": [
+     0.98,
+     1.05
+    ],
+    "giro": 1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E64-viagem",
+     "x": 100,
+     "y": 396,
+     "w": 880,
+     "rot": -1.0,
+     "em": "S05-0.4",
+     "de": "cima"
+    },
+    {
+     "e": "tira",
+     "id": "e1",
+     "texto": "POUCOS",
+     "y": 866,
+     "em": "S05:poucos-0.2",
+     "rot": -1.2,
+     "fs": 98,
+     "de": "esq",
+     "x": 182
+    },
+    {
+     "e": "tira",
+     "id": "e2",
+     "texto": "ESTRANGEIROS",
+     "y": 988,
+     "em": "S05:estrangeiros-0.25",
+     "rot": 1.2,
+     "fs": 89,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 23
+    }
+   ]
+  },
+  "S06": {
+   "estacao": "F",
+   "camera": {
+    "zoom": [
+     1.04,
+     0.98
+    ],
+    "giro": -0.9
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E64-rei",
+     "x": 130,
+     "y": 396,
+     "w": 820,
+     "rot": 1.0,
+     "em": "S06-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "f1",
+     "texto": "O AVISO",
+     "y": 866,
+     "em": "S06:aviso-0.2",
+     "rot": -1.2,
+     "fs": 96,
+     "de": "esq",
+     "x": 277
+    },
+    {
+     "e": "tira",
+     "id": "f2",
+     "texto": "ERA PARA REIS",
+     "y": 987,
+     "em": "S06:reis-0.4",
+     "rot": 1.2,
+     "fs": 90,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 32
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "f2",
+     "em": "S06:podiam",
+     "dur": 0.4
+    }
+   ]
+  },
+  "S07": {
+   "estacao": "G",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "giro": 1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E64-conversa",
+     "x": 100,
+     "y": 396,
+     "w": 880,
+     "rot": -1.1,
+     "em": "S07-0.4",
+     "de": "baixo"
+    },
+    {
+     "e": "tira",
+     "id": "g1",
+     "texto": "TOCAR É FERIR",
+     "y": 866,
+     "em": "S07:é-0.1",
+     "rot": -1.2,
+     "fs": 88,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 45
+    },
+    {
+     "e": "tira",
+     "id": "g2",
+     "texto": "NÃO É PERGUNTA",
+     "y": 990,
+     "em": "S07:não-0.2",
+     "rot": 1.2,
+     "fs": 79,
+     "de": "esq",
+     "x": 24
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "g1",
+     "em": "S07:mal",
+     "dur": 0.4
+    }
+   ]
+  },
+  "S08": {
+   "estacao": "H",
+   "camera": {
+    "zoom": [
+     1.05,
+     0.99
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E64-paulopedro",
+     "x": 100,
+     "y": 396,
+     "w": 880,
+     "rot": 1.0,
+     "em": "S08-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "h1",
+     "texto": "PAULO CORRIGIU",
+     "y": 866,
+     "em": "S08:paulo-0.2",
+     "rot": -1.2,
+     "fs": 81,
+     "de": "esq",
+     "x": 25
+    },
+    {
+     "e": "tira",
+     "id": "h2",
+     "texto": "PEDRO",
+     "y": 977,
+     "em": "S08:pedro-0.25",
+     "rot": 1.2,
+     "fs": 98,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 326
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "h2",
+     "em": "S08:frente",
+     "dur": 0.4
+    }
+   ]
+  },
+  "S09": {
+   "estacao": "I",
+   "camera": {
+    "zoom": [
+     0.98,
+     1.05
+    ],
+    "giro": 0.9
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E64-leitura",
+     "x": 100,
+     "y": 396,
+     "w": 880,
+     "rot": -1.0,
+     "em": "S09-0.4",
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "i1",
+     "texto": "CONFERIA",
+     "y": 820,
+     "em": "S09:conferia-0.3",
+     "rot": -1.2,
+     "fs": 96,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 114
+    },
+    {
+     "e": "tira",
+     "id": "i2",
+     "texto": "NAS ESCRITURAS",
+     "y": 940,
+     "em": "S09:escrituras-0.35",
+     "rot": 1.2,
+     "fs": 79,
+     "de": "esq",
+     "x": 29
+    }
+   ]
+  },
+  "S10": {
+   "estacao": "J",
+   "camera": {
+    "zoom": [
+     1.04,
+     0.98
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E64-fiel",
+     "x": 170,
+     "y": 394,
+     "w": 740,
+     "rot": 1.1,
+     "em": "S10-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "j1",
+     "texto": "MERECE HONRA",
+     "y": 866,
+     "em": "S10:merece-0.2",
+     "rot": -1.2,
+     "fs": 86,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 28
+    },
+    {
+     "e": "tira",
+     "id": "j2",
+     "texto": "OFENDER",
+     "y": 977,
+     "em": "S10:ofender-0.35",
+     "rot": 1.2,
+     "fs": 98,
+     "de": "esq",
+     "x": 87
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": "j2",
+     "em": "S10:ofender+0.35",
+     "dur": 0.35
+    }
+   ]
+  },
+  "S11": {
+   "estacao": "K",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "giro": 1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E64-ouve",
+     "x": 140,
+     "y": 396,
+     "w": 800,
+     "rot": 1.0,
+     "em": "S11-0.4",
+     "de": "baixo"
+    },
+    {
+     "e": "tira",
+     "id": "k1",
+     "texto": "PODE FALAR",
+     "y": 866,
+     "em": "S11:pode-0.2",
+     "rot": -1.2,
+     "fs": 94,
+     "de": "esq",
+     "x": 123
+    },
+    {
+     "e": "tira",
+     "id": "k2",
+     "texto": "E PROCURAR AJUDA",
+     "y": 990,
+     "em": "S11:procurar-0.25",
+     "rot": 1.2,
+     "fs": 68,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 27
+    }
+   ]
+  },
+  "S12": {
+   "estacao": "L",
+   "camera": {
+    "zoom": [
+     1.04,
+     0.99
+    ],
+    "giro": -0.8
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E64-moca",
+     "x": 130,
+     "y": 396,
+     "w": 820,
+     "rot": -1.0,
+     "em": "S12-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "etiqueta",
+     "texto": "SALMO 105:15",
+     "x": 150,
+     "y": 800,
+     "em": "S12:pergunta"
+    },
+    {
+     "e": "tira",
+     "id": "l1",
+     "texto": "NEM MALTRATEIS",
+     "y": 978,
+     "em": "S12:tem-0.1",
+     "rot": -1.2,
+     "fs": 79,
+     "de": "esq",
+     "som": 1.6,
+     "cor": "laranja",
+     "x": 26
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "l1",
+     "em": "S12:medo",
+     "dur": 0.5
+    }
+   ]
+  }
+ }
+}

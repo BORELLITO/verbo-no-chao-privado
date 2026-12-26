@@ -1,0 +1,858 @@
+{
+ "episode": "E63",
+ "motor": "fora_mesa",
+ "paleta": "ameixa",
+ "quadro": "FORA DO CONTEXTO",
+ "versiculo": "Nu saí do ventre de minha mãe e nu voltarei; o Senhor o deu e o Senhor o tomou; bendito seja o nome do Senhor!",
+ "frase_final": "O NOME DO SENHOR",
+ "variacao": {
+  "objeto_simbolo": "a cadeira vazia: no começo ela está sozinha no quarto com sol; no fim há um banco com alguém ao lado",
+  "abertura": "mulher que chora, com o título; perto de 2 s ela sai e entra a cadeira vazia, com DEUS TIROU? circulado",
+  "transicao": "a mesa cai em terra como Jó e só depois sobe devagar, em degraus, até a altura do começo",
+  "virada": "A CULPA ERA DELE é riscada; a frase vira oração, e não ordem"
+ },
+ "estacoes": {
+  "A": [
+   0,
+   0
+  ],
+  "B": [
+   0,
+   1
+  ],
+  "C": [
+   0,
+   2
+  ],
+  "D": [
+   1,
+   2
+  ],
+  "E": [
+   1,
+   3
+  ],
+  "F": [
+   2,
+   3
+  ],
+  "G": [
+   3,
+   3
+  ],
+  "H": [
+   3,
+   2
+  ],
+  "I": [
+   4,
+   2
+  ],
+  "J": [
+   4,
+   1
+  ],
+  "K": [
+   5,
+   1
+  ],
+  "L": [
+   5,
+   0
+  ]
+ },
+ "capa": {
+  "top": "E63-chora"
+ },
+ "capa_motor": {
+  "x": 150,
+  "w": 780,
+  "y": 392,
+  "dx": [
+   0,
+   0,
+   0
+  ]
+ },
+ "obras": {
+  "E63-chora": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A_weeping_woman%2C_Rembrandt_van_Rijn%2C_c._1644%2C_Detroit_Institute_of_Arts.jpg?width=3000",
+   "titulo": "Mulher que chora (cerca de 1644)",
+   "autor": "Rembrandt (atribuição)",
+   "lic": "Public domain",
+   "caixa": [
+    0.03,
+    0.03,
+    0.97,
+    0.72
+   ]
+  },
+  "E63-cadeira": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter_Ilsted_-_Solskinsinteri%C3%B8r_-_1920.png?width=3000",
+   "titulo": "Interior com sol e cadeira vazia (1920)",
+   "autor": "Peter Ilsted",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.2,
+    0.98,
+    0.98
+   ]
+  },
+  "E63-viuva": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Widow_of_a_Painter_by_Kate_Bisschop-Swift_Rijksmuseum_Amsterdam_SK-A-1802.jpg?width=3000",
+   "titulo": "A viúva do pintor",
+   "autor": "Kate Bisschop-Swift",
+   "lic": "Public domain",
+   "caixa": [
+    0.25,
+    0.08,
+    0.98,
+    0.68
+   ]
+  },
+  "E63-noticia": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Job_ontvangt_slecht_nieuws_van_een_boodschapper_en_Job_op_de_mesthoop%2C_RP-P-1933-38.jpg?width=3000",
+   "titulo": "Jó recebe a notícia (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.18,
+    0.15,
+    0.788,
+    0.437
+   ]
+  },
+  "E63-adorou": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%A9on_Bonnat_-_Job.jpg?width=3000",
+   "titulo": "Jó olha para o céu",
+   "autor": "Léon Bonnat",
+   "lic": "Public domain",
+   "caixa": [
+    0.27,
+    0.12,
+    0.8,
+    0.46
+   ]
+  },
+  "E63-fe": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_van_Rijn_-_Study_of_an_Old_Man_in_Profile_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Velho de perfil",
+   "autor": "Rembrandt",
+   "lic": "Public domain",
+   "caixa": [
+    0.04,
+    0.1,
+    0.96,
+    0.82
+   ]
+  },
+  "E63-amigos": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sebald_Beham%2C_Job_Conversing_with_His_Friends%2C_1547%2C_NGA_4385.jpg?width=3000",
+   "titulo": "Jó sentado com os amigos (1547)",
+   "autor": "Sebald Beham",
+   "lic": "CC0",
+   "caixa": [
+    0.03,
+    0.12,
+    0.97,
+    0.74
+   ]
+  },
+  "E63-lamento": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giulia_Lama_-_Eliphaz%2C_Bildad_and_Zophar_consoling_Job_191N10007_B2D4F.jpg?width=3000",
+   "titulo": "Jó e os amigos",
+   "autor": "Giulia Lama",
+   "lic": "Public domain",
+   "caixa": [
+    0.12,
+    0.1,
+    0.92,
+    0.66
+   ]
+  },
+  "E63-culpa": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Job_Reproved_by_His_Friends_MET_DP-12235-040.jpg?width=3000",
+   "titulo": "Jó repreendido pelos amigos (gravura)",
+   "autor": "James Barry",
+   "lic": "CC0",
+   "caixa": [
+    0.115,
+    0.075,
+    0.92,
+    0.72
+   ]
+  },
+  "E63-veu": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anders_Zorn-The_Widow.jpg?width=3000",
+   "titulo": "A viúva (desenho)",
+   "autor": "Anders Zorn",
+   "lic": "Public domain",
+   "caixa": [
+    0.12,
+    0.04,
+    0.86,
+    0.6
+   ]
+  },
+  "E63-vizinhas": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A_Village_Funeral_in_Brittany%2C_Charles_Sprague_Pearce%2C_1891_-_Danforth_Museum_-_Framingham%2C_MA_-_DSC00331.JPG?width=3000",
+   "titulo": "Funeral numa aldeia da Bretanha (1891)",
+   "autor": "Charles Sprague Pearce",
+   "lic": "Public domain",
+   "caixa": [
+    0.24,
+    0.2,
+    0.975,
+    0.9
+   ]
+  },
+  "E63-companhia": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/H._A._Brendekilde_-_Mens_du_l%C3%A6ser_avisen_nyheder_%281912%29.jpg?width=3000",
+   "titulo": "Enquanto você lê o jornal (1912)",
+   "autor": "H. A. Brendekilde",
+   "lic": "Public domain",
+   "caixa": [
+    0.18,
+    0.1,
+    0.99,
+    0.96
+   ]
+  }
+ },
+ "cenas": {
+  "S01": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.1,
+     1.1
+    ],
+    "giro": 1,
+    "foco": [
+     {
+      "em": "S01",
+      "x": 540,
+      "y": 820,
+      "z": 1.0,
+      "dur": 0.75
+     },
+     {
+      "em": "S01:deu-0.35",
+      "x": 540,
+      "y": 820,
+      "z": 1.04,
+      "dur": 3.0
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E63-chora",
+     "x": 150,
+     "y": 392,
+     "w": 780,
+     "rot": -1.0,
+     "em": "S01",
+     "de": "esq",
+     "sai": "S01:deu-0.35"
+    },
+    {
+     "e": "tira",
+     "id": "a1",
+     "texto": "DEUS DEU,",
+     "y": 776,
+     "em": "S01-0.5",
+     "rot": -1.2,
+     "fs": 86,
+     "sai": "S01:deu-0.30",
+     "x": 89
+    },
+    {
+     "e": "tira",
+     "id": "a2",
+     "texto": "DEUS TIROU:",
+     "y": 876,
+     "em": "S01-0.5",
+     "rot": 1.2,
+     "fs": 86,
+     "sai": "S01:deu-0.25",
+     "x": 121
+    },
+    {
+     "e": "tira",
+     "id": "a0",
+     "texto": "CALA O LUTO?",
+     "y": 984,
+     "em": "S01+0.45",
+     "rot": -1.2,
+     "fs": 86,
+     "cor": "laranja",
+     "de": "dir",
+     "sai": "S01:deu-0.17",
+     "som": 1.8,
+     "x": 59
+    },
+    {
+     "e": "foto",
+     "obra": "E63-cadeira",
+     "x": 120,
+     "y": 396,
+     "w": 840,
+     "rot": 1.2,
+     "em": "S01:deu-0.35",
+     "de": "dir",
+     "som": 2.6
+    },
+    {
+     "e": "tira",
+     "id": "a3",
+     "texto": "DEUS DEU,",
+     "y": 866,
+     "em": "S01:deu-0.1",
+     "rot": 1.3,
+     "fs": 90,
+     "de": "esq",
+     "x": 168
+    },
+    {
+     "e": "tira",
+     "id": "a4",
+     "texto": "DEUS TIROU?",
+     "y": 982,
+     "em": "S01:tirou-0.2",
+     "rot": -1.2,
+     "fs": 94,
+     "cor": "laranja",
+     "de": "esq",
+     "x": 63
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "a4",
+     "em": "S01:tirou+0.3",
+     "dur": 0.35
+    }
+   ]
+  },
+  "S02": {
+   "estacao": "B",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E63-viuva",
+     "x": 140,
+     "y": 392,
+     "w": 800,
+     "rot": 1.0,
+     "em": "S02-0.4",
+     "de": "cima"
+    },
+    {
+     "e": "tira",
+     "id": "b1",
+     "texto": "QUER CONSOLAR",
+     "y": 866,
+     "em": "S02:consolar-0.3",
+     "rot": -1.2,
+     "fs": 80,
+     "de": "esq",
+     "x": 25
+    },
+    {
+     "e": "tira",
+     "id": "b2",
+     "texto": "NÃO CHORE",
+     "y": 979,
+     "em": "S02:não-0.2",
+     "rot": 1.2,
+     "fs": 96,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 129
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "b2",
+     "em": "S02:chore+0.1",
+     "dur": 0.35
+    }
+   ]
+  },
+  "S03": {
+   "estacao": "C",
+   "camera": {
+    "zoom": [
+     0.98,
+     1.05
+    ],
+    "giro": 0.8
+   },
+   "elementos": [
+    {
+     "e": "pagina",
+     "cena": "S03",
+     "apos": 6,
+     "ref": "JÓ 1:21",
+     "ref_em": "S03:versículo",
+     "linhas": [
+      4,
+      5,
+      3,
+      5,
+      3,
+      3,
+      2
+     ],
+     "marca": [
+      10,
+      18
+     ],
+     "marca_em": "S03:deu-0.5",
+     "y": 336,
+     "alt": 900,
+     "fs": 72,
+     "em": "S03-0.4",
+     "de": "cima"
+    }
+   ]
+  },
+  "S04": {
+   "estacao": "D",
+   "camera": {
+    "zoom": [
+     1.05,
+     0.99
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E63-noticia",
+     "x": 100,
+     "y": 396,
+     "w": 880,
+     "rot": 1.1,
+     "em": "S04-0.4",
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "d1",
+     "texto": "NO DIA EM QUE",
+     "y": 866,
+     "em": "S04:dia-0.3",
+     "rot": -1.2,
+     "fs": 86,
+     "de": "esq",
+     "x": 41
+    },
+    {
+     "e": "tira",
+     "id": "d2",
+     "texto": "PERDEU OS FILHOS",
+     "y": 990,
+     "em": "S04:perdeu-0.2",
+     "rot": 1.2,
+     "fs": 72,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 28
+    }
+   ]
+  },
+  "S05": {
+   "estacao": "E",
+   "camera": {
+    "zoom": [
+     0.98,
+     1.05
+    ],
+    "giro": 1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E63-adorou",
+     "x": 120,
+     "y": 396,
+     "w": 840,
+     "rot": -1.0,
+     "em": "S05-0.4",
+     "de": "cima"
+    },
+    {
+     "e": "tira",
+     "id": "e1",
+     "texto": "CAIU EM TERRA",
+     "y": 866,
+     "em": "S05:caiu-0.2",
+     "rot": -1.2,
+     "fs": 88,
+     "de": "esq",
+     "x": 27
+    },
+    {
+     "e": "tira",
+     "id": "e2",
+     "texto": "E ADOROU",
+     "y": 979,
+     "em": "S05:adorou-0.3",
+     "rot": 1.2,
+     "fs": 96,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 77
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "e2",
+     "em": "S05:adorou+0.3",
+     "dur": 0.4
+    }
+   ]
+  },
+  "S06": {
+   "estacao": "F",
+   "camera": {
+    "zoom": [
+     1.04,
+     0.98
+    ],
+    "giro": -0.9
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E63-fe",
+     "x": 160,
+     "y": 394,
+     "w": 760,
+     "rot": 1.0,
+     "em": "S06-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "f1",
+     "texto": "DOR E FÉ",
+     "y": 866,
+     "em": "S06:dor-0.2",
+     "rot": -1.2,
+     "fs": 98,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 232
+    },
+    {
+     "e": "tira",
+     "id": "f2",
+     "texto": "NO MESMO HOMEM",
+     "y": 990,
+     "em": "S06:mesmo-0.25",
+     "rot": 1.2,
+     "fs": 73,
+     "de": "esq",
+     "x": 24
+    }
+   ]
+  },
+  "S07": {
+   "estacao": "G",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "giro": 1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E63-amigos",
+     "x": 100,
+     "y": 396,
+     "w": 880,
+     "rot": -1.1,
+     "em": "S07-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "g1",
+     "texto": "SETE DIAS",
+     "y": 820,
+     "em": "S07:sete-0.2",
+     "rot": -1.2,
+     "fs": 92,
+     "de": "esq",
+     "x": 169
+    },
+    {
+     "e": "tira",
+     "id": "g2",
+     "texto": "EM SILÊNCIO",
+     "y": 940,
+     "em": "S07:silêncio-0.35",
+     "rot": 1.2,
+     "fs": 94,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 73
+    }
+   ]
+  },
+  "S08": {
+   "estacao": "H",
+   "camera": {
+    "zoom": [
+     1.05,
+     0.99
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E63-lamento",
+     "x": 100,
+     "y": 396,
+     "w": 880,
+     "rot": 1.0,
+     "em": "S08-0.4",
+     "de": "baixo"
+    },
+    {
+     "e": "tira",
+     "id": "h1",
+     "texto": "JÓ LAMENTOU",
+     "y": 950,
+     "em": "S08:lamentou-0.3",
+     "rot": -1.2,
+     "fs": 92,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 32
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "h1",
+     "em": "S08:muito",
+     "dur": 0.4
+    }
+   ]
+  },
+  "S09": {
+   "estacao": "I",
+   "camera": {
+    "zoom": [
+     0.98,
+     1.05
+    ],
+    "giro": 0.9
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E63-culpa",
+     "x": 100,
+     "y": 396,
+     "w": 880,
+     "rot": -1.0,
+     "em": "S09-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "i1",
+     "texto": "A CULPA ERA DELE",
+     "y": 880,
+     "em": "S09:culpa-0.3",
+     "rot": -1.2,
+     "fs": 74,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 27
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": "i1",
+     "em": "S09:dele",
+     "dur": 0.4
+    }
+   ]
+  },
+  "S10": {
+   "estacao": "J",
+   "camera": {
+    "zoom": [
+     1.04,
+     0.98
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E63-veu",
+     "x": 170,
+     "y": 394,
+     "w": 740,
+     "rot": 1.1,
+     "em": "S10-0.4",
+     "de": "cima"
+    },
+    {
+     "e": "tira",
+     "id": "j1",
+     "texto": "É ORAÇÃO",
+     "y": 866,
+     "em": "S10:oração-0.3",
+     "rot": -1.2,
+     "fs": 94,
+     "de": "esq",
+     "x": 116
+    },
+    {
+     "e": "tira",
+     "id": "j2",
+     "texto": "NÃO É ORDEM",
+     "y": 984,
+     "em": "S10:não-0.15",
+     "rot": 1.2,
+     "fs": 92,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 61
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "j1",
+     "em": "S10:sofre",
+     "dur": 0.4
+    }
+   ]
+  },
+  "S11": {
+   "estacao": "K",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "giro": 1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E63-vizinhas",
+     "x": 100,
+     "y": 396,
+     "w": 880,
+     "rot": 1.0,
+     "em": "S11-0.4",
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "k1",
+     "texto": "SENTAR AO LADO",
+     "y": 820,
+     "em": "S11:sentar-0.2",
+     "rot": -1.2,
+     "fs": 80,
+     "de": "esq",
+     "x": 26
+    },
+    {
+     "e": "tira",
+     "id": "k2",
+     "texto": "E FICAR",
+     "y": 940,
+     "em": "S11:ficar-0.3",
+     "rot": 1.2,
+     "fs": 96,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 111
+    }
+   ]
+  },
+  "S12": {
+   "estacao": "L",
+   "camera": {
+    "zoom": [
+     1.04,
+     0.99
+    ],
+    "giro": -0.8
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E63-companhia",
+     "x": 100,
+     "y": 396,
+     "w": 880,
+     "rot": -1.0,
+     "em": "S12-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "etiqueta",
+     "texto": "JÓ 1:21",
+     "x": 150,
+     "y": 800,
+     "em": "S12:companhia"
+    },
+    {
+     "e": "tira",
+     "id": "l1",
+     "texto": "O NOME DO SENHOR",
+     "y": 978,
+     "em": "S12:não-0.1",
+     "rot": -1.2,
+     "fs": 68,
+     "de": "esq",
+     "som": 1.6,
+     "cor": "laranja",
+     "x": 30
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "l1",
+     "em": "S12:explicação",
+     "dur": 0.5
+    }
+   ]
+  }
+ }
+}
