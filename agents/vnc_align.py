@@ -309,7 +309,8 @@ def ouvir_buracos(words, audio_path, duration, minimo=2, escuta=None):
             if len(ok) > len(melhor): melhor = ok
             if len(melhor) == len(r): break
         for i, g in melhor:
-            words[i]["start"], words[i]["end"], words[i]["alignment"] = round(t0 + g["start"], 3), round(min(duration, t0 + g["end"]), 3), "EXACT_TRECHO"; n += 1
+            piso = words[r[0] - 1]["end"] if r[0] else 0.0; teto = words[r[-1] + 1]["start"] if r[-1] + 1 < len(words) else duration   # nunca invade a vizinha ja reconhecida
+            ini = min(max(piso, t0 + g["start"]), max(piso, teto - .04)); words[i]["start"], words[i]["end"], words[i]["alignment"] = round(ini, 3), round(max(ini, min(teto, t0 + g["end"])), 3), "EXACT_TRECHO"; n += 1
     return words, {"ouvidas_no_trecho": n}
 
 

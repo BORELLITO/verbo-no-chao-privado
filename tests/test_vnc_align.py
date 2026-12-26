@@ -209,3 +209,5 @@ def test_ouvir_buracos_so_preenche_o_que_foi_ouvido():
     vers = lambda: [w("um:", 0, 1), w("Nu"), w("saí"), w("do"), w("ventre"), w("de", 3, 3.2)]
     ws, m = A.ouvir_buracos(vers(), None, 5, escuta=som("No saído vem tris...")); assert m["ouvidas_no_trecho"] == 4 and ws[1]["start"] < ws[2]["start"] < ws[4]["start"] < 3   # mesmo som, outra separacao
     ws, m = A.ouvir_buracos(vers(), None, 5, escuta=som("nossa saúde")); assert m["ouvidas_no_trecho"] == 0 and ws[1]["start"] is None   # som diferente continua reprovando
+    longe = lambda t0, t1, m: [{"text": x, "key": A.norm(x), "start": a, "end": a + .9} for x, a in (("No", 1.0), ("saído", 1.3), ("ventre", 1.9))]
+    ws, m = A.ouvir_buracos(vers(), None, 5, escuta=longe); assert ws[4]["end"] <= 3 and all(x["start"] <= x["end"] for x in ws) and ws[1]["start"] <= ws[2]["start"] <= ws[4]["start"]   # nao invade a palavra seguinte
