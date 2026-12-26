@@ -1,23 +1,4 @@
 {
- "episodio": "E63",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "dono 26/12 13:36: fazer ate o FORA 30 (DEUS DEU, DEUS TIROU: CALA O LUTO?)",
-  "quando": "2026-12-26T16:39Z",
-  "tema_informado": true
- },
- "motor": "fora_mesa",
- "cadastro": {
-  "quadro": "FORA",
-  "numero": 27,
-  "titulo": "DEUS DEU, DEUS TIROU: CALA O LUTO?",
-  "referencia": "Jó 1:21",
-  "nota": "Jó disse isso no próprio luto; não é resposta pronta para quem chora",
-  "atmosferas": [
-   "drama"
-  ],
-  "familiaridade": "HIPÓTESE editorial, sem métrica"
- },
  "cor": {
   "paleta": "ameixa",
   "hex": "#4E2A58",
@@ -36,7 +17,59 @@
   "justificativa": "Escuro nobre: rei, poder, julgamento.",
   "versao": 1
  },
- "tentativas": 0,
+ "cadastro": {
+  "quadro": "FORA",
+  "numero": 27,
+  "titulo": "DEUS DEU, DEUS TIROU: CALA O LUTO?",
+  "referencia": "Jó 1:21",
+  "nota": "Jó disse isso no próprio luto; não é resposta pronta para quem chora",
+  "atmosferas": [
+   "drama"
+  ],
+  "familiaridade": "HIPÓTESE editorial, sem métrica"
+ },
+ "solicitacao": {
+  "id": "dono 26/12 13:36: fazer ate o FORA 30 (DEUS DEU, DEUS TIROU: CALA O LUTO?)",
+  "quando": "2026-12-26T16:39Z",
+  "tema_informado": true
+ },
+ "episodio": "E63",
+ "nome": "FORA DO CONTEXTO 27 — DEUS DEU, DEUS TIROU: CALA O LUTO?",
+ "estado": "PAROU_NA_CONFERENCIA",
+ "parou_em": "PAROU_NA_CONFERENCIA",
+ "motivos": [
+  "o video reprovou na conferencia: ler conferencia.txt"
+ ],
+ "tentativas": 1,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "51987969978",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "527d461c8ae53dcfebc0bcd2d10a856373c6cbc2f1c1aa422b38512f943fb306",
+  "voz": "b4825a7b137d7c64ece5b3acebbd72864e526d353528cdf9b28d194468c56577",
+  "plano": "183c7c89c7a84cfce08428226512bdcf7f246f55847310ce79e31c14b09a738c",
+  "capa": "9b4502d08234bc97628e9a0e2422079d0b3a798e6032314197fa357804fd808c"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "fora_mesa": 8,
+  "commit": "1d6a4516c9b9"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "51987969978",
+   "quando": "2026-12-26T18:24Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "51987969978",
+   "quando": "2026-12-26T18:24Z"
+  }
+ },
+ "quando": "2026-12-26T18:24Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
