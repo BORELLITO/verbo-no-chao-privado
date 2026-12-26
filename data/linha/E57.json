@@ -1,0 +1,44 @@
+{
+ "episodio": "E57",
+ "nome": "DORES DA VIDA 26 — BEM-AVENTURADOS OS QUE CHORAM",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
+ "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "51873520898",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "5ec6d1c2d2e203a0d31c6559201a0b0a72e3371ef37fef82b55cf858824ed0ba",
+  "voz": "588bbdb37545200a0dfd79a4e82d6992ba488f40776935d74e9710412d71bab6",
+  "plano": "6bd954e1ca138930bef5c791c8618d8347299966e3c0a88d151f3393b893cdec",
+  "capa": "a1665171aa03afa75a4697e89ac344abfb7482179c07137b9a30e455f3dc2796"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "dores_luz": 13,
+  "commit": "00568872f827"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "51873520898",
+   "quando": "2026-12-26T01:09Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "51873520898",
+   "quando": "2026-12-26T01:09Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "51873520898",
+   "quando": "2026-12-26T01:09Z"
+  }
+ },
+ "quando": "2026-12-26T01:09Z",
+ "dono_aprovou": false,
+ "drive": null,
+ "historico": []
+}
