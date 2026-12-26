@@ -1,0 +1,41 @@
+{
+ "episodio": "E64",
+ "estado": "EM_CRIACAO",
+ "solicitacao": {
+  "id": "dono 26/12 13:36: fazer ate o FORA 30 (NÃO TOQUEIS NOS UNGIDOS: QUEM SÃO ELES?)",
+  "quando": "2026-12-26T18:12Z",
+  "tema_informado": true
+ },
+ "motor": "fora_mesa",
+ "cadastro": {
+  "quadro": "FORA",
+  "numero": 28,
+  "titulo": "NÃO TOQUEIS NOS UNGIDOS: QUEM SÃO ELES?",
+  "referencia": "Salmos 105:15",
+  "nota": "o salmo fala dos patriarcas e o aviso era para reis; não proíbe perguntar",
+  "atmosferas": [
+   "investigacao"
+  ],
+  "familiaridade": "HIPÓTESE editorial, sem métrica"
+ },
+ "cor": {
+  "paleta": "papel",
+  "hex": "#ECE8DE",
+  "atmosferas": [
+   "investigacao"
+  ],
+  "candidatas": [
+   "areia",
+   "papel"
+  ],
+  "ultimas": [
+   "ameixa",
+   "cafe"
+  ],
+  "justificativa": "Neutro de documento antigo; as pecas falam sozinhas.",
+  "versao": 1
+ },
+ "tentativas": 0,
+ "dono_aprovou": false,
+ "historico": []
+}
