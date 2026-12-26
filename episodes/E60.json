@@ -1,0 +1,246 @@
+{
+ "id": "E60",
+ "number": 25,
+ "title_lines": [
+  "A carne",
+  "é fraca: é",
+  "desculpa?"
+ ],
+ "reference": "Mateus 26:41",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Em que você precisa\\Nvigiar hoje? Comente."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "“A carne é fraca” é desculpa ou é aviso?",
+  "resumo": "Muita gente usa Mateus 26:41 para encerrar o assunto. Mas o versículo começa com vigiai e orai.",
+  "ponte": "Jesus disse isso no Getsêmani, na noite em que os discípulos dormiram e Pedro o negou. Leia Mateus 26:36-46 e 69-75, e João 21:15-19.",
+  "pergunta": "Em que você precisa vigiar hoje?",
+  "chamada": "Compartilhe com quem quer recomeçar.",
+  "hashtags": [
+   "#foradocontexto",
+   "#mateus26",
+   "#palavradedeus",
+   "#biblia"
+  ],
+  "emoji": "🌙"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e60_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E60.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Mateus 26:41",
+  "texto": "Vigiai e orai, para que não entreis em tentação; o espírito, na verdade, está pronto, mas a carne é fraca.",
+  "traducao": "ARA"
+ },
+ "cover_style": "quadro",
+ "cover_quadro": {
+  "kicker": "FORA DO CONTEXTO · EPISÓDIO 25",
+  "big": [
+   "A CARNE",
+   "É FRACA: É",
+   "DESCULPA?"
+  ],
+  "tagline": "O que o texto diz mesmo?"
+ },
+ "karaoke_color": "&H0066B3FF",
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Depois de errar, você já disse: a carne é fraca?",
+   "visual": {
+    "meaning": "desculpa",
+    "meaning_en": "desculpa",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Muita gente usa essa frase como desculpa, e o assunto acaba ali.",
+   "visual": {
+    "meaning": "assunto encerrado",
+    "meaning_en": "assunto encerrado",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Mateus vinte e seis, versículo quarenta e um: Vigiai e orai, para que não entreis em tentação; o espírito, na verdade, está pronto, mas a carne é fraca.",
+   "visual": {
+    "meaning": "página",
+    "meaning_en": "página",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Repare: o versículo começa com vigiai e orai.",
+   "visual": {
+    "meaning": "vigiai e orai",
+    "meaning_en": "vigiai e orai",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Era noite no Getsêmani. Jesus estava profundamente triste.",
+   "visual": {
+    "meaning": "Getsêmani",
+    "meaning_en": "Getsêmani",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Ele pediu: vigiai comigo. Os amigos dormiram. Aí veio a frase.",
+   "visual": {
+    "meaning": "discípulos dormindo",
+    "meaning_en": "discípulos dormindo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Pedro tinha prometido que nunca negaria Jesus. Naquela mesma noite, negou.",
+   "visual": {
+    "meaning": "Pedro nega",
+    "meaning_en": "Pedro nega",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Carne, aqui, é fraqueza humana. Jesus sabia e, com cuidado, avisou.",
+   "visual": {
+    "meaning": "carne é fraqueza",
+    "meaning_en": "carne é fraqueza",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Fraqueza não é desculpa para cair. É motivo para pedir ajuda.",
+   "visual": {
+    "meaning": "pedir ajuda",
+    "meaning_en": "pedir ajuda",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "E quem caiu pode recomeçar. Pedro chorou, e Jesus o chamou de novo.",
+   "visual": {
+    "meaning": "Pedro chora",
+    "meaning_en": "Pedro chora",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Então vigie: não espere a tentação crescer. Ore antes.",
+   "visual": {
+    "meaning": "parar e orar",
+    "meaning_en": "parar e orar",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Em que você precisa vigiar hoje?",
+   "visual": {
+    "meaning": "vigiar hoje",
+    "meaning_en": "vigiar hoje",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER",
+ "asr_pt_notation": true,
+ "music_page": "https://mixkit.co/free-stock-music/masking-the-masters/",
+ "music_inicio": 127.73
+}
