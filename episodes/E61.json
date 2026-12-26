@@ -1,0 +1,235 @@
+{
+ "id": "E61",
+ "number": 28,
+ "title_lines": [
+  "Nada nos",
+  "separará do",
+  "amor de Deus"
+ ],
+ "reference": "Romanos 8:39",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Compartilhe com quem\\Nprecisa ouvir isso."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "Você sofre e sente que Deus se afastou?",
+  "resumo": "Paulo não escreveu isso falando de uma vida fácil. A dor é real, mas não separa do amor de Deus.",
+  "ponte": "Poucos versículos antes, ele cita tribulação, angústia, fome e perigo. Leia Romanos 8:18-39 e Salmo 34:18.",
+  "pergunta": "Quer deixar um amém por quem está sofrendo hoje?",
+  "chamada": "Compartilhe com quem precisa ouvir isso.",
+  "hashtags": [
+   "#doresdavida",
+   "#romanos8",
+   "#palavradedeus",
+   "#amordedeus"
+  ],
+  "emoji": "🤍"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e61_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E61.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Romanos 8:39",
+  "texto": "Nem a altura, nem a profundidade, nem qualquer outra criatura poderá separar-nos do amor de Deus, que está em Cristo Jesus, nosso Senhor.",
+  "traducao": "ARA"
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Você sofre e sente que Deus se afastou?",
+   "visual": {
+    "meaning": "dor e distância",
+    "meaning_en": "dor e distância",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "A perda chega, tudo fica quieto, e parece abandono.",
+   "visual": {
+    "meaning": "perda e silêncio",
+    "meaning_en": "perda e silêncio",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Romanos oito, versículo trinta e nove: Nem a altura, nem a profundidade, nem qualquer outra criatura poderá separar-nos do amor de Deus, que está em Cristo Jesus, nosso Senhor.",
+   "visual": {
+    "meaning": "versículo",
+    "meaning_en": "versículo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Paulo não falava de uma vida fácil.",
+   "visual": {
+    "meaning": "Paulo escreve",
+    "meaning_en": "Paulo escreve",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Pouco antes, ele citou tribulação, angústia, fome e perigo.",
+   "visual": {
+    "meaning": "tribulação e perigo",
+    "meaning_en": "tribulação e perigo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "A dor é real. Mas ela não tem força para separar.",
+   "visual": {
+    "meaning": "dor que não separa",
+    "meaning_en": "dor que não separa",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "application",
+   "text": "Esse amor está em Cristo, e não no que você sente.",
+   "visual": {
+    "meaning": "amor em Cristo",
+    "meaning_en": "amor em Cristo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "application",
+   "text": "Nem o presente, nem o que ainda vem, pode separar.",
+   "visual": {
+    "meaning": "presente e porvir",
+    "meaning_en": "presente e porvir",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "E quando faltam palavras, o Espírito ajuda a nossa fraqueza.",
+   "visual": {
+    "meaning": "Espírito ajuda",
+    "meaning_en": "Espírito ajuda",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Senhor, fica comigo quando eu não consigo te sentir.",
+   "visual": {
+    "meaning": "oração",
+    "meaning_en": "oração",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Se a tristeza não passa, procure alguém de confiança ou um profissional de saúde.",
+   "visual": {
+    "meaning": "conversa",
+    "meaning_en": "conversa",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Sentir a dor não quer dizer que Deus foi embora.",
+   "visual": {
+    "meaning": "Deus não foi embora",
+    "meaning_en": "Deus não foi embora",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER",
+ "audio_nota": "Mesma voz (uma geracao). 26/12/2026: tirados 0.09 s do meio de 10 pausas para o video caber em 72 s; nenhuma palavra cortada. Original no git, sha aa5919e109ef1d35b8602bbc14214bf945040a9a74021be98f1d6199eba69624.",
+ "music_page": "https://mixkit.co/free-stock-music/slow-pop/",
+ "music_inicio": 4.0
+}
