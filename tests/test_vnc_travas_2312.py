@@ -24,6 +24,14 @@ class Travas(unittest.TestCase):
         for frase in ("deus vai te dar riqueza", "o caminho da prosperidade", "voce vai enriquecer"):
             self.assertRegex(frase, rx)
 
+    def test_palavra_da_biblia_so_vale_dentro_da_citacao_inteira(self):
+        v = "o profundidade da riqueza de deus!"
+        self.assertNotIn("riqueza", R.fora_do_versiculo("romanos onze: " + v, v))
+        self.assertIn("riqueza", R.fora_do_versiculo(v + " deus quer a sua riqueza", v))
+        self.assertIn("riqueza", R.fora_do_versiculo("o profundidade da riqueza", v))
+        self.assertEqual(R.fora_do_versiculo("riqueza!", ""), "riqueza!")
+
+
 class ObraRepetida(unittest.TestCase):
     def test_janela_recente_sem_repeticao_nova(self):
         import importlib.util, pathlib

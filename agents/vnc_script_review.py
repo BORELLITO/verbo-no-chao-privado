@@ -23,6 +23,12 @@ BOOKS = {"genesis": 50, "exodo": 40, "levitico": 27, "numeros": 36, "deuteronomi
 API_BOOK = {"habacuque": "habakkuk", "salmos": "psalms", "joao": "john", "mateus": "matthew", "marcos": "mark", "lucas": "luke", "isaias": "isaiah", "jeremias": "jeremiah",
             "lamentacoes": "lamentations", "miqueias": "micah", "naum": "nahum", "romanos": "romans", "tiago": "james", "hebreus": "hebrews", "proverbios": "proverbs", "eclesiastes": "ecclesiastes",
             "jo": "job", "daniel": "daniel", "amos": "amos", "oseias": "hosea", "joel": "joel", "jonas": "jonah", "malaquias": "malachi", "zacarias": "zechariah", "sofonias": "zephaniah"}
+
+def fora_do_versiculo(texto, versiculo):
+    """O texto da cena sem a citacao INTEIRA do versiculo-ancora: palavra e pontuacao da Biblia nao contam como tom do roteiro."""
+    return texto.replace(versiculo, " ") if versiculo else texto
+
+
 # promessa milagrosa / prosperidade / manipulacao / coercao / politica partidaria / pseudociencia
 FORBIDDEN = [
     (r"\b(milagre|milagres|milagroso)\b", "promessa/ideia milagrosa"), (r"\bgarant\w+", "garantia"), (r"\bcertamente (vai|ira|irá)", "certeza de resultado"),
@@ -293,8 +299,9 @@ def review(ep, cfg=None, getter=None, others=None, offline=False):
         for rx, why in FORBIDDEN:
             if why == "prosperidade/dinheiro" and "dinheiro" in norm((cfg.get("anchor_verse") or {}).get("texto", "")):
                 rx = rx.replace("|dinheiro", "")   # o proprio versiculo-ancora fala de dinheiro; promessa continua barrada
-            if re.search(rx, n): bad("TOM", f"{why}: '{re.search(rx, n).group(0)}'", s.get("id"))
-        if re.search(r"[!]{1,}", s.get("text", "")): bad("TOM", "exclamacao (tom sobrio)", s.get("id"))
+            alvo = fora_do_versiculo(n, norm((cfg.get("anchor_verse") or {}).get("texto", ""))) if why == "prosperidade/dinheiro" else n   # "riqueza" dentro da citacao inteira nao e promessa
+            if re.search(rx, alvo): bad("TOM", f"{why}: '{re.search(rx, alvo).group(0)}'", s.get("id"))
+        if re.search(r"[!]{1,}", fora_do_versiculo(s.get("text", ""), (cfg.get("anchor_verse") or {}).get("texto", ""))): bad("TOM", "exclamacao (tom sobrio)", s.get("id"))
         if s.get("text", "").isupper(): bad("TOM", "texto em caixa alta", s.get("id"))
     alltxt = norm(" ".join(s.get("text", "") for s in sc))
     checks["cautela_presente"] = any(h in " ".join(s.get("text", "").lower() for s in sc) for h in HEDGES)
