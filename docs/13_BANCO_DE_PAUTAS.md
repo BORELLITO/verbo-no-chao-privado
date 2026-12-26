@@ -22,6 +22,11 @@ Status: PROPOSTO (nada roteirizado, sem voz, sem revisão teológica). Conferir 
 6. O AMOR TUDO SUPORTA — 1 Coríntios 13:7
 7. O CAMELO E O BURACO DA AGULHA — Mateus 19:24
 8. O QUE O HOMEM SEMEAR — Gálatas 6:7
+9. A CARNE É FRACA — Mateus 26:41 (no Getsêmani é chamado a vigiar e orar, não desculpa para errar; proposta de 25/12, conferir contexto no roteiro)
+10. DEUS ESCREVE CERTO POR LINHAS TORTAS — Romanos 11:33 (não é versículo; Romanos 11:33 fala dos caminhos de Deus; proposta de 25/12, conferir contexto no roteiro)
+11. SERÁS SALVO, TU E TUA CASA — Atos 16:31 (dito ao carcereiro; ler com o v.32-34; proposta de 25/12, conferir contexto no roteiro)
+12. A QUEM MUITO FOI DADO — Lucas 12:48 (parábola do servo; não é sobre riqueza apenas; proposta de 25/12, conferir contexto no roteiro)
+13. NEM SÓ DE PÃO VIVERÁ O HOMEM — Mateus 4:4 (Jesus cita Deuteronômio 8:3 no deserto; proposta de 25/12, conferir contexto no roteiro)
 
 ## HISTÓRIAS DA BÍBLIA (já existem 01 José, 02 Nascimento, 03 Simeão e Ana, 04 Pedro, 05 Davi e Golias, que por ora é só roteiro no Drive)
 Arca de Noé (Gn 6-9); Moisés e o mar (Êx 14); Daniel na cova dos leões (Dn 6); Jonas (Jn 1-3); O filho pródigo (Lc 15); O bom samaritano (Lc 10); Jesus acalma a tempestade (Mc 4); Lázaro (Jo 11).
