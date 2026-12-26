@@ -6,10 +6,10 @@
  "versiculo": "Vigiai e orai, para que não entreis em tentação; o espírito, na verdade, está pronto, mas a carne é fraca.",
  "frase_final": "VIGIAI E ORAI",
  "variacao": {
-  "objeto_simbolo": "o vigia e a lanterna: primeiro ele cochila, no fim está de pé, desperto",
+  "objeto_simbolo": "o vigia que cochila ao lado da lanterna: quem devia vigiar dorme; no fim, um velho desperto em oração",
   "abertura": "Pedro apontando para si mesmo, com o título; perto de 2 s ele sai e entra um homem de mãos abertas, com E PONTO FINAL? circulado",
   "transicao": "a mesa anda como ronda de vigia: desce, vai até a ponta esquerda, desce de novo, cruza tudo para a direita, sobe e fecha a volta no posto inicial",
-  "virada": "o homem que dá de ombros cai; no lugar dele entra o vigia acordado com VIGIAI E ORAI"
+  "virada": "o homem que dá de ombros cai; no lugar dele entra um velho em oração com VIGIAI E ORAI"
  },
  "estacoes": {
   "A": [
@@ -227,17 +227,17 @@
     0.42
    ]
   },
-  "E60-vigia": {
+  "E60-rocha": {
    "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Westminster_watchman._%28BM_1851%2C0901.194%29.jpg?width=3000",
-   "titulo": "O vigia com a lanterna (caricatura)",
-   "autor": "autor inglês, século 18",
-   "lic": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oude_man_in_gebed_bij_een_rots%2C_RP-P-1933-445.jpg?width=3000",
+   "titulo": "Velho em oração junto a uma rocha (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
    "caixa": [
-    0.23,
-    0.09,
-    0.64,
-    0.79
+    0.2,
+    0.24,
+    0.82,
+    0.62
    ]
   }
  },
@@ -876,10 +876,10 @@
    "elementos": [
     {
      "e": "foto",
-     "obra": "E60-vigia",
-     "x": 170,
-     "y": 394,
-     "w": 740,
+     "obra": "E60-rocha",
+     "x": 150,
+     "y": 396,
+     "w": 780,
      "rot": -1.0,
      "em": "S12+0.05",
      "de": "dir"
