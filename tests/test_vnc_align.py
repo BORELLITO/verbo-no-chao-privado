@@ -188,3 +188,8 @@ class PortugueseNotation(unittest.TestCase):
         self.assertEqual(report["interpolated"], 0)
         self.assertEqual([w["text"] for w in timed], ["Ester", "Órfã,", "Hamã,"])
         self.assertEqual(A.align(canon, self.timed("Rute", "viúva", "Amom"), 1.0, strict=False)[1]["unmatched"], 3)
+
+    def test_ceifar_grafado_com_s_soa_igual(self):
+        canon = self.words("ceifará.", "Ceifar")
+        self.assertEqual(A.align(canon, self.timed("seifará.", "Seifar"), 1.0)[1]["interpolated"], 0)
+        self.assertEqual(A.align(canon, self.timed("deixará", "safar"), 1.0, strict=False)[1]["unmatched"], 2)

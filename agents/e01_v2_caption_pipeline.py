@@ -68,6 +68,8 @@ ALIGNMENT_ALIASES = {
     "um": {"1"},
     # HISTORIAS 11: o Whisper grafa em ingles nomes que a voz disse certo
     "ester": {"esther"}, "orfa": {"orphan"}, "hama": {"hamam"},
+    # FORA 24: mesma pronuncia, so a grafia muda (S no lugar de C)
+    "ceifar": {"seifar"}, "ceifara": {"seifara"},
 }
 
 
