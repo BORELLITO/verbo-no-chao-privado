@@ -1,23 +1,4 @@
 {
- "episodio": "E66",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "dono 26/12 13:36: fazer ate o FORA 30 (NEM SÓ DE PÃO VIVE O HOMEM: E DE QUE MAIS?)",
-  "quando": "2026-12-26T18:15Z",
-  "tema_informado": true
- },
- "motor": "fora_mesa",
- "cadastro": {
-  "quadro": "FORA",
-  "numero": 30,
-  "titulo": "NEM SÓ DE PÃO VIVE O HOMEM: E DE QUE MAIS?",
-  "referencia": "Mateus 4:4",
-  "nota": "",
-  "atmosferas": [
-   "superacao"
-  ],
-  "familiaridade": "HIPÓTESE"
- },
  "cor": {
   "paleta": "areia",
   "hex": "#CEB284",
@@ -36,7 +17,62 @@
   "justificativa": "Deserto e estrada: caminhada, povo, pergaminho.",
   "versao": 1
  },
+ "cadastro": {
+  "quadro": "FORA",
+  "numero": 30,
+  "titulo": "NEM SÓ DE PÃO VIVE O HOMEM: E DE QUE MAIS?",
+  "referencia": "Mateus 4:4",
+  "nota": "",
+  "atmosferas": [
+   "superacao"
+  ],
+  "familiaridade": "HIPÓTESE"
+ },
+ "solicitacao": {
+  "id": "dono 26/12 13:36: fazer ate o FORA 30 (NEM SÓ DE PÃO VIVE O HOMEM: E DE QUE MAIS?)",
+  "quando": "2026-12-26T18:15Z",
+  "tema_informado": true
+ },
+ "episodio": "E66",
+ "nome": "FORA DO CONTEXTO 30 — NEM SÓ DE PÃO VIVE O HOMEM: E DE QUE MAIS?",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
  "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "51994456206",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "70bbc55ff9546d2693fb919f68632b72ee41ca56107822ea11120d56bb69fa49",
+  "voz": "d1798f9b84d42c0cfc74941d1dbbc5fdb035409279e0f85fe32f92f4f122d652",
+  "plano": "c0bf047c7caeb24564ee5cb7e95b0f54b8cb2e5854f995684ed38c53dcec958f",
+  "capa": "37cde16f95869e7caede0c2e26fd4000540b3af30efb1d99f43c5b1109203078"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "fora_mesa": 8,
+  "commit": "99a19f887cc6"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "51994456206",
+   "quando": "2026-12-26T19:22Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "51994456206",
+   "quando": "2026-12-26T19:22Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "51994456206",
+   "quando": "2026-12-26T19:22Z"
+  }
+ },
+ "quando": "2026-12-26T19:22Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
