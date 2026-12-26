@@ -1,0 +1,68 @@
+{
+ "episode": "E60",
+ "protocolo": "v2",
+ "roteiro_sha": "6414bdd7e0fcf85d",
+ "cenas_sha": {
+  "S01": "f4ef6a37f450",
+  "S02": "801e35e9ff13",
+  "S03": "191c527b6992",
+  "S04": "c3d83521d714",
+  "S05": "ad01e2e1c375",
+  "S06": "fcc807b930a1",
+  "S07": "07b747f1c06c",
+  "S08": "37590a2acff5",
+  "S09": "f0bd3962e709",
+  "S10": "35a385a49b92",
+  "S11": "8a45bc2db204",
+  "S12": "fbb310ce5f6d"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Mateus 26:41",
+  "texto": "Vigiai e orai, para que não entreis em tentação; o espírito, na verdade, está pronto, mas a carne é fraca.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/mt/26",
+   "https://www.bible.com/pt/bible/1608/MAT.26.41.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S04",
+   "texto": "Repare: o versículo começa com vigiai e orai.",
+   "conferida": true
+  },
+  {
+   "cena": "S06",
+   "texto": "Ele pediu: vigiai comigo. Os amigos dormiram. Aí veio a frase.",
+   "conferida": true
+  },
+  {
+   "cena": "S07",
+   "texto": "Pedro tinha prometido que nunca negaria Jesus. Naquela mesma noite, negou.",
+   "conferida": true
+  },
+  {
+   "cena": "S08",
+   "texto": "Carne, aqui, é fraqueza humana. Jesus sabia e, com cuidado, avisou antes.",
+   "conferida": true
+  },
+  {
+   "cena": "S09",
+   "texto": "Fraqueza não é desculpa para cair. É motivo para pedir ajuda.",
+   "conferida": true
+  },
+  {
+   "cena": "S10",
+   "texto": "E quem caiu pode recomeçar. Pedro chorou, e Jesus o chamou de novo.",
+   "conferida": true
+  },
+  {
+   "cena": "S11",
+   "texto": "Então vigie: não espere a tentação crescer. Ore antes.",
+   "conferida": true
+  }
+ ],
+ "nota": "Duas rodadas: 1) APROVADO_COM_AJUSTES (S04 e ponte do post obrigatorios; S06, S08, S09, S10 e S11 recomendados, todos aplicados); 2) APROVADO, inclusive para S08 com 'avisou antes', que e a versao usada."
+}
