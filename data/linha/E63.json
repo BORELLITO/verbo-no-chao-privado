@@ -41,7 +41,7 @@
  "tentativas": 0,
  "avisos_previa": 0,
  "modo": "completo",
- "run_id": "51995253806",
+ "run_id": "51998391230",
  "pedido": null,
  "impressao": {
   "roteiro": "527d461c8ae53dcfebc0bcd2d10a856373c6cbc2f1c1aa422b38512f943fb306",
@@ -52,26 +52,26 @@
  "versoes": {
   "nucleo": 11,
   "fora_mesa": 8,
-  "commit": "1a80aecca54d"
+  "commit": "32143bdd5386"
  },
  "etapas": {
   "previa": {
    "ok": true,
-   "run": "51995253806",
-   "quando": "2026-12-26T19:37Z"
+   "run": "51998391230",
+   "quando": "2026-12-26T19:50Z"
   },
   "montagem": {
    "ok": true,
-   "run": "51995253806",
-   "quando": "2026-12-26T19:37Z"
+   "run": "51998391230",
+   "quando": "2026-12-26T19:50Z"
   },
   "conferencia": {
    "ok": true,
-   "run": "51995253806",
-   "quando": "2026-12-26T19:37Z"
+   "run": "51998391230",
+   "quando": "2026-12-26T19:50Z"
   }
  },
- "quando": "2026-12-26T19:37Z",
+ "quando": "2026-12-26T19:50Z",
  "dono_aprovou": false,
  "drive": null,
  "historico": [
@@ -98,6 +98,12 @@
    "motivos": [
     "a montagem, a capa ou o audio reprovou: ler o log"
    ]
+  },
+  {
+   "estado": "PRONTO_PARA_ASSISTIR",
+   "run_id": "51995253806",
+   "quando": "2026-12-26T19:37Z",
+   "motivos": []
   }
  ]
 }
