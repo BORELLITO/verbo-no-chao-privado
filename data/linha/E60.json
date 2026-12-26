@@ -1,23 +1,4 @@
 {
- "episodio": "E60",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "84ceb89bf5c9",
-  "quando": "2026-12-26T05:26Z",
-  "tema_informado": false
- },
- "motor": "fora_mesa",
- "cadastro": {
-  "quadro": "FORA",
-  "numero": 25,
-  "titulo": "A CARNE É FRACA",
-  "referencia": "Mateus 26:41",
-  "nota": "no Getsêmani é chamado a vigiar e orar, não desculpa para errar",
-  "atmosferas": [
-   "reflexao"
-  ],
-  "familiaridade": "HIPÓTESE editorial, sem métrica"
- },
  "cor": {
   "paleta": "musgo",
   "hex": "#3A482A",
@@ -37,7 +18,62 @@
   "justificativa": "Verde fechado de campo: colheita, semente, espera.",
   "versao": 1
  },
+ "cadastro": {
+  "quadro": "FORA",
+  "numero": 25,
+  "titulo": "A CARNE É FRACA",
+  "referencia": "Mateus 26:41",
+  "nota": "no Getsêmani é chamado a vigiar e orar, não desculpa para errar",
+  "atmosferas": [
+   "reflexao"
+  ],
+  "familiaridade": "HIPÓTESE editorial, sem métrica"
+ },
+ "solicitacao": {
+  "id": "84ceb89bf5c9",
+  "quando": "2026-12-26T05:26Z",
+  "tema_informado": false
+ },
+ "episodio": "E60",
+ "nome": "FORA DO CONTEXTO 25 — A CARNE É FRACA: É DESCULPA?",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
  "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "51905582457",
+ "pedido": "e60l1",
+ "impressao": {
+  "roteiro": "682b4c16a99f6898aa89345165cfeb62a1bba60fa867887d6aeda87cea84a8c2",
+  "voz": "9b92a8f5cd16102e893b0e735317a6259879223d5f272d7a15c663127d39db23",
+  "plano": "b871a1d9967c2bdbfc07e7d89728ffd4247c85f9b2fc3543013fd8a9e1d5e848",
+  "capa": "5476cc3817cfd10c0bf2e061ef0a5a6537924a071b167e01a20fcd6b84bd1c07"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "fora_mesa": 8,
+  "commit": "0305efb5aed6"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "51905582457",
+   "quando": "2026-12-26T06:06Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "51905582457",
+   "quando": "2026-12-26T06:06Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "51905582457",
+   "quando": "2026-12-26T06:06Z"
+  }
+ },
+ "quando": "2026-12-26T06:06Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
