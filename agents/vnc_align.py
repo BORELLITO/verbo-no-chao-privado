@@ -276,6 +276,14 @@ def transcribe_blocos(audio_path, model_size):
     return out
 
 
+SOM_PARECIDO = .8   # 1 = mesmas letras em sequencia, sem olhar onde a escuta separou as palavras
+
+
+def parecido(a, b):
+    from difflib import SequenceMatcher
+    return SequenceMatcher(None, a, b).ratio()
+
+
 def ouvir_buracos(words, audio_path, duration, minimo=2, escuta=None):
     """Trecho de 2+ palavras seguidas que a escuta corrida nao reconheceu: recorta SO esse trecho (entre as vizinhas reconhecidas) e escuta de novo, sem nenhuma dica do texto. Preenche o tempo apenas do que foi de fato ouvido.
     escuta(amostras, modelo) -> palavras; injetavel para teste. (FORA 27: "Nu sai do ventre", 26/12)"""
@@ -295,6 +303,9 @@ def ouvir_buracos(words, audio_path, duration, minimo=2, escuta=None):
             print("VNC_ESCUTA_TRECHO", modelo, round(t0, 2), round(t1, 2), " ".join(w["text"] for w in ws))
             got = align_once([words[i] for i in r], ws) if ws else []
             ok = [(i, g) for i, g in zip(r, got) if g]
+            if len(ok) < len(r) and ws and parecido("".join(words[i]["key"] for i in r), "".join(w["key"] for w in ws)) >= SOM_PARECIDO:   # mesmo som, separado em outras palavras: "Nu sai do ventre" -> "No saido vem tris"
+                ini, fim = ws[0]["start"], ws[-1]["end"]; tot = sum(len(words[i]["key"]) for i in r); c = 0; ok = []
+                for i in r: k = len(words[i]["key"]); ok.append((i, {"start": ini + (fim - ini) * c / tot, "end": ini + (fim - ini) * (c + k) / tot})); c += k
             if len(ok) > len(melhor): melhor = ok
             if len(melhor) == len(r): break
         for i, g in melhor:

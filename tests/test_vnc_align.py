@@ -205,3 +205,7 @@ def test_ouvir_buracos_so_preenche_o_que_foi_ouvido():
     ws, m = A.ouvir_buracos(base(), None, 5, escuta=lambda *a: [])      # nada ouvido: nada e inventado
     assert m["ouvidas_no_trecho"] == 0 and ws[1]["alignment"] == "INTERPOLATED"
     ws, m = A.ouvir_buracos([w("a", 0, 1), w("b"), w("c", 2, 3)], None, 3, escuta=fala); assert m["ouvidas_no_trecho"] == 0   # uma palavra so segue a regra antiga
+    som = lambda fr: (lambda t0, t1, m: [{"text": x, "key": A.norm(x), "start": i * .4, "end": i * .4 + .35} for i, x in enumerate(fr.split())])
+    vers = lambda: [w("um:", 0, 1), w("Nu"), w("saí"), w("do"), w("ventre"), w("de", 3, 3.2)]
+    ws, m = A.ouvir_buracos(vers(), None, 5, escuta=som("No saído vem tris...")); assert m["ouvidas_no_trecho"] == 4 and ws[1]["start"] < ws[2]["start"] < ws[4]["start"] < 3   # mesmo som, outra separacao
+    ws, m = A.ouvir_buracos(vers(), None, 5, escuta=som("nossa saúde")); assert m["ouvidas_no_trecho"] == 0 and ws[1]["start"] is None   # som diferente continua reprovando
