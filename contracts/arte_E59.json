@@ -1036,7 +1036,13 @@
    "base": 1,
    "entra": "clarao",
    "raios": 1,
-   "gama": 0.62
+   "recuo": 0.4,
+   "claro": [
+    150,
+    140,
+    136
+   ],
+   "gama": 1.0
   }
  }
 }
