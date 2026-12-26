@@ -1155,16 +1155,6 @@
     "fora": []
    }
   },
-  "relax": {
-   "titulo": "Relax",
-   "quadro": "FORA",
-   "autor": "Francisco Alvear",
-   "dur": "2:30",
-   "genero": "Traditional",
-   "clima": "atmosférico",
-   "instrumentos": "teclado, percussão de lâminas",
-   "etiquetas": "mistério, espião"
-  },
   "selpan": {
    "titulo": "Selpan",
    "quadro": "FORA",
@@ -1173,7 +1163,43 @@
    "genero": "Drone Music",
    "clima": "inquieto",
    "instrumentos": "guitarra elétrica, efeitos",
-   "etiquetas": "investigação, documentário"
+   "etiquetas": "investigação, documentário",
+   "medida": {
+    "inicio": 6.17,
+    "dur_total": 193.6,
+    "bpm": 129.2,
+    "ataques_s": 1.22,
+    "percussao": 0.012,
+    "menor": false,
+    "voz": 0.118,
+    "brilho_hz": 644,
+    "arco_db": 2.0,
+    "buraco_db": -6.5,
+    "entrada_db": -1.3,
+    "acento": 0.41,
+    "curva": [
+     0.9,
+     -5.7,
+     5.2,
+     -5.6,
+     0.0,
+     2.7,
+     -1.3,
+     0.3,
+     -4.1,
+     5.7,
+     -1.6,
+     -1.0
+    ],
+    "id": "612",
+    "sha256": "3d46ec4a1572e00a",
+    "nota": 55,
+    "fora": [
+     "bpm 129.2 fora de 70-125",
+     "percussao 0.012 fora de 0.03-0.6",
+     "tom maior"
+    ]
+   }
   },
   "forest-walk": {
    "titulo": "Forest Walk",
@@ -1183,7 +1209,39 @@
    "genero": "Electronica, Ambient",
    "clima": "atmosférico",
    "instrumentos": "baixo, bateria",
-   "etiquetas": "cinema, meditação"
+   "etiquetas": "cinema, meditação",
+   "medida": {
+    "inicio": 19.55,
+    "dur_total": 174.2,
+    "bpm": 117.5,
+    "ataques_s": 1.6,
+    "percussao": 0.04,
+    "menor": true,
+    "voz": 0.067,
+    "brilho_hz": 1012,
+    "arco_db": 1.2,
+    "buraco_db": -1.6,
+    "entrada_db": -0.3,
+    "acento": 2.01,
+    "curva": [
+     0.3,
+     -1.3,
+     -0.3,
+     -1.0,
+     0.2,
+     -0.8,
+     0.4,
+     -0.6,
+     1.4,
+     -0.1,
+     1.2,
+     0.3
+    ],
+    "id": "607",
+    "sha256": "a26472673d06e476",
+    "nota": 100,
+    "fora": []
+   }
   },
   "tapis": {
    "titulo": "Tapis",
@@ -1195,16 +1253,6 @@
    "instrumentos": "sintetizador",
    "etiquetas": "cinema, instrumental"
   },
-  "nield-grohm-hanging-3": {
-   "titulo": "Nield Grohm Hanging 3",
-   "quadro": "FORA",
-   "autor": "Eugenio Mininni",
-   "dur": "4:15",
-   "genero": "World",
-   "clima": "inquieto",
-   "instrumentos": "percussão",
-   "etiquetas": "investigação"
-  },
   "serene-moments": {
    "titulo": "Serene Moments",
    "quadro": "FORA",
@@ -1213,7 +1261,39 @@
    "genero": "Chillout, Electronic",
    "clima": "atmosférico",
    "instrumentos": "baixo, bateria",
-   "etiquetas": "fundo, meditação"
+   "etiquetas": "fundo, meditação",
+   "medida": {
+    "inicio": 33.41,
+    "dur_total": 118.5,
+    "bpm": 143.6,
+    "ataques_s": 2.24,
+    "percussao": 0.05,
+    "menor": true,
+    "voz": 0.459,
+    "brilho_hz": 1529,
+    "arco_db": 4.2,
+    "buraco_db": -7.0,
+    "entrada_db": -0.5,
+    "acento": 1.43,
+    "curva": [
+     -1.7,
+     0.6,
+     -5.9,
+     -1.1,
+     -2.6,
+     1.7,
+     -0.4,
+     -3.1,
+     1.9,
+     4.0,
+     1.4,
+     2.9
+    ],
+    "id": "27",
+    "sha256": "dae7536d5595e148",
+    "nota": 100,
+    "fora": []
+   }
   },
   "staring-at-the-night-sky": {
    "titulo": "Staring at the Night Sky",
@@ -1224,16 +1304,6 @@
    "clima": "atmosférico",
    "instrumentos": "violoncelo, piano",
    "etiquetas": "drama humano"
-  },
-  "what-it-takes": {
-   "titulo": "What it Takes",
-   "quadro": "FORA",
-   "autor": "Eugenio Mininni",
-   "dur": "4:58",
-   "genero": "Ambient",
-   "clima": "atmosférico",
-   "instrumentos": "sintetizador",
-   "etiquetas": "espaço"
   }
  }
 }

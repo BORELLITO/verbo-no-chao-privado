@@ -1,0 +1,73 @@
+{
+ "episode": "E62",
+ "protocolo": "v2",
+ "roteiro_sha": "a1af7dbf96d0a155",
+ "cenas_sha": {
+  "S01": "92add3211531",
+  "S02": "253d0e59aa88",
+  "S03": "c63c76030dac",
+  "S04": "d93da89b5d95",
+  "S05": "6ef16d307751",
+  "S06": "e1174141de93",
+  "S07": "d1c2cc5f46c2",
+  "S08": "d7945d77f72d",
+  "S09": "204babf315e3",
+  "S10": "5cb78621c83a",
+  "S11": "fec13590c389",
+  "S12": "3106e1893d25"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Romanos 11:33",
+  "texto": "Ó profundidade da riqueza, tanto da sabedoria como do conhecimento de Deus! Quão insondáveis são os seus juízos, e quão inescrutáveis, os seus caminhos!",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/rm/11",
+   "https://www.bible.com/pt/bible/1608/ROM.11.33.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S02",
+   "texto": "Não é versículo. É um ditado popular.",
+   "conferida": true
+  },
+  {
+   "cena": "S04",
+   "texto": "Paulo falava da misericórdia de Deus, e terminou louvando.",
+   "conferida": true
+  },
+  {
+   "cena": "S05",
+   "texto": "Esses caminhos passam do que a gente entende, mas Deus é justo e reto.",
+   "conferida": true
+  },
+  {
+   "cena": "S07",
+   "texto": "Anos depois, ele disse que Deus transformou aquele mal em bem.",
+   "conferida": true
+  },
+  {
+   "cena": "S08",
+   "texto": "O mal continuou sendo mal, e a culpa era dos irmãos.",
+   "conferida": true
+  },
+  {
+   "cena": "S09",
+   "texto": "Por isso, o ditado não serve de desculpa para quem machuca.",
+   "conferida": true
+  },
+  {
+   "cena": "S10",
+   "texto": "Nem para dizer a quem sofre que a dor foi boa.",
+   "conferida": true
+  },
+  {
+   "cena": "S11",
+   "texto": "Você pode não entender o caminho e ainda confiar em Deus.",
+   "conferida": true
+  }
+ ],
+ "nota": "Tres rodadas: 1) APROVADO_COM_AJUSTES (S07 obrigatorio; S01, S02, S05 e ponte opcionais); 2) APROVADO; 3) S01 e S02 mudaram por trava automatica, APROVADO de novo."
+}

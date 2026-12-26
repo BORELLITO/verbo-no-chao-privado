@@ -61,7 +61,7 @@
   {
    "id": "S01",
    "block": "opening",
-   "text": "Você já leu na Bíblia que Deus escreve certo por linhas tortas?",
+   "text": "Você leu na Bíblia que Deus escreve certo por linhas tortas?",
    "visual": {
     "meaning": "ditado",
     "meaning_en": "ditado",
@@ -76,7 +76,7 @@
   {
    "id": "S02",
    "block": "connection",
-   "text": "Essa frase não está lá. É um ditado popular.",
+   "text": "Não é versículo. É um ditado popular.",
    "visual": {
     "meaning": "não existe",
     "meaning_en": "não existe",
@@ -240,5 +240,7 @@
   }
  ],
  "audio_sha256": "PREENCHER",
- "asr_pt_notation": true
+ "asr_pt_notation": true,
+ "music_page": "https://mixkit.co/free-stock-music/serene-moments/",
+ "music_inicio": 33.41
 }
