@@ -1,0 +1,901 @@
+{
+ "episode": "E61",
+ "motor": "dores_luz",
+ "quadro": "DORES DA VIDA",
+ "luz": [
+  200,
+  640
+ ],
+ "amanhecer_dur": 4.0,
+ "variacao": {
+  "objeto_simbolo": "a luz que parece longe e está perto: lua no mar, farol, parede da prisão e, no fim, a vela na mesa com Jesus",
+  "abertura": "mulher de olhos fechados, com uma lágrima, de costas para a luz; na palavra Deus, a luz pisca e vira a lua distante sobre o mar",
+  "transicao": "a luz começa no horizonte e vai chegando: mar, farol, parede, casa, mesa; o escuro só vem na prisão de Paulo",
+  "virada": "depois da tempestade, a mãe segura a filha no colo e a luz abre; a última cena é a mesa em que Jesus está sentado"
+ },
+ "capa": {
+  "top": "E61-lagrima"
+ },
+ "capa_motor": {
+  "cena": "S01"
+ },
+ "obras": {
+  "E61-lagrima": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pearl_of_Grief_SAAM-1980.101_2.jpg?width=3000",
+   "titulo": "Mulher em oração com uma lágrima",
+   "autor": "Peale, Mary Jane",
+   "lic": "CC0"
+  },
+  "E61-lua": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SAILING_SHIP_ON_A_CALM_SEA_BY_MOONLIGHT.jpg?width=3000",
+   "titulo": "Noite de lua sobre o mar",
+   "autor": "Ivan Aivazovsky",
+   "lic": "Public domain"
+  },
+  "E61-viuva": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/De_schildersweduwe%2C_SK-A-1802.jpg?width=3000",
+   "titulo": "Viúva e filha",
+   "autor": "Kate Bisschop-Swift",
+   "lic": "CC0"
+  },
+  "E61-beira": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1835_Friedrich_Meeresufer_im_Mondschein_anagoria.JPG?width=3000",
+   "titulo": "Beira-mar ao luar",
+   "autor": "Caspar David Friedrich",
+   "lic": "Public domain"
+  },
+  "E61-paulo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_St._Paul_in_Prison.jpg?width=3000",
+   "titulo": "Paulo na prisão",
+   "autor": "Rembrandt",
+   "lic": "Public domain"
+  },
+  "E61-farol": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Irwin_Lighthouse%2C_Storm_Raging_by_John_Wilson_Carmichael.jpg?width=3000",
+   "titulo": "Farol e navio na tempestade",
+   "autor": "James Wilson Carmichael",
+   "lic": "Public domain"
+  },
+  "E61-mae": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nuestra_Se%C3%B1ora_del_Consuelo.jpg?width=3000",
+   "titulo": "Mãe com a filha no colo",
+   "autor": "Roberto Ferruzzi (uploaded by Jose Miguel Rodriguez de Carvalho )",
+   "lic": "Public domain"
+  },
+  "E61-cristo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paris_Bordone_-_Cristo_come_%27La_Luce_del_Mondo%27_%28National_Gallery%2C_London%29.jpg?width=3000",
+   "titulo": "Cristo, luz do mundo",
+   "autor": "Unknown author Unknown author",
+   "lic": "Public domain"
+  },
+  "E61-horizonte": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Krakow_2024_316_MNK_Sukiennice_Gallery_-_Evening_Prayer.jpg?width=3000",
+   "titulo": "Homem diante do céu da tarde",
+   "autor": "Scotch Mist",
+   "lic": "Public domain"
+  },
+  "E61-prece": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Santo_Domingo_en_oraci%C3%B3n.jpg?width=3000",
+   "titulo": "São Domingos em oração",
+   "autor": "El Greco",
+   "lic": "Public domain"
+  },
+  "E61-cama": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Evening_Prayer_%28Anna_Ancher%29.jpg?width=3000",
+   "titulo": "Oração da noite",
+   "autor": "Anna Ancher",
+   "lic": "Public domain"
+  },
+  "E61-conversa": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Heartbreak_%28c.1884%29%2C_by_Charles_Sprague_Pearce.jpg?width=3000",
+   "titulo": "Duas camponesas conversando",
+   "autor": "Charles Sprague Pearce",
+   "lic": "Public domain"
+  },
+  "E61-mesa": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christ_in_the_Home_of_Mary_and_Martha%2C_by_Henry_Ossawa_Tanner%2C_lightened_from_original.jpg?width=3000",
+   "titulo": "Ceia em Emaús",
+   "autor": "Henry Ossawa Tanner",
+   "lic": "Public domain"
+  }
+ },
+ "cenas": {
+  "S01": {
+   "tipo": "paisagem",
+   "obra": "E61-lagrima",
+   "ponto": [
+    0.2646,
+    0.399
+   ],
+   "larg": 1.1481481481481481,
+   "z0": 1.16,
+   "z1": 1.0,
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.995
+   ],
+   "perto": [
+    [
+     0.0152,
+     0.9949
+    ],
+    [
+     0.0152,
+     0.601
+    ],
+    [
+     0.1263,
+     0.5
+    ],
+    [
+     0.1869,
+     0.3788
+    ],
+    [
+     0.2374,
+     0.2475
+    ],
+    [
+     0.3485,
+     0.1768
+    ],
+    [
+     0.5,
+     0.1616
+    ],
+    [
+     0.6212,
+     0.2071
+    ],
+    [
+     0.6919,
+     0.3182
+    ],
+    [
+     0.7071,
+     0.4091
+    ],
+    [
+     0.6717,
+     0.4798
+    ],
+    [
+     0.6515,
+     0.5808
+    ],
+    [
+     0.7323,
+     0.6818
+    ],
+    [
+     0.803,
+     0.8535
+    ],
+    [
+     0.8131,
+     0.9949
+    ]
+   ],
+   "aceso": true,
+   "base": 1,
+   "gama": 1.0,
+   "prof": 1.2
+  },
+  "S01b": {
+   "tipo": "janela",
+   "obra": "E61-lua",
+   "ponto": [
+    0.398,
+    0.3596
+   ],
+   "larg": 1.3888888888888888,
+   "z0": 1.09,
+   "z1": 1.0,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ],
+   "margem": [
+    0,
+    0.16,
+    0,
+    0
+   ],
+   "fonte": [
+    0.3265,
+    0.3051,
+    0.4694,
+    0.4194
+   ],
+   "corte": 130,
+   "base": 1,
+   "gama": 0.8,
+   "halo": 1,
+   "aceso": true,
+   "entra": "piscar",
+   "em": "S01:deus-0.12"
+  },
+  "S02": {
+   "tipo": "paisagem",
+   "obra": "E61-viuva",
+   "ponto": [
+    0.2264,
+    0.3603
+   ],
+   "larg": 1.2541666666666667,
+   "z0": 1.0,
+   "z1": 1.07,
+   "caixa": [
+    0.01,
+    0.005,
+    0.99,
+    0.9
+   ],
+   "margem": [
+    0.05,
+    0.13,
+    0,
+    0
+   ],
+   "perto": [
+    [
+     0.3294,
+     0.9802
+    ],
+    [
+     0.3489,
+     0.7231
+    ],
+    [
+     0.3489,
+     0.5551
+    ],
+    [
+     0.4072,
+     0.4759
+    ],
+    [
+     0.4849,
+     0.4661
+    ],
+    [
+     0.4752,
+     0.3573
+    ],
+    [
+     0.4849,
+     0.2683
+    ],
+    [
+     0.5724,
+     0.2238
+    ],
+    [
+     0.6599,
+     0.2584
+    ],
+    [
+     0.689,
+     0.3573
+    ],
+    [
+     0.8056,
+     0.4265
+    ],
+    [
+     0.8154,
+     0.6045
+    ],
+    [
+     0.9125,
+     0.8022
+    ],
+    [
+     0.9806,
+     0.9802
+    ]
+   ],
+   "base": 1,
+   "gama": 0.8,
+   "prof": 1.15,
+   "macio": true
+  },
+  "S03": {
+   "tipo": "paisagem",
+   "obra": "E61-beira",
+   "ponto": [
+    0.4898,
+    0.5106
+   ],
+   "larg": 1.9907407407407407,
+   "z0": 1.07,
+   "z1": 1.0,
+   "caixa": [
+    0.01,
+    0.02,
+    0.99,
+    0.96
+   ],
+   "dx": 70,
+   "raios": 1,
+   "verso": "S03:nove+0.35",
+   "base": 1,
+   "gama": 0.8,
+   "recuo": 0.2
+  },
+  "S04": {
+   "tipo": "paisagem",
+   "obra": "E61-paulo",
+   "ponto": [
+    0.3586,
+    0.4906
+   ],
+   "larg": 1.3888888888888888,
+   "z0": 1.0,
+   "z1": 1.07,
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.76
+   ],
+   "margem": [
+    0,
+    0.04,
+    0,
+    0
+   ],
+   "perto": [
+    [
+     0.4798,
+     0.9936
+    ],
+    [
+     0.5,
+     0.7326
+    ],
+    [
+     0.5303,
+     0.567
+    ],
+    [
+     0.5556,
+     0.4142
+    ],
+    [
+     0.5707,
+     0.325
+    ],
+    [
+     0.6313,
+     0.2804
+    ],
+    [
+     0.7121,
+     0.3123
+    ],
+    [
+     0.7424,
+     0.4524
+    ],
+    [
+     0.8535,
+     0.6052
+    ],
+    [
+     0.8838,
+     0.7962
+    ],
+    [
+     0.9747,
+     0.9236
+    ],
+    [
+     0.9747,
+     0.9936
+    ]
+   ],
+   "base": 1,
+   "gama": 0.9,
+   "prof": 1.15,
+   "macio": true,
+   "entra": "escuro"
+  },
+  "S05": {
+   "tipo": "janela",
+   "obra": "E61-farol",
+   "ponto": [
+    0.1768,
+    0.4709
+   ],
+   "larg": 1.6203703703703705,
+   "z0": 1.08,
+   "z1": 1.0,
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.99
+   ],
+   "margem": [
+    0,
+    0.18,
+    0,
+    0
+   ],
+   "fonte": [
+    0.1162,
+    0.415,
+    0.2374,
+    0.5182
+   ],
+   "corte": 90,
+   "base": 1,
+   "gama": 0.8,
+   "recuo": 0.3
+  },
+  "S06": {
+   "tipo": "paisagem",
+   "obra": "E61-mae",
+   "ponto": [
+    0.2226,
+    0.4208
+   ],
+   "larg": 1.201851851851852,
+   "z0": 1.0,
+   "z1": 1.08,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ],
+   "margem": [
+    0.1,
+    0.08,
+    0,
+    0
+   ],
+   "perto": [
+    [
+     0.3043,
+     0.9953
+    ],
+    [
+     0.2486,
+     0.7732
+    ],
+    [
+     0.2672,
+     0.5843
+    ],
+    [
+     0.2672,
+     0.4615
+    ],
+    [
+     0.2486,
+     0.3764
+    ],
+    [
+     0.3135,
+     0.2725
+    ],
+    [
+     0.4712,
+     0.2111
+    ],
+    [
+     0.5918,
+     0.2347
+    ],
+    [
+     0.6475,
+     0.3481
+    ],
+    [
+     0.7217,
+     0.4142
+    ],
+    [
+     0.7588,
+     0.4992
+    ],
+    [
+     0.898,
+     0.5559
+    ],
+    [
+     0.9861,
+     0.6788
+    ],
+    [
+     0.9536,
+     0.7732
+    ],
+    [
+     0.9072,
+     0.8205
+    ],
+    [
+     0.8887,
+     0.9953
+    ]
+   ],
+   "base": 1,
+   "entra": "clarao",
+   "raios": 1,
+   "gama": 1.0,
+   "prof": 1.15
+  },
+  "S07": {
+   "tipo": "paisagem",
+   "obra": "E61-cristo",
+   "ponto": [
+    0.2031,
+    0.4123
+   ],
+   "larg": 1.23,
+   "z0": 1.07,
+   "z1": 1.0,
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.995
+   ],
+   "margem": [
+    0.08,
+    0.2,
+    0,
+    0.03
+   ],
+   "perto": [
+    [
+     0.0788,
+     0.9715
+    ],
+    [
+     0.0975,
+     0.6923
+    ],
+    [
+     0.2097,
+     0.5527
+    ],
+    [
+     0.4061,
+     0.4706
+    ],
+    [
+     0.4155,
+     0.3227
+    ],
+    [
+     0.4529,
+     0.2242
+    ],
+    [
+     0.5464,
+     0.179
+    ],
+    [
+     0.6399,
+     0.2324
+    ],
+    [
+     0.6773,
+     0.3638
+    ],
+    [
+     0.6867,
+     0.4706
+    ],
+    [
+     0.8644,
+     0.5445
+    ],
+    [
+     0.9766,
+     0.7333
+    ],
+    [
+     0.9953,
+     0.9715
+    ]
+   ],
+   "base": 1,
+   "gama": 0.85,
+   "prof": 1.15
+  },
+  "S08": {
+   "tipo": "paisagem",
+   "obra": "E61-horizonte",
+   "ponto": [
+    0.3846,
+    0.4242
+   ],
+   "larg": 2.7777777777777777,
+   "z0": 1.0,
+   "z1": 1.08,
+   "caixa": [
+    0.17,
+    0.19,
+    0.82,
+    0.79
+   ],
+   "margem": [
+    0,
+    0.1,
+    0,
+    0
+   ],
+   "base": 1,
+   "gama": 0.85,
+   "recuo": 0.45
+  },
+  "S09": {
+   "tipo": "paisagem",
+   "obra": "E61-prece",
+   "ponto": [
+    0.1957,
+    0.393
+   ],
+   "larg": 1.3444444444444446,
+   "z0": 1.07,
+   "z1": 1.0,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.97
+   ],
+   "margem": [
+    0.1,
+    0.16,
+    0,
+    0
+   ],
+   "perto": [
+    [
+     0.3414,
+     0.9955
+    ],
+    [
+     0.3599,
+     0.7126
+    ],
+    [
+     0.3228,
+     0.533
+    ],
+    [
+     0.3878,
+     0.4253
+    ],
+    [
+     0.3785,
+     0.3085
+    ],
+    [
+     0.4434,
+     0.2188
+    ],
+    [
+     0.5362,
+     0.1918
+    ],
+    [
+     0.6568,
+     0.2547
+    ],
+    [
+     0.8145,
+     0.3804
+    ],
+    [
+     0.9258,
+     0.5779
+    ],
+    [
+     0.9814,
+     0.8473
+    ],
+    [
+     0.9954,
+     0.9955
+    ]
+   ],
+   "base": 1,
+   "gama": 0.85,
+   "prof": 1.15
+  },
+  "S10": {
+   "tipo": "paisagem",
+   "obra": "E61-cama",
+   "ponto": [
+    0.1969,
+    0.5208
+   ],
+   "larg": 1.29,
+   "z0": 1.0,
+   "z1": 1.08,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.85
+   ],
+   "margem": [
+    0.08,
+    0,
+    0,
+    0.12
+   ],
+   "perto": [
+    [
+     0.4048,
+     0.8875
+    ],
+    [
+     0.4237,
+     0.7122
+    ],
+    [
+     0.452,
+     0.6271
+    ],
+    [
+     0.4803,
+     0.574
+    ],
+    [
+     0.537,
+     0.558
+    ],
+    [
+     0.5843,
+     0.5952
+    ],
+    [
+     0.6126,
+     0.7122
+    ],
+    [
+     0.6126,
+     0.8875
+    ]
+   ],
+   "base": 1,
+   "gama": 0.75,
+   "prof": 1.15,
+   "macio": true
+  },
+  "S11": {
+   "tipo": "paisagem",
+   "obra": "E61-conversa",
+   "ponto": [
+    0.1529,
+    0.4184
+   ],
+   "larg": 1.501666666666667,
+   "z0": 1.0,
+   "z1": 1.06,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ],
+   "margem": [
+    0.06,
+    0,
+    0,
+    0
+   ],
+   "perto": [
+    [
+     0.1817,
+     0.7347
+    ],
+    [
+     0.2106,
+     0.551
+    ],
+    [
+     0.278,
+     0.4184
+    ],
+    [
+     0.3358,
+     0.3367
+    ],
+    [
+     0.4032,
+     0.3418
+    ],
+    [
+     0.432,
+     0.3061
+    ],
+    [
+     0.5283,
+     0.3163
+    ],
+    [
+     0.5572,
+     0.4184
+    ],
+    [
+     0.5957,
+     0.5204
+    ],
+    [
+     0.7882,
+     0.6224
+    ],
+    [
+     0.9615,
+     0.6633
+    ],
+    [
+     0.9615,
+     0.7347
+    ]
+   ],
+   "base": 1,
+   "gama": 1.3,
+   "prof": 1.12,
+   "claro": [
+    180,
+    174,
+    168
+   ]
+  },
+  "S12": {
+   "tipo": "janela",
+   "obra": "E61-mesa",
+   "ponto": [
+    0.3776,
+    0.5102
+   ],
+   "larg": 1.3611111111111112,
+   "z0": 1.08,
+   "z1": 1.0,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ],
+   "fonte": [
+    0.3061,
+    0.4592,
+    0.4592,
+    0.5663
+   ],
+   "corte": 110,
+   "base": 1,
+   "entra": "clarao",
+   "halo": 1,
+   "gama": 0.85
+  }
+ }
+}
