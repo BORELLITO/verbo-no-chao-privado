@@ -8,9 +8,9 @@
  ],
  "amanhecer_dur": 4.0,
  "variacao": {
-  "objeto_simbolo": "a luz que parece longe e está perto: lua no mar, farol, parede da prisão e, no fim, a vela na mesa com Jesus",
+  "objeto_simbolo": "a luz que parece longe e está perto: lua no mar, farol, janela e, no fim, a vela na mesa com Jesus",
   "abertura": "mulher de olhos fechados, com uma lágrima, de costas para a luz; na palavra Deus, a luz pisca e vira a lua distante sobre o mar",
-  "transicao": "a luz começa no horizonte e vai chegando: mar, farol, parede, casa, mesa; o escuro só vem na prisão de Paulo",
+  "transicao": "a luz começa no horizonte e vai chegando: mar, farol, casa, mesa; o escuro só vem quando Paulo aparece escrevendo",
   "virada": "depois da tempestade, duas irmãs se abraçam e a luz abre; a última cena é a mesa em que Jesus está sentado"
  },
  "capa": {
@@ -50,9 +50,9 @@
   },
   "E61-paulo": {
    "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_St._Paul_in_Prison.jpg?width=3000",
-   "titulo": "Paulo na prisão",
-   "autor": "Rembrandt",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Probably_Valentin_de_Boulogne_-_Saint_Paul_Writing_His_Epistles_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Paulo escreve suas cartas",
+   "autor": "Attributed to Valentin de Boulogne",
    "lic": "Public domain"
   },
   "E61-farol": {
@@ -76,11 +76,11 @@
    "autor": "Paris Bordone",
    "lic": "Public domain"
   },
-  "E61-carta": {
+  "E61-moca": {
    "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%27Young_Girl_Writing_a_Love_Letter%27_by_Pietro_Antonio_Rotari%2C_Norton_Simon_Museum.JPG?width=3000",
-   "titulo": "Moça escrevendo uma carta",
-   "autor": "Pietro Rotari",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Couture_-_A_Widow_-_23.499_-_Museum_of_Fine_Arts.jpg?width=3000",
+   "titulo": "Uma viúva",
+   "autor": "Thomas Couture",
    "lic": "Public domain"
   },
   "E61-prece": {
@@ -350,77 +350,85 @@
    "tipo": "paisagem",
    "obra": "E61-paulo",
    "ponto": [
-    0.3586,
-    0.4906
+    0.2768,
+    0.4192
    ],
-   "larg": 1.3888888888888888,
+   "larg": 1.7592592592592593,
    "z0": 1.0,
    "z1": 1.07,
    "caixa": [
     0.005,
-    0.005,
+    0.01,
     0.995,
-    0.76
+    0.99
    ],
    "margem": [
     0,
-    0.04,
+    0.3,
     0,
     0
    ],
    "perto": [
     [
-     0.4798,
-     0.9936
+     0.096,
+     0.9961
     ],
     [
-     0.5,
-     0.7326
+     0.096,
+     0.8352
     ],
     [
-     0.5303,
-     0.567
+     0.197,
+     0.6782
     ],
     [
-     0.5556,
-     0.4142
+     0.298,
+     0.5761
     ],
     [
-     0.5707,
-     0.325
+     0.4192,
+     0.5055
     ],
     [
-     0.6313,
-     0.2804
+     0.4545,
+     0.3956
     ],
     [
-     0.7121,
-     0.3123
+     0.4697,
+     0.3171
     ],
     [
-     0.7424,
-     0.4524
+     0.5253,
+     0.2975
     ],
     [
-     0.8535,
-     0.6052
+     0.5758,
+     0.3407
     ],
     [
-     0.8838,
-     0.7962
+     0.6111,
+     0.4584
     ],
     [
-     0.9747,
-     0.9236
+     0.7626,
+     0.4741
     ],
     [
-     0.9747,
-     0.9936
+     0.8939,
+     0.6154
+    ],
+    [
+     0.9141,
+     0.7724
+    ],
+    [
+     0.8737,
+     0.9961
     ]
    ],
    "base": 1,
-   "gama": 0.9,
-   "prof": 1.15,
+   "gama": 0.75,
+   "prof": 1.12,
    "macio": true,
    "entra": "escuro"
   },
@@ -629,86 +637,86 @@
   },
   "S08": {
    "tipo": "paisagem",
-   "obra": "E61-carta",
+   "obra": "E61-moca",
    "ponto": [
-    0.3111,
-    0.4345
+    0.1874,
+    0.4243
    ],
-   "larg": 1.2314814814814814,
+   "larg": 1.2324074074074074,
    "z0": 1.0,
    "z1": 1.08,
    "caixa": [
-    0.005,
-    0.005,
-    0.995,
+    0.01,
+    0.01,
+    0.99,
     0.99
    ],
    "margem": [
-    0,
-    0.14,
-    0,
+    0.05,
+    0.2,
+    0.05,
     0
    ],
    "perto": [
     [
-     0.0051,
-     0.9955
+     0.0547,
+     0.9957
     ],
     [
-     0.0152,
-     0.6527
+     0.1104,
+     0.7959
     ],
     [
-     0.096,
-     0.4924
+     0.2588,
+     0.5833
     ],
     [
-     0.197,
-     0.3588
+     0.3794,
+     0.5153
     ],
     [
-     0.3485,
-     0.3321
+     0.4258,
+     0.4643
     ],
     [
-     0.5202,
-     0.3588
+     0.398,
+     0.3707
     ],
     [
-     0.601,
-     0.2965
+     0.4443,
+     0.3027
     ],
     [
-     0.7222,
-     0.2742
+     0.5371,
+     0.2772
     ],
     [
-     0.8535,
-     0.3321
+     0.6391,
+     0.3112
     ],
     [
-     0.8939,
-     0.43
+     0.6763,
+     0.4388
     ],
     [
-     0.8333,
-     0.5458
+     0.7134,
+     0.5153
     ],
     [
-     0.8131,
-     0.6705
+     0.8711,
+     0.5833
     ],
     [
-     0.9949,
-     0.6972
+     0.936,
+     0.7959
     ],
     [
-     0.9949,
-     0.9955
+     0.9499,
+     0.9957
     ]
    ],
    "base": 1,
-   "gama": 0.85,
+   "gama": 0.8,
    "prof": 1.15,
    "macio": true
   },
