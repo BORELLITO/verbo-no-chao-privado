@@ -33,10 +33,19 @@ def papel(out, w, h, r, rug=6, cor=(247, 250, 252)):
     A.png(out, c.clip(0, 255).astype(np.uint8), cv2.GaussianBlur(o, (0, 0), .9)); return W, H
 
 
+def segunda_cor(nome):
+    """Outra cor do mesmo catalogo, a mais distante com a MESMA claridade: assim a logo e a caneta continuam legiveis nas duas folhas."""
+    p = json.loads((Path(__file__).parent / "paletas.json").read_text(encoding="utf8")); a = np.array(p[nome]["mesa"], float)
+    return max((v["mesa"] for k, v in p.items() if k != nome and v["escuro"] == p[nome]["escuro"]), key=lambda c: np.abs(np.array(c) - a).sum())
+
+
 def preparar(plano, obra_path, d):
     r = np.random.default_rng(12); W, H = 2600, 4200
     n = A.ruido(H, W, ((900, 5), (300, 3), (40, 1.2), (3, 2.2), (1, 2.4)), r); cor = json.loads((Path(__file__).parent / "paletas.json").read_text(encoding="utf8"))[plano.get("paleta", "papel")]; plano["escuro"] = cor["escuro"]
     A.jpg(d / "mesa.jpg", (np.array(cor["mesa"][::-1]) + n[..., None]).clip(0, 255).astype(np.uint8))
+    mt = plano.get("montagem", "mesa"); plano["cor_mesa"] = ",".join(map(str, cor["mesa"]))
+    if mt in ("julgamento", "quebracabeca"): A.jpg(d / "mesa2.jpg", (np.array(segunda_cor(plano.get("paleta", "papel"))[::-1]) + n[..., None]).clip(0, 255).astype(np.uint8))
+    if mt == "dossie": A.jpg(d / "kraft.jpg", (np.array((104, 146, 184)) + A.ruido(1010, 1000, ((200, 5), (30, 4), (3, 4), (1, 4)), r)[..., None]).clip(0, 255).astype(np.uint8)); papel(d / "folha.png", 1000, 1010, r, 4, (226, 240, 246))
     feitas = {}
     for s, c in plano["cenas"].items():
         for i, e in enumerate(c.get("elementos", [])):
@@ -52,6 +61,9 @@ def preparar(plano, obra_path, d):
                 while lg(fs) > 850: fs -= 1
                 w, h = int(lg(fs)) + 76, round(fs * 1.3); e["fs"] = fs; e["arq"] = f"t_{s}_{i}.png"; e["w"], e["h"] = papel(d / e["arq"], w, h, r, cor=(88, 178, 255) if e.get("cor") == "laranja" else (247, 250, 252))
                 if "x" not in e: e["x"] = (1080 - e["w"]) // 2 + e.get("dx", 0)
+            elif e["e"] == "tela":   # montagem pintura: uma obra so, em resolucao para a camera chegar perto
+                m = plano["obras"][e["obra"]]; e["arq"] = "tela.png"; sh = recorte(A.abrir(obra_path(e["obra"]), e.get("caixa") or m.get("caixa"), 3400), None, d / "tela.png", e.get("gama") or m.get("gama", .8), 0, 1700); e["h"] = round(1000 * sh[0] / sh[1])
+            elif e["e"] == "quebra": e["arq"] = f"q_{s}.png"; e["h"] = e.get("alt", 900); papel(d / e["arq"], 900, e["h"], r, 4, (226, 240, 246)); e.setdefault("x", 90)
             elif e["e"] == "pagina": e["arq"] = f"p_{s}.png"; e["w"], e["h"] = papel(d / e["arq"], 900, e.get("alt", 930), r, 4, (226, 240, 246)); e.setdefault("x", 70)
             elif e["e"] == "etiqueta": e["w"] = int(ImageFont.truetype(str(NUC / "AtkinsonHyperlegibleNext-Bold.ttf"), 36).getlength(e["texto"]) + 3.6 * len(e["texto"])) + 44; e["h"] = 66
     return plano

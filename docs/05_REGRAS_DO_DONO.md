@@ -18,6 +18,7 @@
 - Informar o andamento com frequência (aviso ao subir ao Drive/Cloudinary, sem parar o trabalho).
 
 ## Conteúdo e estilo
+- MONTAGEM SEMPRE SORTEADA (dono, 26/12/2026 17:13 e 17:30): o estilo visual aprovado não muda, mas a montagem alterna para nenhum vídeo parecer molde. FORA DO CONTEXTO: seis montagens (mesa, julgamento, quebra-cabeça, mural, uma pintura só, dossiê), sorteadas em `tools/vnc_montagem.py`, nunca igual às 3 últimas, com trava do próximo episódio em diante. DORES e HISTÓRIAS: as variações delas ainda precisam ser desenhadas e mostradas a ele antes de entrar.
 - FORA DO CONTEXTO: a cor de fundo alterna a cada episódio, no vídeo e na capa, para não parecer molde (dono, 24/12/2026; `paleta` no plano, com trava).
 - Legenda sempre na mesma posição e tamanho dos Shorts antigos (76 px, base em y 1344), por causa dos ícones dos apps (dono, 24/12/2026; posição confirmada em imagem). Nenhum texto passa sob os ícones da direita.
 - Público majoritariamente idoso: legenda grande, limpa, fora das zonas de ícones; voz natural Johnes Bittar.

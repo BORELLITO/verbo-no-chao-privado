@@ -112,6 +112,9 @@ def comparar(p, outros):
         for k, t in (o.get("variacao") or {}).items():
             if v.get(k) and difflib.SequenceMatcher(None, _n(v[k]), _n(t)).ratio() > .85: e.append(f"variacao.{k} repete a do episodio {o['episode']}")
         if difflib.SequenceMatcher(None, assinatura(p), assinatura(o)).ratio() > .75: e.append(f"montagem quase igual a do episodio {o['episode']} (mesma sequencia de cenas e movimentos)")
+    if p.get("motor") == "fora_mesa":
+        from tools.vnc_montagem import conferir as montagem   # dono 26/12/2026: montagem sempre sorteada e alternada
+        e += montagem(p, outros)
     if p.get("motor") == "fora_mesa":   # dono 24/12/2026: cor de fundo alterna, video e capa, para nao parecer molde
         for o in outros[:2]:
             if p.get("paleta", "papel") == o.get("paleta", "papel"): e.append(f"paleta {p.get('paleta', 'papel')} igual a do episodio {o['episode']}: alternar a cor de fundo")
@@ -131,17 +134,56 @@ def completo(p):
     return validar(p) or ignorados(p) + cadastro(p) + comparar(p, anteriores(p))
 
 
+def _montagem(p, mt, est, todos, vai, ger):
+    """Regras de cada montagem do FORA (dono, 26/12/2026): peca de uma nao entra na outra e cada uma tem de mostrar a ideia dela."""
+    e = []; so = {"quebra": "quebracabeca", "tela": "pintura"}; usa = {c.get("estacao") for c in p["cenas"].values()} | {v.get("estacao") for v in vai}
+    for x in todos:
+        if x["e"] in so and so[x["e"]] != mt: e.append(f"{x['e']} so existe na montagem {so[x['e']]} (plano diz {mt})")
+        if x.get("detalhe") and mt != "pintura": e.append("caneta com detalhe so existe na montagem pintura")
+        if x.get("pedacos") and mt != "quebracabeca": e.append("foto em pedacos so existe na montagem quebracabeca")
+        if x.get("estacao") and x["estacao"] not in usa: e.append(f"peca em estacao que a camera nunca visita: {x['estacao']}")
+    if mt == "mesa":
+        if vai or ger or any(x.get("estacao") for x in todos): e.append("camera.vai, camera.geral e estacao por peca nao existem na montagem mesa")
+        return e
+    for v in vai:
+        if v.get("estacao") not in est: e.append(f"camera.vai para estacao inexistente: {v.get('estacao')}")
+    if set(est) - usa: e.append(f"estacao sem uso: {', '.join(sorted(set(est) - usa))}")
+    if ger and mt != "mural": e.append("camera.geral so existe na montagem mural")
+    if mt == "mural":
+        if any(not isinstance(v, list) or v[0] > 2 or v[1] > 3 for v in est.values()): return e + ["mural: estacoes em grade de ate 3 colunas por 4 linhas (senao as fotos somem na vista geral)"]
+        if len(ger) != 1: e.append("mural: falta a vista geral no fim (camera.geral com em e tira)")
+    elif mt == "pintura":
+        if sum(x["e"] == "tela" for x in todos) != 1 or any(x["e"] in ("foto", "recorte") for x in todos): e.append("pintura: exatamente uma tela, sem foto nem recorte")
+        if any(len(v.get("ponto") or ()) != 2 or not .8 <= v.get("zoom", 0) <= 3 for v in est.values() if isinstance(v, dict)) or any(isinstance(v, list) for v in est.values()): return e + ["pintura: cada estacao precisa de ponto [x,y] e zoom de 0.8 a 3"]
+        ult = list(p["cenas"].values())[-1]; f = est.get(ult.get("estacao"), {})
+        if f.get("zoom", 9) > 1.1: e.append("pintura: a ultima cena tem de mostrar a obra inteira (zoom ate 1.1)")
+    else:
+        if any(not isinstance(v, dict) for v in est.values()): return e + [f"{mt}: estacoes sem posicao, no formato {{}}"]
+        if mt == "quebracabeca" and not any(x["e"] == "quebra" for x in todos): e.append("quebracabeca: o versiculo tem de vir em pedacos (elemento quebra)")
+        if mt == "julgamento":
+            co = [k for k, v in est.items() if v.get("corte") is not None]
+            if not 1 <= len(co) <= 4: e.append("julgamento: de 1 a 4 telas divididas (estacao com corte)")
+            if {v.get("lado") for v in est.values()} < {"dito", "texto"}: e.append("julgamento: usar os dois lados, dito e texto")
+            for s, c in p["cenas"].items():
+                for x in c.get("elementos", []):
+                    k = est.get(x.get("estacao") or c.get("estacao"), {}).get("corte")
+                    if k is not None and x.get("y") is not None and x["y"] < k + 40: e.append(f"{s}: peca em y={x['y']} acima do rasgo da folha (minimo {k + 40})")
+    return e
+
+
 def _fora(p):
     e = []; vivos = []; verso = _n(p.get("versiculo", ""))
     if not verso: e.append("versiculo obrigatorio")
     if p.get("paleta") not in paletas(): e.append(f"paleta obrigatoria: uma de {', '.join(paletas())}")
     cs = list(p["cenas"].values())
-    if len({tuple(v) for v in p.get("estacoes", {}).values()}) < 5: e.append("menos de 5 estacoes na mesa: fica parado")
-    if not any(x["e"] == "pagina" for c in cs for x in c.get("elementos", [])): e.append("falta a pagina com o texto biblico")
+    mt = p.get("montagem", "mesa"); est = p.get("estacoes", {}); todos = [x for c in cs for x in c.get("elementos", [])]; vai = [v for c in cs for v in (c.get("camera") or {}).get("vai", [])]; ger = [c["camera"]["geral"] for c in cs if (c.get("camera") or {}).get("geral")]
+    e += _montagem(p, mt, est, todos, vai, ger)
+    if (len({tuple(v) for v in est.values()}) if mt in ("mesa", "mural") and not any(isinstance(v, dict) for v in est.values()) else len(est)) < 5: e.append("menos de 5 estacoes na mesa: fica parado")
+    if not any(x["e"] in ("pagina", "quebra") for x in todos): e.append("falta a pagina com o texto biblico")
     for s, c in p["cenas"].items():
         if c.get("estacao") not in p.get("estacoes", {}): e.append(f"{s}: estacao inexistente")
         for x in c.get("elementos", []):
-            if x["e"] in ("recorte", "foto", "tira", "pagina", "etiqueta") and x.get("y", 0) < LOGO_BAIXO: e.append(f"{s}: {x['e']} em y={x.get('y')} invade a logo (minimo {LOGO_BAIXO})")
+            if x["e"] in ("recorte", "foto", "tira", "pagina", "etiqueta", "quebra") and x.get("y", 0) < LOGO_BAIXO: e.append(f"{s}: {x['e']} em y={x.get('y')} invade a logo (minimo {LOGO_BAIXO})")
             if x["e"] == "foto" and x.get("y", 0) < 390: e.append(f"{s}: foto em y={x.get('y')}: a fita encosta na logo (minimo 390)")
             if x["e"] == "tira":
                 if x["y"] > 1290 or x["y"] + round(x.get("fs", 86) * 1.3) > LEGENDA_TOPO: e.append(f"{s}: tira {x['texto']!r} invade a legenda (terminar ate y {LEGENDA_TOPO})")

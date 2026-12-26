@@ -37,8 +37,9 @@ def abertura(p):
     c = (p.get("cenas") or {}).get("S01") or {}; m = p.get("motor"); e = []
     if m == "fora_mesa":
         f = [x for x in c.get("elementos", []) if x["e"] in ("foto", "recorte")]; cam = c.get("camera") or {}; z = cam.get("zoom", [1, 1])
-        if len({x["obra"] for x in f}) < 2: e.append("abertura: falta a segunda imagem dentro da primeira fala (troca perto de 2 s)")
-        if not cam.get("foco") and abs(z[0] - z[1]) < .08: e.append("abertura: a camera comeca parada (usar foco de 1.1 para 1.0)")
+        troca = bool(cam.get("vai")) if p.get("montagem") == "pintura" else len({x["obra"] for x in f}) >= 2   # numa obra so, a troca e a viagem para outro detalhe
+        if not troca: e.append("abertura: falta a segunda imagem dentro da primeira fala (troca perto de 2 s)")
+        if not cam.get("foco") and not any(x.get("pedacos") for x in f) and abs(z[0] - z[1]) < .08: e.append("abertura: a camera comeca parada (usar foco de 1.1 para 1.0)")
         if not any(x["e"] == "tira" and re.fullmatch(r"S01-[\d.]+", str(x.get("em", ""))) for x in c.get("elementos", [])): e.append("abertura: o titulo tem de estar pronto no quadro 0 (tira com em \"S01-0.5\")")
     if m == "dores_luz":
         if "S01b" not in p.get("cenas", {}): e.append("abertura: falta S01b, a segunda imagem dentro da primeira fala")

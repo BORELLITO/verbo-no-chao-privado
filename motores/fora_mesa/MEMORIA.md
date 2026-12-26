@@ -6,7 +6,9 @@
 - 24/12/2026: legenda na mesma posição e tamanho que já usávamos (ícones dos apps). A do FORA 17 ficou 150 px baixa e menor.
 - FORA 15 (24/12): moeda contra cordeiro; ladrão e pastor lado a lado; a virada vem no fim.
 - 24/12/2026: alternar a cor de fundo a cada episódio, no vídeo e na capa, para não parecer molde (risco de desmonetização).
+- 26/12/2026 17:13 e 17:30: ama o estilo, mas os vídeos tinham "exatamente a mesma montagem", só mudando cor e roteiro. Viu cinco amostras (Julgamento, Quebra-cabeça, Mural, Uma pintura só, Dossiê): "SIMPLESMENTE SENSACIONAL... tudo está lindo, pode integrar e atualizar essa regra tudo no nosso motor... vamos randomizar sempre". O estilo visual não muda; a montagem é sempre sorteada.
 ## Erros que não podem voltar
+- Montagens novas (26/12): resto de tira aparecendo por baixo do papel de cima e sombra acumulada na pilha (só as folhas próximas são desenhadas); logo sobre foto escura some (véu na cor da mesa, no mural e na pintura); segunda folha do julgamento usa cor de MESMA claridade, senão a logo e a caneta somem.
 - A frase final mantinha o erro popular ("a raiz de todo mal") em vez do versículo. Hoje `frase_final` é conferida contra o texto.
 - Tira nova cobriu a antiga na virada: usar `desce` para abrir espaço.
 - Voz cortada no meio da frase; legenda na área dos botões; rosto e mão cortados no recorte.
@@ -37,3 +39,4 @@
 - FORA 27 a 30 (lote, aprovados pelo dono em 26/12 16:59): o lote funciona se cada vídeo tiver caminho de mesa próprio (queda e subida; volta em espiral; ida e volta para casa; linha por linha) e cor própria (ameixa, papel, sálvia, areia). `marca` da página inclui a última palavra. A foto da cena seguinte que entra pelo lado da saída da câmera passa por cima da tira da cena atual: entrar por cima ou pelo lado oposto. Risco de caneta em palavra final: no máximo +0,08 s depois da palavra, senão a câmera sai antes. Expressão repetida na fala (`você`, `é`) prende a peça na primeira ocorrência: usar outra palavra.
 - FORA 27: a escuta não reconheceu "Nu saí do ventre" (ouviu "No saído ventre", mesmo som). `ouvir_buracos` escuta de novo só o trecho que faltou, sem dica do texto, e aceita o mesmo som separado em outras palavras.
 - Fila de montagens: nunca pôr outro `run/linha.json` enquanto uma montagem roda (o registro colide). Usar o botão da linha (workflow_dispatch).
+- v9 (2026-12-26): Seis montagens no mesmo estilo (mesa, julgamento, quebra-cabeca, mural, uma pintura so, dossie), sempre sorteadas; a mesa continua igual

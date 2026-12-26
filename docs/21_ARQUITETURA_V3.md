@@ -67,7 +67,7 @@ flowchart TD
 | E01 curadoria | `data/pautas.json` | E00 | banco > tema livre | não repete referência nem título | testes `Entrada` |
 | E02, E03 roteiro e narração | IA | painel | tema > `episodes/<EP>.json` | `vnc_script_review`, `vnc_theology_gate`, revisor independente, selo por hash | T05 |
 | E04 voz | `vnc-voice` ou conector + `vnc-ingest-voice` | pré-voz OK | texto > mp3 com sha | alinhamento com dois modelos | produções anteriores |
-| E05 arte e cor | `vnc_cores.py` + IA | E00 | atmosfera > cor e plano | `vnc_cores conferir`, travas | T08 |
+| E05 arte, cor e montagem | `vnc_cores.py`, `vnc_montagem.py` + IA | E00 | atmosfera > cor e plano | `vnc_cores conferir`, travas | T08 |
 | E06 cenas | IA + `motores.travas` | roteiro | plano por palavra falada | repetição, montagem engessada, campos ignorados | T09 |
 | E07 visual | `vnc-arte` (prévia) | fim da voz | plano > 36 quadros, recortes, capa | avisos medidos na página | T01, T03 |
 | E08 legenda | núcleo + `vnc_align` | montagem | voz > palavras com tempo | tipografia, área segura, escuta final | T01, T05 |

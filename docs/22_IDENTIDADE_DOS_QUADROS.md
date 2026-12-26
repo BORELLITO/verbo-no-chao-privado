@@ -11,10 +11,10 @@
 ## FORA DO CONTEXTO: "Mesa de investigação"
 ![modelo](img/modelo_FORA.jpg)
 
-- **Motor:** `fora_mesa` v8. Aprovado: 25/12/2026 10:13, "Aprovado", FORA 20. Episódio-modelo: `contracts/arte_E47.json`.
+- **Motor:** `fora_mesa` v9. Aprovado: 26/12/2026 17:30, "SIMPLESMENTE SENSACIONAL... tudo está lindo, pode integrar e atualizar essa regra tudo no nosso motor... vamos randomizar sempre", cinco montagens novas vistas em amostra; estilo de 25/12 (FORA 20) mantido. Episódio-modelo: `contracts/arte_E47.json`.
 - **Sempre igual:** foto em preto e branco com meio-tom, borda branca e fita; tiras de papel rasgado em maiúsculas; caneta vermelha; uma tira laranja por ideia; página de papel com o versículo e marca-texto; legenda em cartão claro, palavra falada em laranja.
-- **Muda a cada episódio:** cor de fundo (12 paletas, sorteada); objeto-símbolo; caminho das estações; gesto da caneta; o que cai na virada; trilha.
-- **Nunca:** pintura colorida ou em tela cheia; paisagem filmada; fundo sempre branco; tira que repete a legenda inteira.
+- **Muda a cada episódio:** montagem (6, sempre sorteada, nunca igual às 3 últimas): mesa, julgamento, quebra-cabeça, mural, uma pintura só, dossiê; cor de fundo (12 paletas, sorteada); objeto-símbolo; caminho das estações; gesto da caneta; o que cai na virada; trilha.
+- **Nunca:** pintura colorida; pintura em tela cheia fora da montagem 'uma pintura só' (sempre em preto e branco com meio-tom); paisagem filmada; fundo sempre branco; tira que repete a legenda inteira.
 - **Abertura:** padrão aprovado, com trava (INSTRUCOES do motor).
 
 ## DORES DA VIDA: "Uma luz"

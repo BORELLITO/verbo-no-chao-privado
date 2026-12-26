@@ -3,13 +3,13 @@ Defeito que motivou (24/12/2026): `capa_motor.y` do FORA estava no plano e a cap
 A lista e conferida contra o codigo em tests/test_motores_campos.py: campo listado que nenhum arquivo do motor le derruba o teste."""
 INFO = {"url", "lic", "fonte", "titulo", "autor", "pagina", "id_fonte", "sha256"}   # ficha de direitos da obra
 TOPO = {"episode", "motor", "quadro", "variacao", "obras", "cenas", "capa", "capa_motor"}
-_P = {"e", "em", "sai", "de", "x", "y", "rot", "z", "id"}
+_P = {"e", "em", "sai", "de", "x", "y", "rot", "z", "id", "estacao"}
 CAMPOS = {
     "fora_mesa": {
-        "topo": TOPO | {"paleta", "estacoes", "versiculo", "frase_final"}, "obra": INFO | {"caixa", "apagar", "limiar", "gama"},
-        "cena": {"estacao", "camera", "elementos", "sem_legenda"}, "camera": {"zoom", "giro", "foco"}, "capa_motor": {"x", "y", "w", "dx", "caixa", "rot"},
-        "elemento": {"recorte": _P | {"obra", "w", "caixa", "limiar", "apagar", "gama", "desce"}, "foto": _P | {"obra", "w", "caixa", "gama", "desce", "som", "som_sai"}, "tira": _P | {"texto", "dx", "fs", "cor", "desce", "som", "som_sai"},
-                     "pagina": _P | {"fs", "alt", "cena", "apos", "linhas", "marca", "marca_em", "ref", "ref_em"}, "caneta": {"e", "forma", "alvo", "caixa", "de", "ate", "em", "dur", "sai"}, "etiqueta": _P | {"texto"}}},
+        "topo": TOPO | {"paleta", "montagem", "estacoes", "versiculo", "frase_final"}, "obra": INFO | {"caixa", "apagar", "limiar", "gama"},
+        "cena": {"estacao", "camera", "elementos", "sem_legenda"}, "camera": {"zoom", "giro", "foco", "vai", "geral"}, "capa_motor": {"x", "y", "w", "dx", "caixa", "rot"},
+        "elemento": {"recorte": _P | {"obra", "w", "caixa", "limiar", "apagar", "gama", "desce"}, "foto": _P | {"obra", "w", "caixa", "gama", "desce", "som", "som_sai", "pedacos"}, "tela": {"e", "obra", "caixa", "gama"}, "quebra": {"e", "em", "x", "y", "alt", "fs", "cena", "apos", "linhas", "marca", "marca_em", "ref", "estacao"}, "tira": _P | {"texto", "dx", "fs", "cor", "desce", "som", "som_sai"},
+                     "pagina": _P | {"fs", "alt", "cena", "apos", "linhas", "marca", "marca_em", "ref", "ref_em"}, "caneta": {"e", "forma", "alvo", "caixa", "de", "ate", "em", "dur", "sai", "detalhe", "estacao"}, "etiqueta": _P | {"texto"}}},
     "dores_luz": {
         "topo": TOPO | {"luz", "amanhecer_dur"}, "obra": INFO | {"caixa"}, "capa_motor": {"cena", "ajuste"},
         "cena": {"obra", "tipo", "verso", "entra", "em", "aceso", "caixa", "gama", "claro", "margem", "limiar", "apagar", "perto", "silhueta", "macio", "prof", "fonte", "corte", "halo", "base", "larg", "ponto", "x", "x1", "y", "cx", "cy", "dx", "dy", "z0", "z1", "recuo", "raios", "contraluz"}},

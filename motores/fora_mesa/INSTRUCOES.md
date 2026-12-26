@@ -28,6 +28,23 @@
 
 **Entrada das peças:** ao trocar de estação, a peça nova entra pelo lado OPOSTO ao da estação anterior (`de`: esq/dir/cima/baixo), senão cruza a cena que ainda está na tela. **Capa:** `capa_motor` aceita `x`, `y`, `w`, `rot`, `caixa` e `dx` (deslocamento das tiras do título).
 
+## Montagem (dono, 26/12/2026): sempre sorteada
+O estilo é um só; a MONTAGEM alterna. `montagem` é obrigatória do episódio 67 (id interno) em diante, sorteada por `python tools/vnc_montagem.py escolher <EP>` (o `iniciar` já grava) e nunca igual a nenhuma das 3 últimas. Catálogo: `contracts/vnc_montagens_v1.json`. Tudo o que está neste arquivo (peças, áreas, legenda, som, tempo por palavra) vale igual nas seis; muda o que segue:
+
+| `montagem` | `estacoes` | O que é próprio dela | Abertura |
+|---|---|---|---|
+| `mesa` | `"A": [col, lin]` | a original | padrão da seção Abertura |
+| `julgamento` | `"A": {"lado": "dito"}`, `"B": {"lado": "texto", "corte": 742}` | cada estação é uma folha que sobe rasgando a anterior; `lado` troca a cor (o que dizem × o que está escrito); `corte` para a folha no meio e deixa a anterior em cima, para comparar (1 a 4 vezes; peças abaixo de corte+40 e sem foto) | foto na estação de baixo e título na folha com `corte`, com `vai` em `"S01-0.07"` |
+| `quebracabeca` | `"A": {}` | cada estação é um papel que encaixa sobre o anterior; o versículo é `quebra` (campos da `pagina`, sem `ref_em`): as linhas chegam rasgadas, junto com a voz | primeira `foto` com `"pedacos": true` |
+| `mural` | `[col, lin]`, até 3 × 4 | as fotos já estão presas; o fio vermelho liga na ordem da visita; na última cena `camera.geral: {"em": "S12@fim-1.5", "tira": "id"}` mostra tudo e a tira cresce | `camera.zoom [0.7, 0.7]` com `foco` até 1.0 em 1 s |
+| `pintura` | `"A": {"ponto": [x, y], "zoom": 2.5}` | uma obra só: `{"e": "tela", "obra": ..}` na S01, sem foto nem recorte; a câmera viaja entre detalhes; as tiras caem sozinhas na troca; `caneta` com `detalhe` [x0,y0,x1,y1] marca a obra; a última cena mostra tudo (zoom até 1.1) | `zoom [1.16, 1.0]` num detalhe e `vai` para outro perto de 2 s |
+| `dossie` | `"A": {}` | pasta com páginas que viram; voltar a uma estação desvira | capa da pasta com foto e título; `vai` abre a pasta perto de 2 s |
+
+- `camera.vai: [{"em", "estacao", "zoom"}]` leva a câmera a outra estação no meio da cena (é assim que a segunda imagem da abertura entra). `estacao` numa peça diz em qual ela mora.
+- Em `julgamento`, `quebracabeca` e `dossie`, a ordem da primeira visita é a ordem da pilha. Voltar a uma anterior tira as de cima: usar isso na virada.
+- `pintura`: escolher obra grande (3000 px ou mais) com pelo menos 5 detalhes diferentes que a fala cite; nada de pés nem nudez em nenhum ponto; tira nunca em cima da boca ou dos olhos.
+- `python tools/vnc_montagem.py exemplo <EP> <montagem> <arquivo>` converte um plano `mesa` em outra montagem, para ver o formato. É ponto de partida: caminho, detalhes e virada são sempre próprios do episódio.
+
 ## Cor de fundo (dono, 24/12/2026)
 `paleta` obrigatória no plano: uma das 12 de `paletas.json`. Não se escolhe à mão: `python tools/vnc_cores.py escolher <EP> <atmosfera>` sorteia entre as que servem à história, foge das 2 últimas e prefere as menos usadas; `iniciar` já deixa gravada. Quando usar cada uma: `contracts/vnc_cores_v1.json`. Vale para vídeo e capa. Não pode repetir a dos dois episódios anteriores do quadro; a trava confere. Só a cor alterna: legenda, karaokê laranja, tiras e logo seguem iguais em posição e tamanho (nos fundos escuros a logo usa a versão clara).
 

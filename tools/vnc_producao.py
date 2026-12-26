@@ -11,7 +11,7 @@ Nao gera voz, nao gasta, nao publica, nao aprova e nao apaga. Um episodio por ve
 import argparse, datetime, json, re, sys, unicodedata, uuid
 from pathlib import Path
 R = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(R))
-from tools import vnc_cores as C, vnc_linha as L  # noqa: E402
+from tools import vnc_cores as C, vnc_linha as L, vnc_montagem as V  # noqa: E402
 ABERTA = ("EM_CRIACAO",)
 MOTOR = {"FORA": "fora_mesa", "DORES": "dores_luz", "HDB": "historias_pintura"}
 
@@ -59,10 +59,10 @@ def iniciar(root=R, quadro=None, tema=None, referencia=None, atmosfera=(), pedid
     n = _num(root); ids = [int(x["id"][1:]) for x in n["episodios"]] + [int(g["episodio"][1:]) for g in regs]; ep = f"E{max(ids) + 1:02d}"
     num = max([x["numero"] for x in n["episodios"] if x["quadro"] == quadro] + [g["cadastro"]["numero"] for g in regs if g.get("cadastro") and g["cadastro"]["quadro"] == quadro and g.get("estado") != "CANCELADA"] + [0]) + 1
     while str(num) in L.ler(root / "data/pautas.json").get("numeros_reservados", {}).get(quadro, {}): num += 1   # numero com roteiro pronto fora do cadastro
-    at = list(atmosfera) or p.get("atmosferas", []); cor = C.escolher(ep, at, root) if quadro == "FORA" else None
+    at = list(atmosfera) or p.get("atmosferas", []); cor = C.escolher(ep, at, root) if quadro == "FORA" else None; mont = V.escolher(ep, root) if quadro == "FORA" else None
     g = {"episodio": ep, "estado": "EM_CRIACAO", "solicitacao": {"id": pedido or uuid.uuid4().hex[:12], "quando": _agora(), "tema_informado": bool(tema)}, "motor": MOTOR[quadro],
-         "cadastro": {"quadro": quadro, "numero": num, "titulo": p["tema"], "referencia": p.get("referencia") or referencia or "", "nota": p.get("nota", ""), "atmosferas": at, "familiaridade": p.get("familiaridade", "HIPÓTESE")}, "cor": cor, "tentativas": 0, "dono_aprovou": False, "historico": []}
-    if cor is None: g.pop("cor")
+         "cadastro": {"quadro": quadro, "numero": num, "titulo": p["tema"], "referencia": p.get("referencia") or referencia or "", "nota": p.get("nota", ""), "atmosferas": at, "familiaridade": p.get("familiaridade", "HIPÓTESE")}, "cor": cor, "montagem": mont, "tentativas": 0, "dono_aprovou": False, "historico": []}
+    if cor is None: g.pop("cor"); g.pop("montagem")
     _grava(ep, g, root); return ep, g, "producao criada"
 
 
@@ -141,7 +141,7 @@ def main(a=None):
     s.add_parser("grade"); c = s.add_parser("cancelar"); c.add_argument("ep"); c.add_argument("motivo"); f = s.add_parser("refazer"); f.add_argument("ep"); f.add_argument("etapa", nargs="?", default="montagem", choices=["previa", "capa", "montagem"])
     a = p.parse_args(a)
     if getattr(a, "ep", None) and not L.ep_valido(a.ep): sys.exit("episodio invalido (use o id interno, ex.: E37)")
-    if a.c == "iniciar": ep, g, m = iniciar(quadro=a.quadro, tema=a.tema, referencia=a.referencia, atmosfera=a.atmosfera, pedido=a.pedido); print(m); print(json.dumps({k: g.get(k) for k in ("episodio", "estado", "solicitacao", "motor", "cadastro", "cor") if g.get(k)}, ensure_ascii=False, indent=1)); print(status(ep))
+    if a.c == "iniciar": ep, g, m = iniciar(quadro=a.quadro, tema=a.tema, referencia=a.referencia, atmosfera=a.atmosfera, pedido=a.pedido); print(m); print(json.dumps({k: g.get(k) for k in ("episodio", "estado", "solicitacao", "motor", "cadastro", "cor", "montagem") if g.get(k)}, ensure_ascii=False, indent=1)); print(status(ep))
     elif a.c == "status": print(status(a.ep))
     elif a.c == "grade": print(painel_grade())
     elif a.c == "retomar": md, run, por = retomar(a.ep); print(f"MODO: {md}" + (f" (video do run {run})" if run else "") + f"\nPOR QUE: {por}\n"); print(status(a.ep))

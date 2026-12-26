@@ -12,9 +12,9 @@
   "FORA": {
    "motor": "fora_mesa",
    "modelo": "E47",
-   "aprovado": "25/12/2026 10:13, \"Aprovado\", FORA 20",
-   "versao": 8,
-   "sha256": "e16109afa26a8c1754fbd192b5ca63ad46ce0de47f3472014123c5d2ec51abbe",
+   "aprovado": "26/12/2026 17:30, \"SIMPLESMENTE SENSACIONAL... tudo está lindo, pode integrar e atualizar essa regra tudo no nosso motor... vamos randomizar sempre\", cinco montagens novas vistas em amostra; estilo de 25/12 (FORA 20) mantido",
+   "versao": 9,
+   "sha256": "f45e6a0f92e9f4ba5ffb06ddac778cc343df5879636a3fb8848bf634db9c86e7",
    "nome": "FORA DO CONTEXTO",
    "estilo": "Mesa de investigação",
    "prancha": "docs/img/modelo_FORA.jpg",
@@ -27,6 +27,7 @@
     "legenda em cartão claro, palavra falada em laranja"
    ],
    "varia": [
+    "montagem (6, sempre sorteada, nunca igual às 3 últimas): mesa, julgamento, quebra-cabeça, mural, uma pintura só, dossiê",
     "cor de fundo (12 paletas, sorteada)",
     "objeto-símbolo",
     "caminho das estações",
@@ -35,7 +36,7 @@
     "trilha"
    ],
    "nunca": [
-    "pintura colorida ou em tela cheia",
+    "pintura colorida; pintura em tela cheia fora da montagem 'uma pintura só' (sempre em preto e branco com meio-tom)",
     "paisagem filmada",
     "fundo sempre branco",
     "tira que repete a legenda inteira"
