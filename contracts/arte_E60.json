@@ -283,37 +283,37 @@
      "e": "tira",
      "id": "a1",
      "texto": "A CARNE",
-     "y": 800,
+     "y": 776,
      "em": "S01-0.5",
      "rot": -1.2,
-     "fs": 96,
+     "fs": 86,
      "sai": "S01:disse-0.25",
-     "x": 98
+     "x": 110
     },
     {
      "e": "tira",
      "id": "a2",
      "texto": "É FRACA:",
-     "y": 904,
+     "y": 876,
      "em": "S01-0.5",
      "rot": 1.2,
-     "fs": 96,
+     "fs": 86,
      "sai": "S01:disse-0.2",
-     "x": 197
+     "x": 226
     },
     {
      "e": "tira",
      "id": "a0",
      "texto": "É DESCULPA?",
-     "y": 979,
+     "y": 984,
      "em": "S01+0.45",
      "rot": -1.2,
-     "fs": 96,
+     "fs": 86,
      "cor": "laranja",
      "de": "dir",
      "sai": "S01:disse-0.12",
      "som": 1.8,
-     "x": 47
+     "x": 76
     },
     {
      "e": "foto",
@@ -624,7 +624,7 @@
      "e": "tira",
      "id": "g1",
      "texto": "PROMETEU",
-     "y": 866,
+     "y": 850,
      "em": "S07:prometido-0.3",
      "rot": -1.3,
      "fs": 96,
@@ -642,13 +642,13 @@
      "e": "tira",
      "id": "g2",
      "texto": "E NEGOU",
-     "y": 974,
+     "y": 976,
      "em": "S07:negou-0.2",
      "rot": 1.3,
-     "fs": 100,
+     "fs": 94,
      "cor": "laranja",
      "de": "esq",
-     "x": 159
+     "x": 173
     }
    ]
   },
@@ -721,7 +721,7 @@
      "e": "tira",
      "id": "i1",
      "texto": "É DESCULPA",
-     "y": 866,
+     "y": 800,
      "em": "S09:desculpa-0.3",
      "rot": -1.3,
      "fs": 96,
@@ -739,7 +739,7 @@
      "e": "tira",
      "id": "i2",
      "texto": "É PEDIR AJUDA",
-     "y": 984,
+     "y": 920,
      "em": "S09:motivo-0.1",
      "rot": 1.2,
      "fs": 92,
@@ -836,24 +836,24 @@
      "e": "tira",
      "id": "k1",
      "texto": "NÃO ESPERE",
-     "y": 866,
+     "y": 846,
      "em": "S11:não-0.15",
      "rot": -1.3,
-     "fs": 96,
+     "fs": 90,
      "de": "esq",
-     "x": 98
+     "x": 130
     },
     {
      "e": "tira",
      "id": "k2",
      "texto": "ORE ANTES",
-     "y": 974,
+     "y": 972,
      "em": "S11:ore-0.15",
      "rot": 1.3,
-     "fs": 100,
+     "fs": 94,
      "cor": "laranja",
      "de": "esq",
-     "x": 79
+     "x": 94
     },
     {
      "e": "caneta",
@@ -888,25 +888,25 @@
      "e": "tira",
      "id": "a5",
      "texto": "VIGIAI",
-     "y": 880,
+     "y": 846,
      "em": "S12:que-0.1",
      "rot": 1.2,
-     "fs": 100,
+     "fs": 94,
      "de": "esq",
-     "x": 278
+     "x": 290
     },
     {
      "e": "tira",
      "id": "a6",
      "texto": "E ORAI",
-     "y": 974,
+     "y": 972,
      "em": "S12:precisa",
      "rot": -1.2,
-     "fs": 100,
+     "fs": 94,
      "cor": "laranja",
      "de": "esq",
      "som": 1.6,
-     "x": 221
+     "x": 232
     },
     {
      "e": "caneta",
@@ -919,7 +919,7 @@
      "e": "etiqueta",
      "texto": "MATEUS 26:41",
      "x": 150,
-     "y": 806,
+     "y": 772,
      "em": "S12:que"
     }
    ]
