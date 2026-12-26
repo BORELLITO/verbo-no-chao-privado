@@ -1,23 +1,4 @@
 {
- "episodio": "E58",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "2d811b472224",
-  "quando": "2026-12-26T01:17Z",
-  "tema_informado": true
- },
- "motor": "fora_mesa",
- "cadastro": {
-  "quadro": "FORA",
-  "numero": 24,
-  "titulo": "O QUE O HOMEM SEMEAR",
-  "referencia": "Gálatas 6:7",
-  "nota": "",
-  "atmosferas": [
-   "reflexao"
-  ],
-  "familiaridade": "HIPÓTESE editorial, sem métrica"
- },
  "cor": {
   "paleta": "nevoa",
   "hex": "#ACC0D0",
@@ -38,7 +19,59 @@
   "justificativa": "Claro e frio: ceu nublado, consolo sem festa.",
   "versao": 1
  },
- "tentativas": 0,
+ "cadastro": {
+  "quadro": "FORA",
+  "numero": 24,
+  "titulo": "O QUE O HOMEM SEMEAR",
+  "referencia": "Gálatas 6:7",
+  "nota": "",
+  "atmosferas": [
+   "reflexao"
+  ],
+  "familiaridade": "HIPÓTESE editorial, sem métrica"
+ },
+ "solicitacao": {
+  "id": "2d811b472224",
+  "quando": "2026-12-26T01:17Z",
+  "tema_informado": true
+ },
+ "episodio": "E58",
+ "nome": "FORA DO CONTEXTO 24 — O QUE O HOMEM SEMEAR: É PRAGA PARA OS OUTROS?",
+ "estado": "PAROU_NOS_AVISOS",
+ "parou_em": "PAROU_NOS_AVISOS",
+ "motivos": [
+  "3 aviso(s) na previa: corrigir o plano e rodar de novo"
+ ],
+ "tentativas": 1,
+ "avisos_previa": 3,
+ "modo": "completo",
+ "run_id": "51879295567",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "0512b912bc794dc0aae7e1afa7faa8704c52b420f663ba058a03e535fb1d4cf8",
+  "voz": "05c57818fb967d95974a6c8169cc2dd34f9e6bac587bac64a1d32096e38be328",
+  "plano": "39ae47d7353b608bd851aed2bc7eb647442626bab72c0e4095bf18836bc67bb3",
+  "capa": "142b033d4c0453a40ca4d3a03ff7dfcd5012a549b5ceb1c60d1340c50f3126e9"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "fora_mesa": 8,
+  "commit": "3ecf0adb95cb"
+ },
+ "etapas": {
+  "previa": {
+   "ok": false,
+   "run": "51879295567",
+   "quando": "2026-12-26T01:48Z"
+  },
+  "montagem": {
+   "ok": false,
+   "run": "51879295567",
+   "quando": "2026-12-26T01:48Z"
+  }
+ },
+ "quando": "2026-12-26T01:48Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
