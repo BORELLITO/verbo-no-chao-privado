@@ -8,7 +8,7 @@
  "variacao": {
   "objeto_simbolo": "a mão que semeia: na abertura ela é usada como ameaça; no fim, volta como convite para fazer o bem",
   "abertura": "rosto de cólera recortado com o título; aos 2 s ele sai e entra um camponês semeando, com VAI COLHER O QUE PLANTOU circulado",
-  "transicao": "a mesa anda como arado: vai até o fim do sulco, desce uma linha e volta no sentido contrário",
+  "transicao": "a mesa anda como quem ara: segue o sulco, desce, volta um passo, desce de novo e sobe pelo outro lado; no fim retorna ao primeiro sulco",
   "virada": "a ameaça e o camponês caem; no lugar entra outro semeador com o versículo 9: NÃO NOS CANSEMOS DE FAZER O BEM"
  },
  "estacoes": {
@@ -33,28 +33,28 @@
    1
   ],
   "F": [
-   0,
-   1
-  ],
-  "G": [
-   0,
-   2
-  ],
-  "H": [
    1,
    2
   ],
-  "I": [
+  "G": [
    2,
    2
   ],
-  "J": [
+  "H": [
    3,
    2
   ],
-  "K": [
+  "I": [
    3,
    1
+  ],
+  "J": [
+   3,
+   0
+  ],
+  "K": [
+   4,
+   0
   ]
  },
  "capa": {
@@ -554,7 +554,7 @@
      "w": 880,
      "rot": -1.0,
      "em": "S06-0.4",
-     "de": "esq"
+     "de": "baixo"
     },
     {
      "e": "tira",
@@ -599,7 +599,7 @@
      "w": 780,
      "rot": 1.1,
      "em": "S07-0.4",
-     "de": "baixo"
+     "de": "dir"
     },
     {
      "e": "tira",
@@ -696,7 +696,7 @@
      "w": 860,
      "rot": 1.1,
      "em": "S09-0.4",
-     "de": "dir"
+     "de": "cima"
     },
     {
      "e": "tira",
@@ -741,7 +741,7 @@
      "w": 780,
      "rot": -1.0,
      "em": "S10-0.4",
-     "de": "dir"
+     "de": "cima"
     },
     {
      "e": "tira",
@@ -786,7 +786,7 @@
      "w": 860,
      "rot": 1.0,
      "em": "S11-0.4",
-     "de": "cima"
+     "de": "dir"
     },
     {
      "e": "tira",
