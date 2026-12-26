@@ -1,23 +1,4 @@
 {
- "episodio": "E62",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "05f9cebc2d83",
-  "quando": "2026-12-26T15:39Z",
-  "tema_informado": false
- },
- "motor": "fora_mesa",
- "cadastro": {
-  "quadro": "FORA",
-  "numero": 26,
-  "titulo": "DEUS ESCREVE CERTO POR LINHAS TORTAS",
-  "referencia": "Romanos 11:33",
-  "nota": "não é versículo; Romanos 11:33 fala dos caminhos de Deus",
-  "atmosferas": [
-   "investigacao"
-  ],
-  "familiaridade": "HIPÓTESE editorial, sem métrica"
- },
  "cor": {
   "paleta": "cafe",
   "hex": "#4E3222",
@@ -36,7 +17,62 @@
   "justificativa": "Madeira de mesa: assunto de familia e trabalho.",
   "versao": 1
  },
+ "cadastro": {
+  "quadro": "FORA",
+  "numero": 26,
+  "titulo": "DEUS ESCREVE CERTO POR LINHAS TORTAS",
+  "referencia": "Romanos 11:33",
+  "nota": "não é versículo; Romanos 11:33 fala dos caminhos de Deus",
+  "atmosferas": [
+   "investigacao"
+  ],
+  "familiaridade": "HIPÓTESE editorial, sem métrica"
+ },
+ "solicitacao": {
+  "id": "05f9cebc2d83",
+  "quando": "2026-12-26T15:39Z",
+  "tema_informado": false
+ },
+ "episodio": "E62",
+ "nome": "FORA DO CONTEXTO 26 — DEUS ESCREVE CERTO POR LINHAS TORTAS?",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
  "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "51971746590",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "d035d11679ba75e857b456665ddcec42ce0c25a7e02a76bf44e7c043b6082e0a",
+  "voz": "a054039d530bb3a2d09119fa75597e978739469d598864ec21c327fb1f2059f5",
+  "plano": "69f44761e15d5337e8ccd0c6b8228466dfd9750c896d4643f0b9b7e804709a8e",
+  "capa": "1fccf38b9068b7f35750159f4060f3fc810db9e467558ce3ef346403a524c86f"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "fora_mesa": 8,
+  "commit": "143a1472ec4d"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "51971746590",
+   "quando": "2026-12-26T16:11Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "51971746590",
+   "quando": "2026-12-26T16:11Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "51971746590",
+   "quando": "2026-12-26T16:11Z"
+  }
+ },
+ "quando": "2026-12-26T16:11Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
