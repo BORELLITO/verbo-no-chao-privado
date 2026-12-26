@@ -1,0 +1,44 @@
+{
+ "episodio": "E58",
+ "estado": "EM_CRIACAO",
+ "solicitacao": {
+  "id": "2d811b472224",
+  "quando": "2026-12-26T01:17Z",
+  "tema_informado": true
+ },
+ "motor": "fora_mesa",
+ "cadastro": {
+  "quadro": "FORA",
+  "numero": 24,
+  "titulo": "O QUE O HOMEM SEMEAR",
+  "referencia": "Gálatas 6:7",
+  "nota": "",
+  "atmosferas": [
+   "reflexao"
+  ],
+  "familiaridade": "HIPÓTESE editorial, sem métrica"
+ },
+ "cor": {
+  "paleta": "nevoa",
+  "hex": "#ACC0D0",
+  "atmosferas": [
+   "reflexao"
+  ],
+  "candidatas": [
+   "cafe",
+   "musgo",
+   "nevoa",
+   "papel",
+   "petroleo"
+  ],
+  "ultimas": [
+   "areia",
+   "vinho"
+  ],
+  "justificativa": "Claro e frio: ceu nublado, consolo sem festa.",
+  "versao": 1
+ },
+ "tentativas": 0,
+ "dono_aprovou": false,
+ "historico": []
+}
