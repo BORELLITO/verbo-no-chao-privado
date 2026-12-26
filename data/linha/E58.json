@@ -43,37 +43,37 @@
  "tentativas": 0,
  "avisos_previa": 0,
  "modo": "completo",
- "run_id": "51882080141",
- "pedido": "e58-r4",
+ "run_id": "51884050611",
+ "pedido": "e58-r5",
  "impressao": {
   "roteiro": "4f66302c00eb80779e0528b592c9dcf9de2fb45d07813d29b614d8adfaea2f0c",
   "voz": "05c57818fb967d95974a6c8169cc2dd34f9e6bac587bac64a1d32096e38be328",
-  "plano": "7c5b03ee50c5fb76d42ac4c5815c4783c55c06e54a7a1acc808d11f0242945e0",
+  "plano": "388b465c32fc146a0a237992137be15e1272dae66b3fba824a35b6e793abe44e",
   "capa": "142b033d4c0453a40ca4d3a03ff7dfcd5012a549b5ceb1c60d1340c50f3126e9"
  },
  "versoes": {
   "nucleo": 11,
   "fora_mesa": 8,
-  "commit": "705cda48caa0"
+  "commit": "9333b49dec00"
  },
  "etapas": {
   "previa": {
    "ok": true,
-   "run": "51882080141",
-   "quando": "2026-12-26T02:24Z"
+   "run": "51884050611",
+   "quando": "2026-12-26T02:45Z"
   },
   "montagem": {
    "ok": true,
-   "run": "51882080141",
-   "quando": "2026-12-26T02:24Z"
+   "run": "51884050611",
+   "quando": "2026-12-26T02:45Z"
   },
   "conferencia": {
    "ok": true,
-   "run": "51882080141",
-   "quando": "2026-12-26T02:24Z"
+   "run": "51884050611",
+   "quando": "2026-12-26T02:45Z"
   }
  },
- "quando": "2026-12-26T02:24Z",
+ "quando": "2026-12-26T02:45Z",
  "dono_aprovou": false,
  "drive": null,
  "historico": [
@@ -100,6 +100,12 @@
    "motivos": [
     "a montagem, a capa ou o audio reprovou: ler o log"
    ]
+  },
+  {
+   "estado": "PRONTO_PARA_ASSISTIR",
+   "run_id": "51882080141",
+   "quando": "2026-12-26T02:24Z",
+   "motivos": []
   }
  ]
 }
