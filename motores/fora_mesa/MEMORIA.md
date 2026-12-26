@@ -31,3 +31,4 @@
 - v8 (2026-12-25): Campos opcionais: caneta com caixa propria (marca dentro da pagina), som e som_sai por peca. Sem eles nada muda
 
 - FORA 23 (25/12, aprovado pelo dono às 21:17): X sobre tira que já diz NÃO vira dupla negação; usar círculo. Tira nunca sobre as mãos que mostram o objeto da fala. Vale buscar no Rijksmuseum pela frase do versículo em holandês: há gravura do próprio texto. `som_sai` não existe em `recorte`.
+- FORA 24 (25/12, ainda sem aprovação do dono): o aviso de tira sob os ícones mede no FIM de cada legenda: tira que entra pela direita (`de: dir`) perto desse instante reprova, e também quando a câmera sai para a esquerda antes de a fala acabar. Entrar pela esquerda e, em cena de pausa curta, ir para baixo ou para a direita. Título com três tiras: rosto da abertura com w perto de 590 para os olhos ficarem livres.
