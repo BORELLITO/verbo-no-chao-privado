@@ -37,18 +37,16 @@
  },
  "episodio": "E58",
  "nome": "FORA DO CONTEXTO 24 — O QUE O HOMEM SEMEAR: É PRAGA PARA OS OUTROS?",
- "estado": "PAROU_NA_MONTAGEM",
- "parou_em": "PAROU_NA_MONTAGEM",
- "motivos": [
-  "a montagem, a capa ou o audio reprovou: ler o log"
- ],
- "tentativas": 2,
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
+ "tentativas": 0,
  "avisos_previa": 0,
  "modo": "completo",
- "run_id": "51881435740",
- "pedido": "e58-r3",
+ "run_id": "51882080141",
+ "pedido": "e58-r4",
  "impressao": {
-  "roteiro": "0512b912bc794dc0aae7e1afa7faa8704c52b420f663ba058a03e535fb1d4cf8",
+  "roteiro": "4f66302c00eb80779e0528b592c9dcf9de2fb45d07813d29b614d8adfaea2f0c",
   "voz": "05c57818fb967d95974a6c8169cc2dd34f9e6bac587bac64a1d32096e38be328",
   "plano": "7c5b03ee50c5fb76d42ac4c5815c4783c55c06e54a7a1acc808d11f0242945e0",
   "capa": "142b033d4c0453a40ca4d3a03ff7dfcd5012a549b5ceb1c60d1340c50f3126e9"
@@ -56,21 +54,26 @@
  "versoes": {
   "nucleo": 11,
   "fora_mesa": 8,
-  "commit": "9de48c311ed9"
+  "commit": "705cda48caa0"
  },
  "etapas": {
   "previa": {
    "ok": true,
-   "run": "51881435740",
-   "quando": "2026-12-26T02:08Z"
+   "run": "51882080141",
+   "quando": "2026-12-26T02:24Z"
   },
   "montagem": {
-   "ok": false,
-   "run": "51881435740",
-   "quando": "2026-12-26T02:08Z"
+   "ok": true,
+   "run": "51882080141",
+   "quando": "2026-12-26T02:24Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "51882080141",
+   "quando": "2026-12-26T02:24Z"
   }
  },
- "quando": "2026-12-26T02:08Z",
+ "quando": "2026-12-26T02:24Z",
  "dono_aprovou": false,
  "drive": null,
  "historico": [
@@ -86,6 +89,14 @@
    "estado": "PAROU_NA_MONTAGEM",
    "run_id": "51880501415",
    "quando": "2026-12-26T02:01Z",
+   "motivos": [
+    "a montagem, a capa ou o audio reprovou: ler o log"
+   ]
+  },
+  {
+   "estado": "PAROU_NA_MONTAGEM",
+   "run_id": "51881435740",
+   "quando": "2026-12-26T02:08Z",
    "motivos": [
     "a montagem, a capa ou o audio reprovou: ler o log"
    ]
