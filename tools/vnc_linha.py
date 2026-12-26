@@ -130,9 +130,9 @@ Depois: python -m motores.travas plano contracts/arte_{ep}.json ate PLANO_OK. As
     s += bloco("ROTEIRO (texto exato da narracao)", "\n".join(f"{c['id']} [{c['block']}] {c['text']}" for c in cfg["scenes"]) + f"\nReferencia: {cfg['reference']}\nVersiculo: {json.dumps(cfg.get('anchor_verse'), ensure_ascii=False)}\nTitulo: {' '.join(cfg.get('title_lines', []))}")
     s += bloco("IDENTIDADE DOS QUADROS (nao desviar)", __import__("motores.identidade", fromlist=["x"]).ficha()) + bloco("REGRAS DE TODOS OS MOTORES (legenda, logo, areas, som)", txt("motores/README.md")) + bloco(f"COMO MONTAR: {m}", txt(f"motores/{m}/INSTRUCOES.md")) + bloco(f"MEMORIA: {m}", txt(f"motores/{m}/MEMORIA.md")) + bloco("MEMORIA: nucleo", txt("motores/nucleo/MEMORIA.md"))
     if m == "fora_mesa": s += bloco("COR DE FUNDO DESTE EPISODIO (ja sorteada; use exatamente esta em `paleta`)", json.dumps(registro(ep, root).get("cor") or __import__("tools.vnc_cores", fromlist=["x"]).escolher(ep, root=root), ensure_ascii=False))
-    if m in ("fora_mesa", "dores_luz"):
-        from tools import vnc_montagem as V; s += bloco("MONTAGEM DESTE EPISODIO (ja sorteada; use exatamente esta em `montagem` e siga a secao dela nas INSTRUCOES)", json.dumps(registro(ep, root).get("montagem") or V.escolher(ep, root, motor=m), ensure_ascii=False))
-    s += bloco("JA USADO NESTE QUADRO (nao repetir)", json.dumps([{"episodio": a["episode"], "variacao": a.get("variacao"), "paleta": a.get("paleta"), "tipo_de_montagem": a.get("montagem", "mesa" if m == "fora_mesa" else "cenas"), "luz": a.get("luz"), "montagem": T.assinatura(a), "obras": sorted(o["url"] for o in a.get("obras", {}).values())} for a in ant[:4]], ensure_ascii=False, indent=1))
+    from tools import vnc_montagem as V   # os tres quadros tem montagem sorteada
+    s += bloco("MONTAGEM DESTE EPISODIO (ja sorteada; use exatamente esta em `montagem` e siga a secao dela nas INSTRUCOES)", json.dumps(registro(ep, root).get("montagem") or V.escolher(ep, root, motor=m), ensure_ascii=False))
+    s += bloco("JA USADO NESTE QUADRO (nao repetir)", json.dumps([{"episodio": a["episode"], "variacao": a.get("variacao"), "paleta": a.get("paleta"), "tipo_de_montagem": a.get("montagem", V.CATALOGO[m][1]), "luz": a.get("luz"), "montagem": T.assinatura(a), "obras": sorted(o["url"] for o in a.get("obras", {}).values())} for a in ant[:4]], ensure_ascii=False, indent=1))
     if ant: s += bloco(f"EXEMPLO DE FORMATO ({ant[0]['episode']}): copie a estrutura, nunca as ideias", json.dumps(ant[0], ensure_ascii=False))
     return s
 

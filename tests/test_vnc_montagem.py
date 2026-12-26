@@ -101,3 +101,49 @@ class DoresDesenho(G.Fumaca):
         try: g = lambda t: pg.g.evaluate("t=>{quadro(t);return [document.getElementById('tela').style.transform,+document.getElementById('esc').style.opacity]}", t); a, b, c = g(.1), g(tp["cenas"][1]["ini"] - .2), g(tp["cenas"][2]["fim"] - .5); self.assertEqual(len({a[0], b[0], c[0]}), 3); self.assertGreater(a[1], .95); self.assertLess(c[1], .2)
         finally: pg.fim()
 for n in [n for n in dir(G.Fumaca) if n.startswith("test_")]: setattr(DoresDesenho, n, None)
+
+
+class HistoriasSorteioERegras(unittest.TestCase):   # dono, 26/12/2026 20:34
+    MO = "historias_pintura"; N = list(V.regra(motor=MO)["montagens"]); B = ler(R / "contracts/arte_E52.json"); P = staticmethod(lambda m: V.exemplo(HistoriasSorteioERegras.B, m))
+    def test_nunca_repete_as_tres_ultimas_e_usa_todas(self):
+        h = []
+        for n in range(67, 167): m = V.escolher(f"E{n}", hist=h, motor=self.MO)["nome"]; self.assertNotIn(m, [x for _, x in h[:3]]); h.insert(0, (f"E{n}", m))
+        self.assertGreaterEqual(min(sum(x == m for _, x in h) for m in self.N), 10)
+    def test_quadros_nao_se_misturam(self):
+        self.assertTrue(V.conferir({"episode": "E99", "motor": self.MO, "montagem": "vitral"}, [])); self.assertTrue(V.conferir({"episode": "E99", "motor": "dores_luz", "montagem": "retabulo"}, [])); self.assertTrue(V.conferir({"episode": "E99", "motor": self.MO}, []))
+        self.assertEqual(V.motor_de("E52"), self.MO); self.assertEqual({m for _, m in V.historico("", motor=self.MO)}, {"dentro"})
+    def test_as_seis_passam_na_trava_e_na_abertura(self):
+        for m in self.N: p = self.P(m); self.assertEqual((T.validar(p), ignorados(p), I.abertura(p)), ([], [], []), m)
+    def test_cada_uma_tem_de_mostrar_a_ideia_dela(self):
+        def erro(m, f, t): p = copy.deepcopy(self.P(m)); f(p["cenas"]); self.assertTrue(any(t in e for e in T.validar(p)), (m, t, T.validar(p)))
+        erro("dentro", lambda c: c["S05"].update(painel="esq"), "so existe na montagem retabulo"); erro("galeria", lambda c: c["S05"].update(saida="vela"), "so existe na montagem original")
+        erro("teatro", lambda c: [x.pop("cortina", None) for x in c.values()], "2 a 5 vezes"); erro("teatro", lambda c: c["S04"].update(cenario="roda"), "cenario desconhecido")
+        erro("retabulo", lambda c: c["S12"].update(painel="esq"), "ultima cena e no centro"); erro("retabulo", lambda c: c["S02"].update(painel="centro"), "cedo demais"); erro("retabulo", lambda c: c["S04"].pop("painel"), "precisa de painel")
+        erro("mergulho", lambda c: c["S04"].pop("olho"), "falta olho"); erro("mosaico", lambda c: c["S04"].update(fogo=True), "nao combina")
+    def test_montagem_nova_nao_conta_como_repeticao_da_original(self): self.assertFalse(any("quase igual" in e for e in T.comparar({**self.P("galeria"), "episode": "E99"}, [self.B])))
+
+
+@unittest.skipUnless(TEM, "sem Chrome/playwright")
+class HistoriasDesenho(G.Fumaca):
+    def simples(self, m):
+        p = copy.deepcopy(HistoriasSorteioERegras.P(m))
+        for i, c in enumerate(p["cenas"].values()): c.pop("caixa", None); c["pontos"] = ([[.5, .4, 1.0], [.5, .4, 1.15]], [[.5, .4, 1.2], [.5, .4, 1.0]], [[.3, .5, 1.3], [.7, .5, 1.3]])[i % 3]
+        return p
+    def test_as_cinco_novas_no_episodio_inteiro_e_na_capa(self):
+        from tools.vnc_motor_previa import tempos
+        for m in HistoriasSorteioERegras.N[1:]:
+            with self.subTest(m): self.rodar(self.simples(m), tempos("E52")); self.capa(self.simples(m), ler(R / "episodes/E52.json"))
+    def test_galeria_parede_nao_vaza_na_legenda(self):   # regressao de 26/12: parede larga demais cobria o escuro da legenda nos ultimos quadros
+        import io, tempfile
+        from pathlib import Path
+        from unittest import mock
+        import numpy as np
+        from PIL import Image
+        from motores.nucleo import render as N
+        from tools.vnc_motor_previa import tempos
+        tp = tempos("E52"); d = Path(tempfile.mkdtemp())
+        with mock.patch.multiple("motores.nucleo.arte", mascara=G._mascara, _isnet_na_regiao=lambda *a: None): pg = N.Pagina(d, N.montar(self.simples("galeria"), lambda i: self.t / "o.jpg", d), tp)
+        try:
+            for c in tp["cenas"][1:]: self.assertLess(np.asarray(Image.open(io.BytesIO(pg.foto(c["ini"] + .2))).convert("L"), dtype=float)[1650:1900].mean(), 30, c["id"])
+        finally: pg.fim()
+for n in [n for n in dir(G.Fumaca) if n.startswith("test_")]: setattr(HistoriasDesenho, n, None)

@@ -4,6 +4,8 @@
 - 23/12/2026: aprovou o estilo, com o nome atrás da figura e a travessia entre pinturas.
 - Regras do quadro continuam em `series/historias-da-biblia/` (roteiro, numeração, direitos).
 - 23/12/2026 21:31: aprovou o HISTÓRIAS DA BÍBLIA 4 (PEDRO NEGOU JESUS), primeiro episódio inteiro deste motor.
+- 26/12/2026 20:34: aprovou as cinco montagens novas (galeria, teatro, retábulo, mergulho, mosaico), sorteadas junto com a original. Amostras feitas com trechos do HISTÓRIAS 10.
+- Lições das montagens: nome visível no quadro 0 (a cortina e as pedras não podem esconder); parede muito larga vazava por cima do escuro da legenda (hoje só o trecho perto da câmera é desenhado, com teste); fundo do retábulo tem de sobrar para a vista final.
 ## Erros que não podem voltar
 - Abertura em preto; borda de escudo que parecia asa em Davi (campo `apagar`); travessia que fechava no olho e escurecia (campo `passa`).
 - Capa com título sobre o rosto: hoje a figura sobe (y 740).
@@ -34,3 +36,4 @@
 - v9 (2026-12-25): Abertura nova: segunda imagem na primeira fala (S01b), nome aceso no quadro 0 e fundo sombreado atras da figura
 
 - HISTÓRIAS 11 (25/12, aprovado pelo dono às 20:34): nome próprio dito na voz tem de cair sobre a pessoa certa da pintura (na gravura do anel, Hamã é o ajoelhado; o de pé é o rei). Travessia entre dois rostos distantes: 4 pontos (dois em cada rosto), para a câmera não parar no vazio. Nome atrás da figura: cabeça baixa (y0 885, z 1.25) deixa todas as letras visíveis. Nome que o Whisper grafa em inglês (Esther, Hamam): lista explícita em `agents/e01_v2_caption_pipeline.py`.
+- v10 (2026-12-26): Cinco montagens novas no mesmo estilo (galeria, teatro, retabulo, mergulho, mosaico), sorteadas; a original fica identica

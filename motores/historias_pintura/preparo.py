@@ -10,7 +10,21 @@ def clarear(im, g):
     x = im.astype(np.float32) / 255; l = x.max(2, keepdims=True); n = np.clip((l - p) / (b - p), 0, 1) ** g; return (255 * np.clip(x * n / np.clip(l, .02, 1), 0, 1)).astype(np.uint8)
 
 
+def texturas(m, d):
+    """Materiais das montagens, desenhados aqui (sem foto de ninguem): folha de ouro, veludo e parede de museu. Sempre iguais: semente fixa."""
+    r = np.random.default_rng(7); J = lambda n, c: cv2.imwrite(str(d / n), c.clip(0, 255).astype(np.uint8), [1, 91])
+    if m in ("galeria", "retabulo", "mosaico"):
+        h = 1400; v = np.clip(.62 + .16 * A.ruido(h, h, ((160, .5), (40, .35), (9, .3), (2, .25)), r), 0, 1.15); q = np.zeros((h, h), np.float32); q[::140] = 1; q[:, ::140] = 1; v = v - .5 * cv2.GaussianBlur(q, (0, 0), 1.5)
+        J("ouro.jpg", np.stack([40 + 70 * v, 92 + 110 * v, 140 + 115 * v], 2) * np.clip(v + .25, 0, 1.1)[..., None])
+    if m == "teatro":
+        h, w = 1500, 760; x, y = np.linspace(0, 1, w)[None], np.linspace(0, 1, h)[:, None]; f = x * 9.5 + .1 * np.sin(y * 5 + x * 7) + .02 * A.ruido(h, w, ((200, 1),), r); l = np.clip((.5 + .5 * np.sin(2 * np.pi * f)) ** 1.5 * .85 + .1 + .1 * np.sin(2 * np.pi * f * 2.03 + 1) + .025 * A.ruido(h, w, ((3, 1), (1, .7)), r), 0, 1.1) * (1 - .3 * y)
+        g = np.clip(1 - np.abs(np.arange(w) - (w - 46)) / 20, 0, 1)[None, :, None] ** .5; o = np.stack([60 + 60 * l, 120 + 90 * l, 165 + 85 * l], 2) * (.6 + .4 * np.sin(y * h / 3.2))[..., None]; J("veludo.jpg", np.stack([18 + 30 * l, 8 + 22 * l, 34 + 168 * l], 2) * (1 - g) + o * g)
+    if m == "galeria":
+        h = 1200; Y, X = np.mgrid[0:h, 0:h] / 150.; a, b = (X % 2) - 1, ((Y * .75) % 2) - 1; k = np.cos(2 * np.pi * (np.hypot(a, b) * 1.6 + .25 * np.cos(5 * np.arctan2(b, a)))); v = .55 + .16 * cv2.GaussianBlur(((k > .25) & (np.abs(np.sin(np.pi * X) * np.sin(np.pi * Y * .75)) > .08)).astype(np.float32), (0, 0), 1.4) + .05 * A.ruido(h, h, ((2, .5), (1, .5)), r); J("parede.jpg", np.stack([30 * v, 26 * v, 92 * v], 2) * 1.15)
+
+
 def preparar(plano, obra_path, d):
+    if plano.get("montagem"): texturas(plano["montagem"], d)
     for s, c in plano["cenas"].items():
         m = plano["obras"][c["obra"]]; im = A.abrir(obra_path(c["obra"]), c.get("caixa") or m.get("caixa"), 2600)
         if m.get("luz"): im = clarear(im, m["luz"])

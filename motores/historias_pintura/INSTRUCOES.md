@@ -22,6 +22,23 @@ Gancho com o nome atrás da figura, escalada, virada, desfecho completo e só en
 - Capa: se o nome atrás da figura já faz parte do título, usar `capa_motor.linhas` só com o resto (PEDRO + negou Jesus).
 - `passagem` e `passagem_em` obrigatórios.
 
+## Montagem (dono, 26/12/2026): sempre sorteada
+O estilo é um só (pintura em cor plena, nome dourado atrás da figura, câmera que entra na cena); a MONTAGEM alterna. `montagem` é obrigatória do episódio 67 (id interno) em diante, sorteada por `python tools/vnc_montagem.py escolher <EP>` (o `iniciar` já grava) e nunca igual a nenhuma das 3 últimas. Catálogo: `contracts/vnc_montagens_historias_v1.json`. As cenas são as mesmas (`revelar`, `foco`, `passeio`, `frente`, `pontos`); muda a passagem de uma para a outra. Fora da original não existe `saida` (`vela` e `atravessar` são dela).
+
+| `montagem` | O que é próprio dela | Abertura |
+|---|---|---|
+| `dentro` | a original | padrão da seção Abertura |
+| `galeria` | nada a mais: cada cena é um quadro na parede, na ordem; a última recua e mostra a moldura | nome dentro do primeiro quadro |
+| `teatro` | `cortina: true` na cena que vem depois da cortina fechar (2 a 5 no vídeo, contando a S01b, só nas viradas); nas outras, `cenario`: `sobe`, `esquerda` ou `direita` | S01b sempre com cortina |
+| `retabulo` | `painel` em toda cena: `esq`, `dir` ou `centro`. Um lado da história em cada painel (filho e pai, Davi e Golias); o centro fica fechado e se abre na virada (depois da S03); mínimo 2 cenas por painel; a última é no centro e a câmera mostra os três | S01 e S01b em painéis diferentes |
+| `mergulho` | `olho: [x, y]` em toda cena menos a última: o ponto DA PINTURA em que a câmera entra. Escolher olho, cabelo, sombra, boca de gruta; nunca fundo vazio. O ponto tem de estar visível no fim da cena | `olho` da S01 no rosto |
+| `mosaico` | `onda: [x, y]` (opcional): de onde a troca começa na tela, de preferência no assunto da fala. Sem `fogo` | as pedras se encaixam em volta do nome |
+
+- Quando evitar, mesmo sorteada: `teatro` em cena de cruz ou luto (soa encenado) e `retabulo` em história sem dois lados. Nesse caso, dizer ao dono e sortear de novo com motivo escrito; nunca trocar em silêncio.
+- Título: as montagens já diminuem o nome para caber na moldura; `corpo` continua sendo o da original.
+- `python tools/vnc_montagem.py exemplo <EP> <montagem> <arquivo>` converte um plano `dentro` para ver o formato. É ponto de partida.
+- Ouro, veludo e parede são desenhados no preparo: nenhuma imagem de terceiros. Capa: segue a da original.
+
 ## Não fazer
 Nome de personagem em pintura de outra história; repetir obra com recorte diferente; travessia que mostra máscara mal cortada; pés em primeiro plano.
 

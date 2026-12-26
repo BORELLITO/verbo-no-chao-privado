@@ -69,18 +69,19 @@ def validar(p):
         t = [c.get("tipo") for c in p["cenas"].values()]
         if t[:1] != ["revelar"]: e.append("a primeira cena deve ser 'revelar' (rosto visivel desde o primeiro quadro)")
         if not p.get("passagem"): e.append("passagem biblica obrigatoria")
+        e += _historias(p)
     return e + _engessado(p)
 
 
 def assinatura(p):
     """Como o episodio se move, cena a cena. E o que se compara para saber se a montagem ficou repetida."""
-    m = p["motor"]; r = []
+    m = p["motor"]; r = []; mt = p.get("montagem"); pre = f"{mt}:" if m != "fora_mesa" and mt not in (None, "cenas", "dentro") else ""   # montagem diferente nao conta como repeticao da original
     for c in p["cenas"].values():
         if m == "fora_mesa": z = (c.get("camera") or {}).get("zoom", [1, 1.05]); r.append(f"{'+' if z[1] >= z[0] else '-'}" + ",".join(sorted(x.get("forma") or x["e"] for x in c.get("elementos", [])))); continue
         if m == "dores_luz": a, b, d = c.get("z0", 1), c.get("z1", 1.08), abs(c.get("dx", 0)) + abs(c.get("dy", 0)) + abs(c.get("x1", c.get("x", 0)) - c.get("x", 0)); t = c.get("entra", "fusao"); q = d >= 60
         else: k = c.get("pontos") or [[.5, .5, 1]]; a, b = k[0][2], k[-1][2]; t = c.get("saida", "fusao"); q = abs(k[0][0] - k[-1][0]) + abs(k[0][1] - k[-1][1]) >= .12
         if m == "dores_luz" and p.get("montagem") == "pintura": a = c.get("zoom", 1); b = c.get("z1", a * 1.06)
-        r.append(f"{c.get('tipo')}/{'lado' if q else 'aproxima' if b >= a else 'afasta'}/{t}")
+        r.append(f"{pre}{c.get('tipo')}/{'lado' if q else 'aproxima' if b >= a else 'afasta'}/{t}")
     return r
 
 
@@ -91,7 +92,7 @@ def _engessado(p):
     if m == "fora_mesa":
         if len({x.get("forma") for c in p["cenas"].values() for x in c.get("elementos", []) if x["e"] == "caneta"}) < 2: e.append("engessado: caneta com um gesto so (usar circulo, risco, sublinhado, x, seta)")
         return e
-    mt = p.get("montagem", "cenas") if m == "dores_luz" else "cenas"
+    mt = {None: "cenas", "dentro": "cenas"}.get(p.get("montagem"), p.get("montagem")) if m != "fora_mesa" else "cenas"
     if mt == "pintura":
         if len({(tuple(c.get("ponto") or ()), c.get("zoom")) for c in p["cenas"].values()}) < 6: e.append("engessado: menos de 6 enquadramentos diferentes na mesma pintura")
         return e
@@ -122,7 +123,7 @@ def comparar(p, outros):
         for k, t in (o.get("variacao") or {}).items():
             if v.get(k) and difflib.SequenceMatcher(None, _n(v[k]), _n(t)).ratio() > .85: e.append(f"variacao.{k} repete a do episodio {o['episode']}")
         if difflib.SequenceMatcher(None, assinatura(p), assinatura(o)).ratio() > .75: e.append(f"montagem quase igual a do episodio {o['episode']} (mesma sequencia de cenas e movimentos)")
-    if p.get("motor") in ("fora_mesa", "dores_luz"):
+    if p.get("motor") in MOTORES:
         from tools.vnc_montagem import conferir as montagem   # dono 26/12/2026: montagem sempre sorteada e alternada
         e += montagem(p, outros)
     if p.get("motor") == "fora_mesa":   # dono 24/12/2026: cor de fundo alterna, video e capa, para nao parecer molde
@@ -178,6 +179,29 @@ def _montagem(p, mt, est, todos, vai, ger):
                 for x in c.get("elementos", []):
                     k = est.get(x.get("estacao") or c.get("estacao"), {}).get("corte")
                     if k is not None and x.get("y") is not None and x["y"] < k + 40: e.append(f"{s}: peca em y={x['y']} acima do rasgo da folha (minimo {k + 40})")
+    return e
+
+
+def _historias(p):
+    """Regras de cada montagem das HISTORIAS (dono, 26/12/2026)."""
+    e = []; mt = p.get("montagem", "dentro"); l = list(p["cenas"].items()); so = {"painel": "retabulo", "olho": "mergulho", "cortina": "teatro", "cenario": "teatro", "onda": "mosaico"}
+    e += [f"{s}: {k} so existe na montagem {m} (plano diz {mt})" for s, c in l for k, m in so.items() if k in c and m != mt]
+    if mt == "dentro": return e
+    e += [f"{s}: saida {c['saida']} so existe na montagem original (a passagem e da propria montagem)" for s, c in l if c.get("saida", "fusao") != "fusao"]
+    if mt == "teatro":
+        e += [f"{s}: cenario desconhecido: {c['cenario']}" for s, c in l if c.get("cenario", "sobe") not in ("sobe", "esquerda", "direita")]
+        n = sum(bool(c.get("cortina", s == "S01b")) for s, c in l)
+        if len(l) >= 6 and not 2 <= n <= 5: e.append(f"teatro: a cortina fecha de 2 a 5 vezes, so nas viradas (plano fecha {n})")
+    if mt == "retabulo":
+        q = [c.get("painel") for _, c in l]
+        if any(x not in ("esq", "dir", "centro") for x in q): return e + ["retabulo: toda cena precisa de painel (esq, dir ou centro)"]
+        if len(l) >= 6:
+            if min(q.count(x) for x in ("esq", "dir", "centro")) < 2: e.append("retabulo: no minimo 2 cenas em cada painel (os dois lados da historia e o centro)")
+            if q.index("centro") < 4 if "centro" in q else False: e.append("retabulo: a porta do meio abriu cedo demais; ela guarda a virada (centro so depois da S03)")
+            if q[-1] != "centro": e.append("retabulo: a ultima cena e no centro (a camera recua e mostra os tres)")
+    if mt == "mergulho":
+        e += [f"{s}: falta olho [x,y], o ponto da pintura em que a camera entra" for s, c in l[:-1] if len(c.get("olho") or ()) != 2 or not all(0 <= x <= 1 for x in c["olho"])]
+    if mt == "mosaico": e += [f"{s}: fogo nao combina com o mosaico (a luz some enquanto as pedras viram)" for s, c in l if c.get("fogo")]
     return e
 
 

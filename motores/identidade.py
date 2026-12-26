@@ -53,7 +53,10 @@ def abertura(p):
         if not b: e.append("abertura: falta S01b, a segunda imagem dentro da primeira fala")
         elif b.get("obra") == c.get("obra"): e.append("abertura: S01b tem de ser outra pintura")
         if not c.get("aceso") or not c.get("titulo"): e.append("abertura: nome e figura prontos no quadro 0 (S01 com titulo e aceso: true)")
-        if c.get("saida") != "atravessar": e.append("abertura: a camera atravessa a figura da S01 e cai na S01b (saida: atravessar)")
+        mt = p.get("montagem", "dentro")
+        if mt == "retabulo" and b and b.get("painel") == c.get("painel"): e.append("abertura: no retabulo a S01b fica em outro painel")
+        if mt == "teatro" and b and b.get("cortina") is False: e.append("abertura: no teatro a cortina fecha e reabre na S01b")
+        if mt == "dentro" and c.get("saida") != "atravessar": e.append("abertura: a camera atravessa a figura da S01 e cai na S01b (saida: atravessar)")
     return e
 
 

@@ -15,8 +15,8 @@ CAMPOS = {
         "vitral": {"forma", "colunas", "linhas"}, "pessoa": {"obra", "caixa", "contorno", "silhueta", "macio", "base_pessoa", "gama", "claro", "centro", "tela", "larg"}, "vai": {"em", "ponto", "zoom", "z1", "tela", "abre", "brilho", "dur"},
         "cena": {"obra", "tipo", "verso", "entra", "em", "aceso", "caixa", "gama", "claro", "margem", "limiar", "apagar", "perto", "silhueta", "macio", "prof", "fonte", "corte", "halo", "base", "larg", "ponto", "x", "x1", "y", "cx", "cy", "dx", "dy", "z0", "z1", "recuo", "raios", "contraluz", "rumo", "fora", "aberta", "sem_pessoa", "zoom", "tela", "abre", "brilho", "vai", "grupo", "vao", "dobradica", "folha", "contorno", "base_pessoa", "centro"}},
     "historias_pintura": {
-        "topo": TOPO | {"passagem", "passagem_em", "selo_ate"}, "obra": INFO | {"caixa", "luz"}, "capa_motor": {"cena", "ajuste", "linhas"},
-        "cena": {"obra", "tipo", "em", "aceso", "titulo", "corpo", "pontos", "suave", "saida", "frente", "foco", "fogo", "galo", "galo_vol", "harpa", "verso", "caixa", "sx", "sy", "grupo"}}}   # grupo: cenas seguidas dentro da MESMA obra (lido pela trava de repeticao)
+        "topo": TOPO | {"passagem", "passagem_em", "selo_ate", "montagem"}, "obra": INFO | {"caixa", "luz"}, "capa_motor": {"cena", "ajuste", "linhas"},
+        "cena": {"obra", "tipo", "em", "aceso", "titulo", "corpo", "pontos", "suave", "saida", "frente", "foco", "fogo", "galo", "galo_vol", "harpa", "verso", "caixa", "sx", "sy", "grupo", "painel", "olho", "cortina", "cenario", "onda"}}}   # grupo: cenas seguidas dentro da MESMA obra (lido pela trava de repeticao)
 
 
 def ignorados(p):

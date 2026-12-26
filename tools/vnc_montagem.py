@@ -1,13 +1,14 @@
-"""Montagem de cada FORA DO CONTEXTO e DORES DA VIDA: sempre sorteada, nunca igual a nenhuma das 3 ultimas (dono, 26/12/2026). O estilo visual nao muda.
+"""Montagem de cada episodio dos tres quadros: sempre sorteada, nunca igual a nenhuma das 3 ultimas (dono, 26/12/2026). O estilo visual nao muda.
   python tools/vnc_montagem.py escolher <EP>          sorteio repetivel (semente = episodio), com preferencia para as menos usadas
-  python tools/vnc_montagem.py catalogo [FORA|DORES]               as montagens, a ideia de cada uma e quantas vezes ja foi usada
+  python tools/vnc_montagem.py catalogo [FORA|DORES|HDB]               as montagens, a ideia de cada uma e quantas vezes ja foi usada
   python tools/vnc_montagem.py exemplo <EP> <montagem> <saida.json>   converte um plano da montagem original em outra (ponto de partida e prova; nao vira episodio sozinho)"""
 import copy, hashlib, json, random, re, sys
 from pathlib import Path
 R = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(R))
 RESERVAM = ("EM_CRIACAO", "PRONTO_PARA_ASSISTIR", "FEITO_ANTES_DA_LINHA")
 ler = lambda p: json.loads(Path(p).read_text(encoding="utf8"))
-CATALOGO = {"fora_mesa": ("contracts/vnc_montagens_v1.json", "mesa"), "dores_luz": ("contracts/vnc_montagens_dores_v1.json", "cenas")}   # motor: (catalogo, montagem original, a dos videos antigos)
+CATALOGO = {"fora_mesa": ("contracts/vnc_montagens_v1.json", "mesa"), "dores_luz": ("contracts/vnc_montagens_dores_v1.json", "cenas"), "historias_pintura": ("contracts/vnc_montagens_historias_v1.json", "dentro")}
+QUADRO = {"FORA": "fora_mesa", "DORES": "dores_luz", "HDB": "historias_pintura"}   # motor: (catalogo, montagem original, a dos videos antigos)
 regra = lambda root=R, motor="fora_mesa": ler(root / CATALOGO[motor][0])
 num = lambda e: int(re.search(r"\d+", str(e)).group())
 
@@ -16,7 +17,7 @@ def motor_de(ep, root=R):
     """Motor do episodio: registro da producao, plano ou cadastro. Na duvida, FORA."""
     for f in (f"data/linha/{ep}.json", f"contracts/arte_{ep}.json"):
         if (root / f).exists() and ler(root / f).get("motor") in CATALOGO: return ler(root / f)["motor"]
-    f = root / "contracts/vnc_numeracao_v1.json"; q = next((x["quadro"] for x in ler(f)["episodios"] if x["id"] == ep), None) if f.exists() else None; return "dores_luz" if q == "DORES" else "fora_mesa"
+    f = root / "contracts/vnc_numeracao_v1.json"; q = next((x["quadro"] for x in ler(f)["episodios"] if x["id"] == ep), None) if f.exists() else None; return QUADRO.get(q, "fora_mesa")
 
 
 def historico(ep, root=R, motor="fora_mesa"):
@@ -51,6 +52,7 @@ def conferir(p, anteriores, root=R):
 def exemplo(p, m, pontos=None):
     """Plano da montagem original -> mesma historia em outra montagem. Serve de prova do motor e de ponto de partida."""
     if p.get("motor") == "dores_luz": return _exemplo_dores(copy.deepcopy(p), m)
+    if p.get("motor") == "historias_pintura": return _exemplo_historias(copy.deepcopy(p), m)
     p = copy.deepcopy(p); p["montagem"] = m; cs = p["cenas"]; s1 = cs["S01"]; ob = lambda c: [x for x in c["elementos"] if x["e"] in ("foto", "recorte")]
     a, b = ob(s1)[:2]; troca = b["em"]; est = [c["estacao"] for c in cs.values()]; s1["camera"] = {"zoom": [1.1, 1.1], "giro": 1, "foco": [{"em": "S01", "x": 540, "y": 820, "z": 1.0, "dur": .8}]}
     segundas = [x for x in s1["elementos"] if x["e"] != "foto" and str(x.get("em", "")).startswith("S01:")] + [b]
@@ -87,6 +89,16 @@ def exemplo(p, m, pontos=None):
     return p
 
 
+def _exemplo_historias(p, m):
+    if m == "dentro": return p
+    c = p["cenas"]; p["montagem"] = m; [x.pop("saida", None) for x in c.values()]
+    if m == "teatro": [c[k].update(cortina=True) for k in ("S05", "S08") if k in c]
+    if m == "retabulo": [x.update(painel=k) for x, k in zip(c.values(), ("esq", "dir", "dir", "esq", "esq", "esq", "esq", "dir", "centro", "centro", "centro", "dir", "centro"))]
+    if m == "mergulho": [x.update(olho=[.5, .4]) for x in list(c.values())[:-1]]
+    if m == "mosaico": [x.pop("fogo", None) for x in c.values()]
+    return p
+
+
 def _exemplo_dores(p, m):
     c = p["cenas"]; ks = list(c); o1 = c["S01"]["obra"]
     if m == "cenas": return p
@@ -109,6 +121,6 @@ def _exemplo_dores(p, m):
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[:1] == ["escolher"] and len(a) == 2: print(json.dumps(escolher(a[1]), ensure_ascii=False, indent=1))
-    elif a[:1] == ["catalogo"]: mo = "dores_luz" if a[1:2] == ["DORES"] else "fora_mesa"; h = [m for _, m in historico("", motor=mo)]; print("\n".join(f"{k}: {v['nome']} ({h.count(k)}x). {v['ideia']}. Abertura: {v['abertura']}" for k, v in regra(motor=mo)["montagens"].items()))
+    elif a[:1] == ["catalogo"]: mo = QUADRO[a[1] if a[1:] else "FORA"]; h = [m for _, m in historico("", motor=mo)]; print("\n".join(f"{k}: {v['nome']} ({h.count(k)}x). {v['ideia']}. Abertura: {v['abertura']}" for k, v in regra(motor=mo)["montagens"].items()))
     elif a[:1] == ["exemplo"] and len(a) == 4: Path(a[3]).write_text(json.dumps(exemplo(ler(R / f"contracts/arte_{a[1]}.json"), a[2]), ensure_ascii=False, indent=1), encoding="utf8")
     else: sys.exit(__doc__)

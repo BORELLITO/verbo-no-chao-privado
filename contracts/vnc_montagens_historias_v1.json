@@ -1,0 +1,15 @@
+{
+ "versao": 1,
+ "ordem_do_dono": "26/12/2026 17:13, 17:30 e 20:34 (\"Aprovado\"): manter o estilo visual e alternar a montagem, sempre sorteada, para nenhum video parecer molde.",
+ "desde": 67,
+ "bloqueio": 3,
+ "janela": 8,
+ "montagens": {
+  "dentro": {"nome": "Dentro da pintura", "ideia": "a original: a câmera atravessa a figura e cai na pintura seguinte; foco que troca de personagem; vela que fecha e reabre", "abertura": "nome atrás da figura; perto de 2 s a câmera atravessa a pessoa"},
+  "galeria": {"nome": "Galeria", "ideia": "as pinturas estão penduradas num museu; a câmera anda pela parede e entra em cada quadro; no fim, recua e mostra a última na parede", "abertura": "nome dentro do primeiro quadro; perto de 2 s a câmera já anda para o segundo"},
+  "teatro": {"nome": "Teatro", "ideia": "cortina de veludo e cenários que sobem ou correm para o lado; a cortina fecha antes das viradas", "abertura": "a cortina termina de abrir sobre a figura; perto de 2 s fecha e reabre em outra cena"},
+  "retabulo": {"nome": "Retábulo", "ideia": "um altar de três painéis: um lado, o outro lado e uma porta dourada no meio, que só se abre na virada; no fim, os três juntos", "abertura": "figura no painel de um lado; perto de 2 s a câmera passa pela porta fechada e chega ao outro lado"},
+  "mergulho": {"nome": "Mergulho", "ideia": "a câmera nunca para: entra num olho, no cabelo ou numa sombra e sai dentro da pintura seguinte", "abertura": "perto de 2 s a câmera mergulha no rosto da figura"},
+  "mosaico": {"nome": "Mosaico", "ideia": "pedrinhas de ouro viram em onda e formam a cena seguinte", "abertura": "as últimas pedrinhas se encaixam em volta do nome; perto de 2 s a imagem vira outra"}
+ }
+}
