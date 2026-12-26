@@ -1,0 +1,244 @@
+{
+ "id": "E65",
+ "number": 29,
+ "title_lines": [
+  "Quem não vem",
+  "pelo amor",
+  "vem pela dor?"
+ ],
+ "reference": "Romanos 2:4",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Para onde você\\Nquer voltar? Comente."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "“Quem não vem pelo amor vem pela dor” está na Bíblia?",
+  "resumo": "Não é versículo. Em Romanos 2:4, o que conduz ao arrependimento é a bondade de Deus.",
+  "ponte": "Deus corrige quem ama, como um pai. Mas ninguém pode olhar a dor do outro e dizer que foi Deus cobrando. Leia Romanos 2:1-4, Lucas 15:11-24, João 9:1-3 e Hebreus 12:5-11.",
+  "pergunta": "Para onde você precisa voltar hoje?",
+  "chamada": "Compartilhe com quem já ouviu essa frase na dor.",
+  "hashtags": [
+   "#foradocontexto",
+   "#romanos2",
+   "#palavradedeus",
+   "#biblia"
+  ],
+  "emoji": "🏠"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e65_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E65.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Romanos 2:4",
+  "texto": "Ou desprezas a riqueza da sua bondade, e tolerância, e longanimidade, ignorando que a bondade de Deus é que te conduz ao arrependimento?",
+  "traducao": "ARA"
+ },
+ "cover_style": "quadro",
+ "cover_quadro": {
+  "kicker": "FORA DO CONTEXTO · EPISÓDIO 29",
+  "big": [
+   "QUEM NÃO VEM",
+   "PELO AMOR",
+   "VEM PELA DOR?"
+  ],
+  "tagline": "O que o texto diz mesmo?"
+ },
+ "karaoke_color": "&H0066B3FF",
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Você sofreu e ouviu: quem não vem pelo amor vem pela dor?",
+   "visual": {
+    "meaning": "ditado na dor",
+    "meaning_en": "ditado na dor",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Nenhum versículo diz isso. E, em quem sofre, o ditado machuca.",
+   "visual": {
+    "meaning": "não é versículo",
+    "meaning_en": "não é versículo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Romanos dois, versículo quatro: Ou desprezas a riqueza da sua bondade, e tolerância, e longanimidade, ignorando que a bondade de Deus é que te conduz ao arrependimento?",
+   "visual": {
+    "meaning": "página",
+    "meaning_en": "página",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Paulo fala com quem julga os outros.",
+   "visual": {
+    "meaning": "quem julga",
+    "meaning_en": "quem julga",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "E o que conduz ao arrependimento, ali, é a bondade.",
+   "visual": {
+    "meaning": "bondade",
+    "meaning_en": "bondade",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Lembra do filho que saiu de casa? A fome o fez pensar.",
+   "visual": {
+    "meaning": "filho com fome",
+    "meaning_en": "filho com fome",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Mas foi da casa do pai que ele se lembrou.",
+   "visual": {
+    "meaning": "casa do pai",
+    "meaning_en": "casa do pai",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "E o pai não esperou com castigo. Correu e abraçou.",
+   "visual": {
+    "meaning": "abraço",
+    "meaning_en": "abraço",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Deus corrige quem ama, sim, como um pai.",
+   "visual": {
+    "meaning": "correção de pai",
+    "meaning_en": "correção de pai",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Só que ninguém pode olhar a dor do outro e dizer: foi Deus cobrando.",
+   "visual": {
+    "meaning": "não julgar a dor",
+    "meaning_en": "não julgar a dor",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Se você está sofrendo, isso não prova que Deus está contra você.",
+   "visual": {
+    "meaning": "Deus não está contra",
+    "meaning_en": "Deus não está contra",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Para onde você precisa voltar hoje?",
+   "visual": {
+    "meaning": "voltar",
+    "meaning_en": "voltar",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER",
+ "asr_pt_notation": true
+}

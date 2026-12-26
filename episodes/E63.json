@@ -1,0 +1,244 @@
+{
+ "id": "E63",
+ "number": 27,
+ "title_lines": [
+  "Deus deu,",
+  "Deus tirou:",
+  "cala o luto?"
+ ],
+ "reference": "Jó 1:21",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Quem você quer\\Nvisitar? Comente."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "“Deus deu, Deus tirou”: é para dizer a quem está de luto?",
+  "resumo": "Quem disse isso foi Jó, no dia em que perdeu os filhos. A dor e a fé couberam no mesmo homem.",
+  "ponte": "No começo, os amigos sentaram com Jó no chão, em silêncio. O erro veio quando quiseram explicar a dor dele. Leia Jó 1:13-22, 2:11-13, 3:1-26 e 42:7.",
+  "pergunta": "Quem precisa hoje da sua companhia?",
+  "chamada": "Compartilhe com quem quer consolar alguém.",
+  "hashtags": [
+   "#foradocontexto",
+   "#jo",
+   "#palavradedeus",
+   "#biblia"
+  ],
+  "emoji": "🤍"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e63_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E63.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Jó 1:21",
+  "texto": "Nu saí do ventre de minha mãe e nu voltarei; o Senhor o deu e o Senhor o tomou; bendito seja o nome do Senhor!",
+  "traducao": "ARA"
+ },
+ "cover_style": "quadro",
+ "cover_quadro": {
+  "kicker": "FORA DO CONTEXTO · EPISÓDIO 27",
+  "big": [
+   "DEUS DEU,",
+   "DEUS TIROU:",
+   "CALA O LUTO?"
+  ],
+  "tagline": "O que o texto diz mesmo?"
+ },
+ "karaoke_color": "&H0066B3FF",
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Já disseram a você, no luto: Deus deu, Deus tirou?",
+   "visual": {
+    "meaning": "frase no luto",
+    "meaning_en": "frase no luto",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Quem diz quer consolar, mas pode soar como: não chore.",
+   "visual": {
+    "meaning": "consolo que cala",
+    "meaning_en": "consolo que cala",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Jó um, versículo vinte e um: Nu saí do ventre de minha mãe e nu voltarei; o Senhor o deu e o Senhor o tomou; bendito seja o nome do Senhor!",
+   "visual": {
+    "meaning": "página",
+    "meaning_en": "página",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Quem disse isso foi Jó, no dia em que perdeu os filhos.",
+   "visual": {
+    "meaning": "Jó perde os filhos",
+    "meaning_en": "Jó perde os filhos",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Ele rasgou o manto, caiu em terra e adorou.",
+   "visual": {
+    "meaning": "manto rasgado",
+    "meaning_en": "manto rasgado",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "A dor e a fé couberam no mesmo homem.",
+   "visual": {
+    "meaning": "dor e fé",
+    "meaning_en": "dor e fé",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Depois, Jó lamentou muito, com palavras duras.",
+   "visual": {
+    "meaning": "lamento",
+    "meaning_en": "lamento",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "No começo, os amigos sentaram com ele no chão, sete dias, em silêncio.",
+   "visual": {
+    "meaning": "amigos em silêncio",
+    "meaning_en": "amigos em silêncio",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "O erro veio quando quiseram explicar a dor.",
+   "visual": {
+    "meaning": "explicar a dor",
+    "meaning_en": "explicar a dor",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Essa frase é oração de quem sofre, e não ordem para quem chora.",
+   "visual": {
+    "meaning": "oração de quem sofre",
+    "meaning_en": "oração de quem sofre",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Num velório, às vezes basta sentar ao lado e ficar.",
+   "visual": {
+    "meaning": "sentar ao lado",
+    "meaning_en": "sentar ao lado",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Quem precisa hoje da sua companhia, e não de explicação?",
+   "visual": {
+    "meaning": "companhia",
+    "meaning_en": "companhia",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER",
+ "asr_pt_notation": true
+}

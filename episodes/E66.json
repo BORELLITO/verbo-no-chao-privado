@@ -1,0 +1,244 @@
+{
+ "id": "E66",
+ "number": 30,
+ "title_lines": [
+  "Nem só de pão",
+  "vive o homem:",
+  "e de que mais?"
+ ],
+ "reference": "Mateus 4:4",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Que atalho você quer\\Ndeixar? Comente."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "“Nem só de pão vive o homem”: você sabe como termina?",
+  "resumo": "Jesus estava com fome no deserto quando disse isso. A frase é sobre confiar em Deus na falta.",
+  "ponte": "Ele repetiu palavras de Moisés sobre o maná. E o mesmo Jesus deu pão à multidão. Leia Mateus 4:1-11, Deuteronômio 8:2-5 e Mateus 15:32-38.",
+  "pergunta": "Que atalho você precisa deixar de lado hoje?",
+  "chamada": "Compartilhe com quem conhece só o começo da frase.",
+  "hashtags": [
+   "#foradocontexto",
+   "#mateus4",
+   "#palavradedeus",
+   "#biblia"
+  ],
+  "emoji": "🍞"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e66_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E66.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Mateus 4:4",
+  "texto": "Não só de pão viverá o homem, mas de toda palavra que procede da boca de Deus.",
+  "traducao": "ARA"
+ },
+ "cover_style": "quadro",
+ "cover_quadro": {
+  "kicker": "FORA DO CONTEXTO · EPISÓDIO 30",
+  "big": [
+   "NEM SÓ DE PÃO",
+   "VIVE O HOMEM:",
+   "E DE QUE MAIS?"
+  ],
+  "tagline": "O que o texto diz mesmo?"
+ },
+ "karaoke_color": "&H0066B3FF",
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Nem só de pão vive o homem: como você termina essa frase?",
+   "visual": {
+    "meaning": "frase popular",
+    "meaning_en": "frase popular",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Há quem complete com festa, com descanso, com o que quiser.",
+   "visual": {
+    "meaning": "festa e descanso",
+    "meaning_en": "festa e descanso",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Mateus quatro, versículo quatro: Não só de pão viverá o homem, mas de toda palavra que procede da boca de Deus.",
+   "visual": {
+    "meaning": "página",
+    "meaning_en": "página",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Jesus estava no deserto, com fome, depois de quarenta dias de jejum.",
+   "visual": {
+    "meaning": "deserto",
+    "meaning_en": "deserto",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "O tentador disse: transforme pedras em pães.",
+   "visual": {
+    "meaning": "pedras em pães",
+    "meaning_en": "pedras em pães",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Jesus não disse que o pão não importa. A fome dele era de verdade.",
+   "visual": {
+    "meaning": "fome real",
+    "meaning_en": "fome real",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Ele repetiu palavras de Moisés, que lembravam o maná no deserto.",
+   "visual": {
+    "meaning": "Moisés e o maná",
+    "meaning_en": "Moisés e o maná",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Quando faltou pão, Deus sustentou o povo dia após dia.",
+   "visual": {
+    "meaning": "sustento diário",
+    "meaning_en": "sustento diário",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "A frase é sobre confiar em Deus na falta, sem pegar atalho.",
+   "visual": {
+    "meaning": "confiar sem atalho",
+    "meaning_en": "confiar sem atalho",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "E não pode servir para negar comida a quem tem fome.",
+   "visual": {
+    "meaning": "quem tem fome",
+    "meaning_en": "quem tem fome",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "O mesmo Jesus teve compaixão e deu pão à multidão.",
+   "visual": {
+    "meaning": "pão à multidão",
+    "meaning_en": "pão à multidão",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Que atalho você precisa deixar de lado hoje?",
+   "visual": {
+    "meaning": "atalho",
+    "meaning_en": "atalho",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER",
+ "asr_pt_notation": true
+}

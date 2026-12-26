@@ -1,0 +1,244 @@
+{
+ "id": "E64",
+ "number": 28,
+ "title_lines": [
+  "Não toqueis",
+  "nos ungidos:",
+  "quem são eles?"
+ ],
+ "reference": "Salmos 105:15",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Que pergunta você\\Nguardou? Comente."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "“Não toqueis nos meus ungidos” proíbe perguntar?",
+  "resumo": "O Salmo 105 fala de Abraão, Isaque e Jacó, e o aviso era para reis que podiam fazer mal a eles.",
+  "ponte": "Líder fiel merece honra. E, na própria Bíblia, líder também foi corrigido. Leia Salmo 105:8-15, Gálatas 2:11-14 e Atos 17:11.",
+  "pergunta": "Que pergunta você ainda tem medo de fazer?",
+  "chamada": "Compartilhe com quem já ouviu essa frase.",
+  "hashtags": [
+   "#foradocontexto",
+   "#salmo105",
+   "#palavradedeus",
+   "#biblia"
+  ],
+  "emoji": "📖"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e64_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E64.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Salmos 105:15",
+  "texto": "Não toqueis nos meus ungidos, nem maltrateis os meus profetas.",
+  "traducao": "ARA"
+ },
+ "cover_style": "quadro",
+ "cover_quadro": {
+  "kicker": "FORA DO CONTEXTO · EPISÓDIO 28",
+  "big": [
+   "NÃO TOQUEIS",
+   "NOS UNGIDOS:",
+   "QUEM SÃO ELES?"
+  ],
+  "tagline": "O que o texto diz mesmo?"
+ },
+ "karaoke_color": "&H0066B3FF",
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Você questionou um líder e ouviu: não toque no ungido?",
+   "visual": {
+    "meaning": "líder questionado",
+    "meaning_en": "líder questionado",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Depois dessa frase, muita gente se cala e não pergunta mais nada.",
+   "visual": {
+    "meaning": "silêncio",
+    "meaning_en": "silêncio",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Salmo cento e cinco, versículo quinze: Não toqueis nos meus ungidos, nem maltrateis os meus profetas.",
+   "visual": {
+    "meaning": "página",
+    "meaning_en": "página",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "O salmo fala de Abraão, Isaque e Jacó, os pais do povo de Israel.",
+   "visual": {
+    "meaning": "patriarcas",
+    "meaning_en": "patriarcas",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Eram poucos, estrangeiros, andando de terra em terra.",
+   "visual": {
+    "meaning": "estrangeiros",
+    "meaning_en": "estrangeiros",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "O aviso era para reis, que podiam fazer mal a eles.",
+   "visual": {
+    "meaning": "aviso aos reis",
+    "meaning_en": "aviso aos reis",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Tocar, ali, é ferir, é fazer mal. Não é fazer pergunta.",
+   "visual": {
+    "meaning": "tocar é ferir",
+    "meaning_en": "tocar é ferir",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Na própria Bíblia, líder também foi corrigido. Paulo corrigiu Pedro, na frente de todos.",
+   "visual": {
+    "meaning": "Paulo corrige Pedro",
+    "meaning_en": "Paulo corrige Pedro",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "E em Bereia, o povo conferia nas Escrituras o que Paulo pregava.",
+   "visual": {
+    "meaning": "Bereia",
+    "meaning_en": "Bereia",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Líder fiel merece honra, e discordar não é desculpa para ofender.",
+   "visual": {
+    "meaning": "honra",
+    "meaning_en": "honra",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Mas quem foi ferido pode falar, e pode procurar ajuda.",
+   "visual": {
+    "meaning": "falar e pedir ajuda",
+    "meaning_en": "falar e pedir ajuda",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Que pergunta você ainda tem medo de fazer?",
+   "visual": {
+    "meaning": "pergunta",
+    "meaning_en": "pergunta",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER",
+ "asr_pt_notation": true
+}
