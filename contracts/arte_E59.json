@@ -9,15 +9,15 @@
  "amanhecer_dur": 4.0,
  "variacao": {
   "objeto_simbolo": "a noite: duas chamas no espelho no começo; no fim, a porta iluminada atrás de Jesus",
-  "abertura": "mulher de cabeça baixa, sem olhar para ninguém; na palavra amor, a luz pisca e outra aparece no escuro diante de duas chamas",
+  "abertura": "idoso sentado que esconde o rosto nas mãos, de costas para a luz; na palavra amor, a luz pisca e vira a chama de uma vela diante de uma mulher",
   "transicao": "a luz vem sempre da direita, e aos poucos os rostos deixam de olhar para baixo e se viram para ela",
   "virada": "depois da noite de Nicodemos, o pai abraça o filho e a luz abre; a última cena mostra Nicodemos sentado perto de Jesus"
  },
  "capa": {
-  "top": "E59-cristo"
+  "top": "E59-olhar"
  },
  "capa_motor": {
-  "cena": "S01"
+  "cena": "S08"
  },
  "obras": {
   "E59-culpa": {
@@ -115,14 +115,126 @@
  "cenas": {
   "S01": {
    "tipo": "paisagem",
+   "obra": "E59-velho",
+   "ponto": [
+    0.7437,
+    0.4515
+   ],
+   "larg": 1.1861111111111111,
+   "z0": 1.15,
+   "z1": 1.0,
+   "caixa": [
+    0.01,
+    0.005,
+    0.99,
+    0.62
+   ],
+   "margem": [
+    0.04,
+    0.66,
+    0.18,
+    0
+   ],
+   "perto": [
+    [
+     0.1415,
+     0.9951
+    ],
+    [
+     0.175,
+     0.8335
+    ],
+    [
+     0.1917,
+     0.6866
+    ],
+    [
+     0.175,
+     0.569
+    ],
+    [
+     0.1917,
+     0.4711
+    ],
+    [
+     0.2753,
+     0.4221
+    ],
+    [
+     0.359,
+     0.4368
+    ],
+    [
+     0.4844,
+     0.4319
+    ],
+    [
+     0.5932,
+     0.5102
+    ],
+    [
+     0.6601,
+     0.6866
+    ],
+    [
+     0.6768,
+     0.8335
+    ],
+    [
+     0.6601,
+     0.9951
+    ]
+   ],
+   "aceso": true,
+   "base": 1,
+   "gama": 1.2,
+   "prof": 1.3,
+   "claro": [
+    180,
+    174,
+    168
+   ]
+  },
+  "S01b": {
+   "tipo": "janela",
+   "obra": "E59-chama",
+   "ponto": [
+    0.7485,
+    0.2859
+   ],
+   "larg": 1.3888888888888888,
+   "z0": 1.07,
+   "z1": 1.0,
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.995
+   ],
+   "fonte": [
+    0.601,
+    0.1566,
+    0.8838,
+    0.4192
+   ],
+   "corte": 110,
+   "base": 1,
+   "gama": 0.85,
+   "halo": 1,
+   "aceso": true,
+   "entra": "piscar",
+   "em": "S01:amor-0.12"
+  },
+  "S02": {
+   "tipo": "paisagem",
    "obra": "E59-culpa",
    "ponto": [
-    0.6894,
-    0.3111
+    0.7677,
+    0.3081
    ],
-   "larg": 2.2222222222222223,
-   "z0": 1.2,
-   "z1": 1.0,
+   "larg": 1.5740740740740742,
+   "z0": 1.0,
+   "z1": 1.07,
    "caixa": [
     0.005,
     0.005,
@@ -179,122 +291,10 @@
      0.8535
     ]
    ],
-   "aceso": true,
-   "base": 1,
-   "gama": 0.95,
-   "prof": 1.3,
-   "macio": true
-  },
-  "S01b": {
-   "tipo": "janela",
-   "obra": "E59-chama",
-   "ponto": [
-    0.7485,
-    0.2859
-   ],
-   "larg": 1.3888888888888888,
-   "z0": 1.07,
-   "z1": 1.0,
-   "caixa": [
-    0.005,
-    0.005,
-    0.995,
-    0.995
-   ],
-   "fonte": [
-    0.601,
-    0.1566,
-    0.8838,
-    0.4192
-   ],
-   "corte": 110,
    "base": 1,
    "gama": 0.85,
-   "halo": 1,
-   "aceso": true,
-   "entra": "piscar",
-   "em": "S01:amor-0.12"
-  },
-  "S02": {
-   "tipo": "paisagem",
-   "obra": "E59-velho",
-   "ponto": [
-    0.765,
-    0.4379
-   ],
-   "larg": 1.2351851851851854,
-   "z0": 1.0,
-   "z1": 1.07,
-   "caixa": [
-    0.01,
-    0.005,
-    0.99,
-    0.62
-   ],
-   "margem": [
-    0.02,
-    0.62,
-    0.14,
-    0
-   ],
-   "perto": [
-    [
-     0.1316,
-     0.995
-    ],
-    [
-     0.1668,
-     0.8294
-    ],
-    [
-     0.1844,
-     0.6788
-    ],
-    [
-     0.1668,
-     0.5584
-    ],
-    [
-     0.1844,
-     0.458
-    ],
-    [
-     0.2723,
-     0.4078
-    ],
-    [
-     0.3603,
-     0.4229
-    ],
-    [
-     0.4923,
-     0.4178
-    ],
-    [
-     0.6066,
-     0.4981
-    ],
-    [
-     0.677,
-     0.6788
-    ],
-    [
-     0.6946,
-     0.8294
-    ],
-    [
-     0.677,
-     0.995
-    ]
-   ],
-   "base": 1,
-   "gama": 1.5,
    "prof": 1.15,
-   "claro": [
-    150,
-    146,
-    144
-   ]
+   "macio": true
   },
   "S03": {
    "tipo": "paisagem",
