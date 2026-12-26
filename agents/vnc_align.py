@@ -276,7 +276,7 @@ def transcribe_blocos(audio_path, model_size):
     return out
 
 
-SOM_PARECIDO = .8   # 1 = mesmas letras em sequencia, sem olhar onde a escuta separou as palavras
+SOM_PARECIDO = .7   # 1 = mesmas letras em sequencia. Medido no FORA 27: a mesma frase deu .74 e .79 nos dois modelos; frases diferentes, .32 e .43
 
 
 def parecido(a, b):
