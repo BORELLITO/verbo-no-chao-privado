@@ -34,8 +34,9 @@ O **id interno** (`E01`…) é só a chave estável de arquivos, hashes e regist
 | DORES DA VIDA 24 | O SENHOR É A MINHA LUZ | Salmos 27:1 | E51 |
 | DORES DA VIDA 25 | CONFIA NO SENHOR | Provérbios 3:5-6 | E54 |
 | DORES DA VIDA 26 | BEM-AVENTURADOS OS QUE CHORAM | Mateus 5:4 | E57 |
+| DORES DA VIDA 27 | DEUS AMOU O MUNDO | João 3:16 | E59 |
 
-Próximo: DORES DA VIDA 27 (horários: docs/14)
+Próximo: DORES DA VIDA 28 (horários: docs/14)
 
 ## QUADRO - FORA DO CONTEXTO
 

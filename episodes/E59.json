@@ -1,0 +1,234 @@
+{
+ "id": "E59",
+ "number": 27,
+ "title_lines": [
+  "Deus",
+  "amou",
+  "o mundo"
+ ],
+ "reference": "João 3:16",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Compartilhe com quem\\Nprecisa ouvir isso."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "Você sente que não merece o amor de Deus?",
+  "resumo": "João 3:16 não começa pelo que a gente merece. Começa pelo amor de Deus.",
+  "ponte": "Essas palavras aparecem na história de Nicodemos, que procurou Jesus de noite. Leia João 3:1-21, Romanos 5:8 e 1 João 4:19.",
+  "pergunta": "Quer deixar um amém por quem se sente longe de Deus?",
+  "chamada": "Compartilhe com quem precisa ouvir isso.",
+  "hashtags": [
+   "#doresdavida",
+   "#joao316",
+   "#palavradedeus",
+   "#amordedeus"
+  ],
+  "emoji": "🤍"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e59_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E59.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "João 3:16",
+  "texto": "Porque Deus amou ao mundo de tal maneira que deu o seu Filho unigênito, para que todo o que nele crê não pereça, mas tenha a vida eterna.",
+  "traducao": "ARA"
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Você sente que não merece o amor de Deus?",
+   "visual": {
+    "meaning": "não se sentir amado",
+    "meaning_en": "não se sentir amado",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Tem gente que carrega uma culpa antiga e pensa: pra mim, não tem mais perdão.",
+   "visual": {
+    "meaning": "culpa antiga",
+    "meaning_en": "culpa antiga",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "João três, versículo dezesseis: Porque Deus amou ao mundo de tal maneira que deu o seu Filho unigênito, para que todo o que nele crê não pereça, mas tenha a vida eterna.",
+   "visual": {
+    "meaning": "versículo",
+    "meaning_en": "versículo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Essas palavras aparecem na história de Nicodemos, que procurou Jesus de noite.",
+   "visual": {
+    "meaning": "Nicodemos de noite",
+    "meaning_en": "Nicodemos de noite",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Era um líder respeitado. E ouviu que também precisava nascer de novo.",
+   "visual": {
+    "meaning": "líder respeitado",
+    "meaning_en": "líder respeitado",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Repare: Deus amou primeiro. Não esperou ninguém merecer.",
+   "visual": {
+    "meaning": "amor primeiro",
+    "meaning_en": "amor primeiro",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "application",
+   "text": "E o Filho não veio para julgar o mundo, mas para salvar.",
+   "visual": {
+    "meaning": "não julgar, salvar",
+    "meaning_en": "não julgar, salvar",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "application",
+   "text": "Crer não muda o passado. Mas quem crê não é condenado.",
+   "visual": {
+    "meaning": "não condenado",
+    "meaning_en": "não condenado",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Todo o que nele crê. Nessa frase cabe você.",
+   "visual": {
+    "meaning": "cabe você",
+    "meaning_en": "cabe você",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Senhor, eu creio. Me ajuda a receber o teu perdão.",
+   "visual": {
+    "meaning": "oração",
+    "meaning_en": "oração",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Se a culpa pesa demais, procure alguém de confiança ou um profissional de saúde.",
+   "visual": {
+    "meaning": "conversa",
+    "meaning_en": "conversa",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Você não precisa merecer para chegar perto de Jesus.",
+   "visual": {
+    "meaning": "chegar perto",
+    "meaning_en": "chegar perto",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER",
+ "music_page": "https://mixkit.co/free-stock-music/hope-and-kindness/",
+ "music_inicio": 0.0
+}
