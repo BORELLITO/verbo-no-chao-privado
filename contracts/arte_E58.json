@@ -466,14 +466,14 @@
     {
      "e": "tira",
      "id": "d2",
-     "texto": "PRIMEIRO A QUEM LÊ",
+     "texto": "COMEÇA POR QUEM LÊ",
      "y": 996,
-     "em": "S04:primeiro-0.2",
+     "em": "S04:começa-0.2",
      "rot": -1.2,
-     "fs": 65,
+     "fs": 61,
      "cor": "laranja",
      "de": "dir",
-     "x": 29
+     "x": 25
     },
     {
      "e": "caneta",
@@ -877,6 +877,13 @@
      "alvo": "a6",
      "em": "S12:plantar",
      "dur": 0.5
+    },
+    {
+     "e": "etiqueta",
+     "texto": "GÁLATAS 6:9",
+     "x": 150,
+     "y": 806,
+     "em": "S12:que"
     }
    ]
   }

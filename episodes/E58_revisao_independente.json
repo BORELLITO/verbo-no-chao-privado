@@ -1,12 +1,12 @@
 {
  "episode": "E58",
  "protocolo": "v2",
- "roteiro_sha": "6c4b784a5a113ab7",
+ "roteiro_sha": "f9efd09b8f3d2f3c",
  "cenas_sha": {
   "S01": "d5c7a34818da",
   "S02": "02fbab00a643",
   "S03": "c123ff6629f3",
-  "S04": "4c9baf46f964",
+  "S04": "ca1c35b488e6",
   "S05": "34358050fdcd",
   "S06": "ab66499158f0",
   "S07": "f41f581a0f4d",
@@ -30,7 +30,7 @@
  "frases_sensiveis": [
   {
    "cena": "S04",
-   "texto": "Ceifar é colher. E o aviso é primeiro a quem lê: não vos enganeis.",
+   "texto": "Ceifar é colher. E o aviso começa por quem lê: não vos enganeis.",
    "conferida": true
   },
   {
@@ -54,5 +54,5 @@
    "conferida": true
   }
  ],
- "nota": "Quatro rodadas: 1) APROVADO_COM_AJUSTES (S10 obrigatorio; S04, S07, S08, S09 e chamada do post recomendados, todos aplicados); 2) APROVADO; 3) APROVADO com S01 e S09 trocadas; 4) APROVADO com a S01 final (Quando alguem te magoa...), depois de vista pelo revisor."
+ "nota": "Cinco rodadas: 1) APROVADO_COM_AJUSTES (S10 obrigatorio; S04, S07, S08, S09 e chamada do post recomendados, todos aplicados); 2) APROVADO; 3) APROVADO com S01 e S09 trocadas; 4) APROVADO com a S01 final (Quando alguem te magoa...), depois de vista pelo revisor; 5) APROVADO com S04 (O aviso comeca por quem le), titulo sem aspas, autoria paulina de consenso (Gl 1:1) e texto do v.9 na ultima cena."
 }
