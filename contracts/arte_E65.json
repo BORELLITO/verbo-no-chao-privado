@@ -82,9 +82,9 @@
    "autor": "Jacob Jordaens",
    "lic": "CC0",
    "caixa": [
-    0.03,
-    0.03,
-    0.98,
+    0.0,
+    0.07,
+    1,
     0.82
    ]
   },
@@ -262,9 +262,9 @@
     {
      "e": "foto",
      "obra": "E65-dor",
-     "x": 150,
+     "x": 235,
      "y": 392,
-     "w": 780,
+     "w": 610,
      "rot": -1.0,
      "em": "S01",
      "de": "esq",
@@ -521,7 +521,7 @@
      "id": "e2",
      "texto": "É A BONDADE",
      "y": 982,
-     "em": "S05:é-0.1",
+     "em": "S05:bondade-0.4",
      "rot": 1.2,
      "fs": 94,
      "de": "esq",
@@ -760,7 +760,7 @@
      "e": "caneta",
      "forma": "risco",
      "alvo": "j2",
-     "em": "S10:cobrando+0.3",
+     "em": "S10:cobrando+0.08",
      "dur": 0.35
     }
    ]
@@ -812,7 +812,7 @@
      "e": "caneta",
      "forma": "risco",
      "alvo": "k2",
-     "em": "S11:você+0.1",
+     "em": "S11:contra+0.25",
      "dur": 0.35
     }
    ]
