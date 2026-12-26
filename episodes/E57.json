@@ -1,0 +1,232 @@
+{
+ "id": "E57",
+ "number": 26,
+ "title_lines": [
+  "Bem-aventurados",
+  "os que",
+  "choram"
+ ],
+ "reference": "Mateus 5:4",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Compartilhe com alguém\\Nque tem chorado."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "Você tem chorado escondido, e ninguém percebeu?",
+  "resumo": "Jesus chamou de bem-aventurados os que choram. Ele não disse que chorar é bom: prometeu consolo.",
+  "ponte": "O próprio Jesus chorou diante do túmulo de um amigo.",
+  "pergunta": "Quer deixar um amém por quem está chorando?",
+  "chamada": "Compartilhe com alguém que tem chorado.",
+  "hashtags": [
+   "#doresdavida",
+   "#mateus5",
+   "#palavradedeus",
+   "#consolo"
+  ],
+  "emoji": "🤍"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e57_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E57.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Mateus 5:4",
+  "texto": "Bem-aventurados os que choram, porque serão consolados.",
+  "traducao": "ARA"
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Você tem chorado escondido, e ninguém percebeu?",
+   "visual": {
+    "meaning": "choro escondido",
+    "meaning_en": "choro escondido",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Tem choro que vem no banho, no ônibus, antes de dormir. Depois a gente lava o rosto e segue.",
+   "visual": {
+    "meaning": "choro do dia a dia",
+    "meaning_en": "choro do dia a dia",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Mateus cinco, versículo quatro: Bem-aventurados os que choram, porque serão consolados.",
+   "visual": {
+    "meaning": "versículo",
+    "meaning_en": "versículo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Bem-aventurado quer dizer feliz. Mas Jesus não disse que chorar é bom.",
+   "visual": {
+    "meaning": "bem-aventurado",
+    "meaning_en": "bem-aventurado",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Perto dele havia gente doente e sofrida, que vinha de longe.",
+   "visual": {
+    "meaning": "multidão que sofre",
+    "meaning_en": "multidão que sofre",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "A promessa é de consolo. Não é de que a dor some na hora.",
+   "visual": {
+    "meaning": "consolo",
+    "meaning_en": "consolo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "application",
+   "text": "O próprio Jesus chorou diante do túmulo de um amigo.",
+   "visual": {
+    "meaning": "Jesus chora",
+    "meaning_en": "Jesus chora",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "application",
+   "text": "Chorar não é falta de fé.",
+   "visual": {
+    "meaning": "fé e lágrimas",
+    "meaning_en": "fé e lágrimas",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Talvez o consolo ainda não tenha chegado aí. Isso não quer dizer que Deus esqueceu.",
+   "visual": {
+    "meaning": "espera",
+    "meaning_en": "espera",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Senhor, tu viste o que eu chorei. Fica perto de mim.",
+   "visual": {
+    "meaning": "oração",
+    "meaning_en": "oração",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Se o peso não passa, procure alguém de confiança ou um profissional.",
+   "visual": {
+    "meaning": "ajuda",
+    "meaning_en": "ajuda",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Deus vê até o choro escondido. E você não precisa carregar tudo sem ajuda.",
+   "visual": {
+    "meaning": "Deus vê",
+    "meaning_en": "Deus vê",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER"
+}
