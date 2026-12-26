@@ -37,7 +37,8 @@ def ouvir(ep, video):
         ws, m = A.align(canon, f(), dur, strict=False, pt_notation=True)
         if best is None or m["unmatched"] < best[1]: best = (ws, m["unmatched"])
         if best[1] <= .04 * len(canon): break
-    return best[0]
+    ws, _ = A.ouvir_buracos(best[0], video, dur)   # terceira escuta, so no trecho que faltou e sem dica
+    return ws
 
 
 if __name__ == "__main__":

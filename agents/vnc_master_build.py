@@ -355,6 +355,7 @@ def build_whisper_timing(cfg, adur, caps, report):
             ws, sm = vnc_align.align(canon, small, adur, pt_notation=pt_notation); report["asr_em_blocos"] = True
     wb, _ = vnc_align.align(canon, base, adur, strict=False, pt_notation=pt_notation)
     report["align"] = {**sm, "cross_check": vnc_align.cross_check(ws, wb)}
+    ws, tre = vnc_align.ouvir_buracos(ws, WORK / "voice.mp3", adur); report["align"].update(tre)
     if sm.get("trailing_interpolated"):   # final omitido pelo ASR: tempo MEDIDO na energia da voz, nao estimado
         smp, sr = vnc_align.decode_mono16k(WORK / "voice.mp3")
         ws, tr = vnc_align.refine_trailing(ws, smp, sr, adur); report["align"].update(tr)

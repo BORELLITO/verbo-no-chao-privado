@@ -193,3 +193,15 @@ class PortugueseNotation(unittest.TestCase):
         canon = self.words("ceifará.", "Ceifar")
         self.assertEqual(A.align(canon, self.timed("seifará.", "Seifar"), 1.0)[1]["interpolated"], 0)
         self.assertEqual(A.align(canon, self.timed("deixará", "safar"), 1.0, strict=False)[1]["unmatched"], 2)
+
+
+def test_ouvir_buracos_so_preenche_o_que_foi_ouvido():
+    from agents import vnc_align as A
+    def w(t, a=None, b=None, al="EXACT"): return {"text": t, "key": A.norm(t), "start": a, "end": b, "alignment": al}
+    base = lambda: [w("um:", 0, 1), w("Nu", 1.1, 1.1, "INTERPOLATED"), w("saí", 1.2, 1.2, "INTERPOLATED"), w("do", 1.3, 1.3, "INTERPOLATED"), w("mãe", 3, 3.3)]
+    fala = lambda t0, t1, m: [{"text": x, "key": A.norm(x), "start": a, "end": a + .2} for x, a in (("Nu", 1.0), ("saí", 1.3), ("do", 1.6))]
+    ws, m = A.ouvir_buracos(base(), None, 5, escuta=fala)
+    assert m["ouvidas_no_trecho"] == 3 and abs(ws[1]["start"] - 1.95) < .01 and ws[1]["alignment"] == "EXACT_TRECHO"
+    ws, m = A.ouvir_buracos(base(), None, 5, escuta=lambda *a: [])      # nada ouvido: nada e inventado
+    assert m["ouvidas_no_trecho"] == 0 and ws[1]["alignment"] == "INTERPOLATED"
+    ws, m = A.ouvir_buracos([w("a", 0, 1), w("b"), w("c", 2, 3)], None, 3, escuta=fala); assert m["ouvidas_no_trecho"] == 0   # uma palavra so segue a regra antiga

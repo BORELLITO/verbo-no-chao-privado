@@ -274,3 +274,35 @@ def transcribe_blocos(audio_path, model_size):
         t0 = ini / sr
         out += [{"text": w.word.strip(), "key": norm(w.word), "start": t0 + float(w.start), "end": t0 + float(w.end), "confidence": float(w.probability)} for sg in segs for w in sg.words if norm(w.word)]
     return out
+
+
+def ouvir_buracos(words, audio_path, duration, minimo=2, escuta=None):
+    """Trecho de 2+ palavras seguidas que a escuta corrida nao reconheceu: recorta SO esse trecho (entre as vizinhas reconhecidas) e escuta de novo, sem nenhuma dica do texto. Preenche o tempo apenas do que foi de fato ouvido.
+    escuta(amostras, modelo) -> palavras; injetavel para teste. (FORA 27: "Nu sai do ventre", 26/12)"""
+    amostras = None; n = 0; runs, r = [], []
+    for i, w in enumerate(words + [{"start": 0, "alignment": "FIM"}]):
+        if w.get("start") is None or str(w.get("alignment")).startswith("INTERPOLATED"): r.append(i)
+        else:
+            if len(r) >= minimo: runs.append(r)
+            r = []
+    for r in runs:
+        t0 = max(0.0, (words[r[0] - 1]["end"] if r[0] else 0.0) - .05); t1 = min(duration, (words[r[-1] + 1]["start"] if r[-1] + 1 < len(words) else duration) + .05)
+        if t1 - t0 < .3: continue
+        if amostras is None and escuta is None: amostras = decode_mono16k(audio_path)[0]
+        melhor = []
+        for modelo in ("small", "base"):
+            ws = escuta(t0, t1, modelo) if escuta else _escuta_trecho(amostras[int(t0 * 16000):int(t1 * 16000)], modelo)
+            print("VNC_ESCUTA_TRECHO", modelo, round(t0, 2), round(t1, 2), " ".join(w["text"] for w in ws))
+            got = align_once([words[i] for i in r], ws) if ws else []
+            ok = [(i, g) for i, g in zip(r, got) if g]
+            if len(ok) > len(melhor): melhor = ok
+            if len(melhor) == len(r): break
+        for i, g in melhor:
+            words[i]["start"], words[i]["end"], words[i]["alignment"] = round(t0 + g["start"], 3), round(min(duration, t0 + g["end"]), 3), "EXACT_TRECHO"; n += 1
+    return words, {"ouvidas_no_trecho": n}
+
+
+def _escuta_trecho(a, modelo):
+    import numpy as np
+    seg, _ = _whisper(modelo).transcribe(np.concatenate([np.zeros(4800, dtype=np.float32), a, np.zeros(4800, dtype=np.float32)]), language="pt", word_timestamps=True, vad_filter=False, beam_size=5, condition_on_previous_text=False)
+    return [{"text": w.word.strip(), "key": norm(w.word), "start": max(0.0, float(w.start) - .3), "end": max(0.0, float(w.end) - .3), "confidence": float(w.probability)} for s in seg for w in s.words if norm(w.word)]
