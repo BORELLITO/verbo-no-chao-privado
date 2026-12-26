@@ -1,6 +1,6 @@
 {
  "episodio": "E64",
- "estado": "EM_CRIACAO",
+ "estado": "PRONTO_PARA_ASSISTIR",
  "solicitacao": {
   "id": "dono 26/12 13:36: fazer ate o FORA 30 (NÃO TOQUEIS NOS UNGIDOS: QUEM SÃO ELES?)",
   "quando": "2026-12-26T18:12Z",
@@ -37,5 +37,42 @@
  },
  "tentativas": 0,
  "dono_aprovou": false,
- "historico": []
+ "historico": [],
+ "nome": "FORA DO CONTEXTO 28 — NÃO TOQUEIS NOS UNGIDOS: QUEM SÃO ELES?",
+ "parou_em": null,
+ "motivos": [],
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "51989630839",
+ "pedido": "e64-1",
+ "impressao": {
+  "roteiro": "7896588adc574ebe796746e42b1e19e861acb5155e1f3794c298f081ab063086",
+  "voz": "d71d7617bc14b5dcd0bac268498fa2167205ed123654118d456220e11c4bed31",
+  "plano": "d27c3f24f182eb240173146a0a8c7e3868466016ad6c099e8bdd459c0d54317f",
+  "capa": "2aafe3d20f5d5d77637f8b4a4c6448526b8c45a09b4e2ad995641ee0fac5509d"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "fora_mesa": 8,
+  "commit": "1c02fd3ea3dd"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "51989630839",
+   "quando": "2026-12-26T18:37Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "51989630839",
+   "quando": "2026-12-26T18:37Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "51989630839",
+   "quando": "2026-12-26T18:37Z"
+  }
+ },
+ "quando": "2026-12-26T18:37Z",
+ "drive": null
 }
