@@ -20,9 +20,9 @@
 ## DORES DA VIDA: "Uma luz"
 ![modelo](img/modelo_DORES.jpg)
 
-- **Motor:** `dores_luz` v13. Aprovado: 25/12/2026 11:21, "APROVADO", DORES 23. Episódio-modelo: `contracts/arte_E48.json`.
+- **Motor:** `dores_luz` v14. Aprovado: 26/12/2026 19:18, "Simplesmente PERFEITO, aprovado", cinco montagens novas (o estilo segue o do DORES 23). Episódio-modelo: `contracts/arte_E48.json`.
 - **Sempre igual:** mundo em preto e branco frio; um único ponto dourado, sempre no mesmo lugar da tela; a luz amanhece no versículo; pessoa na frente da luz, com profundidade; versículo em letra serifada; o resto em letra lisa; legenda branca, palavra falada em lilás.
-- **Muda a cada episódio:** posição da luz a cada episódio; fonte do ouro (água, porta, janela, vela); câmera e passagens; trilha.
+- **Muda a cada episódio:** montagem (6, sempre sorteada, nunca igual às 3 últimas): cena a cena, caminhada, uma pintura só, a porta, vitral, de costas; posição da luz a cada episódio; fonte do ouro (água, porta, janela, vela); câmera e passagens; trilha.
 - **Nunca:** segunda cor de destaque; papel, tiras ou caneta; tela preta nos primeiros 10 s; rosto escuro demais para o celular.
 - **Abertura:** padrão aprovado, com trava (INSTRUCOES do motor).
 

@@ -54,6 +54,9 @@ def validar(p):
             if o:
                 if o not in ob: e.append(f"{s}: obra sem cadastro: {o}")
                 us.setdefault(o, set()).add(c.get("estacao") or c.get("grupo") or s)
+    if (p.get("pessoa") or {}).get("obra"):
+        o = p["pessoa"]["obra"]; us.setdefault(o, set()).add("pessoa")
+        if o not in ob: e.append(f"pessoa: obra sem cadastro: {o}")
     e += [f"obra repetida em lugares diferentes: {o}" for o, v in us.items() if len(v) > 1]
     if m == "fora_mesa": e += _fora(p)
     if m == "dores_luz":
@@ -61,6 +64,7 @@ def validar(p):
         for k, c in p["cenas"].items():
             if c.get("tipo") == "janela" and c.get("perto"): e.append(f"{k}: 'janela' nao desenha a figura de 'perto' (a pessoa some): tirar o perto ou usar 'paisagem'")
         if not any(c.get("verso") for c in p["cenas"].values()): e.append("falta cena com verso: o amanhecer acontece no versiculo")
+        e += _dores(p)
     if m == "historias_pintura":
         t = [c.get("tipo") for c in p["cenas"].values()]
         if t[:1] != ["revelar"]: e.append("a primeira cena deve ser 'revelar' (rosto visivel desde o primeiro quadro)")
@@ -75,6 +79,7 @@ def assinatura(p):
         if m == "fora_mesa": z = (c.get("camera") or {}).get("zoom", [1, 1.05]); r.append(f"{'+' if z[1] >= z[0] else '-'}" + ",".join(sorted(x.get("forma") or x["e"] for x in c.get("elementos", [])))); continue
         if m == "dores_luz": a, b, d = c.get("z0", 1), c.get("z1", 1.08), abs(c.get("dx", 0)) + abs(c.get("dy", 0)) + abs(c.get("x1", c.get("x", 0)) - c.get("x", 0)); t = c.get("entra", "fusao"); q = d >= 60
         else: k = c.get("pontos") or [[.5, .5, 1]]; a, b = k[0][2], k[-1][2]; t = c.get("saida", "fusao"); q = abs(k[0][0] - k[-1][0]) + abs(k[0][1] - k[-1][1]) >= .12
+        if m == "dores_luz" and p.get("montagem") == "pintura": a = c.get("zoom", 1); b = c.get("z1", a * 1.06)
         r.append(f"{c.get('tipo')}/{'lado' if q else 'aproxima' if b >= a else 'afasta'}/{t}")
     return r
 
@@ -86,14 +91,19 @@ def _engessado(p):
     if m == "fora_mesa":
         if len({x.get("forma") for c in p["cenas"].values() for x in c.get("elementos", []) if x["e"] == "caneta"}) < 2: e.append("engessado: caneta com um gesto so (usar circulo, risco, sublinhado, x, seta)")
         return e
+    mt = p.get("montagem", "cenas") if m == "dores_luz" else "cenas"
+    if mt == "pintura":
+        if len({(tuple(c.get("ponto") or ()), c.get("zoom")) for c in p["cenas"].values()}) < 6: e.append("engessado: menos de 6 enquadramentos diferentes na mesma pintura")
+        return e
     mov = ["/".join(x.split("/")[:2]) for x in s]; so = [x.split("/")[1] for x in s]; tr = {x.split("/")[2] for x in (s[1:] if m == "dores_luz" else s[:-1])}
     for i in range(len(mov) - 3):
         if len(set(mov[i:i + 4])) == 1: e.append(f"engessado: 4 cenas seguidas com o mesmo tipo e movimento ({mov[i]}) a partir da {i + 1}a"); break
     if len(set(so)) < 2 or max(so.count(x) for x in set(so)) > .7 * len(so): e.append("engessado: a camera faz quase sempre o mesmo movimento (variar aproximar, afastar e lado)")
-    if m == "dores_luz":   # zoom em pintura chapada foi o que deixou o DORES 20 cru
+    if m == "dores_luz" and mt != "costas":   # zoom em pintura chapada foi o que deixou o DORES 20 cru
         pl = [k for k, c in p["cenas"].items() if c.get("tipo") == "paisagem" and not c.get("perto")]
         if len(pl) > 2: e.append(f"cru: {len(pl)} pinturas chapadas ({', '.join(pl)}): separar a figura da frente com perto (no maximo 2 sem)")
-    if len(tr) < 2: e.append("engessado: uma transicao so no episodio inteiro")
+    if mt == "caminhada" and len({c.get("rumo", "direita") for c in list(p["cenas"].values())[1:]}) < 2: e.append("engessado: a caminhada vai sempre para o mesmo lado (usar rumo: direita, esquerda, sobe, desce)")
+    if len(tr) < 2 and mt == "cenas": e.append("engessado: uma transicao so no episodio inteiro")
     if m == "historias_pintura" and [c.get("saida") for c in p["cenas"].values()].count("atravessar") > 3: e.append("atravessar mais de 3 vezes: perde o efeito")
     return e
 
@@ -112,7 +122,7 @@ def comparar(p, outros):
         for k, t in (o.get("variacao") or {}).items():
             if v.get(k) and difflib.SequenceMatcher(None, _n(v[k]), _n(t)).ratio() > .85: e.append(f"variacao.{k} repete a do episodio {o['episode']}")
         if difflib.SequenceMatcher(None, assinatura(p), assinatura(o)).ratio() > .75: e.append(f"montagem quase igual a do episodio {o['episode']} (mesma sequencia de cenas e movimentos)")
-    if p.get("motor") == "fora_mesa":
+    if p.get("motor") in ("fora_mesa", "dores_luz"):
         from tools.vnc_montagem import conferir as montagem   # dono 26/12/2026: montagem sempre sorteada e alternada
         e += montagem(p, outros)
     if p.get("motor") == "fora_mesa":   # dono 24/12/2026: cor de fundo alterna, video e capa, para nao parecer molde
@@ -168,6 +178,40 @@ def _montagem(p, mt, est, todos, vai, ger):
                 for x in c.get("elementos", []):
                     k = est.get(x.get("estacao") or c.get("estacao"), {}).get("corte")
                     if k is not None and x.get("y") is not None and x["y"] < k + 40: e.append(f"{s}: peca em y={x['y']} acima do rasgo da folha (minimo {k + 40})")
+    return e
+
+
+def _dores(p):
+    """Regras de cada montagem do DORES (dono, 26/12/2026): cada uma tem de mostrar a ideia dela e nenhuma mistura peca da outra."""
+    e = []; mt = p.get("montagem", "cenas"); l = list(p["cenas"].items()); v = next((i for i, (_, c) in enumerate(l) if c.get("verso")), 0)
+    so = {"rumo": "caminhada", "fora": "porta", "vao": "porta", "aberta": "vitral", "sem_pessoa": "costas", "abre": "pintura", "vai": "pintura", "brilho": "pintura"}; tp = {"detalhe": "pintura", "porta": "porta"}
+    for s, c in l:
+        e += [f"{s}: {k} so existe na montagem {m} (plano diz {mt})" for k, m in so.items() if k in c and m != mt]
+        if tp.get(c.get("tipo"), mt) != mt: e.append(f"{s}: tipo {c['tipo']} so existe na montagem {tp[c['tipo']]} (plano diz {mt})")
+    e += [f"{k} so existe na montagem {m}" for k, m in (("pessoa", "costas"), ("vitral", "vitral")) if p.get(k) and mt != m]
+    if mt == "caminhada": e += [f"{s}: rumo desconhecido: {c['rumo']}" for s, c in l if c.get("rumo", "direita") not in ("direita", "esquerda", "sobe", "desce")]
+    if mt == "pintura":
+        if any(c.get("tipo") != "detalhe" or not c.get("grupo") for _, c in l) or len({c.get("obra") for _, c in l}) != 1: return e + ["pintura: todas as cenas sao do tipo detalhe, da mesma obra e com o mesmo grupo"]
+        q = [(s, x) for s, c in l for x in [c, *(c.get("vai") or [])]]; r = [s for s, x in q if len(x.get("ponto") or ()) != 2 or not 1 <= x.get("zoom", 0) <= 3]
+        if r: return e + [f"{r[0]}: detalhe precisa de ponto [x,y] e zoom de 1 a 3"]
+        if any(x.get("abre", 0) > .35 for _, c in l[:v] for x in [c, *(c.get("vai") or [])]): e.append("pintura: antes do versiculo o escuro nao abre (abre ate .35)")
+        if max(x.get("abre", 0) for s, x in q if s == l[v][0]) < .9: e.append("pintura: no versiculo o escuro tem de abrir (abre 1)")
+        if min(x["zoom"] for _, x in q[-3:]) > 1.35: e.append("pintura: o final tem de mostrar a obra aberta (zoom ate 1.35)")
+    if mt == "porta":
+        if l[0][1].get("tipo") != "porta" or len(l[0][1].get("vao") or ()) != 4 or any(x.get("tipo") == "porta" for _, x in l[1:]): return e + ["porta: so a S01 e do tipo porta, com vao [x0,y0,x1,y1] na pintura"]
+        if len(l) >= 6 and sum(not x.get("fora") for _, x in l[2:]) < 4: e.append("porta: a camera precisa atravessar e ficar do lado de dentro (no minimo 4 cenas sem fora)")
+        if len(l) >= 6 and not l[-1][1].get("fora"): e.append("porta: a ultima cena volta para fora da porta (fora: true)")
+        if any(x.get("fora") and x.get("verso") for _, x in l): e.append("porta: o versiculo acontece do lado de dentro")
+    if mt == "vitral":
+        x = {"forma": "ogiva", "colunas": 2, "linhas": 3, **(p.get("vitral") or {})}
+        if x["forma"] not in ("ogiva", "redonda", "reta") or x["colunas"] not in (2, 4) or x["linhas"] not in (2, 3): e.append("vitral: forma ogiva, redonda ou reta; colunas 2 ou 4; linhas 2 ou 3")
+        if len(l) >= 6 and (l[-1][1].get("aberta") or l[-1][1].get("verso")): e.append("vitral: a ultima cena volta a ser vista pela janela (sem aberta)")
+        if sum(bool(c.get("aberta") or c.get("verso")) for _, c in l) > len(l) * .6: e.append("vitral: janela aberta em quase todo o video: a montagem some")
+    if mt == "costas":
+        q = p.get("pessoa") or {}
+        if any(not q.get(k) for k in ("obra", "contorno", "centro", "tela")): return e + ["costas: pessoa precisa de obra, contorno, centro e tela"]
+        if l[0][1].get("sem_pessoa") or l[-1][1].get("sem_pessoa"): e.append("costas: a pessoa abre e fecha o video (S01 e ultima cena com ela)")
+        if sum(bool(c.get("sem_pessoa")) for _, c in l) > len(l) * .5: e.append("costas: a pessoa some em mais da metade do video")
     return e
 
 

@@ -32,6 +32,24 @@
 - **`silhueta`** (limite de claridade, 80 a 120) junto com `perto`: recorta árvore, rocha ou gente de costas contra céu claro, guardando galho e cabelo. O contorno deve ir até as duas laterais e a base; se parar no meio do chão, aparece um bloco borrado.
 - **Pintura que já tem sol** (mar, nascente): a luz do motor soma com a da pintura e lava a cena. Usar `recuo` (.3 a .7), que afasta a luz naquele trecho.
 
+## Montagem (dono, 26/12/2026): sempre sorteada
+O estilo é um só (preto e branco, um ponto dourado fixo, amanhecer no versículo); a MONTAGEM alterna. `montagem` é obrigatória do episódio 67 (id interno) em diante, sorteada por `python tools/vnc_montagem.py escolher <EP>` (o `iniciar` já grava) e nunca igual a nenhuma das 3 últimas. Catálogo: `contracts/vnc_montagens_dores_v1.json`. As cenas são as mesmas de sempre (`paisagem`, `janela`, `perto`, `recuo`, `raios`); muda o que segue:
+
+| `montagem` | O que é próprio dela | Abertura |
+|---|---|---|
+| `cenas` | a original | padrão da seção Abertura |
+| `caminhada` | `rumo` em cada cena (`direita`, `esquerda`, `sobe`, `desce`): a câmera anda de uma pintura para a outra; variar o rumo pelo sentido (subir no alívio, descer no vale). `entra` escuro ou clarão continuam valendo por cima | S01 acesa e S01b já é a primeira caminhada |
+| `pintura` | uma obra só: todas as cenas `tipo: "detalhe"`, mesma `obra` e mesmo `grupo`, com `ponto` [x,y] na obra, `zoom` (1 a 3), `tela` [x,y] onde o ponto aparece, `abre` (0 escuro, 1 aberto) e `brilho` (1.6 em detalhe escuro). `vai: [{"em", "ponto", "zoom", "abre", "dur"}]` move no meio da fala. Antes do versículo `abre` até .35; no versículo vai a 1 e revela quem já estava na obra; no fim, zoom até 1.35 | rosto iluminado; S01b em outro detalhe |
+| `porta` | S01 `tipo: "porta"`: pintura com porta, `vao` [x0,y0,x1,y1] da porta na obra, `ponto` (cai na posição da luz, DENTRO do vão), `larg`, `dobradica: "esquerda"` se precisar, `folha: false` se a porta já está aberta; pessoa diante dela com `contorno`, `silhueta` ou `macio`, `centro`, `base_pessoa`. `fora: true` = visto pelo vão; sem ele, já do lado de dentro. S02 costuma ser `fora`; a última cena é sempre `fora` | S01b sem `entra`: aparece quando a folha abre |
+| `vitral` | `vitral: {"forma": "ogiva" ou "redonda" ou "reta", "colunas": 2 ou 4, "linhas": 2 ou 3}` (variar entre episódios). A janela abre no versículo e nas cenas com `aberta: true`; a última é vista pela janela. Rosto no meio de um vidro, nunca atrás da grade | S01 acesa; os vidros trocam na S01b |
+| `costas` | `pessoa`: obra, `contorno`, `silhueta` ou `macio`, `centro` [x,y] na obra, `tela` [x,y], `larg`, `base_pessoa`. Ela fica do lado oposto à luz; as cenas são o mundo que ela vê (paisagem, anjo, mar), com o assunto do lado da luz. `sem_pessoa: true` quando o rosto da cena precisa aparecer inteiro (até metade do vídeo) | piscar na S01b: o mundo já é outro |
+
+- Obra da `porta` e da `pessoa` conta como obra usada: nunca volta em outro episódio. Procurar interiores com porta (Ilsted, Hammershøi, Holsøe) e figuras de costas (Friedrich, Hammershøi).
+- `pintura`: obra grande (3000 px ou mais), em pé, com 6 detalhes ou mais que a fala cite e alguém que só se revele no versículo. Sem pés nem nudez em nenhum ponto.
+- `base_pessoa`: altura em que a pessoa some no escuro, sempre ANTES dos pés.
+- `python tools/vnc_montagem.py exemplo <EP> <montagem> <arquivo>` converte um plano `cenas` para ver o formato. É ponto de partida: rumo, detalhes e virada são sempre próprios do episódio.
+- Capa: `pintura` usa a obra aberta e `costas` leva a pessoa junto; as outras seguem a cena do versículo (ou `capa_motor.cena`).
+
 ## Não fazer
 Segunda cor de destaque; cabeça atrás da logo; rosto ilegível de tão escuro (a prévia tem de ser lida no celular); prometer cura ou solução.
 

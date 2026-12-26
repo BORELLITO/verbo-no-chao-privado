@@ -3,6 +3,8 @@
 - 23/12/2026 20:08: aprovou o DORES 20 com profundidade (pessoa na frente da luz). É o modelo do quadro.
 - 23/12/2026 17:45: não quer "motor que faz edições engessadas e cruas".
 - 23/12/2026: aprovou o estilo. Palavra falada em lilás. Público idoso: letra grande, rosto legível.
+- 26/12/2026 19:18: aprovou as cinco montagens novas ("Simplesmente PERFEITO, aprovado") e mandou alternar sempre por sorteio: caminhada, uma pintura só, a porta, vitral e de costas, além da original (cena a cena). Amostras feitas com trechos do DORES 23.
+- Lições das montagens: o ouro não pode tingir a pessoa (ela fica em preto e branco, com o ouro atrás); recorte de roupa escura com `silhueta` precisa fechar pescoço e gola; tempo escrito em palavra na S01b parava a câmera da pintura única (hoje há trava e teste); na passagem vertical a luz da cena vizinha vazava.
 ## Erros que não podem voltar
 - Primeira versão escura demais no celular; dois pontos de luz na troca de cena; cabeça atrás da logo; letra serifada na narração (fica só para a Bíblia).
 - Névoa que acabava depois de 37 s e deixava emenda vertical; lua pintada de laranja como `janela` (parecia ovo): lua ou sol na pintura vai como `paisagem`.
@@ -43,3 +45,4 @@
 - ABERTURA, pedido do dono em 26/12 01:42 (DORES 27, "lapida esse começo... acabamento premium"): a primeira versão tinha imagem lavada, trama da tela visível no cabelo, câmera quase parada, cabeça cortada no alto da segunda imagem e luz fora da chama. Regra: na abertura, obra com digitalização limpa e silhueta forte; `z0` 1.15 ou mais; cabeça inteira na segunda imagem; ponto da luz exatamente na chama, com `halo: 1`. Conferir os 4 primeiros segundos em tamanho grande antes de entregar. Capa: rosto nítido, pode ser de outra cena.
 - DORES 28 (aprovado pelo dono em 26/12 12:37): luz [200, 640]. A busca não reconhece a mesma obra com outro nome de arquivo: antes de montar, conferir autor e título nos contratos (Paulo de Rembrandt e de Valentin já estavam usados). Autoria escrita por quem subiu o arquivo não basta: na dúvida, trocar a obra. Na abertura, a borda do véu fica ao lado do ponto de luz, nunca em cima.
 - DORES 28: o campo audio_nota do episodio veio copiado do DORES 27 e NAO vale (a voz do 28 nao foi cortada). Fica no arquivo porque a trava de guardar compara com o video assistido. No proximo episodio, apagar audio_nota do modelo ANTES de montar.
+- v14 (2026-12-26): Cinco montagens novas no mesmo estilo (caminhada, uma pintura so, a porta, vitral, de costas), sorteadas; a original fica identica

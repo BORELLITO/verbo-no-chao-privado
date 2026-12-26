@@ -18,11 +18,38 @@ def margem(im, m):
     return (o * k[..., None] + (q + g[..., None]) * (1 - k[..., None])).clip(0, 255).astype(np.uint8)
 
 
+def recorte_pessoa(im, c):
+    """Pessoa em camada propria: contorno aproximado + silhueta (roupa escura contra parede clara), macio ou recorte comum. A base some no escuro: nunca aparecem pes."""
+    if c.get("silhueta"):   # fecha o que e claro dentro da pessoa (pescoco, gola): so vale a maior mancha, sem furos e dentro do contorno
+        h, w = im.shape[:2]; z = np.zeros((h, w), np.uint8); cv2.fillPoly(z, [np.array([[x * w, y * h] for x, y in c["contorno"]], np.int32)], 1); k = max(9, w // 16) | 1
+        m = cv2.morphologyEx((silhueta(im, c["contorno"], c["silhueta"]) > .5).astype(np.uint8), cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k, k))) & z
+        cs, _ = cv2.findContours(m, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE); o = np.zeros_like(m)
+        assert cs, "pessoa: recorte vazio (aumentar silhueta ou rever o contorno)"
+        cv2.drawContours(o, [max(cs, key=cv2.contourArea)], -1, 1, -1); a = cv2.GaussianBlur(cv2.erode(o, np.ones((3, 3), np.uint8)).astype(np.float32), (0, 0), max(1, w / 1100))
+    else: a = A.perto(im, c["contorno"], c.get("macio", False))
+    h = im.shape[0]; b = c.get("base_pessoa", max(y for _, y in c["contorno"]))
+    return a * np.clip((b - np.arange(h) / h) / .07, 0, 1)[:, None]
+
+
+def porta(im, c, s, d):
+    """Parede com o vao aberto, folha da porta solta e, se houver contorno, a pessoa separada (a parede atras dela e refeita)."""
+    H, W = im.shape[:2]; b = A.pb(im, hi=c.get("claro") or (236, 222, 214), g=c.get("gama", .95)); q = {"f": f"{s}_f.png"}; x0, y0, x1, y1 = (int(v * k) for v, k in zip(c["vao"], (W, H, W, H)))
+    if c.get("contorno"): a = recorte_pessoa(im, c); q["n"] = f"{s}_n.png"; A.png(d / q["n"], b, a); b = A.fundo(b, a, 0)
+    if c.get("folha", True): q["folha"] = f"{s}_p.jpg"; A.jpg(d / q["folha"], b[y0:y1, x0:x1])
+    h = np.ones((H, W), np.float32); h[y0:y1, x0:x1] = 0; A.png(d / q["f"], b, cv2.GaussianBlur(h, (0, 0), .8)); return q
+
+
 def preparar(plano, obra_path, d):
+    if plano.get("pessoa"):
+        c = plano["pessoa"]; im = A.abrir(obra_path(c["obra"]), c.get("caixa") or plano["obras"][c["obra"]].get("caixa"), 1800); c.update(arq="pessoa.png", prop=im.shape[0] / im.shape[1]); A.png(d / "pessoa.png", A.pb(im, hi=c.get("claro") or (236, 222, 214), g=c.get("gama", 1.0)), recorte_pessoa(im, c))
     for s, c in plano["cenas"].items():
-        m = plano["obras"][c["obra"]]; im = A.abrir(obra_path(c["obra"]), c.get("caixa") or m.get("caixa"), 1700); f, r = f"{s}_f.jpg", f"{s}_r.png"; g = c.get("gama", 1.35)
+        m = plano["obras"][c["obra"]]; im = A.abrir(obra_path(c["obra"]), c.get("caixa") or m.get("caixa"), 3000 if c["tipo"] == "detalhe" else 1700); f, r = f"{s}_f.jpg", f"{s}_r.png"; g = c.get("gama", 1.35)
         if c.get("margem"): im = margem(im, c["margem"])
         c["arqs"] = {"f": f, "r": r, "p": im.shape[0] / im.shape[1]}
+        if c["tipo"] == "detalhe":   # uma pintura so: a mesma imagem serve ao video inteiro
+            if s == next(iter(plano["cenas"])): A.jpg(d / f, A.pb(im, hi=c.get("claro") or m.get("claro") or (236, 222, 214), g=c.get("gama") or m.get("gama", .95)))
+            continue
+        if c["tipo"] == "porta": c["arqs"].update(porta(im, c, s, d)); continue
         if c["tipo"] == "figura":
             
             try: a = A.mascara(im, *(c.get("limiar") or (60, 140)), apagar=c.get("apagar") or ())

@@ -11,8 +11,9 @@ CAMPOS = {
         "elemento": {"recorte": _P | {"obra", "w", "caixa", "limiar", "apagar", "gama", "desce"}, "foto": _P | {"obra", "w", "caixa", "gama", "desce", "som", "som_sai", "pedacos"}, "tela": {"e", "obra", "caixa", "gama"}, "quebra": {"e", "em", "x", "y", "alt", "fs", "cena", "apos", "linhas", "marca", "marca_em", "ref", "estacao"}, "tira": _P | {"texto", "dx", "fs", "cor", "desce", "som", "som_sai"},
                      "pagina": _P | {"fs", "alt", "cena", "apos", "linhas", "marca", "marca_em", "ref", "ref_em"}, "caneta": {"e", "forma", "alvo", "caixa", "de", "ate", "em", "dur", "sai", "detalhe", "estacao"}, "etiqueta": _P | {"texto"}}},
     "dores_luz": {
-        "topo": TOPO | {"luz", "amanhecer_dur"}, "obra": INFO | {"caixa"}, "capa_motor": {"cena", "ajuste"},
-        "cena": {"obra", "tipo", "verso", "entra", "em", "aceso", "caixa", "gama", "claro", "margem", "limiar", "apagar", "perto", "silhueta", "macio", "prof", "fonte", "corte", "halo", "base", "larg", "ponto", "x", "x1", "y", "cx", "cy", "dx", "dy", "z0", "z1", "recuo", "raios", "contraluz"}},
+        "topo": TOPO | {"luz", "amanhecer_dur", "montagem", "vitral", "pessoa"}, "obra": INFO | {"caixa", "gama", "claro"}, "capa_motor": {"cena", "ajuste"},
+        "vitral": {"forma", "colunas", "linhas"}, "pessoa": {"obra", "caixa", "contorno", "silhueta", "macio", "base_pessoa", "gama", "claro", "centro", "tela", "larg"}, "vai": {"em", "ponto", "zoom", "z1", "tela", "abre", "brilho", "dur"},
+        "cena": {"obra", "tipo", "verso", "entra", "em", "aceso", "caixa", "gama", "claro", "margem", "limiar", "apagar", "perto", "silhueta", "macio", "prof", "fonte", "corte", "halo", "base", "larg", "ponto", "x", "x1", "y", "cx", "cy", "dx", "dy", "z0", "z1", "recuo", "raios", "contraluz", "rumo", "fora", "aberta", "sem_pessoa", "zoom", "tela", "abre", "brilho", "vai", "grupo", "vao", "dobradica", "folha", "contorno", "base_pessoa", "centro"}},
     "historias_pintura": {
         "topo": TOPO | {"passagem", "passagem_em", "selo_ate"}, "obra": INFO | {"caixa", "luz"}, "capa_motor": {"cena", "ajuste", "linhas"},
         "cena": {"obra", "tipo", "em", "aceso", "titulo", "corpo", "pontos", "suave", "saida", "frente", "foco", "fogo", "galo", "galo_vol", "harpa", "verso", "caixa", "sx", "sy", "grupo"}}}   # grupo: cenas seguidas dentro da MESMA obra (lido pela trava de repeticao)
@@ -24,9 +25,12 @@ def ignorados(p):
     if not c: return e
     def ver(onde, d, ok): e.extend(f"{onde}: campo {k!r} nao e lido pelo motor (erro de digitacao ou parametro sem efeito)" for k in sorted(set(d) - ok))
     ver("plano", p, c["topo"]); ver("capa_motor", p.get("capa_motor") or {}, c["capa_motor"])
+    for k in ("vitral", "pessoa"):
+        if k in c: ver(k, p.get(k) or {}, c[k])
     for k, o in p.get("obras", {}).items(): ver(f"obra {k}", o, c["obra"])
     for s, x in p.get("cenas", {}).items():
         ver(s, x, c["cena"])
         if "camera" in c: ver(f"{s} camera", x.get("camera") or {}, c["camera"])
+        if "vai" in c: [ver(f"{s} vai", v, c["vai"]) for v in x.get("vai") or []]
         for q in x.get("elementos", []): ver(f"{s} {q.get('e')}", q, c["elemento"].get(q.get("e"), set(q)))
     return e

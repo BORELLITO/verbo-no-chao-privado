@@ -42,8 +42,11 @@ def abertura(p):
         if not cam.get("foco") and not any(x.get("pedacos") for x in f) and abs(z[0] - z[1]) < .08: e.append("abertura: a camera comeca parada (usar foco de 1.1 para 1.0)")
         if not any(x["e"] == "tira" and re.fullmatch(r"S01-[\d.]+", str(x.get("em", ""))) for x in c.get("elementos", [])): e.append("abertura: o titulo tem de estar pronto no quadro 0 (tira com em \"S01-0.5\")")
     if m == "dores_luz":
-        if "S01b" not in p.get("cenas", {}): e.append("abertura: falta S01b, a segunda imagem dentro da primeira fala")
-        if not c.get("aceso"): e.append("abertura: S01 nasce escura (usar aceso: true)")
+        mt, b = p.get("montagem", "cenas"), p.get("cenas", {}).get("S01b") or {}
+        if not b: e.append("abertura: falta S01b, a segunda imagem dentro da primeira fala")
+        if mt not in ("porta", "pintura") and not c.get("aceso"): e.append("abertura: S01 nasce escura (usar aceso: true)")
+        if mt == "porta" and b.get("entra", "fusao") != "fusao": e.append("abertura: na porta a S01b aparece quando a folha abre (tirar entra)")
+        if mt == "pintura" and c.get("ponto") == b.get("ponto"): e.append("abertura: a S01b tem de ir para outro detalhe da obra")
         if any((p["cenas"].get(s) or {}).get("entra") == "escuro" for s in ("S02", "S03")): e.append("abertura: tela preta nos primeiros segundos (S02 ou S03 com entra escuro)")
     if m == "historias_pintura":
         b = p.get("cenas", {}).get("S01b")

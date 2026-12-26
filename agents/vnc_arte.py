@@ -140,7 +140,8 @@ def obras_do_motor(plan):
     for c in plan["cenas"].values():
         for o in [c.get("obra")] + [e.get("obra") for e in c.get("elementos", [])]:
             if o and o not in us: us.append(o)
-    return us
+    o = (plan.get("pessoa") or {}).get("obra")   # DORES, montagem "de costas": a pessoa fixa e uma obra a mais
+    return us + ([o] if o and o not in us else [])
 
 
 def render_motor(plan, work, report):

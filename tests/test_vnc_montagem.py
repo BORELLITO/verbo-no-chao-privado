@@ -57,3 +57,47 @@ class Desenho(G.Fumaca):
         try: g = lambda t: pg.g.evaluate("t=>{quadro(t);return [...document.querySelectorAll('.ped>div')].map(x=>Math.abs(new DOMMatrix(getComputedStyle(x).transform).e))}", t); self.assertGreater(min(g(.01)), 60); self.assertLess(max(g(1.2)), 1)
         finally: pg.fim()
 for n in [n for n in dir(G.Fumaca) if n.startswith("test_")]: setattr(Desenho, n, None)   # so herda as ferramentas, nao repete os testes
+
+
+class DoresSorteioERegras(unittest.TestCase):   # dono, 26/12/2026 19:18
+    N = list(V.regra(motor="dores_luz")["montagens"]); B = ler(R / "contracts/arte_E61.json"); P = staticmethod(lambda m: V.exemplo(DoresSorteioERegras.B, m))
+    def test_nunca_repete_as_tres_ultimas_e_usa_todas(self):
+        h = []
+        for n in range(67, 167): m = V.escolher(f"E{n}", hist=h, motor="dores_luz")["nome"]; self.assertNotIn(m, [x for _, x in h[:3]]); h.insert(0, (f"E{n}", m))
+        self.assertEqual(set(self.N), {x for _, x in h}); self.assertGreaterEqual(min(sum(x == m for _, x in h) for m in self.N), 10)
+    def test_quadros_nao_se_misturam(self):
+        self.assertTrue(V.conferir({"episode": "E99", "motor": "dores_luz", "montagem": "mesa"}, [])); self.assertTrue(V.conferir({"episode": "E99", "motor": "fora_mesa", "montagem": "vitral"}, []))
+        self.assertTrue(V.conferir({"episode": "E99", "motor": "dores_luz"}, [])); self.assertEqual(V.conferir({"episode": "E61", "motor": "dores_luz"}, []), []); self.assertTrue(V.conferir({"episode": "E99", "motor": "dores_luz", "montagem": "cenas"}, [{"episode": "E61"}]))
+        self.assertEqual({m for _, m in V.historico("", motor="dores_luz")} - set(self.N), set()); self.assertEqual({m for _, m in V.historico("")} - set(M), set())
+    def test_as_seis_passam_na_trava_e_na_abertura(self):
+        for m in self.N: p = self.P(m); self.assertEqual((T.validar(p), ignorados(p), I.abertura(p)), ([], [], []), m)
+    def test_cada_uma_tem_de_mostrar_a_ideia_dela(self):
+        def erro(m, f, t): p = copy.deepcopy(self.P(m)); f(p["cenas"], p); self.assertTrue(any(t in e for e in T.validar(p)), (m, t, T.validar(p)))
+        erro("caminhada", lambda c, p: [x.pop("rumo", None) for x in c.values()], "mesmo lado"); erro("cenas", lambda c, p: c["S05"].update(rumo="sobe"), "so existe na montagem caminhada")
+        erro("pintura", lambda c, p: c["S02"].update(abre=1), "antes do versiculo"); erro("pintura", lambda c, p: c["S03"].pop("vai"), "tem de abrir")
+        erro("porta", lambda c, p: c["S12"].pop("fora"), "volta para fora"); erro("porta", lambda c, p: c["S03"].update(fora=True), "lado de dentro")
+        erro("vitral", lambda c, p: c["S12"].update(aberta=True), "ultima cena"); erro("costas", lambda c, p: c["S01"].update(sem_pessoa=True), "abre e fecha"); erro("costas", lambda c, p: p.pop("pessoa"), "precisa de obra")
+    def test_pessoa_entra_nas_obras_baixadas(self):
+        from agents.vnc_arte import obras_do_motor
+        self.assertIn("E61-pessoa", obras_do_motor(self.P("costas"))); self.assertEqual(len(obras_do_motor(self.P("pintura"))), 1)
+
+
+@unittest.skipUnless(TEM, "sem Chrome/playwright")
+class DoresDesenho(G.Fumaca):
+    def test_as_cinco_novas_no_episodio_inteiro_e_na_capa(self):
+        from tools.vnc_motor_previa import tempos
+        for m in DoresSorteioERegras.N[1:]:
+            p = copy.deepcopy(DoresSorteioERegras.P(m))
+            for c in p["cenas"].values():   # pintura sintetica: tira o enquadramento fino de cada obra
+                if c["tipo"] in ("paisagem", "janela"): [c.pop(k, None) for k in ("caixa", "margem", "silhueta")]; c.update(ponto=[.5, .4], larg=3)
+                if c["tipo"] == "porta": c.update(larg=2.6, ponto=[.5, .4], vao=[.4, .28, .6, .62])
+            with self.subTest(m): self.rodar(p, tempos("E61")); self.capa(p, ler(R / "episodes/E61.json"))
+    def test_camera_da_pintura_anda_e_o_escuro_abre(self):   # regressao de 26/12: o tempo da S01b vinha em palavra e a camera ficava parada
+        import tempfile
+        from pathlib import Path
+        from motores.nucleo import render as N
+        from tools.vnc_motor_previa import tempos
+        tp = tempos("E61"); d = Path(tempfile.mkdtemp()); pg = N.Pagina(d, N.montar(DoresSorteioERegras.P("pintura"), lambda i: self.t / "o.jpg", d), tp)
+        try: g = lambda t: pg.g.evaluate("t=>{quadro(t);return [document.getElementById('tela').style.transform,+document.getElementById('esc').style.opacity]}", t); a, b, c = g(.1), g(tp["cenas"][1]["ini"] - .2), g(tp["cenas"][2]["fim"] - .5); self.assertEqual(len({a[0], b[0], c[0]}), 3); self.assertGreater(a[1], .95); self.assertLess(c[1], .2)
+        finally: pg.fim()
+for n in [n for n in dir(G.Fumaca) if n.startswith("test_")]: setattr(DoresDesenho, n, None)

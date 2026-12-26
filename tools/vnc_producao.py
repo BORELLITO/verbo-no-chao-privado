@@ -59,10 +59,11 @@ def iniciar(root=R, quadro=None, tema=None, referencia=None, atmosfera=(), pedid
     n = _num(root); ids = [int(x["id"][1:]) for x in n["episodios"]] + [int(g["episodio"][1:]) for g in regs]; ep = f"E{max(ids) + 1:02d}"
     num = max([x["numero"] for x in n["episodios"] if x["quadro"] == quadro] + [g["cadastro"]["numero"] for g in regs if g.get("cadastro") and g["cadastro"]["quadro"] == quadro and g.get("estado") != "CANCELADA"] + [0]) + 1
     while str(num) in L.ler(root / "data/pautas.json").get("numeros_reservados", {}).get(quadro, {}): num += 1   # numero com roteiro pronto fora do cadastro
-    at = list(atmosfera) or p.get("atmosferas", []); cor = C.escolher(ep, at, root) if quadro == "FORA" else None; mont = V.escolher(ep, root) if quadro == "FORA" else None
+    at = list(atmosfera) or p.get("atmosferas", []); cor = C.escolher(ep, at, root) if quadro == "FORA" else None; mont = V.escolher(ep, root, motor=MOTOR[quadro]) if MOTOR[quadro] in V.CATALOGO else None
     g = {"episodio": ep, "estado": "EM_CRIACAO", "solicitacao": {"id": pedido or uuid.uuid4().hex[:12], "quando": _agora(), "tema_informado": bool(tema)}, "motor": MOTOR[quadro],
          "cadastro": {"quadro": quadro, "numero": num, "titulo": p["tema"], "referencia": p.get("referencia") or referencia or "", "nota": p.get("nota", ""), "atmosferas": at, "familiaridade": p.get("familiaridade", "HIPÓTESE")}, "cor": cor, "montagem": mont, "tentativas": 0, "dono_aprovou": False, "historico": []}
-    if cor is None: g.pop("cor"); g.pop("montagem")
+    if cor is None: g.pop("cor")
+    if mont is None: g.pop("montagem")
     _grava(ep, g, root); return ep, g, "producao criada"
 
 

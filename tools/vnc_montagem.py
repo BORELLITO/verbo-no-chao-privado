@@ -1,47 +1,56 @@
-"""Montagem de cada FORA DO CONTEXTO: sempre sorteada, nunca igual a nenhuma das 3 ultimas (dono, 26/12/2026). O estilo visual nao muda.
+"""Montagem de cada FORA DO CONTEXTO e DORES DA VIDA: sempre sorteada, nunca igual a nenhuma das 3 ultimas (dono, 26/12/2026). O estilo visual nao muda.
   python tools/vnc_montagem.py escolher <EP>          sorteio repetivel (semente = episodio), com preferencia para as menos usadas
-  python tools/vnc_montagem.py catalogo               as montagens, a ideia de cada uma e quantas vezes ja foi usada
-  python tools/vnc_montagem.py exemplo <EP> <montagem> <saida.json>   converte um plano 'mesa' em outra montagem (ponto de partida e prova; nao vira episodio sozinho)"""
+  python tools/vnc_montagem.py catalogo [FORA|DORES]               as montagens, a ideia de cada uma e quantas vezes ja foi usada
+  python tools/vnc_montagem.py exemplo <EP> <montagem> <saida.json>   converte um plano da montagem original em outra (ponto de partida e prova; nao vira episodio sozinho)"""
 import copy, hashlib, json, random, re, sys
 from pathlib import Path
 R = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(R))
 RESERVAM = ("EM_CRIACAO", "PRONTO_PARA_ASSISTIR", "FEITO_ANTES_DA_LINHA")
 ler = lambda p: json.loads(Path(p).read_text(encoding="utf8"))
-regra = lambda root=R: ler(root / "contracts/vnc_montagens_v1.json")
+CATALOGO = {"fora_mesa": ("contracts/vnc_montagens_v1.json", "mesa"), "dores_luz": ("contracts/vnc_montagens_dores_v1.json", "cenas")}   # motor: (catalogo, montagem original, a dos videos antigos)
+regra = lambda root=R, motor="fora_mesa": ler(root / CATALOGO[motor][0])
 num = lambda e: int(re.search(r"\d+", str(e)).group())
 
 
-def historico(ep, root=R):
+def motor_de(ep, root=R):
+    """Motor do episodio: registro da producao, plano ou cadastro. Na duvida, FORA."""
+    for f in (f"data/linha/{ep}.json", f"contracts/arte_{ep}.json"):
+        if (root / f).exists() and ler(root / f).get("motor") in CATALOGO: return ler(root / f)["motor"]
+    f = root / "contracts/vnc_numeracao_v1.json"; q = next((x["quadro"] for x in ler(f)["episodios"] if x["id"] == ep), None) if f.exists() else None; return "dores_luz" if q == "DORES" else "fora_mesa"
+
+
+def historico(ep, root=R, motor="fora_mesa"):
     """[(episodio, montagem)] do mais novo ao mais antigo: aprovados e em andamento (reserva), sem o proprio."""
     u = {}
     for f in (root / "contracts").glob("arte_E*.json"):
         d = ler(f); g = root / f"data/linha/{d.get('episode')}.json"; g = ler(g) if g.exists() else {}
-        if d.get("motor") == "fora_mesa" and (g.get("dono_aprovou") or g.get("estado") in RESERVAM): u[d["episode"]] = d.get("montagem", "mesa")
+        if d.get("motor") == motor and (g.get("dono_aprovou") or g.get("estado") in RESERVAM): u[d["episode"]] = d.get("montagem", CATALOGO[motor][1])
     for f in (root / "data/linha").glob("E*.json"):
         d = ler(f)
-        if d.get("estado") in RESERVAM and (d.get("montagem") or {}).get("nome"): u.setdefault(d["episodio"], d["montagem"]["nome"])
+        if d.get("estado") in RESERVAM and d.get("motor", "fora_mesa") == motor and (d.get("montagem") or {}).get("nome"): u.setdefault(d["episodio"], d["montagem"]["nome"])
     u.pop(ep, None); return sorted(u.items(), key=lambda x: -num(x[0]))
 
 
-def escolher(ep, root=R, hist=None):
-    d = regra(root); hist = historico(ep, root) if hist is None else hist; rec = [m for _, m in hist[:d["bloqueio"]]]; livres = [m for m in d["montagens"] if m not in rec]
-    uso = [m for _, m in hist[:d["janela"]]]; r = random.Random(int(hashlib.sha256(f"montagem|{ep}|{d['versao']}".encode()).hexdigest(), 16))
+def escolher(ep, root=R, hist=None, motor=None):
+    motor = motor or motor_de(ep, root); d = regra(root, motor); hist = historico(ep, root, motor) if hist is None else hist; rec = [m for _, m in hist[:d["bloqueio"]]]; livres = [m for m in d["montagens"] if m not in rec]
+    uso = [m for _, m in hist[:d["janela"]]]; r = random.Random(int(hashlib.sha256(f"montagem|{'' if motor == 'fora_mesa' else motor + '|'}{ep}|{d['versao']}".encode()).hexdigest(), 16))
     m = r.choices(livres, [1 / (1 + uso.count(k)) ** 2 for k in livres])[0]; return {"nome": m, "ultimas": rec, **{k: d["montagens"][m][k] for k in ("ideia", "abertura")}, "versao": d["versao"]}
 
 
 def conferir(p, anteriores, root=R):
     """Do episodio `desde` em diante a montagem e obrigatoria, existe no catalogo, e a sorteada e nao repete as ultimas."""
-    d = regra(root); m = p.get("montagem"); ep = str(p.get("episode") or "")
+    mo = p.get("motor", "fora_mesa"); d = regra(root, mo); m = p.get("montagem"); ep = str(p.get("episode") or "")
     if m is not None and m not in d["montagens"]: return [f"montagem desconhecida: {m} (usar {', '.join(d['montagens'])})"]
     if not re.fullmatch(r"E\d+", ep) or num(ep) < d["desde"]: return []
     if m is None: return [f"montagem obrigatoria e sorteada: python tools/vnc_montagem.py escolher {ep}"]
-    e = [f"montagem {m} igual a do episodio {o['episode']}: nao repetir nenhuma das {d['bloqueio']} ultimas" for o in anteriores[:d["bloqueio"]] if o.get("montagem", "mesa") == m]
+    e = [f"montagem {m} igual a do episodio {o['episode']}: nao repetir nenhuma das {d['bloqueio']} ultimas" for o in anteriores[:d["bloqueio"]] if o.get("montagem", CATALOGO[mo][1]) == m]
     g = root / f"data/linha/{ep}.json"; s = (ler(g).get("montagem") or {}).get("nome") if g.exists() else None
     return e + ([f"montagem do plano ({m}) nao e a sorteada para este episodio ({s})"] if s and s != m else [])
 
 
 def exemplo(p, m, pontos=None):
-    """Plano 'mesa' -> mesma historia em outra montagem. Serve de prova do motor e de ponto de partida."""
+    """Plano da montagem original -> mesma historia em outra montagem. Serve de prova do motor e de ponto de partida."""
+    if p.get("motor") == "dores_luz": return _exemplo_dores(copy.deepcopy(p), m)
     p = copy.deepcopy(p); p["montagem"] = m; cs = p["cenas"]; s1 = cs["S01"]; ob = lambda c: [x for x in c["elementos"] if x["e"] in ("foto", "recorte")]
     a, b = ob(s1)[:2]; troca = b["em"]; est = [c["estacao"] for c in cs.values()]; s1["camera"] = {"zoom": [1.1, 1.1], "giro": 1, "foco": [{"em": "S01", "x": 540, "y": 820, "z": 1.0, "dur": .8}]}
     segundas = [x for x in s1["elementos"] if x["e"] != "foto" and str(x.get("em", "")).startswith("S01:")] + [b]
@@ -78,9 +87,28 @@ def exemplo(p, m, pontos=None):
     return p
 
 
+def _exemplo_dores(p, m):
+    c = p["cenas"]; ks = list(c); o1 = c["S01"]["obra"]
+    if m == "cenas": return p
+    p["montagem"] = m
+    if m == "caminhada":
+        for k, r in zip(ks[1:], ("direita", "direita", "esquerda", "sobe", "direita", "direita", "desce", "esquerda", "direita", "sobe", "direita", "direita")): c[k]["rumo"] = r
+    if m == "vitral": p["vitral"] = {"forma": "ogiva", "colunas": 2, "linhas": 3}
+    if m == "pintura":
+        q = [([.36, .42], 2.0), ([.42, .58], 1.9), ([.74, .5], 1.6), ([.37, .42], 1.75), ([.3, .36], 1.7), ([.2, .45], 1.6), ([.6, .35], 1.3), ([.42, .58], 1.7), ([.36, .4], 1.8), ([.33, .36], 1.5), ([.5, .45], 1.05), ([.75, .4], 1.5), ([.36, .38], 1.2)]; v = next(k for k in ks if c[k].get("verso"))
+        for k, (pt, z) in zip(ks, q): c[k] = {**{a: c[k][a] for a in ("em", "verso") if a in c[k]}, "tipo": "detalhe", "obra": o1, "grupo": "unica", "ponto": pt, "zoom": z, "tela": [430, 650], "abre": 0 if k <= v else .7}
+        c[v]["vai"] = [{"em": c[v]["verso"], "ponto": [.5, .45], "zoom": 1.1, "abre": 1, "dur": 3}]; c[ks[-1]]["abre"] = 1; p["obras"] = {o1: p["obras"][o1]}; p["capa"] = {"top": o1}; p.pop("capa_motor", None)
+    if m == "porta":
+        x, y = p["luz"]; c["S01"] = {"tipo": "porta", "obra": o1, "ponto": [x / 1080, min(.4, y / 1920)], "larg": 1.6, "vao": [x / 1080 - .15, .12, x / 1080 + .15, .66]}; c[ks[2]]["fora"] = c[ks[-1]]["fora"] = True; p.pop("capa_motor", None); c["S01"]["ponto"][0] = x / 1080
+        for k in (ks[1], ks[-1]): c[k].pop("entra", None)
+    if m == "costas":
+        o = p["episode"] + "-pessoa"; p["obras"][o] = {"url": "https://commons.wikimedia.org/", "lic": "Public domain"}; p["pessoa"] = {"obra": o, "contorno": [[.3, .2], [.6, .2], [.7, .9], [.2, .9]], "macio": True, "centro": [.45, .4], "tela": [760 if p["luz"][0] < 540 else 320, 900], "larg": 1.2}
+    return p
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[:1] == ["escolher"] and len(a) == 2: print(json.dumps(escolher(a[1]), ensure_ascii=False, indent=1))
-    elif a[:1] == ["catalogo"]: h = [m for _, m in historico("")]; print("\n".join(f"{k}: {v['nome']} ({h.count(k)}x). {v['ideia']}. Abertura: {v['abertura']}" for k, v in regra()["montagens"].items()))
+    elif a[:1] == ["catalogo"]: mo = "dores_luz" if a[1:2] == ["DORES"] else "fora_mesa"; h = [m for _, m in historico("", motor=mo)]; print("\n".join(f"{k}: {v['nome']} ({h.count(k)}x). {v['ideia']}. Abertura: {v['abertura']}" for k, v in regra(motor=mo)["montagens"].items()))
     elif a[:1] == ["exemplo"] and len(a) == 4: Path(a[3]).write_text(json.dumps(exemplo(ler(R / f"contracts/arte_{a[1]}.json"), a[2]), ensure_ascii=False, indent=1), encoding="utf8")
     else: sys.exit(__doc__)
