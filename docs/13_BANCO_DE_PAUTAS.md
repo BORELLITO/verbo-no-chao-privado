@@ -12,6 +12,11 @@ Status: PROPOSTO (nada roteirizado, sem voz, sem revisão teológica). Conferir 
 6. CONFIA NO SENHOR — Provérbios 3:5-6
 7. BEM-AVENTURADOS OS QUE CHORAM — Mateus 5:4
 8. DEUS AMOU O MUNDO — João 3:16
+9. NADA NOS SEPARARÁ DO AMOR DE DEUS — Romanos 8:38-39 (ler com o v.35: a dor é real, mas não separa; proposta de 26/12, conferir contexto no roteiro)
+10. A MINHA GRAÇA TE BASTA — 2 Coríntios 12:9 (Paulo pediu três vezes e o espinho ficou; sem prometer cura; proposta de 26/12, conferir contexto no roteiro)
+11. ELE ENXUGARÁ TODA LÁGRIMA — Apocalipse 21:4 (luto; promessa futura, não alívio imediato; proposta de 26/12, conferir contexto no roteiro)
+12. QUANDO PASSARES PELAS ÁGUAS — Isaías 43:2 (dito a Israel; presença no meio da dificuldade; proposta de 26/12, conferir contexto no roteiro)
+13. AINDA QUE MEU PAI E MINHA MÃE ME DESAMPAREM — Salmos 27:10 (abandono; cuidado com quem sofreu em família; proposta de 26/12, conferir contexto no roteiro)
 
 ## FORA DO CONTEXTO (a partir do 17)
 1. O DINHEIRO É A RAIZ DE TODO MAL? — 1 Timóteo 6:10 (o texto fala do AMOR ao dinheiro)
