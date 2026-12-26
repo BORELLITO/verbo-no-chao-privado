@@ -305,6 +305,8 @@ def ouvir_buracos(words, audio_path, duration, minimo=2, escuta=None):
             ok = [(i, g) for i, g in zip(r, got) if g]
             if len(ok) < len(r) and ws and parecido("".join(words[i]["key"] for i in r), "".join(w["key"] for w in ws)) >= SOM_PARECIDO:   # mesmo som, separado em outras palavras: "Nu sai do ventre" -> "No saido vem tris"
                 ini, fim = ws[0]["start"], max(ws[0]["start"] + .1, min(ws[-1]["end"], t1 - t0 - .05)); tot = sum(len(words[i]["key"]) for i in r); c = 0; ok = []
+                sp = voiced_spans(amostras, 16000, t0, t1) if amostras is not None else []   # pausa antes da frase: a primeira palavra comeca onde a voz volta, nao dentro do silencio
+                volta = next((b[0] - t0 for x, b in zip(sp, sp[1:]) if b[0] - x[1] >= .25 and b[0] - t0 < fim - .1), 0); ini = max(ini, volta)
                 for i in r: k = len(words[i]["key"]); ok.append((i, {"start": ini + (fim - ini) * c / tot, "end": ini + (fim - ini) * (c + k) / tot})); c += k
             if len(ok) > len(melhor): melhor = ok
             if len(melhor) == len(r): break
