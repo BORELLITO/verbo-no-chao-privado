@@ -1,12 +1,4 @@
 {
- "episodio": "E61",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "05f913e30243",
-  "quando": "2026-12-26T06:51Z",
-  "tema_informado": false
- },
- "motor": "dores_luz",
  "cadastro": {
   "quadro": "DORES",
   "numero": 28,
@@ -18,7 +10,51 @@
   ],
   "familiaridade": "HIPÓTESE editorial, sem métrica"
  },
+ "solicitacao": {
+  "id": "05f913e30243",
+  "quando": "2026-12-26T06:51Z",
+  "tema_informado": false
+ },
+ "episodio": "E61",
+ "nome": "DORES DA VIDA 28 — NADA NOS SEPARARÁ DO AMOR DE DEUS",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
  "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "51922849932",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "66c6ce863201b0e986f8f2b5d4f0672bcb71a160ddbba06128a7826839e9e290",
+  "voz": "c20171a3ff2841145fbea2ca3506a223e6a67c6a61becd3fe99a6d567895a6da",
+  "plano": "de23cb8355afd1465ec9a088265671f29e252b54014726b62ebd9ca1a9bd00e5",
+  "capa": "85da3c4a91ce5f510ae2dd5cabc2552bdfbeb17589bbfc28d75a237dd1a34dac"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "dores_luz": 13,
+  "commit": "1d42537d4ddd"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "51922849932",
+   "quando": "2026-12-26T08:59Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "51922849932",
+   "quando": "2026-12-26T08:59Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "51922849932",
+   "quando": "2026-12-26T08:59Z"
+  }
+ },
+ "quando": "2026-12-26T08:59Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
