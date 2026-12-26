@@ -12,6 +12,7 @@ O arquivo tem de bater com o sha do `public_id`. Legenda digitada pelo teclado, 
 - **Instagram** (instagram.com/verbonochao > Criar > Postar) e **Facebook** (facebook.com/reels/create, já como Página): não aceitam `fetch` de fora. Dividir o mp4 em partes de 3,6 MB dentro de /home/claude, criar um input próprio na janela, mandar as partes com `file_upload`, juntar em Blob, conferir sha e pôr no input de vídeo da janela.
   - Instagram: OK no aviso, corte 9:16, Avançar, capa só no input DENTRO da janela "Foto da capa" (os outros inputs são a foto do perfil), Avançar, legenda, rótulo de IA ligado, Compartilhar.
   - Facebook: Avançar, Avançar, legenda, rótulo de IA ligado, Editar capa > Carregar > Salvar, turbinar DESLIGADO, Postar.
+  - **Instagram demora (26/12):** depois de Compartilhar, a tela fica em "Compartilhando" por até 6 min. NÃO sair nem recarregar a aba antes de "Seu reel foi compartilhado": sair cancela o envio (aconteceu no DORES 18, foi preciso refazer). Conferir o perfil em OUTRA aba. Publicar o Instagram primeiro.
 - business.facebook.com entrou em laço de redirecionamento: não usar.
 
 ## Depois
