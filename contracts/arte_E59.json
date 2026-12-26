@@ -1,0 +1,1029 @@
+{
+ "episode": "E59",
+ "motor": "dores_luz",
+ "quadro": "DORES DA VIDA",
+ "luz": [
+  880,
+  600
+ ],
+ "amanhecer_dur": 4.0,
+ "variacao": {
+  "objeto_simbolo": "a noite: duas chamas no espelho no começo; no fim, a porta iluminada atrás de Jesus",
+  "abertura": "mulher de cabeça baixa, sem olhar para ninguém; na palavra amor, a luz pisca e outra aparece no escuro diante de duas chamas",
+  "transicao": "a luz vem sempre da direita, e aos poucos os rostos deixam de olhar para baixo e se viram para ela",
+  "virada": "depois da noite de Nicodemos, o pai abraça o filho e a luz abre; a última cena mostra Nicodemos sentado perto de Jesus"
+ },
+ "capa": {
+  "top": "E59-cristo"
+ },
+ "capa_motor": {
+  "cena": "S01"
+ },
+ "obras": {
+  "E59-culpa": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penitent_Magdalene-Caravaggio_%281594-6%29.jpg?width=3000",
+   "titulo": "Madalena penitente",
+   "autor": "Caravaggio",
+   "lic": "Public domain"
+  },
+  "E59-chama": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Penitent_Magdalen_MET_DT7252.jpg?width=3000",
+   "titulo": "Madalena penitente e as duas chamas",
+   "autor": "Georges de La Tour",
+   "lic": "CC0"
+  },
+  "E59-velho": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1890-05_van_Gogh_At_Eternitys_Gate_anagoria.jpg?width=3000",
+   "titulo": "No portal da eternidade",
+   "autor": "Vincent van Gogh",
+   "lic": "Public domain"
+  },
+  "E59-cristo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Harmensz._van_Rijn%2C_Dutch_%28active_Leiden_and_Amsterdam%29_-_Head_of_Christ_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Cabeça de Cristo",
+   "autor": "Rembrandt",
+   "lic": "Public domain"
+  },
+  "E59-noite": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicodemus_Visiting_Jesus%2C_by_Henry_Ossawa_Tanner.jpg?width=3000",
+   "titulo": "Nicodemos visita Jesus",
+   "autor": "Henry Ossawa Tanner",
+   "lic": "Public domain"
+  },
+  "E59-lider": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Scholar_at_the_Lectern.jpg?width=3000",
+   "titulo": "Estudioso à mesa",
+   "autor": "Rembrandt",
+   "lic": "Public domain"
+  },
+  "E59-pai": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_prodigal_son_%28BM_1957%2C0530.279%29.jpg?width=3000",
+   "titulo": "O filho pródigo (gravura)",
+   "autor": "Print made by: Otto Theodore Leyde After: Leonello Spada Printed by: William Hus",
+   "lic": "Public domain"
+  },
+  "E59-pastor": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Lord_is_my_Good_Shepherd.jpg?width=3000",
+   "titulo": "O bom pastor",
+   "autor": "Bernhard Plockhorst",
+   "lic": "Public domain"
+  },
+  "E59-olhar": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Penitent_Magdalene_-_Mary_Beale_-_circa_1672.jpg?width=3000",
+   "titulo": "Madalena penitente (Beale)",
+   "autor": "Mary Beale",
+   "lic": "Public domain"
+  },
+  "E59-voce": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Italian_peasant_woman_%281878%29%2C_by_Jenny_Nystr%C3%B6m.jpg?width=3000",
+   "titulo": "Camponesa",
+   "autor": "Jenny Nyström",
+   "lic": "Public domain"
+  },
+  "E59-prece": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolaes_Maes_-_Old_woman_praying.jpg?width=3000",
+   "titulo": "Idosa em oração",
+   "autor": "Nicolaes Maes",
+   "lic": "Public domain"
+  },
+  "E59-abraco": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Vilhelm_Meyer_-_Forgiveness.jpg?width=3000",
+   "titulo": "Mãe e filha",
+   "autor": "Carl Vilhelm Meyer",
+   "lic": "Public domain"
+  },
+  "E59-perto": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Ossawa_Tanner_-_Nicodemus_coming_to_Christ.jpg?width=3000",
+   "titulo": "Nicodemos vem a Cristo",
+   "autor": "Henry Ossawa Tanner",
+   "lic": "Public domain"
+  }
+ },
+ "cenas": {
+  "S01": {
+   "tipo": "paisagem",
+   "obra": "E59-culpa",
+   "ponto": [
+    0.7677,
+    0.3081
+   ],
+   "larg": 1.5740740740740742,
+   "z0": 1.1,
+   "z1": 1.0,
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.995
+   ],
+   "perto": [
+    [
+     0.2677,
+     0.8535
+    ],
+    [
+     0.2475,
+     0.601
+    ],
+    [
+     0.2879,
+     0.4697
+    ],
+    [
+     0.399,
+     0.4192
+    ],
+    [
+     0.4091,
+     0.3283
+    ],
+    [
+     0.4293,
+     0.2778
+    ],
+    [
+     0.5,
+     0.2475
+    ],
+    [
+     0.5707,
+     0.2778
+    ],
+    [
+     0.601,
+     0.3586
+    ],
+    [
+     0.601,
+     0.4293
+    ],
+    [
+     0.7222,
+     0.4798
+    ],
+    [
+     0.7828,
+     0.601
+    ],
+    [
+     0.7828,
+     0.8535
+    ]
+   ],
+   "aceso": true,
+   "base": 1,
+   "gama": 0.75,
+   "prof": 1.15,
+   "macio": true
+  },
+  "S01b": {
+   "tipo": "janela",
+   "obra": "E59-chama",
+   "ponto": [
+    0.7323,
+    0.2475
+   ],
+   "larg": 1.5740740740740742,
+   "z0": 1.0,
+   "z1": 1.06,
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.995
+   ],
+   "fonte": [
+    0.601,
+    0.1566,
+    0.8838,
+    0.4192
+   ],
+   "corte": 110,
+   "base": 1,
+   "gama": 0.75,
+   "aceso": true,
+   "entra": "piscar",
+   "em": "S01:amor-0.12"
+  },
+  "S02": {
+   "tipo": "paisagem",
+   "obra": "E59-velho",
+   "ponto": [
+    0.602,
+    0.3706
+   ],
+   "larg": 1.3888888888888888,
+   "z0": 1.0,
+   "z1": 1.07,
+   "caixa": [
+    0.01,
+    0.005,
+    0.99,
+    0.62
+   ],
+   "margem": [
+    0,
+    0.24,
+    0,
+    0
+   ],
+   "perto": [
+    [
+     0.1327,
+     0.9934
+    ],
+    [
+     0.1735,
+     0.7771
+    ],
+    [
+     0.1939,
+     0.5804
+    ],
+    [
+     0.1735,
+     0.423
+    ],
+    [
+     0.1939,
+     0.2919
+    ],
+    [
+     0.2959,
+     0.2263
+    ],
+    [
+     0.398,
+     0.246
+    ],
+    [
+     0.551,
+     0.2394
+    ],
+    [
+     0.6837,
+     0.3443
+    ],
+    [
+     0.7653,
+     0.5804
+    ],
+    [
+     0.7857,
+     0.7771
+    ],
+    [
+     0.7653,
+     0.9934
+    ]
+   ],
+   "base": 1,
+   "gama": 1.15,
+   "prof": 1.15,
+   "claro": [
+    190,
+    184,
+    178
+   ]
+  },
+  "S03": {
+   "tipo": "paisagem",
+   "obra": "E59-cristo",
+   "ponto": [
+    0.7937,
+    0.4096
+   ],
+   "larg": 1.25,
+   "z0": 1.0,
+   "z1": 1.08,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ],
+   "margem": [
+    0,
+    0.12,
+    0.08,
+    0
+   ],
+   "perto": [
+    [
+     0.0378,
+     0.9909
+    ],
+    [
+     0.0661,
+     0.8269
+    ],
+    [
+     0.1795,
+     0.7358
+    ],
+    [
+     0.2457,
+     0.6629
+    ],
+    [
+     0.274,
+     0.508
+    ],
+    [
+     0.3401,
+     0.3714
+    ],
+    [
+     0.3874,
+     0.2802
+    ],
+    [
+     0.4819,
+     0.2392
+    ],
+    [
+     0.5763,
+     0.2985
+    ],
+    [
+     0.6141,
+     0.4169
+    ],
+    [
+     0.6519,
+     0.5536
+    ],
+    [
+     0.6897,
+     0.672
+    ],
+    [
+     0.8031,
+     0.754
+    ],
+    [
+     0.8881,
+     0.8724
+    ],
+    [
+     0.8881,
+     0.9909
+    ]
+   ],
+   "raios": 1,
+   "verso": "S03:dezesseis+0.35",
+   "base": 1,
+   "gama": 0.75,
+   "prof": 1.15,
+   "macio": true
+  },
+  "S04": {
+   "tipo": "paisagem",
+   "obra": "E59-noite",
+   "ponto": [
+    0.7941,
+    0.4516
+   ],
+   "larg": 1.1712962962962963,
+   "z0": 1.07,
+   "z1": 1.0,
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.99
+   ],
+   "margem": [
+    0.02,
+    0.37,
+    0.08,
+    0
+   ],
+   "base": 1,
+   "gama": 0.75
+  },
+  "S05": {
+   "tipo": "paisagem",
+   "obra": "E59-lider",
+   "ponto": [
+    0.7989,
+    0.4352
+   ],
+   "larg": 1.2222222222222223,
+   "z0": 1.0,
+   "z1": 1.07,
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.99
+   ],
+   "margem": [
+    0,
+    0.03,
+    0.1,
+    0
+   ],
+   "perto": [
+    [
+     0.0413,
+     0.8916
+    ],
+    [
+     0.1056,
+     0.6649
+    ],
+    [
+     0.2709,
+     0.5663
+    ],
+    [
+     0.3352,
+     0.517
+    ],
+    [
+     0.326,
+     0.4382
+    ],
+    [
+     0.2893,
+     0.3692
+    ],
+    [
+     0.3811,
+     0.2854
+    ],
+    [
+     0.5464,
+     0.2854
+    ],
+    [
+     0.6566,
+     0.379
+    ],
+    [
+     0.5923,
+     0.448
+    ],
+    [
+     0.5923,
+     0.5367
+    ],
+    [
+     0.7117,
+     0.5959
+    ],
+    [
+     0.8219,
+     0.7142
+    ],
+    [
+     0.8494,
+     0.8916
+    ]
+   ],
+   "base": 1,
+   "gama": 0.75,
+   "prof": 1.15,
+   "macio": true
+  },
+  "S06": {
+   "tipo": "paisagem",
+   "obra": "E59-pai",
+   "ponto": [
+    0.7989,
+    0.3745
+   ],
+   "larg": 1.2384259259259258,
+   "z0": 1.07,
+   "z1": 1.0,
+   "caixa": [
+    0.16,
+    0.147,
+    0.828,
+    0.835
+   ],
+   "margem": [
+    0,
+    0.12,
+    0.07,
+    0
+   ],
+   "perto": [
+    [
+     0.056,
+     0.9935
+    ],
+    [
+     0.1259,
+     0.695
+    ],
+    [
+     0.1959,
+     0.5653
+    ],
+    [
+     0.2378,
+     0.4614
+    ],
+    [
+     0.2798,
+     0.3965
+    ],
+    [
+     0.3777,
+     0.3836
+    ],
+    [
+     0.4337,
+     0.3057
+    ],
+    [
+     0.4757,
+     0.2408
+    ],
+    [
+     0.5876,
+     0.2213
+    ],
+    [
+     0.6716,
+     0.2797
+    ],
+    [
+     0.6995,
+     0.3836
+    ],
+    [
+     0.8394,
+     0.5004
+    ],
+    [
+     0.9234,
+     0.695
+    ],
+    [
+     0.9304,
+     0.9935
+    ]
+   ],
+   "base": 1,
+   "entra": "clarao",
+   "gama": 1.0,
+   "prof": 1.15
+  },
+  "S07": {
+   "tipo": "paisagem",
+   "obra": "E59-pastor",
+   "ponto": [
+    0.7857,
+    0.339
+   ],
+   "larg": 1.4814814814814814,
+   "z0": 1.0,
+   "z1": 1.06,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.74
+   ],
+   "margem": [
+    0,
+    0.2,
+    0,
+    0
+   ],
+   "perto": [
+    [
+     0.3469,
+     0.9943
+    ],
+    [
+     0.3469,
+     0.6689
+    ],
+    [
+     0.3265,
+     0.4977
+    ],
+    [
+     0.398,
+     0.4406
+    ],
+    [
+     0.4286,
+     0.2922
+    ],
+    [
+     0.5,
+     0.2295
+    ],
+    [
+     0.5714,
+     0.2922
+    ],
+    [
+     0.602,
+     0.3836
+    ],
+    [
+     0.7245,
+     0.4977
+    ],
+    [
+     0.7653,
+     0.726
+    ],
+    [
+     0.7041,
+     0.9943
+    ]
+   ],
+   "base": 1,
+   "gama": 1.3,
+   "prof": 1.12,
+   "claro": [
+    190,
+    184,
+    178
+   ]
+  },
+  "S08": {
+   "tipo": "paisagem",
+   "obra": "E59-olhar",
+   "ponto": [
+    0.8125,
+    0.3644
+   ],
+   "larg": 1.25,
+   "z0": 1.0,
+   "z1": 1.07,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ],
+   "margem": [
+    0,
+    0.18,
+    0.08,
+    0
+   ],
+   "perto": [
+    [
+     0.0378,
+     0.9827
+    ],
+    [
+     0.0378,
+     0.7492
+    ],
+    [
+     0.1323,
+     0.5763
+    ],
+    [
+     0.2551,
+     0.533
+    ],
+    [
+     0.3118,
+     0.4033
+    ],
+    [
+     0.3496,
+     0.2736
+    ],
+    [
+     0.463,
+     0.2088
+    ],
+    [
+     0.5763,
+     0.2477
+    ],
+    [
+     0.633,
+     0.3601
+    ],
+    [
+     0.6047,
+     0.4898
+    ],
+    [
+     0.7464,
+     0.5071
+    ],
+    [
+     0.8692,
+     0.5763
+    ],
+    [
+     0.8881,
+     0.68
+    ],
+    [
+     0.7937,
+     0.9827
+    ]
+   ],
+   "base": 1,
+   "gama": 1.0,
+   "prof": 1.15
+  },
+  "S09": {
+   "tipo": "paisagem",
+   "obra": "E59-voce",
+   "ponto": [
+    0.8042,
+    0.3609
+   ],
+   "larg": 1.3657407407407407,
+   "z0": 1.07,
+   "z1": 1.0,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.97
+   ],
+   "margem": [
+    0,
+    0.18,
+    0.18,
+    0
+   ],
+   "perto": [
+    [
+     0.0346,
+     0.9912
+    ],
+    [
+     0.0778,
+     0.8058
+    ],
+    [
+     0.2075,
+     0.5851
+    ],
+    [
+     0.32,
+     0.541
+    ],
+    [
+     0.3113,
+     0.3644
+    ],
+    [
+     0.3545,
+     0.2496
+    ],
+    [
+     0.5102,
+     0.2276
+    ],
+    [
+     0.614,
+     0.3203
+    ],
+    [
+     0.5967,
+     0.4527
+    ],
+    [
+     0.6832,
+     0.4968
+    ],
+    [
+     0.7696,
+     0.6292
+    ],
+    [
+     0.8302,
+     0.8058
+    ],
+    [
+     0.8302,
+     0.9912
+    ]
+   ],
+   "base": 1,
+   "gama": 0.95,
+   "prof": 1.15
+  },
+  "S10": {
+   "tipo": "paisagem",
+   "obra": "E59-prece",
+   "ponto": [
+    0.6717,
+    0.3869
+   ],
+   "larg": 1.3888888888888888,
+   "z0": 1.0,
+   "z1": 1.07,
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.99
+   ],
+   "margem": [
+    0,
+    0.02,
+    0,
+    0
+   ],
+   "perto": [
+    [
+     0.0152,
+     0.9801
+    ],
+    [
+     0.0455,
+     0.7114
+    ],
+    [
+     0.096,
+     0.5123
+    ],
+    [
+     0.1667,
+     0.3431
+    ],
+    [
+     0.2475,
+     0.2436
+    ],
+    [
+     0.3586,
+     0.2137
+    ],
+    [
+     0.4495,
+     0.2834
+    ],
+    [
+     0.4697,
+     0.3929
+    ],
+    [
+     0.4495,
+     0.4824
+    ],
+    [
+     0.5202,
+     0.5621
+    ],
+    [
+     0.5505,
+     0.6616
+    ],
+    [
+     0.5,
+     0.7313
+    ],
+    [
+     0.3485,
+     0.9801
+    ]
+   ],
+   "base": 1,
+   "gama": 0.75,
+   "prof": 1.15,
+   "macio": true
+  },
+  "S11": {
+   "tipo": "paisagem",
+   "obra": "E59-abraco",
+   "ponto": [
+    0.7704,
+    0.3967
+   ],
+   "larg": 1.25,
+   "z0": 1.07,
+   "z1": 1.0,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.98
+   ],
+   "margem": [
+    0,
+    0.08,
+    0,
+    0
+   ],
+   "perto": [
+    [
+     0.0102,
+     0.9905
+    ],
+    [
+     0.0918,
+     0.6373
+    ],
+    [
+     0.2449,
+     0.4654
+    ],
+    [
+     0.2143,
+     0.3509
+    ],
+    [
+     0.2347,
+     0.2554
+    ],
+    [
+     0.3265,
+     0.2077
+    ],
+    [
+     0.449,
+     0.2554
+    ],
+    [
+     0.5,
+     0.3795
+    ],
+    [
+     0.551,
+     0.4654
+    ],
+    [
+     0.6837,
+     0.475
+    ],
+    [
+     0.7857,
+     0.5418
+    ],
+    [
+     0.8673,
+     0.685
+    ],
+    [
+     0.8061,
+     0.8759
+    ],
+    [
+     0.602,
+     0.9905
+    ]
+   ],
+   "base": 1,
+   "gama": 0.95,
+   "prof": 1.15
+  },
+  "S12": {
+   "tipo": "janela",
+   "obra": "E59-perto",
+   "ponto": [
+    0.7959,
+    0.5033
+   ],
+   "larg": 1.1377777777777778,
+   "z0": 1.08,
+   "z1": 1.0,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.985
+   ],
+   "margem": [
+    0.08,
+    0.42,
+    0.2,
+    0.25
+   ],
+   "fonte": [
+    0.7162,
+    0.4173,
+    0.8477,
+    0.5893
+   ],
+   "corte": 120,
+   "base": 1,
+   "entra": "clarao",
+   "raios": 1,
+   "gama": 0.75
+  }
+ }
+}
