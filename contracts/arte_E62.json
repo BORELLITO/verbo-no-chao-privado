@@ -148,9 +148,9 @@
    "lic": "Public domain",
    "caixa": [
     0.02,
-    0.02,
+    0.08,
     0.6,
-    0.62
+    0.68
    ]
   },
   "E62-abraco": {
@@ -250,7 +250,7 @@
       "dur": 0.75
      },
      {
-      "em": "S01:bíblia-0.3",
+      "em": "S01:certo-0.3",
       "x": 540,
       "y": 820,
       "z": 1.04,
@@ -268,7 +268,7 @@
      "rot": -1.0,
      "em": "S01",
      "de": "esq",
-     "sai": "S01:bíblia-0.3"
+     "sai": "S01:certo-0.3"
     },
     {
      "e": "tira",
@@ -278,7 +278,7 @@
      "em": "S01-0.5",
      "rot": -1.2,
      "fs": 84,
-     "sai": "S01:bíblia-0.25",
+     "sai": "S01:certo-0.25",
      "x": 38
     },
     {
@@ -289,7 +289,7 @@
      "em": "S01-0.5",
      "rot": 1.2,
      "fs": 84,
-     "sai": "S01:bíblia-0.2",
+     "sai": "S01:certo-0.2",
      "x": 167
     },
     {
@@ -302,7 +302,7 @@
      "fs": 82,
      "cor": "laranja",
      "de": "dir",
-     "sai": "S01:bíblia-0.12",
+     "sai": "S01:certo-0.12",
      "som": 1.8,
      "x": 24
     },
@@ -313,7 +313,7 @@
      "y": 396,
      "w": 880,
      "rot": 1.2,
-     "em": "S01:bíblia-0.3",
+     "em": "S01:certo-0.3",
      "de": "dir",
      "som": 2.6
     },
@@ -322,7 +322,7 @@
      "id": "a3",
      "texto": "ESTÁ ESCRITO?",
      "y": 866,
-     "em": "S01:deus-0.1",
+     "em": "S01:linhas-0.2",
      "rot": 1.3,
      "fs": 89,
      "de": "esq",
@@ -333,7 +333,7 @@
      "id": "a4",
      "texto": "ONDE?",
      "y": 979,
-     "em": "S01:linhas-0.15",
+     "em": "S01:tortas-0.1",
      "rot": -1.2,
      "fs": 96,
      "cor": "laranja",
@@ -344,8 +344,8 @@
      "e": "caneta",
      "forma": "circulo",
      "alvo": "a4",
-     "em": "S01:tortas",
-     "dur": 0.4
+     "em": "S01:tortas+0.3",
+     "dur": 0.35
     }
    ]
   },
@@ -568,7 +568,7 @@
      "e": "tira",
      "id": "f1",
      "texto": "JOSÉ",
-     "y": 850,
+     "y": 880,
      "em": "S06:josé-0.15",
      "rot": 1.3,
      "fs": 96,
@@ -579,7 +579,7 @@
      "e": "tira",
      "id": "f2",
      "texto": "VENDIDO EM CASA",
-     "y": 972,
+     "y": 994,
      "em": "S06:irmãos-0.3",
      "rot": -1.2,
      "fs": 75,
