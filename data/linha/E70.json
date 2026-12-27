@@ -1,12 +1,4 @@
 {
- "episodio": "E70",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "dono 27/12/2026 00:26: fazer ate o episodio 15 do Historias da Biblia, todos juntos (13)",
-  "quando": "2026-12-27T04:29Z",
-  "tema_informado": true
- },
- "motor": "historias_pintura",
  "cadastro": {
   "quadro": "HDB",
   "numero": 13,
@@ -18,18 +10,51 @@
   ],
   "familiaridade": "HIPÓTESE editorial, sem métrica"
  },
- "montagem": {
-  "nome": "galeria",
-  "ultimas": [
-   "mergulho",
-   "dentro",
-   "dentro"
-  ],
-  "ideia": "as pinturas estão penduradas num museu; a câmera anda pela parede e entra em cada quadro; no fim, recua e mostra a última na parede",
-  "abertura": "nome dentro do primeiro quadro; perto de 2 s a câmera já anda para o segundo",
-  "versao": 1
+ "solicitacao": {
+  "id": "dono 27/12/2026 00:26: fazer ate o episodio 15 do Historias da Biblia, todos juntos (13)",
+  "quando": "2026-12-27T04:29Z",
+  "tema_informado": true
  },
+ "episodio": "E70",
+ "nome": "HISTÓRIAS DA BÍBLIA 13 — JESUS ACALMA A TEMPESTADE",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
  "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "52057852192",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "41b276c2535f39032dc4e9dd948eaba792fb378adcbaf5dcb8f977bc9461fd32",
+  "voz": "f3ab65df83feb503662f95686ef233dff14beaa91d598482a2c8309edb5a8d70",
+  "plano": "2a2aec330a1d27cb3d1693a4af2e36f28e6e71fc38e625461f6b6ac21086a5fc",
+  "capa": "249164b1cc38d1918c74ff60666667815492d82147ae25643c7f3dd1255894d7"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "historias_pintura": 10,
+  "commit": "02a9d380e012"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "52057852192",
+   "quando": "2026-12-27T04:53Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "52057852192",
+   "quando": "2026-12-27T04:53Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "52057852192",
+   "quando": "2026-12-27T04:53Z"
+  }
+ },
+ "quando": "2026-12-27T04:53Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
