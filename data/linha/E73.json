@@ -50,16 +50,14 @@
  },
  "episodio": "E73",
  "nome": "FORA DO CONTEXTO 31 — “ATIRE A PRIMEIRA PEDRA”: E DEPOIS?",
- "estado": "PAROU_NA_MONTAGEM",
- "parou_em": "PAROU_NA_MONTAGEM",
- "motivos": [
-  "a montagem, a capa ou o audio reprovou: ler o log"
- ],
- "tentativas": 1,
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
+ "tentativas": 0,
  "avisos_previa": 0,
- "modo": "completo",
- "run_id": "52170342454",
- "pedido": "som-aprovado-1",
+ "modo": "sem_previa",
+ "run_id": "52173855609",
+ "pedido": "som-aprovado-2",
  "impressao": {
   "roteiro": "5913655e7e5e8227ab608c4f4afebc5a8fea465e9afcd6844b52bb31ae5772aa",
   "voz": "dedd051dc329cde67b2b0f47bc0f072135936e779802cd81ed11f43d9392d6e4",
@@ -69,7 +67,7 @@
  "versoes": {
   "nucleo": 11,
   "fora_mesa": 11,
-  "commit": "648df089112e"
+  "commit": "731a2ad83676"
  },
  "etapas": {
   "previa": {
@@ -78,12 +76,17 @@
    "quando": "2026-12-27T21:21Z"
   },
   "montagem": {
-   "ok": false,
-   "run": "52170342454",
-   "quando": "2026-12-27T21:21Z"
+   "ok": true,
+   "run": "52173855609",
+   "quando": "2026-12-27T22:04Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "52173855609",
+   "quando": "2026-12-27T22:04Z"
   }
  },
- "quando": "2026-12-27T21:21Z",
+ "quando": "2026-12-27T22:04Z",
  "dono_aprovou": false,
  "drive": null,
  "historico": [
@@ -98,6 +101,14 @@
    "run_id": "52156179483",
    "quando": "2026-12-27T19:39Z",
    "motivos": []
+  },
+  {
+   "estado": "PAROU_NA_MONTAGEM",
+   "run_id": "52170342454",
+   "quando": "2026-12-27T21:21Z",
+   "motivos": [
+    "a montagem, a capa ou o audio reprovou: ler o log"
+   ]
   }
  ]
 }
