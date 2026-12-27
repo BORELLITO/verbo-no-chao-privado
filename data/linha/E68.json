@@ -17,41 +17,53 @@
  },
  "episodio": "E68",
  "nome": "DORES DA VIDA 30 — ELE ENXUGARÁ TODA LÁGRIMA",
- "estado": "PAROU_NA_MONTAGEM",
- "parou_em": "PAROU_NA_MONTAGEM",
- "motivos": [
-  "a montagem, a capa ou o audio reprovou: ler o log"
- ],
- "tentativas": 1,
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
+ "tentativas": 0,
  "avisos_previa": 0,
  "modo": "completo",
- "run_id": "52042865224",
- "pedido": null,
+ "run_id": "52044454238",
+ "pedido": "e68-l2",
  "impressao": {
   "roteiro": "20b577ae76685de1368e9d1e21eba132ecba41d8e5c14b3ca66854dd94709958",
   "voz": "c6b85bd7124808073c1234156b3f1b01203e99d6aadbe64dece0ffaad072e921",
   "plano": "55c19a322f6c7aab548e68cb29edc25594d00fa2009ab238ca744b86a5062334",
-  "capa": "e8d0a4d16d358b03454d54fb052efd9ef5fcc27a93fa33e1afdf93c5a87d7ed9"
+  "capa": "8d8af7a48b75e9b42da106dc9ff5cac6a34e08df6aae6da8be3be2165682db62"
  },
  "versoes": {
   "nucleo": 11,
   "dores_luz": 14,
-  "commit": "f71864f4548c"
+  "commit": "6f65d6869e04"
  },
  "etapas": {
   "previa": {
    "ok": true,
-   "run": "52042865224",
-   "quando": "2026-12-27T02:27Z"
+   "run": "52044454238",
+   "quando": "2026-12-27T02:43Z"
   },
   "montagem": {
-   "ok": false,
-   "run": "52042865224",
-   "quando": "2026-12-27T02:27Z"
+   "ok": true,
+   "run": "52044454238",
+   "quando": "2026-12-27T02:43Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "52044454238",
+   "quando": "2026-12-27T02:43Z"
   }
  },
- "quando": "2026-12-27T02:27Z",
+ "quando": "2026-12-27T02:43Z",
  "dono_aprovou": false,
  "drive": null,
- "historico": []
+ "historico": [
+  {
+   "estado": "PAROU_NA_MONTAGEM",
+   "run_id": "52042865224",
+   "quando": "2026-12-27T02:27Z",
+   "motivos": [
+    "a montagem, a capa ou o audio reprovou: ler o log"
+   ]
+  }
+ ]
 }
