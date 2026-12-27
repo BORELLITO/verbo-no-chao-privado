@@ -26,7 +26,7 @@
 
 ## Travas (valem para os três)
 - **Abertura (dono, 25/12/2026):** movimento desde o quadro 0, novidade antes de 1 s e troca de imagem perto de 2 s. Como fazer em cada motor: seção Abertura das INSTRUCOES. A conferência mede e avisa.
-- **Trilha por quadro (dono, 25/12/2026):** sorteada no banco do quadro (`tools/vnc_trilha.py`), nunca reutilizada; do E50 em diante, e em todo episódio refeito, a pré-voz e a linha barram trilha de fora.
+- **Som (dono, 27/12/2026):** trilha composta por vídeo, no estilo do quadro, e efeitos gravados: pasta `som/`. Do FORA 31, DORES 31 e HISTÓRIAS 16 em diante a pré-voz e a linha exigem `contracts/som_<EP>.json`. As faixas prontas (`tools/vnc_trilha.py`) ficam só para vídeo antigo refeito.
 - **Motor do quadro obrigatório:** plano sem motor, ou com motor de outro quadro, não monta (`travas exigir`, primeiro passo do workflow).
 - **Montagem sorteada nos três quadros (dono, 26/12/2026):** seis montagens por quadro, no mesmo estilo, nunca igual às 3 últimas (`tools/vnc_montagem.py`, `contracts/vnc_montagens_v1.json`, `vnc_montagens_dores_v1.json` e `vnc_montagens_historias_v1.json`). `travas exigir` barra plano sem montagem, repetida ou diferente da sorteada.
 - **Contra montagem engessada:** compara movimento, passagem e ideias da `variacao` dentro do episódio e com os anteriores do mesmo quadro.

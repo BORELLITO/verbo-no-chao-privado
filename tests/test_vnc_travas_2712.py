@@ -41,7 +41,7 @@ class Travas2712(unittest.TestCase):
         (r / "publicacao/capas_arte/E72.jpg").write_bytes(b"outra"); self.assertTrue([x for x in V.conteudo("E72", r) if "capa do repo" in x])
 
     def test_painel_conta_so_trilha_que_serve(self):
-        self.assertIn("T.serve(f)", (R / "tools/vnc_inicio.py").read_text(encoding="utf8")); self.assertFalse(TR.serve({"medida": {"nota": 100, "buraco_db": -30}}))
+        self.assertFalse(TR.serve({"medida": {"nota": 100, "buraco_db": -30}}))
 
     # segunda revisao: cada caso exige o MOTIVO certo, nao qualquer erro
     def muda(self, f, mut): d = json.loads(f.read_text(encoding="utf8")); mut(d); f.write_text(json.dumps(d, ensure_ascii=False), encoding="utf8")

@@ -235,7 +235,10 @@ def main(ep=None):
     print("VNC_TIME concat_video", round(time.time() - _T0), "s", flush=True)
     final = WORK / "master.mp4"
     T = adur + TAIL_HOLD + TAIL_BLACK
-    music = fetch_music(WORK / "music.mp3", cfg["music_page"]); aparar_trilha(WORK / "music.mp3", cfg.get("music_inicio")); music["inicio"] = cfg.get("music_inicio") or 0; mp = probe(WORK / "music.mp3"); music["seconds"] = round(mp["dur"], 2); report["music"] = music
+    som_c = ROOT / f"contracts/som_{ep}.json"; som_c = json.loads(som_c.read_text(encoding="utf8")) if som_c.exists() and motor_plano(ARTE) else None
+    if som_c: music, som_t, som_e, som_m = trilha_composta(ep, som_c, cfg, WORK, T)
+    else: music = fetch_music(WORK / "music.mp3", cfg["music_page"]); aparar_trilha(WORK / "music.mp3", cfg.get("music_inicio")); music["inicio"] = cfg.get("music_inicio") or 0
+    mp = probe(WORK / "music.mp3"); music["seconds"] = round(mp["dur"], 2); report["music"] = music
     print("VNC_TIME musica baixada", round(time.time() - _T0), "s", flush=True)
     if mp["dur"] < T + 0.5: print("VNC_MASTER_ABORT music_too_short", mp["dur"]); sys.exit(5)
     at = ass_path.read_text(encoding="utf8")
@@ -255,7 +258,11 @@ def main(ep=None):
         print("VNC_MASTER_ABORT style_lock", json.dumps(lock_errs, ensure_ascii=False)); sys.exit(8)
     subprocess.run([FF, "-v", "error", "-y", "-i", str(WORK / "video.mp4"), "-i", str(WORK / "voice.mp3"), "-loop", "1", "-framerate", "30", "-i", str(WORK / "logo_frames" / "static.png"), "-i", str(WORK / "music.mp3"), "-framerate", "30", "-i", str(WORK / "logo_frames" / "f_%04d.png"),
         "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", ("21" if motor else "23" if ARTE else "21"), "-maxrate", ("6500k" if motor else "4500k" if ARTE else "14M"), "-bufsize", ("13M" if motor else "9M" if ARTE else "28M"), "-c:a", "aac", "-b:a", "192k", "-t", f"{T:.2f}", "-movflags", "+faststart", str(final)], check=True)
-    if motor: misturar_efeitos(final, WORK / "video.mp4.wav", T)
+    if motor and som_c:
+        from som import mesa as MS
+        tmp = final.with_name("com_som.mp4"); report["som"] = MS.finalizar(final, tmp, som_c, WORK / "voice.mp3", som_t, som_e, T, FF, WORK / "efeitos", json.loads(Path(ARTE).read_text(encoding="utf8")).get("montagem"), som_m); tmp.replace(final)
+        print("VNC_SOM", json.dumps({k: v for k, v in report["som"].items() if k != "log"}), flush=True)
+    elif motor: misturar_efeitos(final, WORK / "video.mp4.wav", T)
     fp = probe(final)
     if (fp["w"], fp["h"]) != (ST.W, ST.H) or abs(fp["dur"] - T) > 0.1:
         print("VNC_MASTER_ABORT style_lock formato_final", fp, T); sys.exit(8)
@@ -299,6 +306,17 @@ def aparar_trilha(mp3, inicio):
     """music_inicio (s): comeca a trilha no trecho escolhido por tools/vnc_trilha.py, e nao sempre na introducao da faixa. Copia sem recomprimir."""
     if not inicio: return
     t = mp3.with_name("music_trecho.mp3"); subprocess.run([FF, "-v", "error", "-y", "-ss", f"{float(inicio):.2f}", "-i", str(mp3), "-map", "0:a", "-c", "copy", str(t)], check=True); t.replace(mp3)
+
+
+def trilha_composta(ep, c, cfg, work, T):
+    """Som do episodio (som/): trilha composta para as cenas dele. Erro de contrato para a montagem antes de renderizar o final."""
+    from som import compositor as K, contrato as C
+    e = C.validar(ep, cfg)
+    if e: print("VNC_MASTER_ABORT som", json.dumps(e, ensure_ascii=False)); sys.exit(8)
+    t = json.loads((work / "palavras.json").read_text(encoding="utf8")); ev = json.loads((work / "eventos.json").read_text(encoding="utf8")); m = C.musica_pronta(c, ROOT)
+    if m is None: m = K.compor(c, t, ev, T + 1)[0]
+    f = work / "music.f32"; m.astype("<f4").tofile(f); subprocess.run([FF, "-v", "error", "-y", "-f", "f32le", "-ac", "2", "-ar", "48000", "-i", str(f), "-af", "apad=pad_dur=3", "-b:a", "192k", str(work / "music.mp3")], check=True); f.unlink()
+    return {"id": f"composta:{c['assinatura']}", "license": "trilha propria, instrumentos CC0 (VSCO 2 CE, VCSL)", "conjunto": c["sorteio"]["conjunto"], "tom": c["sorteio"]["tom"], "inicio": 0}, t, ev, m
 
 
 def misturar_efeitos(final, wav, T):

@@ -58,4 +58,4 @@ Mais de um laranja por ideia; tira repetindo a legenda inteira; paráfrase apres
 No TikTok, a maioria saía aos 2 s. Todo episódio novo: (1) quadro 0 já com imagem forte e título ou frase legível, e com câmera em movimento; (2) algo novo na tela antes de 1 s; (3) **troca de imagem perto de 2 s**, na pausa da voz, com som; (4) o fim responde à abertura. Texto na tela só do roteiro ou do título revisado. Muda a ideia a cada episódio: o padrão é o ritmo, não o truque. A conferência mede (`abertura`) e avisa.
 Como fazer aqui: tiras do título com `em: "S01-0.5"`, câmera com `foco` de zoom 1.1 para 1.0 em 0,75 s, tira laranja em +0,45 s, `foto` nova em `"S01:palavra-0.4"` com `som`, e a antiga com `sai` e `som_sai`.
 
-**Trilha:** a do quadro, por `python tools/vnc_trilha.py sortear <EP>` (docs/05). Nunca pelo nome da faixa.
+**Som:** estilo Investigação, trilha composta para as cenas do vídeo (`som/INSTRUCOES.md`, `python tools/vnc_som.py criar <EP>`). A hora de cada efeito sai deste motor; o som é o gravado.

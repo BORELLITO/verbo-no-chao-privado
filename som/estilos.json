@@ -1,0 +1,56 @@
+{
+ "_": "Estilo musical de cada quadro (dono, 27/12/2026). O estilo do quadro nao muda; conjunto, tom, desenho, motivo e harmonia mudam a cada video. Alterar aqui so com ok do dono depois de ouvir.",
+ "FORA": {
+  "nome": "Investigação", "ideia": "Assertivo: pulso firme de cordas e madeira, grave afinado no lugar do boom, silêncio na hora do versículo. A dúvida aperta, a verdade abre.",
+  "tons": ["D", "C", "E", "G", "A", "B", "F#"], "passo_s": [0.285, 0.325], "reverb_s": 2.0, "voz_menos_musica_db": 12.0,
+  "niveis_db": {"pulso": -21, "leito": -26, "notas": -26, "solo": -28, "perc": -26},
+  "conjuntos": {
+   "cordas": {"pulso": "cello_spic", "contra": "viola_spic", "baixo": "baixo_spic", "leito": "cello_sus", "alto": "viola_sus", "notas": "piano", "solo": "violino_sus", "gota": "cello_pizz", "perc": ["timpano", "bumbo"]},
+   "madeira": {"pulso": "marimba", "contra": "viola_pizz", "baixo": "baixo_pizz", "leito": "cello_sus", "alto": "clarinete", "notas": "piano", "solo": "clarinete", "gota": "cello_pizz", "perc": ["timpano", "bumbo"]},
+   "fagote": {"pulso": "fagote_stac", "contra": "cello_pizz", "baixo": "baixo_spic", "leito": "trompa_sus", "alto": "viola_sus", "notas": "vibrafone", "solo": "oboe", "gota": "viola_pizz", "perc": ["timpano", "bumbo"]},
+   "pizzicato": {"pulso": "cello_pizz", "contra": "viola_pizz", "baixo": "baixo_pizz", "leito": "cello_sus", "alto": "vibra_arco", "notas": "piano", "solo": "violino_solo", "gota": "vibrafone", "perc": ["timpano", "bumbo"]},
+   "metais": {"pulso": "cello_spic", "contra": "trompa_stac", "baixo": "baixo_spic", "leito": "trombone", "alto": "trompa_sus", "notas": "piano", "solo": "trompa_sus", "gota": "baixo_pizz", "perc": ["timpano", "bumbo"]}
+  }
+ },
+ "DORES": {
+  "nome": "Colo", "ideia": "Um instrumento perto, devagar, com espaço para respirar. Sem percussão e sem suspense. Começa em tom menor e chega à esperança sem euforia.",
+  "tons": ["D", "A", "E", "B", "G", "C", "F"], "passo_s": [0.42, 0.56], "reverb_s": 2.8, "voz_menos_musica_db": 12.5,
+  "niveis_db": {"pulso": -26, "leito": -26, "notas": -24, "solo": -26, "perc": -60},
+  "conjuntos": {
+   "piano": {"pulso": "piano", "contra": null, "baixo": "cello_sus", "leito": "cello_sus", "alto": "viola_sus", "notas": "piano", "solo": "violino_sus", "gota": "piano", "perc": []},
+   "harpa": {"pulso": "harpa", "contra": null, "baixo": "baixo_sus", "leito": "viola_sus", "alto": "violino_sus", "notas": "harpa", "solo": "clarinete", "gota": "harpa", "perc": []},
+   "violoncelo": {"pulso": "piano", "contra": null, "baixo": "baixo_sus", "leito": "viola_sus", "alto": "violino_sus", "notas": "piano", "solo": "cello_sus", "gota": "harpa", "perc": []},
+   "orgao": {"pulso": "piano", "contra": null, "baixo": "cello_sus", "leito": "orgao", "alto": "viola_sus", "notas": "piano", "solo": "flauta", "gota": "vibrafone", "perc": []},
+   "vibrafone": {"pulso": "vibrafone", "contra": null, "baixo": "cello_sus", "leito": "cello_sus", "alto": "vibra_arco", "notas": "piano", "solo": "violino_solo", "gota": "vibrafone", "perc": []}
+  }
+ },
+ "HDB": {
+  "nome": "Cinema bíblico", "ideia": "Conta a história: cordas largas, sopros antigos, harpa, saltério e tambores de mão. Cresce até a virada e pousa. A cor muda com o lugar: deserto, mar, palácio, casa.",
+  "tons": ["D", "A", "E", "G", "C", "F", "B"], "passo_s": [0.29, 0.36], "reverb_s": 3.2, "voz_menos_musica_db": 11.5,
+  "niveis_db": {"pulso": -24, "leito": -23, "notas": -26, "solo": -24, "perc": -25},
+  "conjuntos": {
+   "epico": {"pulso": "cello_spic", "contra": "viola_spic", "baixo": "baixo_spic", "leito": "trompa_sus", "alto": "violino_sus", "notas": "harpa", "solo": "trompa_sus", "gota": "cello_pizz", "perc": ["timpano", "bumbo", "tambor_mao"]},
+   "deserto": {"pulso": "salterio", "contra": null, "baixo": "baixo_pizz", "leito": "cello_sus", "alto": "viola_sus", "notas": "salterio", "solo": "flauta_doce", "gota": "salterio", "perc": ["tambor_mao", "darbuka", "timpano"]},
+   "mar": {"pulso": "harpa", "contra": "cello_pizz", "baixo": "baixo_sus", "leito": "cello_sus", "alto": "violino_sus", "notas": "harpa", "solo": "oboe", "gota": "harpa", "perc": ["timpano", "bumbo", "mar"]},
+   "palacio": {"pulso": "viola_spic", "contra": "cello_spic", "baixo": "baixo_spic", "leito": "trombone", "alto": "trompa_sus", "notas": "harpa", "solo": "trompete", "gota": "cello_pizz", "perc": ["timpano", "bumbo", "tamborim"]},
+   "casa": {"pulso": "harpa", "contra": null, "baixo": "baixo_pizz", "leito": "viola_sus", "alto": "violino_sus", "notas": "piano", "solo": "flauta_tenor", "gota": "harpa", "perc": ["tambor_mao"]},
+   "noite": {"pulso": "harpa", "contra": null, "baixo": "baixo_sus", "leito": "cello_sus", "alto": "vibra_arco", "notas": "glock", "solo": "flauta", "gota": "vibrafone", "perc": ["timpano"]}
+  }
+ },
+ "funcoes": {
+  "impacto": {"diz": "abre firme, já com força no primeiro quadro", "h": [["i"]], "g": {"pulso": 1, "baixo": 1, "perc": 1, "forte": 1}},
+  "pulso": {"diz": "a história anda", "h": [["i"], ["i", "VI"], ["i", "iv"], ["i", "VII"]], "g": {"pulso": 0.85, "baixo": 0.9, "perc": 0.5, "leito": 0.35, "forte": 0.6}},
+  "versiculo": {"diz": "o pulso para e a leitura fica limpa", "h": [["i", "iv", "V"], ["VI", "III", "VII"], ["i", "VI", "iv", "V"], ["i", "VII", "VI", "V"]], "g": {"leito": 1, "alto": 0.6, "motivo": 0.8, "acento": 0.5}},
+  "aperto": {"diz": "perigo, armadilha, conflito", "h": [["bII", "V"], ["iv", "V"], ["VI", "V"], ["i", "bII", "V"]], "g": {"pulso": 1, "baixo": 1, "perc": 0.8, "leito": 0.5, "forte": 0.7, "cresce": 1}},
+  "quieto": {"diz": "quase silêncio, detalhe, segredo", "h": [["iv"], ["VI"], ["iv", "i"], ["i"]], "g": {"gota": 0.8, "alto": 0.45, "motivo": 0.5}},
+  "descida": {"diz": "queda ou saída, degrau por degrau", "h": [["i"]], "g": {"escada": 1, "alto": 0.4}},
+  "calor": {"diz": "acolhimento, presença", "h": [["III", "VI"], ["VI", "III"], ["III", "VII"], ["VI", "VII"]], "g": {"leito": 1, "alto": 0.7, "motivo": 0.9, "solo": 0.6}},
+  "abre": {"diz": "a virada: a verdade ou a graça se abre", "h": [["iv", "VII", "III"], ["VI", "VII", "III"], ["III", "VII", "IV"]], "g": {"leito": 1.1, "alto": 0.8, "motivo": 0.9, "solo": 1}},
+  "firme": {"diz": "afirmação clara", "h": [["i", "VI"], ["i", "VII"], ["i", "iv"]], "g": {"pulso": 0.9, "baixo": 1, "perc": 0.5, "leito": 0.5, "forte": 0.6}},
+  "recolhe": {"diz": "cuidado com quem sofre", "h": [["iv", "V"], ["VI", "iv"], ["i", "v"], ["iv", "i"]], "g": {"leito": 0.9, "alto": 0.5, "motivo": 0.7}},
+  "oracao": {"diz": "fala com Deus, um instrumento só", "h": [["VI", "III"], ["i", "VI"], ["iv", "III"]], "g": {"motivo": 1, "alto": 0.35, "leito": 0.4}},
+  "volta": {"diz": "o começo volta, agora entendido", "h": [["i"]], "g": {"pulso": 1, "baixo": 1, "perc": 1, "forte": 0.9, "prato": 1}},
+  "caminho": {"diz": "saída, esperança, próximo passo", "h": [["VI", "VII"], ["iv", "VII"], ["VI", "VII", "III"]], "g": {"leito": 1.1, "alto": 0.7, "motivo": 0.9, "pulso": 0.45, "cresce": 1}},
+  "vitoria": {"diz": "clímax da história", "h": [["VI", "VII", "i"], ["III", "VII", "i"], ["i", "VI", "VII"]], "g": {"pulso": 1, "baixo": 1, "perc": 1.1, "leito": 1, "alto": 0.8, "solo": 1, "forte": 0.8}}
+ }
+}

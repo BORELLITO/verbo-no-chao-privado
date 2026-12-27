@@ -34,7 +34,7 @@ VIDEO, MAX_TENTATIVAS, VALIDADE_H = ("roteiro", "voz", "plano"), 3, 60    # 1a t
 def impressao(ep, root=R):
     """O que define cada parte. roteiro+voz+plano = o video; capa = so a capa. Mudou a capa, o video continua valendo; mudou a postagem, nada cai."""
     e, p = (ler(f) if f.exists() else {} for f in (root / f"episodes/{ep}.json", root / f"contracts/arte_{ep}.json")); h = lambda d: hashlib.sha256(json.dumps(d, sort_keys=True, ensure_ascii=False).encode()).hexdigest() if d else None
-    return {"roteiro": h({k: v for k, v in e.items() if k not in SO_CAPA_EP | SEM_EFEITO}), "voz": sha(root / f"assets/voice/{ep}.mp3"), "plano": h({k: v for k, v in p.items() if k not in SO_CAPA_PLANO}),
+    return {"roteiro": h({k: v for k, v in e.items() if k not in SO_CAPA_EP | SEM_EFEITO}), "voz": sha(root / f"assets/voice/{ep}.mp3"), "plano": h({**{k: v for k, v in p.items() if k not in SO_CAPA_PLANO}, **({"_som": ler(s)} if (s := root / f"contracts/som_{ep}.json").exists() else {})}),
             "capa": h({**{k: v for k, v in e.items() if k in SO_CAPA_EP}, **{f"plano.{k}": v for k, v in p.items() if k in SO_CAPA_PLANO}})}
 
 
@@ -74,7 +74,7 @@ def etapas(ep, root=R):
         st, er, _ = TH.check_theology(ep, root) if TH.strict(ep) else ("APROVADO_TEOLOGICO", [], [])
         ok, why = S.revisao_independente(ep, cfg, root)
         add("2 teologia e revisao", (er if st != "APROVADO_TEOLOGICO" else []) + ([] if ok else [f"revisao independente: {why}"]), "IA (revisor diferente de quem escreveu)", f"python -m agents.vnc_prevoice prompt {ep}")
-    add("3 musica", [] if pronta and antigo else P.music_check(ep, cfg, root), "MAQUINA", f'python tools/vnc_trilha.py sortear {ep} (trilha do quadro, nunca pelo nome); depois run/curate.json {{"episode":"{ep}","mode":"music","nonce":"<novo>"}} e push')
+    add("3 som do episodio", [] if pronta and antigo else P.music_check(ep, cfg, root), "IA", f"python tools/vnc_som.py criar {ep}; escrever ideia, funcao e porque de cada cena (som/INSTRUCOES.md); assinar e validar")
     pl = root / f"contracts/arte_{ep}.json"; plano = ler(pl) if pl.exists() else {}
     add("4 plano de montagem", G.check_motor(plano, cfg, root) if plano.get("motor") else [f"falta {pl.name} no motor do quadro"], "IA", f"python tools/vnc_linha.py {ep} --pacote; depois python -m motores.travas plano contracts/{pl.name}")
     add("5 voz", [] if pronta else ["voz ausente" if not voz.exists() else "a voz nao confere com o sha do episodio"], "IA (autorizada pelo dono: UMA geracao, so com pre-voz OK)" if lib else "DONO autoriza a voz deste quadro; depois a IA dispara", f"python -m agents.vnc_prevoice {ep} ate OK; depois docs/09, passo da voz. Ao terminar, a montagem dispara sozinha")

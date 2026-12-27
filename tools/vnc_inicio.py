@@ -84,8 +84,8 @@ def painel():
     doc = (ROOT / "docs/01_ESTADO_ATUAL.md").read_text(encoding="utf8").splitlines()
     i = next((n for n, l in enumerate(doc) if "Decisões abertas" in l), len(doc)); pend = [l.strip() for l in doc[i + 1:i + 9] if l[:1].isdigit()]
     print("decisoes abertas do dono (docs/01):", *(pend or ["nenhuma"]), sep="\n  ")
-    from tools import vnc_trilha as T
-    print("trilhas livres e aprovadas por quadro:", ", ".join(f"{q} {sum(1 for f in T.livres(q).values() if T.serve(f))}" for q in T.ler(T.R / T.BANCO)["perfis"]), "| sortear: python tools/vnc_trilha.py sortear <EP>")
+    from som import contrato as SC, compositor as SK
+    print("SOM (trilha composta por video, nunca repetida):", " | ".join(f"{q} = {SK.estilos()[q]['nome']}, ultimos {[c['sorteio']['conjunto'] for c in SC.anteriores('', q)[-3:]] or 'nenhum'}" for q in SC.PADRAO), "| python tools/vnc_som.py criar <EP> | raciocinio: som/INSTRUCOES.md")
     m = motores(); print("motores por quadro: FORA=fora_mesa DORES=dores_luz HISTORIAS=historias_pintura |", "PROBLEMA: " + "; ".join(m) if m else "selos e planos em dia")
     print("ESTILO (nao desviar): FORA = Mesa de investigacao | DORES = Uma luz | HISTORIAS = Dentro da pintura. Ficha e pranchas: docs/22_IDENTIDADE_DOS_QUADROS.md")
     print("receita: docs/09_RECEITA_UM_EPISODIO.md | extrair video/folha/capa: python tools/vnc_extrair_log.py <run_id>")

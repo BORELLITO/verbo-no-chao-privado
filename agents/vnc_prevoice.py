@@ -38,6 +38,8 @@ def sugerir_sensiveis(cfg, n=2):
 
 
 def music_check(ep, cfg, root=ROOT):
+    from som import contrato as C
+    if re.fullmatch(r"E\d+", ep) and (int(ep[1:]) >= C.DESDE or C.arq(ep, root).exists()): return C.validar(ep, cfg, root)   # do FORA 31 em diante: trilha composta para o video (dono, 27/12/2026 17:26)
     reg = json.loads((root / "contracts" / "vnc_clip_registry_v1.json").read_text(encoding="utf8"))
     mine = [m for m in reg.get("music_used", []) if m.get("episode") == ep]
     if not cfg.get("music_page"): return ["MUSICA: music_page ausente no episodio"]

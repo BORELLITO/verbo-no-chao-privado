@@ -147,7 +147,10 @@ def obras_do_motor(plan):
 def render_motor(plan, work, report):
     """Motores independentes por quadro (pasta motores/): video mudo + efeitos sonoros, com legenda propria. Tempos: work/palavras.json."""
     import imageio_ffmpeg
-    from motores.nucleo import render as M
+    from motores.nucleo import render as M, som as antigo
+    sint = antigo.sintetizar
+    def anotar(ev, *a, **k): (work / "eventos.json").write_text(json.dumps(ev, ensure_ascii=False), encoding="utf8"); return sint(ev, *a, **k)
+    antigo.sintetizar = anotar   # guarda o momento de cada efeito para a mesa de som (som/), sem mexer no motor selado
     _, led = baixar({"obras": plan["obras"], "cenas": {"S01": [{"obra": o} for o in obras_do_motor(plan)]}}); report["arte_obras"] = led
     tp = json.loads((work / "palavras.json").read_text(encoding="utf8")); q = ENG / "quarentena"
     report["motor"] = M.renderizar(plan, tp, lambda i: q / f"{i}.jpg", work / "video.mp4", imageio_ffmpeg.get_ffmpeg_exe())
