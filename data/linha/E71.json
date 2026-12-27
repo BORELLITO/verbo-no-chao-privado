@@ -1,12 +1,4 @@
 {
- "episodio": "E71",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "dono 27/12/2026 00:26: fazer ate o episodio 15 do Historias da Biblia, todos juntos (14)",
-  "quando": "2026-12-27T04:54Z",
-  "tema_informado": true
- },
- "motor": "historias_pintura",
  "cadastro": {
   "quadro": "HDB",
   "numero": 14,
@@ -18,22 +10,51 @@
   ],
   "familiaridade": "HIPÓTESE"
  },
- "montagem": {
-  "nome": "retabulo",
-  "ultimas": [
-   "galeria",
-   "mergulho",
-   "dentro"
-  ],
-  "ideia": "um altar de três painéis: um lado, o outro lado e uma porta dourada no meio, que só se abre na virada; no fim, os três juntos",
-  "abertura": "figura no painel de um lado; perto de 2 s a câmera passa pela porta fechada e chega ao outro lado",
-  "versao": 1,
-  "ressorteio": {
-   "saiu": "teatro",
-   "motivo": "luto: cortina e cenario de teatro soam encenados numa historia de morte e choro (regra de motores/historias_pintura/INSTRUCOES.md); mesmo sorteio repetido sem o teatro, 27/12/2026"
+ "solicitacao": {
+  "id": "dono 27/12/2026 00:26: fazer ate o episodio 15 do Historias da Biblia, todos juntos (14)",
+  "quando": "2026-12-27T04:54Z",
+  "tema_informado": true
+ },
+ "episodio": "E71",
+ "nome": "HISTÓRIAS DA BÍBLIA 14 — A RESSURREIÇÃO DE LÁZARO",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
+ "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "52060896463",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "6b312f5d4f914f28222cdcda95371e6b95351f28a7062fd22c7072181971dced",
+  "voz": "65f905f48658a33bef5bf536a6a83db4645fcee54966e0dc94854ab84f92cf4b",
+  "plano": "8133e989aeacd41d043b879159748bc290dabcf692246b26e816ae360439ba80",
+  "capa": "f51bd9549028c197407a62305af98f9ad96d7fb45dcf9d522d0956106130f9e4"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "historias_pintura": 10,
+  "commit": "eb2f9edf959b"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "52060896463",
+   "quando": "2026-12-27T05:31Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "52060896463",
+   "quando": "2026-12-27T05:31Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "52060896463",
+   "quando": "2026-12-27T05:31Z"
   }
  },
- "tentativas": 0,
+ "quando": "2026-12-27T05:31Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
