@@ -1,0 +1,64 @@
+{
+ "episode": "E73",
+ "protocolo": "v2",
+ "roteiro_sha": "123656194dc1cdba",
+ "cenas_sha": {
+  "S01": "aef86cde9ca6",
+  "S02": "99370c631e0a",
+  "S03": "17017edf2da8",
+  "S04": "83b19a4c4e87",
+  "S05": "a9239eee6c59",
+  "S06": "e8c429f5a868",
+  "S07": "c595c21a3916",
+  "S08": "d3fd4ca7cca5",
+  "S09": "eed777a35320",
+  "S10": "7bdfabb43dcf",
+  "S11": "fe172812b26e",
+  "S12": "a7fafd18a9cf"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "João 8:7",
+  "texto": "Aquele que dentre vós estiver sem pecado seja o primeiro que lhe atire pedra.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/jo/8",
+   "https://www.bible.com/pt/bible/1608/JHN.8.ARA",
+   "https://www.bible.com/pt/bible/1608/JHN.8.11.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S03",
+   "texto": "João oito, versículo sete: Aquele que dentre vós estiver sem pecado seja o primeiro que lhe atire pedra.",
+   "conferida": true
+  },
+  {
+   "cena": "S04",
+   "texto": "Levaram a Jesus uma mulher surpreendida em adultério. O homem nem é citado.",
+   "conferida": true
+  },
+  {
+   "cena": "S07",
+   "texto": "Depois da resposta, eles saíram um por um, a começar pelos mais velhos.",
+   "conferida": true
+  },
+  {
+   "cena": "S09",
+   "texto": "Ele disse: Nem eu tampouco te condeno; vai e não peques mais.",
+   "conferida": true
+  },
+  {
+   "cena": "S10",
+   "texto": "Jesus não chamou o erro de certo. E não a entregou às pedras.",
+   "conferida": true
+  },
+  {
+   "cena": "S11",
+   "texto": "Então, a frase da primeira pedra não pode servir para calar quem foi ferido.",
+   "conferida": true
+  }
+ ],
+ "nota": "Tres rodadas em 27/12/2026: 1) APROVADO_COM_AJUSTES (ponte da postagem obrigatoria; S04 e S11 opcionais, aplicadas); 2) APROVADO; 3) S01 sem a virgula (quebra da legenda): APROVADO para a redacao final."
+}
