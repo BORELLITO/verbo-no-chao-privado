@@ -43,7 +43,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: vnc-linha
+  group: vnc-linha${{ inputs.etapa == 'guardar' && format('-guardar-{0}', inputs.episodio) || '' }}   # guardar varios aprovados seguidos: nenhum derruba o outro da espera
   cancel-in-progress: false
 jobs:
   preparo:

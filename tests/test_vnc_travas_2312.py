@@ -48,6 +48,11 @@ class ObraRepetida(unittest.TestCase):
         self.assertTrue(mesma(self.f("a.jpg", "Idosa em oração", "Nicolaes Maes"), self.f("b.jpg", "Idosa em oração (1655)", "N. Maes")))
         self.assertTrue(mesma(self.f("The_Prodigal_Son_-_1958.jpg", "O filho", "Albrecht Dürer"), self.f("The_Prodigal_Son,_NGA.jpg", "Longe de casa", "Albrecht Dürer")))
 
+    def test_outra_impressao_da_mesma_gravura_e_pega(self):
+        from tools.vnc_obras_repetidas import mesma
+        a, b = self.f("Opwekking,_RP-P-OB-46.032.jpg", "A ressurreição de Lázaro (gravura)", "Rijksmuseum"), self.f("Lazarus,_RP-P-1911-99.jpg", "A ressurreição de Lázaro (gravura)", "Rijksmuseum")
+        self.assertIn("impressao", mesma(a, b))
+
     def test_obras_diferentes_passam(self):
         from tools.vnc_obras_repetidas import mesma
         self.assertIsNone(mesma(self.f("Woede,_RP-P-OB-41.555.jpg", "A cólera (gravura)", "Rijksmuseum"), self.f("Huilende_vrouw,_RP-P-1910-2100.jpg", "O choro (gravura)", "Rijksmuseum")))

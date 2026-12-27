@@ -51,10 +51,10 @@ Resolvidas em 25/12: Meta sem chave, postagem liberada com 20 tarefas agendadas 
 
 ## Auditoria dos 3 motores (27/12, pedido do dono)
 Código dos motores intocado (mesmos selos). Corrigido em volta deles:
-- 1 obra = 1 vez: a trava só via o nome do arquivo e os 6 últimos planos; agora vê os três quadros inteiros, por arquivo, código do museu, autor e título, já na escrita do plano. 9 obras repetidas entre vídeos aprovados ficam como estão (`contracts/vnc_obras_aceitas_v1.json`).
+- 1 obra = 1 vez: a trava só via o nome do arquivo e os 6 últimos planos; agora vê os três quadros inteiros, por arquivo, código do museu, autor e título, já na escrita do plano. 9 obras repetidas entre vídeos aprovados ficam como estão (`contracts/vnc_obras_aceitas_v1.json`), confirmadas por dois métodos de comparação de imagem em 40 vídeos (o FORA 15 ficou fora). A que pesa: a mesma pintura abre e é a CAPA do DORES 26 e do FORA 27 (os dois fora da grade); trocar a capa do DORES 26 antes de postar depende do dono.
 - Montagem e motor sorteados sumiam do registro depois da montagem: agora ficam; DORES 29 e 30 e HISTÓRIAS 12 a 15 restaurados.
-- Trilha que some no meio (queda acima de 14 dB) não entra mais no sorteio. Livres: FORA 1, DORES 2, HISTÓRIAS 1.
-- Drive: vários envios seguidos cancelavam o que esperava; agora uma fila por episódio.
+- Trilha que some no meio (queda acima de 14 dB) não entra mais no sorteio nem à mão (do próximo episódio em diante). Livres: FORA 1, DORES 2, HISTÓRIAS 1.
+- Drive: vários envios seguidos cancelavam o que esperava; agora uma fila por episódio, no Drive e na etapa guardar.
 Só anotado, porque muda imagem ou som (dono decide): o vídeo sai com cor BT.601 sem etiqueta (o celular pode mostrar os tons escuros um pouco diferentes do desenhado); som em mono, os efeitos perdem o lado esquerdo/direito.
 
 ## 6. Parado, sem urgência

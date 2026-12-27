@@ -28,6 +28,9 @@ class Trava(unittest.TestCase):
         s.assertEqual(s._c("E48", "we-ll-be-okay"), [])                       # aprovado antes da regra: nao mexe
         s.assertTrue(s._c("E48", "we-ll-be-okay", 0)); s.assertTrue(s._c("E48", "epic-games", 26.0))   # refeito: fora do banco e quadro errado
         s.assertEqual(s._c("E48", "finding-myself", 2.0), [])
+    def test_faixa_com_buraco_escolhida_a_mao_reprova_so_no_episodio_novo(s):
+        from unittest import mock; from agents import vnc_naming as N
+        with mock.patch.object(N, "entry", lambda ep, root=None: {"quadro": "FORA"}): s.assertIn("some no meio", s._c("E73", "cinematic-jazz", 32.39)[0]); s.assertEqual(s._c("E65", "cinematic-jazz", 32.39), [])
     def test_aprovado_do_dia_25_continua_valendo(s): s.assertEqual(s._c("E47", "fallen-asper", 94.97), [])
 
 

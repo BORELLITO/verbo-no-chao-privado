@@ -28,8 +28,11 @@ def mesma(a, b):
     """Motivo pelo qual as duas fichas parecem a mesma obra, ou None."""
     if a["arquivo"] == b["arquivo"]: return "mesmo arquivo"
     if a["codigos"] & b["codigos"]: return "mesmo codigo do museu: " + ", ".join(sorted(a["codigos"] & b["codigos"]))
-    if not a["autor"] & b["autor"] or (a["codigos"] and b["codigos"]): return None   # codigos diferentes = pecas diferentes
-    if a["titulo"] and difflib.SequenceMatcher(None, a["titulo"], b["titulo"]).ratio() >= .75: return "mesmo autor e titulo"
+    igual = difflib.SequenceMatcher(None, a["titulo"], b["titulo"]).ratio() if a["titulo"] else 0
+    if a["codigos"] and b["codigos"]:   # codigos diferentes = pecas diferentes, salvo outra impressao da mesma gravura
+        return "mesmo titulo com outro codigo (outra impressao da mesma gravura?)" if igual >= .92 and (a["autor"] & b["autor"] or not a["autor"] and not b["autor"]) else None
+    if not a["autor"] & b["autor"]: return None
+    if igual >= .75: return "mesmo autor e titulo"
     c = a["nome"] & b["nome"]; m = min(len(a["nome"]), len(b["nome"]))
     if len(c) >= 2 and len(c) >= .6 * m: return "mesmo autor e nome de arquivo: " + ", ".join(sorted(c))
     c = {w for w in a["palavras"] & b["palavras"] if len(w) >= 9}

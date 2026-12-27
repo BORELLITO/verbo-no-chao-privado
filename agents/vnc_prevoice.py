@@ -53,6 +53,9 @@ def trilha_do_quadro(ep, cfg, root=ROOT):
     from agents import vnc_naming as N
     q = (N.entry(ep, root) or {}).get("quadro"); f = json.loads((root / "contracts/vnc_trilhas_v1.json").read_text(encoding="utf8"))["faixas"].get(cfg["music_page"].rstrip("/").split("/")[-1])
     if not f: return ["MUSICA: trilha fora do banco por quadro; usar python tools/vnc_trilha.py sortear " + ep]
+    from tools.vnc_trilha import BURACO
+    m = f.get("medida") or {}
+    if int(ep[1:]) >= 73 and m.get("buraco_db", 0) < BURACO: return [f"MUSICA: a trilha some no meio ({m['buraco_db']} dB): sortear de novo"]   # vale tambem para faixa escolhida a mao; os ja aprovados ficam (27/12/2026)
     return [] if f["quadro"] == q and (f.get("medida") or {}).get("nota", 0) >= 70 else [f"MUSICA: trilha e do quadro {f['quadro']} (nota {(f.get('medida') or {}).get('nota')}), o episodio e {q}: sortear de novo"]
 
 
