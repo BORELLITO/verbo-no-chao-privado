@@ -1,29 +1,29 @@
-# VIGENTE EM 23/12/2026 (prevalece sobre qualquer texto mais antigo)
+# VIGENTE EM 27/12/2026 (prevalece sobre qualquer texto mais antigo)
 - Visual: um motor independente por quadro (`motores/`), aprovado às 14:55 e confirmado às 17:45. O dono não quer motor que faça "edições engessadas e cruas": cada episódio tem montagem própria.
 - Produção sem desvio: um vídeo por vez até o fim.
 - Postagem LIBERADA pelo dono em 25/12/2026 16:05, 1 vídeo por dia da grade, nas 4 redes, pelo Chrome dele no PC BORELLI. Vídeo fora da grade continua exigindo liberação.
 - Grade: 1 vídeo por dia nas 4 redes, quadros alternados, HISTÓRIAS DA BÍBLIA incluída, 25/12 a 14/01, horários sorteados (dono, 25/12 15:39; docs/14 e docs/23; substitui os 3 por dia de 24/12). Nada fica agendado dentro das redes: o agente posta na hora, nas 4 redes, e o dono não posta nada (dono, 24/12 18:46 e 18:51). ORANDO fora da grade.
 - Episódio novo de DORES/FORA: só quando o dono pedir.
 
-# REGRAS PERMANENTES DO DONO (revisão de 23/12/2026)
+# REGRAS PERMANENTES DO DONO (revisão de 27/12/2026)
 
 ## Como trabalhar
 - Entrega dos episódios aprovados e ainda inéditos: manter em `VERBO NO CHÃO / ESTOQUE / QUADRO - <NOME> / <EPISÓDIO>`, com o master na maior qualidade disponível, capa, SRT e legendas de postagem. Versão leve do chat, prévias e material interno não entram no estoque. Conferir se já existe antes de subir e verificar o master pela soma do arquivo no Drive. Estoque não é autorização para publicação.
-- Executar sozinho tudo que é seguro e reversível; só perguntar o que é decisão do dono (liberar publicar/gastar/apagar, logins). Nunca devolver tarefa que o Claude pode fazer (inclusive postar e agendar nas 4 redes).
+- Executar sozinho tudo que é seguro e reversível; só perguntar o que é decisão do dono (liberar publicar/gastar/apagar, logins). Nunca devolver tarefa que o Claude pode fazer (inclusive postar nas 4 redes, dentro da grade liberada).
 - Responder em português, conclusão primeiro, curto, celular primeiro; dar UMA instrução manual por vez, com link direto, quando a ajuda dele for indispensável.
 - Terminar toda resposta com: Onde estamos / Por que este passo / O que melhora / Como confirmar + UM próximo passo prioritário.
-- Nunca mostrar ids internos (E01…E19): sempre QUADRO + número + título.
+- Nunca mostrar ids internos (E01 em diante): sempre QUADRO + número + título.
 - Trazer exemplo visual palpável de cada entrega; nunca trazer o que não foi provado; um vídeo por vez até o fim.
 - Gastar o mínimo de tokens: automatizar no GitHub o que der; esperar por log, não por screenshot.
 - Informar o andamento com frequência (aviso ao subir ao Drive/Cloudinary, sem parar o trabalho).
 
 ## Conteúdo e estilo
-- MONTAGEM SEMPRE SORTEADA (dono, 26/12/2026 17:13 e 17:30): o estilo visual aprovado não muda, mas a montagem alterna para nenhum vídeo parecer molde. FORA DO CONTEXTO: seis montagens (mesa, julgamento, quebra-cabeça, mural, uma pintura só, dossiê), sorteadas em `tools/vnc_montagem.py`, nunca igual às 3 últimas, com trava do próximo episódio em diante. DORES DA VIDA (dono, 26/12/2026 19:18, "Simplesmente PERFEITO, aprovado"): seis montagens (cena a cena, caminhada, uma pintura só, a porta, vitral, de costas), mesmo sorteio e mesma trava (`contracts/vnc_montagens_dores_v1.json`). HISTÓRIAS DA BÍBLIA (dono, 26/12/2026 20:34, "Aprovado"): seis montagens (dentro da pintura, galeria, teatro, retábulo, mergulho, mosaico), mesmo sorteio e mesma trava (`contracts/vnc_montagens_historias_v1.json`). Os três quadros têm seis montagens.
+- MONTAGEM SEMPRE SORTEADA (dono, 26/12/2026 17:13 e 17:30): o estilo visual aprovado não muda, mas a montagem alterna para nenhum vídeo parecer molde. FORA DO CONTEXTO: seis montagens (mesa, julgamento, quebra-cabeça, mural, uma pintura só, dossiê), sorteadas em `tools/vnc_montagem.py`, nunca igual às 3 últimas, com trava. DORES DA VIDA (dono, 26/12/2026 19:18, "Simplesmente PERFEITO, aprovado"): seis montagens (cena a cena, caminhada, uma pintura só, a porta, vitral, de costas), mesmo sorteio e mesma trava (`contracts/vnc_montagens_dores_v1.json`). HISTÓRIAS DA BÍBLIA (dono, 26/12/2026 20:34, "Aprovado"): seis montagens (dentro da pintura, galeria, teatro, retábulo, mergulho, mosaico), mesmo sorteio e mesma trava (`contracts/vnc_montagens_historias_v1.json`). Os três quadros têm seis montagens.
 - FORA DO CONTEXTO: a cor de fundo alterna a cada episódio, no vídeo e na capa, para não parecer molde (dono, 24/12/2026; `paleta` no plano, com trava).
 - Legenda sempre na mesma posição e tamanho dos Shorts antigos (76 px, base em y 1344), por causa dos ícones dos apps (dono, 24/12/2026; posição confirmada em imagem). Nenhum texto passa sob os ícones da direita.
 - Público majoritariamente idoso: legenda grande, limpa, fora das zonas de ícones; voz natural Johnes Bittar.
 - DORES/FORA — roteiro: gancho emocional com "você", frases e versículos que o público conhece, versículo-âncora inteiro, contexto bíblico fiel (Habacuque com injustiça coletiva), zero promessa milagrosa, sem urgência falsa ("hoje"), 62–72 s.
-- Visual dos Shorts: motor do quadro em `motores/` (FORA Mesa de investigação, DORES Uma luz, HISTÓRIAS Dentro da pintura). Pinturas e gravuras de domínio público/CC0, 1 obra = 1 vez por vídeo, sem pés, sem nudez, rosto fora da logo, sem repetir trilha.
+- Visual dos Shorts: motor do quadro em `motores/` (FORA Mesa de investigação, DORES Uma luz, HISTÓRIAS Dentro da pintura). Pinturas e gravuras de domínio público/CC0, cada obra aparece em um único episódio, dos três quadros (com trava), sem pés, sem nudez, rosto fora da logo, sem repetir trilha.
 - NÃO DESVIAR (dono, 25/12/2026 11:21): nunca se perder nem sair dos estilos visuais durante as produções. Estilos, pranchas e trava: docs/22. Motor diferente do aprovado não monta; mudar exige teste em um episódio e o ok do dono.
 - ABERTURA (aprovada pelo dono em 25/12/2026, no FORA 20 às 10:13, no DORES 23 às 11:21 e no HISTÓRIAS 9 às 12:15: padrão nos três quadros, com trava): quadro 0 já em movimento e com título, novidade antes de 1 s, troca de imagem perto de 2 s com som, e o fim responde ao começo. Vale para episódios novos; como fazer em cada motor: `INSTRUCOES.md`.
 - ESTOQUE ANTIGO (dono, 25/12/2026 12:34): os 15 vídeos aprovados antes da abertura nova ficam como estão; não refazer sem pedido dele.
@@ -40,7 +40,7 @@
 - Verificar frames (folha de contato) e áudio (máquina) antes de dizer "pronto"; nunca devolver "não vi/ouvi" como pendência.
 
 ## Limites
-Gasto zero de dinheiro; créditos de voz (Johnes Bittar): DORES, FORA e ORANDO têm autorização permanente, UMA geração por episódio e só com pré-voz OK; HISTÓRIAS DA BÍBLIA autorizada do 5 ao 10, uma por episódio (dono, 24/12 19:01, ao mandar produzir todos os que faltam na grade; lista em `contracts/vnc_voice_v1.json`), o 11 autorizado em 25/12 19:23 (uma geração), do 12 em diante perguntar; vídeo longo exige perguntar; sem vidIQ; chat só do VERBO NO CHÃO.
+Gasto zero de dinheiro; créditos de voz (Johnes Bittar): DORES, FORA e ORANDO têm autorização permanente, UMA geração por episódio e só com pré-voz OK; HISTÓRIAS DA BÍBLIA é autorizada número a número (5 a 10 em 24/12, 11 em 25/12, 12 a 15 em 27/12, todas já usadas), do 16 em diante perguntar; a lista está em `contracts/vnc_voice_v1.json` e a pré-voz bloqueia fora dela; vídeo longo exige perguntar; sem vidIQ; chat só do VERBO NO CHÃO.
 
 - SINCRONIA (ordem do dono 09/12, trava permanente): as 4 redes sempre com os mesmos posts, ordem e horarios, sem pular numeracao; conferir status real em cada rede apos cada postagem (ver docs/02_TRAVAS_E_LICOES.md).
 

@@ -46,6 +46,9 @@ def conteudo(ep, root=R):
     if not ler(root / f"data/linha/{ep}.json", {}).get("dono_aprovou"): e.append("video sem aprovacao do dono")
     if not m["public_ids"].get(ep): e.append("video fora da hospedagem")
     if not m["capas"].get(ep) or not (root / f"publicacao/capas_arte/{ep}.jpg").exists(): e.append("capa fora da hospedagem ou do repo")
+    else:
+        import hashlib
+        if not m["capas"][ep].endswith("-" + hashlib.sha256((root / f"publicacao/capas_arte/{ep}.jpg").read_bytes()).hexdigest()[:10]): e.append("a capa do repo nao e a da hospedagem: rodar upload_capa antes")
     if ep not in SEM_CONVITE and (ler(root / f"episodes/{ep}.json").get("posting") or {}).get("convite_redes") is not True: e.append("legenda sem o convite para seguir as outras redes (posting.convite_redes: true)")
     t = textos(ep, root)
     if len(t["youtube"]["titulo"]) > 100: e.append("titulo do YouTube passa de 100 caracteres")

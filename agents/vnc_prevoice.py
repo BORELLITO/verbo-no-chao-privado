@@ -44,7 +44,9 @@ def music_check(ep, cfg, root=ROOT):
     if not mine: return ["MUSICA: trilha nao registrada para o episodio (modo music da curadoria)"]
     ids = {str(m.get("mixkit_id") or m.get("id")) for m in mine}
     outros = [m for m in reg.get("music_used", []) if m.get("episode") != ep and str(m.get("mixkit_id") or m.get("id")) in ids]
-    return [f"MUSICA: trilha {sorted(ids)} ja usada em {o.get('episode')}" for o in outros] + trilha_do_quadro(ep, cfg, root)
+    slug = lambda u: str(u or "").rstrip("/").split("/")[-1]
+    troca = [] if not any(m.get("page") for m in mine) or slug(cfg["music_page"]) in {slug(m.get("page")) for m in mine} else ["MUSICA: a trilha do episodio nao e a registrada para ele: registrar de novo (modo music)"]
+    return [f"MUSICA: trilha {sorted(ids)} ja usada em {o.get('episode')}" for o in outros] + troca + trilha_do_quadro(ep, cfg, root)
 
 
 def trilha_do_quadro(ep, cfg, root=ROOT):

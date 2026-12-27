@@ -62,7 +62,7 @@ O `--pacote` junta tudo isso na hora, sempre da versão vigente.
 | CANCELADA | nada dispara; `retomar` reabre |
 | FEITO_ANTES_DA_LINHA | não refazer; situação em docs/01 |
 
-**Vídeo FEITO_ANTES_DA_LINHA aprovado agora** (ex.: FORA 16): guardar pelo passo 11 de docs/09, dentro de 3 dias da montagem.
+**Vídeo FEITO_ANTES_DA_LINHA aprovado agora** (ex.: FORA 16): guardar pelo passo 11 de docs/09, dentro de 3 dias da montagem. **Só a capa mudou depois de guardado:** `so_capa=1` (docs/18), sem prazo e sem tocar no vídeo.
 
 ## O que a linha não faz
 Não escreve roteiro nem plano (isso é da IA), não gera voz, não gasta, não publica, não agenda, não hospeda no Cloudinary (docs/18) e não aprova. ORANDO e vídeos longos ficam fora: são de outro repositório.

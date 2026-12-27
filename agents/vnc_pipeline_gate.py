@@ -165,6 +165,15 @@ def quadro_com_motor(ep, root=ROOT):
     return bool(x) and n["quadros"][x["quadro"]]["curto"].upper() in T.MOTORES.values()
 
 
+def voz_autorizada(ep, root=ROOT):
+    """HISTORIAS DA BIBLIA: a voz e autorizada pelo dono numero a numero (contracts/vnc_voice_v1.json). DORES e FORA tem autorizacao permanente."""
+    f, v = Path(root) / "contracts/vnc_numeracao_v1.json", Path(root) / "contracts/vnc_voice_v1.json"
+    if not f.exists() or not v.exists(): return []
+    x = next((x for x in json.loads(f.read_text(encoding="utf8"))["episodios"] if x["id"] == ep), None)
+    if not x or x["quadro"] != "HDB" or x["numero"] in json.loads(v.read_text(encoding="utf8")).get("historias_autorizadas", []): return []
+    return [f"VOZ: HISTORIAS {x['numero']} sem autorizacao do dono (pedir a ele e so entao incluir o numero em historias_autorizadas)"]
+
+
 def pre_voice(ep, root=ROOT, review=None, verses=None):
     """Nada de gastar credito antes de provar que o resto da linha fecha: roteiro, postagem e 12 clipes ja selecionados/registrados."""
     from agents import vnc_gates as GT
@@ -175,6 +184,7 @@ def pre_voice(ep, root=ROOT, review=None, verses=None):
     if rep["status"] == "REPROVADO": errs += [f"ROTEIRO: {i['code']} {i['msg']}" for i in rep["issues"]]
     errs += bloco_postagem(cfg)
     errs += _naming(ep, root)
+    errs += voz_autorizada(ep, root)
     errs += _teologia(ep, root, verses)
     arte = root / "contracts" / f"arte_{ep}.json"
     if strict(cfg) and arte.exists():   # versao ARTE (gravuras/pinturas, 22/12): o plano de arte substitui a selecao de clipes

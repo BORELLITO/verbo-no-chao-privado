@@ -1,4 +1,4 @@
-> 23/12/2026: os passos de clipes, runflow e folha de paisagem são HISTÓRICO. Receita vigente: docs/09 (motores por quadro). Continuam valendo aqui: ordem texto → revisão → voz, checklist da voz e publicação.
+> 23/12/2026: os passos de clipes, runflow e folha de paisagem são HISTÓRICO. Receita vigente: docs/09 (motores por quadro). Vale daqui só a seção "Pre-voz em um comando" e a ordem texto → revisão → voz (o PLANO do motor vem antes da voz). A seção "Publicação" também é HISTÓRICO: postar é por docs/23, na hora, sem agendar nem usar a API.
 
 # FLUXO DE PRODUÇÃO — "traz o EP N" (um vídeo por vez)
 
@@ -25,7 +25,7 @@ Este fluxo de motor descreve DORES/FORA, com notas do ORANDO onde indicado. HIST
    **QA obrigatório antes de dizer "pronto"** (regra do dono, 07/12): extrair a folha de contato do log do build (linhas `VNC_MASTER_SHEETB64 <n> <b64>`, juntar em ordem, decodificar JPG 1440x1281), LER a imagem, conferir 12 cenas de paisagem real sem rosto/texto/marca, legenda legível, logo, cartão final e CTA (sem urgência falsa); enviar a folha ao dono. Áudio: `VNC_AUDIO_QA` (−19 a −12 LUFS, TP ≤ −0,5, silêncio ≤ 1,6 s) e relatório de alinhamento (0 interpoladas). Registrar "verificado por amostra / por máquina", nunca "assistido/ouvido".
 10. **Aprovação final = do dono, assistindo.** Só depois, com liberação específica: hospedagem (`run/media.json` upload_seguro e upload_capa com `runs`), `publicacao/midia_v1.json`, agendamento nas 4 redes.
 
-## Publicação (só com liberação do dono)
+## Publicação (HISTÓRICO; vigente: docs/23)
 - Títulos TODOS EM MAIÚSCULAS com emoji, descrição normal; mesma capa e rótulo de IA nas 4 redes; ordem igual nas 4.
 - Instagram: `run/instagram.json` (publish, `publicar_em` UTC até 5h30 antes). Facebook: `run/facebook.json` (agendar) + rótulo de IA pela web logo depois. YouTube e TikTok: seletor de arquivos oficial no painel autorizado, com conferência de vídeo e capa no próprio painel.
 - Depois de usar, voltar gatilhos a probe/listar/check.

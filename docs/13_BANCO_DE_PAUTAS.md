@@ -1,4 +1,5 @@
 # Banco de pautas (23/12) — pedido do dono: histórias e trechos que todo mundo conhece
+> 27/12/2026: boa parte desta lista já virou vídeo. O que está livre e a próxima pauta: `python tools/vnc_producao.py status`. Os números "a partir de" abaixo são de 23/12.
 > A máquina lê `data/pautas.json` (mesma lista; é lá que se acrescenta ou rejeita pauta).
 
 Status: PROPOSTO (nada roteirizado, sem voz, sem revisão teológica). Conferir texto e contexto antes de produzir. A ordem é a sugerida.

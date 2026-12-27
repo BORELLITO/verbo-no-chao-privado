@@ -1,4 +1,5 @@
 # 21 — ARQUITETURA V3: relatório, manual e evidências (24/12/2026)
+> Retrato de 24/12/2026 (auditoria e testes daquele dia). Versões vigentes dos motores: docs/22. O que valia como pendência foi exercitado depois: episódios novos do tema ao vídeo, disparo ao fim da voz, `guardar` e registro no main (FORA 20 em diante). Estado de hoje: docs/01.
 Pedido do dono: "Prompt Master V3.0" (24/12/2026 17:03). Guia curto: `AGENTS.md`. Aqui fica o detalhe: auditoria, manutenção e evolução.
 
 ## 1. Conclusão

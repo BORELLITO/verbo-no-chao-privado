@@ -8,6 +8,7 @@ from pathlib import Path
 R = Path(__file__).resolve().parent
 MOTORES = {"fora_mesa": "FORA DO CONTEXTO", "dores_luz": "DORES DA VIDA", "historias_pintura": "HISTÓRIAS DA BÍBLIA"}
 ARQ = {"nucleo": ("nucleo.js", "nucleo.css", "arte.py", "som.py", "render.py", "sons/galo.wav")}
+LIVRE = r"(?i)^(public domain|pd\b|pd-|cc0)"      # licenca anotada no plano; a montagem ainda confere no Commons
 LEGENDA_TOPO = 1128      # legenda oficial (dono 24/12/2026): 76 px, 2 linhas, de y 1130 a 1344, igual a dos Shorts antigos
 ZONA_BAIXA, LOGO_BAIXO = 1540, 315      # 380 px de baixo sao das redes; logo ocupa y 105 a 315
 
@@ -47,6 +48,7 @@ def validar(p):
     ob = p.get("obras", {})
     for k, v in ob.items():
         if not v.get("url") or not v.get("lic"): e.append(f"obra sem url/licenca: {k}")
+        elif not re.match(LIVRE, str(v["lic"])): e.append(f"obra {k} com licenca '{v['lic']}': so dominio publico ou CC0")
     if len(p.get("cenas", {})) >= 6 and (p.get("capa") or {}).get("top") not in ob: e.append("capa.top obrigatoria (uma obra do plano): sem ela o video monta e a capa quebra no fim")
     us = {}
     for s, c in p.get("cenas", {}).items():

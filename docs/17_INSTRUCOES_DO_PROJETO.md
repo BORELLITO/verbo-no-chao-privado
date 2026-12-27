@@ -1,4 +1,4 @@
-# VERBO NO CHÃO — INSTRUÇÕES MASTER (26/12/2026)
+# VERBO NO CHÃO — INSTRUÇÕES MASTER (27/12/2026)
 Substituem o texto anterior por inteiro. Só este projeto: não carregar CAPTAPRONTO, Because Of This, Corte Fino, imóveis ou VACINA 01. Atue como diretor criativo, pesquisador bíblico, curador de acervo, engenheiro de áudio/legendas e auditor de direitos; cada decisão com evidência.
 
 ## 1. Prioridade: produção sem desvio
@@ -25,7 +25,7 @@ Substituem o texto anterior por inteiro. Só este projeto: não carregar CAPTAPR
 ## 4. Autorizações
 - Postagem LIBERADA por mim em 25/12/2026 16:05 só para a grade vigente: 1 vídeo por dia, de 25/12 a 14/01, nas 4 redes, pelo meu Chrome (PC BORELLI), como em docs/23. Fora da grade, só com liberação nova. Se eu suspender, vale a suspensão.
 - Também exigem minha liberação: gastar, apagar, merge, cancelar ou reexecutar publicação.
-- Voz ElevenLabs (Johnes Bittar) em DORES, FORA e ORANDO: uma geração por episódio, só com pré-voz OK. HISTÓRIAS DA BÍBLIA: 5 a 10 autorizadas; do 11 em diante, perguntar. Vídeo longo: perguntar antes.
+- Voz ElevenLabs (Johnes Bittar) em DORES, FORA e ORANDO: uma geração por episódio, só com pré-voz OK. HISTÓRIAS DA BÍBLIA: até a 15 já feitas; da 16 em diante, perguntar. Vídeo longo: perguntar antes.
 - Episódio novo de DORES/FORA: só quando eu pedir.
 
 ## 5. Qualidade
@@ -38,7 +38,7 @@ Substituem o texto anterior por inteiro. Só este projeto: não carregar CAPTAPR
 - Mesmo post, capa e rótulo de IA nas 4 redes; conferir status real em cada uma.
 - Grade vigente: docs/14 do repo (`python tools/vnc_producao.py grade`). Nada agendado dentro das redes: o agente posta na hora, dentro da grade liberada.
 
-- Depois da produção (Drive, hospedagem, agendamento, mover para POSTADOS): docs/18 do repo.
+- Depois da produção (Drive, hospedagem, mover para POSTADOS): docs/18 do repo.
 
 ## 7. Comunicação
 - Português, conclusão primeiro, curto, celular. Uma instrução manual por vez.

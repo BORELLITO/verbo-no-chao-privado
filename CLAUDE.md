@@ -20,7 +20,7 @@ ANTES de qualquer ação, nesta ordem, sem pular:
 Ao terminar qualquer produção ou decisão: atualizar `docs/01_ESTADO_ATUAL.md` no `main` e, se houver regra nova do dono, a memória.
 Para produzir: `docs/09_RECEITA_UM_EPISODIO.md`. Para vídeo LONGO (HISTÓRIA NO CHÃO): `docs/11_REGRAS_UNIVERSAIS_VIDEOS_LONGOS.md` + `docs/10_VIDEOS_LONGOS_V2.md` (a spec V2.0 integral está em BORELLITO/historia-no-chao-render/docs). O resto (`docs/02`–`04`, `06`, `07`, índice) só sob demanda.
 
-Resumo inegociável: só este projeto; repositório PÚBLICO (nunca segredo/dado pessoal); produção por push em `run/*.json`; publicar/agendar/gastar/merge/apagar só com liberação específica do dono; voz só após o checklist de `docs/02_FLUXO_DE_PRODUCAO.md`; frames (folha de contato) e áudio (máquina) conferidos antes de dizer "pronto"; mídia não vista = NÃO VERIFICADO; mostrar ao dono QUADRO + número + título; fechar com um único próximo passo prioritário.
+Resumo inegociável: só este projeto; repositório PÚBLICO (nunca segredo/dado pessoal); produção por push em `run/*.json`; publicar/agendar/gastar/merge/apagar só com liberação específica do dono; voz só com `python -m agents.vnc_prevoice <EP>` OK; frames (folha de contato) e áudio (máquina) conferidos antes de dizer "pronto"; mídia não vista = NÃO VERIFICADO; mostrar ao dono QUADRO + número + título; fechar com um único próximo passo prioritário.
 
 ## Gatilhos neutros (regra permanente, dono 07/12/2026)
 Ao concluir QUALQUER producao de video (e antes da resposta final), rodar `python tools/vnc_neutralizar.py` e dar push; confirmar com `--check` (exit 0). Nenhum gatilho run/*.json fica armado depois da conclusao.

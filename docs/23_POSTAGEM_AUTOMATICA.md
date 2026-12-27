@@ -3,7 +3,7 @@
 **PROVADO em 25/12 16:20** com FORA 15 nas 4 redes. API da Meta fora de uso.
 
 ## Antes
-`git pull`; `python tools/vnc_postar.py status` e `ensaio`. Reprovou = parar e avisar. Travas: ordem, janela (40 min antes a 90 min depois), aprovação, mídia, legenda, sem repetir. `armar` fica bloqueado enquanto `via` for navegador. Conferir no perfil que o vídeo ainda não saiu.
+`git pull`; `python tools/vnc_postar.py status` e `ensaio`. **O navegador não tem trava própria: sem ENSAIO_OK na hora, não se publica.** Reprovou = parar e avisar. Travas: ordem, janela (40 min antes a 90 min depois), aprovação, mídia, legenda, sem repetir. `armar` fica bloqueado enquanto `via` for navegador. Conferir no perfil que o vídeo ainda não saiu.
 
 ## Passo a passo (Claude in Chrome, uma aba nova por rede; preparar as 4 e só então publicar)
 O arquivo tem de bater com o sha do `public_id`. Legenda digitada pelo teclado, texto do `ensaio`.
@@ -19,7 +19,7 @@ O arquivo tem de bater com o sha do `public_id`. Legenda digitada pelo teclado, 
 Conferir nas 4: público, título e capa; `registrar <EP> <rede> publicado <link>`; Drive para POSTADOS (docs/18); docs/01; neutralizar; avisar o dono com os 4 links. Uma rede falhou = completar a mesma, nunca pular para o próximo.
 
 ## Tarefas agendadas (dono, 25/12 16:36)
-Uma por vídeo, 26/12 a 14/01, 20 min antes da hora, na mesma conversa do Claude em que os arquivos estão (`/home/claude/verbo-estoque/<EP>.mp4`). Suspender a postagem = cancelar essas tarefas também. Remarcar a grade = remarcar as tarefas.
+Uma por vídeo, 26/12 a 14/01, 20 min antes da hora, na mesma conversa do Claude em que os arquivos estão (`/home/claude/verbo-estoque/<EP>.mp4`). Conferidas em 27/12: 19 à frente, vídeo, dia e hora iguais à grade, e os 19 arquivos iguais aos hospedados. Se um arquivo sumir: baixar o da pasta do episódio no Drive ESTOQUE e conferir o sha antes de postar. Suspender a postagem = cancelar essas tarefas também. Remarcar a grade = remarcar as tarefas.
 
 ## Limites
 PC ligado, Chrome aberto com a extensão e as 4 contas logadas. Login caído, verificação de segurança ou CAPTCHA: parar e avisar; nunca digitar senha. Vídeo para Instagram e Facebook precisa estar no ambiente do Claude (os 20 restantes foram separados em 25/12 nesta sessão).

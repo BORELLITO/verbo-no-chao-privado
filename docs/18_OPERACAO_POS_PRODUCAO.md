@@ -1,4 +1,4 @@
-# 18 — Operação depois da produção (Drive, hospedagem, agendamento, conferência)
+# 18 — Operação depois da produção (Drive, hospedagem, conferência; postar é docs/23)
 
 > API da Meta fora de uso (chave caiu em 25/12): as 4 redes saem pelo Chrome do dono, docs/23.
 
@@ -14,15 +14,15 @@ Vale a partir de 23/12/2026. Ordem única; a produção em si está em docs/09. 
 - Depois, outro push: {"mode":"upload_capa","episodes":[..],"artefato":"arte-build","nonce":..}
 - Anotar os `public_id` do log em `publicacao/midia_v1.json`. Hospedar não é publicar.
 
-## 3. Antes de agendar (todas obrigatórias)
+## 3. Antes de postar (todas obrigatórias; passo a passo em docs/23)
 1. Liberação explícita do dono (quais episódios e quando). Aprovar vídeo ou grade não basta.
-2. Acesso válido nas 4 redes: `run/instagram.json` e `run/facebook.json` em modo probe; YouTube Studio e TikTok Studio logados (PC do dono ligado).
+2. Acesso válido nas 4 redes: logadas no Chrome do PC do dono, ligado e com a extensão. Não usar a API nem os gatilhos `run/instagram.json` e `run/facebook.json`.
 3. Listar o que já está agendado ou publicado (sem duplicar, sem pular número).
 4. Horários: docs/14 (grade). Data já passada = sortear de novo com `tools/vnc_grade_random.py` e mostrar ao dono.
 
-> Desde 25/12/2026 a postagem dos Shorts é na hora, por docs/23. A seção 4 fica como técnica de cada rede.
+> Desde 25/12/2026 a postagem dos Shorts é na hora, por docs/23. Trocar só a capa de um vídeo já guardado: `upload_capa` e depois `vnc-drive.yml` com `so_capa=1` e `episodio`.
 
-## 4. Agendar as 4 redes no mesmo ato (mesma capa, legenda, horário e rótulo de IA)
+## 4. HISTÓRICO, não usar: agendar as 4 redes no mesmo ato (mesma capa, legenda, horário e rótulo de IA)
 - YouTube e TikTok: navegador, técnica em docs/12.
 - Facebook: `run/facebook.json` {"mode":"agendar","liberado_pelo_dono":true,"itens":[{"episodio":..,"quando":"AAAA-MM-DDTHH:MM:00-03:00"}],"nonce":..}; rótulo de IA pela web logo depois.
 - Instagram: a API não agenda. `run/instagram.json` {"mode":"publish","episodio":..,"publicar_em":"…Z","liberado_pelo_dono":true,"nonce":..}; armar até 5 h 30 antes, um por vez (docs/02_TRAVAS_E_LICOES). Para dias seguidos é preciso uma tarefa agendada que arme cada Reel, criada só com liberação.
@@ -36,4 +36,4 @@ Vale a partir de 23/12/2026. Ordem única; a produção em si está em docs/09. 
 
 ## Fora deste fluxo
 - Vídeo longo HISTÓRIA NO CHÃO e ORANDO: repositório BORELLITO/historia-no-chao-render (docs/10 e 11). ORANDO fora da grade.
-- Histórias da Bíblia curtas: código em `series/historias-da-biblia/`; o fluxo de ponta a ponta no main ainda não foi exercitado.
+- Histórias da Bíblia curtas: mesmo fluxo dos outros quadros desde o 4 (docs/09). `series/historias-da-biblia/` é o fluxo antigo, sem uso.

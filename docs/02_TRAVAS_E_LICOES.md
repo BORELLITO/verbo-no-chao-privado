@@ -1,3 +1,5 @@
+> 27/12/2026: o que fala de AGENDAR nas redes, gatilho do Instagram e API é HISTÓRICO (desde 25/12 posta-se na hora, pelo Chrome do dono: docs/23). Continua valendo: as 4 redes iguais e na mesma ordem, uma rede falhou = completar a mesma antes da próxima, conferir título, CAPA e status real em cada rede, não repetir post com retorno ambíguo.
+
 
 ## TRAVA SINCRONIA DAS 4 REDES (09/12/2026, ordem do dono, vale sempre)
 - YouTube, Instagram, TikTok e Facebook devem ter OS MESMOS posts, na MESMA ordem e nos MESMOS horarios. Nenhuma rede pode ter um episodio que outra nao tem, nem pular numeracao (DORES n, FORA n, ORANDO n).
