@@ -1,0 +1,234 @@
+{
+ "id": "E67",
+ "number": 29,
+ "title_lines": [
+  "A minha",
+  "graça",
+  "te basta"
+ ],
+ "reference": "2 Coríntios 12:9",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Compartilhe com quem\\Nprecisa ouvir isso."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "Cansou de pedir a Deus, e nada mudou?",
+  "resumo": "Paulo pediu três vezes, e o espinho ficou. A resposta que ele recebeu foi graça para continuar.",
+  "ponte": "Leia 2 Coríntios 12:7-10 e Mateus 26:39-44.",
+  "pergunta": "Por quem você quer orar hoje?",
+  "chamada": "Compartilhe com quem precisa ouvir isso.",
+  "hashtags": [
+   "#doresdavida",
+   "#2corintios12",
+   "#palavradedeus",
+   "#gracadedeus"
+  ],
+  "emoji": "🙏"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e67_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E67.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "2 Coríntios 12:9",
+  "texto": "Então, ele me disse: A minha graça te basta, porque o poder se aperfeiçoa na fraqueza. De boa vontade, pois, mais me gloriarei nas fraquezas, para que sobre mim repouse o poder de Cristo.",
+  "traducao": "ARA"
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Cansou de pedir a Deus, e nada mudou?",
+   "visual": {
+    "meaning": "oração repetida",
+    "meaning_en": "oração repetida",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "A gente ora, espera, e a dor continua.",
+   "visual": {
+    "meaning": "espera e dor",
+    "meaning_en": "espera e dor",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Segunda aos Coríntios doze, versículo nove: Então, ele me disse: A minha graça te basta, porque o poder se aperfeiçoa na fraqueza. De boa vontade, pois, mais me gloriarei nas fraquezas, para que sobre mim repouse o poder de Cristo.",
+   "visual": {
+    "meaning": "versículo",
+    "meaning_en": "versículo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Paulo chamava a sua dor de espinho na carne.",
+   "visual": {
+    "meaning": "Paulo e o espinho",
+    "meaning_en": "Paulo e o espinho",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Três vezes ele pediu alívio. E o espinho ficou.",
+   "visual": {
+    "meaning": "o espinho ficou",
+    "meaning_en": "o espinho ficou",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "A resposta não foi alívio. Foi graça para continuar.",
+   "visual": {
+    "meaning": "graça para continuar",
+    "meaning_en": "graça para continuar",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "application",
+   "text": "A dor não é boa. E não é prova de pouca fé.",
+   "visual": {
+    "meaning": "dor sem culpa",
+    "meaning_en": "dor sem culpa",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "application",
+   "text": "Deus não espera você ficar forte para estar perto.",
+   "visual": {
+    "meaning": "Deus perto do fraco",
+    "meaning_en": "Deus perto do fraco",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Pode pedir outra vez. No Getsêmani, Jesus orou três vezes.",
+   "visual": {
+    "meaning": "Jesus no Getsêmani",
+    "meaning_en": "Jesus no Getsêmani",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Senhor, estou sem força. Me sustenta com a tua graça.",
+   "visual": {
+    "meaning": "oração",
+    "meaning_en": "oração",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Cuide do corpo também. Procure um profissional de saúde.",
+   "visual": {
+    "meaning": "cuidado",
+    "meaning_en": "cuidado",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Talvez nada tenha mudado ainda. Mesmo assim, a graça dele basta.",
+   "visual": {
+    "meaning": "a graça basta",
+    "meaning_en": "a graça basta",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER",
+ "music_page": "https://mixkit.co/free-stock-music/old-letter/",
+ "music_inicio": 27.0
+}
