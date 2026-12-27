@@ -50,8 +50,6 @@ def validar(p):
         if not v.get("url") or not v.get("lic"): e.append(f"obra sem url/licenca: {k}")
         elif not re.match(LIVRE, str(v["lic"])): e.append(f"obra {k} com licenca '{v['lic']}': so dominio publico ou CC0")
         if "Special:FilePath/" not in str(v.get("url")) and int(re.sub(r"\D", "", str(p.get("episode") or "0")) or 0) >= 73 and not v.get("licenca_vista"): e.append(f"obra {k}: fora do link do Commons a montagem nao confere a licenca; abrir a pagina do museu e anotar licenca_vista (endereco e data)")
-    for u in {v.get("url") for v in ob.values() if v.get("url")} if len(p.get("cenas", {})) >= 6 else ():   # so episodio inteiro; o exemplo curto do motor reusa a obra
-        if len(ks := [k for k, v in ob.items() if v.get("url") == u]) > 1: e.append(f"mesma pintura cadastrada duas vezes no plano: {', '.join(ks)}")
     if len(p.get("cenas", {})) >= 6 and (p.get("capa") or {}).get("top") not in ob: e.append("capa.top obrigatoria (uma obra do plano): sem ela o video monta e a capa quebra no fim")
     us = {}
     for s, c in p.get("cenas", {}).items():
@@ -145,10 +143,17 @@ def cadastro(p, raiz=R.parent):
     q = n["quadros"][x["quadro"]]["curto"].upper(); return [] if q == p.get("quadro") else [f"cadastro diz {q}, plano diz {p.get('quadro')}"]
 
 
+def obra_unica(p, raiz=R.parent):
+    """1 obra = 1 vez: nem duas vezes no plano, nem em outro episodio de nenhum quadro. Vale na escrita do plano, ANTES da voz e na montagem (27/12/2026)."""
+    from tools.vnc_obras_repetidas import conferir as obras
+    us = {}; [us.setdefault(v.get("url"), []).append(k) for k, v in (p.get("obras") or {}).items()]
+    return [f"mesma pintura cadastrada duas vezes no plano: {', '.join(k)}" for k in us.values() if len(k) > 1] + [
+        f"obra repetida: {i} ja apareceu como {j} ({m}); trocar, ou registrar em contracts/vnc_obras_aceitas_v1.json se forem pinturas diferentes" for j, i, m in obras(p, Path(raiz))]
+
+
 def completo(p):
     from motores.campos import ignorados
-    from tools.vnc_obras_repetidas import conferir as obras   # 1 obra = 1 vez, em todos os quadros (auditoria 27/12/2026)
-    return validar(p) or ignorados(p) + cadastro(p) + comparar(p, anteriores(p)) + [f"obra repetida: {i} ja apareceu como {j} ({m}); trocar, ou registrar em contracts/vnc_obras_aceitas_v1.json se forem pinturas diferentes" for j, i, m in obras(p)]
+    return validar(p) or ignorados(p) + cadastro(p) + comparar(p, anteriores(p)) + obra_unica(p)
 
 
 def _montagem(p, mt, est, todos, vai, ger):

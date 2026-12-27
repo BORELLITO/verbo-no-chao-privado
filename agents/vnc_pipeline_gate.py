@@ -147,7 +147,7 @@ def check_motor(plan, cfg, root=ROOT):
     """Plano no formato dos motores por quadro (23/12/2026): travas completas do motor + as mesmas cenas do roteiro."""
     from motores import travas as T
     from motores.campos import ignorados
-    errs = T.validar(plan) or ignorados(plan) + T.cadastro(plan, Path(root)) + T.comparar(plan, T.anteriores(plan, Path(root)))
+    errs = T.validar(plan) or ignorados(plan) + T.cadastro(plan, Path(root)) + T.comparar(plan, T.anteriores(plan, Path(root))) + T.obra_unica(plan, root)
     cs = list(plan.get("cenas") or {})
     for i, s in enumerate(cs):   # S01b: segunda imagem dentro da MESMA fala (motores DORES e HISTORIAS), logo depois da cena-mae e com o instante da troca
         if s.endswith("b") and (plan.get("motor") not in ("dores_luz", "historias_pintura") or not i or cs[i - 1] != s[:-1] or not str(plan["cenas"][s].get("em", "")).startswith(s[:-1] + ":")): errs = errs + [f"{s}: segunda imagem so nos motores DORES e HISTORIAS, logo depois de {s[:-1]} e com em \"{s[:-1]}:palavra\""]

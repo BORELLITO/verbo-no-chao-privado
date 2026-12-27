@@ -53,9 +53,13 @@ class Travas2712(unittest.TestCase):
         self.assertIn("obrigatoria e sorteada", e(None)); self.assertIn("sorte", e("galeria"))
 
     def test_mesma_pintura_duas_vezes_e_museu_sem_licenca_vista(self):
-        p = ler("contracts/arte_E72.json"); k = next(iter(p["obras"])); p["obras"]["copia"] = dict(p["obras"][k]); self.assertIn("duas vezes no plano", " ".join(T.validar(p)))
+        p = ler("contracts/arte_E72.json"); k = next(iter(p["obras"])); p["obras"]["copia"] = dict(p["obras"][k]); self.assertIn("duas vezes no plano", " ".join(T.completo(p)))
         p = ler("contracts/arte_E72.json"); p["episode"] = "E73"; p["obras"][k]["url"] = "https://museu.org/x.jpg"; self.assertIn("licenca_vista", " ".join(T.validar(p)))
         p["obras"][k]["licenca_vista"] = "https://museu.org/x 27/12/2026"; self.assertNotIn("licenca_vista", " ".join(T.validar(p)))
+
+    def test_pintura_repetida_barra_antes_da_voz(self):
+        p = ler("contracts/arte_E72.json"); c = ler("episodes/E72.json"); self.assertEqual(G.check_motor(p, c, R), [])
+        k = next(iter(p["obras"])); p["obras"][k] = dict(next(iter(ler("contracts/arte_E34.json")["obras"].values()))); self.assertIn("obra repetida", " ".join(G.check_motor(p, c, R)))
 
     def test_trilha_de_outro_quadro(self):
         c = ler("episodes/E72.json"); b = ler("contracts/vnc_trilhas_v1.json")["faixas"]; c["music_page"] = TR.PAG % next(s for s, f in b.items() if f["quadro"] == "FORA")

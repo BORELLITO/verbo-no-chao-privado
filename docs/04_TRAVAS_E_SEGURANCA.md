@@ -12,7 +12,7 @@
 | Voz única | `vnc_voice.py` | `generate` bloqueado se `assets/voice/<EP>.mp3` existe; persistência exige árvore limpa; único chamador do ElevenLabs (proibido no resto do código, e proibido gerar imagem/vídeo lá) |
 | Alinhamento | `vnc_align.py` | Whisper small × base; máx. 3 palavras de borda; 0 interpoladas |
 | Áudio | `vnc_audio_qa.py` | −19 a −12 LUFS, true peak ≤ −0,5 dB, silêncio ≤ 1,6 s |
-| Obra repetida | `tools/vnc_obras_repetidas.py`, dentro de `motores/travas.py` | uma pintura só aparece em UM episódio, dos três quadros; compara arquivo, código do museu, autor e título. Exceções antigas: `contracts/vnc_obras_aceitas_v1.json` |
+| Obra repetida | `tools/vnc_obras_repetidas.py`, dentro de `motores/travas.py` | uma pintura só aparece em UM episódio, dos três quadros; compara arquivo, código do museu, autor e título. Roda no plano, antes da voz e na montagem. Exceções antigas: `contracts/vnc_obras_aceitas_v1.json` |
 | Licença | `motores/travas.py` e `agents/vnc_arte.py` | plano só aceita domínio público ou CC0; na montagem, a licença é conferida no Commons (museu fora do Commons: à mão, com `licenca_vista` anotada do E73 em diante) |
 | Montagem sorteada | `tools/vnc_montagem.py`, `motores/travas.py` | a do sorteio, nunca igual às 3 últimas do quadro |
 | Campo sem efeito | `motores/campos.py` | plano com campo que o motor não lê é reprovado |
