@@ -1,0 +1,994 @@
+{
+ "episode": "E67",
+ "motor": "dores_luz",
+ "quadro": "DORES DA VIDA",
+ "montagem": "vitral",
+ "vitral": {
+  "forma": "redonda",
+  "colunas": 2,
+  "linhas": 2
+ },
+ "luz": [
+  270,
+  500
+ ],
+ "amanhecer_dur": 4.0,
+ "variacao": {
+  "objeto_simbolo": "a janela: a pessoa pede e espera do lado de dentro; a graça entra pela luz, mesmo sem a dor sair",
+  "abertura": "idosa em oração atrás dos vidros; em 'nada mudou' os vidros trocam e ela é uma mulher parada junto à janela",
+  "transicao": "os vidros trocam um a um a partir da luz; a janela abre no versículo e fica aberta quando Cristo se aproxima e no Getsêmani",
+  "virada": "a última cena repete o assunto da abertura, uma mulher junto à janela, agora com o sol entrando: nada mudou na sala, mas a luz chegou"
+ },
+ "capa": {
+  "top": "E67-reza"
+ },
+ "capa_motor": {
+  "cena": "S01"
+ },
+ "obras": {
+  "E67-reza": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Matthias_Stom_-_Old_Woman_Praying.jpg?width=3000",
+   "titulo": "Idosa em oração",
+   "autor": "Matthias Stom",
+   "lic": "CC0"
+  },
+  "E67-janela": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans_Hils%C3%B8e_-_Interi%C3%B8r_med_en_kvinde%2C_der_strikker_i_sollyset_fra_et_vindue.png?width=3000",
+   "titulo": "Mulher que tricota junto à janela",
+   "autor": "Hans Hilsøe",
+   "lic": "Public domain"
+  },
+  "E67-leito": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Ancher_-_By_a_sickbed_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Junto ao leito da avó",
+   "autor": "Michael Ancher",
+   "lic": "Public domain"
+  },
+  "E67-monte": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/J%C3%B3zef_Marszewski_-_Mount_Mura%C5%84_in_the_Tatra_Mountains_at_Sunrise_-_MNK_II-a-685_-_National_Museum_Krak%C3%B3w.jpg?width=3000",
+   "titulo": "O monte Murań ao nascer do sol",
+   "autor": "Józef Marszewski",
+   "lic": "Public domain"
+  },
+  "E67-paulo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint_Paul%2C_by_Jusepe_de_Ribera_%281591_%E2%80%93_1652%29.jpg?width=3000",
+   "titulo": "São Paulo",
+   "autor": "Jusepe de Ribera",
+   "lic": "Public domain"
+  },
+  "E67-espinho": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dresden%2C_Albertinum%2C_Caspar_David_Friedrich%2C_Geb%C3%BCsch_im_Winter.JPG?width=3000",
+   "titulo": "Arbusto no inverno",
+   "autor": "Caspar David Friedrich",
+   "lic": "Public domain"
+  },
+  "E67-elias": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferdinand_Bol_-_Angel_Appearing_to_Elijah_-_FB-104_-_Leiden_Collection.jpg?width=3000",
+   "titulo": "O anjo aparece a Elias",
+   "autor": "Ferdinand Bol",
+   "lic": "Public domain"
+  },
+  "E67-chora": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Omgeving_van_Rembrandt_van_Rijn_-_Praying_Woman_-_610_-_Mauritshuis.jpg?width=3000",
+   "titulo": "Mulher em oração, de lenço branco",
+   "autor": "Rembrandt",
+   "lic": "Public domain"
+  },
+  "E67-perto": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anthony_van_Dyck_%281599-1641%29_-_Christ_Healing_the_Paralytic_-_RCIN_405325_-_Royal_Collection.jpg?width=3000",
+   "titulo": "Cristo e o paralítico",
+   "autor": "Anthony van Dyck",
+   "lic": "Public domain"
+  },
+  "E67-calice": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Matthias_Stom_-_Christ_on_the_Mount_of_Olives.jpg?width=3000",
+   "titulo": "Cristo no Monte das Oliveiras",
+   "autor": "Matthias Stom",
+   "lic": "Public domain"
+  },
+  "E67-maos": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_van_Rijn_-_Borststuk_van_een_oude_vrouw_in_gebed_%281629-1630%29.jpg?width=3000",
+   "titulo": "Idosa em oração, de touca vermelha",
+   "autor": "Rembrandt",
+   "lic": "Public domain"
+  },
+  "E67-medico": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques-Louis_David_-_Portrait_of_Doctor_Alphonse_Leroy_-_WGA06051.jpg?width=3000",
+   "titulo": "Retrato do médico Alphonse Leroy",
+   "autor": "Jacques-Louis David",
+   "lic": "Public domain"
+  },
+  "E67-sol": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Ancher_-_Interi%C3%B8r_med_en_strikkende_kvinde_i_sollyset_ved_vinduet.png?width=3000",
+   "titulo": "Mulher que tricota ao sol da janela",
+   "autor": "Michael Ancher",
+   "lic": "Public domain"
+  }
+ },
+ "cenas": {
+  "S01": {
+   "tipo": "paisagem",
+   "obra": "E67-reza",
+   "ponto": [
+    0.2676,
+    0.4091
+   ],
+   "larg": 1.2522888888888888,
+   "z0": 1.15,
+   "z1": 1.0,
+   "caixa": [
+    0.03,
+    0.02,
+    0.97,
+    0.98
+   ],
+   "margem": [
+    0.32,
+    0.06,
+    0,
+    0
+   ],
+   "perto": [
+    [
+     0.46,
+     0.9902
+    ],
+    [
+     0.4036,
+     0.9214
+    ],
+    [
+     0.4036,
+     0.7248
+    ],
+    [
+     0.46,
+     0.6855
+    ],
+    [
+     0.5567,
+     0.6462
+    ],
+    [
+     0.6212,
+     0.5676
+    ],
+    [
+     0.6293,
+     0.5283
+    ],
+    [
+     0.5648,
+     0.4693
+    ],
+    [
+     0.5406,
+     0.3514
+    ],
+    [
+     0.5567,
+     0.263
+    ],
+    [
+     0.6212,
+     0.2138
+    ],
+    [
+     0.7179,
+     0.204
+    ],
+    [
+     0.7985,
+     0.1942
+    ],
+    [
+     0.8952,
+     0.2335
+    ],
+    [
+     0.9275,
+     0.3907
+    ],
+    [
+     0.9839,
+     0.5086
+    ],
+    [
+     1.0,
+     0.5774
+    ],
+    [
+     1.0,
+     0.9902
+    ]
+   ],
+   "aceso": true,
+   "gama": 0.8,
+   "prof": 1.15,
+   "macio": true,
+   "base": 1
+  },
+  "S01b": {
+   "tipo": "janela",
+   "obra": "E67-janela",
+   "ponto": [
+    0.1858,
+    0.2987
+   ],
+   "larg": 1.8076666666666665,
+   "z0": 1.09,
+   "z1": 1.0,
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.99
+   ],
+   "margem": [
+    0.16,
+    0.0,
+    0,
+    0
+   ],
+   "fonte": [
+    0.1423,
+    0.0152,
+    0.2903,
+    0.6041
+   ],
+   "corte": 110,
+   "gama": 0.8,
+   "halo": 1,
+   "aceso": true,
+   "em": "S01:nada-0.12",
+   "base": 1
+  },
+  "S02": {
+   "tipo": "paisagem",
+   "obra": "E67-leito",
+   "ponto": [
+    0.2456,
+    0.4256
+   ],
+   "larg": 1.5648148148148147,
+   "z0": 1.0,
+   "z1": 1.07,
+   "caixa": [
+    0.2,
+    0.0,
+    0.85,
+    0.9
+   ],
+   "perto": [
+    [
+     0.4615,
+     0.7778
+    ],
+    [
+     0.3231,
+     0.7333
+    ],
+    [
+     0.2462,
+     0.6444
+    ],
+    [
+     0.2,
+     0.5667
+    ],
+    [
+     0.3385,
+     0.5
+    ],
+    [
+     0.4615,
+     0.4667
+    ],
+    [
+     0.4615,
+     0.3889
+    ],
+    [
+     0.5338,
+     0.3333
+    ],
+    [
+     0.6154,
+     0.3667
+    ],
+    [
+     0.7077,
+     0.3556
+    ],
+    [
+     0.8,
+     0.3667
+    ],
+    [
+     0.9231,
+     0.5
+    ],
+    [
+     1.0,
+     0.6667
+    ],
+    [
+     1.0,
+     0.7778
+    ]
+   ],
+   "gama": 0.7,
+   "prof": 1.12,
+   "macio": true,
+   "base": 1
+  },
+  "S03": {
+   "tipo": "paisagem",
+   "obra": "E67-monte",
+   "ponto": [
+    0.254,
+    0.3203
+   ],
+   "larg": 1.3218333333333332,
+   "z0": 1.07,
+   "z1": 1.0,
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.99
+   ],
+   "margem": [
+    0.03,
+    0.18,
+    0,
+    0
+   ],
+   "dx": 40,
+   "raios": 1,
+   "verso": "S03:nove+0.35",
+   "gama": 1.2,
+   "recuo": 0.25,
+   "base": 1
+  },
+  "S04": {
+   "tipo": "paisagem",
+   "obra": "E67-paulo",
+   "ponto": [
+    0.2648,
+    0.3752
+   ],
+   "larg": 1.1977777777777776,
+   "z0": 1.0,
+   "z1": 1.07,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.98
+   ],
+   "margem": [
+    0.2,
+    0.12,
+    0,
+    0
+   ],
+   "perto": [
+    [
+     0.2432,
+     0.9908
+    ],
+    [
+     0.2857,
+     0.6778
+    ],
+    [
+     0.3793,
+     0.595
+    ],
+    [
+     0.4388,
+     0.5306
+    ],
+    [
+     0.5238,
+     0.549
+    ],
+    [
+     0.5408,
+     0.4293
+    ],
+    [
+     0.6003,
+     0.4385
+    ],
+    [
+     0.5833,
+     0.3741
+    ],
+    [
+     0.6429,
+     0.282
+    ],
+    [
+     0.6769,
+     0.236
+    ],
+    [
+     0.7364,
+     0.2176
+    ],
+    [
+     0.8214,
+     0.2268
+    ],
+    [
+     0.881,
+     0.282
+    ],
+    [
+     0.898,
+     0.3557
+    ],
+    [
+     0.881,
+     0.4845
+    ],
+    [
+     0.9235,
+     0.5674
+    ],
+    [
+     0.9915,
+     0.6042
+    ],
+    [
+     0.9915,
+     0.9908
+    ]
+   ],
+   "gama": 0.75,
+   "prof": 1.15,
+   "macio": true,
+   "base": 1
+  },
+  "S05": {
+   "tipo": "paisagem",
+   "obra": "E67-espinho",
+   "ponto": [
+    0.2943,
+    0.3847
+   ],
+   "larg": 1.3055555555555556,
+   "z0": 1.08,
+   "z1": 1.0,
+   "caixa": [
+    0.03,
+    0.03,
+    0.97,
+    0.97
+   ],
+   "perto": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0
+    ]
+   ],
+   "gama": 1.7,
+   "recuo": 0.45,
+   "claro": [
+    190,
+    184,
+    178
+   ],
+   "silhueta": 130,
+   "prof": 1.12,
+   "base": 1
+  },
+  "S06": {
+   "tipo": "paisagem",
+   "obra": "E67-elias",
+   "ponto": [
+    0.2682,
+    0.4192
+   ],
+   "larg": 1.2817777777777777,
+   "z0": 1.0,
+   "z1": 1.06,
+   "caixa": [
+    0.02,
+    0.02,
+    0.98,
+    0.78
+   ],
+   "margem": [
+    0.03,
+    0.1,
+    0,
+    0.3
+   ],
+   "gama": 0.6,
+   "raios": 1,
+   "base": 1
+  },
+  "S07": {
+   "tipo": "paisagem",
+   "obra": "E67-chora",
+   "ponto": [
+    0.2601,
+    0.363
+   ],
+   "larg": 1.2576666666666667,
+   "z0": 1.07,
+   "z1": 1.0,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ],
+   "margem": [
+    0.26,
+    0.2,
+    0,
+    0
+   ],
+   "perto": [
+    [
+     0.2225,
+     0.9957
+    ],
+    [
+     0.2387,
+     0.8214
+    ],
+    [
+     0.2954,
+     0.6684
+    ],
+    [
+     0.3521,
+     0.6088
+    ],
+    [
+     0.3359,
+     0.5663
+    ],
+    [
+     0.4007,
+     0.4728
+    ],
+    [
+     0.4169,
+     0.3282
+    ],
+    [
+     0.4412,
+     0.2772
+    ],
+    [
+     0.5222,
+     0.2517
+    ],
+    [
+     0.6437,
+     0.2432
+    ],
+    [
+     0.757,
+     0.2687
+    ],
+    [
+     0.8056,
+     0.3707
+    ],
+    [
+     0.7894,
+     0.4813
+    ],
+    [
+     0.7408,
+     0.5833
+    ],
+    [
+     0.7247,
+     0.6684
+    ],
+    [
+     0.7732,
+     0.7194
+    ],
+    [
+     0.838,
+     0.7619
+    ],
+    [
+     0.8461,
+     0.8384
+    ],
+    [
+     0.8947,
+     0.9957
+    ]
+   ],
+   "gama": 0.85,
+   "recuo": 0.3,
+   "prof": 1.15,
+   "macio": true,
+   "base": 1
+  },
+  "S08": {
+   "tipo": "paisagem",
+   "obra": "E67-perto",
+   "ponto": [
+    0.1995,
+    0.3829
+   ],
+   "larg": 1.6439467592592594,
+   "z0": 1.0,
+   "z1": 1.06,
+   "caixa": [
+    0.005,
+    0.01,
+    0.99,
+    0.98
+   ],
+   "margem": [
+    0.03,
+    0.22,
+    0,
+    0
+   ],
+   "perto": [
+    [
+     0.0439,
+     0.9915
+    ],
+    [
+     0.0636,
+     0.6366
+    ],
+    [
+     0.1228,
+     0.5099
+    ],
+    [
+     0.2016,
+     0.493
+    ],
+    [
+     0.2509,
+     0.4423
+    ],
+    [
+     0.2509,
+     0.3747
+    ],
+    [
+     0.3199,
+     0.3493
+    ],
+    [
+     0.379,
+     0.3662
+    ],
+    [
+     0.4185,
+     0.4085
+    ],
+    [
+     0.4283,
+     0.3409
+    ],
+    [
+     0.448,
+     0.2479
+    ],
+    [
+     0.517,
+     0.2268
+    ],
+    [
+     0.586,
+     0.2648
+    ],
+    [
+     0.6057,
+     0.4
+    ],
+    [
+     0.6353,
+     0.4423
+    ],
+    [
+     0.655,
+     0.4085
+    ],
+    [
+     0.6452,
+     0.2986
+    ],
+    [
+     0.7142,
+     0.231
+    ],
+    [
+     0.8029,
+     0.2479
+    ],
+    [
+     0.8226,
+     0.3409
+    ],
+    [
+     0.8226,
+     0.4254
+    ],
+    [
+     0.9113,
+     0.5437
+    ],
+    [
+     0.9901,
+     0.7042
+    ],
+    [
+     0.9901,
+     0.9915
+    ]
+   ],
+   "aberta": true,
+   "gama": 0.8,
+   "recuo": 0.3,
+   "raios": 1,
+   "prof": 1.1,
+   "base": 1
+  },
+  "S09": {
+   "tipo": "janela",
+   "obra": "E67-calice",
+   "ponto": [
+    0.2109,
+    0.4252
+   ],
+   "larg": 1.4709333333333332,
+   "z0": 1.06,
+   "z1": 1.0,
+   "caixa": [
+    0.005,
+    0.01,
+    0.99,
+    0.98
+   ],
+   "margem": [
+    0.22,
+    0.26,
+    0.04,
+    0.2
+   ],
+   "fonte": [
+    0.1786,
+    0.3546,
+    0.2511,
+    0.51
+   ],
+   "corte": 60,
+   "aberta": true,
+   "gama": 0.65,
+   "halo": 1,
+   "base": 1
+  },
+  "S10": {
+   "tipo": "paisagem",
+   "obra": "E67-maos",
+   "ponto": [
+    0.2453,
+    0.4181
+   ],
+   "larg": 1.3066666666666666,
+   "z0": 1.0,
+   "z1": 1.07,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ],
+   "margem": [
+    0.44,
+    0.03,
+    0,
+    0
+   ],
+   "perto": [
+    [
+     0.4402,
+     0.995
+    ],
+    [
+     0.3764,
+     0.891
+    ],
+    [
+     0.3552,
+     0.7622
+    ],
+    [
+     0.3622,
+     0.683
+    ],
+    [
+     0.4402,
+     0.6235
+    ],
+    [
+     0.5394,
+     0.6136
+    ],
+    [
+     0.5394,
+     0.5641
+    ],
+    [
+     0.4756,
+     0.5344
+    ],
+    [
+     0.426,
+     0.4947
+    ],
+    [
+     0.426,
+     0.3957
+    ],
+    [
+     0.4331,
+     0.3065
+    ],
+    [
+     0.4615,
+     0.2074
+    ],
+    [
+     0.5465,
+     0.1381
+    ],
+    [
+     0.6315,
+     0.1133
+    ],
+    [
+     0.7236,
+     0.1381
+    ],
+    [
+     0.8158,
+     0.1876
+    ],
+    [
+     0.8512,
+     0.257
+    ],
+    [
+     0.7874,
+     0.2768
+    ],
+    [
+     0.7874,
+     0.4155
+    ],
+    [
+     0.837,
+     0.5641
+    ],
+    [
+     0.9362,
+     0.6632
+    ],
+    [
+     0.9965,
+     0.7622
+    ],
+    [
+     0.9965,
+     0.995
+    ]
+   ],
+   "gama": 0.75,
+   "prof": 1.15,
+   "macio": true,
+   "base": 1
+  },
+  "S11": {
+   "tipo": "janela",
+   "obra": "E67-medico",
+   "ponto": [
+    0.2217,
+    0.4126
+   ],
+   "larg": 1.3419999999999999,
+   "z0": 1.0,
+   "z1": 1.05,
+   "caixa": [
+    0.005,
+    0.01,
+    0.995,
+    0.98
+   ],
+   "margem": [
+    0.22,
+    0.3,
+    0,
+    0.12
+   ],
+   "fonte": [
+    0.201,
+    0.2403,
+    0.2755,
+    0.4218
+   ],
+   "corte": 70,
+   "gama": 0.8,
+   "base": 1
+  },
+  "S12": {
+   "tipo": "janela",
+   "obra": "E67-sol",
+   "ponto": [
+    0.259,
+    0.3473
+   ],
+   "larg": 1.2989166666666665,
+   "z0": 1.08,
+   "z1": 1.0,
+   "caixa": [
+    0.005,
+    0.005,
+    0.995,
+    0.9
+   ],
+   "margem": [
+    0.3,
+    0.12,
+    0,
+    0
+   ],
+   "fonte": [
+    0.2315,
+    0.1221,
+    0.3124,
+    0.5012
+   ],
+   "corte": 120,
+   "halo": 1,
+   "gama": 1.2,
+   "recuo": 0.2,
+   "base": 1
+  }
+ }
+}
