@@ -67,7 +67,7 @@ O texto das instruções no claude.ai ainda diz "voz de HISTÓRIAS 5 a 10": troc
 Autorizado por ele às 12:11 e feito: parecer independente de HISTÓRIAS 4 registrado (texto APROVADO, Lucas 22:61 na ARA; o dossiê teológico dele segue ausente, vídeo anterior ao fluxo); postagem exige revisão válida; vídeo fora do log público (vem do artefato); versões das bibliotecas fixas em `contracts/pip_versoes.txt`. Repositório público: decisão do dono, sem problema.
 Falta do plano, sem autorização ainda: montagem esperar a suíte verde, plano B da postagem, repor trilhas, desligar workflows antigos (depois de 14/01).
 
-Teste do FORA na versão 11 (dono, 27/12 12:56): FORA 30 inteiro em quebra-cabeça, execução 52135499137, conferido; aguarda o dono assistir. O FORA 30 aprovado não mudou.
+Teste do FORA na versão 11 (dono, 27/12 12:56): FORA 30 inteiro em quebra-cabeça, execução 52135499137, montagem APROVADA pelo dono às 13:28 (não troca o FORA 30 nem libera postagem). As outras quatro novas seguem provadas só em amostras.
 
 ## 6. Parado, sem urgência
 - HISTÓRIA NO CHÃO EP02 (Davi e Golias, longo): piloto das cenas 1 e 2 entregue em 21/12, não aprovado (docs/10 e 11).
