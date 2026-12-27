@@ -1,12 +1,4 @@
 {
- "episodio": "E67",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "dono 26/12/2026 20:58: Aprovado (DORES 29 com montagem sorteada, uma geracao de voz)",
-  "quando": "2026-12-26T23:58Z",
-  "tema_informado": false
- },
- "motor": "dores_luz",
  "cadastro": {
   "quadro": "DORES",
   "numero": 29,
@@ -18,18 +10,51 @@
   ],
   "familiaridade": "HIPÓTESE editorial, sem métrica"
  },
- "montagem": {
-  "nome": "vitral",
-  "ultimas": [
-   "cenas",
-   "cenas",
-   "cenas"
-  ],
-  "ideia": "tudo é visto por uma janela, as imagens trocam vidro por vidro e no versículo a janela se abre",
-  "abertura": "rosto atrás dos vidros; perto de 2 s os vidros trocam, começando pelo mais perto da luz",
-  "versao": 1
+ "solicitacao": {
+  "id": "dono 26/12/2026 20:58: Aprovado (DORES 29 com montagem sorteada, uma geracao de voz)",
+  "quando": "2026-12-26T23:58Z",
+  "tema_informado": false
  },
+ "episodio": "E67",
+ "nome": "DORES DA VIDA 29 — A MINHA GRAÇA TE BASTA",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
  "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "52033066494",
+ "pedido": "e67-l1",
+ "impressao": {
+  "roteiro": "61ca50277670e481bf02980b07e625081f58ef3261f6db4f7fb8b2d5da17e17e",
+  "voz": "1930926b0aa1d306b296ffc63592a2ae03aff7d86ddcd1eea10d688a14605aea",
+  "plano": "c32e06ec6dd3bafd2a17fc62e54bab382d7e77310a1d5fc72734b970a80b8102",
+  "capa": "b318c19ac8b8110a743eef4ec2418e6cab44d4e4515f9c101bcc323f470eb162"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "dores_luz": 14,
+  "commit": "1f502ef15ea0"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "52033066494",
+   "quando": "2026-12-27T00:57Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "52033066494",
+   "quando": "2026-12-27T00:57Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "52033066494",
+   "quando": "2026-12-27T00:57Z"
+  }
+ },
+ "quando": "2026-12-27T00:57Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
