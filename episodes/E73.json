@@ -1,0 +1,246 @@
+{
+ "id": "E73",
+ "number": 31,
+ "title_lines": [
+  "“Atire a",
+  "primeira pedra”:",
+  "e depois?"
+ ],
+ "reference": "João 8:7",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Que pedra você precisa\\Nsoltar? Comente."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "“Atire a primeira pedra”: você lembra o que Jesus disse depois?",
+  "resumo": "Jesus não aprovou o erro e não entregou a mulher às pedras. A conversa termina com um caminho novo: vai e não peques mais.",
+  "ponte": "Leia João 8:1-11 (ARA). Nas Bíblias, esse trecho costuma vir entre colchetes, porque falta em manuscritos antigos.",
+  "pergunta": "Que pedra você precisa soltar hoje?",
+  "chamada": "Compartilhe com quem conhece só o começo da frase.",
+  "hashtags": [
+   "#foradocontexto",
+   "#joao8",
+   "#palavradedeus",
+   "#biblia"
+  ],
+  "emoji": "🪨"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e73_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E73.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "João 8:7",
+  "texto": "Aquele que dentre vós estiver sem pecado seja o primeiro que lhe atire pedra.",
+  "traducao": "ARA"
+ },
+ "cover_style": "quadro",
+ "cover_quadro": {
+  "kicker": "FORA DO CONTEXTO · EPISÓDIO 31",
+  "big": [
+   "“ATIRE A",
+   "PRIMEIRA PEDRA”:",
+   "E DEPOIS?"
+  ],
+  "tagline": "O que o texto diz mesmo?"
+ },
+ "karaoke_color": "&H0066B3FF",
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Quem nunca pecou, atire a primeira pedra: você lembra do resto?",
+   "visual": {
+    "meaning": "frase popular",
+    "meaning_en": "frase popular",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Muita gente para aí. E usa a frase para encerrar a conversa.",
+   "visual": {
+    "meaning": "conversa encerrada",
+    "meaning_en": "conversa encerrada",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "João oito, versículo sete: Aquele que dentre vós estiver sem pecado seja o primeiro que lhe atire pedra.",
+   "visual": {
+    "meaning": "versículo",
+    "meaning_en": "versículo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Levaram a Jesus uma mulher acusada de adultério. O homem nem é citado.",
+   "visual": {
+    "meaning": "mulher acusada",
+    "meaning_en": "mulher acusada",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Era uma armadilha. Queriam um motivo para acusar Jesus.",
+   "visual": {
+    "meaning": "armadilha",
+    "meaning_en": "armadilha",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Jesus se inclinou e escreveu na terra com o dedo.",
+   "visual": {
+    "meaning": "Jesus escreve na terra",
+    "meaning_en": "Jesus escreve na terra",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Depois da resposta, eles saíram um por um, a começar pelos mais velhos.",
+   "visual": {
+    "meaning": "acusadores saem",
+    "meaning_en": "acusadores saem",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Ficaram só Jesus e a mulher. E ele não atirou pedra.",
+   "visual": {
+    "meaning": "Jesus e a mulher",
+    "meaning_en": "Jesus e a mulher",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Ele disse: Nem eu tampouco te condeno; vai e não peques mais.",
+   "visual": {
+    "meaning": "vai e não peques mais",
+    "meaning_en": "vai e não peques mais",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Jesus não chamou o erro de certo. E não a entregou às pedras.",
+   "visual": {
+    "meaning": "verdade e misericórdia",
+    "meaning_en": "verdade e misericórdia",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Então, a frase não pode servir para calar quem foi ferido.",
+   "visual": {
+    "meaning": "quem foi ferido",
+    "meaning_en": "quem foi ferido",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Que pedra você precisa soltar? E que caminho precisa mudar?",
+   "visual": {
+    "meaning": "soltar a pedra",
+    "meaning_en": "soltar a pedra",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "asr_pt_notation": true,
+ "audio_sha256": "PREENCHER",
+ "music_page": "https://mixkit.co/free-stock-music/a-blue-day/",
+ "music_inicio": 90.21
+}
