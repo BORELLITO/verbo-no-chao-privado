@@ -93,8 +93,9 @@ Próximo: FORA DO CONTEXTO 31 (horários: docs/14)
 | HISTÓRIAS DA BÍBLIA 12 | O BOM SAMARITANO | Lucas 10:25-37 | E69 |
 | HISTÓRIAS DA BÍBLIA 13 | JESUS ACALMA A TEMPESTADE | Marcos 4:35-41 | E70 |
 | HISTÓRIAS DA BÍBLIA 14 | A RESSURREIÇÃO DE LÁZARO | João 11:1-45 | E71 |
+| HISTÓRIAS DA BÍBLIA 15 | MOISÉS NO CESTO | Êxodo 1-2 | E72 |
 
-Próximo: HISTÓRIAS DA BÍBLIA 15 (horários: docs/14)
+Próximo: HISTÓRIAS DA BÍBLIA 16 (horários: docs/14)
 
 ## Padrão de nomes no Drive
 

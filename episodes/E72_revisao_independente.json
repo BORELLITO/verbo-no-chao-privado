@@ -1,0 +1,67 @@
+{
+ "episode": "E72",
+ "protocolo": "v2",
+ "roteiro_sha": "d366f53d583aa851",
+ "cenas_sha": {
+  "S01": "906acbc71f43",
+  "S02": "36a9c9f3ca4b",
+  "S03": "cac2cd1e9106",
+  "S04": "931091a307e3",
+  "S05": "9d4d378c0a8c",
+  "S06": "c7b8ec486376",
+  "S07": "4ad3631241d4",
+  "S08": "23b87830edef",
+  "S09": "5085e47862bc",
+  "S10": "2e54dc6f5b6b",
+  "S11": "52ab578dfeb4",
+  "S12": "9504bde3e32c"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Êxodo 2:10",
+  "texto": "Sendo o menino já grande, ela o trouxe à filha de Faraó, da qual passou ele a ser filho. Esta lhe chamou Moisés e disse: Porque das águas o tirei.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/ex/2"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S01",
+   "texto": "Para salvar o filho, uma mãe o colocou num cesto no rio.",
+   "conferida": true
+  },
+  {
+   "cena": "S02",
+   "texto": "O faraó tinha medo dos israelitas, que eram escravos no Egito.",
+   "conferida": true
+  },
+  {
+   "cena": "S03",
+   "texto": "Ele mandou lançar no Nilo todo menino hebreu que nascesse.",
+   "conferida": true
+  },
+  {
+   "cena": "S06",
+   "texto": "Pôs o menino dentro e deixou o cesto entre os juncos, à beira do rio.",
+   "conferida": true
+  },
+  {
+   "cena": "S08",
+   "texto": "A filha do faraó desceu ao rio, viu o cesto e mandou buscar.",
+   "conferida": true
+  },
+  {
+   "cena": "S10",
+   "texto": "A irmã ofereceu chamar uma ama. E chamou a mãe do menino.",
+   "conferida": true
+  },
+  {
+   "cena": "S11",
+   "texto": "A mãe foi paga para criar o filho. Depois, a princesa o adotou e lhe deu o nome: Moisés.",
+   "conferida": true
+  }
+ ],
+ "nota": "APROVADO sem ajuste obrigatorio; S06 e S10 (opcionais) aplicados com a redacao exata do revisor."
+}

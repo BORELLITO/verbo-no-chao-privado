@@ -1,0 +1,233 @@
+{
+ "id": "E72",
+ "number": 15,
+ "title_lines": [
+  "Moisés",
+  "no",
+  "cesto"
+ ],
+ "reference": "Êxodo 1-2",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Qual história você quer ver?\\NConte nos comentários."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "Para salvar o filho, uma mãe o colocou num cesto no rio.",
+  "resumo": "O faraó mandou matar os meninos hebreus. Uma mãe pôs o filho num cesto, e a filha do próprio faraó o salvou.",
+  "pergunta": "Qual história da Bíblia você quer ver aqui?",
+  "hashtags": [
+   "#historiasdabiblia",
+   "#moises",
+   "#exodo",
+   "#biblia"
+  ],
+  "emoji": "🧺",
+  "ponte": "A mãe ainda foi paga para criar o próprio filho.",
+  "chamada": "Compartilhe com alguém que gosta de ouvir a Bíblia contada."
+ },
+ "_instrucoes": "Motor historias_pintura. Nao autoriza publicacao.",
+ "selection": "contracts/e72_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E72.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Para salvar o filho, uma mãe o colocou num cesto no rio.",
+   "visual": {
+    "meaning": "Para salvar o filho, uma mãe o colocou n",
+    "meaning_en": "Para salvar o filho, uma mãe o colocou n",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "O faraó tinha medo dos israelitas, que eram escravos no Egito.",
+   "visual": {
+    "meaning": "O faraó tinha medo dos israelitas, que e",
+    "meaning_en": "O faraó tinha medo dos israelitas, que e",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Ele mandou lançar no Nilo todo menino hebreu que nascesse.",
+   "visual": {
+    "meaning": "Ele mandou lançar no Nilo todo menino he",
+    "meaning_en": "Ele mandou lançar no Nilo todo menino he",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "biblical_reference",
+   "text": "Uma mãe escondeu o seu bebê por três meses.",
+   "visual": {
+    "meaning": "Uma mãe escondeu o seu bebê por três mes",
+    "meaning_en": "Uma mãe escondeu o seu bebê por três mes",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "biblical_reference",
+   "text": "Depois, fez um cesto de junco, vedado com betume e piche.",
+   "visual": {
+    "meaning": "Depois, fez um cesto de junco, vedado co",
+    "meaning_en": "Depois, fez um cesto de junco, vedado co",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Pôs o menino dentro e deixou o cesto entre os juncos, à beira do rio.",
+   "visual": {
+    "meaning": "Pôs o menino dentro e deixou o cesto ent",
+    "meaning_en": "Pôs o menino dentro e deixou o cesto ent",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "A irmã dele ficou de longe, para ver o que ia acontecer.",
+   "visual": {
+    "meaning": "A irmã dele ficou de longe, para ver o q",
+    "meaning_en": "A irmã dele ficou de longe, para ver o q",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "A filha do faraó desceu ao rio, viu o cesto e mandou buscar.",
+   "visual": {
+    "meaning": "A filha do faraó desceu ao rio, viu o ce",
+    "meaning_en": "A filha do faraó desceu ao rio, viu o ce",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "reflection",
+   "text": "O menino chorava, e ela teve compaixão.",
+   "visual": {
+    "meaning": "O menino chorava, e ela teve compaixão.",
+    "meaning_en": "O menino chorava, e ela teve compaixão.",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "A irmã ofereceu chamar uma ama. E chamou a mãe do menino.",
+   "visual": {
+    "meaning": "A irmã ofereceu chamar uma ama. E chamou",
+    "meaning_en": "A irmã ofereceu chamar uma ama. E chamou",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "A mãe foi paga para criar o filho. Depois, a princesa o adotou e lhe deu o nome: Moisés.",
+   "visual": {
+    "meaning": "A mãe foi paga para criar o filho. Depoi",
+    "meaning_en": "A mãe foi paga para criar o filho. Depoi",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Qual história da Bíblia você quer ver aqui? Conta nos comentários e se inscreve no canal.",
+   "visual": {
+    "meaning": "Qual história da Bíblia você quer ver aq",
+    "meaning_en": "Qual história da Bíblia você quer ver aq",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "versiculo_chave": {
+  "ref": "Êxodo 2:10",
+  "traducao": "ARA"
+ },
+ "audio_sha256": "PREENCHER",
+ "music_page": "https://mixkit.co/free-stock-music/transcending/",
+ "music_inicio": 27.44
+}
