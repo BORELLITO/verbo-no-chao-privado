@@ -55,6 +55,7 @@ Código dos motores intocado (mesmos selos). Corrigido em volta deles:
 - Montagem e motor sorteados sumiam do registro depois da montagem: agora ficam; DORES 29 e 30 e HISTÓRIAS 12 a 15 restaurados.
 - Trilha que some no meio (queda acima de 14 dB) não entra mais no sorteio nem à mão (do próximo episódio em diante). Livres: FORA 1, DORES 2, HISTÓRIAS 1.
 - Drive: vários envios seguidos cancelavam o que esperava; agora uma fila por episódio, no Drive e na etapa guardar.
+- Capas (27/12): as 41 olhadas. HISTÓRIAS 5 trocada (dono, 10:16): a antiga mostrava pés e borrão; vídeo igual; volta: `vnc/hdb5-capa-4346ca132a`. Trocar só a capa no Drive: `vnc-drive.yml` com `so_capa=1` e `episodio` (depois do `upload_capa`), sem remontar nem depender do artefato do vídeo.
 Só anotado, porque muda imagem ou som (dono decide): o vídeo sai com cor BT.601 sem etiqueta (o celular pode mostrar os tons escuros um pouco diferentes do desenhado); som em mono, os efeitos perdem o lado esquerdo/direito.
 
 ## 6. Parado, sem urgência
