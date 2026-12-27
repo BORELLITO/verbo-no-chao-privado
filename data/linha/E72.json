@@ -1,12 +1,4 @@
 {
- "episodio": "E72",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "dono 27/12/2026 00:26: fazer ate o episodio 15 do Historias da Biblia, todos juntos (15)",
-  "quando": "2026-12-27T05:32Z",
-  "tema_informado": true
- },
- "motor": "historias_pintura",
  "cadastro": {
   "quadro": "HDB",
   "numero": 15,
@@ -18,18 +10,51 @@
   ],
   "familiaridade": "HIPÓTESE editorial, sem métrica"
  },
- "montagem": {
-  "nome": "teatro",
-  "ultimas": [
-   "retabulo",
-   "galeria",
-   "mergulho"
-  ],
-  "ideia": "cortina de veludo e cenários que sobem ou correm para o lado; a cortina fecha antes das viradas",
-  "abertura": "a cortina termina de abrir sobre a figura; perto de 2 s fecha e reabre em outra cena",
-  "versao": 1
+ "solicitacao": {
+  "id": "dono 27/12/2026 00:26: fazer ate o episodio 15 do Historias da Biblia, todos juntos (15)",
+  "quando": "2026-12-27T05:32Z",
+  "tema_informado": true
  },
+ "episodio": "E72",
+ "nome": "HISTÓRIAS DA BÍBLIA 15 — MOISÉS NO CESTO",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
  "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "52064465922",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "0078f670dbd4b7f979311aaec7cfae5a3ca8d14a6df7f1ce4206fb89e0f5244c",
+  "voz": "d2ddd9d9e2beca10b2423b3ef60d78da5cff8aab3440bb0c87a2a32d9640f089",
+  "plano": "b9e4319cf27267aebb4f7d52ea29b463fdc6b1b09c017f239b083b4760b45f56",
+  "capa": "ce16cc12b1b2289a85879e90b2a928f2bed588af313e4113498bff61bec3cd79"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "historias_pintura": 10,
+  "commit": "3a4e1523a82f"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "52064465922",
+   "quando": "2026-12-27T06:01Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "52064465922",
+   "quando": "2026-12-27T06:01Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "52064465922",
+   "quando": "2026-12-27T06:01Z"
+  }
+ },
+ "quando": "2026-12-27T06:01Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
