@@ -89,5 +89,26 @@ class Travas2712(unittest.TestCase):
         finally: os.chdir(aqui)
         self.assertIn("voz ja existe", b.getvalue()); self.assertIn("sem autorizacao do dono", b.getvalue())
 
+    # auditoria 360 (dono autorizou em 27/12 12:11)
+    def test_sem_revisao_biblica_nao_posta(self):
+        r = self.raiz("data", "episodes", "publicacao", "contracts", "assets/voice"); self.assertEqual(V.conteudo("E38", r), [])
+        self.muda(r / "episodes/E38.json", lambda d: d["scenes"][6].update(text="Outra frase.")); self.assertIn("roteiro mudou depois da revisao", " ".join(V.conteudo("E38", r)))
+        (r / "episodes/E39_revisao_independente.json").unlink(); self.assertIn("sem revisao biblica independente", " ".join(V.conteudo("E39", r)))
+
+    def test_video_fora_do_log_e_so_nomes_conhecidos_saem_do_pacote(self):
+        import io, zipfile
+        from tools import vnc_extrair_log as X
+        self.assertNotIn("VNC_MASTER_B64", (R / "agents/vnc_master_build.py").read_text(encoding="utf8"))
+        b = io.BytesIO()
+        with zipfile.ZipFile(b, "w") as z: z.writestr("master.mp4", "v"); z.writestr("../capa.jpg", "x"); z.writestr("intruso.sh", "x")
+        with tempfile.TemporaryDirectory() as d: self.assertEqual(X.do_zip(b.getvalue(), d), ["video.mp4"]); self.assertEqual([p.name for p in Path(d).iterdir()], ["video.mp4"])
+
+    def test_versoes_unicas_em_todo_workflow_em_uso(self):
+        import re
+        fixas = dict(l.split("==") for l in (R / "contracts/pip_versoes.txt").read_text(encoding="utf8").splitlines() if l and l[0] != "#"); self.assertGreaterEqual({k.lower() for k in fixas}, {"pillow", "rembg", "numpy", "playwright", "faster-whisper", "torch", "transformers"})
+        for w in ("arte", "linha", "tests", "drive", "media", "curate", "qa-lab", "voice"):
+            t = (R / f".github/workflows/vnc-{w}.yml").read_text(encoding="utf8"); self.assertIn("PIP_CONSTRAINT: ${{ github.workspace }}/contracts/pip_versoes.txt", t, w)
+            self.assertEqual(re.findall(r"pip install[^\n]*==", t), [], w)   # versao so no arquivo unico
+
 
 if __name__ == "__main__": unittest.main()

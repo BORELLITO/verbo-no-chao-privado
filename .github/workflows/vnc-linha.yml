@@ -45,6 +45,8 @@ permissions:
 concurrency:
   group: vnc-linha${{ inputs.etapa == 'guardar' && format('-guardar-{0}', inputs.episodio) || '' }}   # guardar varios aprovados seguidos: nenhum derruba o outro da espera
   cancel-in-progress: false
+env:
+  PIP_CONSTRAINT: ${{ github.workspace }}/contracts/pip_versoes.txt   # versoes unicas, medidas na montagem
 jobs:
   preparo:
     name: Preparo
@@ -64,7 +66,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m pip install --disable-pip-version-check "imageio-ffmpeg==0.6.0" "pillow==12.3.0" numpy
+      - run: python -m pip install --disable-pip-version-check imageio-ffmpeg pillow numpy
       - id: p
         env:
           EVENTO: ${{ github.event_name }}
@@ -122,7 +124,7 @@ jobs:
         with:
           path: ~/.cache/huggingface
           key: vnc-modelos-escuta-v1
-      - run: python -m pip install --disable-pip-version-check "imageio-ffmpeg==0.6.0" numpy faster-whisper
+      - run: python -m pip install --disable-pip-version-check imageio-ffmpeg numpy faster-whisper
       - uses: actions/download-artifact@v4
         with:
           name: arte-build
@@ -224,7 +226,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m pip install --disable-pip-version-check "pillow==12.3.0" numpy
+      - run: python -m pip install --disable-pip-version-check pillow numpy
       - env:
           TEMA: ${{ inputs.tema }}
           QUADRO: ${{ inputs.quadro }}

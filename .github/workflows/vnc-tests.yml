@@ -31,6 +31,8 @@ permissions:
 concurrency:
   group: vnc-tests-${{ github.event_name }}-${{ github.ref }}
   cancel-in-progress: true
+env:
+  PIP_CONSTRAINT: ${{ github.workspace }}/contracts/pip_versoes.txt   # versoes unicas, medidas na montagem
 jobs:
   tests:
     runs-on: ubuntu-24.04
@@ -42,6 +44,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m pip install --disable-pip-version-check pytest pillow numpy opencv-python-headless "imageio-ffmpeg==0.6.0" pyyaml playwright scipy
+      - run: python -m pip install --disable-pip-version-check pytest pillow numpy opencv-python-headless imageio-ffmpeg pyyaml playwright scipy
       - run: python -m pytest -q -p no:cacheprovider tests
       - run: python -m pytest -q -p no:cacheprovider series/historias-da-biblia

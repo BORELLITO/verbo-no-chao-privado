@@ -9,6 +9,8 @@ permissions:
 concurrency:
   group: vnc-qa-lab
   cancel-in-progress: false
+env:
+  PIP_CONSTRAINT: ${{ github.workspace }}/contracts/pip_versoes.txt   # versoes unicas, medidas na montagem
 jobs:
   lab:
     runs-on: ubuntu-24.04
@@ -25,7 +27,7 @@ jobs:
       - name: Visao (CLIP, CPU) - calibrar limiares
         if: steps.cfg.outputs.task == 'vision_calibrate'
         run: |
-          python -m pip install --disable-pip-version-check numpy pillow "imageio-ffmpeg==0.6.0"
+          python -m pip install --disable-pip-version-check numpy pillow imageio-ffmpeg
           python -m pip install --disable-pip-version-check torch --index-url https://download.pytorch.org/whl/cpu
           python -m pip install --disable-pip-version-check transformers
           python -m agents.vnc_qa_lab vision_calibrate
@@ -39,15 +41,15 @@ jobs:
       - name: Auditoria de audio E01..E08
         if: steps.cfg.outputs.task == 'audio_audit'
         run: |
-          python -m pip install --disable-pip-version-check "imageio-ffmpeg==0.6.0"
+          python -m pip install --disable-pip-version-check imageio-ffmpeg
           python -m agents.vnc_qa_lab audio_audit bf
       - name: Acervo (pinturas livres no Commons para escolher o plano)
         if: steps.cfg.outputs.task == 'acervo'
         run: |
-          python -m pip install --disable-pip-version-check "pillow==12.3.0"
+          python -m pip install --disable-pip-version-check pillow
           python tools/vnc_acervo.py run/qa.json
       - name: Trilha (mede ate 8 finalistas do quadro, sem baixar o acervo)
         if: steps.cfg.outputs.task == 'trilha'
         run: |
-          python -m pip install --disable-pip-version-check -q "pillow==12.3.0" "imageio-ffmpeg==0.6.0" numpy librosa
+          python -m pip install --disable-pip-version-check -q pillow imageio-ffmpeg numpy librosa
           python -u tools/vnc_trilha.py medir run/qa.json

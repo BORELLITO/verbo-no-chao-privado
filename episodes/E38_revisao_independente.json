@@ -1,0 +1,43 @@
+{
+ "episode": "E38",
+ "protocolo": "v2",
+ "roteiro_sha": "83fa657fa41cbf18",
+ "cenas_sha": {
+  "S01": "7fe8540176a9",
+  "S02": "cf747535281b",
+  "S03": "cdfec58b476e",
+  "S04": "aae8ac4f69a6",
+  "S05": "7d9885ed0f15",
+  "S06": "5544a4ecf1b3",
+  "S07": "1e01c1899e14",
+  "S08": "091dc3f89bbf",
+  "S09": "dd8cfa3d1616",
+  "S10": "22509e4be248",
+  "S11": "01aef7c0e703",
+  "S12": "9504bde3e32c"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Lucas 22:61",
+  "texto": "Então, voltando-se o Senhor, fixou os olhos em Pedro, e Pedro se lembrou da palavra do Senhor, como lhe dissera: Hoje, três vezes me negarás, antes de cantar o galo.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bible.com/pt/bible/1608/LUK.22.61.ARA",
+   "https://www.bibliaonline.com.br/ara/lc/22"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S01",
+   "texto": "Pedro disse que estava pronto pra morrer com Jesus.",
+   "conferida": true
+  },
+  {
+   "cena": "S07",
+   "texto": "Cerca de uma hora depois, um terceiro insistiu: Pedro também era galileu. Pedro disse que não entendia o que o homem dizia.",
+   "conferida": true
+  }
+ ],
+ "nota": "Revisao do TEXTO feita em 27/12/2026, com o video ja pronto e aprovado pelo dono; audio, imagens e legendas na tela nao foram vistos pelo revisor. S01 omite a prisao (v.33) sem distorcer. S07 correta mas incompleta: o v.59 afirma que Pedro estava com Jesus, 'porque tambem e galileu'; ajuste opcional, nao exige regravar. O versiculo veio da ferramenta em dois trechos, juntados pelo revisor."
+}

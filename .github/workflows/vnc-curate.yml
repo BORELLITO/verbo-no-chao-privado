@@ -12,6 +12,8 @@ permissions:
 concurrency:
   group: vnc-curate
   cancel-in-progress: false
+env:
+  PIP_CONSTRAINT: ${{ github.workspace }}/contracts/pip_versoes.txt   # versoes unicas, medidas na montagem
 jobs:
   curate:
     runs-on: ubuntu-24.04
@@ -21,7 +23,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m pip install --disable-pip-version-check pytest "imageio-ffmpeg==0.6.0" "pillow==12.3.0" numpy
+      - run: python -m pip install --disable-pip-version-check pytest imageio-ffmpeg pillow numpy
       - name: Visao local (CLIP, CPU, gratis)
         run: python -m pip install --disable-pip-version-check torch torchvision --index-url https://download.pytorch.org/whl/cpu && python -m pip install --disable-pip-version-check transformers
       - name: Config

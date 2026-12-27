@@ -22,9 +22,10 @@
 | Abertura | `tools/vnc_conferir.py` (`abertura`) | mede a mudança na tela no primeiro meio segundo e até 2,6 s; abaixo da referência, AVISO |
 | Capas | `vnc_cover_gate.py`, `vnc_cover_registry_v1.json` | sem repetição; capa dos motores: contraste, tamanho e semelhança medidos na imagem |
 | Guardar e trocar capa no Drive | `tools/vnc_linha.py guardar`, `agents/vnc_drive.py capa` | só o vídeo que o dono assistiu e aprovou, com texto, voz e plano iguais; só a capa que já está na hospedagem |
-| Postagem | `tools/vnc_postar.py` | liberação do dono, 1 por dia, ordem da grade, janela (40 min antes a 90 depois), vídeo aprovado, roteiro, voz e plano iguais aos do vídeo assistido (os 5 mais antigos da grade não têm esse registro), hospedagem do próprio episódio, capa igual à hospedada, convite na legenda, nunca repetir. Trava só se for usada: o `ensaio` é obrigatório antes de publicar pelo navegador |
+| Postagem | `tools/vnc_postar.py` | liberação do dono, 1 por dia, ordem da grade, janela (40 min antes a 90 depois), vídeo aprovado, revisão bíblica independente válida para o texto atual, roteiro, voz e plano iguais aos do vídeo assistido (os 5 mais antigos da grade não têm esse registro), hospedagem do próprio episódio, capa igual à hospedada, convite na legenda, nunca repetir. Trava só se for usada: o `ensaio` é obrigatório antes de publicar pelo navegador |
 | Numeração | `vnc_numeracao_v1.json` | dono só vê QUADRO + número + título |
 | Publicação pela API (fora de uso) | `liberado_pelo_dono=true`, `publicar_em` | sem a flag não publica/agenda/move; no Instagram atual, a espera inicial valida a janela, mas não é garantia de hora real: conferir publicação e permalink |
+| Versões das bibliotecas | `contracts/pip_versoes.txt`, `PIP_CONSTRAINT` | as que montaram os vídeos aprovados; trocar só com prévia comparada. A montagem imprime as reais (`VNC_VERSAO`) |
 | Workflows | todos | sem cron; `contents: read`, salvo os que gravam no main (voz, linha, arte, curadoria); timeout, concurrency, checkout por SHA, push sem force |
 
 ## Governança (vale para o Claude)

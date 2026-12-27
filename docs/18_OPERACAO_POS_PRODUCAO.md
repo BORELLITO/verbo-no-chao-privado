@@ -9,7 +9,7 @@ Vale a partir de 23/12/2026. Ordem única; a produção em si está em docs/09. 
 - Versão antiga que não se posta: subpasta `VERSÃO ANTIGA - NÃO POSTAR`. Nunca apagar nem sobrescrever o aprovado, salvo quando o dono aprova a troca daquele vídeo: aí o arquivo novo entra no lugar e o caminho de volta (run e `public_id` anteriores) fica em docs/01.
 
 ## 2. Hospedar (o artefato da montagem expira em 3 dias; fazer no mesmo dia)
-- Copiar a capa conferida para `publicacao/capas_arte/<EP>.jpg` (ela sai do log: `tools/vnc_extrair_log.py`).
+- Copiar a capa conferida para `publicacao/capas_arte/<EP>.jpg` (`tools/vnc_extrair_log.py <run>` baixa do artefato, válido por 3 dias).
 - `run/media.json`: {"mode":"upload","episodes":[..],"runs":{"<EP>":"<run arte>"},"artefato":"arte-build","nonce":..}
 - Depois, outro push: {"mode":"upload_capa","episodes":[..],"artefato":"arte-build","nonce":..}
 - Anotar os `public_id` do log em `publicacao/midia_v1.json`. Hospedar não é publicar.

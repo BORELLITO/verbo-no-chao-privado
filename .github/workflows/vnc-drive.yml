@@ -32,6 +32,8 @@ permissions:
 concurrency:
   group: vnc-drive-${{ github.event.inputs.episodio || github.run_id }}   # fila unica cancelava em silencio os envios em espera (27/12/2026)
   cancel-in-progress: false
+env:
+  PIP_CONSTRAINT: ${{ github.workspace }}/contracts/pip_versoes.txt   # versoes unicas, medidas na montagem
 jobs:
   drive:
     if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
@@ -67,7 +69,7 @@ jobs:
           ls -la art/build art/cover
       - name: Instalar dependencias
         run: |
-          python -m pip install --disable-pip-version-check "imageio-ffmpeg==0.6.0" "pillow==12.3.0" numpy opencv-python-headless
+          python -m pip install --disable-pip-version-check imageio-ffmpeg pillow numpy opencv-python-headless
           sudo apt-get update -qq && sudo apt-get install -y -qq rclone
       - name: Versao arte (artefato do vnc-arte + capa)
         if: ${{ github.event.inputs.arte_run_id != '' }}

@@ -31,7 +31,7 @@ Fim de cada vídeo: atualizar `01`, `EPISODIOS.md` (gerado), memória (regra nov
 
 ## Ferramentas que poupam tokens (07/12)
 - `tools/vnc_inicio.py`: painel de 1 comando no inicio (estado, gatilhos, pendencias, trilhas livres por quadro) e `--fim` no fechamento; substitui reler varios docs.
-- `tools/vnc_extrair_log.py <run_id>`: video, folha, capa, SRT e QA direto do log; evita escrever scripts ad hoc a cada episodio.
+- `tools/vnc_extrair_log.py <run_id>`: video, capa e SRT do artefato (3 dias); folha e QA do log; evita escrever scripts ad hoc a cada episodio.
 - `docs/09_RECEITA_UM_EPISODIO.md`: ordem unica com tempos; nao reconstruir o fluxo.
 - `python tools/vnc_inicio.py --tempo <UTC>`: mede minutos e rodadas de CI de uma producao (meta ~30 min, <= 2 selecoes).
 - Leitura de entrada: CLAUDE.md + 00 + 01 + 09 (~20 KB); `02`-`08` so sob demanda.

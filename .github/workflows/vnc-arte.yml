@@ -15,6 +15,8 @@ permissions:
 concurrency:
   group: vnc-arte${{ inputs.episodio && '-linha' || '' }}   # a linha nao derruba da fila uma montagem avulsa
   cancel-in-progress: false
+env:
+  PIP_CONSTRAINT: ${{ github.workspace }}/contracts/pip_versoes.txt   # versoes unicas, medidas na montagem
 jobs:
   build:
     runs-on: ubuntu-24.04
@@ -41,7 +43,7 @@ jobs:
       - name: So o motor do quadro, sem repeticao e sem montagem engessada
         if: ${{ steps.cfg.outputs.only != 'placas' && steps.cfg.outputs.only != 'capa' }}
         run: python -m motores.travas exigir "${{ steps.cfg.outputs.episode }}"
-      - run: python -m pip install --disable-pip-version-check "imageio-ffmpeg==0.6.0" "pillow==12.3.0" numpy opencv-python-headless faster-whisper
+      - run: python -m pip install --disable-pip-version-check imageio-ffmpeg pillow numpy opencv-python-headless faster-whisper
       - name: Motor independente do quadro (navegador e recorte)
         run: python -m pip install --disable-pip-version-check -q playwright "rembg[cpu]" scipy && google-chrome --version && python -m motores.travas check
       - run: python -m pip install --disable-pip-version-check -q torch --index-url https://download.pytorch.org/whl/cpu

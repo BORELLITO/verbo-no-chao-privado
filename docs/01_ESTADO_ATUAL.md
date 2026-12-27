@@ -63,9 +63,13 @@ Cada trava recebeu um caso errado de propósito, em cópia isolada. Fechadas as 
 Segunda revisão (27/12 10:47): o primeiro ataque contava qualquer erro como "barrado", sem olhar o motivo. Refeito exigindo o motivo certo; fechadas mais: dois vídeos no mesmo dia da grade, hospedagem de outro episódio, roteiro, voz ou plano mudado depois da aprovação, registro de post fora da grade, mesma pintura cadastrada duas vezes no plano, pintura repetida só vista depois de gastar a voz, licença de museu sem anotação, e entrada de voz pelo conector sem autorização ou por cima da aprovada. Testes: `tests/test_vnc_travas_2712.py`.
 O texto das instruções no claude.ai ainda diz "voz de HISTÓRIAS 5 a 10": trocar pelo docs/17 depende do dono.
 
+## Auditoria 360 (27/12, relatório privado do dono)
+Autorizado por ele às 12:11 e feito: parecer independente de HISTÓRIAS 4 registrado (texto APROVADO, Lucas 22:61 na ARA; o dossiê teológico dele segue ausente, vídeo anterior ao fluxo); postagem exige revisão válida; vídeo fora do log público (vem do artefato); versões das bibliotecas fixas em `contracts/pip_versoes.txt`. Repositório público: decisão do dono, sem problema.
+Falta do plano, sem autorização ainda: montagem esperar a suíte verde, plano B da postagem, repor trilhas, prévia do FORA na versão 11, desligar workflows antigos (depois de 14/01).
+
 ## 6. Parado, sem urgência
 - HISTÓRIA NO CHÃO EP02 (Davi e Golias, longo): piloto das cenas 1 e 2 entregue em 21/12, não aprovado (docs/10 e 11).
 - Limpeza do GitHub: PR #4 (o conteúdo já está no main) e ramos antigos sem uso. Fechar e apagar exige ok do dono.
-- HISTÓRIAS 4: o texto teve revisão interna, sem revisor independente; o canto do galo exige crédito na postagem (já nas legendas).
+- HISTÓRIAS 4: o canto do galo exige crédito na postagem (já nas legendas).
 - Diferenças antigas entre redes, só no ORANDO: Instagram sem o 4 e o 5; TikTok sem o 4.
 - Ideia (25/12, sem decisão do dono): o cartão final ocupa cerca de 7 s de tela preta em todo Short; encurtar pode ajudar a conclusão. Mexe na cauda travada de `vnc_endings`.

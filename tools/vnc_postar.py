@@ -52,6 +52,9 @@ def conteudo(ep, root=R):
         x = entry(ep, root); dono = f"vnc/{x['quadro']}{x['numero']}-".lower()
         if not (str(m["public_ids"].get(ep) or dono).startswith(dono) and m["capas"][ep].startswith(dono + "capa-")): e.append("video ou capa da hospedagem e de outro episodio")
         if not m["capas"][ep].endswith("-" + hashlib.sha256((root / f"publicacao/capas_arte/{ep}.jpg").read_bytes()).hexdigest()[:10]): e.append("a capa do repo nao e a da hospedagem: rodar upload_capa antes")
+    from agents.vnc_script_review import revisao_independente
+    ok, por = revisao_independente(ep, ler(root / f"episodes/{ep}.json"), root)
+    if not ok: e.append(f"sem revisao biblica independente valida: {por}")
     from tools.vnc_linha import impressao
     velha, nova = ler(root / f"data/linha/{ep}.json", {}).get("impressao"), impressao(ep, root)
     if velha and (mud := [k for k in ("roteiro", "voz", "plano") if velha.get(k) != nova[k]]): e.append(f"{', '.join(mud)} mudou depois do video aprovado: conferir antes de postar")

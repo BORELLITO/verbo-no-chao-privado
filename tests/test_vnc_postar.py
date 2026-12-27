@@ -11,7 +11,7 @@ class Postar(unittest.TestCase):
         for d in ("data", "episodes", "publicacao", "run"): (self.r / d).mkdir()
         for p in ("data/grade_atual.json", "publicacao/midia_v1.json"): shutil.copy(R / p, self.r / p)
         for d in ("data/linha", "publicacao/capas_arte"): shutil.copytree(R / d, self.r / d)
-        (self.r / "assets").mkdir(); (self.r / "contracts").symlink_to(R / "contracts"); (self.r / "assets/voice").symlink_to(R / "assets/voice")   # so leitura
+        (self.r / "assets").mkdir(); (self.r / "contracts").symlink_to(R / "contracts"); (self.r / "assets/voice").symlink_to(R / "assets/voice"); [shutil.copy(R / f"episodes/{x['id']}_revisao_independente.json", self.r / "episodes") for x in P.grade(R)["itens"]]   # so leitura
         g = P.grade(R); self.I = g["itens"]
         for x in self.I: x.pop("postado", None); shutil.copy(R / f"episodes/{x['id']}.json", self.r / "episodes")
         g.update(postagem_liberada_pelo_dono=False, meta_liberada_pelo_dono=False, via="", liberacao={"frase": None, "quando": None}); self.g = g; self.salva(); self.a = self.I[0]["id"]; self.h = dt.datetime.fromisoformat(self.I[0]["quando"])

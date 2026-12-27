@@ -10,6 +10,8 @@ permissions:
 concurrency:
   group: vnc-media
   cancel-in-progress: false
+env:
+  PIP_CONSTRAINT: ${{ github.workspace }}/contracts/pip_versoes.txt   # versoes unicas, medidas na montagem
 jobs:
   media:
     runs-on: ubuntu-24.04
