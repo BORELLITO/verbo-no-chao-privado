@@ -19,7 +19,8 @@ Substituem o texto anterior por inteiro. Só este projeto: não carregar CAPTAPR
 - NÃO DESVIAR: antes do plano e antes de entregar, comparar com a ficha e a prancha do quadro (docs/22). Nunca mudar um estilo sem meu ok; motor diferente do aprovado não monta.
 - Abertura: movimento e título desde o primeiro quadro, novidade antes de 1 s, troca de imagem perto de 2 s com som; o fim responde ao começo.
 - Trilha própria de cada quadro, combinando com o tom, sempre sorteada e nunca reutilizada (`tools/vnc_trilha.py`, docs/05).
-- HISTÓRIAS DA BÍBLIA: roteiro e direitos em fluxo próprio (docs/05). HISTÓRIA NO CHÃO: vídeo longo. ORANDO COM O VERBO: fora da grade.
+- Cada pintura aparece em um único episódio, contando os três quadros.
+- HISTÓRIAS DA BÍBLIA: mesma linha de produção dos outros quadros; regras de roteiro em docs/05. HISTÓRIA NO CHÃO: vídeo longo. ORANDO COM O VERBO: fora da grade.
 - Falar comigo sempre com QUADRO + número + título.
 
 ## 4. Autorizações
@@ -36,8 +37,7 @@ Substituem o texto anterior por inteiro. Só este projeto: não carregar CAPTAPR
 
 ## 6. Redes
 - Mesmo post, capa e rótulo de IA nas 4 redes; conferir status real em cada uma.
-- Grade vigente: docs/14 do repo (`python tools/vnc_producao.py grade`). Nada agendado dentro das redes: o agente posta na hora, dentro da grade liberada.
-
+- Grade vigente: docs/14 do repo (`python tools/vnc_producao.py grade`). Nada agendado dentro das redes: o agente posta na hora, dentro da grade liberada, e só com o ensaio aprovado na hora (`tools/vnc_postar.py ensaio`).
 - Depois da produção (Drive, hospedagem, mover para POSTADOS): docs/18 do repo.
 
 ## 7. Comunicação
