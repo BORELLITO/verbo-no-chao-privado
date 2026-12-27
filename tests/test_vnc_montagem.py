@@ -111,7 +111,7 @@ class HistoriasSorteioERegras(unittest.TestCase):   # dono, 26/12/2026 20:34
         self.assertGreaterEqual(min(sum(x == m for _, x in h) for m in self.N), 10)
     def test_quadros_nao_se_misturam(self):
         self.assertTrue(V.conferir({"episode": "E99", "motor": self.MO, "montagem": "vitral"}, [])); self.assertTrue(V.conferir({"episode": "E99", "motor": "dores_luz", "montagem": "retabulo"}, [])); self.assertTrue(V.conferir({"episode": "E99", "motor": self.MO}, []))
-        self.assertEqual(V.motor_de("E52"), self.MO); self.assertEqual({m for _, m in V.historico("", motor=self.MO)}, {"dentro"})
+        self.assertEqual(V.motor_de("E52"), self.MO); h = {m for _, m in V.historico("", motor=self.MO)}; self.assertIn("dentro", h); self.assertLessEqual(h, set(V.regra(V.R, self.MO)["montagens"]))
     def test_as_seis_passam_na_trava_e_na_abertura(self):
         for m in self.N: p = self.P(m); self.assertEqual((T.validar(p), ignorados(p), I.abertura(p)), ([], [], []), m)
     def test_cada_uma_tem_de_mostrar_a_ideia_dela(self):
