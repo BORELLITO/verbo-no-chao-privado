@@ -84,12 +84,12 @@
    "autor": "William Blake",
    "lic": "Public domain"
   },
-  "E74-grama": {
+  "E74-leitura": {
    "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L%27ombrelle_verte.jpg?width=3000",
-   "titulo": "A sombrinha verde",
-   "autor": "Berthe Morisot",
-   "lic": "CC0"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammersh%C3%B8i_-_Stue._Ida_sidder_og_l%C3%A6ser_-_1893.png?width=3000",
+   "titulo": "Sala, Ida sentada lendo (1893)",
+   "autor": "Vilhelm Hammershøi",
+   "lic": "Public domain"
   },
   "E74-oracao": {
    "fonte": "commons",
@@ -171,12 +171,20 @@
      0.7
     ],
     [
-     0.395,
-     0.88
+     0.4,
+     0.85
     ],
     [
-     0.13,
-     0.88
+     0.4,
+     0.94
+    ],
+    [
+     0.12,
+     0.94
+    ],
+    [
+     0.125,
+     0.85
     ],
     [
      0.145,
@@ -203,7 +211,7 @@
     0.28,
     0.45
    ],
-   "base_pessoa": 0.74,
+   "base_pessoa": 0.72,
    "gama": 0.95
   },
   "S01b": {
@@ -717,82 +725,72 @@
   },
   "S09": {
    "tipo": "paisagem",
-   "obra": "E74-grama",
+   "obra": "E74-leitura",
    "ponto": [
-    0.5685,
-    0.3725
+    0.4363,
+    0.4397
    ],
-   "larg": 1.9055555555555554,
+   "larg": 1.5687037037037037,
    "z0": 1.0,
    "z1": 1.06,
    "caixa": [
-    0.01,
+    0.005,
     0.01,
     0.99,
-    0.99
-   ],
-   "margem": [
-    0,
-    0.22,
-    0,
-    0
+    0.9
    ],
    "perto": [
     [
-     0.1481,
-     0.9947
+     0.1309,
+     0.9944
     ],
     [
-     0.2185,
-     0.8073
+     0.14,
+     0.7129
     ],
     [
-     0.2889,
-     0.7159
+     0.1309,
+     0.5963
     ],
     [
-     0.3241,
-     0.5559
+     0.1807,
+     0.5464
     ],
     [
-     0.3452,
-     0.4416
+     0.1672,
+     0.4632
     ],
     [
-     0.3452,
-     0.3274
+     0.2397,
+     0.4257
     ],
     [
-     0.412,
-     0.2725
+     0.3122,
+     0.4632
     ],
     [
-     0.4789,
-     0.3274
+     0.3122,
+     0.5464
     ],
     [
-     0.4719,
-     0.4645
+     0.3575,
+     0.6088
     ],
     [
-     0.5422,
-     0.6016
+     0.3666,
+     0.7129
     ],
     [
-     0.6478,
-     0.7159
+     0.4482,
+     0.8793
     ],
     [
-     0.7991,
-     0.853
-    ],
-    [
-     0.8448,
-     0.9947
+     0.5116,
+     0.9944
     ]
    ],
-   "gama": 0.95,
-   "recuo": 0.3,
+   "gama": 0.9,
+   "recuo": 0.35,
    "claro": [
     200,
     194,
