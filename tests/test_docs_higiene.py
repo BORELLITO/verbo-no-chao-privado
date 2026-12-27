@@ -57,7 +57,7 @@ def test_registro_de_trilhas_sem_conflito_e_completo():
         por_trilha.setdefault(str(m.get("id") or m.get("mixkit_id")), set()).add(m["episode"])
     assert {k: v for k, v in por_trilha.items() if len(v) > 1} == {}
     num = json.loads((ROOT / "contracts/vnc_numeracao_v1.json").read_text(encoding="utf8"))
-    com_trilha = {m["episode"] for m in reg["music_used"]}
+    com_trilha = {m["episode"] for m in reg["music_used"]} | {f.stem[4:] for f in ROOT.glob("contracts/som_E*.json")}   # do FORA 31 em diante a trilha e composta (som/)
     # so exige trilha de episodio que ja tem voz persistida (episodio em producao ainda nao escolheu musica: nao deixa o CI vermelho)
     faltando = [e["id"] for e in num["episodios"] if e["id"] not in com_trilha and (ROOT / "assets" / "voice" / f"{e['id']}.mp3").exists()]
     assert not faltando, faltando
