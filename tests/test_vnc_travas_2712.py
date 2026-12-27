@@ -37,11 +37,53 @@ class Travas2712(unittest.TestCase):
         c["music_page"] = ler("episodes/E71.json")["music_page"]; self.assertTrue([x for x in P.music_check("E72", c, R) if "nao e a registrada" in x])
 
     def test_capa_diferente_da_hospedada_nao_posta(self):
-        r = self.raiz("data", "episodes", "publicacao"); self.assertFalse([x for x in V.conteudo("E72", r) if "capa" in x])
+        r = self.raiz("data", "episodes", "publicacao", "contracts", "assets/voice"); self.assertFalse([x for x in V.conteudo("E72", r) if "capa" in x])
         (r / "publicacao/capas_arte/E72.jpg").write_bytes(b"outra"); self.assertTrue([x for x in V.conteudo("E72", r) if "capa do repo" in x])
 
     def test_painel_conta_so_trilha_que_serve(self):
         self.assertIn("T.serve(f)", (R / "tools/vnc_inicio.py").read_text(encoding="utf8")); self.assertFalse(TR.serve({"medida": {"nota": 100, "buraco_db": -30}}))
+
+    # segunda revisao: cada caso exige o MOTIVO certo, nao qualquer erro
+    def muda(self, f, mut): d = json.loads(f.read_text(encoding="utf8")); mut(d); f.write_text(json.dumps(d, ensure_ascii=False), encoding="utf8")
+
+    def test_montagem_isolada_das_outras_travas(self):
+        def e(m):
+            p = ler("contracts/arte_E72.json"); [c.pop(k, None) for c in p["cenas"].values() for k in ("cortina", "cenario")]
+            p.pop("montagem"); p.update({"montagem": m} if m else {}); return " ".join(T.comparar(p, T.anteriores(p, R)))
+        self.assertIn("obrigatoria e sorteada", e(None)); self.assertIn("sorte", e("galeria"))
+
+    def test_mesma_pintura_duas_vezes_e_museu_sem_licenca_vista(self):
+        p = ler("contracts/arte_E72.json"); k = next(iter(p["obras"])); p["obras"]["copia"] = dict(p["obras"][k]); self.assertIn("duas vezes no plano", " ".join(T.validar(p)))
+        p = ler("contracts/arte_E72.json"); p["episode"] = "E73"; p["obras"][k]["url"] = "https://museu.org/x.jpg"; self.assertIn("licenca_vista", " ".join(T.validar(p)))
+        p["obras"][k]["licenca_vista"] = "https://museu.org/x 27/12/2026"; self.assertNotIn("licenca_vista", " ".join(T.validar(p)))
+
+    def test_trilha_de_outro_quadro(self):
+        c = ler("episodes/E72.json"); b = ler("contracts/vnc_trilhas_v1.json")["faixas"]; c["music_page"] = TR.PAG % next(s for s, f in b.items() if f["quadro"] == "FORA")
+        self.assertIn("trilha e do quadro FORA", " ".join(P.trilha_do_quadro("E72", c, R)))
+
+    def test_um_video_por_dia_e_registro_so_da_grade(self):
+        import datetime as dt
+        r = self.raiz("data"); g = json.loads((r / "data/grade_atual.json").read_text(encoding="utf8"))["itens"]; ag = dt.datetime.fromisoformat(g[2]["quando"])
+        self.assertNotIn("mesmo dia", " ".join(V.vez(g[2]["id"], ag, r)))
+        self.muda(r / "data/grade_atual.json", lambda d: d["itens"][3].update(quando=d["itens"][2]["quando"][:10] + "T11:00:00-03:00"))
+        self.assertIn("mesmo dia", " ".join(V.vez(g[2]["id"], ag, r)))
+        with self.assertRaisesRegex(V.Trava, "fora da grade"): V.registrar("E72", "youtube", "publicado", "https://x", root=r)
+
+    def test_posta_so_o_que_foi_aprovado(self):
+        r = self.raiz("data", "episodes", "publicacao", "contracts", "assets/voice"); self.assertEqual([x for x in V.conteudo("E39", r)], [])
+        self.muda(r / "publicacao/midia_v1.json", lambda d: d["public_ids"].update(E40=d["public_ids"]["E39"])); self.assertIn("outro episodio", " ".join(V.conteudo("E40", r)))
+        self.muda(r / "episodes/E39.json", lambda d: d["scenes"][2].update(text="outro")); self.assertIn("roteiro mudou", " ".join(V.conteudo("E39", r)))
+
+    def test_entrada_da_voz_pelo_conector(self):
+        import contextlib, io, os
+        from agents import vnc_ingest_voice as I
+        r = self.raiz("contracts", "episodes"); (r / "assets/voice").mkdir(parents=True); v = r / "assets/voice/E72.mp3"; v.write_bytes(b"aprovada")
+        self.muda(r / "episodes/E72.json", lambda d: d.update(audio_sha256="PREENCHER")); aqui = os.getcwd(); b = io.StringIO(); os.chdir(r)
+        try:
+            with contextlib.redirect_stdout(b):
+                self.assertEqual(I.main("E72"), 5); v.unlink(); self.muda(r / "contracts/vnc_voice_v1.json", lambda d: d.update(historias_autorizadas=[])); self.assertEqual(I.main("E72"), 5)
+        finally: os.chdir(aqui)
+        self.assertIn("voz ja existe", b.getvalue()); self.assertIn("sem autorizacao do dono", b.getvalue())
 
 
 if __name__ == "__main__": unittest.main()

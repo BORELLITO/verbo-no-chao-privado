@@ -60,6 +60,7 @@ Só anotado, porque muda imagem ou som (dono decide): o vídeo sai com cor BT.60
 
 ## Revisão das travas e instruções (27/12 10:33, pedido do dono)
 Cada trava recebeu um caso errado de propósito, em cópia isolada. Fechadas as que deixavam passar: voz de HISTÓRIAS sem número autorizado passava na pré-voz; licença errada no plano só caía na montagem; trilha trocada depois do registro; capa do repo diferente da hospedada na hora de postar; painel contava trilha com buraco como livre. Nenhuma tinha causado erro: capas e trilhas conferidas nos 41, vídeo igual ao hospedado nos 19 da grade. Documentos vencidos corrigidos ou marcados como histórico (voz, API da Meta, agendamento, horários fixos, obra repetida). Limites que continuam: o navegador não tem trava própria (vale o `ensaio`); licença fora do Commons é à mão; a conferência do vídeo aceita 58 a 75 s, a de 62 a 72 s é feita na voz.
+Segunda revisão (27/12 10:47): o primeiro ataque contava qualquer erro como "barrado", sem olhar o motivo. Refeito exigindo o motivo certo; fechadas mais: dois vídeos no mesmo dia da grade, hospedagem de outro episódio, roteiro, voz ou plano mudado depois da aprovação, registro de post fora da grade, mesma pintura cadastrada duas vezes no plano, licença de museu sem anotação, e entrada de voz pelo conector sem autorização ou por cima da aprovada. Testes: `tests/test_vnc_travas_2712.py`.
 O texto das instruções no claude.ai ainda diz "voz de HISTÓRIAS 5 a 10": trocar pelo docs/17 depende do dono.
 
 ## 6. Parado, sem urgência

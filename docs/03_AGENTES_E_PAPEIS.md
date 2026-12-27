@@ -24,7 +24,7 @@ Skills do dono: `conselho-vnc` ("DECIDE:" / "DECIDE+:"), `hnc-produzir-episodio`
 - **Laboratório:** `vnc_qa_lab.py` (só leitura). Em `orchestrator/`, `engine/`, `qa/`, `rights/`, `editorial/`, `tools/`: base do motor e testes herdados; mantidos porque testes dependem.
 - `agents/e01_*` e `contracts/e01_*`: legado do E01, não usar como estado.
 
-## Workflows (`.github/workflows/`, todos sem cron, `contents: read`, timeout, concurrency, checkout por SHA)
+## Workflows (`.github/workflows/`, todos sem cron; `contents: read`, salvo voz, linha, arte e curadoria, que gravam no main; timeout, concurrency, checkout por SHA)
 `vnc-runflow` (gates→build→cover), `vnc-voice`, `vnc-ingest-voice`, `vnc-curate`, `vnc-drive` (auto após Runflow), `vnc-drive-organizar`, `vnc-media`, `vnc-instagram` (único com IG_TOKEN), `vnc-facebook`, `vnc-orando`, `vnc-overlays`, `vnc-qa-lab`, `vnc-tests`. Cada um é disparado por mudança no seu `run/<nome>.json`.
 
 `vnc-instagram` e `vnc-facebook`: fora de uso desde 25/12 (chave inválida); a postagem é pelo Chrome do dono, docs/23.

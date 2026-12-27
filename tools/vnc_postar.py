@@ -48,7 +48,13 @@ def conteudo(ep, root=R):
     if not m["capas"].get(ep) or not (root / f"publicacao/capas_arte/{ep}.jpg").exists(): e.append("capa fora da hospedagem ou do repo")
     else:
         import hashlib
+        from agents.vnc_naming import entry
+        x = entry(ep, root); dono = f"vnc/{x['quadro']}{x['numero']}-".lower()
+        if not (str(m["public_ids"].get(ep) or dono).startswith(dono) and m["capas"][ep].startswith(dono + "capa-")): e.append("video ou capa da hospedagem e de outro episodio")
         if not m["capas"][ep].endswith("-" + hashlib.sha256((root / f"publicacao/capas_arte/{ep}.jpg").read_bytes()).hexdigest()[:10]): e.append("a capa do repo nao e a da hospedagem: rodar upload_capa antes")
+    from tools.vnc_linha import impressao
+    velha, nova = ler(root / f"data/linha/{ep}.json", {}).get("impressao"), impressao(ep, root)
+    if velha and (mud := [k for k in ("roteiro", "voz", "plano") if velha.get(k) != nova[k]]): e.append(f"{', '.join(mud)} mudou depois do video aprovado: conferir antes de postar")
     if ep not in SEM_CONVITE and (ler(root / f"episodes/{ep}.json").get("posting") or {}).get("convite_redes") is not True: e.append("legenda sem o convite para seguir as outras redes (posting.convite_redes: true)")
     t = textos(ep, root)
     if len(t["youtube"]["titulo"]) > 100: e.append("titulo do YouTube passa de 100 caracteres")
@@ -63,6 +69,8 @@ def vez(ep, agora, root=R):
     """Falhas de ordem, horario e repeticao."""
     g, post, e = grade(root), feitos(root), []; x = next((i for i in g["itens"] if i["id"] == ep), None)
     if not x: return ["fora da grade"]
+    mesmo = [f"{i['quadro']} {i['numero']}" for i in g["itens"] if i["id"] != ep and i["quando"][:10] == x["quando"][:10]]
+    if mesmo: e.append(f"grade com dois videos no mesmo dia (tambem {', '.join(mesmo)}): e 1 por dia")
     if completo(ep, post): return ["ja publicado nas 4 redes: nao repetir"]
     p = proximo(g, post)
     if p["id"] != ep: e.append(f"fora de ordem: antes vem {p['quadro']} {p['numero']}")
@@ -109,6 +117,7 @@ def armar(ep, agora, root=R):
 def registrar(ep, rede, estado, link=None, root=R, agora=None):
     if rede not in REDES or estado not in ESTADOS: raise Trava(f"rede {REDES}, estado {ESTADOS}")
     if liberacao(grade(root)): raise Trava("BLOQUEADO: sem liberacao nao existe postagem para registrar")
+    if not any(x["id"] == ep for x in grade(root)["itens"]): raise Trava("fora da grade: so entra com liberacao nova do dono, e antes na grade")
     if estado == "publicado" and not str(link or "").startswith("https://"): raise Trava("publicado exige o link conferido")
     d = feitos(root); d.setdefault(ep, {})
     if d[ep].get(rede, {}).get("estado") == "publicado" and d[ep][rede].get("link") != link: raise Trava("ja publicado com outro link: possivel duplicidade, conferir o perfil")

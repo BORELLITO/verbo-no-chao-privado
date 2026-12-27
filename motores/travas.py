@@ -49,6 +49,9 @@ def validar(p):
     for k, v in ob.items():
         if not v.get("url") or not v.get("lic"): e.append(f"obra sem url/licenca: {k}")
         elif not re.match(LIVRE, str(v["lic"])): e.append(f"obra {k} com licenca '{v['lic']}': so dominio publico ou CC0")
+        if "Special:FilePath/" not in str(v.get("url")) and int(re.sub(r"\D", "", str(p.get("episode") or "0")) or 0) >= 73 and not v.get("licenca_vista"): e.append(f"obra {k}: fora do link do Commons a montagem nao confere a licenca; abrir a pagina do museu e anotar licenca_vista (endereco e data)")
+    for u in {v.get("url") for v in ob.values() if v.get("url")} if len(p.get("cenas", {})) >= 6 else ():   # so episodio inteiro; o exemplo curto do motor reusa a obra
+        if len(ks := [k for k, v in ob.items() if v.get("url") == u]) > 1: e.append(f"mesma pintura cadastrada duas vezes no plano: {', '.join(ks)}")
     if len(p.get("cenas", {})) >= 6 and (p.get("capa") or {}).get("top") not in ob: e.append("capa.top obrigatoria (uma obra do plano): sem ela o video monta e a capa quebra no fim")
     us = {}
     for s, c in p.get("cenas", {}).items():
