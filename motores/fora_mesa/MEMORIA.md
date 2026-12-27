@@ -42,3 +42,4 @@
 - v9 (2026-12-26): Seis montagens no mesmo estilo (mesa, julgamento, quebra-cabeca, mural, uma pintura so, dossie), sempre sorteadas; a mesa continua igual
 - v10 (2026-12-26): Acabamento: nas montagens de folhas a foto ja vem colada na pagina (no Dossie ela passava por cima da logo)
 - v11 (2026-12-26): Quebra-cabeca: a foto da abertura volta a chegar em pedacos (regressao da v10)
+- Teste do FORA 30 inteiro em quebra-cabeça (27/12, autorizado pelo dono às 12:56, só para assistir; NÃO é aprovação e não troca o FORA 30): primeira montagem completa da v11. Lições de plano para as montagens de papel sobre papel: toda `caneta` leva `sai` 0,1 s antes da cena seguinte, senão as pontas do risco sobram para fora do papel novo por meio segundo; o último risco ou tira entra 0,5 s ou mais antes de a folha seguinte cobrir; na `quebra`, pôr uma `tira` com a referência enquanto a voz a diz, senão a folha fica vazia por 2,5 s. Plano: `prototipos/fora_30_quebracabeca_teste.json`.
