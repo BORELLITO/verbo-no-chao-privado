@@ -12,54 +12,19 @@
   "virada": "COM FESTA e COM DESCANSO são riscados; no fim a frase é completada pelo versículo"
  },
  "estacoes": {
-  "A": [
-   0,
-   0
-  ],
-  "B": [
-   1,
-   0
-  ],
-  "C": [
-   2,
-   0
-  ],
-  "D": [
-   2,
-   1
-  ],
-  "E": [
-   1,
-   1
-  ],
-  "F": [
-   0,
-   1
-  ],
-  "G": [
-   0,
-   2
-  ],
-  "H": [
-   1,
-   2
-  ],
-  "I": [
-   2,
-   2
-  ],
-  "J": [
-   2,
-   3
-  ],
-  "K": [
-   1,
-   3
-  ],
-  "L": [
-   0,
-   3
-  ]
+  "A": {},
+  "B": {},
+  "C": {},
+  "D": {},
+  "E": {},
+  "F": {},
+  "G": {},
+  "H": {},
+  "I": {},
+  "J": {},
+  "K": {},
+  "L": {},
+  "Z": {}
  },
  "capa": {
   "top": "E66-pao"
@@ -247,14 +212,17 @@
       "x": 540,
       "y": 820,
       "z": 1.0,
-      "dur": 0.75
-     },
+      "dur": 0.8
+     }
+    ],
+    "vai": [
      {
       "em": "S01:como-0.3",
-      "x": 540,
-      "y": 820,
-      "z": 1.04,
-      "dur": 3.0
+      "estacao": "Z",
+      "zoom": [
+       1,
+       1.05
+      ]
      }
     ]
    },
@@ -268,7 +236,7 @@
      "rot": -1.0,
      "em": "S01",
      "de": "esq",
-     "sai": "S01:como-0.3"
+     "pedacos": true
     },
     {
      "e": "tira",
@@ -278,7 +246,6 @@
      "em": "S01-0.5",
      "rot": -1.2,
      "fs": 86,
-     "sai": "S01:como-0.25",
      "x": 29
     },
     {
@@ -289,7 +256,6 @@
      "em": "S01-0.5",
      "rot": 1.2,
      "fs": 86,
-     "sai": "S01:como-0.20",
      "x": 44
     },
     {
@@ -302,7 +268,6 @@
      "fs": 86,
      "cor": "laranja",
      "de": "dir",
-     "sai": "S01:como-0.12",
      "som": 1.8,
      "x": 28
     },
@@ -313,9 +278,9 @@
      "y": 396,
      "w": 780,
      "rot": 1.2,
-     "em": "S01:como-0.3",
+     "em": "S01",
      "de": "dir",
-     "som": 2.6
+     "estacao": "Z"
     },
     {
      "e": "tira",
@@ -326,7 +291,8 @@
      "rot": 1.3,
      "fs": 90,
      "de": "esq",
-     "x": 127
+     "x": 127,
+     "estacao": "Z"
     },
     {
      "e": "tira",
@@ -338,14 +304,17 @@
      "fs": 94,
      "cor": "laranja",
      "de": "esq",
-     "x": 143
+     "x": 143,
+     "estacao": "Z"
     },
     {
      "e": "caneta",
      "forma": "circulo",
      "alvo": "a4",
      "em": "S01:termina+0.35",
-     "dur": 0.35
+     "dur": 0.35,
+     "estacao": "Z",
+     "sai": "S02-0.1"
     }
    ]
   },
@@ -396,15 +365,17 @@
      "e": "caneta",
      "forma": "risco",
      "alvo": "b1",
-     "em": "S02:quiser-0.2",
-     "dur": 0.3
+     "em": "S02:quiser-0.6",
+     "dur": 0.3,
+     "sai": "S03-0.1"
     },
     {
      "e": "caneta",
      "forma": "risco",
      "alvo": "b2",
-     "em": "S02:quiser+0.05",
-     "dur": 0.3
+     "em": "S02:quiser-0.3",
+     "dur": 0.3,
+     "sai": "S03-0.1"
     }
    ]
   },
@@ -419,11 +390,10 @@
    },
    "elementos": [
     {
-     "e": "pagina",
+     "e": "quebra",
      "cena": "S03",
      "apos": 4,
      "ref": "MATEUS 4:4",
-     "ref_em": "S03:versículo",
      "linhas": [
       4,
       3,
@@ -437,11 +407,23 @@
       16
      ],
      "marca_em": "S03:toda-0.4",
-     "y": 336,
-     "alt": 900,
-     "fs": 74,
-     "em": "S03-0.4",
-     "de": "cima"
+     "y": 350,
+     "alt": 860,
+     "fs": 76,
+     "em": "S03-0.4"
+    },
+    {
+     "e": "tira",
+     "id": "c1",
+     "texto": "MATEUS 4:4",
+     "y": 640,
+     "em": "S03:quatro-0.3",
+     "rot": -1.2,
+     "fs": 100,
+     "cor": "laranja",
+     "de": "esq",
+     "x": 150,
+     "sai": "S03:não-0.35"
     }
    ]
   },
@@ -493,7 +475,8 @@
      "forma": "sublinhado",
      "alvo": "d2",
      "em": "S04:jejum",
-     "dur": 0.4
+     "dur": 0.4,
+     "sai": "S05-0.1"
     }
    ]
   },
@@ -680,7 +663,8 @@
      "forma": "sublinhado",
      "alvo": "h2",
      "em": "S08:dia+0.7",
-     "dur": 0.4
+     "dur": 0.4,
+     "sai": "S09-0.1"
     }
    ]
   },
@@ -719,15 +703,16 @@
      "e": "caneta",
      "forma": "risco",
      "alvo": "i1",
-     "em": "S09:comida+0.2",
-     "dur": 0.4
+     "em": "S09:comida-0.05",
+     "dur": 0.3,
+     "sai": "S10-0.1"
     },
     {
      "e": "tira",
      "id": "i2",
      "texto": "A QUEM TEM FOME",
      "y": 990,
-     "em": "S09:quem-0.2",
+     "em": "S09:comida+0.2",
      "rot": 1.2,
      "fs": 73,
      "de": "esq",
@@ -783,8 +768,9 @@
      "e": "caneta",
      "forma": "circulo",
      "alvo": "j2",
-     "em": "S10:multidão-0.1",
-     "dur": 0.4
+     "em": "S10:pão+0.05",
+     "dur": 0.35,
+     "sai": "S11-0.1"
     }
    ]
   },
@@ -882,5 +868,6 @@
     }
    ]
   }
- }
+ },
+ "montagem": "quebracabeca"
 }
