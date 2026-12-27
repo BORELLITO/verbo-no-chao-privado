@@ -1,0 +1,233 @@
+{
+ "id": "E71",
+ "number": 14,
+ "title_lines": [
+  "A ressurreição",
+  "de",
+  "Lázaro"
+ ],
+ "reference": "João 11:1-45",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Qual história você quer ver?\\NConte nos comentários."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "Lázaro já estava no túmulo havia quatro dias.",
+  "resumo": "Lázaro, irmão de Marta e Maria, estava no túmulo havia quatro dias quando Jesus chegou a Betânia.",
+  "pergunta": "Qual história da Bíblia você quer ver aqui?",
+  "hashtags": [
+   "#historiasdabiblia",
+   "#lazaro",
+   "#jesus",
+   "#biblia"
+  ],
+  "emoji": "🕊️",
+  "ponte": "Antes de chamar Lázaro, Jesus chorou.",
+  "chamada": "Compartilhe com alguém que gosta de ouvir a Bíblia contada."
+ },
+ "_instrucoes": "Motor historias_pintura. Nao autoriza publicacao.",
+ "selection": "contracts/e71_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E71.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Lázaro já estava no túmulo havia quatro dias.",
+   "visual": {
+    "meaning": "Lázaro já estava no túmulo havia quatro ",
+    "meaning_en": "Lázaro já estava no túmulo havia quatro ",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Ele era irmão de Marta e Maria, e Jesus amava os três.",
+   "visual": {
+    "meaning": "Ele era irmão de Marta e Maria, e Jesus ",
+    "meaning_en": "Ele era irmão de Marta e Maria, e Jesus ",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Quando Lázaro adoeceu, as irmãs mandaram avisar Jesus.",
+   "visual": {
+    "meaning": "Quando Lázaro adoeceu, as irmãs mandaram",
+    "meaning_en": "Quando Lázaro adoeceu, as irmãs mandaram",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "biblical_reference",
+   "text": "Jesus disse que aquilo era para a glória de Deus, e ainda ficou dois dias onde estava.",
+   "visual": {
+    "meaning": "Jesus disse que aquilo era para a glória",
+    "meaning_en": "Jesus disse que aquilo era para a glória",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "biblical_reference",
+   "text": "Quando Jesus chegou perto de Betânia, Marta disse: se estivesses aqui, meu irmão não teria morrido.",
+   "visual": {
+    "meaning": "Quando Jesus chegou perto de Betânia, Ma",
+    "meaning_en": "Quando Jesus chegou perto de Betânia, Ma",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Jesus respondeu: eu sou a ressurreição e a vida.",
+   "visual": {
+    "meaning": "Jesus respondeu: eu sou a ressurreição e",
+    "meaning_en": "Jesus respondeu: eu sou a ressurreição e",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Maria veio chorando. E Jesus chorou também.",
+   "visual": {
+    "meaning": "Maria veio chorando. E Jesus chorou tamb",
+    "meaning_en": "Maria veio chorando. E Jesus chorou tamb",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "O túmulo era uma gruta. Jesus mandou tirar a pedra.",
+   "visual": {
+    "meaning": "O túmulo era uma gruta. Jesus mandou tir",
+    "meaning_en": "O túmulo era uma gruta. Jesus mandou tir",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "reflection",
+   "text": "Agradeceu ao Pai e clamou em alta voz: Lázaro, vem para fora.",
+   "visual": {
+    "meaning": "Agradeceu ao Pai e clamou em alta voz: L",
+    "meaning_en": "Agradeceu ao Pai e clamou em alta voz: L",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "E ele saiu, com faixas nas mãos e nos pés, e um lenço no rosto.",
+   "visual": {
+    "meaning": "E ele saiu, com faixas nas mãos e nos pé",
+    "meaning_en": "E ele saiu, com faixas nas mãos e nos pé",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Jesus disse: desatem as faixas e deixem ele ir. Muitos que viram isso creram em Jesus.",
+   "visual": {
+    "meaning": "Jesus disse: desatem as faixas e deixem ",
+    "meaning_en": "Jesus disse: desatem as faixas e deixem ",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Qual história da Bíblia você quer ver aqui? Conta nos comentários e se inscreve no canal.",
+   "visual": {
+    "meaning": "Qual história da Bíblia você quer ver aq",
+    "meaning_en": "Qual história da Bíblia você quer ver aq",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "versiculo_chave": {
+  "ref": "João 11:43",
+  "traducao": "ARA"
+ },
+ "audio_sha256": "PREENCHER",
+ "music_page": "https://mixkit.co/free-stock-music/epical-drums-03/",
+ "music_inicio": 73.79
+}

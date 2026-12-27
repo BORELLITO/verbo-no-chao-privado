@@ -1,0 +1,62 @@
+{
+ "episode": "E71",
+ "protocolo": "v2",
+ "roteiro_sha": "f4045fff6bef3aa1",
+ "cenas_sha": {
+  "S01": "6d7fa8dd5ff4",
+  "S02": "d60f0d5f2fcc",
+  "S03": "4adf2cc86be6",
+  "S04": "b750403e4bc3",
+  "S05": "d639ff8d2edc",
+  "S06": "6921afd744d8",
+  "S07": "c98e5a8577a5",
+  "S08": "a367742c6b3e",
+  "S09": "e055defc6c92",
+  "S10": "18bf4a170a87",
+  "S11": "c6cb6d2a5b3c",
+  "S12": "9504bde3e32c"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "João 11:43",
+  "texto": "E, tendo dito isto, clamou em alta voz: Lázaro, vem para fora!",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/jo/11"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S04",
+   "texto": "Jesus disse que aquilo era para a glória de Deus, e ainda ficou dois dias onde estava.",
+   "conferida": true
+  },
+  {
+   "cena": "S05",
+   "texto": "Quando Jesus chegou perto de Betânia, Marta disse: se estivesses aqui, meu irmão não teria morrido.",
+   "conferida": true
+  },
+  {
+   "cena": "S07",
+   "texto": "Maria veio chorando. E Jesus chorou também.",
+   "conferida": true
+  },
+  {
+   "cena": "S09",
+   "texto": "Agradeceu ao Pai e clamou em alta voz: Lázaro, vem para fora.",
+   "conferida": true
+  },
+  {
+   "cena": "S10",
+   "texto": "E ele saiu, com faixas nas mãos e nos pés, e um lenço no rosto.",
+   "conferida": true
+  },
+  {
+   "cena": "S11",
+   "texto": "Jesus disse: desatem as faixas e deixem ele ir. Muitos que viram isso creram em Jesus.",
+   "conferida": true
+  }
+ ],
+ "nota": "APROVADO_COM_AJUSTES; S05 e S11 (obrigatorios) e S04 (opcional, Joao 11:4 confirmado na fonte) aplicados com a redacao exata do revisor. Montagem teatro descartada por ser historia de luto."
+}

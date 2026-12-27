@@ -1,0 +1,39 @@
+{
+ "episodio": "E71",
+ "estado": "EM_CRIACAO",
+ "solicitacao": {
+  "id": "dono 27/12/2026 00:26: fazer ate o episodio 15 do Historias da Biblia, todos juntos (14)",
+  "quando": "2026-12-27T04:54Z",
+  "tema_informado": true
+ },
+ "motor": "historias_pintura",
+ "cadastro": {
+  "quadro": "HDB",
+  "numero": 14,
+  "titulo": "A RESSURREIÇÃO DE LÁZARO",
+  "referencia": "João 11:1-45",
+  "nota": "tema pedido pelo dono",
+  "atmosferas": [
+   "solenidade"
+  ],
+  "familiaridade": "HIPÓTESE"
+ },
+ "montagem": {
+  "nome": "retabulo",
+  "ultimas": [
+   "galeria",
+   "mergulho",
+   "dentro"
+  ],
+  "ideia": "um altar de três painéis: um lado, o outro lado e uma porta dourada no meio, que só se abre na virada; no fim, os três juntos",
+  "abertura": "figura no painel de um lado; perto de 2 s a câmera passa pela porta fechada e chega ao outro lado",
+  "versao": 1,
+  "ressorteio": {
+   "saiu": "teatro",
+   "motivo": "luto: cortina e cenario de teatro soam encenados numa historia de morte e choro (regra de motores/historias_pintura/INSTRUCOES.md); mesmo sorteio repetido sem o teatro, 27/12/2026"
+  }
+ },
+ "tentativas": 0,
+ "dono_aprovou": false,
+ "historico": []
+}
