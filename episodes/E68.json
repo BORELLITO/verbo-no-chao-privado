@@ -15,7 +15,7 @@
  "posting": {
   "convite_redes": true,
   "hook": "Você ainda chora por alguém que partiu?",
-  "resumo": "Apocalipse não esconde as lágrimas. Diz que, quando Deus fizer novas todas as coisas, ele mesmo vai enxugar cada uma.",
+  "resumo": "Apocalipse não esconde as lágrimas. Diz que, quando Deus fizer novas todas as coisas, ele mesmo vai enxugar cada lágrima do seu povo.",
   "ponte": "Leia Apocalipse 21:3-5 e Salmo 34:18 (ARA).",
   "pergunta": "De quem você sente saudade hoje?",
   "chamada": "Compartilhe com quem precisa ouvir isso.",
@@ -65,7 +65,7 @@
   {
    "id": "S02",
    "block": "connection",
-   "text": "A casa ficou quieta, e a saudade chega sem avisar.",
+   "text": "A casa ficou quieta, e a saudade não avisa.",
    "visual": {
     "meaning": "casa vazia",
     "meaning_en": "casa vazia",
@@ -110,7 +110,7 @@
   {
    "id": "S05",
    "block": "reflection",
-   "text": "Por isso, ainda existe luto. E chorar não é falta de esperança.",
+   "text": "Por isso, ainda há luto. Chorar não é falta de esperança.",
    "visual": {
     "meaning": "luto permitido",
     "meaning_en": "luto permitido",
@@ -125,7 +125,7 @@
   {
    "id": "S06",
    "block": "reflection",
-   "text": "O texto não esconde as lágrimas. Diz que o próprio Deus vai enxugar.",
+   "text": "O texto não esconde as lágrimas: o próprio Deus vai enxugar.",
    "visual": {
     "meaning": "Deus enxuga",
     "meaning_en": "Deus enxuga",
@@ -140,7 +140,7 @@
   {
    "id": "S07",
    "block": "application",
-   "text": "Antes disso, João ouve que Deus vai morar com o seu povo.",
+   "text": "No versículo anterior, João ouve: Deus vai morar com seu povo.",
    "visual": {
     "meaning": "João ouve",
     "meaning_en": "João ouve",
@@ -185,7 +185,7 @@
   {
    "id": "S10",
    "block": "application",
-   "text": "Senhor, tu conheces o meu choro. Me dá força para hoje.",
+   "text": "Senhor, tu vês o meu choro. Me dá força hoje.",
    "visual": {
     "meaning": "oração",
     "meaning_en": "oração",
@@ -215,7 +215,7 @@
   {
    "id": "S12",
    "block": "conclusion",
-   "text": "A saudade pode ficar. Mas o choro não é para sempre.",
+   "text": "A saudade pode ficar. Mas Deus promete: o choro não é para sempre.",
    "visual": {
     "meaning": "esperança",
     "meaning_en": "esperança",
@@ -228,7 +228,7 @@
    }
   }
  ],
- "audio_sha256": "PREENCHER",
  "music_page": "https://mixkit.co/free-stock-music/lullaby-night/",
- "music_inicio": 8.0
+ "music_inicio": 8.0,
+ "audio_sha256": "PREENCHER"
 }
