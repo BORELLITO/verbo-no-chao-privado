@@ -1,10 +1,14 @@
 {
- "episodio": "E74",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "dono, 27/12 14:43 e 19:10",
-  "quando": "2026-12-27T22:11Z",
-  "tema_informado": true
+ "montagem": {
+  "nome": "porta",
+  "ultimas": [
+   "costas",
+   "vitral",
+   "cenas"
+  ],
+  "ideia": "alguém diante de uma porta fechada; ela se abre, a câmera atravessa e, no fim, volta e a pessoa vê o que há do outro lado",
+  "abertura": "um fio de ouro na fresta; perto de 2 s a porta se abre",
+  "versao": 1
  },
  "motor": "dores_luz",
  "cadastro": {
@@ -18,18 +22,51 @@
   ],
   "familiaridade": "HIPÓTESE editorial, sem métrica"
  },
- "montagem": {
-  "nome": "porta",
-  "ultimas": [
-   "costas",
-   "vitral",
-   "cenas"
-  ],
-  "ideia": "alguém diante de uma porta fechada; ela se abre, a câmera atravessa e, no fim, volta e a pessoa vê o que há do outro lado",
-  "abertura": "um fio de ouro na fresta; perto de 2 s a porta se abre",
-  "versao": 1
+ "solicitacao": {
+  "id": "dono, 27/12 14:43 e 19:10",
+  "quando": "2026-12-27T22:11Z",
+  "tema_informado": true
  },
+ "episodio": "E74",
+ "nome": "DORES DA VIDA 31 — QUANDO PASSARES PELAS ÁGUAS",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
  "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "52182825496",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "2111c06cb413ae97ebb10dd38d3d7c27f2de439c5fdfe0171ccbd82ecbaadfd9",
+  "voz": "2a030effadd2ff3f5a560283616286bc16b00b194000596d7587e174a9d0f634",
+  "plano": "ae565d3a8ca7ce184c589aa2db8632d39d954a1567047318b6f1270781dbffa9",
+  "capa": "e51938711267ca042adf0f4ee69688972f88372278ebbf078696e598a19b3a25"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "dores_luz": 14,
+  "commit": "db92b64a9418"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "52182825496",
+   "quando": "2026-12-27T23:04Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "52182825496",
+   "quando": "2026-12-27T23:04Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "52182825496",
+   "quando": "2026-12-27T23:04Z"
+  }
+ },
+ "quando": "2026-12-27T23:04Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
