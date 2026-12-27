@@ -1,0 +1,232 @@
+{
+ "id": "E75",
+ "number": 16,
+ "title_lines": [
+  "Salomão",
+  "e as duas",
+  "mães"
+ ],
+ "reference": "1 Reis 3:16-28",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Qual história você quer ver?\\NConte nos comentários."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "Duas mulheres disputavam o mesmo bebê, e o rei pediu uma espada.",
+  "resumo": "Duas mulheres, um bebê vivo e nenhuma testemunha. O rei Salomão achou um jeito de descobrir quem era a mãe.",
+  "pergunta": "Qual história da Bíblia você quer ver aqui?",
+  "hashtags": [
+   "#historiasdabiblia",
+   "#salomao",
+   "#1reis",
+   "#biblia"
+  ],
+  "emoji": "👑",
+  "ponte": "Leia 1 Reis 3:16-28 (ARA).",
+  "chamada": "Compartilhe com alguém que gosta de ouvir a Bíblia contada."
+ },
+ "_instrucoes": "Motor historias_pintura. Nao autoriza publicacao.",
+ "selection": "contracts/e75_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E75.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Duas mulheres disputavam o mesmo bebê, e o rei pediu uma espada.",
+   "visual": {
+    "meaning": "disputa pelo bebê",
+    "meaning_en": "disputa pelo bebê",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Salomão era um rei jovem, e tinha pedido a Deus um coração sábio.",
+   "visual": {
+    "meaning": "rei jovem",
+    "meaning_en": "rei jovem",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "As duas moravam na mesma casa, e cada uma teve um filho.",
+   "visual": {
+    "meaning": "mesma casa",
+    "meaning_en": "mesma casa",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "biblical_reference",
+   "text": "Uma noite, um dos bebês morreu.",
+   "visual": {
+    "meaning": "noite de luto",
+    "meaning_en": "noite de luto",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "biblical_reference",
+   "text": "Uma delas disse ao rei: ela trocou as crianças enquanto eu dormia.",
+   "visual": {
+    "meaning": "troca à noite",
+    "meaning_en": "troca à noite",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "A outra respondeu: não, o menino vivo é meu.",
+   "visual": {
+    "meaning": "a outra nega",
+    "meaning_en": "a outra nega",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Ninguém mais tinha visto. Então, Salomão disse: tragam uma espada.",
+   "visual": {
+    "meaning": "ordem do rei",
+    "meaning_en": "ordem do rei",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Dividam o menino vivo, e deem metade a cada uma.",
+   "visual": {
+    "meaning": "sentença",
+    "meaning_en": "sentença",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "reflection",
+   "text": "A mãe verdadeira se comoveu e pediu: deem a ela o menino, mas não o matem.",
+   "visual": {
+    "meaning": "amor de mãe",
+    "meaning_en": "amor de mãe",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "E a outra disse: não será nem meu nem teu. Podem dividir.",
+   "visual": {
+    "meaning": "a outra aceita",
+    "meaning_en": "a outra aceita",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Então, o rei mandou entregar o menino a quem quis salvá-lo. Ela era a mãe. E Israel viu no rei a sabedoria de Deus.",
+   "visual": {
+    "meaning": "justiça",
+    "meaning_en": "justiça",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Qual história da Bíblia você quer ver aqui? Conta nos comentários e se inscreve no canal.",
+   "visual": {
+    "meaning": "convite",
+    "meaning_en": "convite",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "versiculo_chave": {
+  "ref": "1 Reis 3:27",
+  "traducao": "ARA"
+ },
+ "audio_sha256": "PREENCHER",
+ "music_page": "propria"
+}

@@ -1,0 +1,166 @@
+{
+ "episodio": "E75",
+ "quadro": "HDB",
+ "ideia": "Um tribunal que parece cruel e termina em cuidado: a música entra com a espada, aperta na sentença e só se abre quando o amor da mãe mostra a verdade.",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": "a espada aparece na primeira frase: abre com peso de tribunal"
+  },
+  "S02": {
+   "funcao": "calor",
+   "porque": "o rei pediu sabedoria a Deus: cordas quentes, sem ameaça"
+  },
+  "S03": {
+   "funcao": "pulso",
+   "porque": "duas mulheres, uma casa: a história anda"
+  },
+  "S04": {
+   "funcao": "quieto",
+   "porque": "um bebê morreu: quase silêncio, sem dramatizar"
+  },
+  "S05": {
+   "funcao": "recolhe",
+   "porque": "ela conta a troca enquanto dormia: a música se recolhe com a dor dela"
+  },
+  "S06": {
+   "funcao": "aperto",
+   "porque": "a outra nega: o conflito aperta"
+  },
+  "S07": {
+   "funcao": "impacto",
+   "porque": "o rei manda trazer a espada: o mesmo golpe da abertura volta"
+  },
+  "S08": {
+   "funcao": "aperto",
+   "porque": "a sentença parece cruel: tensão que cresce até parar"
+  },
+  "S09": {
+   "funcao": "calor",
+   "porque": "a mãe abre mão para o filho viver: a virada de amor, música quente"
+  },
+  "S10": {
+   "funcao": "quieto",
+   "porque": "a frieza da outra: a orquestra some e fica a frase"
+  },
+  "S11": {
+   "funcao": "abre",
+   "porque": "o menino volta para a mãe: a harmonia se abre e pousa"
+  },
+  "S12": {
+   "funcao": "caminho",
+   "porque": "convite: segue em paz, com a cor do palácio"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 798097503,
+  "conjunto": "palacio",
+  "tom": "G",
+  "passo_s": 0.328,
+  "desenho": [
+   0,
+   0,
+   1,
+   2,
+   0,
+   0,
+   2,
+   1
+  ],
+  "motivo": [
+   4,
+   5,
+   4,
+   2,
+   0,
+   -1
+  ],
+  "ritmo": [
+   1,
+   2,
+   2,
+   2
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "VI",
+    "III"
+   ],
+   "S03": [
+    "i",
+    "iv"
+   ],
+   "S04": [
+    "i"
+   ],
+   "S05": [
+    "iv",
+    "V"
+   ],
+   "S06": [
+    "iv",
+    "V"
+   ],
+   "S07": [
+    "i"
+   ],
+   "S08": [
+    "i",
+    "bII",
+    "V"
+   ],
+   "S09": [
+    "III",
+    "VI"
+   ],
+   "S10": [
+    "VI"
+   ],
+   "S11": [
+    "III",
+    "VII",
+    "IV"
+   ],
+   "S12": [
+    "VI",
+    "VII",
+    "III"
+   ]
+  },
+  "tambor": [
+   3,
+   4,
+   6,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1105,
+   1104
+  ],
+  "tira": [
+   2386,
+   2389,
+   2996
+  ],
+  "caneta": [
+   2367
+  ],
+  "ar": [
+   1461,
+   1490
+  ],
+  "sopro": [
+   1468,
+   2632
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "4b0db3e49d213add"
+}
