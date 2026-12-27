@@ -112,3 +112,14 @@ class Travas2712(unittest.TestCase):
 
 
 if __name__ == "__main__": unittest.main()
+
+
+def test_torch_com_versoes_fixas_tem_pypi_junto():
+    """27/12: com PIP_CONSTRAINT, o servidor do torch nao tem as dependencias nas versoes fixadas e a curadoria parou (ResolutionImpossible).
+    No vnc-arte elas ja chegam instaladas pelo rembg; nos outros o PyPI precisa estar junto."""
+    import pathlib
+    for f in (pathlib.Path(__file__).parents[1] / ".github/workflows").glob("*.yml"):
+        t = f.read_text(encoding="utf8")
+        if "PIP_CONSTRAINT" not in t or f.name == "vnc-arte.yml": continue
+        for l in t.splitlines():
+            if "download.pytorch.org" in l: assert "--extra-index-url https://pypi.org/simple" in l, f"{f.name}: {l.strip()[:120]}"

@@ -28,7 +28,7 @@ jobs:
         if: steps.cfg.outputs.task == 'vision_calibrate'
         run: |
           python -m pip install --disable-pip-version-check numpy pillow imageio-ffmpeg
-          python -m pip install --disable-pip-version-check torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --disable-pip-version-check torch --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple
           python -m pip install --disable-pip-version-check transformers
           python -m agents.vnc_qa_lab vision_calibrate
       - name: Branch de backfill (videos finais)
