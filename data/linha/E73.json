@@ -1,21 +1,4 @@
 {
- "episodio": "E73",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "dono, 27/12/2026 14:43: mais 1 episodio de cada",
-  "quando": "2026-12-27T17:43Z",
-  "tema_informado": true
- },
- "motor": "fora_mesa",
- "cadastro": {
-  "quadro": "FORA",
-  "numero": 31,
-  "titulo": "“ATIRE A PRIMEIRA PEDRA”: E DEPOIS?",
-  "referencia": "João 8:7",
-  "nota": "tema pedido pelo dono",
-  "atmosferas": [],
-  "familiaridade": "HIPÓTESE"
- },
  "cor": {
   "paleta": "ameixa",
   "hex": "#4E2A58",
@@ -50,7 +33,61 @@
   "abertura": "a folha com o título sobe rasgando a tela sobre a foto",
   "versao": 1
  },
+ "motor": "fora_mesa",
+ "cadastro": {
+  "quadro": "FORA",
+  "numero": 31,
+  "titulo": "“ATIRE A PRIMEIRA PEDRA”: E DEPOIS?",
+  "referencia": "João 8:7",
+  "nota": "tema pedido pelo dono",
+  "atmosferas": [],
+  "familiaridade": "HIPÓTESE"
+ },
+ "solicitacao": {
+  "id": "dono, 27/12/2026 14:43: mais 1 episodio de cada",
+  "quando": "2026-12-27T17:43Z",
+  "tema_informado": true
+ },
+ "episodio": "E73",
+ "nome": "FORA DO CONTEXTO 31 — “ATIRE A PRIMEIRA PEDRA”: E DEPOIS?",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
  "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "52151596311",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "6bda4d8819fcd0e100c2fed079035c12c4f3dafc6f4b6c077949b4d9812dba43",
+  "voz": "dedd051dc329cde67b2b0f47bc0f072135936e779802cd81ed11f43d9392d6e4",
+  "plano": "971c23dd029aba153e61c23996c39f95c33dc5bd5032848466fc4dce4b045a92",
+  "capa": "93cdcc9a6fe140b98c0b1d3a88c6559bf9c68e5a655fd684737f0b5c713ff9aa"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "fora_mesa": 11,
+  "commit": "27697eb623e9"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "52151596311",
+   "quando": "2026-12-27T18:56Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "52151596311",
+   "quando": "2026-12-27T18:56Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "52151596311",
+   "quando": "2026-12-27T18:56Z"
+  }
+ },
+ "quando": "2026-12-27T18:56Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
