@@ -149,6 +149,27 @@ def main_arte(ep, build_dir, cover_dir):
     return 0
 
 
+def capa_liberada(ep, root=Path(".")):
+    """So a capa que o dono aprovou: video aprovado, arquivo no repo e o MESMO arquivo ja na hospedagem (sha no nome). Devolve (caminho, erros)."""
+    import hashlib
+    f = root / f"publicacao/capas_arte/{ep}.jpg"; g = root / f"data/linha/{ep}.json"; m = json.loads((root / "publicacao/midia_v1.json").read_text(encoding="utf8"))["capas"].get(ep, "")
+    if not f.exists(): return f, ["capa fora de publicacao/capas_arte"]
+    e = [] if g.exists() and json.loads(g.read_text(encoding="utf8")).get("dono_aprovou") else ["video sem aprovacao do dono"]
+    return f, e + ([] if m.endswith("-" + hashlib.sha256(f.read_bytes()).hexdigest()[:10]) else ["a capa do repo nao e a da hospedagem: rodar upload_capa antes"])
+
+
+def main_capa(ep):
+    """Troca SO a capa na pasta do episodio, sem tocar no video (vale mesmo com o artefato do video vencido). Confere o arquivo depois."""
+    import hashlib
+    cfg = json.loads(Path(f"episodes/{ep}.json").read_text(encoding="utf8")); p = plan(cfg); path = pasta_episodio(p); nm = nomes_arte(p); f, erros = capa_liberada(ep)
+    if erros: print("VNC_DRIVE_CAPA_BLOQUEADA", "; ".join(erros)); return 7
+    env = rclone_env(); nomes = [d["Name"] for d in json.loads(rc(["lsjson", f"gd:{path}"], env) or "[]")]
+    if nm["video"] not in nomes: print("VNC_DRIVE_CAPA_BLOQUEADA video ausente em", path, nomes); return 7
+    rc(["copyto", str(f), f"gd:{path}/{nm['cover']}"], env); la = (rc(["md5sum", f"gd:{path}/{nm['cover']}"], env) or "").split()[:1]; igual = la == [hashlib.md5(f.read_bytes()).hexdigest()]
+    print("VNC_DRIVE_CAPA_OK" if igual else "VNC_DRIVE_CAPA_DIFERENTE", path, nm["cover"]); return 0 if igual else 7
+
+
 if __name__ == "__main__":
+    if sys.argv[1] == "capa": sys.exit(main_capa(sys.argv[2]))
     if sys.argv[1] == "arte": sys.exit(main_arte(sys.argv[2], sys.argv[3], sys.argv[4]))
     sys.exit(main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "art/build", sys.argv[3] if len(sys.argv) > 3 else "art/cover"))

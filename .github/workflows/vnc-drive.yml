@@ -23,6 +23,9 @@ on:
       legendas:
         description: "1 = reenviar so o arquivo de LEGENDAS DE POSTAGEM (run_id pode ser qualquer numero)"
         required: false
+      so_capa:
+        description: "1 = trocar so a capa (publicacao/capas_arte, ja na hospedagem), sem tocar no video; exige episodio (run_id pode ser qualquer numero)"
+        required: false
 permissions:
   contents: read
   actions: read
@@ -92,7 +95,7 @@ jobs:
           GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
         run: python -m agents.vnc_drive arte "${{ steps.ep.outputs.episode }}" art/arte art/arte_cover
       - name: Enviar ao Drive
-        if: ${{ github.event.inputs.arte_run_id == '' }}
+        if: ${{ github.event.inputs.arte_run_id == '' && github.event.inputs.so_capa != '1' }}
         env:
           GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
           GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
@@ -100,3 +103,10 @@ jobs:
           VNC_DRIVE_SEGURO: ${{ github.event.inputs.seguro }}
           VNC_DRIVE_LEGENDAS: ${{ github.event.inputs.legendas }}
         run: python -m agents.vnc_drive "${{ steps.ep.outputs.episode }}" art/build art/cover
+      - name: Trocar so a capa
+        if: ${{ github.event.inputs.so_capa == '1' }}
+        env:
+          GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
+          GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
+          GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
+        run: python -m agents.vnc_drive capa "${{ steps.ep.outputs.episode }}"
