@@ -17,41 +17,53 @@
  },
  "episodio": "E69",
  "nome": "HISTÓRIAS DA BÍBLIA 12 — O BOM SAMARITANO",
- "estado": "PAROU_NOS_AVISOS",
- "parou_em": "PAROU_NOS_AVISOS",
- "motivos": [
-  "2 aviso(s) na previa: corrigir o plano e rodar de novo"
- ],
- "tentativas": 1,
- "avisos_previa": 2,
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
+ "tentativas": 0,
+ "avisos_previa": 0,
  "modo": "completo",
- "run_id": "52054319835",
- "pedido": "e69l2",
+ "run_id": "52055527216",
+ "pedido": "e69l4",
  "impressao": {
   "roteiro": "8208d11e9e587d3418494ced8c8a99227500e16c4fefc1cbf92f2f21441cc5ff",
   "voz": "3b55b68756a8ab7f6e1b54071740d514111b6542c4b9dfbc570074e5e03f06fd",
-  "plano": "af15dbf817c9e7e3f5d4e815ae6d6388d3147e4d7ab26c0b8f9a44ff301afc8b",
+  "plano": "f674d38d62059e8ef703bb368b2777f41955cfa42e4f0b5e7a8813c44518a3c9",
   "capa": "f4624ffe006b5e79f56f6d7c01d00c1e1f32ac86f787791a7403690f1075cc9c"
  },
  "versoes": {
   "nucleo": 11,
   "historias_pintura": 10,
-  "commit": "298664b0d5a6"
+  "commit": "8fdd728f0a66"
  },
  "etapas": {
   "previa": {
-   "ok": false,
-   "run": "52054319835",
-   "quando": "2026-12-27T04:07Z"
+   "ok": true,
+   "run": "52055527216",
+   "quando": "2026-12-27T04:28Z"
   },
   "montagem": {
-   "ok": false,
-   "run": "52054319835",
-   "quando": "2026-12-27T04:07Z"
+   "ok": true,
+   "run": "52055527216",
+   "quando": "2026-12-27T04:28Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "52055527216",
+   "quando": "2026-12-27T04:28Z"
   }
  },
- "quando": "2026-12-27T04:07Z",
+ "quando": "2026-12-27T04:28Z",
  "dono_aprovou": false,
  "drive": null,
- "historico": []
+ "historico": [
+  {
+   "estado": "PAROU_NOS_AVISOS",
+   "run_id": "52054319835",
+   "quando": "2026-12-27T04:07Z",
+   "motivos": [
+    "2 aviso(s) na previa: corrigir o plano e rodar de novo"
+   ]
+  }
+ ]
 }
