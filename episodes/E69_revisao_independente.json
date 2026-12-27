@@ -1,0 +1,57 @@
+{
+ "episode": "E69",
+ "protocolo": "v2",
+ "roteiro_sha": "10a026294f658492",
+ "cenas_sha": {
+  "S01": "bf28911a6493",
+  "S02": "0c2a47d0415f",
+  "S03": "aef4065640c0",
+  "S04": "7f85db0ea656",
+  "S05": "d04c7108416d",
+  "S06": "42757a2cdb61",
+  "S07": "84604230b768",
+  "S08": "2be00e37e249",
+  "S09": "fb131ac35a62",
+  "S10": "0a2347d7d21a",
+  "S11": "394fe5b0f360",
+  "S12": "9504bde3e32c"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Lucas 10:37",
+  "texto": "Respondeu-lhe o intérprete da Lei: O que usou de misericórdia para com ele. Então, lhe disse: Vai e procede tu de igual modo.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/lc/10"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S04",
+   "texto": "Passou um sacerdote. Viu o ferido e foi pelo outro lado.",
+   "conferida": true
+  },
+  {
+   "cena": "S05",
+   "texto": "Passou um levita, que servia no templo. Também não parou.",
+   "conferida": true
+  },
+  {
+   "cena": "S06",
+   "texto": "Então veio um samaritano. Judeus e samaritanos não se davam.",
+   "conferida": true
+  },
+  {
+   "cena": "S10",
+   "texto": "No outro dia, pagou o hospedeiro e prometeu: o que passar disso, eu pago na volta.",
+   "conferida": true
+  },
+  {
+   "cena": "S11",
+   "texto": "Jesus perguntou quem foi o próximo. O mestre respondeu: o que teve misericórdia. E Jesus disse: vai e faz o mesmo.",
+   "conferida": true
+  }
+ ],
+ "nota": "APROVADO_COM_AJUSTES; S11 (obrigatorio) e S10 (opcional) aplicados com a redacao exata do revisor. Trilha: 1o sorteio descartado porque a musica some por 6 s no meio (-20 dB)."
+}

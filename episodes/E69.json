@@ -1,0 +1,233 @@
+{
+ "id": "E69",
+ "number": 12,
+ "title_lines": [
+  "O",
+  "bom",
+  "samaritano"
+ ],
+ "reference": "Lucas 10:25-37",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Qual história você quer ver?\\NConte nos comentários."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "Um homem foi deixado quase morto na estrada para Jericó.",
+  "resumo": "Nesta parábola de Jesus, um sacerdote e um levita veem o ferido e passam. Quem para é um samaritano.",
+  "pergunta": "Qual história da Bíblia você quer ver aqui?",
+  "hashtags": [
+   "#historiasdabiblia",
+   "#bomsamaritano",
+   "#parabolas",
+   "#biblia"
+  ],
+  "emoji": "🤍",
+  "ponte": "Judeus e samaritanos não se davam. Mesmo assim, ele cuidou.",
+  "chamada": "Compartilhe com alguém que gosta de ouvir a Bíblia contada."
+ },
+ "_instrucoes": "Motor historias_pintura. Nao autoriza publicacao.",
+ "selection": "contracts/e69_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E69.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Um homem foi deixado quase morto na estrada para Jericó.",
+   "visual": {
+    "meaning": "Um homem foi deixado quase morto na estr",
+    "meaning_en": "Um homem foi deixado quase morto na estr",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Um mestre da Lei perguntou a Jesus: quem é o meu próximo?",
+   "visual": {
+    "meaning": "Um mestre da Lei perguntou a Jesus: quem",
+    "meaning_en": "Um mestre da Lei perguntou a Jesus: quem",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Jesus contou esta parábola: assaltantes roubaram e feriram o homem.",
+   "visual": {
+    "meaning": "Jesus contou esta parábola: assaltantes ",
+    "meaning_en": "Jesus contou esta parábola: assaltantes ",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "biblical_reference",
+   "text": "Passou um sacerdote. Viu o ferido e foi pelo outro lado.",
+   "visual": {
+    "meaning": "Passou um sacerdote. Viu o ferido e foi ",
+    "meaning_en": "Passou um sacerdote. Viu o ferido e foi ",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "biblical_reference",
+   "text": "Passou um levita, que servia no templo. Também não parou.",
+   "visual": {
+    "meaning": "Passou um levita, que servia no templo. ",
+    "meaning_en": "Passou um levita, que servia no templo. ",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Então veio um samaritano. Judeus e samaritanos não se davam.",
+   "visual": {
+    "meaning": "Então veio um samaritano. Judeus e samar",
+    "meaning_en": "Então veio um samaritano. Judeus e samar",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Mas ele viu o ferido e teve compaixão.",
+   "visual": {
+    "meaning": "Mas ele viu o ferido e teve compaixão.",
+    "meaning_en": "Mas ele viu o ferido e teve compaixão.",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Cuidou das feridas com óleo e vinho, e as enfaixou.",
+   "visual": {
+    "meaning": "Cuidou das feridas com óleo e vinho, e a",
+    "meaning_en": "Cuidou das feridas com óleo e vinho, e a",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "reflection",
+   "text": "Colocou o homem no próprio animal, levou a uma hospedaria e cuidou dele.",
+   "visual": {
+    "meaning": "Colocou o homem no próprio animal, levou",
+    "meaning_en": "Colocou o homem no próprio animal, levou",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "No outro dia, pagou o hospedeiro e prometeu: o que passar disso, eu pago na volta.",
+   "visual": {
+    "meaning": "No outro dia, pagou o hospedeiro e prome",
+    "meaning_en": "No outro dia, pagou o hospedeiro e prome",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Jesus perguntou quem foi o próximo. O mestre respondeu: o que teve misericórdia. E Jesus disse: vai e faz o mesmo.",
+   "visual": {
+    "meaning": "Jesus perguntou quem foi o próximo. O me",
+    "meaning_en": "Jesus perguntou quem foi o próximo. O me",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Qual história da Bíblia você quer ver aqui? Conta nos comentários e se inscreve no canal.",
+   "visual": {
+    "meaning": "Qual história da Bíblia você quer ver aq",
+    "meaning_en": "Qual história da Bíblia você quer ver aq",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "versiculo_chave": {
+  "ref": "Lucas 10:37",
+  "traducao": "ARA"
+ },
+ "audio_sha256": "PREENCHER",
+ "music_page": "https://mixkit.co/free-stock-music/wedding-02/",
+ "music_inicio": 33.39
+}

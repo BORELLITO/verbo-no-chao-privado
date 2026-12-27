@@ -1577,7 +1577,39 @@
    "genero": "Orchestral Hybrid",
    "clima": "misterioso, tenso",
    "instrumentos": "tambores, percussão",
-   "etiquetas": "ficha lida em mixkit.co em 27/12/2026"
+   "etiquetas": "ficha lida em mixkit.co em 27/12/2026",
+   "medida": {
+    "inicio": 73.79,
+    "dur_total": 183.0,
+    "bpm": 161.5,
+    "ataques_s": 4.65,
+    "percussao": 0.171,
+    "menor": false,
+    "voz": 0.119,
+    "brilho_hz": 1468,
+    "arco_db": 3.8,
+    "buraco_db": -8.1,
+    "entrada_db": 1.8,
+    "acento": 0.85,
+    "curva": [
+     2.6,
+     -2.0,
+     -7.8,
+     -9.0,
+     -6.9,
+     -2.6,
+     -3.3,
+     4.1,
+     2.1,
+     -2.8,
+     -2.4,
+     -2.4
+    ],
+    "id": "678",
+    "sha256": "545697b6617e96a4",
+    "nota": 100,
+    "fora": []
+   }
   },
   "epical-drums-02": {
    "titulo": "Epical Drums 02",
@@ -1587,7 +1619,41 @@
    "genero": "Percussion Trailer",
    "clima": "dramático",
    "instrumentos": "tambores, percussão",
-   "etiquetas": "ficha lida em mixkit.co em 27/12/2026"
+   "etiquetas": "ficha lida em mixkit.co em 27/12/2026",
+   "medida": {
+    "inicio": 41.54,
+    "dur_total": 123.0,
+    "bpm": 117.5,
+    "ataques_s": 4.88,
+    "percussao": 0.221,
+    "menor": true,
+    "voz": 0.076,
+    "brilho_hz": 1176,
+    "arco_db": 2.7,
+    "buraco_db": -19.2,
+    "entrada_db": 0.6,
+    "acento": 0.49,
+    "curva": [
+     0.7,
+     -4.1,
+     -3.0,
+     -0.5,
+     -2.7,
+     2.4,
+     0.7,
+     0.2,
+     0.5,
+     -4.7,
+     -1.3,
+     -6.7
+    ],
+    "id": "677",
+    "sha256": "64e5f57f3ba59c82",
+    "nota": 85,
+    "fora": [
+     "some no meio (-19.2 dB)"
+    ]
+   }
   },
   "training": {
    "titulo": "Training",
@@ -1607,7 +1673,39 @@
    "genero": "Film Score",
    "clima": "esperançoso, emotivo",
    "instrumentos": "piano, cordas",
-   "etiquetas": "ficha lida em mixkit.co em 27/12/2026"
+   "etiquetas": "ficha lida em mixkit.co em 27/12/2026",
+   "medida": {
+    "inicio": 9.28,
+    "dur_total": 104.0,
+    "bpm": 161.5,
+    "ataques_s": 3.31,
+    "percussao": 0.043,
+    "menor": false,
+    "voz": 0.625,
+    "brilho_hz": 907,
+    "arco_db": 1.1,
+    "buraco_db": -11.2,
+    "entrada_db": -0.8,
+    "acento": 1.1,
+    "curva": [
+     0.9,
+     0.5,
+     1.4,
+     1.7,
+     1.3,
+     1.3,
+     1.9,
+     -0.1,
+     0.7,
+     2.0,
+     1.2,
+     1.4
+    ],
+    "id": "955",
+    "sha256": "e06bdf3b434390bd",
+    "nota": 100,
+    "fora": []
+   }
   },
   "a-love-theme": {
    "titulo": "A Love Theme",
@@ -1617,7 +1715,42 @@
    "genero": "Film Score",
    "clima": "esperançoso, emotivo",
    "instrumentos": "violoncelo, piano",
-   "etiquetas": "ficha lida em mixkit.co em 27/12/2026"
+   "etiquetas": "ficha lida em mixkit.co em 27/12/2026",
+   "medida": {
+    "inicio": 41.58,
+    "dur_total": 124.0,
+    "bpm": 129.2,
+    "ataques_s": 2.86,
+    "percussao": 0.033,
+    "menor": false,
+    "voz": 0.539,
+    "brilho_hz": 1608,
+    "arco_db": 17.1,
+    "buraco_db": -33.5,
+    "entrada_db": 2.9,
+    "acento": 0.44,
+    "curva": [
+     7.0,
+     -23.4,
+     -6.9,
+     3.2,
+     -2.2,
+     -1.0,
+     -13.5,
+     -2.3,
+     3.6,
+     9.8,
+     5.5,
+     -3.0
+    ],
+    "id": "542",
+    "sha256": "81b8b85900b1c95f",
+    "nota": 61,
+    "fora": [
+     "arco_db 17.1 fora de -1-14",
+     "some no meio (-33.5 dB)"
+    ]
+   }
   },
   "transcending": {
    "titulo": "Transcending",
@@ -1627,7 +1760,42 @@
    "genero": "Film Score",
    "clima": "",
    "instrumentos": "",
-   "etiquetas": "ficha lida em mixkit.co em 27/12/2026"
+   "etiquetas": "ficha lida em mixkit.co em 27/12/2026",
+   "medida": {
+    "inicio": 27.44,
+    "dur_total": 103.7,
+    "bpm": 123.0,
+    "ataques_s": 0.65,
+    "percussao": 0.019,
+    "menor": true,
+    "voz": 0.233,
+    "brilho_hz": 816,
+    "arco_db": 0.3,
+    "buraco_db": -12.4,
+    "entrada_db": 5.1,
+    "acento": 0.43,
+    "curva": [
+     4.9,
+     -5.1,
+     -0.3,
+     3.8,
+     0.8,
+     -5.2,
+     0.6,
+     2.4,
+     0.8,
+     -8.0,
+     -1.7,
+     -4.6
+    ],
+    "id": "347",
+    "sha256": "ed7e6ed5a5b820f2",
+    "nota": 73,
+    "fora": [
+     "ataques_s 0.65 fora de 0.8-5.5",
+     "percussao 0.019 fora de 0.03-0.75"
+    ]
+   }
   },
   "wedding-02": {
    "titulo": "Wedding 02",
@@ -1637,7 +1805,41 @@
    "genero": "Trailer Music, Film Score",
    "clima": "mágico, terno",
    "instrumentos": "flauta, harpa",
-   "etiquetas": "ficha lida em mixkit.co em 27/12/2026"
+   "etiquetas": "ficha lida em mixkit.co em 27/12/2026",
+   "medida": {
+    "inicio": 33.39,
+    "dur_total": 135.6,
+    "bpm": 161.5,
+    "ataques_s": 4.38,
+    "percussao": 0.024,
+    "menor": false,
+    "voz": 0.575,
+    "brilho_hz": 822,
+    "arco_db": 1.4,
+    "buraco_db": -4.2,
+    "entrada_db": -1.2,
+    "acento": 0.84,
+    "curva": [
+     0.3,
+     1.9,
+     1.3,
+     -0.4,
+     1.8,
+     -0.4,
+     0.2,
+     -1.4,
+     0.6,
+     0.2,
+     5.3,
+     -0.2
+    ],
+    "id": "660",
+    "sha256": "7328eacd0996f69b",
+    "nota": 88,
+    "fora": [
+     "percussao 0.024 fora de 0.03-0.75"
+    ]
+   }
   },
   "kids-on-the-beach": {
    "titulo": "Kids on the Beach",
@@ -1647,7 +1849,41 @@
    "genero": "Film Score",
    "clima": "esperançoso, reflexivo",
    "instrumentos": "piano, cordas",
-   "etiquetas": "ficha lida em mixkit.co em 27/12/2026"
+   "etiquetas": "ficha lida em mixkit.co em 27/12/2026",
+   "medida": {
+    "inicio": 50.34,
+    "dur_total": 124.0,
+    "bpm": 123.0,
+    "ataques_s": 1.44,
+    "percussao": 0.138,
+    "menor": false,
+    "voz": 0.617,
+    "brilho_hz": 1037,
+    "arco_db": 10.7,
+    "buraco_db": -20.6,
+    "entrada_db": -1.7,
+    "acento": 0.29,
+    "curva": [
+     -0.6,
+     -3.4,
+     -18.6,
+     -12.1,
+     10.2,
+     11.3,
+     8.1,
+     3.8,
+     -3.7,
+     4.5,
+     -2.6,
+     -10.6
+    ],
+    "id": "544",
+    "sha256": "78ee5e89cf1834e8",
+    "nota": 85,
+    "fora": [
+     "some no meio (-20.6 dB)"
+    ]
+   }
   }
  }
 }
