@@ -1,0 +1,233 @@
+{
+ "id": "E74",
+ "number": 31,
+ "title_lines": [
+  "Quando",
+  "passares",
+  "pelas águas"
+ ],
+ "reference": "Isaías 43:2",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Compartilhe com quem\\Nprecisa ouvir isso."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "Parece que a água está subindo na sua vida?",
+  "resumo": "Isaías 43 não promete uma vida sem águas. Deus promete ao seu povo a presença dele no meio da travessia.",
+  "ponte": "Leia Isaías 43:1-5 e Mateus 28:20 (ARA).",
+  "pergunta": "Que água você está atravessando hoje?",
+  "chamada": "Compartilhe com quem precisa ouvir isso.",
+  "hashtags": [
+   "#doresdavida",
+   "#isaias43",
+   "#palavradedeus",
+   "#esperanca"
+  ],
+  "emoji": "🌊"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e74_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E74.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Isaías 43:2",
+  "texto": "Quando passares pelas águas, eu serei contigo; quando, pelos rios, eles não te submergirão; quando passares pelo fogo, não te queimarás, nem a chama arderá em ti.",
+  "traducao": "ARA"
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Parece que a água está subindo na sua vida?",
+   "visual": {
+    "meaning": "água subindo",
+    "meaning_en": "água subindo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Conta, doença, briga em casa. Tudo de uma vez.",
+   "visual": {
+    "meaning": "tudo de uma vez",
+    "meaning_en": "tudo de uma vez",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Isaías quarenta e três, versículo dois: Quando passares pelas águas, eu serei contigo; quando, pelos rios, eles não te submergirão; quando passares pelo fogo, não te queimarás, nem a chama arderá em ti.",
+   "visual": {
+    "meaning": "versículo",
+    "meaning_en": "versículo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Deus disse isso a Israel, povo que conheceu o exílio.",
+   "visual": {
+    "meaning": "exílio",
+    "meaning_en": "exílio",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Repare: ele não disse “se passares”. Disse “quando”.",
+   "visual": {
+    "meaning": "quando",
+    "meaning_en": "quando",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Ele não prometeu vida sem água. Prometeu: eu serei contigo.",
+   "visual": {
+    "meaning": "presença",
+    "meaning_en": "presença",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "application",
+   "text": "Ali mesmo, Deus lembra o caminho que abriu no mar.",
+   "visual": {
+    "meaning": "caminho no mar",
+    "meaning_en": "caminho no mar",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "application",
+   "text": "E Jesus disse aos discípulos: estou convosco todos os dias.",
+   "visual": {
+    "meaning": "Jesus",
+    "meaning_en": "Jesus",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Hoje, você não precisa resolver tudo.",
+   "visual": {
+    "meaning": "descanso",
+    "meaning_en": "descanso",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Senhor, fica comigo no meio disso.",
+   "visual": {
+    "meaning": "oração",
+    "meaning_en": "oração",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Se estiver pesado, procure alguém de confiança ou um profissional de saúde.",
+   "visual": {
+    "meaning": "ajuda",
+    "meaning_en": "ajuda",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "A água pode demorar a baixar. Mas você não está sozinho.",
+   "visual": {
+    "meaning": "esperança",
+    "meaning_en": "esperança",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER",
+ "music_page": "propria"
+}
