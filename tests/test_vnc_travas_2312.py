@@ -33,9 +33,35 @@ class Travas(unittest.TestCase):
 
 
 class ObraRepetida(unittest.TestCase):
-    def test_janela_recente_sem_repeticao_nova(self):
-        import importlib.util, pathlib
-        R_ = pathlib.Path(__file__).resolve().parent.parent
-        sp = importlib.util.spec_from_file_location("obr", R_ / "tools/vnc_obras_repetidas.py")
-        m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m)
-        self.assertEqual(m.repetidas(janela=2), {})
+    """Auditoria de 27/12/2026: a trava so via o nome do arquivo e os 6 ultimos planos; 9 obras voltaram."""
+    def f(self, url, titulo="", autor=""):
+        from tools.vnc_obras_repetidas import ficha
+        return ficha({"url": "https://x/" + url, "titulo": titulo, "autor": autor})
+
+    def test_acervo_inteiro_sem_repeticao_nova(self):
+        from tools.vnc_obras_repetidas import repetidas
+        self.assertEqual(repetidas(), [])
+
+    def test_mesma_pintura_em_outro_arquivo_e_pega(self):
+        from tools.vnc_obras_repetidas import mesma
+        self.assertIn("museu", mesma(self.f("The_Widow_Rijksmuseum_SK-A-1802.jpg", "A viúva do pintor", "K. Bisschop"), self.f("De_schildersweduwe,_SK-A-1802.jpg", "Viúva e filha", "K. Bisschop")))
+        self.assertTrue(mesma(self.f("a.jpg", "Idosa em oração", "Nicolaes Maes"), self.f("b.jpg", "Idosa em oração (1655)", "N. Maes")))
+        self.assertTrue(mesma(self.f("The_Prodigal_Son_-_1958.jpg", "O filho", "Albrecht Dürer"), self.f("The_Prodigal_Son,_NGA.jpg", "Longe de casa", "Albrecht Dürer")))
+
+    def test_obras_diferentes_passam(self):
+        from tools.vnc_obras_repetidas import mesma
+        self.assertIsNone(mesma(self.f("Woede,_RP-P-OB-41.555.jpg", "A cólera (gravura)", "Rijksmuseum"), self.f("Huilende_vrouw,_RP-P-1910-2100.jpg", "O choro (gravura)", "Rijksmuseum")))
+        self.assertIsNone(mesma(self.f("a.jpg", "Idosa em oração", "Nicolaes Maes"), self.f("b.jpg", "Idosa em oração", "Matthias Stom")))
+
+    def test_plano_novo_reprova_e_antigo_nao(self):
+        import json
+        from pathlib import Path
+        from tools.vnc_obras_repetidas import conferir
+        p = json.loads(Path("contracts/arte_E36.json").read_text(encoding="utf8")); self.assertEqual(conferir(p), [])
+        self.assertTrue(conferir({**p, "episode": "E999"}))
+
+    def test_repetida_aceita_so_as_9_antigas(self):
+        import json
+        from pathlib import Path
+        d = json.loads(Path("contracts/vnc_obras_aceitas_v1.json").read_text(encoding="utf8"))["pares"]
+        self.assertEqual(sum(x["repetida"] for x in d), 9); self.assertTrue(all(len(x["motivo"]) > 20 for x in d))

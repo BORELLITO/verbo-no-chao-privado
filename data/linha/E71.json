@@ -15,6 +15,22 @@
   "quando": "2026-12-27T04:54Z",
   "tema_informado": true
  },
+ "montagem": {
+  "nome": "retabulo",
+  "ultimas": [
+   "galeria",
+   "mergulho",
+   "dentro"
+  ],
+  "ideia": "um altar de três painéis: um lado, o outro lado e uma porta dourada no meio, que só se abre na virada; no fim, os três juntos",
+  "abertura": "figura no painel de um lado; perto de 2 s a câmera passa pela porta fechada e chega ao outro lado",
+  "versao": 1,
+  "ressorteio": {
+   "saiu": "teatro",
+   "motivo": "luto: cortina e cenario de teatro soam encenados numa historia de morte e choro (regra de motores/historias_pintura/INSTRUCOES.md); mesmo sorteio repetido sem o teatro, 27/12/2026"
+  }
+ },
+ "motor": "historias_pintura",
  "episodio": "E71",
  "nome": "HISTÓRIAS DA BÍBLIA 14 — A RESSURREIÇÃO DE LÁZARO",
  "estado": "PRONTO_PARA_ASSISTIR",

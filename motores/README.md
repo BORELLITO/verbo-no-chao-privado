@@ -40,5 +40,5 @@
 - Nada importante nos 380 px de baixo; logo oficial 210 px, y 105, 80%, nada fixo por baixo dela.
 - Atkinson na narração; serifada só para texto bíblico. Karaokê só na palavra falada.
 - `variacao` obrigatória: objeto-símbolo, abertura, transição e virada próprios de cada episódio (política de conteúdo inautêntico do YouTube).
-- Obra só com licença conferida; mesma obra só volta na mesma estação ou no mesmo grupo.
+- Obra só com licença conferida; mesma obra só volta na mesma estação ou no mesmo grupo, e nunca em outro episódio de nenhum quadro (`tools/vnc_obras_repetidas.py`: arquivo, código do museu, autor e título; pinturas diferentes do mesmo tema: olhar as duas e registrar em `contracts/vnc_obras_aceitas_v1.json`).
 - Mudou um motor: abrir teste (`python -m motores.identidade testar`), `python -m motores.travas selar <motor> "motivo"`, montar, mostrar ao dono e só com o ok dele `aprovar`. Selar NÃO é aprovar. Mudou o núcleo: rever os três e pedir o ok.

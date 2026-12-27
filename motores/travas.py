@@ -142,7 +142,8 @@ def cadastro(p, raiz=R.parent):
 
 def completo(p):
     from motores.campos import ignorados
-    return validar(p) or ignorados(p) + cadastro(p) + comparar(p, anteriores(p))
+    from tools.vnc_obras_repetidas import conferir as obras   # 1 obra = 1 vez, em todos os quadros (auditoria 27/12/2026)
+    return validar(p) or ignorados(p) + cadastro(p) + comparar(p, anteriores(p)) + [f"obra repetida: {i} ja apareceu como {j} ({m}); trocar, ou registrar em contracts/vnc_obras_aceitas_v1.json se forem pinturas diferentes" for j, i, m in obras(p)]
 
 
 def _montagem(p, mt, est, todos, vai, ger):

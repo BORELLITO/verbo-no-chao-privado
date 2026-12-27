@@ -116,7 +116,7 @@ def resultado(ep, root=R):
 
 def status(ep=None, root=R):
     if ep: return L.painel(ep, root)
-    r = [f"{g['episodio']}  {L.nome(g['episodio'], root)}  [{g['estado']}]" + (f"  {'; '.join(g['motivos'])}" if g.get("motivos") else "") for g in _regs(root)]
+    r = [f"{g['episodio']}  {L.nome(g['episodio'], root)}  [{'APROVADO' if g.get('dono_aprovou') else g['estado']}]" + (f"  {'; '.join(g['motivos'])}" if g.get("motivos") else "") for g in _regs(root)]
     q = proximo_quadro(root); p = proxima_pauta(q, root); return "\n".join(r + ["", f"Proxima pauta livre: {q} — {p['tema']} ({p['referencia'] or 'referencia a definir'})" if p else "Banco de pautas vazio"])
 
 

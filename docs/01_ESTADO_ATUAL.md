@@ -21,17 +21,17 @@
 ## 2. Motores
 | Quadro | Motor | Ideia | Provado com |
 |---|---|---|---|
-| FORA DO CONTEXTO | `fora_mesa` v11 | Mesa de investigação; cor de fundo (12) e montagem (6) sorteadas | FORA 15 a 23 |
+| FORA DO CONTEXTO | `fora_mesa` v11 | Mesa de investigação; cor de fundo (12) e montagem (6) sorteadas | FORA 15 a 30 |
 | DORES DA VIDA | `dores_luz` v14 | Uma luz: preto e branco com um ponto dourado; montagem (6) sorteada | DORES 18 a 30 |
-| HISTÓRIAS DA BÍBLIA | `historias_pintura` v10 | Dentro da pintura; montagem (6) sorteada | HISTÓRIAS 4 a 11 |
+| HISTÓRIAS DA BÍBLIA | `historias_pintura` v10 | Dentro da pintura; montagem (6) sorteada | HISTÓRIAS 4 a 15 |
 Código, instruções e memória de cada um: `motores/`. Visual antigo (pintura em tela cheia, paisagem filmada): BLOQUEADO. Arquitetura, testes e manual: `docs/21_ARQUITETURA_V3.md`.
 
-## 3. Vídeos (atualizado em 26/12 22:30)
+## 3. Vídeos (atualizado em 27/12)
 | Quadro | Postados | No estoque, aprovados | Próximo número |
 |---|---|---|---|
 | DORES DA VIDA | 1 a 18 | 19 DEUS É O NOSSO REFÚGIO, 20 O SENHOR É O MEU PASTOR, 21 a 30 | 31 |
 | FORA DO CONTEXTO | 1 a 15 | 16 EIS QUE ESTOU À PORTA, 17 RAIZ DE TODO MAL?, 18 a 30 | 31 |
-| HISTÓRIAS DA BÍBLIA | 1 a 3 | 4 PEDRO NEGOU JESUS, 5 a 11 | 12 (voz: perguntar) |
+| HISTÓRIAS DA BÍBLIA | 1 a 3 | 4 PEDRO NEGOU JESUS, 5 a 15 | 16 (voz: perguntar) |
 | ORANDO COM O VERBO | 1 a 5 | nenhum; fora da grade | parado |
 Execução de cada vídeo: `data/linha/<EP>.json`. Versões antigas: na lixeira do Drive (recuperáveis até 23/01/2027).
 
@@ -45,9 +45,17 @@ Execução de cada vídeo: `data/linha/<EP>.json`. Versões antigas: na lixeira 
 
 ## 5. Decisões abertas do dono
 1. YouTube tem 3 vídeos PRIVADOS no visual antigo (FORA 15, DORES 18, FORA 16): apagar exige ok.
-2. Voz de HISTÓRIAS do 12 em diante (5 a 11 autorizadas).
+2. Voz de HISTÓRIAS do 16 em diante (até o 15 já feitas).
 3. Logo: "VERBO" em roxo quase some nos fundos escuros do FORA.
 Resolvidas em 25/12: Meta sem chave, postagem liberada com 20 tarefas agendadas (16:36), HISTÓRIAS nas 4 redes; convite "siga nas outras redes" ligado nas legendas dos 20 da grade (17:05; o FORA 15 saiu sem). As LEGENDAS DE POSTAGEM .txt no Drive desses 20 são a versão sem o convite: vale o texto de `vnc_postar.py ensaio`.
+
+## Auditoria dos 3 motores (27/12, pedido do dono)
+Código dos motores intocado (mesmos selos). Corrigido em volta deles:
+- 1 obra = 1 vez: a trava só via o nome do arquivo e os 6 últimos planos; agora vê os três quadros inteiros, por arquivo, código do museu, autor e título, já na escrita do plano. 9 obras repetidas entre vídeos aprovados ficam como estão (`contracts/vnc_obras_aceitas_v1.json`).
+- Montagem e motor sorteados sumiam do registro depois da montagem: agora ficam; DORES 29 e 30 e HISTÓRIAS 12 a 15 restaurados.
+- Trilha que some no meio (queda acima de 14 dB) não entra mais no sorteio. Livres: FORA 1, DORES 2, HISTÓRIAS 1.
+- Drive: vários envios seguidos cancelavam o que esperava; agora uma fila por episódio.
+Só anotado, porque muda imagem ou som (dono decide): o vídeo sai com cor BT.601 sem etiqueta (o celular pode mostrar os tons escuros um pouco diferentes do desenhado); som em mono, os efeitos perdem o lado esquerdo/direito.
 
 ## 6. Parado, sem urgência
 - HISTÓRIA NO CHÃO EP02 (Davi e Golias, longo): piloto das cenas 1 e 2 entregue em 21/12, não aprovado (docs/10 e 11).

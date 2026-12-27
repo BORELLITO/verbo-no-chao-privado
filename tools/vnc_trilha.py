@@ -8,6 +8,7 @@ import json, random, re, sys
 from pathlib import Path
 R = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(R))
 BANCO, REG, PAG = "contracts/vnc_trilhas_v1.json", "contracts/vnc_clip_registry_v1.json", "https://mixkit.co/free-stock-music/%s/"
+BURACO = -14   # queda maxima (dB) no meio da faixa
 ler = lambda p: json.loads(Path(p).read_text(encoding="utf8"))
 slug_de = lambda u: str(u or "").rstrip("/").split("/")[-1]
 
@@ -32,8 +33,11 @@ def nota(m, p):
         if d: n -= min(35, 12 + 60 * d / (b - a)); fora.append(f"{k} {v} fora de {a}-{b}")
     if m["voz"] > p["voz_max"]: n -= min(30, 200 * (m["voz"] - p["voz_max"])); fora.append(f"ocupa a faixa da voz ({m['voz']})")
     if p["menor"] and not m["menor"]: n -= 15; fora.append("tom maior")
-    if m["buraco_db"] < -14: n -= 15; fora.append(f"some no meio ({m['buraco_db']} dB)")
+    if m["buraco_db"] < BURACO: n -= 15; fora.append(f"some no meio ({m['buraco_db']} dB)")
     return round(max(0, n)), fora
+
+
+def serve(f, minimo=70): m = f.get("medida") or {}; return m.get("nota", 0) >= minimo and m.get("buraco_db", 0) >= BURACO
 
 
 def medir_faixa(arq, seg=72.0, acento=None):
@@ -88,9 +92,9 @@ def gravar(log, root=R):
 
 
 def sortear(ep, root=R, nonce="", minimo=70):
-    """Sorteio com peso pela nota. O mesmo episodio com o mesmo nonce da sempre o mesmo resultado (auditavel)."""
+    """Sorteio com peso pela nota. Faixa que some no meio nao entra, por melhor que seja o resto (auditoria 27/12/2026: FORA 29 saiu com buraco de -15,9 dB). O mesmo episodio com o mesmo nonce da sempre o mesmo resultado (auditavel)."""
     from agents import vnc_naming as N
-    e = N.entry(ep, root); q = e["quadro"]; b = ler(root / BANCO); ok = {s: f for s, f in livres(q, root).items() if (f.get("medida") or {}).get("nota", 0) >= minimo}
+    e = N.entry(ep, root); q = e["quadro"]; b = ler(root / BANCO); ok = {s: f for s, f in livres(q, root).items() if serve(f, minimo)}
     if not ok: raise SystemExit(f"VNC_TRILHA_VAZIO {q}: nenhuma faixa livre com nota {minimo}+; medir mais finalistas ou ampliar o banco")
     ant = [x["episode"] for x in ler(root / REG)["music_used"] if x.get("episode") != ep and re.fullmatch(r"E\d+", x.get("episode") or "") and (N.entry(x["episode"], root) or {}).get("quadro") == q]
     ult = next((b["faixas"].get(slug_de(x.get("page")), {}).get("autor") for x in reversed(ler(root / REG)["music_used"]) if ant and x.get("episode") == ant[-1]), None)
@@ -108,5 +112,5 @@ if __name__ == "__main__":
         if "--seco" not in a:
             f = R / f"episodes/{a[1]}.json"; d = ler(f); d["music_page"] = PAG % x["slug"]; d["music_inicio"] = x["medida"]["inicio"]; f.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
     elif a[:1] == ["banco"]:
-        for q, p in ler(R / BANCO)["perfis"].items(): l = livres(q); print(q, "livres", len(l), "| medidas", sum(1 for f in l.values() if f.get("medida")), "| aprovadas no perfil", sum(1 for f in l.values() if (f.get("medida") or {}).get("nota", 0) >= 70))
+        for q, p in ler(R / BANCO)["perfis"].items(): l = livres(q); print(q, "livres", len(l), "| medidas", sum(1 for f in l.values() if f.get("medida")), "| aprovadas no perfil", sum(serve(f) for f in l.values()))
     else: sys.exit(__doc__)

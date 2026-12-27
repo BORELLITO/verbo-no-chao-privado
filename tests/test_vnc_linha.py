@@ -46,6 +46,10 @@ class Registro(Base):
     def test_onde_parou(self):
         for k, est in (({"PREVIA": "failure"}, "PAROU_NA_PREVIA"), ({"MONTAGEM": "skipped", "AVISOS": "2"}, "PAROU_NOS_AVISOS"), ({"MONTAGEM": "failure"}, "PAROU_NA_MONTAGEM"), ({"CONFERENCIA": "failure"}, "PAROU_NA_CONFERENCIA"), ({}, "PRONTO_PARA_ASSISTIR")):
             L.registrar(self.env(**k), self.r); self.assertEqual(self.estado()["estado"], est); self.assertFalse(self.estado()["dono_aprovou"])
+    def test_registro_guarda_montagem_e_motor_sorteados(self):
+        q = self.r / "data/linha/E37.json"; d = json.loads(q.read_text(encoding="utf8")) if q.exists() else {}; m = {"nome": "mural", "ressorteio": {"saiu": "dossie", "motivo": "teste"}}
+        q.parent.mkdir(parents=True, exist_ok=True); q.write_text(json.dumps({**d, "montagem": m, "motor": "fora_mesa"}), encoding="utf8"); L.registrar(self.env(), self.r)
+        self.assertEqual((self.estado()["montagem"], self.estado()["motor"]), (m, "fora_mesa"))
     def test_guardar_exige_ok_do_dono_e_o_mesmo_video(self):
         e = {"EVENTO": "workflow_dispatch", "EP_ENTRADA": "E37"}; L.registrar(self.env(), self.r)
         self.assertEqual(L.guardar(e, self.r), 1); self.assertFalse(self.estado()["dono_aprovou"])

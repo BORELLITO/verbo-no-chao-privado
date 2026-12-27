@@ -27,7 +27,7 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: vnc-drive
+  group: vnc-drive-${{ github.event.inputs.episodio || github.run_id }}   # fila unica cancelava em silencio os envios em espera (27/12/2026)
   cancel-in-progress: false
 jobs:
   drive:

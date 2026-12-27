@@ -13,9 +13,11 @@ class Trilha(unittest.TestCase):
     def test_nota_reprova_o_que_foge_do_tom(s):
         p = s.b["perfis"]["FORA"]["medida"]; bom = {"bpm": 95, "ataques_s": 2, "percussao": .1, "arco_db": 2, "voz": .3, "menor": True, "buraco_db": -5}
         s.assertEqual(T.nota(bom, p)[0], 100); s.assertLess(T.nota({**bom, "menor": False, "bpm": 170, "voz": .95}, p)[0], 70)
+    def test_faixa_que_some_no_meio_nao_entra_no_sorteio(s):
+        s.assertTrue(T.serve({"medida": {"nota": 85, "buraco_db": -13.9}})); s.assertFalse(T.serve({"medida": {"nota": 85, "buraco_db": -15.9}})); s.assertFalse(T.serve({}))
     def test_sorteio_e_auditavel_e_respeita_o_quadro(s):
         ep = "E47"
-        if not [f for f in T.livres("FORA").values() if (f.get("medida") or {}).get("nota", 0) >= 70]: s.skipTest("banco FORA esgotado")
+        if not [f for f in T.livres("FORA").values() if T.serve(f)]: s.skipTest("banco FORA esgotado")
         a = T.sortear(ep, nonce="x"); s.assertEqual(a["slug"], T.sortear(ep, nonce="x")["slug"]); s.assertEqual(a["quadro"], "FORA")
         s.assertGreaterEqual(len({T.sortear(ep, nonce=str(i))["slug"] for i in range(40)}), min(2, len(a["entre"])))
 

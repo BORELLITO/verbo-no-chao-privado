@@ -1,0 +1,197 @@
+{
+ "_": "Pares que a trava de obra repetida (tools/vnc_obras_repetidas.py) deixa passar. repetida=true so existe para videos feitos antes de 27/12/2026: nunca acrescentar outro.",
+ "pares": [
+  {
+   "obras": [
+    "E33-durer-maos",
+    "E50-maos"
+   ],
+   "repetida": true,
+   "motivo": "mesma pintura em dois videos ja aprovados pelo dono; achada na auditoria de 27/12/2026, videos mantidos"
+  },
+  {
+   "obras": [
+    "E33-gogh-sofrimento",
+    "E59-velho"
+   ],
+   "repetida": true,
+   "motivo": "mesma pintura em dois videos ja aprovados pelo dono; achada na auditoria de 27/12/2026, videos mantidos"
+  },
+  {
+   "obras": [
+    "E33-prodigo-rembrandt",
+    "E52-irmao"
+   ],
+   "repetida": true,
+   "motivo": "mesma pintura em dois videos ja aprovados pelo dono; achada na auditoria de 27/12/2026, videos mantidos"
+  },
+  {
+   "obras": [
+    "E34-honthorst-davi",
+    "E51-davi"
+   ],
+   "repetida": true,
+   "motivo": "mesma pintura em dois videos ja aprovados pelo dono; achada na auditoria de 27/12/2026, videos mantidos"
+  },
+  {
+   "obras": [
+    "E34-maes-oracao",
+    "E50-ora"
+   ],
+   "repetida": true,
+   "motivo": "mesma pintura em dois videos ja aprovados pelo dono; achada na auditoria de 27/12/2026, videos mantidos"
+  },
+  {
+   "obras": [
+    "E51-prece",
+    "E59-prece"
+   ],
+   "repetida": true,
+   "motivo": "mesma pintura em dois videos ja aprovados pelo dono; achada na auditoria de 27/12/2026, videos mantidos"
+  },
+  {
+   "obras": [
+    "E52-porcos",
+    "E65-porcos"
+   ],
+   "repetida": true,
+   "motivo": "mesma pintura em dois videos ja aprovados pelo dono; achada na auditoria de 27/12/2026, videos mantidos"
+  },
+  {
+   "obras": [
+    "E57-lenco",
+    "E63-chora"
+   ],
+   "repetida": true,
+   "motivo": "mesma pintura em dois videos ja aprovados pelo dono; achada na auditoria de 27/12/2026, videos mantidos"
+  },
+  {
+   "obras": [
+    "E61-viuva",
+    "E63-viuva"
+   ],
+   "repetida": true,
+   "motivo": "mesma pintura em dois videos ja aprovados pelo dono; achada na auditoria de 27/12/2026, videos mantidos"
+  },
+  {
+   "obras": [
+    "E32-champaigne-jb",
+    "E36-pastor"
+   ],
+   "repetida": false,
+   "motivo": "autores diferentes (Champaigne e Millet) com o mesmo primeiro nome; conferido pela ficha em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E33-hammershoi-costas",
+    "E42-portas"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E34-friedrich-lua",
+    "E42-mar"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E34-maes-oracao",
+    "E51-prece"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E34-maes-oracao",
+    "E59-prece"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E36-noite",
+    "E45-luar"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E38-byu",
+    "E59-cristo"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E38-byu",
+    "E70-pergunta"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E39-gigante",
+    "E43-medo"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E44-samaritano",
+    "E69-estrada"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E44-samaritano",
+    "E69-hospedaria"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E48-tentacao",
+    "E57-cristo"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E58-planta",
+    "E62-dor"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E59-cristo",
+    "E70-pergunta"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E59-lider",
+    "E62-pena"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  }
+ ]
+}
