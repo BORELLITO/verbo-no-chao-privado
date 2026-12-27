@@ -1,0 +1,57 @@
+{
+ "episode": "E70",
+ "protocolo": "v2",
+ "roteiro_sha": "552c9363abf02078",
+ "cenas_sha": {
+  "S01": "820ef1f14352",
+  "S02": "22f52672e28b",
+  "S03": "3ea6c59f901c",
+  "S04": "13b6bb8edb4e",
+  "S05": "aff9f0e91c72",
+  "S06": "9aba8e88e655",
+  "S07": "19751f8ccb1f",
+  "S08": "ef7cefd070f2",
+  "S09": "4916e2d724aa",
+  "S10": "25c2931595a5",
+  "S11": "70688f82de47",
+  "S12": "9504bde3e32c"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "Marcos 4:39",
+  "texto": "E ele, despertando, repreendeu o vento e disse ao mar: Acalma-te, emudece! O vento se aquietou, e fez-se grande bonança.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/mc/4"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S03",
+   "texto": "Deixaram a multidão e saíram pelo mar da Galileia.",
+   "conferida": true
+  },
+  {
+   "cena": "S05",
+   "texto": "As ondas batiam no barco, que já se enchia de água.",
+   "conferida": true
+  },
+  {
+   "cena": "S06",
+   "texto": "Alguns deles eram pescadores. Conheciam aquele mar, e tiveram medo.",
+   "conferida": true
+  },
+  {
+   "cena": "S08",
+   "texto": "Eles o acordaram: Mestre, não te importa que a gente morra?",
+   "conferida": true
+  },
+  {
+   "cena": "S11",
+   "texto": "Ele perguntou: por que vocês têm medo? Como é que não têm fé? E eles diziam: quem é este, que até o vento e o mar obedecem?",
+   "conferida": true
+  }
+ ],
+ "nota": "APROVADO_COM_AJUSTES; S05 (obrigatorio) e S11 (opcional) aplicados com a redacao exata do revisor."
+}

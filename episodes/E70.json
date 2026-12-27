@@ -1,0 +1,233 @@
+{
+ "id": "E70",
+ "number": 13,
+ "title_lines": [
+  "Jesus",
+  "acalma a",
+  "tempestade"
+ ],
+ "reference": "Marcos 4:35-41",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Qual história você quer ver?\\NConte nos comentários."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "Jesus dormia no barco enquanto a tempestade enchia tudo de água.",
+  "resumo": "O barco enchia de água e Jesus dormia na popa. Os discípulos o acordaram, ele falou, e o vento parou.",
+  "pergunta": "Qual história da Bíblia você quer ver aqui?",
+  "hashtags": [
+   "#historiasdabiblia",
+   "#jesus",
+   "#tempestade",
+   "#biblia"
+  ],
+  "emoji": "🌊",
+  "ponte": "Os discípulos perguntaram: quem é este, que até o vento e o mar obedecem?",
+  "chamada": "Compartilhe com alguém que gosta de ouvir a Bíblia contada."
+ },
+ "_instrucoes": "Motor historias_pintura. Nao autoriza publicacao.",
+ "selection": "contracts/e70_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E70.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Jesus dormia no barco enquanto a tempestade enchia tudo de água.",
+   "visual": {
+    "meaning": "Jesus dormia no barco enquanto a tempest",
+    "meaning_en": "Jesus dormia no barco enquanto a tempest",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "No fim da tarde, ele tinha dito aos discípulos: vamos para a outra margem.",
+   "visual": {
+    "meaning": "No fim da tarde, ele tinha dito aos disc",
+    "meaning_en": "No fim da tarde, ele tinha dito aos disc",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Deixaram a multidão e saíram pelo mar da Galileia.",
+   "visual": {
+    "meaning": "Deixaram a multidão e saíram pelo mar da",
+    "meaning_en": "Deixaram a multidão e saíram pelo mar da",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "biblical_reference",
+   "text": "No caminho, levantou-se um grande temporal.",
+   "visual": {
+    "meaning": "No caminho, levantou-se um grande tempor",
+    "meaning_en": "No caminho, levantou-se um grande tempor",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "biblical_reference",
+   "text": "As ondas batiam no barco, que já se enchia de água.",
+   "visual": {
+    "meaning": "As ondas batiam no barco, que já se ench",
+    "meaning_en": "As ondas batiam no barco, que já se ench",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Alguns deles eram pescadores. Conheciam aquele mar, e tiveram medo.",
+   "visual": {
+    "meaning": "Alguns deles eram pescadores. Conheciam ",
+    "meaning_en": "Alguns deles eram pescadores. Conheciam ",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "E Jesus dormia na popa, com a cabeça num travesseiro.",
+   "visual": {
+    "meaning": "E Jesus dormia na popa, com a cabeça num",
+    "meaning_en": "E Jesus dormia na popa, com a cabeça num",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Eles o acordaram: Mestre, não te importa que a gente morra?",
+   "visual": {
+    "meaning": "Eles o acordaram: Mestre, não te importa",
+    "meaning_en": "Eles o acordaram: Mestre, não te importa",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "reflection",
+   "text": "Jesus despertou, repreendeu o vento e disse ao mar: acalma-te, emudece.",
+   "visual": {
+    "meaning": "Jesus despertou, repreendeu o vento e di",
+    "meaning_en": "Jesus despertou, repreendeu o vento e di",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "O vento parou, e tudo ficou calmo.",
+   "visual": {
+    "meaning": "O vento parou, e tudo ficou calmo.",
+    "meaning_en": "O vento parou, e tudo ficou calmo.",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Ele perguntou: por que vocês têm medo? Como é que não têm fé? E eles diziam: quem é este, que até o vento e o mar obedecem?",
+   "visual": {
+    "meaning": "Ele perguntou: por que vocês têm medo? C",
+    "meaning_en": "Ele perguntou: por que vocês têm medo? C",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Qual história da Bíblia você quer ver aqui? Conta nos comentários e se inscreve no canal.",
+   "visual": {
+    "meaning": "Qual história da Bíblia você quer ver aq",
+    "meaning_en": "Qual história da Bíblia você quer ver aq",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "versiculo_chave": {
+  "ref": "Marcos 4:39",
+  "traducao": "ARA"
+ },
+ "audio_sha256": "PREENCHER",
+ "music_page": "https://mixkit.co/free-stock-music/i-believe-2/",
+ "music_inicio": 9.28
+}

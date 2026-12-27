@@ -91,8 +91,9 @@ Próximo: FORA DO CONTEXTO 31 (horários: docs/14)
 | HISTÓRIAS DA BÍBLIA 10 | O FILHO PRÓDIGO | Lucas 15:11-32 | E52 |
 | HISTÓRIAS DA BÍBLIA 11 | A RAINHA ESTER | Ester 2-9 | E55 |
 | HISTÓRIAS DA BÍBLIA 12 | O BOM SAMARITANO | Lucas 10:25-37 | E69 |
+| HISTÓRIAS DA BÍBLIA 13 | JESUS ACALMA A TEMPESTADE | Marcos 4:35-41 | E70 |
 
-Próximo: HISTÓRIAS DA BÍBLIA 13 (horários: docs/14)
+Próximo: HISTÓRIAS DA BÍBLIA 14 (horários: docs/14)
 
 ## Padrão de nomes no Drive
 

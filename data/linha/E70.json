@@ -1,0 +1,35 @@
+{
+ "episodio": "E70",
+ "estado": "EM_CRIACAO",
+ "solicitacao": {
+  "id": "dono 27/12/2026 00:26: fazer ate o episodio 15 do Historias da Biblia, todos juntos (13)",
+  "quando": "2026-12-27T04:29Z",
+  "tema_informado": true
+ },
+ "motor": "historias_pintura",
+ "cadastro": {
+  "quadro": "HDB",
+  "numero": 13,
+  "titulo": "JESUS ACALMA A TEMPESTADE",
+  "referencia": "Marcos 4:35-41",
+  "nota": "",
+  "atmosferas": [
+   "grandiosidade"
+  ],
+  "familiaridade": "HIPÓTESE editorial, sem métrica"
+ },
+ "montagem": {
+  "nome": "galeria",
+  "ultimas": [
+   "mergulho",
+   "dentro",
+   "dentro"
+  ],
+  "ideia": "as pinturas estão penduradas num museu; a câmera anda pela parede e entra em cada quadro; no fim, recua e mostra a última na parede",
+  "abertura": "nome dentro do primeiro quadro; perto de 2 s a câmera já anda para o segundo",
+  "versao": 1
+ },
+ "tentativas": 0,
+ "dono_aprovou": false,
+ "historico": []
+}
