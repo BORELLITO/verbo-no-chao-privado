@@ -50,43 +50,40 @@
  },
  "episodio": "E73",
  "nome": "FORA DO CONTEXTO 31 — “ATIRE A PRIMEIRA PEDRA”: E DEPOIS?",
- "estado": "PRONTO_PARA_ASSISTIR",
- "parou_em": null,
- "motivos": [],
- "tentativas": 0,
+ "estado": "PAROU_NA_MONTAGEM",
+ "parou_em": "PAROU_NA_MONTAGEM",
+ "motivos": [
+  "a montagem, a capa ou o audio reprovou: ler o log"
+ ],
+ "tentativas": 1,
  "avisos_previa": 0,
  "modo": "completo",
- "run_id": "52156179483",
- "pedido": "e73-l2",
+ "run_id": "52170342454",
+ "pedido": "som-aprovado-1",
  "impressao": {
-  "roteiro": "6bda4d8819fcd0e100c2fed079035c12c4f3dafc6f4b6c077949b4d9812dba43",
+  "roteiro": "5913655e7e5e8227ab608c4f4afebc5a8fea465e9afcd6844b52bb31ae5772aa",
   "voz": "dedd051dc329cde67b2b0f47bc0f072135936e779802cd81ed11f43d9392d6e4",
-  "plano": "f5d7e67eda9efcad0a8909a27184e3e2b4e572fe5977f984f057919ec113f384",
+  "plano": "0e0d772613b4928ab461e95d842e9aba9dbf858dd1c7322283130941dca091fc",
   "capa": "93cdcc9a6fe140b98c0b1d3a88c6559bf9c68e5a655fd684737f0b5c713ff9aa"
  },
  "versoes": {
   "nucleo": 11,
   "fora_mesa": 11,
-  "commit": "2a734f7ca8a2"
+  "commit": "648df089112e"
  },
  "etapas": {
   "previa": {
    "ok": true,
-   "run": "52156179483",
-   "quando": "2026-12-27T19:39Z"
+   "run": "52170342454",
+   "quando": "2026-12-27T21:21Z"
   },
   "montagem": {
-   "ok": true,
-   "run": "52156179483",
-   "quando": "2026-12-27T19:39Z"
-  },
-  "conferencia": {
-   "ok": true,
-   "run": "52156179483",
-   "quando": "2026-12-27T19:39Z"
+   "ok": false,
+   "run": "52170342454",
+   "quando": "2026-12-27T21:21Z"
   }
  },
- "quando": "2026-12-27T19:39Z",
+ "quando": "2026-12-27T21:21Z",
  "dono_aprovou": false,
  "drive": null,
  "historico": [
@@ -94,6 +91,12 @@
    "estado": "PRONTO_PARA_ASSISTIR",
    "run_id": "52151596311",
    "quando": "2026-12-27T18:56Z",
+   "motivos": []
+  },
+  {
+   "estado": "PRONTO_PARA_ASSISTIR",
+   "run_id": "52156179483",
+   "quando": "2026-12-27T19:39Z",
    "motivos": []
   }
  ]
