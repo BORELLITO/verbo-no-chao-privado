@@ -20,6 +20,7 @@ W, H = 1080, 1920
 AUDIO_SHA_PREFIX, AUDIO_SHA_SUFFIX = "35f43519", "b5685"
 MAX_BYTES = 150_000_000
 WORK = Path("/tmp/master"); WORK.mkdir(exist_ok=True)
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def get(url, binary=True, timeout=180):
@@ -197,6 +198,8 @@ def main(ep=None):
         refit, ass_path, srt, CAP_LEAD = build_whisper_timing(cfg, adur, caps, report)
         print("VNC_TIME whisper_pronto", round(time.time() - _T0), "s", flush=True)
     segs = []
+    som_c = ROOT / f"contracts/som_{ep}.json"; som_c = json.loads(som_c.read_text(encoding="utf8")) if som_c.exists() and motor_plano(ARTE) else None
+    if som_c: conferir_som(ep, cfg)   # antes de renderizar: contrato errado nao gasta 20 min de montagem
     if ARTE:
         from agents import vnc_arte
         vnc_arte.render_video(ARTE, refit, adur, WORK, report, TAIL_HOLD)
@@ -235,7 +238,6 @@ def main(ep=None):
     print("VNC_TIME concat_video", round(time.time() - _T0), "s", flush=True)
     final = WORK / "master.mp4"
     T = adur + TAIL_HOLD + TAIL_BLACK
-    som_c = ROOT / f"contracts/som_{ep}.json"; som_c = json.loads(som_c.read_text(encoding="utf8")) if som_c.exists() and motor_plano(ARTE) else None
     if som_c: music, som_t, som_e, som_m = trilha_composta(ep, som_c, cfg, WORK, T)
     else: music = fetch_music(WORK / "music.mp3", cfg["music_page"]); aparar_trilha(WORK / "music.mp3", cfg.get("music_inicio")); music["inicio"] = cfg.get("music_inicio") or 0
     mp = probe(WORK / "music.mp3"); music["seconds"] = round(mp["dur"], 2); report["music"] = music
@@ -308,11 +310,17 @@ def aparar_trilha(mp3, inicio):
     t = mp3.with_name("music_trecho.mp3"); subprocess.run([FF, "-v", "error", "-y", "-ss", f"{float(inicio):.2f}", "-i", str(mp3), "-map", "0:a", "-c", "copy", str(t)], check=True); t.replace(mp3)
 
 
-def trilha_composta(ep, c, cfg, work, T):
-    """Som do episodio (som/): trilha composta para as cenas dele. Erro de contrato para a montagem antes de renderizar o final."""
-    from som import compositor as K, contrato as C
-    e = C.validar(ep, cfg)
+def conferir_som(ep, cfg):
+    from som import contrato as C, mesa as MS
+    import soundfile, scipy   # noqa: falta de biblioteca aparece aqui, antes de renderizar
+    e = C.validar(ep, cfg); c = json.loads(C.arq(ep, ROOT).read_text(encoding="utf8"))
     if e: print("VNC_MASTER_ABORT som", json.dumps(e, ensure_ascii=False)); sys.exit(8)
+    for i in {i for l in c["efeitos"].values() for i in l} | {x["id"] for x in c.get("extras", []) + c.get("ambientes", [])}: (WORK / "efeitos").mkdir(exist_ok=True); MS.baixar(i, WORK / "efeitos")
+
+
+def trilha_composta(ep, c, cfg, work, T):
+    """Som do episodio (som/): trilha composta para as cenas dele."""
+    from som import compositor as K, contrato as C
     t = json.loads((work / "palavras.json").read_text(encoding="utf8")); ev = json.loads((work / "eventos.json").read_text(encoding="utf8")); m = C.musica_pronta(c, ROOT)
     if m is None: m = K.compor(c, t, ev, T + 1)[0]
     f = work / "music.f32"; m.astype("<f4").tofile(f); subprocess.run([FF, "-v", "error", "-y", "-f", "f32le", "-ac", "2", "-ar", "48000", "-i", str(f), "-af", "apad=pad_dur=3", "-b:a", "192k", str(work / "music.mp3")], check=True); f.unlink()
