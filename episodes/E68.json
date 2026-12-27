@@ -1,0 +1,234 @@
+{
+ "id": "E68",
+ "number": 30,
+ "title_lines": [
+  "Ele enxugará",
+  "toda",
+  "lágrima"
+ ],
+ "reference": "Apocalipse 21:4",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Compartilhe com quem\\Nprecisa ouvir isso."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "Você ainda chora por alguém que partiu?",
+  "resumo": "Apocalipse não esconde as lágrimas. Diz que, quando Deus fizer novas todas as coisas, ele mesmo vai enxugar cada uma.",
+  "ponte": "Leia Apocalipse 21:3-5 e Salmo 34:18 (ARA).",
+  "pergunta": "De quem você sente saudade hoje?",
+  "chamada": "Compartilhe com quem precisa ouvir isso.",
+  "hashtags": [
+   "#doresdavida",
+   "#apocalipse21",
+   "#palavradedeus",
+   "#saudade"
+  ],
+  "emoji": "🤍"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e68_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E68.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Apocalipse 21:4",
+  "texto": "E lhes enxugará dos olhos toda lágrima, e a morte já não existirá, já não haverá luto, nem pranto, nem dor, porque as primeiras coisas passaram.",
+  "traducao": "ARA"
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Você ainda chora por alguém que partiu?",
+   "visual": {
+    "meaning": "luto",
+    "meaning_en": "luto",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "A casa ficou quieta, e a saudade chega sem avisar.",
+   "visual": {
+    "meaning": "casa vazia",
+    "meaning_en": "casa vazia",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Apocalipse vinte e um, versículo quatro: E lhes enxugará dos olhos toda lágrima, e a morte já não existirá, já não haverá luto, nem pranto, nem dor, porque as primeiras coisas passaram.",
+   "visual": {
+    "meaning": "versículo",
+    "meaning_en": "versículo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "É promessa para o dia em que Deus fizer tudo novo.",
+   "visual": {
+    "meaning": "promessa futura",
+    "meaning_en": "promessa futura",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Por isso, ainda existe luto. E chorar não é falta de esperança.",
+   "visual": {
+    "meaning": "luto permitido",
+    "meaning_en": "luto permitido",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "O texto não esconde as lágrimas. Diz que o próprio Deus vai enxugar.",
+   "visual": {
+    "meaning": "Deus enxuga",
+    "meaning_en": "Deus enxuga",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "application",
+   "text": "Antes disso, João ouve que Deus vai morar com o seu povo.",
+   "visual": {
+    "meaning": "João ouve",
+    "meaning_en": "João ouve",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "application",
+   "text": "A morte não terá a última palavra.",
+   "visual": {
+    "meaning": "morte vencida",
+    "meaning_en": "morte vencida",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Hoje, você pode chorar na presença dele, sem pressa.",
+   "visual": {
+    "meaning": "chorar com Deus",
+    "meaning_en": "chorar com Deus",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Senhor, tu conheces o meu choro. Me dá força para hoje.",
+   "visual": {
+    "meaning": "oração",
+    "meaning_en": "oração",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Se pesar demais, procure alguém de confiança ou um profissional de saúde.",
+   "visual": {
+    "meaning": "ajuda",
+    "meaning_en": "ajuda",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "A saudade pode ficar. Mas o choro não é para sempre.",
+   "visual": {
+    "meaning": "esperança",
+    "meaning_en": "esperança",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER",
+ "music_page": "https://mixkit.co/free-stock-music/lullaby-night/",
+ "music_inicio": 8.0
+}

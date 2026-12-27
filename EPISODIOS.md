@@ -37,8 +37,9 @@ O **id interno** (`E01`…) é só a chave estável de arquivos, hashes e regist
 | DORES DA VIDA 27 | DEUS AMOU O MUNDO | João 3:16 | E59 |
 | DORES DA VIDA 28 | NADA NOS SEPARARÁ DO AMOR DE DEUS | Romanos 8:39 | E61 |
 | DORES DA VIDA 29 | A MINHA GRAÇA TE BASTA | 2 Coríntios 12:9 | E67 |
+| DORES DA VIDA 30 | ELE ENXUGARÁ TODA LÁGRIMA | Apocalipse 21:4 | E68 |
 
-Próximo: DORES DA VIDA 30 (horários: docs/14)
+Próximo: DORES DA VIDA 31 (horários: docs/14)
 
 ## QUADRO - FORA DO CONTEXTO
 
