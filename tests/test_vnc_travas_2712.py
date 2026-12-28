@@ -67,10 +67,13 @@ class Travas2712(unittest.TestCase):
 
     def test_um_video_por_dia_e_registro_so_da_grade(self):
         import datetime as dt
-        r = self.raiz("data"); g = json.loads((r / "data/grade_atual.json").read_text(encoding="utf8"))["itens"]; ag = dt.datetime.fromisoformat(g[2]["quando"])
-        self.assertNotIn("mesmo dia", " ".join(V.vez(g[2]["id"], ag, r)))
-        self.muda(r / "data/grade_atual.json", lambda d: d["itens"][3].update(quando=d["itens"][2]["quando"][:10] + "T11:00:00-03:00"))
-        self.assertIn("mesmo dia", " ".join(V.vez(g[2]["id"], ag, r)))
+        # usa sempre o proximo video ainda nao postado: o teste nao vence quando a grade anda
+        r = self.raiz("data"); g = json.loads((r / "data/grade_atual.json").read_text(encoding="utf8"))["itens"]; post = V.feitos(r)
+        n = next((i for i, x in enumerate(g[:-1]) if not V.completo(x["id"], post)), None)
+        if n is None: self.skipTest("grade inteira ja postada")
+        ag = dt.datetime.fromisoformat(g[n]["quando"]); self.assertNotIn("mesmo dia", " ".join(V.vez(g[n]["id"], ag, r)))
+        self.muda(r / "data/grade_atual.json", lambda d: d["itens"][n + 1].update(quando=d["itens"][n]["quando"][:10] + "T11:00:00-03:00"))
+        self.assertIn("mesmo dia", " ".join(V.vez(g[n]["id"], ag, r)))
         with self.assertRaisesRegex(V.Trava, "fora da grade"): V.registrar("E72", "youtube", "publicado", "https://x", root=r)
 
     def test_posta_so_o_que_foi_aprovado(self):
