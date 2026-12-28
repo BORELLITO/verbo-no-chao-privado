@@ -1,21 +1,4 @@
 {
- "episodio": "E75",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "dono, 27/12 14:43 e 20:40",
-  "quando": "2026-12-27T23:46Z",
-  "tema_informado": true
- },
- "motor": "historias_pintura",
- "cadastro": {
-  "quadro": "HDB",
-  "numero": 16,
-  "titulo": "SALOMÃO E AS DUAS MÃES",
-  "referencia": "1 Reis 3:16-28",
-  "nota": "tema pedido pelo dono",
-  "atmosferas": [],
-  "familiaridade": "HIPÓTESE"
- },
  "montagem": {
   "nome": "mosaico",
   "ultimas": [
@@ -27,7 +10,61 @@
   "abertura": "as últimas pedrinhas se encaixam em volta do nome; perto de 2 s a imagem vira outra",
   "versao": 1
  },
+ "motor": "historias_pintura",
+ "cadastro": {
+  "quadro": "HDB",
+  "numero": 16,
+  "titulo": "SALOMÃO E AS DUAS MÃES",
+  "referencia": "1 Reis 3:16-28",
+  "nota": "tema pedido pelo dono",
+  "atmosferas": [],
+  "familiaridade": "HIPÓTESE"
+ },
+ "solicitacao": {
+  "id": "dono, 27/12 14:43 e 20:40",
+  "quando": "2026-12-27T23:46Z",
+  "tema_informado": true
+ },
+ "episodio": "E75",
+ "nome": "HISTÓRIAS DA BÍBLIA 16 — SALOMÃO E AS DUAS MÃES",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
  "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "52192252367",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "d657c4c709ef29d97481ba07b5df313c8873054d1a880eb7a7db94ae379952d3",
+  "voz": "2014997fac9f669fa92c7b8ecdc5e493152b0e260b5a6e831a3d42cacafce819",
+  "plano": "0d8aaa1ec87c63dd0f0b2d97f7397b1143de67e07a590d204c497b11f60bb049",
+  "capa": "514bb8f64ab97b9cf2e49457279e85f9eb4b72dd798adacc8888206fc57eedfa"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "historias_pintura": 10,
+  "commit": "6421cde2928c"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "52192252367",
+   "quando": "2026-12-28T00:18Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "52192252367",
+   "quando": "2026-12-28T00:18Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "52192252367",
+   "quando": "2026-12-28T00:18Z"
+  }
+ },
+ "quando": "2026-12-28T00:18Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
