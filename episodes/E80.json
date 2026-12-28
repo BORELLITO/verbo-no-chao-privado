@@ -1,0 +1,233 @@
+{
+ "id": "E80",
+ "number": 32,
+ "title_lines": [
+  "Tende",
+  "bom",
+  "ânimo"
+ ],
+ "reference": "João 16:33",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Compartilhe com quem\\Nprecisa ouvir isso."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "Mal passa um problema, e já chega outro?",
+  "resumo": "Jesus não prometeu uma vida sem aflição. Prometeu paz nele, no meio dela.",
+  "ponte": "Leia João 16:20-33 e João 14:27 (ARA).",
+  "pergunta": "Por quem você quer orar hoje?",
+  "chamada": "Compartilhe com quem precisa ouvir isso.",
+  "hashtags": [
+   "#doresdavida",
+   "#joao16",
+   "#palavradedeus",
+   "#bomanimo"
+  ],
+  "emoji": "🤍"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e80_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E80.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "João 16:33",
+  "texto": "Estas coisas vos tenho dito para que tenhais paz em mim. No mundo, passais por aflições; mas tende bom ânimo; eu venci o mundo.",
+  "traducao": "ARA"
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Mal passa um problema, e já chega outro?",
+   "visual": {
+    "meaning": "um problema atrás do outro",
+    "meaning_en": "um problema atrás do outro",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Você tenta ser forte, mas o coração cansa.",
+   "visual": {
+    "meaning": "cansaço",
+    "meaning_en": "cansaço",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "João dezesseis, versículo trinta e três: Estas coisas vos tenho dito para que tenhais paz em mim. No mundo, passais por aflições; mas tende bom ânimo; eu venci o mundo.",
+   "visual": {
+    "meaning": "versículo",
+    "meaning_en": "versículo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Jesus disse isso aos discípulos, na noite em que foi preso.",
+   "visual": {
+    "meaning": "despedida",
+    "meaning_en": "despedida",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Ele não escondeu: quem segue Jesus também passa por aflição.",
+   "visual": {
+    "meaning": "aflição",
+    "meaning_en": "aflição",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Por isso, sofrer não é sinal de pouca fé.",
+   "visual": {
+    "meaning": "fé",
+    "meaning_en": "fé",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "application",
+   "text": "E repare onde está a paz: em mim, ele disse. Não em uma vida sem problema.",
+   "visual": {
+    "meaning": "paz em Jesus",
+    "meaning_en": "paz em Jesus",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "application",
+   "text": "Bom ânimo não é fingir que está tudo bem. É ter coragem, porque ele venceu.",
+   "visual": {
+    "meaning": "coragem",
+    "meaning_en": "coragem",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Jesus sabia que eles iam fugir. Mesmo assim, falou de paz.",
+   "visual": {
+    "meaning": "fuga e paz",
+    "meaning_en": "fuga e paz",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Senhor, me dá a tua paz no meio disso.",
+   "visual": {
+    "meaning": "oração",
+    "meaning_en": "oração",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Se estiver pesado demais, procure alguém de confiança ou um profissional de saúde.",
+   "visual": {
+    "meaning": "ajuda",
+    "meaning_en": "ajuda",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "A aflição é real. Mas ela não tem a última palavra.",
+   "visual": {
+    "meaning": "esperança",
+    "meaning_en": "esperança",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER",
+ "music_page": "propria"
+}

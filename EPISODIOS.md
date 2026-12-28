@@ -39,8 +39,9 @@ O **id interno** (`E01`…) é só a chave estável de arquivos, hashes e regist
 | DORES DA VIDA 29 | A MINHA GRAÇA TE BASTA | 2 Coríntios 12:9 | E67 |
 | DORES DA VIDA 30 | ELE ENXUGARÁ TODA LÁGRIMA | Apocalipse 21:4 | E68 |
 | DORES DA VIDA 31 | QUANDO PASSARES PELAS ÁGUAS | Isaías 43:2 | E74 |
+| DORES DA VIDA 32 | TENDE BOM ÂNIMO | João 16:33 | E80 |
 
-Próximo: DORES DA VIDA 32 (horários: docs/14)
+Próximo: DORES DA VIDA 33 (horários: docs/14)
 
 ## QUADRO - FORA DO CONTEXTO
 
