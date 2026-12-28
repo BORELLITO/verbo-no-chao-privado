@@ -1,0 +1,232 @@
+{
+ "id": "E79",
+ "number": 20,
+ "title_lines": [
+  "Emaús:",
+  "o estranho",
+  "no caminho"
+ ],
+ "reference": "Lucas 24:13-35",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Qual história você quer ver?\\NConte nos comentários."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "Jesus caminhou com dois discípulos, e eles não o reconheceram.",
+  "resumo": "Dois discípulos iam tristes para Emaús. Um estranho caminhou com eles, e só à mesa eles souberam quem era.",
+  "pergunta": "Qual história da Bíblia você quer ver aqui?",
+  "hashtags": [
+   "#historiasdabiblia",
+   "#jesus",
+   "#lucas24",
+   "#biblia"
+  ],
+  "emoji": "🍞",
+  "ponte": "Leia Lucas 24:13-35 (ARA).",
+  "chamada": "Compartilhe com alguém que gosta de ouvir a Bíblia contada."
+ },
+ "_instrucoes": "Motor historias_pintura. Nao autoriza publicacao.",
+ "selection": "contracts/e79_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E79.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Jesus caminhou com dois discípulos, e eles não o reconheceram.",
+   "visual": {
+    "meaning": "estrada e rosto",
+    "meaning_en": "estrada e rosto",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Era o terceiro dia desde a morte dele.",
+   "visual": {
+    "meaning": "sepultamento",
+    "meaning_en": "sepultamento",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Os dois iam de Jerusalém para Emaús, conversando sobre tudo o que tinha acontecido.",
+   "visual": {
+    "meaning": "caminho",
+    "meaning_en": "caminho",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "biblical_reference",
+   "text": "Um homem chegou perto e perguntou: sobre o que vocês estão falando?",
+   "visual": {
+    "meaning": "aproximação",
+    "meaning_en": "aproximação",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "biblical_reference",
+   "text": "Eles pararam, tristes. Um deles se chamava Cleopas.",
+   "visual": {
+    "meaning": "tristeza",
+    "meaning_en": "tristeza",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "E disseram: a gente esperava que Jesus fosse libertar Israel. Mas ele foi crucificado.",
+   "visual": {
+    "meaning": "esperança e cruz",
+    "meaning_en": "esperança e cruz",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "E algumas mulheres contaram que o túmulo estava vazio.",
+   "visual": {
+    "meaning": "túmulo vazio",
+    "meaning_en": "túmulo vazio",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Então, o estranho explicou o que as Escrituras diziam sobre o Cristo.",
+   "visual": {
+    "meaning": "Escrituras",
+    "meaning_en": "Escrituras",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "reflection",
+   "text": "Já era tarde, e eles pediram: fica com a gente.",
+   "visual": {
+    "meaning": "entardecer",
+    "meaning_en": "entardecer",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "À mesa, ele pegou o pão, abençoou, partiu e deu a eles.",
+   "visual": {
+    "meaning": "pão partido",
+    "meaning_en": "pão partido",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Então, os olhos deles se abriram: era Jesus, vivo! Ele desapareceu, e os dois voltaram na mesma hora a Jerusalém e contaram tudo.",
+   "visual": {
+    "meaning": "olhos abertos",
+    "meaning_en": "olhos abertos",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Qual história da Bíblia você quer ver aqui? Conta nos comentários e se inscreve no canal.",
+   "visual": {
+    "meaning": "convite",
+    "meaning_en": "convite",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "versiculo_chave": {
+  "ref": "Lucas 24:31",
+  "traducao": "ARA"
+ },
+ "audio_sha256": "PREENCHER",
+ "music_page": "propria"
+}
