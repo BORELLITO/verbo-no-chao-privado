@@ -4,24 +4,24 @@
  "ideia": "Sai do peso de uma culpa antiga, que curva as costas, e chega ao descanso de quem contou a verdade a Deus e foi perdoado.",
  "cenas": {
   "S01": {
-   "funcao": "quieto",
-   "porque": "a idosa curvada na sala, longe dos outros: quase silêncio"
+   "funcao": "descida",
+   "porque": "a mulher parada na porta com a culpa antiga: a melodia desce degrau por degrau"
   },
   "S02": {
-   "funcao": "descida",
-   "porque": "a lembrança que volta: a melodia desce devagar, sem ameaça"
+   "funcao": "recolhe",
+   "porque": "o rosto de Pedro na mão, depois de atravessar a porta: cuidado, sem peso"
   },
   "S03": {
    "funcao": "versiculo",
-   "porque": "a promessa do perdão sobre a água que cai: o pulso para"
+   "porque": "o amanhecer e a água que cai enquanto a promessa é lida: o pulso para"
   },
   "S04": {
    "funcao": "firme",
    "porque": "João escreve a quem já crê: chão firme"
   },
   "S05": {
-   "funcao": "recolhe",
-   "porque": "a mulher de joelhos diante de Deus: contar a verdade sem medo"
+   "funcao": "calor",
+   "porque": "a mulher de cabeça baixa, em oração: contar a verdade sem medo"
   },
   "S06": {
    "funcao": "abre",
@@ -37,11 +37,11 @@
   },
   "S09": {
    "funcao": "quieto",
-   "porque": "a frase que protege quem foi ferido precisa ser ouvida inteira"
+   "porque": "a mulher que costura o que rasgou e a idosa que foi ferida: a frase precisa ser ouvida inteira"
   },
   "S10": {
    "funcao": "oracao",
-   "porque": "a confissão dita a Deus: um instrumento só"
+   "porque": "as mulheres orando no átrio: a confissão com um instrumento só"
   },
   "S11": {
    "funcao": "recolhe",
@@ -49,7 +49,7 @@
   },
   "S12": {
    "funcao": "caminho",
-   "porque": "a idosa do começo diante do sol que nasce"
+   "porque": "a mesma porta do começo, agora com a manhã do outro lado"
   }
  },
  "final": "maior",
@@ -77,10 +77,11 @@
   ],
   "harmonia": {
    "S01": [
-    "iv"
+    "i"
    ],
    "S02": [
-    "i"
+    "VI",
+    "iv"
    ],
    "S03": [
     "i",
@@ -92,8 +93,8 @@
     "iv"
    ],
    "S05": [
-    "iv",
-    "V"
+    "III",
+    "VI"
    ],
    "S06": [
     "VI",
@@ -155,6 +156,31 @@
   ]
  },
  "extras": [],
- "ambientes": [],
- "assinatura": "ad0588457d213e1f"
+ "ambientes": [
+  {
+   "id": 1789,
+   "de": "S01",
+   "ate": "S01",
+   "nivel": -37
+  },
+  {
+   "id": 2454,
+   "de": "S03",
+   "ate": "S03",
+   "nivel": -37
+  },
+  {
+   "id": 2452,
+   "de": "S07",
+   "ate": "S07",
+   "nivel": -37
+  },
+  {
+   "id": 1210,
+   "de": "S12",
+   "ate": "S12",
+   "nivel": -36
+  }
+ ],
+ "assinatura": "07fe38d80a656d7e"
 }
