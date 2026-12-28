@@ -1,0 +1,232 @@
+{
+ "id": "E77",
+ "number": 18,
+ "title_lines": [
+  "Saulo no",
+  "caminho de",
+  "Damasco"
+ ],
+ "reference": "Atos 9:1-22",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Qual história você quer ver?\\NConte nos comentários."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "Saulo perseguia os cristãos, até que uma luz o derrubou.",
+  "resumo": "Saulo ia a Damasco prender cristãos. No caminho, encontrou Jesus, e a vida dele mudou de rumo.",
+  "pergunta": "Qual história da Bíblia você quer ver aqui?",
+  "hashtags": [
+   "#historiasdabiblia",
+   "#paulo",
+   "#atos9",
+   "#biblia"
+  ],
+  "emoji": "⚡",
+  "ponte": "Leia Atos 9:1-22 (ARA).",
+  "chamada": "Compartilhe com alguém que gosta de ouvir a Bíblia contada."
+ },
+ "_instrucoes": "Motor historias_pintura. Nao autoriza publicacao.",
+ "selection": "contracts/e77_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E77.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Saulo perseguia os cristãos, até que uma luz o derrubou.",
+   "visual": {
+    "meaning": "luz e queda",
+    "meaning_en": "luz e queda",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Ele conhecia as Escrituras, e achava que estava servindo a Deus.",
+   "visual": {
+    "meaning": "zelo sem entender",
+    "meaning_en": "zelo sem entender",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Entrava nas casas, e levava homens e mulheres para a prisão.",
+   "visual": {
+    "meaning": "perseguição",
+    "meaning_en": "perseguição",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "biblical_reference",
+   "text": "Com cartas do sumo sacerdote, viajou a Damasco para prender mais.",
+   "visual": {
+    "meaning": "viagem",
+    "meaning_en": "viagem",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "biblical_reference",
+   "text": "Perto da cidade, uma luz do céu brilhou, e ele caiu no chão.",
+   "visual": {
+    "meaning": "queda",
+    "meaning_en": "queda",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "E ouviu uma voz: Saulo, Saulo, por que você me persegue?",
+   "visual": {
+    "meaning": "a voz",
+    "meaning_en": "a voz",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Ele perguntou: quem é o Senhor? E ouviu: eu sou Jesus.",
+   "visual": {
+    "meaning": "eu sou Jesus",
+    "meaning_en": "eu sou Jesus",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Saulo se levantou cego. Foi levado pela mão, e ficou três dias sem ver.",
+   "visual": {
+    "meaning": "cegueira",
+    "meaning_en": "cegueira",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "reflection",
+   "text": "O Senhor enviou Ananias, que sabia quem era Saulo, mas foi.",
+   "visual": {
+    "meaning": "obediência",
+    "meaning_en": "obediência",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Pôs as mãos sobre ele e disse: Saulo, irmão. E Saulo voltou a ver.",
+   "visual": {
+    "meaning": "irmão",
+    "meaning_en": "irmão",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "O homem que prendia os cristãos foi batizado, e passou a anunciar Jesus. Nós o conhecemos como o apóstolo Paulo.",
+   "visual": {
+    "meaning": "Paulo",
+    "meaning_en": "Paulo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Qual história da Bíblia você quer ver aqui? Conta nos comentários e se inscreve no canal.",
+   "visual": {
+    "meaning": "convite",
+    "meaning_en": "convite",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "versiculo_chave": {
+  "ref": "Atos 9:18",
+  "traducao": "ARA"
+ },
+ "audio_sha256": "PREENCHER",
+ "music_page": "propria"
+}

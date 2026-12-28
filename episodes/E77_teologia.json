@@ -1,0 +1,222 @@
+{
+ "episode": "E77",
+ "referencia": "Atos 9:1-22",
+ "pesquisado_em": "2026-12-28",
+ "revisor": "Pesquisa do orquestrador; revisão independente separada",
+ "parecer": "APROVADO",
+ "posicoes_adotadas": {
+  "narracao": "História contada em terceira pessoa, com falas parafraseadas, sem aspas na tela.",
+  "limite": "Não diz que Saulo caiu de um cavalo nem que o nome dele mudou nesse dia: o texto não diz."
+ },
+ "autoria_consenso": [],
+ "alegacoes": [
+  {
+   "id": "F01",
+   "cenas": [
+    "S01",
+    "S05"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Perto de Damasco, uma luz do céu brilha ao redor de Saulo, e ele cai por terra.",
+   "versiculos": [
+    "Atos 9:3-4"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Atos 9 — YouVersion, ARA",
+     "url": "https://www.bible.com/bible/1608/ACT.9.ARA",
+     "tipo": "biblia",
+     "nota": "v.1-22 conferidos em 28/12/2026."
+    }
+   ],
+   "risco": "Imaginar queda de cavalo.",
+   "mitigacao": "A narração diz só que ele caiu no chão."
+  },
+  {
+   "id": "F02",
+   "cenas": [
+    "S02"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Paulo se diz instruído na lei e zeloso para com Deus, e achava que devia agir contra o nome de Jesus.",
+   "versiculos": [
+    "Atos 22:3",
+    "Atos 26:9"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Atos 22 — YouVersion, ARA",
+     "url": "https://www.bible.com/bible/1608/ACT.22.ARA",
+     "tipo": "biblia",
+     "nota": "v.3: instruído na lei, zeloso para com Deus."
+    },
+    {
+     "titulo": "Atos 26 — YouVersion, ARA",
+     "url": "https://www.bible.com/bible/1608/ACT.26.ARA",
+     "tipo": "biblia",
+     "nota": "v.9: ele mesmo diz que lhe parecia dever agir contra o nome de Jesus."
+    }
+   ],
+   "risco": "Parecer desculpa para a perseguição.",
+   "mitigacao": "A S03 mostra em seguida o mal que ele fazia."
+  },
+  {
+   "id": "F03",
+   "cenas": [
+    "S03"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Saulo entrava pelas casas e levava homens e mulheres para a prisão.",
+   "versiculos": [
+    "Atos 8:3"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Atos 8 — YouVersion, ARA",
+     "url": "https://www.bible.com/bible/1608/ACT.8.ARA",
+     "tipo": "biblia",
+     "nota": "v.3: entrava pelas casas, arrastando homens e mulheres, e os encerrava no cárcere."
+    }
+   ],
+   "risco": "Detalhe violento.",
+   "mitigacao": "Diz só que levava para a prisão."
+  },
+  {
+   "id": "F04",
+   "cenas": [
+    "S04"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Leva cartas do sumo sacerdote para as sinagogas de Damasco, para prender os do Caminho.",
+   "versiculos": [
+    "Atos 9:1-2"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Atos 9 — YouVersion, ARA",
+     "url": "https://www.bible.com/bible/1608/ACT.9.ARA",
+     "tipo": "biblia",
+     "nota": "v.1-22 conferidos em 28/12/2026."
+    }
+   ],
+   "risco": "Generalizar contra os judeus.",
+   "mitigacao": "Fala só da missão de Saulo."
+  },
+  {
+   "id": "F05",
+   "cenas": [
+    "S06",
+    "S07"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "A voz pergunta por que ele a persegue; ele pergunta quem é; a resposta é Jesus.",
+   "versiculos": [
+    "Atos 9:4-5"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Atos 9 — YouVersion, ARA",
+     "url": "https://www.bible.com/bible/1608/ACT.9.ARA",
+     "tipo": "biblia",
+     "nota": "v.1-22 conferidos em 28/12/2026."
+    }
+   ],
+   "risco": "Paráfrase tomada como citação.",
+   "mitigacao": "Sem aspas na tela; referência na postagem."
+  },
+  {
+   "id": "F06",
+   "cenas": [
+    "S08"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Fica sem ver, é levado pela mão a Damasco, e passa três dias assim.",
+   "versiculos": [
+    "Atos 9:8-9"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Atos 9 — YouVersion, ARA",
+     "url": "https://www.bible.com/bible/1608/ACT.9.ARA",
+     "tipo": "biblia",
+     "nota": "v.1-22 conferidos em 28/12/2026."
+    }
+   ],
+   "risco": "Omitir o jejum.",
+   "mitigacao": "Omissão só por tempo."
+  },
+  {
+   "id": "F07",
+   "cenas": [
+    "S09",
+    "S10"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "O Senhor manda Ananias, que conhece a fama de Saulo e vai; impõe as mãos, chama-o de irmão, e ele volta a ver.",
+   "versiculos": [
+    "Atos 9:10-18"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Atos 9 — YouVersion, ARA",
+     "url": "https://www.bible.com/bible/1608/ACT.9.ARA",
+     "tipo": "biblia",
+     "nota": "v.1-22 conferidos em 28/12/2026."
+    }
+   ],
+   "risco": "Prometer cura por imposição de mãos.",
+   "mitigacao": "Só relata o fato, sem aplicar ao espectador."
+  },
+  {
+   "id": "F08",
+   "cenas": [
+    "S11"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "É batizado e prega que Jesus é o Filho de Deus; é o mesmo chamado Paulo.",
+   "versiculos": [
+    "Atos 9:18-20",
+    "Atos 13:9"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Atos 9 — YouVersion, ARA",
+     "url": "https://www.bible.com/bible/1608/ACT.9.ARA",
+     "tipo": "biblia",
+     "nota": "v.1-22 conferidos em 28/12/2026."
+    }
+   ],
+   "risco": "Dizer que o nome mudou na conversão.",
+   "mitigacao": "Diz só que o conhecemos como Paulo."
+  }
+ ],
+ "omissoes_de_contexto": [
+  {
+   "item": "A morte de Estêvão (Atos 7:58; 8:1)",
+   "decisao": "ressalvar",
+   "justificativa": "Não cabe no tempo; a S03 já mostra a perseguição."
+  },
+  {
+   "item": "v.15-16: escolhido para levar o nome aos gentios e sofrer por ele",
+   "decisao": "ressalvar",
+   "justificativa": "A postagem indica o texto inteiro."
+  }
+ ],
+ "cenas_hash": {}
+}

@@ -1,0 +1,164 @@
+{
+ "episodio": "E77",
+ "quadro": "HDB",
+ "ideia": "",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": ""
+  },
+  "S02": {
+   "funcao": "pulso",
+   "porque": ""
+  },
+  "S03": {
+   "funcao": "calor",
+   "porque": ""
+  },
+  "S04": {
+   "funcao": "aperto",
+   "porque": ""
+  },
+  "S05": {
+   "funcao": "quieto",
+   "porque": ""
+  },
+  "S06": {
+   "funcao": "pulso",
+   "porque": ""
+  },
+  "S07": {
+   "funcao": "aperto",
+   "porque": ""
+  },
+  "S08": {
+   "funcao": "descida",
+   "porque": ""
+  },
+  "S09": {
+   "funcao": "volta",
+   "porque": ""
+  },
+  "S10": {
+   "funcao": "abre",
+   "porque": ""
+  },
+  "S11": {
+   "funcao": "vitoria",
+   "porque": ""
+  },
+  "S12": {
+   "funcao": "caminho",
+   "porque": ""
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 1117516272,
+  "conjunto": "deserto",
+  "tom": "A",
+  "passo_s": 0.331,
+  "desenho": [
+   0,
+   2,
+   1,
+   2,
+   0,
+   2,
+   3,
+   1
+  ],
+  "motivo": [
+   0,
+   3,
+   4,
+   2,
+   3
+  ],
+  "ritmo": [
+   1,
+   2,
+   2
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "i",
+    "iv"
+   ],
+   "S03": [
+    "VI",
+    "III"
+   ],
+   "S04": [
+    "VI",
+    "V"
+   ],
+   "S05": [
+    "iv"
+   ],
+   "S06": [
+    "i",
+    "iv"
+   ],
+   "S07": [
+    "iv",
+    "V"
+   ],
+   "S08": [
+    "i"
+   ],
+   "S09": [
+    "i"
+   ],
+   "S10": [
+    "iv",
+    "VII",
+    "III"
+   ],
+   "S11": [
+    "VI",
+    "VII",
+    "i"
+   ],
+   "S12": [
+    "VI",
+    "VII",
+    "III"
+   ]
+  },
+  "tambor": [
+   2,
+   3,
+   7,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1530,
+   2383
+  ],
+  "tira": [
+   2380,
+   2384,
+   2996
+  ],
+  "caneta": [
+   2376
+  ],
+  "ar": [
+   1474,
+   2607
+  ],
+  "sopro": [
+   1471,
+   1468
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "68ddbad1ae1ad52b"
+}

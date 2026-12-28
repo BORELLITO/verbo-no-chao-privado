@@ -98,8 +98,9 @@ Próximo: FORA DO CONTEXTO 32 (horários: docs/14)
 | HISTÓRIAS DA BÍBLIA 15 | MOISÉS NO CESTO | Êxodo 1-2 | E72 |
 | HISTÓRIAS DA BÍBLIA 16 | SALOMÃO E AS DUAS MÃES | 1 Reis 3:16-28 | E75 |
 | HISTÓRIAS DA BÍBLIA 17 | NOEMI E RUTE | Rute 1-4 | E76 |
+| HISTÓRIAS DA BÍBLIA 18 | SAULO NO CAMINHO DE DAMASCO | Atos 9:1-22 | E77 |
 
-Próximo: HISTÓRIAS DA BÍBLIA 18 (horários: docs/14)
+Próximo: HISTÓRIAS DA BÍBLIA 19 (horários: docs/14)
 
 ## Padrão de nomes no Drive
 
