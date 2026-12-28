@@ -70,7 +70,7 @@ class Gates(unittest.TestCase):
             (Path(d) / "episodes").mkdir(); shutil.copy(ROOT / "episodes/_MODELO_EPISODIO.json", Path(d) / "episodes/E02.json")
             e = " ".join(g.check_episode_config("E02", SEL, Path(d)))
             self.assertIn("audio_sha256 completo", e); self.assertIn("scenes S01..S12", e); self.assertIn("capa", e)
-        self.assertEqual(g.check_episode_config("E77", SEL), ["falta episodes/E77.json"])
+        self.assertEqual(g.check_episode_config("E999", SEL), ["falta episodes/E999.json"])
 
     def test_runflow_config_is_consistent(self):
         c = json.loads((ROOT / "run/runflow.json").read_text())
