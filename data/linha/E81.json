@@ -1,0 +1,44 @@
+{
+ "episodio": "E81",
+ "nome": "DORES DA VIDA 33 — EM PAZ ME DEITO",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
+ "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "52328746206",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "ca8e452e89fece09c0e881966f28ebf30c9b2a2bf09eaec54c6464252ee9dd2b",
+  "voz": "9578bdd95f8da405cca022cc3da21d757aae3003575015bc9eb6ef9252b6cd18",
+  "plano": "d544f3dd1ee97cbe0eb15abd12c4f18048e8413ef2aacbe09fc09c751340f80d",
+  "capa": "57abb8d3ef977623a771857732520efc0590dfedafd1d2ee0d4379cdaa0cfa81"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "dores_luz": 14,
+  "commit": "acac2c2e3a58"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "52328746206",
+   "quando": "2026-12-28T15:57Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "52328746206",
+   "quando": "2026-12-28T15:57Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "52328746206",
+   "quando": "2026-12-28T15:57Z"
+  }
+ },
+ "quando": "2026-12-28T15:57Z",
+ "dono_aprovou": false,
+ "drive": null,
+ "historico": []
+}
