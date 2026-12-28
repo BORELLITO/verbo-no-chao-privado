@@ -4,116 +4,164 @@
  "quadro": "DORES DA VIDA",
  "montagem": "costas",
  "pessoa": {
-  "obra": "E83-curvado",
+  "obra": "E83-idosa",
   "contorno": [
    [
-    0.4307,
-    0.3476
+    0.4438,
+    0.138
    ],
    [
-    0.44,
-    0.3213
+    0.5072,
+    0.1426
    ],
    [
-    0.468,
-    0.3048
+    0.606,
+    0.1546
    ],
    [
-    0.5006,
-    0.2998
+    0.6196,
+    0.1806
    ],
    [
-    0.5355,
-    0.3114
+    0.6105,
+    0.2083
    ],
    [
-    0.5611,
-    0.3394
+    0.5716,
+    0.2546
    ],
    [
-    0.5588,
-    0.3806
+    0.5996,
+    0.3009
    ],
    [
-    0.5495,
-    0.4119
+    0.6495,
+    0.338
    ],
    [
-    0.6135,
-    0.4341
+    0.6558,
+    0.3704
    ],
    [
-    0.7299,
-    0.4407
+    0.7011,
+    0.4074
    ],
    [
-    0.7474,
-    0.4794
+    0.7446,
+    0.4273
    ],
    [
-    0.7939,
-    0.4942
+    0.8107,
+    0.4204
    ],
    [
-    0.8987,
-    0.5165
+    0.8551,
+    0.4389
    ],
    [
-    0.9243,
-    0.5618
+    0.8225,
+    0.4639
    ],
    [
-    0.9395,
-    0.6936
+    0.856,
+    0.5694
    ],
    [
-    0.1048,
-    0.6936
+    0.8913,
+    0.6944
    ],
    [
-    0.1141,
-    0.6112
+    0.8569,
+    0.6944
    ],
    [
-    0.1281,
-    0.5535
+    0.8197,
+    0.5694
    ],
    [
-    0.1478,
-    0.5041
+    0.7953,
+    0.4769
    ],
    [
-    0.1676,
-    0.4547
+    0.7428,
+    0.4662
    ],
    [
-    0.1909,
-    0.4135
+    0.702,
+    0.4546
    ],
    [
-    0.2701,
-    0.3806
+    0.6359,
+    0.4338
    ],
    [
-    0.3516,
-    0.3624
+    0.6105,
+    0.4454
    ],
    [
-    0.4156,
-    0.3575
+    0.6495,
+    0.5139
+   ],
+   [
+    0.6812,
+    0.5926
+   ],
+   [
+    0.692,
+    0.6944
+   ],
+   [
+    0.2382,
+    0.6944
+   ],
+   [
+    0.2563,
+    0.588
+   ],
+   [
+    0.2355,
+    0.5139
+   ],
+   [
+    0.2111,
+    0.5
+   ],
+   [
+    0.1993,
+    0.463
+   ],
+   [
+    0.2156,
+    0.338
+   ],
+   [
+    0.2609,
+    0.3009
+   ],
+   [
+    0.3062,
+    0.2477
+   ],
+   [
+    0.3967,
+    0.1667
+   ],
+   [
+    0.4239,
+    0.1421
    ]
   ],
   "centro": [
-   0.4,
-   0.45
+   0.45,
+   0.42
   ],
   "tela": [
-   290,
-   860
+   300,
+   980
   ],
-  "larg": 1.25,
-  "base_pessoa": 0.64,
-  "gama": 0.9
+  "larg": 0.95,
+  "base_pessoa": 0.6,
+  "gama": 0.95
  },
  "luz": [
   860,
@@ -121,10 +169,10 @@
  ],
  "amanhecer_dur": 4.0,
  "variacao": {
-  "objeto_simbolo": "o homem curvado sobre a mesa, de costas: o peso da culpa; no meio, a água que limpa",
-  "abertura": "ele curvado na sala, longe das moças à janela; em 'carrega' a luz pisca e o mundo vira o mar de noite, com ele no mesmo lugar",
-  "transicao": "a sala, o mar e o quarto passam na frente dele; ele sai de cena só quando João, Cristo, Pedro, a mulher que costura e o pastor precisam do rosto inteiro",
-  "virada": "a noite do começo termina com o sol nascendo diante dele"
+  "objeto_simbolo": "a idosa curvada, de costas, apoiada na bengala: o peso da culpa; no meio, a água que limpa",
+  "abertura": "ela parada na sala, longe das moças à janela; em 'carrega' a luz pisca e o mundo vira a mata de noite, com ela no mesmo lugar",
+  "transicao": "a sala, a mata e o quarto passam na frente dela; ela sai de cena só quando João, Cristo, Pedro, a mulher que costura e o pastor precisam do rosto inteiro",
+  "virada": "a noite do começo termina com o sol nascendo diante dela"
  },
  "capa": {
   "top": "E83-cristo"
@@ -133,11 +181,11 @@
   "cena": "S06"
  },
  "obras": {
-  "E83-curvado": {
+  "E83-idosa": {
    "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter_Ilsted_-_Interi%C3%B8r_med_en_rygvendt_mand_siddende_ved_et_bord.png?width=1692",
-   "titulo": "Homem de costas sentado à mesa, junto à janela",
-   "autor": "Peter Ilsted",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent_van_Gogh_-_Old_Woman_Seen_from_Behind_F913.jpg?width=1397",
+   "titulo": "Velha vista de costas (1882)",
+   "autor": "Vincent van Gogh",
    "lic": "Public domain"
   },
   "E83-sala": {
@@ -163,9 +211,9 @@
   },
   "E83-ceu": {
    "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Evening_Prayer%29.jpeg?width=2048",
-   "titulo": "Oração da noite, mãe e filha",
-   "autor": "Émile Munier",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antoine-%C3%89mile_Plassan_-_Evening_Prayer_-_Walters_3747.jpg?width=1474",
+   "titulo": "Oração da noite (Walters Art Museum)",
+   "autor": "Antoine-Émile Plassan",
    "lic": "Public domain"
   },
   "E83-cristo": {
@@ -212,9 +260,9 @@
   },
   "E83-luar": {
    "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred_Wahlberg_-_Maritime_Landscape_in_Moonlight_-_A_I_527_-_Finnish_National_Gallery.jpg?width=3000",
-   "titulo": "Paisagem marinha ao luar",
-   "autor": "Alfred Wahlberg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elliot_Daingerfield_-_Moonlight_Landscape_-_72.133.1_-_Minneapolis_Institute_of_Arts.jpg?width=3000",
+   "titulo": "Paisagem ao luar (Minneapolis Institute of Art)",
+   "autor": "Elliott Daingerfield",
    "lic": "Public domain"
   },
   "E83-banco": {
@@ -272,10 +320,10 @@
    "tipo": "janela",
    "obra": "E83-luar",
    "ponto": [
-    0.5141,
-    0.2832
+    0.3733,
+    0.3057
    ],
-   "larg": 1.9962962962962962,
+   "larg": 2.1777777777777776,
    "z0": 1.1,
    "z1": 1.0,
    "caixa": [
@@ -284,23 +332,17 @@
     0.99,
     0.99
    ],
-   "margem": [
-    0,
-    0.14,
-    0,
-    0
-   ],
    "fonte": [
-    0.4789,
-    0.2348,
-    0.5493,
-    0.3316
+    0.3557,
+    0.2844,
+    0.3909,
+    0.3271
    ],
    "em": "S01:carrega-0.12",
-   "corte": 140,
+   "corte": 175,
    "halo": 1,
    "aceso": true,
-   "gama": 0.8,
+   "gama": 0.65,
    "base": 1,
    "entra": "piscar"
   },
@@ -437,83 +479,71 @@
    "tipo": "paisagem",
    "obra": "E83-ceu",
    "ponto": [
-    0.7571,
-    0.2085
+    0.7593,
+    0.2633
    ],
-   "larg": 1.3333333333333333,
+   "larg": 1.3611111111111112,
    "z0": 1.06,
    "z1": 1.0,
    "caixa": [
-    0.02,
-    0.02,
-    0.98,
-    0.98
+    0.01,
+    0.01,
+    0.99,
+    0.99
    ],
    "margem": [
     0,
-    0.1,
+    0.06,
     0,
     0
    ],
    "perto": [
     [
-     0.0052,
-     0.8225
+     0.2022,
+     0.8634
     ],
     [
-     0.0052,
-     0.577
+     0.2622,
+     0.596
     ],
     [
-     0.1785,
-     0.4367
+     0.2345,
+     0.4534
     ],
     [
-     0.2533,
-     0.3315
+     0.2622,
+     0.3821
     ],
     [
-     0.2433,
-     0.2438
+     0.3638,
+     0.3393
     ],
     [
-     0.3281,
-     0.1842
+     0.4654,
+     0.3465
     ],
     [
-     0.4527,
-     0.1632
+     0.5162,
+     0.4178
     ],
     [
-     0.5523,
-     0.2193
+     0.5854,
+     0.4891
     ],
     [
-     0.6022,
-     0.314
+     0.6039,
+     0.596
     ],
     [
-     0.7268,
-     0.3315
+     0.7563,
+     0.7743
     ],
     [
-     0.7766,
-     0.4718
-    ],
-    [
-     0.8265,
-     0.577
-    ],
-    [
-     0.8613,
-     0.6822
-    ],
-    [
-     0.8613,
-     0.8225
+     0.7563,
+     0.8634
     ]
    ],
-   "gama": 0.75,
+   "gama": 0.65,
    "recuo": 0.25,
    "prof": 1.1,
    "macio": true,
@@ -829,7 +859,8 @@
     0.7936,
     0.4152
    ],
-   "corte": 120,
+   "corte": 160,
+   "halo": 1,
    "gama": 0.85,
    "recuo": 0.2,
    "base": 1,
@@ -852,12 +883,12 @@
     0.99
    ],
    "fonte": [
-    0.4296,
-    0.2649,
-    0.5,
-    0.3649
+    0.4472,
+    0.2899,
+    0.4824,
+    0.3399
    ],
-   "corte": 140,
+   "corte": 175,
    "halo": 1,
    "gama": 0.95,
    "recuo": 0.3,
