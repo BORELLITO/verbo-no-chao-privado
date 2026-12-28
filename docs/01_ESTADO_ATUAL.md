@@ -46,7 +46,7 @@ Execução de cada vídeo: `data/linha/<EP>.json`. Versões antigas: na lixeira 
 ## 5. Decisões abertas do dono
 1. YouTube tem 3 vídeos PRIVADOS no visual antigo (FORA 15, DORES 18, FORA 16): apagar exige ok.
 2. Voz de HISTÓRIAS do 21 em diante (17 a 20 autorizadas em 28/12 08:20).
-3. MARCA NOVA (pedido do dono, 28/12 18:46): versão 5 em `marca/v5` (ler o README): dois logos, A e B, aguardam a escolha dele; reprovou da 1 à 4 (28/12). Nada trocado nas redes nem no motor até o ok dele.
+3. MARCA NOVA (pedido do dono, 28/12 18:46): versão 5 em `marca/v5` (ler o README): dono escolheu o logo B (28/12 19:16); banner, perfil e capa prontos, aguardam o ok para trocar. Nada trocado nas redes nem no motor até o ok dele.
 Resolvidas em 25/12: Meta sem chave, postagem liberada com 20 tarefas agendadas (16:36), HISTÓRIAS nas 4 redes; convite "siga nas outras redes" ligado nas legendas dos 20 da grade (17:05; o FORA 15 saiu sem). As LEGENDAS DE POSTAGEM .txt no Drive desses 20 são a versão sem o convite: vale o texto de `vnc_postar.py ensaio`.
 
 ## Auditoria dos 3 motores (27/12, pedido do dono)

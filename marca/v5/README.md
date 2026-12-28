@@ -1,4 +1,6 @@
-# Marca VERBO NO CHÃO, versão 5 (proposta vigente; NADA aplicado sem o ok do dono)
-O dono reprovou v1 a v4 (28/12). Quer acabamento PREMIUM (volume, material, luz; nada chapado) e o NOME dentro do logo, inclusive no perfil (28/12 19:09). Manter livro, sol e caminho.
-- A = ouro 3D sobre roxo. B = medalhão gravado, ouro e vinho sobre papel. Gerados no Canva da conta dele a partir do logo atual (1264 px). Cota de imagens do Canva acabou em 28/12.
-- Falta a escolha dele; depois: banner, capa do Facebook, versão de uma cor para dentro dos vídeos.
+# Marca VERBO NO CHÃO, versão 5
+**LOGO B ESCOLHIDO pelo dono (28/12/2026 19:16: "B").** Medalhão gravado, ouro e vinho sobre papel (`B.png`). NADA aplicado nas redes nem no motor até o ok dele no conjunto.
+O dono reprovou v1 a v4: quer PREMIUM (volume, material, luz; nada chapado), nome DENTRO do logo, livro + sol + caminho, nada escuro demais.
+- `perfil.jpg` 1080, `yt.jpg` 2560x1440, `fb.jpg` 1640x924 (<100 KB). Feitos por `bb.py` a partir do próprio medalhão.
+- `uma_cor.png` 1254x1254: selo para dentro dos vídeos, troca direta de `assets/vnc_logo.png` sem mudar código; antes, teste de identidade em UM episódio, assinatura do logo em `contracts/vnc_style_lock_v1.json`, capas e cartão final.
+- `A.png`: opção não escolhida.
