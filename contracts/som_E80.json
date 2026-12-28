@@ -5,11 +5,11 @@
  "cenas": {
   "S01": {
    "funcao": "descida",
-   "porque": "um problema puxa o outro: a melodia desce degrau por degrau com o velho curvado"
+   "porque": "dois naufrágios seguidos: a melodia desce degrau por degrau, com o mar de verdade por baixo"
   },
   "S02": {
    "funcao": "recolhe",
-   "porque": "o coração cansado: o violoncelo quase sussurra, sem peso"
+   "porque": "a mulher que carrega lenha na neve e o homem que cochila na cadeira: o violoncelo quase sussurra"
   },
   "S03": {
    "funcao": "versiculo",
@@ -21,7 +21,7 @@
   },
   "S05": {
    "funcao": "quieto",
-   "porque": "a aflição dita sem disfarce: quase silêncio, sem suspense"
+   "porque": "Jesus com os discípulos e depois sozinho no horto: quase silêncio, sem suspense"
   },
   "S06": {
    "funcao": "calor",
@@ -49,7 +49,7 @@
   },
   "S12": {
    "funcao": "caminho",
-   "porque": "a aflição não tem a última palavra: segue em paz, em tom maior"
+   "porque": "a estrada depois da chuva e o povo andando ao amanhecer: segue em paz, em tom maior"
   }
  },
  "final": "maior",
@@ -159,7 +159,38 @@
    2632
   ]
  },
- "extras": [],
- "ambientes": [],
+ "extras": [
+  {
+   "id": 2395,
+   "em": "S01:já-0.2",
+   "nivel": -30
+  }
+ ],
+ "ambientes": [
+  {
+   "id": 1200,
+   "de": "S01",
+   "ate": "S01",
+   "nivel": -33
+  },
+  {
+   "id": 1189,
+   "de": "S07",
+   "ate": "S07",
+   "nivel": -38
+  },
+  {
+   "id": 1789,
+   "de": "S04",
+   "ate": "S04",
+   "nivel": -40
+  },
+  {
+   "id": 1210,
+   "de": "S12",
+   "ate": "S12",
+   "nivel": -37
+  }
+ ],
  "assinatura": "c7ef761323e25708"
 }
