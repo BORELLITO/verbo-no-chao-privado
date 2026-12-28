@@ -29,7 +29,7 @@ Código, instruções e memória de cada um: `motores/`. Visual antigo (pintura 
 ## 3. Vídeos (atualizado em 28/12)
 | Quadro | Postados | No estoque, aprovados | Próximo número |
 |---|---|---|---|
-| DORES DA VIDA | 1 a 18 | 19 DEUS É O NOSSO REFÚGIO, 20 O SENHOR É O MEU PASTOR, 21 a 31 (32 a 35 montados, sem aprovação) | 36 |
+| DORES DA VIDA | 1 a 18 | 19 DEUS É O NOSSO REFÚGIO, 20 O SENHOR É O MEU PASTOR, 21 a 31 e 33 (32, 34 e 35 refeitos, sem aprovação) | 36 |
 | FORA DO CONTEXTO | 1 a 16 | 17 RAIZ DE TODO MAL?, 18 a 31 | 32 |
 | HISTÓRIAS DA BÍBLIA | 1 a 4 | 5 DAVI E GOLIAS, 6 a 20 | 21 |
 | ORANDO COM O VERBO | 1 a 5 | nenhum; fora da grade | parado |
