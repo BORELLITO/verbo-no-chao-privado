@@ -1,55 +1,55 @@
 {
  "episodio": "E82",
  "quadro": "DORES",
- "ideia": "",
+ "ideia": "Sai do dia comprido de quem não recebe ligação e chega à casa com gente dentro, porque há um amor que não esquece.",
  "cenas": {
   "S01": {
    "funcao": "quieto",
-   "porque": ""
+   "porque": "a pergunta feita à mulher sozinha: quase silêncio, como a casa dela"
   },
   "S02": {
-   "funcao": "recolhe",
-   "porque": ""
+   "funcao": "descida",
+   "porque": "o telefone que não toca, a mulher aquecendo as mãos: o dia desce devagar"
   },
   "S03": {
    "funcao": "versiculo",
-   "porque": ""
+   "porque": "a promessa inteira lida sobre o mar que amanhece: o pulso para"
   },
   "S04": {
-   "funcao": "calor",
-   "porque": ""
+   "funcao": "firme",
+   "porque": "o povo reunido a quem a palavra foi dita: chão firme de história"
   },
   "S05": {
    "funcao": "recolhe",
-   "porque": ""
+   "porque": "Jeremias chorando pela cidade: acolhe a queixa, sem peso extra"
   },
   "S06": {
-   "funcao": "pulso",
-   "porque": ""
+   "funcao": "calor",
+   "porque": "a mãe com o filho perto da janela: presença"
   },
   "S07": {
-   "funcao": "calor",
-   "porque": ""
+   "funcao": "abre",
+   "porque": "a virada: mesmo se faltasse o maior amor humano, Deus não esquece; o vale se abre"
   },
   "S08": {
-   "funcao": "abre",
-   "porque": ""
+   "funcao": "calor",
+   "porque": "a mão aberta: a lembrança gravada na palma"
   },
   "S09": {
    "funcao": "firme",
-   "porque": ""
+   "porque": "a idosa sorrindo: o valor dela não depende de quem foi embora"
   },
   "S10": {
    "funcao": "oracao",
-   "porque": ""
+   "porque": "o pedido de companhia junto da janela: um instrumento só"
   },
   "S11": {
-   "funcao": "recolhe",
-   "porque": ""
+   "funcao": "quieto",
+   "porque": "o número do CVV precisa ser ouvido com toda a clareza"
   },
   "S12": {
    "funcao": "caminho",
-   "porque": ""
+   "porque": "o começo volta com a casa cheia: a avó de braços abertos"
   }
  },
  "final": "maior",
@@ -82,7 +82,6 @@
     "iv"
    ],
    "S02": [
-    "iv",
     "i"
    ],
    "S03": [
@@ -92,41 +91,41 @@
     "V"
    ],
    "S04": [
-    "VI",
-    "VII"
+    "i",
+    "VI"
    ],
    "S05": [
     "iv",
     "V"
    ],
    "S06": [
-    "i",
-    "VII"
+    "III",
+    "VI"
    ],
    "S07": [
-    "III",
-    "VII"
-   ],
-   "S08": [
-    "VI",
+    "iv",
     "VII",
     "III"
    ],
+   "S08": [
+    "III",
+    "VII"
+   ],
    "S09": [
     "i",
-    "VI"
+    "iv"
    ],
    "S10": [
     "iv",
     "III"
    ],
    "S11": [
-    "VI",
-    "iv"
+    "VI"
    ],
    "S12": [
     "VI",
-    "VII"
+    "VII",
+    "III"
    ]
   },
   "tambor": [
@@ -160,5 +159,5 @@
  },
  "extras": [],
  "ambientes": [],
- "assinatura": "2c028d47f700836c"
+ "assinatura": "9417aefab3963763"
 }
