@@ -7,7 +7,7 @@
  "passagem_em": "S02:Salomão",
  "variacao": {
   "objeto_simbolo": "a espada: pedida na abertura, ordenada no meio e vencida pelo pedido da mãe",
-  "abertura": "as pedras de ouro fecham em volta do nome atrás do rei coroado; na palavra espada elas viram a lâmina erguida",
+  "abertura": "as pedras de ouro fecham em volta do nome atrás do rei coroado; em o mesmo bebê elas viram as mulheres em disputa e a câmera sobe até a lâmina erguida",
   "transicao": "mosaico: a onda de pedras começa sempre no rosto ou no gesto de quem fala",
   "virada": "o pedido da mãe: a câmera recua dela, depois mostra a frieza da outra e só então o bebê nos braços de quem o salvou"
  },
@@ -299,12 +299,12 @@
     [
      0.52,
      0.36,
-     1.1
+     1.08
     ],
     [
      0.52,
      0.37,
-     1.22
+     1.3
     ]
    ],
    "frente": {
@@ -388,8 +388,8 @@
     "x1": 540,
     "y0": 950,
     "y1": 950,
-    "z0": 0.85,
-    "z1": 0.92,
+    "z0": 0.8,
+    "z1": 0.96,
     "passa": 560
    }
   },
@@ -398,17 +398,17 @@
    "obra": "E75-espada",
    "pontos": [
     [
-     0.44,
-     0.38,
-     1.1
+     0.3,
+     0.5,
+     1.35
     ],
     [
-     0.42,
-     0.32,
-     1.35
+     0.43,
+     0.3,
+     1.3
     ]
    ],
-   "em": "S01:espada-0.45",
+   "em": "S01:mesmo+0.05",
    "onda": [
     540,
     420
