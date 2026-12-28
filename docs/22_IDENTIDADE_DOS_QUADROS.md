@@ -20,7 +20,7 @@
 ## DORES DA VIDA: "Uma luz"
 ![modelo](img/modelo_DORES.jpg)
 
-- **Motor:** `dores_luz` v14. Aprovado: 26/12/2026 19:18, "Simplesmente PERFEITO, aprovado", cinco montagens novas (o estilo segue o do DORES 23). Episódio-modelo: `contracts/arte_E48.json`.
+- **Motor:** `dores_luz` v16. Aprovado: dono, 28/12/2026 18:25: "APROVADO, TODOS". Episódio-modelo: `contracts/arte_E82.json`.
 - **Sempre igual:** mundo em preto e branco frio; um único ponto dourado, sempre no mesmo lugar da tela; a luz amanhece no versículo; pessoa na frente da luz, com profundidade; versículo em letra serifada; o resto em letra lisa; legenda branca, palavra falada em lilás.
 - **Muda a cada episódio:** montagem (6, sempre sorteada, nunca igual às 3 últimas): cena a cena, caminhada, uma pintura só, a porta, vitral, de costas; posição da luz a cada episódio; fonte do ouro (água, porta, janela, vela); câmera e passagens; trilha.
 - **Nunca:** segunda cor de destaque; papel, tiras ou caneta; tela preta nos primeiros 10 s; rosto escuro demais para o celular.
@@ -41,4 +41,4 @@ Legenda 76 px com base em y 1344, logo no topo, público idoso (letra grande, ro
 ## Se precisar mudar um estilo
 1. `python -m motores.identidade testar <QUADRO> <EP> "o que muda"` (um por vez). 2. Montar e mostrar o antes e agora. 3. Só com o ok do dono: `aprovar` com a frase dele. Sem ok: `encerrar` e voltar o código.
 
-**Teste aberto agora:** DORES em E82: caminhada: a borda lateral só escurece enquanto a câmera anda; parada, a pintura ocupa a tela inteira; base mais suave
+**Teste aberto agora:** nenhum.

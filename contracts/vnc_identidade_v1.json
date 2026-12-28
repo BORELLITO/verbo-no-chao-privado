@@ -7,14 +7,7 @@
   "sha256": "76b46f2e5677b6a97063e367d8934e7ceb424116306989e13add30dadd69b23b",
   "aprovado": "24/12/2026: legenda na posição e no tamanho oficiais"
  },
- "em_teste": {
-  "quadro": "DORES",
-  "episodio": "E82",
-  "motivo": "caminhada: a borda lateral só escurece enquanto a câmera anda; parada, a pintura ocupa a tela inteira; base mais suave",
-  "motores": [
-   "dores_luz"
-  ]
- },
+ "em_teste": null,
  "quadros": {
   "FORA": {
    "motor": "fora_mesa",
@@ -52,10 +45,10 @@
   },
   "DORES": {
    "motor": "dores_luz",
-   "modelo": "E48",
-   "aprovado": "26/12/2026 19:18, \"Simplesmente PERFEITO, aprovado\", cinco montagens novas (o estilo segue o do DORES 23)",
-   "versao": 14,
-   "sha256": "1ba55efa5eb77db5f53253bc5e9609a3f74002641302177851c19a1481a41f22",
+   "modelo": "E82",
+   "aprovado": "dono, 28/12/2026 18:25: \"APROVADO, TODOS\"",
+   "versao": 16,
+   "sha256": "bda6c631fa7e22287e47459938522148a8c32f59db6588e997a2e452c60a4889",
    "nome": "DORES DA VIDA",
    "estilo": "Uma luz",
    "prancha": "docs/img/modelo_DORES.jpg",
