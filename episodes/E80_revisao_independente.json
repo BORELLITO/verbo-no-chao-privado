@@ -1,20 +1,20 @@
 {
  "episode": "E80",
  "protocolo": "v2",
- "roteiro_sha": "b71c99f2dfc6745b",
+ "roteiro_sha": "25a515690ae5b8d4",
  "cenas_sha": {
-  "S01": "e3c00630f595",
+  "S01": "7dfd6e44d589",
   "S02": "4eb53a1dbcb3",
   "S03": "b22b16173381",
   "S04": "50413f715f76",
   "S05": "aca2f4ba109e",
   "S06": "52187c8b9f9b",
-  "S07": "80f664deefb6",
+  "S07": "8c94807ae2e4",
   "S08": "bfb0fdbf16ee",
   "S09": "33054984bdf4",
   "S10": "5f1ffafb210d",
-  "S11": "53c470163c3b",
-  "S12": "12a14bf3a3d5"
+  "S11": "a3e6784d0601",
+  "S12": "35dbb73fd631"
  },
  "veredito": "APROVADO",
  "revisor_independente": "revisor independente (subagente)",
@@ -30,7 +30,7 @@
  "frases_sensiveis": [
   {
    "cena": "S01",
-   "texto": "Mal passa um problema, e já chega outro?",
+   "texto": "Você mal vence um problema, e já chega outro?",
    "conferida": true
   },
   {
@@ -60,7 +60,7 @@
   },
   {
    "cena": "S07",
-   "texto": "E repare onde está a paz: em Jesus, não em uma vida sem problema.",
+   "texto": "Repare onde está a paz: em Jesus, não em uma vida sem problema.",
    "conferida": true
   },
   {
@@ -80,9 +80,9 @@
   },
   {
    "cena": "S11",
-   "texto": "Se estiver pesado demais, procure alguém de confiança ou um profissional de saúde.",
+   "texto": "Se o peso for grande demais, procure alguém de confiança ou um profissional de saúde.",
    "conferida": true
   }
  ],
- "nota": "Uma rodada: CORRIGIR (S06, S07, S08 e S09). As frases exatas do revisor foram adotadas; ele aprovou cena a cena o texto com elas."
+ "nota": "Duas rodadas: 1) CORRIGIR (S06 a S09, frases do revisor adotadas); 2) S01, S07 e S12 aprovadas, S11 corrigida com a frase exata do revisor; conjunto aprovado."
 }
