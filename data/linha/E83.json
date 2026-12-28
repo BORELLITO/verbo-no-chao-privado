@@ -29,7 +29,7 @@
   "capa": "4aee2e23c78b71c845efd2b43781d92f1abb7c0d92bbbdf754f5c12eca99c3cb"
  },
  "versoes": {
-  "nucleo": 11,
+  "nucleo": 12,
   "dores_luz": 14,
   "commit": "014f9a76e5c6"
  },
@@ -41,13 +41,13 @@
   },
   "montagem": {
    "ok": true,
-   "run": "52379941985",
-   "quando": "2026-12-28T20:54Z"
+   "run": "52402242174",
+   "quando": "2026-12-28T23:00Z"
   },
   "conferencia": {
    "ok": true,
-   "run": "52379941985",
-   "quando": "2026-12-28T20:54Z"
+   "run": "52402242174",
+   "quando": "2026-12-28T23:00Z"
   }
  },
  "quando": "2026-12-28T20:54Z",
@@ -77,6 +77,14 @@
    "run_id": "52376548110",
    "quando": "2026-12-28T20:31Z",
    "motivos": []
+  },
+  {
+   "estado": "PRONTO_PARA_ASSISTIR",
+   "run_id": "52379941985",
+   "quando": "2026-12-28T20:54Z",
+   "motivos": [
+    "logo antigo; trocado pelo logo novo com ok do dono (28/12/2026 20:10)"
+   ]
   }
  ]
 }
