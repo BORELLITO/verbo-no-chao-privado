@@ -1,0 +1,233 @@
+{
+ "id": "E81",
+ "number": 33,
+ "title_lines": [
+  "Em paz",
+  "me",
+  "deito"
+ ],
+ "reference": "Salmos 4:8",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Compartilhe com quem\\Nprecisa ouvir isso."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "Você deita, e a cabeça não para?",
+  "resumo": "Davi não esperou a vida se acalmar para descansar. Ele descansou em Deus, que cuidava dele.",
+  "ponte": "Leia o Salmo 4 inteiro antes de dormir (ARA).",
+  "pergunta": "O que tem tirado o seu sono?",
+  "chamada": "Compartilhe com quem precisa ouvir isso.",
+  "hashtags": [
+   "#doresdavida",
+   "#salmo4",
+   "#palavradedeus",
+   "#oracaodanoite"
+  ],
+  "emoji": "🌙"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e81_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E81.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Salmos 4:8",
+  "texto": "Em paz me deito e logo pego no sono, porque, SENHOR, só tu me fazes repousar seguro.",
+  "traducao": "ARA"
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Você deita, e a cabeça não para?",
+   "visual": {
+    "meaning": "insônia",
+    "meaning_en": "insônia",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "A casa em silêncio, e os problemas falando alto.",
+   "visual": {
+    "meaning": "noite",
+    "meaning_en": "noite",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Salmo quatro, versículo oito: Em paz me deito e logo pego no sono, porque, SENHOR, só tu me fazes repousar seguro.",
+   "visual": {
+    "meaning": "versículo",
+    "meaning_en": "versículo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Quem canta isso é Davi, e a vida dele não estava calma.",
+   "visual": {
+    "meaning": "Davi",
+    "meaning_en": "Davi",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Neste mesmo salmo, ele fala de angústia e pede misericórdia.",
+   "visual": {
+    "meaning": "angústia",
+    "meaning_en": "angústia",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "E aconselha: no travesseiro, examine o coração e sossegue.",
+   "visual": {
+    "meaning": "cama e silêncio",
+    "meaning_en": "cama e silêncio",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "application",
+   "text": "A paz dele não vinha de ter resolvido tudo. Vinha de quem cuidava dele.",
+   "visual": {
+    "meaning": "cuidado",
+    "meaning_en": "cuidado",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "application",
+   "text": "Com medo da tempestade, os discípulos acordaram Jesus. E ele os socorreu.",
+   "visual": {
+    "meaning": "Jesus dorme",
+    "meaning_en": "Jesus dorme",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Esta noite, conte a Deus o que está tirando o seu sono.",
+   "visual": {
+    "meaning": "entregar",
+    "meaning_en": "entregar",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Senhor, fica comigo esta noite, e guarda a minha casa.",
+   "visual": {
+    "meaning": "oração",
+    "meaning_en": "oração",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Se a falta de sono está pesando, fale com um médico. Isso também é cuidado.",
+   "visual": {
+    "meaning": "ajuda",
+    "meaning_en": "ajuda",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Talvez o sono demore. Mesmo assim, Deus está com você.",
+   "visual": {
+    "meaning": "companhia",
+    "meaning_en": "companhia",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER",
+ "music_page": "propria"
+}
