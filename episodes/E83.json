@@ -1,0 +1,233 @@
+{
+ "id": "E83",
+ "number": 35,
+ "title_lines": [
+  "Fiel e justo",
+  "para",
+  "perdoar"
+ ],
+ "reference": "1 João 1:9",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Compartilhe com quem\\Nprecisa ouvir isso."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "Existe uma culpa antiga que você ainda carrega?",
+  "resumo": "João não manda esconder a culpa. Ele mostra para onde levar: a Deus, que é fiel e justo para perdoar.",
+  "ponte": "Leia 1 João 1:5-10, Salmo 51 e João 21:15-19 (ARA).",
+  "pergunta": "Por quem você quer orar hoje?",
+  "chamada": "Compartilhe com quem precisa ouvir isso.",
+  "hashtags": [
+   "#doresdavida",
+   "#1joao1",
+   "#palavradedeus",
+   "#perdao"
+  ],
+  "emoji": "🤍"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e83_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E83.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "1 João 1:9",
+  "texto": "Se confessarmos os nossos pecados, ele é fiel e justo para nos perdoar os pecados e nos purificar de toda injustiça.",
+  "traducao": "ARA"
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Existe uma culpa antiga que você ainda carrega?",
+   "visual": {
+    "meaning": "culpa",
+    "meaning_en": "culpa",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "O tempo passou, mas a lembrança volta e aperta.",
+   "visual": {
+    "meaning": "lembrança",
+    "meaning_en": "lembrança",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Primeira de João um, versículo nove: Se confessarmos os nossos pecados, ele é fiel e justo para nos perdoar os pecados e nos purificar de toda injustiça.",
+   "visual": {
+    "meaning": "versículo",
+    "meaning_en": "versículo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "João escreveu isso a pessoas que já criam em Jesus.",
+   "visual": {
+    "meaning": "João",
+    "meaning_en": "João",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Ele não manda esconder. Manda confessar: contar a Deus a verdade.",
+   "visual": {
+    "meaning": "confessar",
+    "meaning_en": "confessar",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "O perdão não depende de você merecer. Depende de Deus, que é fiel.",
+   "visual": {
+    "meaning": "fiel",
+    "meaning_en": "fiel",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "application",
+   "text": "Repare: toda injustiça, não só a pequena.",
+   "visual": {
+    "meaning": "toda",
+    "meaning_en": "toda",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "application",
+   "text": "Pedro negou Jesus três vezes, e Jesus o chamou de novo.",
+   "visual": {
+    "meaning": "Pedro",
+    "meaning_en": "Pedro",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Se você feriu alguém, conserte o que puder, se for seguro. Mas, se fizeram mal a você, a culpa não é sua.",
+   "visual": {
+    "meaning": "reparar",
+    "meaning_en": "reparar",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Senhor, eu te conto a verdade. Me perdoa e me limpa.",
+   "visual": {
+    "meaning": "oração",
+    "meaning_en": "oração",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Se a culpa não larga você, converse com um pastor ou um psicólogo.",
+   "visual": {
+    "meaning": "ajuda",
+    "meaning_en": "ajuda",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Talvez a lembrança ainda volte. Mas Deus perdoa quem confessa.",
+   "visual": {
+    "meaning": "perdão",
+    "meaning_en": "perdão",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER",
+ "music_page": "propria"
+}
