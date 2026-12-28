@@ -1,18 +1,18 @@
 {
  "episode": "E75",
  "protocolo": "v2",
- "roteiro_sha": "daa691f3235bedbf",
+ "roteiro_sha": "d2ac6ffe4e51192f",
  "cenas_sha": {
   "S01": "c4163b445f98",
-  "S02": "315dd3ac6819",
+  "S02": "2cde4f9f095f",
   "S03": "7c9cf86d2ee6",
   "S04": "1c067336b856",
   "S05": "05f6d12b52bd",
   "S06": "e4c8f5aee661",
-  "S07": "1a74855c2fc6",
+  "S07": "7d0995bfbdf2",
   "S08": "fd53c814d2e7",
   "S09": "45852817bb83",
-  "S10": "898b388ab080",
+  "S10": "9f047aef681b",
   "S11": "d3d163638f59",
   "S12": "9504bde3e32c"
  },
@@ -30,7 +30,7 @@
  "frases_sensiveis": [
   {
    "cena": "S02",
-   "texto": "Salomão era um rei jovem, e tinha pedido a Deus um coração sábio.",
+   "texto": "Salomão, um rei jovem, tinha pedido a Deus um coração sábio.",
    "conferida": true
   },
   {
@@ -55,7 +55,7 @@
   },
   {
    "cena": "S07",
-   "texto": "Ninguém mais tinha visto. Então, Salomão disse: tragam uma espada.",
+   "texto": "Não havia testemunha. Então, Salomão disse: tragam uma espada.",
    "conferida": true
   },
   {
@@ -70,7 +70,7 @@
   },
   {
    "cena": "S10",
-   "texto": "E a outra disse: não será nem meu nem teu. Podem dividir.",
+   "texto": "E a outra disse: nem meu nem teu. Podem dividir.",
    "conferida": true
   },
   {
@@ -79,5 +79,5 @@
    "conferida": true
   }
  ],
- "nota": "APROVADO_COM_AJUSTES: S05 e S09 com as frases exatas escritas pelo revisor, adotadas sem mudanca; nenhuma outra cena mudou. Omissoes de v.16 e v.19 aceitas. Condicao de imagem: nenhuma lamina encostada no bebe na S08."
+ "nota": "Duas rodadas: 1) APROVADO_COM_AJUSTES (S05 e S09, frases do revisor adotadas); 2) APROVADO o texto final de S01 a S12 e a postagem. Omissoes de v.16 e v.19 aceitas. Condicao de imagem: nenhuma lamina encostada no bebe na S08."
 }
