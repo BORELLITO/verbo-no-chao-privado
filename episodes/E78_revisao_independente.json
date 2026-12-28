@@ -1,0 +1,87 @@
+{
+ "episode": "E78",
+ "protocolo": "v2",
+ "roteiro_sha": "9adbd0223a277aef",
+ "cenas_sha": {
+  "S01": "938bfeb0db6c",
+  "S02": "19c822d32cd3",
+  "S03": "d7d8b56b27d6",
+  "S04": "09053ebeeea3",
+  "S05": "cbc895c55588",
+  "S06": "718cbdfeaba0",
+  "S07": "a3abe98121a6",
+  "S08": "5516020b4262",
+  "S09": "5a936685b7dd",
+  "S10": "5b454605f5fd",
+  "S11": "c6ddfdf6ab9a",
+  "S12": "9504bde3e32c"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "João 6:11",
+  "texto": "Então, Jesus tomou os pães e, tendo dado graças, distribuiu-os entre eles; e também igualmente os peixes, quanto queriam.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bible.com/bible/1608/JHN.6.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S01",
+   "texto": "Um menino tinha cinco pães, e Jesus alimentou uma multidão.",
+   "conferida": true
+  },
+  {
+   "cena": "S02",
+   "texto": "Muita gente seguia Jesus, porque via como ele curava os doentes.",
+   "conferida": true
+  },
+  {
+   "cena": "S03",
+   "texto": "Num monte perto do mar da Galileia, ele viu a multidão chegar.",
+   "conferida": true
+  },
+  {
+   "cena": "S04",
+   "texto": "E perguntou a Filipe: onde vamos comprar pão para toda essa gente?",
+   "conferida": true
+  },
+  {
+   "cena": "S05",
+   "texto": "Filipe fez as contas: nem o salário de duzentos dias daria para comprar tanto pão.",
+   "conferida": true
+  },
+  {
+   "cena": "S06",
+   "texto": "André disse: aqui está um menino com cinco pães e dois peixinhos.",
+   "conferida": true
+  },
+  {
+   "cena": "S07",
+   "texto": "E André perguntou: mas o que é isso para tanta gente?",
+   "conferida": true
+  },
+  {
+   "cena": "S08",
+   "texto": "Eram uns cinco mil homens, sentados na relva.",
+   "conferida": true
+  },
+  {
+   "cena": "S09",
+   "texto": "Jesus pegou os pães, deu graças e repartiu com todos. Fez o mesmo com os peixes.",
+   "conferida": true
+  },
+  {
+   "cena": "S10",
+   "texto": "Todos comeram até ficar satisfeitos.",
+   "conferida": true
+  },
+  {
+   "cena": "S11",
+   "texto": "E ainda sobraram doze cestos cheios. O pouco que o menino tinha, nas mãos de Jesus, alimentou aquela multidão.",
+   "conferida": true
+  }
+ ],
+ "nota": "Duas rodadas: 1) CORRIGIR (S05 e S07: frases do revisor adotadas); 2) APROVADO o texto exato do arquivo, com S06 e S10 encurtadas, e a postagem."
+}
