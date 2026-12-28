@@ -7,4 +7,4 @@
 .capa .k{font:44px/1 H;letter-spacing:.14em;color:#ffd79a;margin-bottom:26px}.capa .l{font:128px/1.08 H}.capa .u{color:#cdb4ff}.capa .r{font:600 58px/1 L;margin-top:34px}
 .veu{background:#05050a;opacity:0}#cl{opacity:0}
 /* montagens */
-.anda>.cena{mask-image:linear-gradient(90deg,rgba(0,0,0,calc(1 - var(--m,0))) 0,#000 calc(17%*var(--m,0)),#000 calc(100% - 17%*var(--m,0)),rgba(0,0,0,calc(1 - var(--m,0))) 100%),linear-gradient(#000 1200px,transparent 1500px);mask-composite:intersect}.tronco{visibility:hidden}
+.anda>.cena{mask-image:linear-gradient(90deg,rgba(0,0,0,calc(1 - var(--m,0))) 0,#000 calc(17%*var(--m,0)),#000 calc(100% - 17%*var(--m,0)),rgba(0,0,0,calc(1 - var(--m,0))) 100%),linear-gradient(rgba(0,0,0,calc(1 - var(--m,0))) 0,#000 calc(320px*var(--m,0)),#000 1200px,transparent 1500px);mask-composite:intersect}.tronco{visibility:hidden}
