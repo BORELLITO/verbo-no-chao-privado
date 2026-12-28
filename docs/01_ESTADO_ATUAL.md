@@ -7,7 +7,7 @@
 | Linha automática (V3) | no main; provada com episódios novos (FORA 20 montado do início ao fim em 25/12) |
 | Último postado | FORA 16 (EIS QUE ESTOU À PORTA), 28/12, nas 4 redes; links em `data/postagens.json` |
 | Estoque | 44 vídeos aprovados e guardados: 17 da grade liberada (29/12 a 14/01) e 27 FORA dela, que só entram com liberação nova: FORA 22 a 31, DORES 25 a 31 e HISTÓRIAS 11 a 20 |
-| Em produção | DORES 32 a 35 (dono, 28/12 11:04, "faz o DORES DA VIDA até o episódio 35"), um por vez: 32 TENDE BOM ÂNIMO montando. HISTÓRIAS 17 a 20 (o último é EMAÚS: O ESTRANHO NO CAMINHO; dono, 28/12 08:20): APROVADOS (dono, 28/12 10:55), no Drive ESTOQUE e hospedados, sem postar. Voz de HISTÓRIAS 21 em diante: perguntar antes. Detalhes de 27 e 28/12: `docs/arquivo/ESTADO_HISTORICO_ATE_20261228.md` |
+| Em produção | nada montando. DORES 32 TENDE BOM ÂNIMO, 33 EM PAZ ME DEITO, 34 NÃO ME ESQUECEREI DE TI e 35 FIEL E JUSTO PARA PERDOAR (dono, 28/12 11:04, "faz o DORES DA VIDA até o episódio 35"): montados, conferidos e enviados no chat; AGUARDAM a aprovação do dono; depois: guardar no Drive ESTOQUE e hospedar, sem postar. HISTÓRIAS 17 a 20 (o último é EMAÚS: O ESTRANHO NO CAMINHO; dono, 28/12 08:20): APROVADOS (dono, 28/12 10:55), no Drive ESTOQUE e hospedados, sem postar. Voz de HISTÓRIAS 21 em diante: perguntar antes. Detalhes de 27 e 28/12: `docs/arquivo/ESTADO_HISTORICO_ATE_20261228.md` |
 | Aprovados | todos os do estoque estão no Drive ESTOQUE e hospedados. Execução: `data/linha/<EP>.json`; ids: `publicacao/midia_v1.json`; datas e frases: `docs/arquivo/ESTADO_HISTORICO_ATE_20261226.md` |
 | Montagens | FORA: seis, sempre sorteadas (dono, 26/12 17:30; `fora_mesa` v11; `contracts/vnc_montagens_v1.json`). Em episódio completo: quebra-cabeça (teste do FORA 30, aprovado) e julgamento (FORA 31). DORES: seis, sempre sorteadas (dono, 26/12 19:18; `dores_luz` v14; `contracts/vnc_montagens_dores_v1.json`), provadas em amostras de 19 s e no texto inteiro do DORES 28 em quadros parados; primeiro episódio completo aprovado: DORES 29 (vitral; dono, 26/12 22:26) e DORES 30 (de costas; dono, 26/12 23:59). HISTÓRIAS: seis, sempre sorteadas (dono, 26/12 20:34; `historias_pintura` v10; `contracts/vnc_montagens_historias_v1.json`), primeiros episódios completos: HISTÓRIAS 12 a 15 (dono, 27/12 06:35) |
 | Estilos | aprovados e travados: docs/22 (`python -m motores.identidade check`). Nenhum teste aberto |
@@ -22,14 +22,14 @@
 | Quadro | Motor | Ideia | Provado com |
 |---|---|---|---|
 | FORA DO CONTEXTO | `fora_mesa` v11 | Mesa de investigação; cor de fundo (12) e montagem (6) sorteadas | FORA 15 a 31 |
-| DORES DA VIDA | `dores_luz` v14 | Uma luz: preto e branco com um ponto dourado; montagem (6) sorteada | DORES 18 a 31 |
+| DORES DA VIDA | `dores_luz` v14 | Uma luz: preto e branco com um ponto dourado; montagem (6) sorteada | DORES 18 a 31 (32 a 35 aguardam o dono) |
 | HISTÓRIAS DA BÍBLIA | `historias_pintura` v10 | Dentro da pintura; montagem (6) sorteada | HISTÓRIAS 4 a 20 |
 Código, instruções e memória de cada um: `motores/`. Visual antigo (pintura em tela cheia, paisagem filmada): BLOQUEADO. Arquitetura, testes e manual: `docs/21_ARQUITETURA_V3.md`.
 
 ## 3. Vídeos (atualizado em 28/12)
 | Quadro | Postados | No estoque, aprovados | Próximo número |
 |---|---|---|---|
-| DORES DA VIDA | 1 a 18 | 19 DEUS É O NOSSO REFÚGIO, 20 O SENHOR É O MEU PASTOR, 21 a 31 | 32 |
+| DORES DA VIDA | 1 a 18 | 19 DEUS É O NOSSO REFÚGIO, 20 O SENHOR É O MEU PASTOR, 21 a 31 (32 a 35 montados, sem aprovação) | 36 |
 | FORA DO CONTEXTO | 1 a 16 | 17 RAIZ DE TODO MAL?, 18 a 31 | 32 |
 | HISTÓRIAS DA BÍBLIA | 1 a 4 | 5 DAVI E GOLIAS, 6 a 20 | 21 |
 | ORANDO COM O VERBO | 1 a 5 | nenhum; fora da grade | parado |
