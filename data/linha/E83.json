@@ -11,6 +11,7 @@
   "versao": 1,
   "motivo": "a sorteada foi costas; o dono reprovou a mesma figura em varias cenas (28/12/2026 15:36). Das livres (porta, costas, pintura) so a porta nao repete imagem no meio do video."
  },
+ "motor": "dores_luz",
  "episodio": "E83",
  "nome": "DORES DA VIDA 35 — FIEL E JUSTO PARA PERDOAR",
  "estado": "PRONTO_PARA_ASSISTIR",
@@ -19,37 +20,37 @@
  "tentativas": 0,
  "avisos_previa": 0,
  "modo": "completo",
- "run_id": "52376548110",
- "pedido": "63d5405f5c",
+ "run_id": "52379941985",
+ "pedido": "384c155b7c",
  "impressao": {
   "roteiro": "c922942daf9c2db70fe4979e85010fb27e7b1595aa43adf49b691b36f11bbaa7",
   "voz": "48c576efeedb1c186b16cf5a5077c7f8222d6000276d9204b35291ac8f18b995",
-  "plano": "ecf6b0267652fa56e922f2c24c06c30b616ac68c50ea464716e0f072be1eb6f6",
+  "plano": "681dd65bf6733fd456ab8e8c11db235fef695da31fe08f3e4758fc1ae90018f9",
   "capa": "4aee2e23c78b71c845efd2b43781d92f1abb7c0d92bbbdf754f5c12eca99c3cb"
  },
  "versoes": {
   "nucleo": 11,
   "dores_luz": 14,
-  "commit": "dc6de239d4f5"
+  "commit": "014f9a76e5c6"
  },
  "etapas": {
   "previa": {
    "ok": true,
-   "run": "52376548110",
-   "quando": "2026-12-28T20:31Z"
+   "run": "52379941985",
+   "quando": "2026-12-28T20:54Z"
   },
   "montagem": {
    "ok": true,
-   "run": "52376548110",
-   "quando": "2026-12-28T20:31Z"
+   "run": "52379941985",
+   "quando": "2026-12-28T20:54Z"
   },
   "conferencia": {
    "ok": true,
-   "run": "52376548110",
-   "quando": "2026-12-28T20:31Z"
+   "run": "52379941985",
+   "quando": "2026-12-28T20:54Z"
   }
  },
- "quando": "2026-12-28T20:31Z",
+ "quando": "2026-12-28T20:54Z",
  "dono_aprovou": false,
  "drive": null,
  "historico": [
@@ -70,7 +71,12 @@
    "run_id": "52369482376",
    "quando": "2026-12-28T19:54Z",
    "motivos": []
+  },
+  {
+   "estado": "PRONTO_PARA_ASSISTIR",
+   "run_id": "52376548110",
+   "quando": "2026-12-28T20:31Z",
+   "motivos": []
   }
- ],
- "motor": "dores_luz"
+ ]
 }
