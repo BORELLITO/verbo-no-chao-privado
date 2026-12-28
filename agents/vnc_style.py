@@ -14,7 +14,7 @@ LOCK_PATH = ROOT / "contracts" / "vnc_style_lock_v1.json"
 W, H = 1080, 1920
 TAIL_HOLD = 3.0           # s do ultimo clipe apos a voz
 TAIL_BLACK = 6.5          # s de preto com a logo/CTA
-LOGO_TOP_SIZE, LOGO_TOP_Y, LOGO_TOP_ALPHA = 210, 105, 0.8
+LOGO_TOP_SIZE, LOGO_TOP_Y, LOGO_TOP_ALPHA = 189, 105, 0.8   # 189 = 10% menor que os 210 antigos (dono, 28/12/2026 19:40)
 LOGO_END_SIZE, LOGO_END_CENTER_Y = 600, 0.39
 LOGO_GROW_START, LOGO_GROW_DUR = 0.5, 2.4              # relativo ao fim da voz
 LOGO_DARK_FADE_START, LOGO_DARK_FADE_DUR = 1.5, 0.9

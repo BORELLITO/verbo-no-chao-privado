@@ -1,8 +1,8 @@
 # Marca VERBO NO CHÃO, versão 5
-**LOGO B ESCOLHIDO pelo dono (28/12/2026 19:16: "B").** Medalhão gravado, ouro e vinho sobre papel (`B.png`). NADA aplicado nas redes nem no motor até o ok dele no conjunto.
+**LOGO B ESCOLHIDO pelo dono (28/12/2026 19:16: "B").** Medalhão gravado, ouro e vinho sobre papel (`B.png`). APLICADO nas 4 redes (28/12 19:36) e no motor (28/12 19:40, topo 10% menor). Regra em docs/05, MARCA.
 O dono reprovou v1 a v4: quer PREMIUM (volume, material, luz; nada chapado), nome DENTRO do logo, livro + sol + caminho, nada escuro demais.
 - `perfil.jpg` 1080, `yt.jpg` 2560x1440, `fb.jpg` 1640x924 (<100 KB). Feitos por `bb.py` a partir do próprio medalhão.
-- `uma_cor.png` 1254x1254: selo para dentro dos vídeos, troca direta de `assets/vnc_logo.png` sem mudar código; antes, teste de identidade em UM episódio, assinatura do logo em `contracts/vnc_style_lock_v1.json`, capas e cartão final.
+- `uma_cor.png` 1254x1254: selo para dentro dos vídeos, em uso como `assets/vnc_logo.png` (feito por `mono.py`). `B.png` recortado em círculo = `assets/vnc_logo_final.png`, do cartão final.
 - `A.png`: opção não escolhida.
 
 ## Banner v2 (28/12 19:19)

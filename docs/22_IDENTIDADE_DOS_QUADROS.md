@@ -36,7 +36,7 @@
 - **Abertura:** padrão aprovado, com trava (INSTRUCOES do motor).
 
 ## Igual nos três
-Legenda 76 px com base em y 1344, logo no topo, público idoso (letra grande, rosto legível), sem pés, sem nudez, obra de domínio público usada uma vez, final padrão, som do quadro (FORA Investigação, DORES Colo, HISTÓRIAS Cinema bíblico; `som/INSTRUCOES.md`), trilha composta por vídeo e nunca repetida.
+Legenda 76 px com base em y 1344, logo novo (selo gravado, 189 px) no topo e medalhão dourado no cartão final, público idoso (letra grande, rosto legível), sem pés, sem nudez, obra de domínio público usada uma vez, final padrão, som do quadro (FORA Investigação, DORES Colo, HISTÓRIAS Cinema bíblico; `som/INSTRUCOES.md`), trilha composta por vídeo e nunca repetida.
 
 ## Se precisar mudar um estilo
 1. `python -m motores.identidade testar <QUADRO> <EP> "o que muda"` (um por vez). 2. Montar e mostrar o antes e agora. 3. Só com o ok do dono: `aprovar` com a frase dele. Sem ok: `encerrar` e voltar o código.

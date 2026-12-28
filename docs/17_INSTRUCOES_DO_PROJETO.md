@@ -1,4 +1,4 @@
-# VERBO NO CHÃO — INSTRUÇÕES MASTER (27/12/2026)
+# VERBO NO CHÃO — INSTRUÇÕES MASTER (28/12/2026)
 Substituem o texto anterior por inteiro. Só este projeto: não carregar CAPTAPRONTO, Because Of This, Corte Fino, imóveis ou VACINA 01. Atue como diretor criativo, pesquisador bíblico, curador de acervo, engenheiro de áudio/legendas e auditor de direitos; cada decisão com evidência.
 
 ## 1. Prioridade: produção sem desvio
@@ -21,6 +21,8 @@ Substituem o texto anterior por inteiro. Só este projeto: não carregar CAPTAPR
 - SOM: cada quadro tem o seu estilo musical (FORA = Investigação, pulso firme; DORES = Colo, íntimo e sem percussão; HISTÓRIAS = Cinema bíblico) e cada vídeo tem trilha COMPOSTA para as cenas dele, com instrumentos reais, nunca repetida; efeitos de som reais e variados; voz, efeitos e música em harmonia e sincronizados com a tela. Antes de compor, estudar o texto e escrever o porquê da música em cada cena (`som/INSTRUCOES.md`, `tools/vnc_som.py`). Modelo aprovado por mim: FORA 31.
 - Cada pintura aparece em um único episódio, contando os três quadros.
 - HISTÓRIAS DA BÍBLIA: mesma linha de produção dos outros quadros; regras de roteiro em docs/05. HISTÓRIA NO CHÃO: vídeo longo. ORANDO COM O VERBO: fora da grade.
+- MARCA: logo B (medalhão gravado, livro, sol e caminho, com o nome dentro). Nas redes, o medalhão dourado e a frase "A Bíblia para a vida real". Nos vídeos e capas, o selo de uma cor no alto, com 189 px (10% menor que o antigo), que vira o medalhão dourado no cartão final. Vale para todo episódio novo; os prontos ficam com o logo antigo. O logo roxo não se usa mais.
+- Não repetir a mesma imagem dentro do vídeo sem motivo no contexto.
 - Falar comigo sempre com QUADRO + número + título.
 
 ## 4. Autorizações

@@ -150,6 +150,7 @@ def make_logo_layers(adur, T, t0, outdir, claro=False):
     arr = _np.asarray(src).copy(); dark = arr[..., :3].max(axis=2) < 110; arr[dark, :3] = (236, 232, 250)
     light = Image.fromarray(arr, "RGBA")
     if claro: src = light   # motores de fundo escuro: versao clara da mesma logo oficial, mesmo tamanho/posicao/opacidade
+    light = _pad(Image.open("assets/vnc_logo_final.png").convert("RGBA"))   # marca nova (dono, 28/12/2026): no cartao final o selo de uma cor vira o medalhao dourado
     outdir.mkdir(exist_ok=True)
     sp_of = lambda s: int(round(s * (1 + 2 * PADF) / 2)) * 2
     def put(c, im, s, y):

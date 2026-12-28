@@ -31,7 +31,7 @@ A política de conteúdo inautêntico do YouTube cita vídeos que parecem feitos
 | Legenda com tempo estimado (erro de até 0,62 s) | Tempo real por palavra |
 | Legenda do FORA e do HISTÓRIAS na área dos botões das redes | Tudo acima dos 380 px de baixo |
 | Verso do FORA sem palavra falada em destaque | Karaokê dentro da página |
-| Logo menor e recolorido; cabeças atrás do logo | Logo oficial 210 px, y 105, 80%; versão clara em fundo escuro; cabeças abaixo do logo (exceto a passagem rápida da câmera) |
+| Logo menor e recolorido; cabeças atrás do logo | Logo oficial 189 px desde 28/12/2026 (era 210), y 105, 80%; versão clara em fundo escuro; cabeças abaixo do logo (exceto a passagem rápida da câmera) |
 | Fonte da legenda mudava por quadro | Atkinson na narração; serifada só no texto bíblico |
 | Voz passava por saturação | Voz limpa; fundo 17 dB abaixo na fala |
 | HISTÓRIAS abria em preto | Rosto visível desde o primeiro quadro |
