@@ -1,0 +1,14 @@
+from teste import *
+from m import CSS,P,T
+import subprocess
+from PIL import Image
+for q,e,m in Q: poe(q,'assinatura.png',e).save('v_'+q)
+b=Image.open('yt.png').convert('RGB'); b.crop((0,508,2560,932)).save('desk.png'); b.crop((507,508,2053,932)).save('mob.png')
+Image.open('fb.png').convert('RGB').crop((0,158,1640,766)).save('fbd.png')
+dk='background:#0f0f0f;border-radius:16px;padding:18px;color:#fff'
+perfil=lambda d,f:f'<div style="display:flex;gap:18px;margin-top:14px;align-items:center"><img src=av.png style="width:{d}px;border-radius:50%"><div style="font:{f}px AH">VERBO NO CHÃO<div style="font-size:{f*.5}px;color:#aaa;margin-top:6px">@verbonochao</div></div></div>'
+h=f'''<style>{CSS}body{{background:#DCD6CA;width:1600px;padding:28px;font:22px AH;color:{T}}}h1{{font:46px PF;margin-bottom:16px}}h2{{font:24px AH;margin:24px 0 10px}}.l{{display:flex;gap:20px;align-items:flex-start}}.v{{width:290px;border-radius:12px;display:block}}</style><h1>VERBO NO CHÃO: marca, versão 2</h1>
+<div class=l><div style="{dk};width:1080px"><img src=desk.png style="width:1044px;border-radius:12px">{perfil(120,36)}</div><div style="{dk};width:444px"><img src=mob.png style="width:408px;border-radius:10px">{perfil(84,26)}</div></div><div class=l><h2 style="width:1080px;margin-top:10px">YouTube no computador</h2><h2 style="margin-top:10px">YouTube no celular</h2></div>
+<div class=l><div><img src=yt.png style="width:630px;border-radius:12px;display:block"><h2 style="margin-top:10px">YouTube na TV</h2></div><div><img src=fbd.png style="width:570px;border-radius:12px;display:block"><h2 style="margin-top:10px">Capa do Facebook no computador</h2></div><div style="{dk};width:304px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:center"><img src=av.png style="width:150px;border-radius:50%"><img src=av.png style="width:77px;border-radius:50%"><img src=av.png style="width:48px;border-radius:50%"><img src=av.png style="width:32px;border-radius:50%"><span style="width:100%;text-align:center">Foto de perfil</span></div></div>
+<div class=l style="margin-top:6px"><img class=v src=v_q1.png><img class=v src=v_q2.png><img class=v src=v_q3.png><img class=v src=v_q4.png><div style="display:flex;flex-direction:column;gap:20px"><div style="background:{P};border-radius:12px;padding:22px;width:304px"><img src=principal.png style="width:260px;display:block"></div><div style="background:#F3EBDA;border-radius:12px;padding:10px;width:304px;display:grid;place-items:center"><img src=claro.png style="width:176px"></div></div></div><h2>Dentro dos vídeos: DORES DA VIDA, HISTÓRIAS DA BÍBLIA e FORA DO CONTEXTO (fundo escuro e claro), com o tratamento do motor. À direita, o logo colorido</h2>'''
+open('x.html','w').write(h);subprocess.run(['python3','shot.py','x.html','prancha.png','1600','1690'],check=True)
