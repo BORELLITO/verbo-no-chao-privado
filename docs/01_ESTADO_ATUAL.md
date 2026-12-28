@@ -46,7 +46,7 @@ Execução de cada vídeo: `data/linha/<EP>.json`. Versões antigas: na lixeira 
 ## 5. Decisões abertas do dono
 1. YouTube tem 3 vídeos PRIVADOS no visual antigo (FORA 15, DORES 18, FORA 16): apagar exige ok.
 2. Voz de HISTÓRIAS do 21 em diante (17 a 20 autorizadas em 28/12 08:20).
-3. MARCA NOVA (pedido do dono, 28/12 18:46): versão 5 em `marca/v5` (ler o README): dono escolheu o logo B (28/12 19:16); banner, perfil e capa prontos, aguardam o ok para trocar. Nada trocado nas redes nem no motor até o ok dele.
+3. MARCA NOVA (dono aprovou a troca em 28/12 19:26): logo B, em `marca/v5`. NO AR e conferido: YouTube (foto e banner), Instagram (foto), Facebook (foto e capa). TIKTOK PENDENTE: perfil abriu verificacao (quebra-cabeca), que so o dono resolve; depois trocar a foto por `marca/v5/perfil.jpg`. Falta tambem testar o selo `marca/v5/uma_cor.png` em UM episodio, com ok do dono, antes de mudar motor e capas; os 48 videos do estoque seguem com o logo antigo.
 Resolvidas em 25/12: Meta sem chave, postagem liberada com 20 tarefas agendadas (16:36), HISTÓRIAS nas 4 redes; convite "siga nas outras redes" ligado nas legendas dos 20 da grade (17:05; o FORA 15 saiu sem). As LEGENDAS DE POSTAGEM .txt no Drive desses 20 são a versão sem o convite: vale o texto de `vnc_postar.py ensaio`.
 
 ## Auditoria dos 3 motores (27/12, pedido do dono)

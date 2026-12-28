@@ -6,4 +6,4 @@ O dono reprovou v1 a v4: quer PREMIUM (volume, material, luz; nada chapado), nom
 - `A.png`: opção não escolhida.
 
 ## Banner v2 (28/12 19:19)
-Dono apontou formato errado. Conteudo reduzido com folga (x 646-1976, y 563-888 em 2560x1440; faixa segura x 507-2053, y 508-932). Conferido na previa de corte do YouTube Studio, cancelado sem publicar. Aguarda ok do dono.
+Dono apontou formato errado. Conteudo reduzido com folga (x 646-1976, y 563-888 em 2560x1440; faixa segura x 507-2053, y 508-932). Conferido na previa de corte do YouTube Studio, cancelado sem publicar. Aprovado e publicado em 28/12 (ver docs/01).
