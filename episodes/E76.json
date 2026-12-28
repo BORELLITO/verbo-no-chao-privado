@@ -1,0 +1,232 @@
+{
+ "id": "E76",
+ "number": 17,
+ "title_lines": [
+  "Noemi",
+  "e",
+  "Rute"
+ ],
+ "reference": "Rute 1-4",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Qual história você quer ver?\\NConte nos comentários."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "Noemi perdeu o marido e os dois filhos. Só Rute ficou.",
+  "resumo": "Noemi perdeu o marido e os filhos numa terra estranha. A nora Rute ficou com ela, e a história das duas chegou até o rei Davi.",
+  "pergunta": "Qual história da Bíblia você quer ver aqui?",
+  "hashtags": [
+   "#historiasdabiblia",
+   "#rute",
+   "#noemi",
+   "#biblia"
+  ],
+  "emoji": "🌾",
+  "ponte": "Leia o livro de Rute (ARA). São só quatro capítulos.",
+  "chamada": "Compartilhe com alguém que gosta de ouvir a Bíblia contada."
+ },
+ "_instrucoes": "Motor historias_pintura. Nao autoriza publicacao.",
+ "selection": "contracts/e76_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E76.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Noemi perdeu o marido e os dois filhos. Só Rute ficou.",
+   "visual": {
+    "meaning": "perda e lealdade",
+    "meaning_en": "perda e lealdade",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Por causa da fome, a família tinha trocado Belém por Moabe.",
+   "visual": {
+    "meaning": "mudança por fome",
+    "meaning_en": "mudança por fome",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Uns dez anos depois, eram três viúvas: Noemi, Orfa e Rute.",
+   "visual": {
+    "meaning": "três viúvas",
+    "meaning_en": "três viúvas",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "biblical_reference",
+   "text": "Noemi decidiu voltar, e disse às noras: voltem para suas mães.",
+   "visual": {
+    "meaning": "volta",
+    "meaning_en": "volta",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "biblical_reference",
+   "text": "Orfa chorou, beijou a sogra e se despediu.",
+   "visual": {
+    "meaning": "despedida",
+    "meaning_en": "despedida",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Mas Rute respondeu: aonde você for, eu irei. O seu Deus será o meu Deus.",
+   "visual": {
+    "meaning": "promessa",
+    "meaning_en": "promessa",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Em Belém, Noemi pediu: me chamem de Mara, que quer dizer amarga.",
+   "visual": {
+    "meaning": "amargura",
+    "meaning_en": "amargura",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Para terem pão, Rute foi colher as espigas que sobravam no campo.",
+   "visual": {
+    "meaning": "espigas",
+    "meaning_en": "espigas",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "reflection",
+   "text": "O dono era Boaz, um parente. Ele soube da bondade dela e a protegeu.",
+   "visual": {
+    "meaning": "bondade",
+    "meaning_en": "bondade",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Boaz se casou com Rute, e Deus lhes deu um filho.",
+   "visual": {
+    "meaning": "casamento",
+    "meaning_en": "casamento",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Noemi, que tinha voltado vazia, pegou o menino no colo. Era Obede, o avô do rei Davi.",
+   "visual": {
+    "meaning": "colo cheio",
+    "meaning_en": "colo cheio",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Qual história da Bíblia você quer ver aqui? Conta nos comentários e se inscreve no canal.",
+   "visual": {
+    "meaning": "convite",
+    "meaning_en": "convite",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "versiculo_chave": {
+  "ref": "Rute 1:16",
+  "traducao": "ARA"
+ },
+ "audio_sha256": "PREENCHER",
+ "music_page": "propria"
+}
