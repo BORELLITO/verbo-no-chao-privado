@@ -1,0 +1,44 @@
+{
+ "episodio": "E80",
+ "nome": "DORES DA VIDA 32 — TENDE BOM ÂNIMO",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
+ "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "52318569934",
+ "pedido": "1798469191",
+ "impressao": {
+  "roteiro": "d1794b1c11971b50ddc64c88242cbadc53eddecfb8881d7326b716a990963e02",
+  "voz": "7ce48350d3e869a5ee891c89885bfb8d4d54c09c451d1eb320bdc10aede2e449",
+  "plano": "a13271adc984381ae91f55533824b5e07f85ae842e244440e236ca839746f86c",
+  "capa": "6b325b1dc66af017fd42293dd17973752a8aa1f636fcdd1de1824042e2770f42"
+ },
+ "versoes": {
+  "nucleo": 11,
+  "dores_luz": 14,
+  "commit": "9597a27d4f16"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "52318569934",
+   "quando": "2026-12-28T14:57Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "52318569934",
+   "quando": "2026-12-28T14:57Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "52318569934",
+   "quando": "2026-12-28T14:57Z"
+  }
+ },
+ "quando": "2026-12-28T14:57Z",
+ "dono_aprovou": false,
+ "drive": null,
+ "historico": []
+}
