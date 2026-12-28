@@ -54,8 +54,8 @@
      "nota": "v.1-22 conferidos em 28/12/2026."
     }
    ],
-   "risco": "Nenhum relevante.",
-   "mitigacao": "Segue o texto."
+   "risco": "Leitura apressada do resumo.",
+   "mitigacao": "Frase curta que segue a ordem do texto; a referência completa está na postagem."
   },
   {
    "id": "F03",
@@ -150,8 +150,8 @@
      "nota": "v.1-3, 11-12, 15-17: parente, espigas, bondade de Boaz."
     }
    ],
-   "risco": "Nenhum relevante.",
-   "mitigacao": "Segue o texto."
+   "risco": "Leitura apressada do resumo.",
+   "mitigacao": "Frase curta que segue a ordem do texto; a referência completa está na postagem."
   },
   {
    "id": "F07",
@@ -197,5 +197,18 @@
    "justificativa": "Detalhe jurídico; não muda o desfecho."
   }
  ],
- "cenas_hash": {}
+ "cenas_hash": {
+  "S01": "c025402d90485f69",
+  "S02": "ae9cd36f05a2b1f4",
+  "S03": "8a1bec31261497b8",
+  "S04": "2b39b42790237481",
+  "S05": "a675e0b359ec210b",
+  "S06": "07384d7f3feae1f1",
+  "S07": "25f74c622f267ce2",
+  "S08": "1dce9cbdbf1c803e",
+  "S09": "009829acebde3ad0",
+  "S10": "4c1253ee00620dd5",
+  "S11": "2291e9cd209a9098",
+  "S12": "9504bde3e32ca591"
+ }
 }
