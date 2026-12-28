@@ -1,0 +1,267 @@
+{
+ "episode": "E80",
+ "motor": "dores_luz",
+ "quadro": "DORES DA VIDA",
+ "montagem": "pintura",
+ "luz": [
+  760,
+  380
+ ],
+ "amanhecer_dur": 4.0,
+ "variacao": {
+  "objeto_simbolo": "os rostos de quem sofre, no escuro da mesma gravura em que Jesus já estava",
+  "abertura": "um velho curvado, só ele iluminado; em 'já' a luz desliza para outra pessoa que sofre: um problema atrás do outro",
+  "transicao": "uma gravura só, de Rembrandt: a luz passa de rosto em rosto sem corte, e o escuro só abre no versículo",
+  "virada": "em 'Estas coisas' o escuro abre e mostra Jesus de pé no meio deles; ele estava ali desde o começo"
+ },
+ "capa": {
+  "top": "E80-obra"
+ },
+ "obras": {
+  "E80-obra": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/De_predikende_Christus_(De_Honderdguldenprent)_De_Honderd_gulden_prent%2C_RP-P-1961-923.jpg?width=6000",
+   "titulo": "Cristo entre os que sofrem (Gravura dos Cem Florins, c. 1648)",
+   "autor": "Rembrandt van Rijn",
+   "lic": "CC0",
+   "caixa": [
+    0.1724,
+    0.1032,
+    0.8506,
+    0.7421
+   ]
+  }
+ },
+ "cenas": {
+  "S01": {
+   "tipo": "detalhe",
+   "obra": "E80-obra",
+   "grupo": "unica",
+   "ponto": [
+    0.792,
+    0.702
+   ],
+   "zoom": 2.6,
+   "tela": [
+    520,
+    600
+   ],
+   "abre": 0.25,
+   "aceso": true,
+   "brilho": 1.6,
+   "z1": 2.9
+  },
+  "S01b": {
+   "tipo": "detalhe",
+   "obra": "E80-obra",
+   "grupo": "unica",
+   "ponto": [
+    0.538,
+    0.696
+   ],
+   "zoom": 2.8,
+   "tela": [
+    500,
+    620
+   ],
+   "abre": 0.2,
+   "em": "S01:já-0.1",
+   "brilho": 1.4
+  },
+  "S02": {
+   "tipo": "detalhe",
+   "obra": "E80-obra",
+   "grupo": "unica",
+   "ponto": [
+    0.464,
+    0.904
+   ],
+   "zoom": 2.9,
+   "tela": [
+    500,
+    640
+   ],
+   "abre": 0.12,
+   "brilho": 1.35,
+   "z1": 2.6
+  },
+  "S03": {
+   "tipo": "detalhe",
+   "obra": "E80-obra",
+   "grupo": "unica",
+   "ponto": [
+    0.475,
+    0.565
+   ],
+   "zoom": 2.8,
+   "tela": [
+    480,
+    560
+   ],
+   "abre": 0.05,
+   "verso": "S03:Estas",
+   "vai": [
+    {
+     "em": "S03:Estas",
+     "ponto": [
+      0.377,
+      0.398
+     ],
+     "zoom": 1.8,
+     "tela": [
+      470,
+      520
+     ],
+     "abre": 1,
+     "dur": 3.2
+    }
+   ]
+  },
+  "S04": {
+   "tipo": "detalhe",
+   "obra": "E80-obra",
+   "grupo": "unica",
+   "ponto": [
+    0.305,
+    0.497
+   ],
+   "zoom": 2.2,
+   "tela": [
+    520,
+    600
+   ],
+   "abre": 0.7
+  },
+  "S05": {
+   "tipo": "detalhe",
+   "obra": "E80-obra",
+   "grupo": "unica",
+   "ponto": [
+    0.593,
+    0.801
+   ],
+   "zoom": 2.9,
+   "tela": [
+    520,
+    640
+   ],
+   "abre": 0.45,
+   "brilho": 1.3,
+   "z1": 2.6
+  },
+  "S06": {
+   "tipo": "detalhe",
+   "obra": "E80-obra",
+   "grupo": "unica",
+   "ponto": [
+    0.233,
+    0.634
+   ],
+   "zoom": 2.7,
+   "tela": [
+    500,
+    620
+   ],
+   "abre": 0.55,
+   "z1": 2.95
+  },
+  "S07": {
+   "tipo": "detalhe",
+   "obra": "E80-obra",
+   "grupo": "unica",
+   "ponto": [
+    0.377,
+    0.404
+   ],
+   "zoom": 2.6,
+   "tela": [
+    500,
+    540
+   ],
+   "abre": 0.85,
+   "z1": 2.9
+  },
+  "S08": {
+   "tipo": "detalhe",
+   "obra": "E80-obra",
+   "grupo": "unica",
+   "ponto": [
+    0.415,
+    0.509
+   ],
+   "zoom": 2.0,
+   "tela": [
+    540,
+    640
+   ],
+   "abre": 0.9,
+   "z1": 2.3
+  },
+  "S09": {
+   "tipo": "detalhe",
+   "obra": "E80-obra",
+   "grupo": "unica",
+   "ponto": [
+    0.248,
+    0.503
+   ],
+   "zoom": 2.9,
+   "tela": [
+    480,
+    600
+   ],
+   "abre": 0.6,
+   "z1": 2.6
+  },
+  "S10": {
+   "tipo": "detalhe",
+   "obra": "E80-obra",
+   "grupo": "unica",
+   "ponto": [
+    0.585,
+    0.832
+   ],
+   "zoom": 3.0,
+   "tela": [
+    520,
+    640
+   ],
+   "abre": 0.5,
+   "brilho": 1.3,
+   "z1": 2.8
+  },
+  "S11": {
+   "tipo": "detalhe",
+   "obra": "E80-obra",
+   "grupo": "unica",
+   "ponto": [
+    0.797,
+    0.733
+   ],
+   "zoom": 2.3,
+   "tela": [
+    560,
+    620
+   ],
+   "abre": 0.65,
+   "brilho": 1.4,
+   "z1": 2.5
+  },
+  "S12": {
+   "tipo": "detalhe",
+   "obra": "E80-obra",
+   "grupo": "unica",
+   "ponto": [
+    0.39,
+    0.422
+   ],
+   "zoom": 1.35,
+   "tela": [
+    440,
+    540
+   ],
+   "abre": 1,
+   "z1": 1.3
+  }
+ }
+}
