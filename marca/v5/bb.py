@@ -56,8 +56,8 @@ def banner(W,H,k,tx,cxs,dy=0,wl=None):
         import subprocess
         q='<span style="color:#B07A1E;margin:0 44px;font-size:34px;vertical-align:6px">&#9670;</span>'
         open('x.html','w').write(f'<meta charset=utf-8><style>@font-face{{font-family:K;src:url(node_modules/@fontsource/libre-caslon-text/files/libre-caslon-text-latin-700-normal.woff2)}}*{{margin:0}}div{{font:46px K;letter-spacing:.05em;color:#6B0F1C;text-align:center;white-space:nowrap;padding-top:20px}}</style><div>DORES DA VIDA{q}FORA DO CONTEXTO{q}HISTÓRIAS DA BÍBLIA</div>');subprocess.run(['python3','shot.py','x.html','qd.png','2000','110','t'],check=True)
-        f=cv2.imread('qd.png',-1).astype(np.float32);h,w=f.shape[:2];y=1090;x=(W-w)//2;a=f[...,3:]/255;bg[y:y+h,x:x+w]=bg[y:y+h,x:x+w]*(1-a)+f[...,:3]*a
+        f=cv2.imread('qd.png',-1).astype(np.float32);h,w=f.shape[:2];y=1075;x=(W-w)//2;a=f[...,3:]/255;bg[y:y+h,x:x+w]=bg[y:y+h,x:x+w]*(1-a)+f[...,:3]*a
     return np.clip(bg,0,255).astype(np.uint8)
 if __name__=='__main__':
-    b=banner(2560,1440,1.,575,1705);cv2.imwrite('yt.png',b);f=banner(1640,924,.82,150,1190);cv2.imwrite('fb.png',f)
+    b=banner(2560,1440,.84,640,1690);cv2.imwrite('yt.png',b);f=banner(1640,924,.82,150,1190);cv2.imwrite('fb.png',f)
     v=np.full((900+265+424+510,1600,3),60,np.uint8);v[:900]=cv2.resize(b,(1600,900),interpolation=3);v[905:1170]=cv2.resize(b[508:932],(1600,265),interpolation=3);v[1175:1599,:1546]=b[508:932,507:2053];v[1604:2105-6,:880]=cv2.resize(f,(880,495),interpolation=3);cv2.imwrite('v.jpg',v)
