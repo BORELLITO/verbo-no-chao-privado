@@ -1,0 +1,233 @@
+{
+ "id": "E82",
+ "number": 34,
+ "title_lines": [
+  "Não me",
+  "esquecerei",
+  "de ti"
+ ],
+ "reference": "Isaías 49:15",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Compartilhe com quem\\Nprecisa ouvir isso."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "Faz tempo que ninguém pergunta como você está?",
+  "resumo": "Sião disse que o Senhor tinha se esquecido dela. Deus respondeu com a imagem de uma mãe, e foi além: o amor dele não esquece.",
+  "ponte": "Leia Isaías 49:14-16 e Salmo 27:10 (ARA).",
+  "pergunta": "Por quem você quer orar hoje?",
+  "chamada": "Se a solidão pesar demais, ligue 188 (CVV): é gratuito e atende 24 horas.\n\nCompartilhe com quem precisa ouvir isso.",
+  "hashtags": [
+   "#doresdavida",
+   "#isaias49",
+   "#palavradedeus",
+   "#solidao"
+  ],
+  "emoji": "🤍"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e82_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E82.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Isaías 49:15",
+  "texto": "Acaso, pode uma mulher esquecer-se do filho que ainda mama, de sorte que não se compadeça do filho do seu ventre? Mas ainda que esta viesse a se esquecer dele, eu, todavia, não me esquecerei de ti.",
+  "traducao": "ARA"
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Faz tempo que ninguém pergunta como você está?",
+   "visual": {
+    "meaning": "solidão",
+    "meaning_en": "solidão",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "O telefone quase não toca, e o dia fica comprido.",
+   "visual": {
+    "meaning": "dia comprido",
+    "meaning_en": "dia comprido",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Isaías quarenta e nove, versículo quinze: Acaso, pode uma mulher esquecer-se do filho que ainda mama, de sorte que não se compadeça do filho do seu ventre? Mas ainda que esta viesse a se esquecer dele, eu, todavia, não me esquecerei de ti.",
+   "visual": {
+    "meaning": "versículo",
+    "meaning_en": "versículo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Deus falou isso a Sião, um povo que se achava abandonado.",
+   "visual": {
+    "meaning": "Sião",
+    "meaning_en": "Sião",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Eles diziam: o Senhor se esqueceu de mim.",
+   "visual": {
+    "meaning": "queixa",
+    "meaning_en": "queixa",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Deus respondeu com a imagem de uma mãe.",
+   "visual": {
+    "meaning": "mãe",
+    "meaning_en": "mãe",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "application",
+   "text": "Mesmo se esse amor falhasse, Deus não esqueceria.",
+   "visual": {
+    "meaning": "amor maior",
+    "meaning_en": "amor maior",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "application",
+   "text": "Depois, diz que gravou Sião nas palmas das mãos.",
+   "visual": {
+    "meaning": "mãos",
+    "meaning_en": "mãos",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Se alguém se afastou, isso não diz quanto você vale.",
+   "visual": {
+    "meaning": "valor",
+    "meaning_en": "valor",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Senhor, lembra de mim, e me manda companhia.",
+   "visual": {
+    "meaning": "oração",
+    "meaning_en": "oração",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Se a solidão pesa, procure alguém, ou ligue para o CVV: um, oito, oito.",
+   "visual": {
+    "meaning": "ajuda",
+    "meaning_en": "ajuda",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Talvez o telefone não toque hoje. Em Cristo, essa promessa também alcança você.",
+   "visual": {
+    "meaning": "promessa",
+    "meaning_en": "promessa",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "audio_sha256": "PREENCHER",
+ "music_page": "propria"
+}
