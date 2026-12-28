@@ -9,8 +9,8 @@
  ],
  "amanhecer_dur": 4.0,
  "variacao": {
-  "objeto_simbolo": "a porta: a culpa escondida atrás dela no começo e a manhã entrando por ela no fim; no meio, a água que limpa",
-  "abertura": "a mulher parada diante da porta, sem coragem de passar; em 'que você' a porta deixa ver a noite do outro lado",
+  "objeto_simbolo": "a porta branca: a culpa fechada atrás dela no começo e a manhã entrando por ela no fim; no meio, a água que limpa",
+  "abertura": "uma porta fechada com um fio de ouro na fresta; em 'que você' a folha gira e aparece a noite do outro lado",
   "transicao": "a câmera atravessa a porta e cai no rosto de Pedro arrependido; escuro na negação, clarão quando Jesus o chama",
   "virada": "a noite que se via pela porta vira manhã na última cena"
  },
@@ -23,9 +23,9 @@
  "obras": {
   "E83-porta": {
    "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Holse_Carl_A_Saucer_of_Milk_Oil_on_canvas.jpg?width=1774",
-   "titulo": "Um pires de leite",
-   "autor": "Carl Holsøe",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammersh%C3%B8i_-_Hvide_d%C3%B8re._Interi%C3%B8r_fra_Strandgade_25_-_1913.png?width=3000",
+   "titulo": "Portas brancas, Strandgade 25 (1913)",
+   "autor": "Vilhelm Hammershøi",
    "lic": "Public domain"
   },
   "E83-luar": {
@@ -146,106 +146,18 @@
    "tipo": "porta",
    "obra": "E83-porta",
    "ponto": [
-    0.5105,
-    0.2815
+    0.7254,
+    0.3111
    ],
-   "larg": 1.62,
+   "larg": 1.42,
    "vao": [
-    0.3305,
-    0.1556,
-    0.6192,
-    0.8519
+    0.4631,
+    0.0963,
+    0.8811,
+    0.8407
    ],
-   "folha": false,
    "aceso": true,
-   "contorno": [
-    [
-     0.3431,
-     0.2667
-    ],
-    [
-     0.3682,
-     0.2519
-    ],
-    [
-     0.4268,
-     0.2519
-    ],
-    [
-     0.4477,
-     0.2926
-    ],
-    [
-     0.4435,
-     0.3407
-    ],
-    [
-     0.4184,
-     0.363
-    ],
-    [
-     0.4351,
-     0.4222
-    ],
-    [
-     0.4519,
-     0.4963
-    ],
-    [
-     0.4561,
-     0.5704
-    ],
-    [
-     0.4351,
-     0.6259
-    ],
-    [
-     0.4268,
-     0.7
-    ],
-    [
-     0.4519,
-     0.7926
-    ],
-    [
-     0.4854,
-     0.8667
-    ],
-    [
-     0.4854,
-     0.9222
-    ],
-    [
-     0.3431,
-     0.9222
-    ],
-    [
-     0.3305,
-     0.7926
-    ],
-    [
-     0.3389,
-     0.5704
-    ],
-    [
-     0.3347,
-     0.4222
-    ],
-    [
-     0.3473,
-     0.3667
-    ],
-    [
-     0.3389,
-     0.3111
-    ]
-   ],
-   "centro": [
-    0.3933,
-    0.5333
-   ],
-   "base_pessoa": 0.83,
-   "gama": 0.55
+   "gama": 0.95
   },
   "S01b": {
    "tipo": "janela",
@@ -269,7 +181,7 @@
     0.4046,
     0.3392
    ],
-   "em": "S01:que-0.15",
+   "em": "S01:que+0.1",
    "aceso": true,
    "corte": 150,
    "gama": 0.6,
@@ -769,7 +681,7 @@
      0.8468
     ]
    ],
-   "em": "S06:Depende-0.3",
+   "em": "S06:merecer+0.75",
    "recuo": 0.05,
    "prof": 1.08,
    "macio": true,
