@@ -55,3 +55,4 @@
 - `pintura` e `costas` repetem a mesma imagem por natureza: só usar se o tema pedir isso e registrar o porquê.
 - v15 (2026-12-28): Caminhada: esmaecer lateral so durante o movimento e base mais suave (teste no DORES 34)
 - v16 (2026-12-28): Caminhada: esmaecer lateral e do alto so durante o movimento, base mais suave (teste no DORES 34)
+- CAMINHADA (teste no DORES 34, 28/12; falta o ok do dono): a borda escura só aparece enquanto a câmera anda (variável `--m`); parada, a pintura ocupa a tela inteira; nas passagens verticais o alto também esmaece, sem linha dura.
