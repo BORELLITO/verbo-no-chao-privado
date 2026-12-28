@@ -1,0 +1,232 @@
+{
+ "id": "E78",
+ "number": 19,
+ "title_lines": [
+  "Cinco",
+  "pães e",
+  "dois peixes"
+ ],
+ "reference": "João 6:1-14",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Qual história você quer ver?\\NConte nos comentários."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "Um menino tinha cinco pães, e Jesus alimentou uma multidão.",
+  "resumo": "Cinco pães de cevada, dois peixinhos e uma multidão para alimentar. Nas mãos de Jesus, sobrou.",
+  "pergunta": "Qual história da Bíblia você quer ver aqui?",
+  "hashtags": [
+   "#historiasdabiblia",
+   "#jesus",
+   "#joao6",
+   "#biblia"
+  ],
+  "emoji": "🍞",
+  "ponte": "Leia João 6:1-14 (ARA).",
+  "chamada": "Compartilhe com alguém que gosta de ouvir a Bíblia contada."
+ },
+ "_instrucoes": "Motor historias_pintura. Nao autoriza publicacao.",
+ "selection": "contracts/e78_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E78.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Um menino tinha cinco pães, e Jesus alimentou uma multidão.",
+   "visual": {
+    "meaning": "pouco e muito",
+    "meaning_en": "pouco e muito",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Muita gente seguia Jesus, porque via como ele curava os doentes.",
+   "visual": {
+    "meaning": "multidão que segue",
+    "meaning_en": "multidão que segue",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Num monte perto do mar da Galileia, ele viu a multidão chegar.",
+   "visual": {
+    "meaning": "monte",
+    "meaning_en": "monte",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "biblical_reference",
+   "text": "E perguntou a Filipe: onde vamos comprar pão para toda essa gente?",
+   "visual": {
+    "meaning": "pergunta",
+    "meaning_en": "pergunta",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "biblical_reference",
+   "text": "Filipe fez as contas: nem o salário de duzentos dias daria para comprar tanto pão.",
+   "visual": {
+    "meaning": "contas",
+    "meaning_en": "contas",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "André disse: aqui está um menino com cinco pães e dois peixinhos.",
+   "visual": {
+    "meaning": "o menino",
+    "meaning_en": "o menino",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "E André perguntou: mas o que é isso para tanta gente?",
+   "visual": {
+    "meaning": "dúvida",
+    "meaning_en": "dúvida",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Eram uns cinco mil homens, sentados na relva.",
+   "visual": {
+    "meaning": "cinco mil",
+    "meaning_en": "cinco mil",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "reflection",
+   "text": "Jesus pegou os pães, deu graças e repartiu com todos. Fez o mesmo com os peixes.",
+   "visual": {
+    "meaning": "graças",
+    "meaning_en": "graças",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Todos comeram até ficar satisfeitos.",
+   "visual": {
+    "meaning": "fartura",
+    "meaning_en": "fartura",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "E ainda sobraram doze cestos cheios. O pouco que o menino tinha, nas mãos de Jesus, alimentou aquela multidão.",
+   "visual": {
+    "meaning": "doze cestos",
+    "meaning_en": "doze cestos",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Qual história da Bíblia você quer ver aqui? Conta nos comentários e se inscreve no canal.",
+   "visual": {
+    "meaning": "convite",
+    "meaning_en": "convite",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "versiculo_chave": {
+  "ref": "João 6:11",
+  "traducao": "ARA"
+ },
+ "audio_sha256": "PREENCHER",
+ "music_page": "propria"
+}
