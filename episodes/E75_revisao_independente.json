@@ -1,0 +1,83 @@
+{
+ "episode": "E75",
+ "protocolo": "v2",
+ "roteiro_sha": "daa691f3235bedbf",
+ "cenas_sha": {
+  "S01": "c4163b445f98",
+  "S02": "315dd3ac6819",
+  "S03": "7c9cf86d2ee6",
+  "S04": "1c067336b856",
+  "S05": "05f6d12b52bd",
+  "S06": "e4c8f5aee661",
+  "S07": "1a74855c2fc6",
+  "S08": "fd53c814d2e7",
+  "S09": "45852817bb83",
+  "S10": "898b388ab080",
+  "S11": "d3d163638f59",
+  "S12": "9504bde3e32c"
+ },
+ "veredito": "APROVADO",
+ "revisor_independente": "revisor independente (subagente)",
+ "ara": {
+  "ref": "1 Reis 3:27",
+  "texto": "Então, respondeu o rei: Dai à primeira o menino vivo; não o mateis, porque esta é sua mãe.",
+  "pontuacao_conferida": true,
+  "fontes": [
+   "https://www.bibliaonline.com.br/ara/1rs/3",
+   "https://www.bible.com/bible/1608/1KI.3.ARA"
+  ]
+ },
+ "frases_sensiveis": [
+  {
+   "cena": "S02",
+   "texto": "Salomão era um rei jovem, e tinha pedido a Deus um coração sábio.",
+   "conferida": true
+  },
+  {
+   "cena": "S03",
+   "texto": "As duas moravam na mesma casa, e cada uma teve um filho.",
+   "conferida": true
+  },
+  {
+   "cena": "S04",
+   "texto": "Uma noite, um dos bebês morreu.",
+   "conferida": true
+  },
+  {
+   "cena": "S05",
+   "texto": "Uma delas disse ao rei: esta mulher trocou os bebês enquanto eu dormia.",
+   "conferida": true
+  },
+  {
+   "cena": "S06",
+   "texto": "A outra respondeu: não, o menino vivo é meu.",
+   "conferida": true
+  },
+  {
+   "cena": "S07",
+   "texto": "Ninguém mais tinha visto. Então, Salomão disse: tragam uma espada.",
+   "conferida": true
+  },
+  {
+   "cena": "S08",
+   "texto": "Dividam o menino vivo, e deem metade a cada uma.",
+   "conferida": true
+  },
+  {
+   "cena": "S09",
+   "texto": "A mãe verdadeira se comoveu e pediu: deem o menino à outra, mas não o matem.",
+   "conferida": true
+  },
+  {
+   "cena": "S10",
+   "texto": "E a outra disse: não será nem meu nem teu. Podem dividir.",
+   "conferida": true
+  },
+  {
+   "cena": "S11",
+   "texto": "Então, o rei mandou entregar o menino a quem quis salvá-lo. Ela era a mãe. E Israel viu no rei a sabedoria de Deus.",
+   "conferida": true
+  }
+ ],
+ "nota": "APROVADO_COM_AJUSTES: S05 e S09 com as frases exatas escritas pelo revisor, adotadas sem mudanca; nenhuma outra cena mudou. Omissoes de v.16 e v.19 aceitas. Condicao de imagem: nenhuma lamina encostada no bebe na S08."
+}
