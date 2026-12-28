@@ -1,16 +1,14 @@
 {
  "episodio": "E76",
  "nome": "HISTÓRIAS DA BÍBLIA 17 — NOEMI E RUTE",
- "estado": "PAROU_NA_MONTAGEM",
- "parou_em": "PAROU_NA_MONTAGEM",
- "motivos": [
-  "a montagem, a capa ou o audio reprovou: ler o log"
- ],
- "tentativas": 1,
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
+ "tentativas": 0,
  "avisos_previa": 0,
  "modo": "completo",
- "run_id": "52289116027",
- "pedido": "1798458699",
+ "run_id": "52290926190",
+ "pedido": "4843a2b5a3",
  "impressao": {
   "roteiro": "b8be97d7bec752e05834a293c1422d9590273ac1855890d4fcd3690a410c3592",
   "voz": "7cd53961af02fbee29aff6d4ce09e9e433a5c0d926066d8f4c8bebce1a501bb6",
@@ -20,22 +18,36 @@
  "versoes": {
   "nucleo": 11,
   "historias_pintura": 10,
-  "commit": "9d27feb1d320"
+  "commit": "afb9a9a22951"
  },
  "etapas": {
   "previa": {
    "ok": true,
-   "run": "52289116027",
-   "quando": "2026-12-28T11:57Z"
+   "run": "52290926190",
+   "quando": "2026-12-28T12:17Z"
   },
   "montagem": {
-   "ok": false,
-   "run": "52289116027",
-   "quando": "2026-12-28T11:57Z"
+   "ok": true,
+   "run": "52290926190",
+   "quando": "2026-12-28T12:17Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "52290926190",
+   "quando": "2026-12-28T12:17Z"
   }
  },
- "quando": "2026-12-28T11:57Z",
+ "quando": "2026-12-28T12:17Z",
  "dono_aprovou": false,
  "drive": null,
- "historico": []
+ "historico": [
+  {
+   "estado": "PAROU_NA_MONTAGEM",
+   "run_id": "52289116027",
+   "quando": "2026-12-28T11:57Z",
+   "motivos": [
+    "a montagem, a capa ou o audio reprovou: ler o log"
+   ]
+  }
+ ]
 }
