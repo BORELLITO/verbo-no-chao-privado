@@ -7,7 +7,14 @@
   "sha256": "76b46f2e5677b6a97063e367d8934e7ceb424116306989e13add30dadd69b23b",
   "aprovado": "24/12/2026: legenda na posição e no tamanho oficiais"
  },
- "em_teste": null,
+ "em_teste": {
+  "quadro": "DORES",
+  "episodio": "E82",
+  "motivo": "caminhada: a borda lateral só escurece enquanto a câmera anda; parada, a pintura ocupa a tela inteira; base mais suave",
+  "motores": [
+   "dores_luz"
+  ]
+ },
  "quadros": {
   "FORA": {
    "motor": "fora_mesa",
