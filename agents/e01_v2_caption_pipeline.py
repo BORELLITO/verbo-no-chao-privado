@@ -67,7 +67,9 @@ ALIGNMENT_ALIASES = {
     "habacuque": {"abacuque", "abacook"},
     "um": {"1"},
     # HISTORIAS 11: o Whisper grafa em ingles nomes que a voz disse certo
-    "ester": {"esther"}, "orfa": {"orphan"}, "hama": {"hamam"},
+    "ester": {"esther"}, "orfa": {"orphan", "orpha"}, "hama": {"hamam"},
+    # HISTORIAS 17: idem (ouvido com dois modelos; a voz diz os nomes certo)
+    "rute": {"ruth"}, "moabe": {"moab"}, "obede": {"obed", "bede"}, "amarga": {"marga"}, "boaz": {"boas"},
     # FORA 24: mesma pronuncia, so a grafia muda (S no lugar de C)
     "ceifar": {"seifar"}, "ceifara": {"seifara"},
 }
