@@ -1,55 +1,55 @@
 {
  "episodio": "E77",
  "quadro": "HDB",
- "ideia": "",
+ "ideia": "Sai da caçada segura de si, quebra na luz e no silêncio da cegueira, e chega à paz de ser chamado de irmão.",
  "cenas": {
   "S01": {
    "funcao": "impacto",
-   "porque": ""
+   "porque": "a luz derruba o perseguidor já na primeira frase: golpe firme"
   },
   "S02": {
-   "funcao": "pulso",
-   "porque": ""
+   "funcao": "firme",
+   "porque": "ele tem certeza de que serve a Deus: música segura, sem ironia"
   },
   "S03": {
-   "funcao": "calor",
-   "porque": ""
+   "funcao": "aperto",
+   "porque": "casas invadidas, gente levada para a prisão: o cerco aperta"
   },
   "S04": {
-   "funcao": "aperto",
-   "porque": ""
+   "funcao": "pulso",
+   "porque": "a estrada para Damasco: passo de marcha no deserto"
   },
   "S05": {
-   "funcao": "quieto",
-   "porque": ""
+   "funcao": "impacto",
+   "porque": "a luz do céu e a queda: o golpe da abertura volta, agora inteiro"
   },
   "S06": {
-   "funcao": "pulso",
-   "porque": ""
+   "funcao": "versiculo",
+   "porque": "a voz pergunta por que ele a persegue: o pulso para e só a fala fica"
   },
   "S07": {
-   "funcao": "aperto",
-   "porque": ""
+   "funcao": "abre",
+   "porque": "'eu sou Jesus' é a virada: a harmonia se abre pela primeira vez"
   },
   "S08": {
-   "funcao": "descida",
-   "porque": ""
+   "funcao": "quieto",
+   "porque": "três dias no escuro: quase silêncio, passos guiados pela mão"
   },
   "S09": {
-   "funcao": "volta",
-   "porque": ""
+   "funcao": "pulso",
+   "porque": "Ananias sabe do perigo e vai mesmo assim: a história volta a andar"
   },
   "S10": {
-   "funcao": "abre",
-   "porque": ""
+   "funcao": "calor",
+   "porque": "a palavra irmão para quem o perseguia: calor de cordas"
   },
   "S11": {
    "funcao": "vitoria",
-   "porque": ""
+   "porque": "quem prendia agora anuncia Jesus: o tema cresce e pousa em Paulo"
   },
   "S12": {
    "funcao": "caminho",
-   "porque": ""
+   "porque": "convite: a estrada continua, agora em paz"
   }
  },
  "final": "maior",
@@ -89,23 +89,26 @@
     "iv"
    ],
    "S03": [
-    "VI",
-    "III"
-   ],
-   "S04": [
-    "VI",
+    "i",
+    "bII",
     "V"
    ],
+   "S04": [
+    "i"
+   ],
    "S05": [
-    "iv"
+    "i"
    ],
    "S06": [
     "i",
-    "iv"
-   ],
-   "S07": [
+    "VI",
     "iv",
     "V"
+   ],
+   "S07": [
+    "VI",
+    "VII",
+    "III"
    ],
    "S08": [
     "i"
@@ -114,9 +117,8 @@
     "i"
    ],
    "S10": [
-    "iv",
-    "VII",
-    "III"
+    "III",
+    "VII"
    ],
    "S11": [
     "VI",
@@ -160,5 +162,5 @@
  },
  "extras": [],
  "ambientes": [],
- "assinatura": "68ddbad1ae1ad52b"
+ "assinatura": "d23e660de0474f61"
 }
