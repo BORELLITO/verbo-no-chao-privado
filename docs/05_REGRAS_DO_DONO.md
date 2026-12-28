@@ -40,7 +40,7 @@
 - Verificar frames (folha de contato) e áudio (máquina) antes de dizer "pronto"; nunca devolver "não vi/ouvi" como pendência.
 
 ## Limites
-Gasto zero de dinheiro; créditos de voz (Johnes Bittar): DORES, FORA e ORANDO têm autorização permanente, UMA geração por episódio e só com pré-voz OK; HISTÓRIAS DA BÍBLIA é autorizada número a número (5 a 10 em 24/12, 11 em 25/12, 12 a 15 em 27/12, 16 em 27/12 20:40), do 17 em diante perguntar; a lista está em `contracts/vnc_voice_v1.json` e a pré-voz bloqueia fora dela; vídeo longo exige perguntar; sem vidIQ; chat só do VERBO NO CHÃO.
+Gasto zero de dinheiro; créditos de voz (Johnes Bittar): DORES, FORA e ORANDO têm autorização permanente, UMA geração por episódio e só com pré-voz OK; HISTÓRIAS DA BÍBLIA é autorizada número a número (5 a 10 em 24/12, 11 em 25/12, 12 a 15 em 27/12, 16 em 27/12 20:40, 17 a 20 em 28/12 08:20), do 21 em diante perguntar; a lista está em `contracts/vnc_voice_v1.json` e a pré-voz bloqueia fora dela; vídeo longo exige perguntar; sem vidIQ; chat só do VERBO NO CHÃO.
 
 - SINCRONIA (ordem do dono 09/12, trava permanente): as 4 redes sempre com os mesmos posts, ordem e horarios, sem pular numeracao; conferir status real em cada rede apos cada postagem (ver docs/02_TRAVAS_E_LICOES.md).
 

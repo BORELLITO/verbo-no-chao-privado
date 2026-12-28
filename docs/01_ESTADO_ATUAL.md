@@ -7,7 +7,7 @@
 | Linha automática (V3) | no main; provada com episódios novos (FORA 20 montado do início ao fim em 25/12) |
 | Último postado | HISTÓRIAS 4 (PEDRO NEGOU JESUS), 27/12, nas 4 redes; links em `data/postagens.json` |
 | Estoque | 41 vídeos aprovados e guardados: 18 da grade liberada (28/12 a 14/01) e 23 FORA dela, que só entram com liberação nova: FORA 22 a 31, DORES 25 a 31 e HISTÓRIAS 11 a 16 |
-| Em produção | Pedido do dono, 27/12 14:43: mais 1 de cada, um por vez. FORA 31 (“ATIRE A PRIMEIRA PEDRA”: E DEPOIS?) PRONTO com o som aprovado (17:26), no Drive e hospedado; execução 52173855609. DORES 31 (QUANDO PASSARES PELAS ÁGUAS, porta, piano, 71,5 s, execução 52186568732): APROVADO (dono, 20:40), no Drive e hospedado. HISTÓRIAS 16 (SALOMÃO E AS DUAS MÃES, mosaico, palácio, 71,2 s, execução 52195129916): APROVADO (dono, 21:55), no Drive e hospedado. Pedido CONCLUÍDO. Amostras de som em DORES 30 e HISTÓRIAS 13 não trocam os aprovados |
+| Em produção | HISTÓRIAS 17 a 20 (dono, 28/12 08:20, "faz até o EP 20"), um por vez: 17 RUTE E NOEMI em roteiro. Pedido do dono, 27/12 14:43: mais 1 de cada, um por vez. FORA 31 (“ATIRE A PRIMEIRA PEDRA”: E DEPOIS?) PRONTO com o som aprovado (17:26), no Drive e hospedado; execução 52173855609. DORES 31 (QUANDO PASSARES PELAS ÁGUAS, porta, piano, 71,5 s, execução 52186568732): APROVADO (dono, 20:40), no Drive e hospedado. HISTÓRIAS 16 (SALOMÃO E AS DUAS MÃES, mosaico, palácio, 71,2 s, execução 52195129916): APROVADO (dono, 21:55), no Drive e hospedado. Pedido CONCLUÍDO. Amostras de som em DORES 30 e HISTÓRIAS 13 não trocam os aprovados |
 | Aprovados | todos os do estoque estão no Drive ESTOQUE e hospedados. Execução: `data/linha/<EP>.json`; ids: `publicacao/midia_v1.json`; datas e frases: `docs/arquivo/ESTADO_HISTORICO_ATE_20261226.md` |
 | Montagens | FORA: seis, sempre sorteadas (dono, 26/12 17:30; `fora_mesa` v11; `contracts/vnc_montagens_v1.json`). Em episódio completo: quebra-cabeça (teste do FORA 30, aprovado) e julgamento (FORA 31). DORES: seis, sempre sorteadas (dono, 26/12 19:18; `dores_luz` v14; `contracts/vnc_montagens_dores_v1.json`), provadas em amostras de 19 s e no texto inteiro do DORES 28 em quadros parados; primeiro episódio completo aprovado: DORES 29 (vitral; dono, 26/12 22:26) e DORES 30 (de costas; dono, 26/12 23:59). HISTÓRIAS: seis, sempre sorteadas (dono, 26/12 20:34; `historias_pintura` v10; `contracts/vnc_montagens_historias_v1.json`), primeiros episódios completos: HISTÓRIAS 12 a 15 (dono, 27/12 06:35) |
 | Estilos | aprovados e travados: docs/22 (`python -m motores.identidade check`). Nenhum teste aberto |
@@ -31,7 +31,7 @@ Código, instruções e memória de cada um: `motores/`. Visual antigo (pintura 
 |---|---|---|---|
 | DORES DA VIDA | 1 a 18 | 19 DEUS É O NOSSO REFÚGIO, 20 O SENHOR É O MEU PASTOR, 21 a 31 | 32 |
 | FORA DO CONTEXTO | 1 a 15 | 16 EIS QUE ESTOU À PORTA, 17 RAIZ DE TODO MAL?, 18 a 31 | 32 |
-| HISTÓRIAS DA BÍBLIA | 1 a 4 | 5 DAVI E GOLIAS, 6 a 16 | 17 (voz: perguntar) |
+| HISTÓRIAS DA BÍBLIA | 1 a 4 | 5 DAVI E GOLIAS, 6 a 16 | 17 a 20 em produção |
 | ORANDO COM O VERBO | 1 a 5 | nenhum; fora da grade | parado |
 Execução de cada vídeo: `data/linha/<EP>.json`. Versões antigas: na lixeira do Drive (recuperáveis até 23/01/2027).
 
@@ -45,7 +45,7 @@ Execução de cada vídeo: `data/linha/<EP>.json`. Versões antigas: na lixeira 
 
 ## 5. Decisões abertas do dono
 1. YouTube tem 3 vídeos PRIVADOS no visual antigo (FORA 15, DORES 18, FORA 16): apagar exige ok.
-2. Voz de HISTÓRIAS do 17 em diante (a do 16 foi autorizada em 27/12 20:40).
+2. Voz de HISTÓRIAS do 21 em diante (17 a 20 autorizadas em 28/12 08:20).
 3. Logo: "VERBO" em roxo quase some nos fundos escuros do FORA.
 Resolvidas em 25/12: Meta sem chave, postagem liberada com 20 tarefas agendadas (16:36), HISTÓRIAS nas 4 redes; convite "siga nas outras redes" ligado nas legendas dos 20 da grade (17:05; o FORA 15 saiu sem). As LEGENDAS DE POSTAGEM .txt no Drive desses 20 são a versão sem o convite: vale o texto de `vnc_postar.py ensaio`.
 

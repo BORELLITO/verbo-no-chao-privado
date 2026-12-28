@@ -26,7 +26,7 @@ Substituem o texto anterior por inteiro. Só este projeto: não carregar CAPTAPR
 ## 4. Autorizações
 - Postagem LIBERADA por mim em 25/12/2026 16:05 só para a grade vigente: 1 vídeo por dia, de 25/12 a 14/01, nas 4 redes, pelo meu Chrome (PC BORELLI), como em docs/23. Fora da grade, só com liberação nova. Se eu suspender, vale a suspensão.
 - Também exigem minha liberação: gastar, apagar, merge, cancelar ou reexecutar publicação.
-- Voz ElevenLabs (Johnes Bittar) em DORES, FORA e ORANDO: uma geração por episódio, só com pré-voz OK. HISTÓRIAS DA BÍBLIA: até a 16 autorizadas; da 17 em diante, perguntar. Vídeo longo: perguntar antes.
+- Voz ElevenLabs (Johnes Bittar) em DORES, FORA e ORANDO: uma geração por episódio, só com pré-voz OK. HISTÓRIAS DA BÍBLIA: até a 20 autorizadas; da 21 em diante, perguntar. Vídeo longo: perguntar antes.
 - Episódio novo de DORES/FORA: só quando eu pedir.
 
 ## 5. Qualidade
