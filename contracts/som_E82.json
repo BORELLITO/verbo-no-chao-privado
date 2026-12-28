@@ -4,16 +4,16 @@
  "ideia": "Sai do dia comprido de quem não recebe ligação e chega à casa com gente dentro, porque há um amor que não esquece.",
  "cenas": {
   "S01": {
-   "funcao": "quieto",
-   "porque": "a pergunta feita à mulher sozinha: quase silêncio, como a casa dela"
+   "funcao": "descida",
+   "porque": "a pergunta feita a quem está só: a melodia desce devagar, com o vento do campo por baixo"
   },
   "S02": {
-   "funcao": "descida",
-   "porque": "o telefone que não toca, a mulher aquecendo as mãos: o dia desce devagar"
+   "funcao": "quieto",
+   "porque": "o telefone que não toca e o dia comprido: quase silêncio"
   },
   "S03": {
    "funcao": "versiculo",
-   "porque": "a promessa inteira lida sobre o mar que amanhece: o pulso para"
+   "porque": "a mãe que beija o filho e, no \"Mas\", o mar que amanhece: o pulso para e a promessa fica limpa"
   },
   "S04": {
    "funcao": "firme",
@@ -45,11 +45,11 @@
   },
   "S11": {
    "funcao": "quieto",
-   "porque": "o número do CVV precisa ser ouvido com toda a clareza"
+   "porque": "o abraço, a carta lida ao casal e o número do CVV, que precisa ser ouvido com toda a clareza"
   },
   "S12": {
    "funcao": "caminho",
-   "porque": "o começo volta com a casa cheia: a avó de braços abertos"
+   "porque": "o homem que lê sozinho e depois a casa cheia, com a avó de braços abertos: saída e esperança"
   }
  },
  "final": "maior",
@@ -79,7 +79,7 @@
   ],
   "harmonia": {
    "S01": [
-    "iv"
+    "i"
    ],
    "S02": [
     "i"
@@ -158,6 +158,31 @@
   ]
  },
  "extras": [],
- "ambientes": [],
- "assinatura": "9417aefab3963763"
+ "ambientes": [
+  {
+   "id": 2658,
+   "de": "S01",
+   "ate": "S01",
+   "nivel": -36
+  },
+  {
+   "id": 1189,
+   "de": "S03",
+   "ate": "S03",
+   "nivel": -40
+  },
+  {
+   "id": 1267,
+   "de": "S07",
+   "ate": "S07",
+   "nivel": -39
+  },
+  {
+   "id": 1330,
+   "de": "S12",
+   "ate": "S12",
+   "nivel": -38
+  }
+ ],
+ "assinatura": "8f0a6f82aa3dd25e"
 }
