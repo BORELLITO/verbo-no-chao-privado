@@ -1,0 +1,164 @@
+{
+ "episodio": "E81",
+ "quadro": "DORES",
+ "ideia": "Sai da cabeça que não para no meio da noite e chega ao descanso de quem entrega a Deus o que não resolveu.",
+ "cenas": {
+  "S01": {
+   "funcao": "quieto",
+   "porque": "a mulher acordada com a mão no rosto: quase silêncio, como o quarto"
+  },
+  "S02": {
+   "funcao": "descida",
+   "porque": "os problemas falando alto na casa quieta: a melodia desce devagar"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "deitar em paz: o pulso para e a leitura fica limpa"
+  },
+  "S04": {
+   "funcao": "calor",
+   "porque": "Davi também teve noites difíceis: companhia, sem peso"
+  },
+  "S05": {
+   "funcao": "oracao",
+   "porque": "ele pede misericórdia: um instrumento só"
+  },
+  "S06": {
+   "funcao": "recolhe",
+   "porque": "a cabeça no travesseiro, o coração examinado sem pressa"
+  },
+  "S07": {
+   "funcao": "abre",
+   "porque": "a mãe que cuida do filho: a virada, a paz vem de quem cuida"
+  },
+  "S08": {
+   "funcao": "firme",
+   "porque": "os discípulos pedem socorro no barco e são socorridos: chão firme, sem suspense"
+  },
+  "S09": {
+   "funcao": "calor",
+   "porque": "o convite para contar tudo a Deus esta noite"
+  },
+  "S10": {
+   "funcao": "oracao",
+   "porque": "o pedido para guardar a casa: um instrumento só"
+  },
+  "S11": {
+   "funcao": "quieto",
+   "porque": "o conselho de procurar um médico precisa ser ouvido com clareza"
+  },
+  "S12": {
+   "funcao": "caminho",
+   "porque": "o tema da noite volta com o sol nascendo sobre a casa"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 4117268024,
+  "conjunto": "orgao",
+  "tom": "A",
+  "passo_s": 0.54,
+  "desenho": [
+   0,
+   1,
+   3,
+   2,
+   4,
+   2
+  ],
+  "motivo": [
+   4,
+   3,
+   6,
+   7,
+   8
+  ],
+  "ritmo": [
+   1.5,
+   0.5,
+   2
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "i"
+   ],
+   "S03": [
+    "i",
+    "iv",
+    "V"
+   ],
+   "S04": [
+    "VI",
+    "III"
+   ],
+   "S05": [
+    "i",
+    "VI"
+   ],
+   "S06": [
+    "i",
+    "v"
+   ],
+   "S07": [
+    "iv",
+    "VII",
+    "III"
+   ],
+   "S08": [
+    "i",
+    "VII"
+   ],
+   "S09": [
+    "VI",
+    "III"
+   ],
+   "S10": [
+    "i",
+    "VI"
+   ],
+   "S11": [
+    "iv",
+    "i"
+   ],
+   "S12": [
+    "VI",
+    "VII",
+    "III"
+   ]
+  },
+  "tambor": [
+   1,
+   3,
+   5,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   2383,
+   1530
+  ],
+  "tira": [
+   2384,
+   2996,
+   2389
+  ],
+  "caneta": [
+   2376
+  ],
+  "ar": [
+   1461,
+   1474
+  ],
+  "sopro": [
+   1471,
+   2604
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "0322e96a8940da27"
+}
