@@ -6,8 +6,8 @@
 | Motores (3) | prontos e aprovados; selos em dia; testes passando no main |
 | Linha automática (V3) | no main; provada com episódios novos (FORA 20 montado do início ao fim em 25/12) |
 | Último postado | DORES 18 (DEUS CUIDA DE VOCÊ), 26/12, nas 4 redes; links em `data/postagens.json` |
-| Estoque | 41 vídeos aprovados e guardados: 19 da grade liberada (27/12 a 14/01) e 22 FORA dela, que só entram com liberação nova: FORA 22 a 31, DORES 25 a 31 e HISTÓRIAS 11 a 15 |
-| Em produção | Pedido do dono, 27/12 14:43: mais 1 de cada, um por vez. FORA 31 (“ATIRE A PRIMEIRA PEDRA”: E DEPOIS?) PRONTO com o som aprovado (17:26), no Drive e hospedado; execução 52173855609. DORES 31 (QUANDO PASSARES PELAS ÁGUAS, porta, piano, 71,5 s, execução 52186568732): APROVADO (dono, 20:40), no Drive e hospedado. HISTÓRIAS 16 (SALOMÃO E AS DUAS MÃES, mosaico, palácio, 71,2 s, execução 52195129916): PRONTO, aguarda o dono assistir. Amostras de som em DORES 30 e HISTÓRIAS 13 não trocam os aprovados |
+| Estoque | 42 vídeos aprovados e guardados: 19 da grade liberada (27/12 a 14/01) e 23 FORA dela, que só entram com liberação nova: FORA 22 a 31, DORES 25 a 31 e HISTÓRIAS 11 a 16 |
+| Em produção | Pedido do dono, 27/12 14:43: mais 1 de cada, um por vez. FORA 31 (“ATIRE A PRIMEIRA PEDRA”: E DEPOIS?) PRONTO com o som aprovado (17:26), no Drive e hospedado; execução 52173855609. DORES 31 (QUANDO PASSARES PELAS ÁGUAS, porta, piano, 71,5 s, execução 52186568732): APROVADO (dono, 20:40), no Drive e hospedado. HISTÓRIAS 16 (SALOMÃO E AS DUAS MÃES, mosaico, palácio, 71,2 s, execução 52195129916): APROVADO (dono, 21:55), no Drive e hospedado. Pedido CONCLUÍDO. Amostras de som em DORES 30 e HISTÓRIAS 13 não trocam os aprovados |
 | Aprovados | todos os do estoque estão no Drive ESTOQUE e hospedados. Execução: `data/linha/<EP>.json`; ids: `publicacao/midia_v1.json`; datas e frases: `docs/arquivo/ESTADO_HISTORICO_ATE_20261226.md` |
 | Montagens | FORA: seis, sempre sorteadas (dono, 26/12 17:30; `fora_mesa` v11; `contracts/vnc_montagens_v1.json`). Em episódio completo: quebra-cabeça (teste do FORA 30, aprovado) e julgamento (FORA 31). DORES: seis, sempre sorteadas (dono, 26/12 19:18; `dores_luz` v14; `contracts/vnc_montagens_dores_v1.json`), provadas em amostras de 19 s e no texto inteiro do DORES 28 em quadros parados; primeiro episódio completo aprovado: DORES 29 (vitral; dono, 26/12 22:26) e DORES 30 (de costas; dono, 26/12 23:59). HISTÓRIAS: seis, sempre sorteadas (dono, 26/12 20:34; `historias_pintura` v10; `contracts/vnc_montagens_historias_v1.json`), primeiros episódios completos: HISTÓRIAS 12 a 15 (dono, 27/12 06:35) |
 | Estilos | aprovados e travados: docs/22 (`python -m motores.identidade check`). Nenhum teste aberto |
@@ -23,7 +23,7 @@
 |---|---|---|---|
 | FORA DO CONTEXTO | `fora_mesa` v11 | Mesa de investigação; cor de fundo (12) e montagem (6) sorteadas | FORA 15 a 31 |
 | DORES DA VIDA | `dores_luz` v14 | Uma luz: preto e branco com um ponto dourado; montagem (6) sorteada | DORES 18 a 31 |
-| HISTÓRIAS DA BÍBLIA | `historias_pintura` v10 | Dentro da pintura; montagem (6) sorteada | HISTÓRIAS 4 a 15 |
+| HISTÓRIAS DA BÍBLIA | `historias_pintura` v10 | Dentro da pintura; montagem (6) sorteada | HISTÓRIAS 4 a 16 |
 Código, instruções e memória de cada um: `motores/`. Visual antigo (pintura em tela cheia, paisagem filmada): BLOQUEADO. Arquitetura, testes e manual: `docs/21_ARQUITETURA_V3.md`.
 
 ## 3. Vídeos (atualizado em 27/12)
@@ -31,7 +31,7 @@ Código, instruções e memória de cada um: `motores/`. Visual antigo (pintura 
 |---|---|---|---|
 | DORES DA VIDA | 1 a 18 | 19 DEUS É O NOSSO REFÚGIO, 20 O SENHOR É O MEU PASTOR, 21 a 31 | 32 |
 | FORA DO CONTEXTO | 1 a 15 | 16 EIS QUE ESTOU À PORTA, 17 RAIZ DE TODO MAL?, 18 a 31 | 32 |
-| HISTÓRIAS DA BÍBLIA | 1 a 3 | 4 PEDRO NEGOU JESUS, 5 a 15 | 16 (voz autorizada) |
+| HISTÓRIAS DA BÍBLIA | 1 a 3 | 4 PEDRO NEGOU JESUS, 5 a 16 | 17 (voz: perguntar) |
 | ORANDO COM O VERBO | 1 a 5 | nenhum; fora da grade | parado |
 Execução de cada vídeo: `data/linha/<EP>.json`. Versões antigas: na lixeira do Drive (recuperáveis até 23/01/2027).
 
