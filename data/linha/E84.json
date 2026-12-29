@@ -1,0 +1,55 @@
+{
+ "episodio": "E84",
+ "estado": "EM_CRIACAO",
+ "solicitacao": {
+  "id": "e319e2165213",
+  "quando": "2026-12-29T10:23Z",
+  "tema_informado": true
+ },
+ "motor": "fora_mesa",
+ "cadastro": {
+  "quadro": "FORA",
+  "numero": 32,
+  "titulo": "A QUEM MUITO FOI DADO",
+  "referencia": "Lucas 12:48",
+  "nota": "parábola do servo; não é sobre riqueza apenas",
+  "atmosferas": [
+   "reflexao"
+  ],
+  "familiaridade": "HIPÓTESE editorial, sem métrica"
+ },
+ "cor": {
+  "paleta": "papel",
+  "hex": "#ECE8DE",
+  "atmosferas": [
+   "reflexao"
+  ],
+  "candidatas": [
+   "cafe",
+   "musgo",
+   "nevoa",
+   "papel",
+   "petroleo"
+  ],
+  "ultimas": [
+   "ameixa",
+   "areia"
+  ],
+  "justificativa": "Neutro de documento antigo; as pecas falam sozinhas.",
+  "versao": 1
+ },
+ "montagem": {
+  "nome": "mural",
+  "ultimas": [
+   "julgamento",
+   "mesa",
+   "mesa"
+  ],
+  "ideia": "todas as fotos presas no quadro, a câmera segue o fio vermelho e no fim mostra tudo ligado",
+  "abertura": "começa vendo parte do mural e mergulha na primeira foto",
+  "versao": 1
+ },
+ "tentativas": 0,
+ "dono_aprovou": false,
+ "historico": []
+}
