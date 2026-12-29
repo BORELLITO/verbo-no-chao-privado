@@ -9,16 +9,16 @@
  "variacao": {
   "objeto_simbolo": "o que está nas mãos: moedas no começo, pão, livro e a mão que cuida",
   "abertura": "a câmera cai do mural sobre as mãos nas moedas; perto de 2 s o fio leva ao rosto de uma idosa que olha para quem assiste",
-  "transicao": "fio vermelho de foto em foto, em zigue-zague: rico, palavra, mordomo, pão, noite, cuidado",
+  "transicao": "fio vermelho de foto em foto, em volta: rico, palavra, mordomo, pão, noite, cuidado",
   "virada": "o fio volta à idosa do começo: OU SÓ PARA RICO? cai e entra O QUE DEUS CONFIOU?; o mural inteiro aparece ligado"
  },
  "estacoes": {
   "A": [
-   0,
+   1,
    0
   ],
   "Z": [
-   1,
+   0,
    0
   ],
   "B": [
@@ -26,40 +26,40 @@
    0
   ],
   "C": [
-   2,
+   1,
    1
   ],
   "D": [
-   1,
+   0,
    1
   ],
   "E": [
    0,
-   1
+   2
   ],
   "F": [
    0,
-   2
+   3
   ],
   "G": [
    1,
-   2
+   3
   ],
   "H": [
-   2,
+   1,
    2
   ],
   "I": [
    2,
-   3
+   2
   ],
   "J": [
-   1,
+   2,
    3
   ],
   "K": [
-   0,
-   3
+   2,
+   1
   ]
  },
  "repete": {
@@ -152,9 +152,9 @@
    "lic": "Public domain",
    "caixa": [
     0,
-    0.05,
+    0.08,
     1,
-    0.62
+    0.65
    ]
   },
   "E84-espera": {
@@ -327,6 +327,7 @@
      "fs": 74,
      "de": "esq",
      "estacao": "Z",
+     "dx": -14,
      "cor": "laranja",
      "sai": "S12+0.25"
     },
@@ -425,7 +426,7 @@
      "y": 336,
      "alt": 900,
      "fs": 74,
-     "em": "S03-0.4",
+     "em": "S01",
      "de": "cima"
     }
    ]
@@ -538,9 +539,9 @@
     {
      "e": "foto",
      "obra": "E84-pao",
-     "x": 100,
+     "x": 180,
      "y": 396,
-     "w": 880,
+     "w": 720,
      "rot": -1.0,
      "em": "S06-0.4",
      "de": "cima"
@@ -549,20 +550,20 @@
      "e": "tira",
      "id": "f1",
      "texto": "O SUSTENTO",
-     "y": 900,
+     "y": 936,
      "em": "S06:sustento-0.2",
      "rot": -1.2,
-     "fs": 88,
+     "fs": 80,
      "de": "esq"
     },
     {
      "e": "tira",
      "id": "f2",
      "texto": "NA HORA CERTA",
-     "y": 1012,
+     "y": 1030,
      "em": "S06:hora-0.3",
      "rot": 1.2,
-     "fs": 80,
+     "fs": 72,
      "de": "esq",
      "cor": "laranja"
     }
@@ -596,7 +597,8 @@
      "em": "S07:meu-0.1",
      "rot": -1.0,
      "fs": 64,
-     "de": "esq"
+     "de": "esq",
+     "dx": -30
     },
     {
      "e": "tira",
@@ -635,7 +637,7 @@
     {
      "e": "tira",
      "id": "h1",
-     "texto": "ELE SABIA",
+     "texto": "QUEM SABIA",
      "y": 890,
      "em": "S08+0.05",
      "rot": -1.2,
@@ -655,9 +657,9 @@
     },
     {
      "e": "caneta",
-     "forma": "x",
+     "forma": "circulo",
      "alvo": "h2",
-     "em": "S08:fez+0.04",
+     "em": "S08:responde-0.1",
      "dur": 0.32,
      "sai": "S09-0.1"
     }
@@ -701,8 +703,9 @@
      "y": 900,
      "em": "S09:você-0.15",
      "rot": -1.2,
-     "fs": 76,
-     "de": "esq"
+     "fs": 74,
+     "de": "esq",
+     "dx": -14
     },
     {
      "e": "tira",
@@ -711,8 +714,9 @@
      "y": 1012,
      "em": "S09:quem-0.1",
      "rot": 1.2,
-     "fs": 68,
+     "fs": 66,
      "de": "esq",
+     "dx": -26,
      "cor": "laranja",
      "som": 1.6
     },
@@ -753,8 +757,9 @@
      "y": 884,
      "em": "S10:carregar-0.15",
      "rot": -1.2,
-     "fs": 70,
-     "de": "esq"
+     "fs": 66,
+     "de": "esq",
+     "dx": -26
     },
     {
      "e": "caneta",
@@ -841,8 +846,9 @@
      "y": 1004,
      "em": "S12:confiou-0.1",
      "rot": 1.2,
-     "fs": 62,
+     "fs": 60,
      "de": "esq",
+     "dx": -14,
      "estacao": "Z",
      "cor": "laranja",
      "som": 1.6
