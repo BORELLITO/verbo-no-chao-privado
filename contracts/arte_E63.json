@@ -333,7 +333,7 @@
      "id": "a4",
      "texto": "DEUS TIROU?",
      "y": 982,
-     "em": "S01:tirou-0.2",
+     "em": "S01:tirou-0.41",
      "rot": -1.2,
      "fs": 94,
      "cor": "laranja",
@@ -344,8 +344,8 @@
      "e": "caneta",
      "forma": "circulo",
      "alvo": "a4",
-     "em": "S01:tirou+0.3",
-     "dur": 0.35
+     "em": "S01:tirou-0.06",
+     "dur": 0.32
     }
    ]
   },
@@ -397,7 +397,7 @@
      "texto": "NÃO CHORE",
      "y": 965,
      "fs": 110,
-     "em": "S02:não-0.2",
+     "em": "S02:não-0.23",
      "rot": -1.2,
      "de": "baixo",
      "cor": "laranja"
@@ -508,6 +508,12 @@
      "x": -130,
      "y": 396,
      "w": 1310,
+     "caixa": [
+      0.18,
+      0.15,
+      0.788,
+      0.372
+     ],
      "rot": 0,
      "em": "S04-0.42",
      "de": "esq"
@@ -552,7 +558,7 @@
      "texto": "ADOROU",
      "y": 930,
      "fs": 140,
-     "em": "S05:adorou-0.3",
+     "em": "S05:adorou-0.46",
      "rot": 1.3,
      "de": "esq",
      "cor": "laranja"
@@ -758,8 +764,8 @@
      "e": "caneta",
      "forma": "risco",
      "alvo": "i1",
-     "em": "S09:dele",
-     "dur": 0.4
+     "em": "S09:dele-0.17",
+     "dur": 0.32
     }
    ]
   },
