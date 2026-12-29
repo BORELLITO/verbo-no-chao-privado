@@ -1,43 +1,40 @@
 {
  "episodio": "E87",
  "nome": "FORA DO CONTEXTO 35 — “OS ÚLTIMOS SERÃO OS PRIMEIROS”: É REVANCHE?",
- "estado": "PRONTO_PARA_ASSISTIR",
- "parou_em": null,
- "motivos": [],
- "tentativas": 0,
+ "estado": "PAROU_NA_CONFERENCIA",
+ "parou_em": "PAROU_NA_CONFERENCIA",
+ "motivos": [
+  "o video reprovou na conferencia: ler conferencia.txt"
+ ],
+ "tentativas": 1,
  "avisos_previa": 0,
  "modo": "completo",
- "run_id": "52608034516",
+ "run_id": "52631157284",
  "pedido": null,
  "impressao": {
   "roteiro": "3d75f1a69cd23f05d3053050f5bdaa2c9f5c66cc7995753065794268690c12e5",
   "voz": "6ee97d61ce3ce5c7886f6fd23e5f2d88c81e629fe7305e44c292831b116aedda",
-  "plano": "7b27d104239e2ff384b725c3980b26c70c36d451f5e6a5585c2d40c48b5c6733",
+  "plano": "6417456354c927b7087af6c2df00fe46f9094ca11400c9078a34d82cda8732ad",
   "capa": "b86d3e6b39612b2382b9b5469e953e7ac3fad5245dbeb0de3853531f8f8672f8"
  },
  "versoes": {
   "nucleo": 13,
   "fora_mesa": 11,
-  "commit": "0f207507ed1f"
+  "commit": "628253993a6e"
  },
  "etapas": {
   "previa": {
    "ok": true,
-   "run": "52608034516",
-   "quando": "2026-12-29T21:00Z"
+   "run": "52631157284",
+   "quando": "2026-12-29T23:16Z"
   },
   "montagem": {
    "ok": true,
-   "run": "52608034516",
-   "quando": "2026-12-29T21:00Z"
-  },
-  "conferencia": {
-   "ok": true,
-   "run": "52608034516",
-   "quando": "2026-12-29T21:00Z"
+   "run": "52631157284",
+   "quando": "2026-12-29T23:16Z"
   }
  },
- "quando": "2026-12-29T21:00Z",
+ "quando": "2026-12-29T23:16Z",
  "dono_aprovou": false,
  "drive": null,
  "historico": [
@@ -48,6 +45,12 @@
    "motivos": [
     "1 aviso(s) na previa: corrigir o plano e rodar de novo"
    ]
+  },
+  {
+   "estado": "PRONTO_PARA_ASSISTIR",
+   "run_id": "52608034516",
+   "quando": "2026-12-29T21:00Z",
+   "motivos": []
   }
  ]
 }
