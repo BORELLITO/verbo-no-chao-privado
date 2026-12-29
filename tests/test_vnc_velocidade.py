@@ -55,7 +55,7 @@ class Busca(unittest.TestCase):
             if t == "nunca" or (t == "depois" and n[t] < 3): raise A.Ocupado
             return [t]
         r = A.todas(["a", "depois", "nunca", "b", "a"], busca=busca, dormir=sono.append)
-        self.assertEqual(r, {"a": ["a"], "b": ["b"], "depois": ["depois"], "nunca": []}); self.assertEqual(n["a"], 1); self.assertLessEqual(sum(sono), 120)
+        self.assertEqual(r, {"a": ["a"], "b": ["b"], "depois": ["depois"], "nunca": []}); self.assertEqual(n["a"], 1); self.assertLessEqual(sum(sono), 240)
 
 
 class Regras(unittest.TestCase):

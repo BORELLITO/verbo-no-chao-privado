@@ -51,7 +51,7 @@ def buscar(termo):
     return sorted(api(generator="search", gsrsearch=f"filetype:bitmap {termo}", gsrnamespace=6, gsrlimit=40), key=lambda p: p.get("index", 99))
 
 
-def todas(termos, esperas=(0, 5, 10, 15, 20, 30, 40), busca=buscar, dormir=time.sleep):
+def todas(termos, esperas=(0, 5, 10, 15, 20, 30, 40, 50, 60), busca=buscar, dormir=time.sleep):
     """Todas as consultas em rodadas: a que achar o servidor ocupado espera a proxima rodada, as outras seguem. {termo: paginas}; so desiste no fim, e avisa."""
     r, falta = {}, list(dict.fromkeys(termos))
     for n, s in enumerate(esperas):
