@@ -1,0 +1,41 @@
+{
+ "episodio": "E85",
+ "nome": "FORA DO CONTEXTO 33 — “MALDITO O HOMEM QUE CONFIA NO HOMEM”: E OS AMIGOS?",
+ "estado": "PAROU_NOS_AVISOS",
+ "parou_em": "PAROU_NOS_AVISOS",
+ "motivos": [
+  "1 aviso(s) na previa: corrigir o plano e rodar de novo"
+ ],
+ "tentativas": 1,
+ "avisos_previa": 1,
+ "modo": "completo",
+ "run_id": "52599696139",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "c27eb0bca345f858a73c0a198f9df3619d4a4416505041d672eb81e989c78cb2",
+  "voz": "6a27c2d016268ceaf7fa245f8be0e2813dd11b5c4d95a2d56126e3c097c0dab2",
+  "plano": "7efaedee2aa49e4e29eb5e8e5f486c48c1d5f72ea237dbd99b575576e25c1e69",
+  "capa": "09238531fc6681ad1c942f7ed832271e2f1bcd2bf1f8e30b42ea83df8bed3155"
+ },
+ "versoes": {
+  "nucleo": 13,
+  "fora_mesa": 11,
+  "commit": "702b452610ff"
+ },
+ "etapas": {
+  "previa": {
+   "ok": false,
+   "run": "52599696139",
+   "quando": "2026-12-29T19:48Z"
+  },
+  "montagem": {
+   "ok": false,
+   "run": "52599696139",
+   "quando": "2026-12-29T19:48Z"
+  }
+ },
+ "quando": "2026-12-29T19:48Z",
+ "dono_aprovou": false,
+ "drive": null,
+ "historico": []
+}
