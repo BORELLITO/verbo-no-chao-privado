@@ -222,7 +222,7 @@ def pre(ep, root=ROOT, review=None, seconds=None, verses=None):
                 from agents.vnc_voice import mp3_seconds as seconds
             total = seconds(v) + TAIL_S
             if not BAND[0] <= total <= BAND[1]:
-                errs.append(f"VOZ: video final previsto {total:.1f}s fora de {BAND[0]:.0f}-{BAND[1]:.0f}s")
+                errs.append(f"VOZ: video final previsto {total:.1f}s fora de {BAND[0]:.0f}-{BAND[1]:.0f}s" + (f"; encurtar as pausas sem gerar outra voz: python tools/vnc_pausas.py {ep}" if total > BAND[1] else ""))
     # BLOCO 3 postagem
     errs += bloco_postagem(cfg)
     return errs

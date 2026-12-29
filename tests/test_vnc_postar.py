@@ -34,6 +34,7 @@ class Postar(unittest.TestCase):
         self.assertEqual(P.proximo(P.grade(self.r), P.feitos(self.r))["id"], self.a); self.assertEqual(self.arm(), ["facebook"])
         self.assertRaises(P.Trava, reg, "facebook", "publicado", None); reg("facebook", "nao_verificado", None); self.assertRaisesRegex(P.Trava, "NAO VERIFICADA", self.arm); reg("facebook")
         self.assertRaisesRegex(P.Trava, "nao repetir", self.arm); self.assertTrue(P.grade(self.r)["itens"][0]["postado"]); self.assertRaisesRegex(P.Trava, "duplicidade", reg, "tiktok", "publicado", "https://x/2")
+    def test_ensaio_aceita_hora_sem_fuso(self): self.assertIn(P.main(["ensaio", "--em", "2026-12-29T19:05"]), (0, 1))   # antes quebrava com erro de programa
     def test_ensaio_nunca_escreve_no_repo_e_gatilho_sai_desligado(self):
         s = Path(tempfile.mkdtemp()); e, t, p = P.ensaio(self.a, self.h, s, self.r); self.assertEqual(e, []); self.assertEqual(len(t), 2); self.assertEqual(list((self.r / "run").iterdir()), [])
         for v in json.loads((s / f"{self.a}_gatilhos_NAO_ENVIADOS.json").read_text()).values(): self.assertFalse(v["liberado_pelo_dono"]); self.assertTrue(v["dry_run"])

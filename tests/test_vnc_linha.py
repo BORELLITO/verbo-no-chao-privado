@@ -58,6 +58,14 @@ class Registro(Base):
         L.registrar(self.env(), self.r); self.assertEqual(L.guardar({**e, "DONO_APROVOU": "true"}, self.r), 0); self.assertTrue(self.estado()["dono_aprovou"])
 
 
+    def test_guardar_recusa_registro_que_aponta_para_outro_video(self):
+        """DORES 35: a montagem conferida era outra e o registro ainda apontava para o video com o logo antigo."""
+        e = {"EVENTO": "workflow_dispatch", "EP_ENTRADA": "E37", "DONO_APROVOU": "true"}; L.registrar(self.env(), self.r); d = self.estado(); d["run_id"] = "antiga"; self.grava("data/linha/E37.json", d)
+        self.assertEqual(L.guardar(e, self.r), 1); self.assertFalse(self.estado()["dono_aprovou"])
+    def test_todo_registro_real_aponta_para_o_video_conferido(self):
+        self.assertEqual([f.stem for f in sorted((R / "data/linha").glob("E*.json")) if L.trocado(json.loads(f.read_text(encoding="utf8")))], [])
+
+
 class Gatilhos(Base):
     def test_fim_da_voz_segue_so_se_gerou_e_se_ainda_nao_ha_video(self):
         e = {"EVENTO": "workflow_run", "ORIGEM": "VNC voz do episodio (privado)"}

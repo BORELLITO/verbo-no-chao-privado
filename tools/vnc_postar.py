@@ -142,7 +142,7 @@ def main(argv=None):
             for l in liberacao(g) or ["travas do dono abertas"]: print("TRAVA:", l)
             if p: print("CONTEUDO:", conteudo(p["id"]) or "OK"); print("REDES:", {r: post.get(p["id"], {}).get(r, {}).get("estado", "-") for r in REDES})
         elif a.c == "ensaio":
-            p = proximo(grade(), feitos()); ep = a.ep or p["id"]; e, tr, k = ensaio(ep, dt.datetime.fromisoformat(a.em) if a.em else agora, a.saida)
+            p = proximo(grade(), feitos()); ep = a.ep or p["id"]; e, tr, k = ensaio(ep, (lambda q: q if q.tzinfo else q.replace(tzinfo=BRT))(dt.datetime.fromisoformat(a.em)) if a.em else agora, a.saida)
             print("ENSAIO", k["nome"] if k else ep); print("TRAVAS DO DONO:", tr or "abertas"); print("ENSAIO_REPROVADO " + " | ".join(e) if e else "ENSAIO_OK nada foi enviado a nenhuma rede"); return int(bool(e))
         elif a.c == "armar": print("ARMADO (falta o push):", armar(a.ep, agora))
         else: print(json.dumps(registrar(a.ep, a.rede, a.estado, a.link), ensure_ascii=False))

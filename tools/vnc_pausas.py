@@ -1,5 +1,5 @@
 """Encurta so o silencio entre frases quando a voz unica passa do tempo do video. Nao gera voz, nao gasta credito, nao toca na fala.
-Uso: python tools/vnc_pausas.py <EP> [--teto 62.2]   (parte sempre da voz original, guardada no historico do git; mostra a duracao antes e depois)
+Uso: python tools/vnc_pausas.py <EP> [--teto 62.2]   (a voz original fica no historico do git; mostra a duracao antes e depois)
 Tenta 0,60 / 0,54 / 0,48 / 0,42 / 0,38 s de pausa maxima e fica com a primeira que cabe. Se nem 0,38 s couber, nao grava nada: o texto esta longo."""
 import argparse, hashlib, json, re, subprocess, sys
 from pathlib import Path

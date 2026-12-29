@@ -67,6 +67,7 @@ class Regras(unittest.TestCase):
         p = ler(R / "contracts/arte_E83.json"); self.assertEqual(T.imagem_repetida(p), []); p["episode"] = "E999"; self.assertEqual(T.imagem_repetida(p), [])
         q = json.loads(json.dumps(p)); o = q["cenas"]["S04"]["obra"]; q["cenas"]["S09"]["obra"] = o; self.assertIn(o, T.imagem_repetida(q)[0]); q["repete"] = {o: "curto"}; self.assertTrue(T.imagem_repetida(q))
         q["repete"] = {o: "a fala da S09 volta aos evangelistas citados antes"}; self.assertEqual(T.imagem_repetida(q), [])
+        d = json.loads(json.dumps(p)); d["obras"]["COPIA"] = dict(d["obras"][o]); d["cenas"]["S09"]["obra"] = "COPIA"; self.assertIn("imagem repetida", T.imagem_repetida(d)[0])   # mesma pintura com dois nomes
         c = json.loads(json.dumps(p)); c["montagem"] = "costas"; c["pessoa"] = {"obra": "X"}; self.assertIn("X", T.imagem_repetida(c)[0])   # foi o que o dono reprovou no DORES 35
         for m, mt in T.MESMA_IMAGEM: self.assertTrue(T.imagem_repetida({"episode": "E999", "motor": m, "montagem": mt, "cenas": {"S01": {"obra": "A"}}}), mt)
 

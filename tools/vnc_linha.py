@@ -61,6 +61,11 @@ def previa_vale(ep, root=R):
     f = root / f"data/linha/previas/{ep}.json"; return f.exists() and ler(f).get("conteudo") == conteudo_previa(ep, root)
 
 
+def trocado(g):
+    """O video que vai ao Drive e o ultimo conferido. Montagem avulsa anotada pela metade mandaria o antigo (DORES 35, 29/12/2026)."""
+    c = ((g.get("etapas") or {}).get("conferencia") or {}).get("run"); return bool(c) and str(c) != str(g.get("run_id"))
+
+
 def modo(ep, root=R, agora=None, refazer=False):
     """Menor trabalho que fecha o episodio: (modo, run com o video, explicacao). nada | completo | sem_previa | so_capa | so_conferencia."""
     g, i = registro(ep, root), impressao(ep, root); a = g.get("impressao") or {}; et = g.get("etapas") or {}; est = g.get("estado"); mt = et.get("montagem") or {}
@@ -232,7 +237,7 @@ def registrar(env=os.environ, root=R, agora=None):
 def guardar(env=os.environ, root=R):
     """So depois do ok do dono: libera o envio ao Drive do MESMO video que ele assistiu."""
     ep, nao = pedido(env, root); g = registro(ep, root) if ep else {}
-    erro = nao or ("falta marcar que o dono assistiu e aprovou" if env.get("DONO_APROVOU") != "true" else None) or (None if g.get("estado") == "PRONTO_PARA_ASSISTIR" else "nao ha video pronto da linha para este episodio") or (None if g.get("impressao") == impressao(ep, root) else "texto, voz ou plano mudou depois do video assistido: rodar a linha de novo")
+    erro = nao or ("falta marcar que o dono assistiu e aprovou" if env.get("DONO_APROVOU") != "true" else None) or (None if g.get("estado") == "PRONTO_PARA_ASSISTIR" else "nao ha video pronto da linha para este episodio") or ("o registro aponta para uma execucao diferente da conferida: corrigir run_id antes de guardar" if trocado(g) else None) or (None if g.get("impressao") == impressao(ep, root) else "texto, voz ou plano mudou depois do video assistido: rodar a linha de novo")
     if erro: escrever(f"### Nao guardou\n{erro}"); return 1
     g.update(dono_aprovou=True, drive="pedido"); (root / f"data/linha/{ep}.json").write_text(json.dumps(g, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
     saida(run_id=g["run_id"], episodio=ep); escrever(f"### {g['nome']}: envio ao Drive pedido\nConferir a pasta ESTOQUE. Nada foi publicado."); return 0
