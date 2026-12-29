@@ -1,0 +1,165 @@
+{
+ "episodio": "E44",
+ "quadro": "FORA",
+ "ideia": "Começa com o punho no ar, segura a vingança pelo freio da lei e desce até a resposta calma de Jesus.",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": "o punho levantado bate junto com olho por olho"
+  },
+  "S02": {
+   "funcao": "aperto",
+   "porque": "licença para vingança? a tensão aperta e o xis nega"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "o sermão para o pulso e a outra face é lida limpa"
+  },
+  "S04": {
+   "funcao": "firme",
+   "porque": "Moisés e os juízes: a pena tinha limite"
+  },
+  "S05": {
+   "funcao": "descida",
+   "porque": "a vingança é freada degrau por degrau"
+  },
+  "S06": {
+   "funcao": "pulso",
+   "porque": "a briga na mesa anda: virou desculpa para revidar"
+  },
+  "S07": {
+   "funcao": "recolhe",
+   "porque": "o tapa humilha e a música recolhe com quem apanhou"
+  },
+  "S08": {
+   "funcao": "abre",
+   "porque": "a virada: não pagar ofensa com ofensa"
+  },
+  "S09": {
+   "funcao": "caminho",
+   "porque": "sair, pedir ajuda, procurar justiça: saída de verdade"
+  },
+  "S10": {
+   "funcao": "quieto",
+   "porque": "respirar antes de responder, quase silêncio"
+  },
+  "S11": {
+   "funcao": "calor",
+   "porque": "o rapaz ferido não precisa virar o que fizeram com ele"
+  },
+  "S12": {
+   "funcao": "volta",
+   "porque": "no lugar do punho entra a mão de Jesus"
+  }
+ },
+ "final": "menor",
+ "sorteio": {
+  "semente": 3925154347,
+  "conjunto": "metais",
+  "tom": "C",
+  "passo_s": 0.302,
+  "desenho": [
+   0,
+   2,
+   1,
+   2,
+   0,
+   2,
+   3,
+   1
+  ],
+  "motivo": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "ritmo": [
+   2,
+   2,
+   1,
+   2,
+   1
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "iv",
+    "V"
+   ],
+   "S03": [
+    "i",
+    "VI",
+    "iv",
+    "V"
+   ],
+   "S04": [
+    "i",
+    "VII"
+   ],
+   "S05": [
+    "i"
+   ],
+   "S06": [
+    "i",
+    "VI"
+   ],
+   "S07": [
+    "i",
+    "v"
+   ],
+   "S08": [
+    "iv",
+    "VII",
+    "III"
+   ],
+   "S09": [
+    "iv",
+    "VII"
+   ],
+   "S10": [
+    "VI"
+   ],
+   "S11": [
+    "III",
+    "VII"
+   ],
+   "S12": [
+    "i"
+   ]
+  },
+  "tambor": [
+   2,
+   4,
+   7,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   2383,
+   1105
+  ],
+  "tira": [
+   2389,
+   2386,
+   2384
+  ],
+  "caneta": [
+   2369
+  ],
+  "ar": [
+   1490,
+   1474
+  ],
+  "sopro": [
+   1471,
+   1468
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "dae6892986a8570f"
+}
