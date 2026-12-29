@@ -8,7 +8,7 @@
 | Próximo a postar | DORES 19 (DEUS É O NOSSO REFÚGIO), 29/12 às 19:05; grade: `python tools/vnc_producao.py grade` |
 | Estoque | 49 vídeos aprovados, no Drive ESTOQUE e hospedados: 17 da grade liberada (29/12 a 14/01) e 32 fora dela (FORA 22 a 32, DORES 25 a 35, HISTÓRIAS 11 a 20), que só entram com liberação nova |
 | Em produção | nada montando |
-| Marca | logo B nas 4 redes e no motor; só o DORES 35 e o FORA 32 do estoque têm o logo novo (volta: execução 52379941985, `vnc/dores35-bb63035c55`, `vnc/dores35-capa-a221a60f84`). Os outros 47 ficam com o antigo |
+| Marca | logo B nas 4 redes e no motor; só o DORES 35, o FORA 28 e o FORA 32 do estoque têm o logo novo (volta: execução 52379941985, `vnc/dores35-bb63035c55`, `vnc/dores35-capa-a221a60f84`). Os outros 47 ficam com o antigo |
 | Postagem | LIBERADA pelo dono (25/12 16:05) só para a grade, pelo Chrome dele: docs/23. API da Meta fora de uso |
 | Resultado nas redes (lido em 29/12, 09h) | Tabela na seção 7: Facebook disparou (5.272 no HISTÓRIAS 4 e 4.971 no FORA 16); YouTube parado (230 em 28 dias) |
 
@@ -31,7 +31,7 @@ Base comum: `motores/nucleo` v13. Código, instruções e memória: `motores/`. 
 | ORANDO COM O VERBO | 1 a 5 | nenhum | ENCERRADO pelo dono (29/12 09:33); o que está no ar fica |
 
 ## 4. Decisões abertas do dono
-0. **FORA 28 variado (teste pedido pelo dono em 29/12 11:46): MONTADO E CONFERIDO, aguarda ele assistir.** Só comparação: o aprovado segue igual no estoque. Plano `prototipos/fora_28_variacao_teste.json`, som `prototipos/fora_28_variacao_som.json`, execução 52546367948. Muda: a página entra depois da referência, cada cena com desenho próprio, câmera vai ao trecho esquecido. Junto, para aprovar: sorteio completo (`prototipos/sorteio_completo_fora.py`: montagem, cor, desenho das cenas, entrada do versículo) e a cor nova `barro` #6C3220. Nada disso está ligado na produção.
+0. **FORA 28 variado: APROVADO pelo dono em 29/12 12:28 ("O novo está sensacional, aprovado, os antigos pode apagar"). Trocado no Drive e na hospedagem.** Volta: execução 51989630839, `vnc/fora28-ada3095ff2`, `vnc/fora28-capa-d94bbdefdb`, plano `prototipos/fora_28_plano_original_26dez.json`. Ainda para decidir, desligado: variar o desenho das cenas por sorteio (`prototipos/sorteio_completo_fora.py`) e a cor nova `barro` #6C3220.
 1. RESOLVIDO em 29/12 09:24: os três repetidos do YouTube no visual antigo (FORA 15 `ruuUocHa7fg`, DORES 18 `OC82qmJN9RI`, FORA 16 `BNTlD2Hvz-o`; enviados em 23/12, 0 visualizações) foram EXCLUÍDOS para sempre, com confirmação do dono às 09:21. Conferido na lista de Shorts: ficou só a versão nova de cada um, pública. Causa de terem aparecido públicos em 28/12: não verificada.
 2. Voz de HISTÓRIAS do 21 em diante (até a 20 já autorizadas).
 3. Colar docs/17 nas instruções do projeto no claude.ai (o texto de lá é o de 26/12). FEITO em 29/12 (ok do dono às 10:44): entrou o ADENDO DE 29/12 no fim das instruções, sem tirar nada (texto em docs/24, seção 11).
