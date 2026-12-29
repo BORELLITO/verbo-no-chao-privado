@@ -7,37 +7,37 @@
  "tentativas": 0,
  "avisos_previa": 1,
  "modo": "completo",
- "run_id": "52634861721",
+ "run_id": "52638807071",
  "pedido": null,
  "impressao": {
   "roteiro": "c27eb0bca345f858a73c0a198f9df3619d4a4416505041d672eb81e989c78cb2",
   "voz": "6a27c2d016268ceaf7fa245f8be0e2813dd11b5c4d95a2d56126e3c097c0dab2",
-  "plano": "e6e3a8d7ff2a62064bf3a04e8add285b8654b48493f3468b3f0fd7185a450844",
+  "plano": "c46763fb1dafffe369a3e493e829c59dbe80727da04547a91325532cc0c5eb82",
   "capa": "c37538ac73091ba26ab8153a07be1172dff1994178b639fa10e7e5cf4b861178"
  },
  "versoes": {
   "nucleo": 13,
   "fora_mesa": 11,
-  "commit": "a28574d3a811"
+  "commit": "0a72cac9e738"
  },
  "etapas": {
   "previa": {
    "ok": false,
-   "run": "52634861721",
-   "quando": "2026-12-29T23:27Z"
+   "run": "52638807071",
+   "quando": "2026-12-29T23:53Z"
   },
   "montagem": {
    "ok": true,
-   "run": "52634861721",
-   "quando": "2026-12-29T23:27Z"
+   "run": "52638807071",
+   "quando": "2026-12-29T23:53Z"
   },
   "conferencia": {
    "ok": true,
-   "run": "52634861721",
-   "quando": "2026-12-29T23:27Z"
+   "run": "52638807071",
+   "quando": "2026-12-29T23:53Z"
   }
  },
- "quando": "2026-12-29T23:27Z",
+ "quando": "2026-12-29T23:53Z",
  "dono_aprovou": false,
  "drive": null,
  "historico": [
@@ -65,6 +65,12 @@
    "estado": "PRONTO_PARA_ASSISTIR",
    "run_id": "52630597819",
    "quando": "2026-12-29T23:00Z",
+   "motivos": []
+  },
+  {
+   "estado": "PRONTO_PARA_ASSISTIR",
+   "run_id": "52634861721",
+   "quando": "2026-12-29T23:27Z",
    "motivos": []
   }
  ]
