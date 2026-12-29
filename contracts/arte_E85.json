@@ -129,8 +129,8 @@
       "em": "S01:pensou-0.5",
       "estacao": "Z",
       "zoom": [
-       1,
-       1.06
+       1.2,
+       1.26
       ]
      }
     ]
@@ -163,8 +163,13 @@
      "e": "tira",
      "id": "a3",
      "texto": "CONFIA NO HOMEM?",
+<<<<<<< HEAD
      "y": 400,
      "fs": 76,
+=======
+     "y": 490,
+     "fs": 62,
+>>>>>>> ed7836f (FORA 33, 34 e 35 no desenho de cenas dos refeitos; trava da tira como segunda legenda)
      "em": "S01:confia-0.3",
      "rot": -1.4,
      "de": "esq",
@@ -186,8 +191,13 @@
    "estacao": "B",
    "camera": {
     "zoom": [
+<<<<<<< HEAD
      1.1,
      1.16
+=======
+     1.18,
+     1.24
+>>>>>>> ed7836f (FORA 33, 34 e 35 no desenho de cenas dos refeitos; trava da tira como segunda legenda)
     ],
     "giro": -1
    },
@@ -279,15 +289,24 @@
     "foco": [
      {
       "em": "S04-1.6",
+<<<<<<< HEAD
       "x": 420,
       "y": 760,
+=======
+      "x": 440,
+      "y": 1020,
+>>>>>>> ed7836f (FORA 33, 34 e 35 no desenho de cenas dos refeitos; trava da tira como segunda legenda)
       "z": 1.4,
       "dur": 0.1
      },
      {
       "em": "S04:aparta-0.4",
       "x": 560,
+<<<<<<< HEAD
       "y": 560,
+=======
+      "y": 900,
+>>>>>>> ed7836f (FORA 33, 34 e 35 no desenho de cenas dos refeitos; trava da tira como segunda legenda)
       "z": 1.2,
       "dur": 2.4
      }
@@ -299,8 +318,8 @@
    "estacao": "E",
    "camera": {
     "zoom": [
-     1.0,
-     1.08
+     1.15,
+     1.22
     ],
     "giro": -0.9
    },
@@ -309,8 +328,13 @@
      "e": "tira",
      "id": "e2",
      "texto": "LONGE DE DEUS",
+<<<<<<< HEAD
      "y": 360,
      "fs": 90,
+=======
+     "y": 432,
+     "fs": 78,
+>>>>>>> ed7836f (FORA 33, 34 e 35 no desenho de cenas dos refeitos; trava da tira como segunda legenda)
      "em": "S05:afastou-0.25",
      "rot": -1.2,
      "de": "dir",
@@ -322,8 +346,13 @@
    "estacao": "F",
    "camera": {
     "zoom": [
+<<<<<<< HEAD
      1.15,
      1.08
+=======
+     1.2,
+     1.14
+>>>>>>> ed7836f (FORA 33, 34 e 35 no desenho de cenas dos refeitos; trava da tira como segunda legenda)
     ],
     "giro": 0.8
    },
@@ -332,17 +361,29 @@
      "e": "tira",
      "id": "f2",
      "texto": "LUGAR DE DEUS",
+<<<<<<< HEAD
      "y": 990,
+=======
+     "y": 988,
+>>>>>>> ed7836f (FORA 33, 34 e 35 no desenho de cenas dos refeitos; trava da tira como segunda legenda)
      "fs": 70,
      "em": "S06:lugar-0.3",
      "rot": 1.2,
      "de": "esq",
      "cor": "laranja",
+<<<<<<< HEAD
      "x": 95
     },
     {
      "e": "caneta",
      "forma": "risco",
+=======
+     "x": 120
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+>>>>>>> ed7836f (FORA 33, 34 e 35 no desenho de cenas dos refeitos; trava da tira como segunda legenda)
      "em": "S06:deus+0.1",
      "dur": 0.4,
      "alvo": "f2",
@@ -485,8 +526,8 @@
    "estacao": "Z",
    "camera": {
     "zoom": [
-     1.0,
-     1.05
+     1.2,
+     1.26
     ],
     "giro": -1,
     "foco": [],
