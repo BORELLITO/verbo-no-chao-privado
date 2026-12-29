@@ -37,42 +37,51 @@
  },
  "tentativas": 0,
  "dono_aprovou": true,
- "historico": [],
+ "historico": [
+  {
+   "estado": "PRONTO_PARA_ASSISTIR",
+   "run_id": "51989630839",
+   "quando": "2026-12-26T18:37Z",
+   "motivos": [
+    "versao original; trocada pela variada com ok do dono (29/12/2026 12:27)"
+   ]
+  }
+ ],
  "nome": "FORA DO CONTEXTO 28 — NÃO TOQUEIS NOS UNGIDOS: QUEM SÃO ELES?",
  "parou_em": null,
  "motivos": [],
  "avisos_previa": 0,
  "modo": "completo",
- "run_id": "51989630839",
+ "run_id": "52546367948",
  "pedido": "e64-1",
  "impressao": {
   "roteiro": "7896588adc574ebe796746e42b1e19e861acb5155e1f3794c298f081ab063086",
   "voz": "d71d7617bc14b5dcd0bac268498fa2167205ed123654118d456220e11c4bed31",
-  "plano": "d27c3f24f182eb240173146a0a8c7e3868466016ad6c099e8bdd459c0d54317f",
+  "plano": "1c9b0c2f4de98a584d16a85494fc36dc0bee331573a82e6bba8d687094de9b36",
   "capa": "2aafe3d20f5d5d77637f8b4a4c6448526b8c45a09b4e2ad995641ee0fac5509d"
  },
  "versoes": {
-  "nucleo": 11,
-  "fora_mesa": 8,
-  "commit": "1c02fd3ea3dd"
+  "nucleo": 13,
+  "fora_mesa": 11,
+  "commit": "d025ae9"
  },
  "etapas": {
   "previa": {
    "ok": true,
-   "run": "51989630839",
-   "quando": "2026-12-26T18:37Z"
+   "run": "52545972700",
+   "quando": "2026-12-29T15:05Z"
   },
   "montagem": {
    "ok": true,
-   "run": "51989630839",
-   "quando": "2026-12-26T18:37Z"
+   "run": "52546367948",
+   "quando": "2026-12-29T15:05Z"
   },
   "conferencia": {
    "ok": true,
-   "run": "51989630839",
-   "quando": "2026-12-26T18:37Z"
+   "run": "52546367948",
+   "quando": "2026-12-29T15:05Z"
   }
  },
- "quando": "2026-12-26T18:37Z",
+ "quando": "2026-12-29T15:05Z",
  "drive": "pedido"
 }
