@@ -669,7 +669,7 @@
      },
      {
       "em": "S08:quem-0.1",
-      "x": 760,
+      "x": 725,
       "y": 830,
       "z": 1.0,
       "dur": 2.2
@@ -691,14 +691,14 @@
      "e": "tira",
      "id": "g1",
      "texto": "QUEM MOVE É DEUS",
-     "y": 980,
-     "fs": 70,
+     "y": 985,
+     "fs": 64,
      "em": "S08:deus-0.3",
      "rot": -1.3,
      "de": "dir",
      "som": 1.4,
      "cor": "laranja",
-     "x": 165
+     "x": 190
     }
    ]
   },
@@ -737,7 +737,7 @@
      "texto": "GRAÇA",
      "y": 905,
      "fs": 170,
-     "em": "S09:graça-0.3",
+     "em": "S09:graça-0.39",
      "rot": -2.0,
      "de": "esq",
      "som": 1.7,
@@ -843,8 +843,8 @@
      "e": "caneta",
      "forma": "sublinhado",
      "alvo": "j3",
-     "em": "S11:passo",
-     "dur": 0.45
+     "em": "S11:passo-0.15",
+     "dur": 0.32
     }
    ]
   },
