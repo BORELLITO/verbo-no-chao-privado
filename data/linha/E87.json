@@ -1,0 +1,41 @@
+{
+ "episodio": "E87",
+ "nome": "FORA DO CONTEXTO 35 — “OS ÚLTIMOS SERÃO OS PRIMEIROS”: É REVANCHE?",
+ "estado": "PAROU_NOS_AVISOS",
+ "parou_em": "PAROU_NOS_AVISOS",
+ "motivos": [
+  "1 aviso(s) na previa: corrigir o plano e rodar de novo"
+ ],
+ "tentativas": 1,
+ "avisos_previa": 1,
+ "modo": "completo",
+ "run_id": "52599421855",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "3d75f1a69cd23f05d3053050f5bdaa2c9f5c66cc7995753065794268690c12e5",
+  "voz": "6ee97d61ce3ce5c7886f6fd23e5f2d88c81e629fe7305e44c292831b116aedda",
+  "plano": "52ae740d43261c0ae2b8d5132d76941ebeaac3c3c41c9b669daf04dee593c2ec",
+  "capa": "b86d3e6b39612b2382b9b5469e953e7ac3fad5245dbeb0de3853531f8f8672f8"
+ },
+ "versoes": {
+  "nucleo": 13,
+  "fora_mesa": 11,
+  "commit": "bb83526691f0"
+ },
+ "etapas": {
+  "previa": {
+   "ok": false,
+   "run": "52599421855",
+   "quando": "2026-12-29T19:46Z"
+  },
+  "montagem": {
+   "ok": false,
+   "run": "52599421855",
+   "quando": "2026-12-29T19:46Z"
+  }
+ },
+ "quando": "2026-12-29T19:46Z",
+ "dono_aprovou": false,
+ "drive": null,
+ "historico": []
+}
