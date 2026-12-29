@@ -165,9 +165,29 @@ def imagem_repetida(p):
     return [f"imagem repetida no video sem motivo: {o} ({', '.join(v)}); trocar a cena, ou escrever `repete`: {{\"{o}\": \"por que a fala pede\"}}" for o, v in rep.items() if len(str(mot.get(o) or "").split()) < 5]
 
 
+def desenho_das_cenas(p, raiz=R.parent):
+    """Dono, 29/12/2026 19:16: "tem legenda e legenda se repetindo na mesma foto". Do 85 (id interno) em diante, o FORA segue as medidas dos 14 refeitos em 29/12 (17 a 30)."""
+    n = int(re.sub(r"\D", "", str(p.get("episode") or "0")) or 0)
+    if p.get("motor") != "fora_mesa" or n < 85 or len(p.get("cenas", {})) < 6: return []
+    f = raiz / f"episodes/{p['episode']}.json"; fala = {c["id"]: _n(" ".join(["", c["text"], ""]).replace(" ", "0")).split("0") for c in json.loads(f.read_text(encoding="utf8"))["scenes"]} if f.exists() else {}
+    verso = {k for k, c in p["cenas"].items() if any(x["e"] in ("pagina", "quebra") for x in c["elementos"])}; pilha, sem, rep, tot = [], 0, 0, 0
+    for i, (k, c) in enumerate(p["cenas"].items()):
+        if k in verso: continue
+        tt = [x for x in c["elementos"] if x["e"] == "tira"]; sem += not tt; w = [x for x in fala.get(k, []) if x]; tot += len(w)
+        rep += sum(x in w for t in tt for x in map(_n, t["texto"].split()))
+        por = {}
+        for t in tt: por.setdefault(t.get("estacao") or c.get("estacao"), []).append(t)
+        if i and any(sum(t["y"] >= 840 for t in v) > 1 for v in por.values()): pilha.append(k)
+    e = []
+    if len(pilha) > 3: e.append(f"tira como segunda legenda: duas tiras empilhadas junto da legenda em {len(pilha)} cenas ({', '.join(pilha)}); no maximo 3")
+    if sem < 1: e.append(f"desenho das cenas: nenhuma cena sem tira; pelo menos 1 deixa so a imagem falar")
+    if tot and rep / tot > .33: e.append(f"tira como segunda legenda: {100 * rep / tot:.0f}% das palavras da fala repetidas em tira (maximo 33%)")
+    return e
+
+
 def completo(p):
     from motores.campos import ignorados
-    return validar(p) or ignorados(p) + cadastro(p) + comparar(p, anteriores(p)) + obra_unica(p) + imagem_repetida(p)
+    return validar(p) or ignorados(p) + cadastro(p) + comparar(p, anteriores(p)) + obra_unica(p) + imagem_repetida(p) + desenho_das_cenas(p)
 
 
 def _montagem(p, mt, est, todos, vai, ger):
