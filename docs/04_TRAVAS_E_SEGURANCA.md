@@ -18,7 +18,8 @@
 | Campo sem efeito | `motores/campos.py` | plano com campo que o motor não lê é reprovado |
 | Anti-repetição de trilha (e de clipe, no fluxo antigo) | `vnc_memory.py`, `contracts/vnc_media_ledger_v1.json`, `vnc_clip_registry_v1.json` | clipe/trilha nunca repete entre episódios; dúvida = bloqueia; só override humano versionado libera |
 | Estilo do quadro | `motores/identidade.py`, `contracts/vnc_identidade_v1.json` | motor ou base comum diferente do aprovado pelo dono não monta (nem pela linha, nem avulso), salvo no episódio de teste aberto; abertura antiga não passa em episódio novo |
-| Trilha do quadro | `tools/vnc_trilha.py`, `contracts/vnc_trilhas_v1.json`, `vnc_prevoice.trilha_do_quadro` | do E50 em diante e em todo episódio refeito com trilha nova, trilha de outro quadro, sem medição, com nota abaixo de 70 ou diferente da registrada bloqueia a voz; que some no meio (mais de 14 dB) também, do E73 em diante |
+| Som do episódio | `tools/vnc_som.py`, pré-voz e linha | do FORA 31, DORES 31 e HISTÓRIAS 16 em diante: `contracts/som_<EP>.json` com o porquê de cada cena, estilo do quadro, nada repetido |
+| Trilha pronta (só vídeo antigo refeito) | `tools/vnc_trilha.py`, `contracts/vnc_trilhas_v1.json`, `vnc_prevoice.trilha_do_quadro` | do E50 em diante e em todo episódio refeito com trilha nova, trilha de outro quadro, sem medição, com nota abaixo de 70 ou diferente da registrada bloqueia a voz; que some no meio (mais de 14 dB) também, do E73 em diante |
 | Abertura | `tools/vnc_conferir.py` (`abertura`) | mede a mudança na tela no primeiro meio segundo e até 2,6 s; abaixo da referência, AVISO |
 | Capas | `vnc_cover_gate.py`, `vnc_cover_registry_v1.json` | sem repetição; capa dos motores: contraste, tamanho e semelhança medidos na imagem |
 | Guardar e trocar capa no Drive | `tools/vnc_linha.py guardar`, `agents/vnc_drive.py capa` | só o vídeo que o dono assistiu e aprovou, com texto, voz e plano iguais; só a capa que já está na hospedagem |

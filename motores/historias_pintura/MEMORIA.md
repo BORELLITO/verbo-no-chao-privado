@@ -2,7 +2,7 @@
 ## Decisões do dono
 - 23/12/2026 17:45: não quer "motor que faz edições engessadas e cruas".
 - 23/12/2026: aprovou o estilo, com o nome atrás da figura e a travessia entre pinturas.
-- Regras do quadro continuam em `series/historias-da-biblia/` (roteiro, numeração, direitos).
+- Regras de roteiro e direitos: docs/05 e docs/09. `series/historias-da-biblia/` é o fluxo antigo, sem uso.
 - 23/12/2026 21:31: aprovou o HISTÓRIAS DA BÍBLIA 4 (PEDRO NEGOU JESUS), primeiro episódio inteiro deste motor.
 - 26/12/2026 20:34: aprovou as cinco montagens novas (galeria, teatro, retábulo, mergulho, mosaico), sorteadas junto com a original. Amostras feitas com trechos do HISTÓRIAS 10.
 - Lições das montagens: nome visível no quadro 0 (a cortina e as pedras não podem esconder); parede muito larga vazava por cima do escuro da legenda (hoje só o trecho perto da câmera é desenhado, com teste); fundo do retábulo tem de sobrar para a vista final.

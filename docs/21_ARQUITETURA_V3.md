@@ -99,7 +99,7 @@ PRONTO_PARA_ASSISTIR é o "PRONTO_PARA_ENTREGA" do pedido; o nome lembra que fal
 | Institucional | `docs/05`, `docs/17`, `CLAUDE.md` | regra nova do dono |
 | Editorial | `contracts/vnc_numeracao_v1.json`, `data/pautas.json`, `episodes/*_revisao_independente.json` | cadastro, rejeição (`rejeitada`: motivo) |
 | Visual e cinematográfica | `motores/<m>/MEMORIA.md`, `contracts/arte_*.json`, `contracts/vnc_cores_v1.json`, `publicacao/capas_arte/` | cada episódio ou decisão |
-| Sonora | `contracts/vnc_voice_policy_v1.json`, `contracts/vnc_trilhas_v1.json` (banco e perfil por quadro), `contracts/vnc_clip_registry_v1.json` (trilhas usadas) | trilha do quadro, registrada |
+| Sonora | `contracts/vnc_voice_policy_v1.json`, `som/` e `contracts/som_<EP>.json` (trilha composta, desde 27/12); `contracts/vnc_trilhas_v1.json` só para vídeo antigo | som assinado antes da voz |
 | Técnica | `motores/*/trava.json`, este documento | código mudou |
 | Qualidade | `motores/*/MEMORIA.md` (erros que não voltam), `tests/` | defeito corrigido vira teste |
 | Execução | `data/linha/<EP>.json`: estado, etapas, versões, tentativas, histórico | a cada execução, pela máquina |

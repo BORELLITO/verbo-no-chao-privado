@@ -1,6 +1,6 @@
 # VERBO NO CHÃO — LEIA PRIMEIRO (entrada única, ~2 min)
 
-Atualizado: 28/12/2026. Repositório BORELLITO/verbo-no-chao-privado, branch `main`. **O repositório é PÚBLICO** (decisão do dono em 25/11, para o GitHub Actions voltar): nunca commitar segredo, token, dado pessoal ou mídia com direitos pendentes. O nome "privado" é só histórico.
+Atualizado: 29/12/2026. Repositório BORELLITO/verbo-no-chao-privado, branch `main`. **O repositório é PÚBLICO** (decisão do dono em 25/11, para o GitHub Actions voltar): nunca commitar segredo, token, dado pessoal ou mídia com direitos pendentes. O nome "privado" é só histórico.
 
 ## PROTOCOLO DE INÍCIO (obrigatório, autorizado pelo dono em 07/12)
 Antes de agir: (1) ler memória e instruções do projeto; (2) ler este arquivo, `01_ESTADO_ATUAL.md` e `05_REGRAS_DO_DONO.md`; (3) `git pull` e revalidar o estado real; (4) só então executar. Divergência entre memória, instruções e repo = parar e expor. Ao fim: atualizar `01` no `main`. Nunca se perder: o `main` é a fonte única.
@@ -17,7 +17,7 @@ Antes de agir: (1) ler memória e instruções do projeto; (2) ler este arquivo,
 6. `docs/06_MEMORIA_E_ECONOMIA_DE_TOKENS.md` — onde cada coisa vive e como gastar pouco.
 7. `docs/07_AUDITORIA_20261207.md` — achados da auditoria, conflitos entre documentos.
 8. `docs/21_ARQUITETURA_V3.md` — arquitetura, agentes, memórias, testes e pendências.
-9. `docs/INDICE_DOCS_PROJETO.md` — o que vale e o que é histórico nos 110 docs do projeto Claude e nos `docs/*.md` antigos.
+9. `docs/INDICE_DOCS_PROJETO.md` — o que vale e o que é histórico nos cerca de 130 docs do projeto Claude e nos `docs/*.md` antigos.
 Não precisa ler os `docs/*.md` antigos (PHASE_*, PILOT_*, E01_* em `docs/arquivo/`): são histórico.
 
 ## O projeto em 8 linhas
@@ -36,4 +36,4 @@ Travas, camadas e pendências: `docs/14_INTEGRACAO_MASTER.md`.
 Depois da produção (Drive, hospedagem, redes, POSTADOS): `docs/18_OPERACAO_POS_PRODUCAO.md`.
 
 ## Nunca
-Tocar em outros projetos do dono (imóveis, CAPTAPRONTO, Because Of This, Corte Fino, VACINA 01); resolver CAPTCHA; digitar senha; regenerar voz; afrouxar o portão de tipografia; forjar registro de revisão; mover/apagar a voz para burlar o bloqueio.
+Tocar em outros projetos do dono (imóveis, CAPTAPRONTO, Because Of This, Corte Fino, VACINA 01); resolver CAPTCHA; digitar senha; regenerar voz sem autorização específica; afrouxar o portão de tipografia; forjar registro de revisão; mover/apagar a voz para burlar o bloqueio.

@@ -17,7 +17,7 @@ Execução e aprovação de cada vídeo: `data/linha/<EP>.json`. Ids da hospedag
 ## 2. Motores
 | Quadro | Motor | Ideia | Vídeos feitos |
 |---|---|---|---|
-| FORA DO CONTEXTO | `fora_mesa` v11 | Mesa de investigação; cor de fundo (12) e montagem (6) sorteadas | FORA 15 a 31 |
+| FORA DO CONTEXTO | `fora_mesa` v11 | Mesa de investigação; cor de fundo (12) e montagem (6) sorteadas | FORA 15 a 32 |
 | DORES DA VIDA | `dores_luz` v16 | Uma luz: preto e branco com um ponto dourado; montagem (6) sorteada | DORES 18 a 35 |
 | HISTÓRIAS DA BÍBLIA | `historias_pintura` v10 | Dentro da pintura; montagem (6) sorteada | HISTÓRIAS 4 a 20 |
 Base comum: `motores/nucleo` v13. Código, instruções e memória: `motores/`. Estilos travados: docs/22. Visual antigo (pintura em tela cheia, paisagem filmada): BLOQUEADO.
@@ -31,11 +31,11 @@ Base comum: `motores/nucleo` v13. Código, instruções e memória: `motores/`. 
 | ORANDO COM O VERBO | 1 a 5 | nenhum | ENCERRADO pelo dono (29/12 09:33); o que está no ar fica |
 
 ## 4. Decisões abertas do dono
-1. RESOLVIDO em 29/12 09:24: os três repetidos do YouTube no visual antigo (FORA 15 `ruuUocHa7fg`, DORES 18 `OC82qmJN9RI`, FORA 16 `BNTlD2Hvz-o`; enviados em 23/12, 0 visualizações) foram EXCLUÍDOS para sempre, com confirmação do dono às 09:21. Conferido na lista de Shorts: ficou só a versão nova de cada um, pública. Causa de terem aparecido públicos em 28/12: não verificada.
-2. Voz de HISTÓRIAS do 21 em diante (até a 20 já autorizadas).
-3. Colar docs/17 nas instruções do projeto no claude.ai (o texto de lá é o de 26/12).
-4. O que postar depois de 14/01.
-5. Só anotado, porque muda imagem ou som: cor do vídeo sem etiqueta (BT.601; o celular pode mostrar os escuros um pouco diferentes); som em mono; cartão final com cerca de 7 s.
+1. Voz de HISTÓRIAS do 21 em diante (até a 20 já autorizadas).
+2. Trocar as instruções do projeto no claude.ai pelo docs/17 de 29/12 (lá está a de 26/12: trilha sorteada, ORANDO ativo, voz de HISTÓRIAS só até a 10, sem a marca nova).
+3. O que postar depois de 14/01.
+4. Só anotado, porque muda imagem ou som: cor do vídeo sem etiqueta (BT.601; o celular pode mostrar os escuros um pouco diferentes); som em mono; cartão final com cerca de 7 s.
+5. `PRIVACIDADE.md` mostra o e-mail de contato do dono neste repositório público (a página é a política do acesso ao Drive). Trocar por outro contato só com o ok dele.
 
 ## 5. Auditoria e velocidade (28/12 20:56, pedido do dono)
 Resultado: os 3 motores íntegros (selos, identidade, planos e suíte). Nada mudou na imagem, no som, na legenda ou na capa: DORES 35 remontado (execução 52418837510) tem capa, áudio e legenda idênticos bit a bit ao aprovado; o vídeo difere só no ruído da compressão.
@@ -55,6 +55,7 @@ Corrigido: suíte estava vermelha porque este painel passou do tamanho (o `--fim
 O que ainda pesa: desenhar os quadros (4 a 5 min; só cai dividindo entre máquinas, não feito) e refazer vídeo por defeito visto só no fim (ordem nova em docs/09). O Commons ainda recusa alguns termos: a busca avisa quais.
 
 ## 6. Parado, sem urgência
+- YouTube: os três repetidos antigos (FORA 15, DORES 18, FORA 16, de 23/12) foram excluídos em 29/12 09:24 com o ok do dono; ficou só a versão nova. Causa de terem ficado públicos em 28/12: não verificada.
 - HISTÓRIA NO CHÃO EP02 (Davi e Golias, longo): piloto das cenas 1 e 2 entregue em 21/12, não aprovado (docs/10 e 11).
 - Limpeza do GitHub: PR #4 (já está no main) e ramos antigos. Fechar e apagar exige ok do dono.
 - HISTÓRIAS 4: o canto do galo exige crédito na postagem (já nas legendas).

@@ -5,7 +5,7 @@
 |---|---|---|
 | 1 Instruções e regras | CLAUDE.md, docs/00, 01, 05, este arquivo; hook de sessão | implementado |
 | 2 Skills | docs/skills/ (cópia; a ativa fica na conta do Claude) | implementado |
-| 3 Produção | `vnc-arte` + motor do quadro (`motores/`) | em uso (FORA 17, DORES 20) |
+| 3 Produção | `vnc-arte` + motor do quadro (`motores/`) | em uso nos três quadros |
 | 4 Travas | testes em cada push, inclusive desenho real dos 3 motores no Chrome; motor do quadro obrigatório; repetição e montagem engessada; pré-voz; capa; áudio; licença no Commons; obra repetida | licença: testada no CI em 23/12 (runs 51340682920 e 51340887642) |
 | 5 Publicação | as 4 redes pelo Chrome do dono (docs/23) | LIBERADA em 25/12 16:05, pelo Chrome do dono; API da Meta fora de uso (chave inválida desde 25/12; não é mais necessária) |
 | 6 Prova final | sessão nova reproduz um episódio só lendo o `main` | pendente |
@@ -23,7 +23,7 @@
 
 ## Pendentes de decisão do dono
 1. (resolvido em 25/12 15:39) HISTÓRIAS DA BÍBLIA vai nas 4 redes.
-2. (feito em 23/12) Instruções do projeto no claude.ai trocadas pelo docs/17.
+2. Trocar as instruções do projeto no claude.ai pelo docs/17 de 29/12 (lá está a versão de 26/12).
 3. FEITO em 23/12 ("continua integrando"): reforço do Instagram de 13/12 (docs/15 e 16) e Histórias V3 (`series/`). Testados por código; nenhuma publicação real foi feita com eles.
 
 ## Grade 25/12 a 14/01 (dono, 25/12/2026 15:39 e 16:05: 1 vídeo por dia, 4 redes, quadros alternados, começa hoje)
@@ -57,4 +57,4 @@ Janelas: FORA 11:40–13:20, DORES 18:10–19:50, Histórias 20:50–22:40. Sort
 **Como se posta (dono, 24/12 18:46 e 18:51):** nada fica agendado dentro das redes; na hora, o agente posta nas 4 e confere: `docs/23_POSTAGEM_AUTOMATICA.md`. O dono não posta nada.
 
 ## Instruções para qualquer assistente
-Ver `docs/17_INSTRUCOES_DO_PROJETO.md` (cópia das instruções do claude.ai, com os horários atualizados).
+Ver `docs/17_INSTRUCOES_DO_PROJETO.md` (texto vigente; a caixa do claude.ai deve ser igual a ele).
