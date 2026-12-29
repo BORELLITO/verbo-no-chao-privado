@@ -1,23 +1,4 @@
 {
- "episodio": "E84",
- "estado": "EM_CRIACAO",
- "solicitacao": {
-  "id": "e319e2165213",
-  "quando": "2026-12-29T10:23Z",
-  "tema_informado": true
- },
- "motor": "fora_mesa",
- "cadastro": {
-  "quadro": "FORA",
-  "numero": 32,
-  "titulo": "A QUEM MUITO FOI DADO",
-  "referencia": "Lucas 12:48",
-  "nota": "parábola do servo; não é sobre riqueza apenas",
-  "atmosferas": [
-   "reflexao"
-  ],
-  "familiaridade": "HIPÓTESE editorial, sem métrica"
- },
  "cor": {
   "paleta": "papel",
   "hex": "#ECE8DE",
@@ -49,7 +30,63 @@
   "abertura": "começa vendo parte do mural e mergulha na primeira foto",
   "versao": 1
  },
+ "motor": "fora_mesa",
+ "cadastro": {
+  "quadro": "FORA",
+  "numero": 32,
+  "titulo": "A QUEM MUITO FOI DADO",
+  "referencia": "Lucas 12:48",
+  "nota": "parábola do servo; não é sobre riqueza apenas",
+  "atmosferas": [
+   "reflexao"
+  ],
+  "familiaridade": "HIPÓTESE editorial, sem métrica"
+ },
+ "solicitacao": {
+  "id": "e319e2165213",
+  "quando": "2026-12-29T10:23Z",
+  "tema_informado": true
+ },
+ "episodio": "E84",
+ "nome": "FORA DO CONTEXTO 32 — “A QUEM MUITO FOI DADO”: É SÓ PARA RICO?",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
  "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "sem_previa",
+ "run_id": "52504654991",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "bc9d26e838bdaf45b63551bef312bc7472f1ae6a419d3475419108f412c504fd",
+  "voz": "b220e3f4457c0d1ae90d770be80b402a347762dd826c66242f6d7f4af2179bec",
+  "plano": "10a33309cd47908f2032b6e26e66af1124dc4f207a46fda2d1f62785b8f40784",
+  "capa": "c2a31db3059d4c9adf6e10816d5d0ddecc13aa1396ea4358b62c6b63c385a5d2"
+ },
+ "versoes": {
+  "nucleo": 13,
+  "fora_mesa": 11,
+  "commit": "2f02f5e748d5"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "52504107186",
+   "quando": "2026-12-29T10:48Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "52504654991",
+   "quando": "2026-12-29T11:05Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "52504654991",
+   "quando": "2026-12-29T11:05Z"
+  }
+ },
+ "quando": "2026-12-29T11:05Z",
  "dono_aprovou": false,
+ "drive": null,
  "historico": []
 }
