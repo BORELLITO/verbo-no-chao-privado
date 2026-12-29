@@ -393,18 +393,51 @@
    "estacao": "C",
    "camera": {
     "zoom": [
-     0.98,
-     1.04
+     1.0,
+     1.0
     ],
-    "giro": 0.8
+    "giro": 0.6,
+    "foco": [
+     {
+      "em": "S03:confia-1.0",
+      "x": 540,
+      "y": 800,
+      "z": 1.06,
+      "dur": 0.9
+     }
+    ]
    },
    "elementos": [
+    {
+     "e": "tira",
+     "id": "r1",
+     "texto": "LUCAS",
+     "y": 470,
+     "fs": 190,
+     "em": "S03-0.4",
+     "rot": -2.0,
+     "de": "esq",
+     "sai": "S03:àquele-0.35"
+    },
+    {
+     "e": "tira",
+     "id": "r2",
+     "texto": "12:48",
+     "y": 745,
+     "fs": 190,
+     "em": "S03:doze-0.2",
+     "rot": 1.6,
+     "de": "dir",
+     "sai": "S03:àquele-0.27",
+     "som": 1.6,
+     "cor": "laranja"
+    },
     {
      "e": "pagina",
      "cena": "S03",
      "apos": 5,
      "ref": "LUCAS 12:48",
-     "ref_em": "S03:doze",
+     "ref_em": "S03:àquele-0.15",
      "linhas": [
       4,
       3,
@@ -419,11 +452,12 @@
       16
      ],
      "marca_em": "S03:confia-1.0",
-     "y": 336,
+     "y": 350,
      "alt": 900,
      "fs": 74,
-     "em": "S01",
-     "de": "baixo"
+     "em": "S03:àquele-0.45",
+     "de": "dir",
+     "z": 60
     }
    ]
   },
