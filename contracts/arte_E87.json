@@ -255,7 +255,7 @@
      "e": "foto",
      "obra": "E87-olhar",
      "x": 150,
-     "y": 400,
+     "y": 475,
      "w": 780,
      "rot": 1.2,
      "em": "S01",
@@ -264,29 +264,16 @@
     },
     {
      "e": "tira",
-     "id": "a3",
-     "texto": "OS ÚLTIMOS SERÃO",
-     "y": 900,
-     "fs": 68,
-     "em": "S01:últimos-0.3",
-     "rot": -1.2,
-     "de": "esq",
-     "estacao": "Z",
-     "x": 26
-    },
-    {
-     "e": "tira",
      "id": "a4",
      "texto": "OS PRIMEIROS?",
-     "y": 1000,
-     "fs": 82,
+     "y": 350,
+     "fs": 90,
      "em": "S01:primeiros-0.35",
      "rot": 1.3,
      "de": "esq",
      "estacao": "Z",
      "som": 1.6,
-     "cor": "laranja",
-     "x": 40
+     "cor": "laranja"
     }
    ]
   },
@@ -295,7 +282,7 @@
    "camera": {
     "zoom": [
      1.0,
-     1.06
+     1.05
     ],
     "giro": -1
    },
@@ -303,35 +290,36 @@
     {
      "e": "foto",
      "obra": "E87-roda",
-     "x": 100,
-     "y": 400,
-     "w": 880,
-     "rot": 0.9,
+     "x": 30,
+     "y": 430,
+     "w": 650,
+     "rot": -1.2,
      "em": "S02-0.4",
      "de": "cima"
     },
     {
      "e": "tira",
      "id": "b1",
-     "texto": "REVANCHE",
-     "y": 890,
-     "fs": 104,
-     "em": "S02:revanche-0.35",
-     "rot": -1.3,
-     "de": "esq",
-     "cor": "laranja",
-     "x": 50
+     "texto": "A FILA",
+     "y": 500,
+     "fs": 76,
+     "em": "S02:dia+0.1",
+     "rot": 1.5,
+     "de": "dir",
+     "x": 690
     },
     {
      "e": "tira",
      "id": "b2",
-     "texto": "UM DIA A FILA VIRA",
-     "y": 1010,
-     "fs": 62,
-     "em": "S02:dia-0.3",
-     "rot": 1.2,
-     "de": "esq",
-     "x": 24
+     "texto": "VIRA",
+     "y": 630,
+     "fs": 112,
+     "em": "S02:vira-0.35",
+     "rot": -1.4,
+     "de": "dir",
+     "som": 1.6,
+     "cor": "laranja",
+     "x": 700
     }
    ]
   },
@@ -400,10 +388,19 @@
    "estacao": "D",
    "camera": {
     "zoom": [
-     1.06,
+     1.0,
      1.0
     ],
-    "giro": 0.9
+    "giro": 0.9,
+    "foco": [
+     {
+      "em": "S04:fim-0.3",
+      "x": 560,
+      "y": 640,
+      "z": 1.3,
+      "dur": 2.6
+     }
+    ]
    },
    "elementos": [
     {
@@ -415,29 +412,6 @@
      "rot": -1.0,
      "em": "S04-0.4",
      "de": "dir"
-    },
-    {
-     "e": "tira",
-     "id": "d1",
-     "texto": "UMA HISTÓRIA",
-     "y": 890,
-     "fs": 84,
-     "em": "S04:história-0.45",
-     "rot": 1.2,
-     "de": "esq",
-     "x": 40
-    },
-    {
-     "e": "tira",
-     "id": "d2",
-     "texto": "SOBRE TRABALHO",
-     "y": 1000,
-     "fs": 74,
-     "em": "S04:trabalho-0.4",
-     "rot": -1.2,
-     "de": "esq",
-     "cor": "laranja",
-     "x": 28
     }
    ]
   },
@@ -446,9 +420,25 @@
    "camera": {
     "zoom": [
      1.0,
-     1.07
+     1.0
     ],
-    "giro": -0.9
+    "giro": -0.9,
+    "foco": [
+     {
+      "em": "S05-1.6",
+      "x": 720,
+      "y": 760,
+      "z": 1.4,
+      "dur": 0.1
+     },
+     {
+      "em": "S05:contratou-0.4",
+      "x": 540,
+      "y": 830,
+      "z": 1.0,
+      "dur": 1.0
+     }
+    ]
    },
    "elementos": [
     {
@@ -462,23 +452,11 @@
      "de": "baixo"
     },
     {
-     "e": "tira",
-     "id": "e1",
-     "texto": "DE MADRUGADA",
-     "y": 1000,
-     "fs": 84,
-     "em": "S05-0.1",
-     "rot": -1.3,
-     "de": "esq",
-     "cor": "laranja",
-     "x": 40
-    },
-    {
      "e": "etiqueta",
      "texto": "MATEUS 20:1-16",
      "x": 90,
-     "y": 385,
-     "em": "S05:vinha",
+     "y": 1030,
+     "em": "S05:homens-0.2",
      "rot": -1.4,
      "z": 70
     }
@@ -495,17 +473,24 @@
     "foco": [
      {
       "em": "S06-1.6",
-      "x": 640,
-      "y": 740,
-      "z": 1.35,
+      "x": 700,
+      "y": 760,
+      "z": 1.4,
       "dur": 0.1
      },
      {
-      "em": "S06:contratou-0.3",
+      "em": "S06:voltou+0.2",
+      "x": 380,
+      "y": 760,
+      "z": 1.4,
+      "dur": 1.8
+     },
+     {
+      "em": "S06:até-0.5",
       "x": 540,
       "y": 830,
       "z": 1.0,
-      "dur": 0.9
+      "dur": 0.8
      }
     ]
    },
@@ -514,7 +499,7 @@
      "e": "foto",
      "obra": "E87-colheita",
      "x": 20,
-     "y": 430,
+     "y": 480,
      "w": 1040,
      "rot": -0.8,
      "em": "S06-0.4",
@@ -522,26 +507,14 @@
     },
     {
      "e": "tira",
-     "id": "f1",
-     "texto": "MAIS GENTE",
-     "y": 890,
-     "fs": 88,
-     "em": "S06:mais-0.3",
-     "rot": 1.2,
-     "de": "esq",
-     "x": 40
-    },
-    {
-     "e": "tira",
      "id": "f2",
      "texto": "ATÉ O FIM DA TARDE",
-     "y": 1005,
-     "fs": 62,
-     "em": "S06:até-0.2",
+     "y": 352,
+     "fs": 70,
+     "em": "S06:até-0.1",
      "rot": -1.2,
      "de": "esq",
-     "cor": "laranja",
-     "x": 24
+     "cor": "laranja"
     }
    ]
   },
@@ -550,7 +523,7 @@
    "camera": {
     "zoom": [
      1.0,
-     1.05
+     1.06
     ],
     "giro": -0.8
    },
@@ -566,38 +539,15 @@
      "de": "dir"
     },
     {
-     "e": "tira",
-     "id": "g1",
-     "texto": "TODOS IGUAL",
-     "y": 890,
-     "fs": 76,
-     "em": "S07:mesmo-0.45",
-     "rot": -1.2,
-     "de": "esq",
-     "x": 36
-    },
-    {
      "e": "foto",
      "obra": "E87-moeda",
-     "x": 655,
-     "y": 690,
-     "w": 270,
+     "x": 600,
+     "y": 740,
+     "w": 380,
      "rot": 6,
      "em": "S07:um-0.35",
      "de": "dir",
      "som": 1.6
-    },
-    {
-     "e": "tira",
-     "id": "g2",
-     "texto": "UM DENÁRIO",
-     "y": 1005,
-     "fs": 82,
-     "em": "S07:um-0.15",
-     "rot": 1.2,
-     "de": "esq",
-     "cor": "laranja",
-     "x": 40
     }
    ]
   },
@@ -605,7 +555,7 @@
    "estacao": "H",
    "camera": {
     "zoom": [
-     1.07,
+     1.06,
      1.0
     ],
     "giro": 0.9
@@ -614,35 +564,41 @@
     {
      "e": "foto",
      "obra": "E87-cansado",
-     "x": 80,
-     "y": 396,
-     "w": 920,
-     "rot": -1.0,
+     "x": 410,
+     "y": 410,
+     "w": 640,
+     "rot": 1.3,
      "em": "S08-0.4",
-     "de": "cima"
+     "de": "cima",
+     "caixa": [
+      0.22,
+      0.1,
+      0.74,
+      0.72
+     ]
     },
     {
      "e": "tira",
      "id": "h1",
      "texto": "RECLAMOU",
-     "y": 885,
-     "fs": 98,
+     "y": 560,
+     "fs": 62,
      "em": "S08:reclamou-0.3",
-     "rot": 1.3,
+     "rot": -1.5,
      "de": "esq",
-     "x": 50
+     "x": 24
     },
     {
      "e": "tira",
      "id": "h2",
-     "texto": "ERA O COMBINADO",
-     "y": 1000,
-     "fs": 70,
+     "texto": "COMBINADO",
+     "y": 680,
+     "fs": 60,
      "em": "S08:combinado-0.45",
-     "rot": -1.2,
+     "rot": 1.3,
      "de": "esq",
      "cor": "laranja",
-     "x": 26
+     "x": 24
     }
    ]
   },
@@ -658,16 +614,16 @@
      {
       "em": "S09-1.6",
       "x": 560,
-      "y": 720,
-      "z": 1.4,
+      "y": 840,
+      "z": 1.42,
       "dur": 0.1
      },
      {
-      "em": "S09:são-0.3",
+      "em": "S09:ele-0.4",
       "x": 540,
       "y": 830,
       "z": 1.0,
-      "dur": 0.9
+      "dur": 0.8
      }
     ]
    },
@@ -676,43 +632,32 @@
      "e": "foto",
      "obra": "E87-dono",
      "x": 30,
-     "y": 420,
+     "y": 545,
      "w": 1020,
      "rot": 0.8,
      "em": "S09-0.4",
      "de": "esq"
     },
     {
-     "e": "tira",
-     "id": "i1",
-     "texto": "PORQUE EU SOU BOM?",
-     "y": 890,
-     "fs": 62,
-     "em": "S09:porque-0.3",
-     "rot": -1.2,
-     "de": "esq",
-     "x": 24
+     "e": "etiqueta",
+     "texto": "MATEUS 20:15",
+     "x": 230,
+     "y": 585,
+     "em": "S09:dono",
+     "rot": -1.4,
+     "z": 70
     },
     {
      "e": "tira",
      "id": "i2",
      "texto": "INVEJA",
-     "y": 975,
-     "fs": 98,
+     "y": 345,
+     "fs": 136,
      "em": "S09:inveja-0.4",
      "rot": 1.3,
      "de": "esq",
      "som": 1.6,
      "cor": "laranja"
-    },
-    {
-     "e": "etiqueta",
-     "texto": "MATEUS 20:15",
-     "x": 90,
-     "y": 372,
-     "em": "S09:dono",
-     "rot": -1.4,
-     "z": 70
     }
    ]
   },
@@ -730,7 +675,7 @@
      "e": "foto",
      "obra": "E87-bondade",
      "x": 90,
-     "y": 396,
+     "y": 475,
      "w": 900,
      "rot": -0.9,
      "em": "S10-0.4",
@@ -740,31 +685,33 @@
      "e": "tira",
      "id": "j1",
      "texto": "REVANCHE",
-     "y": 885,
-     "fs": 92,
+     "y": 350,
+     "fs": 96,
      "em": "S10:revanche-0.35",
      "rot": -1.2,
      "de": "esq",
-     "x": 50
+     "sai": "S10:bondade-0.5"
     },
     {
      "e": "caneta",
      "forma": "risco",
      "em": "S10:revanche+0.15",
      "dur": 0.3,
-     "alvo": "j1"
+     "alvo": "j1",
+     "sai": "S10:bondade-0.55"
     },
     {
      "e": "tira",
      "id": "j2",
-     "texto": "BONDADE DE DEUS",
-     "y": 1000,
-     "fs": 70,
-     "em": "S10:bondade-0.3",
+     "texto": "BONDADE",
+     "y": 925,
+     "fs": 124,
+     "em": "S10:bondade-0.2",
      "rot": 1.2,
      "de": "esq",
+     "sai": "S10:serviço-0.3",
      "cor": "laranja",
-     "x": 26
+     "x": 130
     }
    ]
   },
@@ -773,7 +720,7 @@
    "camera": {
     "zoom": [
      1.0,
-     1.06
+     1.05
     ],
     "giro": -0.8
    },
@@ -781,36 +728,52 @@
     {
      "e": "foto",
      "obra": "E87-uvas",
-     "x": 60,
-     "y": 400,
-     "w": 960,
-     "rot": 1.0,
+     "x": 26,
+     "y": 420,
+     "w": 640,
+     "rot": -1.2,
      "em": "S11-0.4",
-     "de": "baixo"
+     "de": "baixo",
+     "caixa": [
+      0.17,
+      0.03,
+      0.83,
+      0.97
+     ]
     },
     {
      "e": "tira",
      "id": "k1",
-     "texto": "CHEGOU TARDE",
-     "y": 890,
-     "fs": 84,
-     "em": "S11:tarde-0.4",
-     "rot": -1.2,
-     "de": "esq",
-     "sai": "S11:e-0.15",
-     "x": 40
+     "texto": "TARDE",
+     "y": 500,
+     "fs": 86,
+     "em": "S11:tarde-0.3",
+     "rot": 1.4,
+     "de": "dir",
+     "x": 690
     },
     {
      "e": "tira",
      "id": "k2",
-     "texto": "NÃO PERDEU NADA",
-     "y": 1000,
-     "fs": 72,
-     "em": "S11:perdeu-0.45",
-     "rot": 1.2,
-     "de": "esq",
+     "texto": "CEDO",
+     "y": 632,
+     "fs": 100,
+     "em": "S11:cedo-0.3",
+     "rot": -1.4,
+     "de": "dir",
      "cor": "laranja",
-     "x": 26
+     "x": 700
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": [
+      "k1",
+      "k2"
+     ],
+     "em": "S11:perdeu-0.1",
+     "dur": 0.5,
+     "sai": "S12-0.45"
     }
    ]
   },
@@ -827,9 +790,9 @@
     {
      "e": "foto",
      "obra": "E87-alegria",
-     "x": 40,
-     "y": 410,
-     "w": 1000,
+     "x": 70,
+     "y": 490,
+     "w": 940,
      "rot": -0.8,
      "em": "S12-0.4",
      "de": "esq"
@@ -838,28 +801,16 @@
      "e": "tira",
      "id": "l1",
      "texto": "SE ALEGRAR",
-     "y": 895,
-     "fs": 92,
+     "y": 345,
+     "fs": 108,
      "em": "S12:alegrar-0.4",
      "rot": 1.2,
      "de": "esq",
-     "cor": "laranja",
-     "x": 40
-    },
-    {
-     "e": "tira",
-     "id": "l2",
-     "texto": "COM O OUTRO?",
-     "y": 1005,
-     "fs": 84,
-     "em": "S12:outro-0.45",
-     "rot": -1.2,
-     "de": "esq",
-     "x": 50
+     "cor": "laranja"
     },
     {
      "e": "caneta",
-     "forma": "circulo",
+     "forma": "sublinhado",
      "em": "S12:deus",
      "dur": 0.4,
      "alvo": "l1"
