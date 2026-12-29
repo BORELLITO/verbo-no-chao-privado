@@ -6,9 +6,9 @@
 | Motores (3) | prontos, aprovados, selos em dia; suíte de testes no main |
 | Último postado | FORA 16 (EIS QUE ESTOU À PORTA), 28/12, nas 4 redes; links em `data/postagens.json` |
 | Próximo a postar | DORES 19 (DEUS É O NOSSO REFÚGIO), 29/12 às 19:05; grade: `python tools/vnc_producao.py grade` |
-| Estoque | 48 vídeos aprovados, no Drive ESTOQUE e hospedados: 17 da grade liberada (29/12 a 14/01) e 31 fora dela (FORA 22 a 31, DORES 25 a 35, HISTÓRIAS 11 a 20), que só entram com liberação nova |
-| Em produção | FORA 32 (“A QUEM MUITO FOI DADO”: É SÓ PARA RICO?), pronto e conferido por máquina e por quadros (execução 52507795070); AGUARDA o dono assistir. Fora do Drive e da grade |
-| Marca | logo B nas 4 redes e no motor; só o DORES 35 do estoque tem o logo novo (volta: execução 52379941985, `vnc/dores35-bb63035c55`, `vnc/dores35-capa-a221a60f84`). Os outros 47 ficam com o antigo |
+| Estoque | 49 vídeos aprovados, no Drive ESTOQUE e hospedados: 17 da grade liberada (29/12 a 14/01) e 32 fora dela (FORA 22 a 32, DORES 25 a 35, HISTÓRIAS 11 a 20), que só entram com liberação nova |
+| Em produção | nada montando |
+| Marca | logo B nas 4 redes e no motor; só o DORES 35 e o FORA 32 do estoque têm o logo novo (volta: execução 52379941985, `vnc/dores35-bb63035c55`, `vnc/dores35-capa-a221a60f84`). Os outros 47 ficam com o antigo |
 | Postagem | LIBERADA pelo dono (25/12 16:05) só para a grade, pelo Chrome dele: docs/23. API da Meta fora de uso |
 | Retenção (TikTok Studio, 25/12, 5 vídeos no visual antigo) | tempo médio de 4,2 a 6,7 s; a maioria sai em 0:02; até o fim 0,5% a 4,9% |
 
@@ -26,7 +26,7 @@ Base comum: `motores/nucleo` v13. Código, instruções e memória: `motores/`. 
 | Quadro | Postados | No estoque, aprovados | Próximo número |
 |---|---|---|---|
 | DORES DA VIDA | 1 a 18 | 19 DEUS É O NOSSO REFÚGIO, 20 O SENHOR É O MEU PASTOR, 21 a 34, 35 FIEL E JUSTO PARA PERDOAR | 36 |
-| FORA DO CONTEXTO | 1 a 16 | 17 RAIZ DE TODO MAL?, 18 a 30, 31 “ATIRE A PRIMEIRA PEDRA”: E DEPOIS? | 33 |
+| FORA DO CONTEXTO | 1 a 16 | 17 RAIZ DE TODO MAL?, 18 a 31, 32 “A QUEM MUITO FOI DADO”: É SÓ PARA RICO? | 33 |
 | HISTÓRIAS DA BÍBLIA | 1 a 4 | 5 DAVI E GOLIAS, 6 a 19, 20 EMAÚS: O ESTRANHO NO CAMINHO | 21 |
 | ORANDO COM O VERBO | 1 a 5 | nenhum; fora da grade | parado |
 
