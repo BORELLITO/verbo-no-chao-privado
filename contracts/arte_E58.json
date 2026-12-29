@@ -389,12 +389,13 @@
      "e": "tira",
      "id": "b1",
      "texto": "COMO PRAGA",
-     "y": 955,
-     "fs": 108,
+     "y": 960,
+     "fs": 102,
      "em": "S02:praga+0.05",
      "rot": -1.3,
      "de": "esq",
-     "cor": "laranja"
+     "cor": "laranja",
+     "x": 60
     }
    ]
   },
@@ -411,7 +412,7 @@
       "em": "S03:enganeis-0.3",
       "x": 540,
       "y": 800,
-      "z": 1.08,
+      "z": 1.06,
       "dur": 0.9
      }
     ]
@@ -422,7 +423,7 @@
      "id": "r1",
      "texto": "GÁLATAS",
      "y": 470,
-     "fs": 150,
+     "fs": 146,
      "em": "S03-0.4",
      "rot": -2.0,
      "de": "esq",
@@ -463,7 +464,7 @@
      "marca_em": "S03:enganeis-0.3",
      "y": 350,
      "alt": 880,
-     "fs": 76,
+     "fs": 70,
      "em": "S03:não-0.4",
      "de": "dir",
      "z": 60
@@ -563,13 +564,14 @@
      "e": "tira",
      "id": "e2",
      "texto": "BRANDURA",
-     "y": 955,
-     "fs": 122,
+     "y": 960,
+     "fs": 114,
      "em": "S05:brandura-0.3",
      "rot": -1.4,
      "de": "dir",
      "som": 1.4,
-     "cor": "laranja"
+     "cor": "laranja",
+     "x": 80
     }
    ]
   },
@@ -710,12 +712,13 @@
      "e": "tira",
      "id": "h2",
      "texto": "VIDA ETERNA",
-     "y": 972,
-     "fs": 106,
+     "y": 975,
+     "fs": 102,
      "em": "S08:vida-0.25",
      "rot": 1.2,
      "de": "esq",
-     "cor": "laranja"
+     "cor": "laranja",
+     "x": 60
     },
     {
      "e": "caneta",
