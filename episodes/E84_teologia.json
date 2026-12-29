@@ -1,0 +1,231 @@
+{
+ "episode": "E84",
+ "referencia": "Lucas 12:48",
+ "pesquisado_em": "2026-12-29",
+ "revisor": "Pesquisa do orquestrador; revisão independente separada",
+ "parecer": "APROVADO",
+ "posicoes_adotadas": {
+  "sentido": "O dito é uma máxima de responsabilidade: inclui conhecimento da vontade do Senhor e pessoas confiadas, sem excluir bens.",
+  "limite": "Não ameaça quem ouve nem cria dívida sem fim; não diz que dinheiro está fora."
+ },
+ "autoria_consenso": [],
+ "alegacoes": [
+  {
+   "id": "F01",
+   "cenas": [
+    "S01",
+    "S02"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "A frase popular costuma ser ligada a dinheiro.",
+   "versiculos": [
+    "Lucas 12:48"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Lucas 12 — Bíblia Online, ARA",
+     "url": "https://www.bibliaonline.com.br/ara+isv/lc/12",
+     "tipo": "biblia",
+     "nota": "v.41 e v.48 lidos em 29/12/2026."
+    },
+    {
+     "titulo": "Comentários de Lucas 12:48 — BibleHub",
+     "url": "https://biblehub.com/commentaries/luke/12-48.htm",
+     "tipo": "comentario",
+     "nota": "Ellicott e Gill: conhecimento e responsabilidade; Ellicott e Barnes: o que foi confiado como depósito, a mordomos; Expositor's: máxima geral."
+    }
+   ],
+   "risco": "Zombar do uso popular ou inventar estatística.",
+   "mitigacao": "Pergunta ao espectador; diz só 'muita gente'."
+  },
+  {
+   "id": "F02",
+   "cenas": [
+    "S03"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "A segunda parte de Lucas 12:48, na ARA.",
+   "versiculos": [
+    "Lucas 12:48"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Lucas 12 — Bíblia Online, ARA",
+     "url": "https://www.bibliaonline.com.br/ara+isv/lc/12",
+     "tipo": "biblia",
+     "nota": "v.41 e v.48 lidos em 29/12/2026."
+    },
+    {
+     "titulo": "Lucas 12 — YouVersion, ARA",
+     "url": "https://www.bible.com/bible/1608/LUK.12.ARA",
+     "tipo": "biblia",
+     "nota": "v.41-48 consultados em 29/12/2026: pergunta de Pedro, mordomo, sustento, demora, espancar, servo que sabia e não fez."
+    }
+   ],
+   "risco": "Erro de citação.",
+   "mitigacao": "Fala a partir de 'àquele', sem o 'Mas' que liga à frase anterior."
+  },
+  {
+   "id": "F03",
+   "cenas": [
+    "S04"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Pedro pergunta se a parábola é para eles ou para todos.",
+   "versiculos": [
+    "Lucas 12:41"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Lucas 12 — Bíblia Online, ARA",
+     "url": "https://www.bibliaonline.com.br/ara+isv/lc/12",
+     "tipo": "biblia",
+     "nota": "v.41 e v.48 lidos em 29/12/2026."
+    },
+    {
+     "titulo": "Lucas 12 — YouVersion, ARA",
+     "url": "https://www.bible.com/bible/1608/LUK.12.ARA",
+     "tipo": "biblia",
+     "nota": "v.41-48 consultados em 29/12/2026: pergunta de Pedro, mordomo, sustento, demora, espancar, servo que sabia e não fez."
+    }
+   ],
+   "risco": "Dizer que Jesus respondeu diretamente.",
+   "mitigacao": "Diz que respondeu falando do mordomo."
+  },
+  {
+   "id": "F04",
+   "cenas": [
+    "S05",
+    "S06"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "O mordomo é encarregado dos conservos, para dar o sustento a seu tempo.",
+   "versiculos": [
+    "Lucas 12:42"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Lucas 12 — YouVersion, ARA",
+     "url": "https://www.bible.com/bible/1608/LUK.12.ARA",
+     "tipo": "biblia",
+     "nota": "v.41-48 consultados em 29/12/2026: pergunta de Pedro, mordomo, sustento, demora, espancar, servo que sabia e não fez."
+    },
+    {
+     "titulo": "Comentários de Lucas 12:48 — BibleHub",
+     "url": "https://biblehub.com/commentaries/luke/12-48.htm",
+     "tipo": "comentario",
+     "nota": "Ellicott e Gill: conhecimento e responsabilidade; Ellicott e Barnes: o que foi confiado como depósito, a mordomos; Expositor's: máxima geral."
+    }
+   ],
+   "risco": "Trocar a tarefa.",
+   "mitigacao": "Usa sustento e hora certa, como o texto."
+  },
+  {
+   "id": "F05",
+   "cenas": [
+    "S07",
+    "S08"
+   ],
+   "tipo": "textual",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "O servo pensa que o senhor demora, espanca os criados; conhecia a vontade e não a fez.",
+   "versiculos": [
+    "Lucas 12:45-47"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Lucas 12 — YouVersion, ARA",
+     "url": "https://www.bible.com/bible/1608/LUK.12.ARA",
+     "tipo": "biblia",
+     "nota": "v.41-48 consultados em 29/12/2026: pergunta de Pedro, mordomo, sustento, demora, espancar, servo que sabia e não fez."
+    },
+    {
+     "titulo": "Comentários de Lucas 12:48 — BibleHub",
+     "url": "https://biblehub.com/commentaries/luke/12-48.htm",
+     "tipo": "comentario",
+     "nota": "Ellicott e Gill: conhecimento e responsabilidade; Ellicott e Barnes: o que foi confiado como depósito, a mordomos; Expositor's: máxima geral."
+    }
+   ],
+   "risco": "Dramatizar os açoites.",
+   "mitigacao": "Não cita o castigo; o post manda ler o trecho."
+  },
+  {
+   "id": "F06",
+   "cenas": [
+    "S09"
+   ],
+   "tipo": "interpretativa",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "O 'muito' alcança conhecimento e pessoas confiadas, não só bens.",
+   "versiculos": [
+    "Lucas 12:42",
+    "Lucas 12:47-48"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Lucas 12 — YouVersion, ARA",
+     "url": "https://www.bible.com/bible/1608/LUK.12.ARA",
+     "tipo": "biblia",
+     "nota": "v.41-48 consultados em 29/12/2026: pergunta de Pedro, mordomo, sustento, demora, espancar, servo que sabia e não fez."
+    },
+    {
+     "titulo": "Comentários de Lucas 12:48 — BibleHub",
+     "url": "https://biblehub.com/commentaries/luke/12-48.htm",
+     "tipo": "comentario",
+     "nota": "Ellicott e Gill: conhecimento e responsabilidade; Ellicott e Barnes: o que foi confiado como depósito, a mordomos; Expositor's: máxima geral."
+    }
+   ],
+   "risco": "Negar que bens também contem.",
+   "mitigacao": "Diz 'não é só dinheiro' e 'também'."
+  },
+  {
+   "id": "F07",
+   "cenas": [
+    "S10",
+    "S11",
+    "S12"
+   ],
+   "tipo": "aplicacao",
+   "veredito": "SUPORTADO_COM_CAUTELA",
+   "texto": "Responsabilidade proporcional ao que se recebeu; cuidado com pessoas próximas.",
+   "versiculos": [
+    "Lucas 12:48"
+   ],
+   "palavras_chave_no_texto": [],
+   "fontes": [
+    {
+     "titulo": "Lucas 12 — Bíblia Online, ARA",
+     "url": "https://www.bibliaonline.com.br/ara+isv/lc/12",
+     "tipo": "biblia",
+     "nota": "v.41 e v.48 lidos em 29/12/2026."
+    },
+    {
+     "titulo": "Comentários de Lucas 12:48 — BibleHub",
+     "url": "https://biblehub.com/commentaries/luke/12-48.htm",
+     "tipo": "comentario",
+     "nota": "Ellicott e Gill: conhecimento e responsabilidade; Ellicott e Barnes: o que foi confiado como depósito, a mordomos; Expositor's: máxima geral."
+    }
+   ],
+   "risco": "Culpar cuidadores cansados.",
+   "mitigacao": "Diz que não é para carregar o mundo; exemplos possíveis, não obrigatórios."
+  }
+ ],
+ "omissoes_de_contexto": [
+  {
+   "item": "v.46-48a: castigo do servo infiel e muitos ou poucos açoites",
+   "decisao": "ressalvar",
+   "justificativa": "O tom sóbrio não usa o castigo como susto; a postagem manda ler Lucas 12:35-48."
+  }
+ ],
+ "cenas_hash": {}
+}

@@ -1,0 +1,245 @@
+{
+ "id": "E84",
+ "number": 32,
+ "title_lines": [
+  "“A quem muito",
+  "foi dado”:",
+  "é só para rico?"
+ ],
+ "reference": "Lucas 12:48",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "O que Deus confiou\\Na você? Comente."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "“A quem muito foi dado, muito será exigido”: é só para rico?",
+  "resumo": "Jesus falou de um mordomo que cuidava de outras pessoas. O muito também é o que sabemos e quem foi confiado a nós.",
+  "ponte": "Leia Lucas 12:35-48 (ARA).",
+  "pergunta": "O que Deus confiou às suas mãos?",
+  "chamada": "Compartilhe com quem cuida de alguém.",
+  "hashtags": [
+   "#foradocontexto",
+   "#lucas12",
+   "#palavradedeus",
+   "#biblia"
+  ],
+  "emoji": "👀"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e84_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E84.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Lucas 12:48",
+  "texto": "Àquele a quem muito foi dado, muito lhe será exigido; e àquele a quem muito se confia, muito mais lhe pedirão.",
+  "traducao": "ARA"
+ },
+ "cover_style": "quadro",
+ "cover_quadro": {
+  "kicker": "FORA DO CONTEXTO · EPISÓDIO 32",
+  "big": [
+   "“A QUEM MUITO",
+   "FOI DADO”:",
+   "É SÓ PARA RICO?"
+  ],
+  "tagline": "O que o texto diz mesmo?"
+ },
+ "karaoke_color": "&H0066B3FF",
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "A quem muito foi dado: isso vale para você, ou só para rico?",
+   "visual": {
+    "meaning": "frase popular",
+    "meaning_en": "frase popular",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Muita gente ouve isso e pensa só em quem é rico.",
+   "visual": {
+    "meaning": "riqueza",
+    "meaning_en": "riqueza",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Lucas doze, quarenta e oito: Àquele a quem muito foi dado, muito lhe será exigido; e àquele a quem muito se confia, muito mais lhe pedirão.",
+   "visual": {
+    "meaning": "versículo",
+    "meaning_en": "versículo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Pedro perguntou: essa parábola é para nós ou para todos?",
+   "visual": {
+    "meaning": "Pedro pergunta",
+    "meaning_en": "Pedro pergunta",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Jesus falou de um mordomo, encarregado dos outros servos.",
+   "visual": {
+    "meaning": "mordomo",
+    "meaning_en": "mordomo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Ele devia dar o sustento de cada um, na hora certa.",
+   "visual": {
+    "meaning": "sustento",
+    "meaning_en": "sustento",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Mas ele podia pensar: meu senhor demora. E maltratar os servos.",
+   "visual": {
+    "meaning": "maus-tratos",
+    "meaning_en": "maus-tratos",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Ele sabia o que o seu senhor queria, e não fez.",
+   "visual": {
+    "meaning": "sabia e não fez",
+    "meaning_en": "sabia e não fez",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "O muito vai além dos bens. É também o que você sabe, e quem foi confiado a você.",
+   "visual": {
+    "meaning": "o que foi confiado",
+    "meaning_en": "o que foi confiado",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Não é para carregar o mundo, e sim cuidar do que recebeu.",
+   "visual": {
+    "meaning": "sem peso indevido",
+    "meaning_en": "sem peso indevido",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Pode ser um neto, ou um vizinho que vive sozinho.",
+   "visual": {
+    "meaning": "exemplos",
+    "meaning_en": "exemplos",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "O que Deus confiou às suas mãos? Quem precisa desse cuidado?",
+   "visual": {
+    "meaning": "mãos",
+    "meaning_en": "mãos",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "asr_pt_notation": true,
+ "audio_sha256": "PREENCHER",
+ "music_page": "propria"
+}
