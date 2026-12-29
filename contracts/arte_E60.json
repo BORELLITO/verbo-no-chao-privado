@@ -503,7 +503,7 @@
      "texto": "E ORAI",
      "y": 648,
      "fs": 84,
-     "em": "S04:orai-0.25",
+     "em": "S04:orai-0.62",
      "rot": -1.4,
      "de": "dir",
      "cor": "laranja",
@@ -513,8 +513,8 @@
      "e": "caneta",
      "forma": "sublinhado",
      "alvo": "d2",
-     "em": "S04:orai+0.15",
-     "dur": 0.4
+     "em": "S04:orai-0.27",
+     "dur": 0.32
     }
    ]
   },
@@ -560,7 +560,7 @@
      "texto": "TRISTE",
      "y": 940,
      "fs": 132,
-     "em": "S05:triste-0.3",
+     "em": "S05:triste-0.55",
      "rot": 1.4,
      "de": "dir",
      "cor": "laranja"
@@ -662,7 +662,7 @@
      "texto": "NEGOU",
      "y": 920,
      "fs": 146,
-     "em": "S07:negou-0.2",
+     "em": "S07:negou-0.57",
      "rot": 1.6,
      "de": "esq",
      "som": 1.6,
@@ -784,8 +784,8 @@
      "e": "caneta",
      "forma": "sublinhado",
      "alvo": "i2",
-     "em": "S09:ajuda",
-     "dur": 0.4
+     "em": "S09:ajuda-0.12",
+     "dur": 0.32
     }
    ]
   },
@@ -875,7 +875,7 @@
      "texto": "ORE ANTES",
      "y": 945,
      "fs": 116,
-     "em": "S11:ore-0.1",
+     "em": "S11:ore-0.25",
      "rot": -1.4,
      "de": "esq",
      "cor": "laranja"
@@ -884,8 +884,8 @@
      "e": "caneta",
      "forma": "circulo",
      "alvo": "k2",
-     "em": "S11:antes",
-     "dur": 0.4
+     "em": "S11:antes-0.24",
+     "dur": 0.32
     }
    ]
   },
