@@ -31,7 +31,7 @@ Base comum: `motores/nucleo` v13. Código, instruções e memória: `motores/`. 
 | ORANDO COM O VERBO | 1 a 5 | nenhum; fora da grade | parado |
 
 ## 4. Decisões abertas do dono
-1. YouTube: FORA 15 `ruuUocHa7fg`, DORES 18 `OC82qmJN9RI` e FORA 16 `BNTlD2Hvz-o`, no visual antigo, repetidos. Apareceram públicos em 28/12 (causa não verificada; tinham sido programados e depois passados a privado em 23/12). Em 29/12 09:15 o dono mandou excluir; voltaram a PRIVADO na hora (conferido na lista). Falta a confirmação final dele para apagar de vez, porque não tem volta.
+1. RESOLVIDO em 29/12 09:24: os três repetidos do YouTube no visual antigo (FORA 15 `ruuUocHa7fg`, DORES 18 `OC82qmJN9RI`, FORA 16 `BNTlD2Hvz-o`; enviados em 23/12, 0 visualizações) foram EXCLUÍDOS para sempre, com confirmação do dono às 09:21. Conferido na lista de Shorts: ficou só a versão nova de cada um, pública. Causa de terem aparecido públicos em 28/12: não verificada.
 2. Voz de HISTÓRIAS do 21 em diante (até a 20 já autorizadas).
 3. Colar docs/17 nas instruções do projeto no claude.ai (o texto de lá é o de 26/12).
 4. O que postar depois de 14/01.
