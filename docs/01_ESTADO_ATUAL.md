@@ -7,7 +7,7 @@
 | Último postado | FORA 16 (EIS QUE ESTOU À PORTA), 28/12, nas 4 redes; links em `data/postagens.json` |
 | Próximo a postar | DORES 19 (DEUS É O NOSSO REFÚGIO), 29/12 às 19:05; grade: `python tools/vnc_producao.py grade` |
 | Estoque | 48 vídeos aprovados, no Drive ESTOQUE e hospedados: 17 da grade liberada (29/12 a 14/01) e 31 fora dela (FORA 22 a 31, DORES 25 a 35, HISTÓRIAS 11 a 20), que só entram com liberação nova |
-| Em produção | nada montando |
+| Em produção | FORA 32 (“A QUEM MUITO FOI DADO”: É SÓ PARA RICO?), pronto e conferido por máquina e por quadros (execução 52507795070); AGUARDA o dono assistir. Fora do Drive e da grade |
 | Marca | logo B nas 4 redes e no motor; só o DORES 35 do estoque tem o logo novo (volta: execução 52379941985, `vnc/dores35-bb63035c55`, `vnc/dores35-capa-a221a60f84`). Os outros 47 ficam com o antigo |
 | Postagem | LIBERADA pelo dono (25/12 16:05) só para a grade, pelo Chrome dele: docs/23. API da Meta fora de uso |
 | Retenção (TikTok Studio, 25/12, 5 vídeos no visual antigo) | tempo médio de 4,2 a 6,7 s; a maioria sai em 0:02; até o fim 0,5% a 4,9% |
@@ -26,7 +26,7 @@ Base comum: `motores/nucleo` v13. Código, instruções e memória: `motores/`. 
 | Quadro | Postados | No estoque, aprovados | Próximo número |
 |---|---|---|---|
 | DORES DA VIDA | 1 a 18 | 19 DEUS É O NOSSO REFÚGIO, 20 O SENHOR É O MEU PASTOR, 21 a 34, 35 FIEL E JUSTO PARA PERDOAR | 36 |
-| FORA DO CONTEXTO | 1 a 16 | 17 RAIZ DE TODO MAL?, 18 a 30, 31 “ATIRE A PRIMEIRA PEDRA”: E DEPOIS? | 32 |
+| FORA DO CONTEXTO | 1 a 16 | 17 RAIZ DE TODO MAL?, 18 a 30, 31 “ATIRE A PRIMEIRA PEDRA”: E DEPOIS? | 33 |
 | HISTÓRIAS DA BÍBLIA | 1 a 4 | 5 DAVI E GOLIAS, 6 a 19, 20 EMAÚS: O ESTRANHO NO CAMINHO | 21 |
 | ORANDO COM O VERBO | 1 a 5 | nenhum; fora da grade | parado |
 
@@ -49,7 +49,7 @@ Corrigido: suíte estava vermelha porque este painel passou do tamanho (o `--fim
 | Suíte de testes (roda à parte) | 8 a 11 min | 6 min e meio a 8 min |
 | **Linha inteira, do botão ao vídeo conferido** | 11,4 a 30 min; DORES 35: 15,5 a 21,5 | **10 min e 19 s** com a prévia já pronta (DORES 35, execução 52438467315); **cerca de 14 min** somando a prévia avulsa (3 min e 46 s) |
 
-**Revisão desta entrega (29/12, pedido do dono 28/12 23:59).** Defeitos meus, corrigidos e com teste: (1) a linha podia pular a prévia depois de trocar logo ou fonte; (2) "imagem não se repete" era só texto: agora `motores/travas.py` reprova, salvo motivo escrito em `repete`, nos vídeos novos; (3) nada impedia o logo antigo de voltar: `contracts/vnc_style_lock_v1.json` guarda a digital dos dois arquivos; (4) a busca desistia cedo de termo recusado; (5) o registro guardava a prévia antiga; (6) o encurtador de pausas da voz só existia na máquina do agente: agora `tools/vnc_pausas.py`, com saída idêntica às vozes aprovadas de DORES 32, DORES 35 e HISTÓRIAS 20. O vídeo do teste tem capa, som e legenda idênticos ao aprovado; o aprovado continua valendo. Falta ver: um episódio totalmente novo pelo caminho novo.
+**Revisão desta entrega (29/12, pedido do dono 28/12 23:59).** Defeitos meus, corrigidos e com teste: (1) a linha podia pular a prévia depois de trocar logo ou fonte; (2) "imagem não se repete" era só texto: agora `motores/travas.py` reprova, salvo motivo escrito em `repete`, nos vídeos novos; (3) nada impedia o logo antigo de voltar: `contracts/vnc_style_lock_v1.json` guarda a digital dos dois arquivos; (4) a busca desistia cedo de termo recusado; (5) o registro guardava a prévia antiga; (6) o encurtador de pausas da voz só existia na máquina do agente: agora `tools/vnc_pausas.py`, com saída idêntica às vozes aprovadas de DORES 32, DORES 35 e HISTÓRIAS 20. O vídeo do teste tem capa, som e legenda idênticos ao aprovado; o aprovado continua valendo. Episódio novo pelo caminho novo: FORA 32, em 29/12, do tema ao vídeo em cerca de 1 h, com duas montagens (15 min e 21 s; 11 min e 43 s).
 **Segunda revisão (29/12, 06:16).** Corrigido, com teste: (1) o registro do DORES 35 apontava para a execução antiga (52379941985, logo antigo); "guardar" de novo mandaria o vídeo errado ao Drive. Agora aponta para 52402242174 e `guardar` recusa registro trocado; Drive conferido, o arquivo lá é o certo; (2) retirado na terceira revisão; (3) `vnc_postar.py ensaio --em` quebrava com hora sem fuso; (4) voz longa: a linha já parava, agora diz o comando. Drive: os 48 do estoque e os 4 já postados no visual novo, um arquivo de cada, sem duplicata.
 **Terceira revisão (29/12, 06:39).** A mudança (2) acima foi erro meu: era desnecessária (`obra_unica` já reprova a mesma pintura com dois nomes) e faria a trava reprovar todo FORA novo. Desfeita antes de qualquer produção; teste novo passa os planos reais dos três motores pela trava. Os 48 vídeos do estoque no Drive têm o mesmo tamanho do arquivo hospedado ou da cópia conferida; os 17 da grade conferem por sha e legenda.
 O que ainda pesa: desenhar os quadros (4 a 5 min; só cai dividindo entre máquinas, não feito) e refazer vídeo por defeito visto só no fim (ordem nova em docs/09). O Commons ainda recusa alguns termos: a busca avisa quais.
