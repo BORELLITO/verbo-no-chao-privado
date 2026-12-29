@@ -331,7 +331,7 @@
      "e": "caneta",
      "forma": "circulo",
      "alvo": "z2",
-     "em": "S01:rico+0.02",
+     "em": "S01:rico-0.22",
      "dur": 0.32,
      "estacao": "Z",
      "sai": "S02-0.1"
@@ -373,7 +373,7 @@
      "id": "b2",
      "texto": "É RICO?",
      "y": 994,
-     "em": "S02:quem+0.05",
+     "em": "S02:quem-0.33",
      "rot": 1.2,
      "fs": 96,
      "de": "esq",
@@ -383,7 +383,7 @@
      "e": "caneta",
      "forma": "risco",
      "alvo": "b2",
-     "em": "S02:rico+0.06",
+     "em": "S02:rico-0.30",
      "dur": 0.32,
      "sai": "S03-0.1"
     }
