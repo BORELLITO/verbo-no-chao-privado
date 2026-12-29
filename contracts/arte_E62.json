@@ -333,7 +333,7 @@
      "id": "a4",
      "texto": "ONDE?",
      "y": 979,
-     "em": "S01:tortas-0.1",
+     "em": "S01:tortas-0.29",
      "rot": -1.2,
      "fs": 96,
      "cor": "laranja",
@@ -344,8 +344,8 @@
      "e": "caneta",
      "forma": "circulo",
      "alvo": "a4",
-     "em": "S01:tortas+0.3",
-     "dur": 0.35
+     "em": "S01:tortas+0.06",
+     "dur": 0.32
     }
    ]
   },
@@ -507,8 +507,8 @@
      "e": "caneta",
      "forma": "sublinhado",
      "alvo": "d2",
-     "em": "S04:louvando+0.2",
-     "dur": 0.4
+     "em": "S04:louvando+0.05",
+     "dur": 0.32
     }
    ]
   },
@@ -570,8 +570,8 @@
      "e": "caneta",
      "forma": "sublinhado",
      "alvo": "e2",
-     "em": "S05:reto",
-     "dur": 0.4
+     "em": "S05:reto-0.15",
+     "dur": 0.32
     }
    ]
   },
@@ -668,7 +668,7 @@
      "texto": "VIROU BEM",
      "y": 950,
      "fs": 118,
-     "em": "S07:bem-0.35",
+     "em": "S07:bem-0.58",
      "rot": 1.4,
      "de": "esq",
      "som": 1.6,
@@ -678,8 +678,8 @@
      "e": "caneta",
      "forma": "circulo",
      "alvo": "g2",
-     "em": "S07:bem+0.1",
-     "dur": 0.4
+     "em": "S07:bem-0.23",
+     "dur": 0.32
     }
    ]
   },
@@ -880,8 +880,8 @@
      "e": "caneta",
      "forma": "circulo",
      "alvo": "k2",
-     "em": "S11:deus-0.1",
-     "dur": 0.4
+     "em": "S11:deus-0.67",
+     "dur": 0.32
     }
    ]
   },
