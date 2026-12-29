@@ -402,14 +402,14 @@
      "e": "caneta",
      "forma": "risco",
      "alvo": "b1",
-     "em": "S02:quiser-0.2",
+     "em": "S02:quiser-0.25",
      "dur": 0.3
     },
     {
      "e": "caneta",
      "forma": "risco",
      "alvo": "b2",
-     "em": "S02:quiser+0.05",
+     "em": "S02:quiser-0.25",
      "dur": 0.3
     }
    ]
@@ -537,8 +537,8 @@
      "e": "caneta",
      "forma": "sublinhado",
      "alvo": "d2",
-     "em": "S04:jejum",
-     "dur": 0.4
+     "em": "S04:jejum-0.18",
+     "dur": 0.32
     }
    ]
   },
@@ -579,7 +579,7 @@
      "texto": "EM PÃES",
      "y": 955,
      "fs": 120,
-     "em": "S05:pães-0.3",
+     "em": "S05:pães-0.34",
      "rot": 1.4,
      "de": "dir",
      "cor": "laranja",
@@ -824,8 +824,8 @@
      "e": "caneta",
      "forma": "circulo",
      "alvo": "j2",
-     "em": "S10:multidão-0.1",
-     "dur": 0.4
+     "em": "S10:multidão-0.12",
+     "dur": 0.32
     }
    ]
   },
@@ -872,7 +872,7 @@
      "texto": "ATALHO",
      "y": 660,
      "fs": 68,
-     "em": "S11:atalho-0.2",
+     "em": "S11:atalho-0.34",
      "rot": -1.4,
      "de": "dir",
      "x": 640
