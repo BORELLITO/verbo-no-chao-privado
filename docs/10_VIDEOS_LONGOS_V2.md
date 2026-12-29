@@ -1,6 +1,6 @@
 # 10 — HISTÓRIA NO CHÃO (vídeos longos): norma V2.0 adotada com registro de conflitos
 
-Data: 09/12/2026. Escopo: SÓ vídeos longos (quadro HISTÓRIA NO CHÃO). Os Shorts (DORES, FORA, HISTÓRIAS DA BÍBLIA) seguem docs/00, 01, 05 e 09.
+Data: 09/12/2026. Escopo: SÓ vídeos longos (quadro HISTÓRIA NO CHÃO). Os Shorts (DORES, FORA, ORANDO) seguem docs/00, 01, 02 e 09 sem mudança.
 Fonte: "VERBO NO CHÃO — MASTER PRODUCTION SYSTEM V2.0" (120 seções), enviada pelo dono em 09/12/2026. O texto integral está em `docs/MASTER_PRODUCTION_SYSTEM_V2_0.md` no repo BORELLITO/historia-no-chao-render (main) ; resumo no projeto Claude (`claude/MASTER_V2_RESUMO_OPERACIONAL_20261209.txt`). Regras universais atuais: `docs/11_REGRAS_UNIVERSAIS_VIDEOS_LONGOS.md`. Este arquivo NÃO duplica a spec: só diz o que vale, o que prevalece e o que está implementado.
 
 ## 1. Hierarquia (V2.0 seção 05) aplicada
@@ -35,7 +35,7 @@ A engenharia (código, docs, testes, memória): autônoma. B produção (candida
 | Hierarquia e conflitos | IMPLEMENTADO (este doc) | docs/10 |
 | Ledger de direitos por obra | IMPLEMENTADO; qa_longo --ledger bloqueia chapa sem ledger | voz/candidatas.py, voz/qa_longo.py |
 | Veto de imagem repetida | IMPLEMENTADO e TESTADO (3 testes unitários; rodado nos shots do EP1: acusa 20 repetições legadas, o que valida o detector) | render: voz/qa_longo.py (exit 6 = não renderizar) |
-| Mapa de obras do EP2 (obra→cena→versículo) | IMPLEMENTADO e com gate: `voz/qa_mapa_obras.py` + workflow `hnc-qa-longo.yml` (CI verde); mapa em hnc/ep02_obras.json: 45 obras utilizáveis (as 2 com nudez e as fotos P&B ficaram fora) | render: hnc/ep02_obras.json |
+| Mapa de obras do EP2 (obra→cena→versículo) | IMPLEMENTADO e com gate: `voz/qa_mapa_obras.py` + workflow `hnc-qa-longo.yml` (CI verde); mapa em hnc/ep02_obras.json: 53 obras utilizáveis (+2 com nudez pendente) | render: hnc/ep02_obras.json |
 | QA de rosto em tamanho cheio | MANUAL (olho) | sem detector automático |
 | Glossário de pronúncia | IMPLEMENTADO como arquivo (9 nomes do EP2), pronúncia NÃO VERIFICADA (falta o dono ouvir) | render: hnc/glossario_pronuncia.json |
 | Mapa temporal da narração | PARCIAL (alinhamento por palavra existe no motor) | docs EP1 |
@@ -43,7 +43,7 @@ A engenharia (código, docs, testes, memória): autônoma. B produção (candida
 | Validação pós-merge | N/A (sem PR) | — |
 
 ## 6. Lacunas que mais pesam (ordem)
-1. Volume: 53 obras utilizáveis (média ~17 s por obra); cenas 1, 2, 5 e 9 pobres de arte; RESOLVIDO pelo dono em 09/12: as 2 obras com nudez ficam fora e fotos P&B não entram (mapa: 45 obras; docs/11).
+1. Volume: 53 obras utilizáveis (média ~17 s por obra); cenas 1, 2, 5 e 9 pobres de arte; decisão do dono pendente: nudez (2 obras) e proporção de fotos P&B.
 2. Checagem automática de repetição no plano (evita regressão do veto).
 3. Glossário de pronúncia e mapa obra→cena→versículo.
 
@@ -56,7 +56,7 @@ A engenharia (código, docs, testes, memória): autônoma. B produção (candida
 | 70 | referência -16 a -14 LUFS, true peak -1 dBTP | mix medido ~-17,7 LUFS (narração) | medir no final e decidir com o dono; spec diz adaptar |
 | 104 | preservar SRT/VTT | legenda é queimada no vídeo; sem SRT | gerar SRT do alinhamento por palavra no fim |
 | 66 | validar a saída efetiva do TTS | glossário existe, pronúncia NÃO VERIFICADA | dono ouve os 9 nomes |
-| 44 | evitar sépia permanente | gravuras sépia dominam | alternar com pinturas e fotos COLORIDAS e cartões (foto P&B vetada, docs/11); avaliar na folha |
+| 44 | evitar sépia permanente | gravuras sépia dominam | alternar com fotos P&B/coloridas e cartões; avaliar na folha |
 | 91, 100 | aprovações vinculadas a versão/hash; invalidar aprovação obsoleta | manual | registrar hash do vídeo aprovado em docs/01 |
 | 116 | teste de sessão independente | NÃO EXECUTADO | a próxima sessão nova roda vnc_inicio.py e retoma só pelos docs |
 

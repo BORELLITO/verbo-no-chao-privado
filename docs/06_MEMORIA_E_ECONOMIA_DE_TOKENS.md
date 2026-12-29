@@ -4,18 +4,18 @@
 | Tipo | Local | Observação |
 |---|---|---|
 | Código, gates, contratos, episódios, estado vigente, fluxo, travas | este repositório (`main`) | versionado, auditável, público: sem segredo |
-| Estado e regras para o Claude no chat | `docs/00`, `01`, `05`, `09`, `17` a `23` + ponteiro `CLAUDE.md` | ler 00 e 01 primeiro |
+| Estado e regras para o Claude no chat | `docs/00…07` (aqui) + ponteiro `CLAUDE.md` | ler 00 e 01 primeiro |
 | Memória pessoal do projeto no claude.ai (preferências e histórico de decisões do dono) | memória do Projeto, pasta `/projects/<id>/` | compacta, em português; NÃO vai para o git (contém detalhes pessoais) |
-| Docs longos do projeto Claude (cerca de 130 arquivos) | projeto "VERBO NO CHÃO" | busca por RAG; ver `INDICE_DOCS_PROJETO.md` |
+| Docs longos do projeto Claude (110 arquivos) | projeto "VERBO NO CHÃO" | busca por RAG; ver `INDICE_DOCS_PROJETO.md` |
 | Segredos | cofre do GitHub | nunca em arquivo |
 | Mídia final | Drive (ESTOQUE/POSTADOS) e Cloudinary | nunca no git |
-| Caixa "Project instructions" do claude.ai | cópia fiel em `docs/17` | mudou regra: atualizar o 17 e trocar a caixa com o ok do dono |
+| Caixa "Project instructions" do claude.ai | só o dono edita | texto sugerido em `07_AUDITORIA_20261207.md` |
 
 ## Achados de consumo de tokens (07/12)
 1. O estado vigente estava 12 dias defasado (25/11): cada sessão relia vários docs para reconstruir o presente. Corrigido com `01_ESTADO_ATUAL.md`.
 2. Memória do projeto crescia como diário (16 KB + 15 KB), lida em toda tarefa. Compactada em regras estáveis; o histórico detalhado ficou em snapshot no projeto.
 3. 60+ docs de QA/roteiro do vídeo longo (QA_ATIVOS_HNC partes 2–25, roteiros V1–V4g) poluem a busca do projeto. São histórico; não ler.
-4. Vários passos caros foram refeitos por falta de checklist (voz regenerada 4×; build abortado por tipografia). Checklist agora em `09`.
+4. Vários passos caros foram refeitos por falta de checklist (voz regenerada 4×; build abortado por tipografia). Checklist agora em `02`.
 5. `list_triggers` devolve prompts inteiros de outros projetos: não listar; o relatório diário e as tarefas de imóveis não são deste projeto.
 
 ## Regras de economia
