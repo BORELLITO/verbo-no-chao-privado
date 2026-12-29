@@ -348,13 +348,14 @@
      "e": "tira",
      "id": "b1",
      "texto": "AJOELHADO?",
-     "y": 950,
-     "fs": 118,
+     "y": 955,
+     "fs": 106,
      "em": "S02:ajoelhado-0.3",
      "rot": 1.4,
      "de": "esq",
      "som": 1.5,
-     "cor": "laranja"
+     "cor": "laranja",
+     "x": 40
     }
    ]
   },
@@ -500,7 +501,7 @@
      {
       "em": "S05-1.6",
       "x": 330,
-      "y": 860,
+      "y": 727,
       "z": 1.45,
       "dur": 0.1
      },
@@ -660,7 +661,7 @@
      {
       "em": "S08:porta-0.3",
       "x": 400,
-      "y": 800,
+      "y": 734,
       "z": 1.42,
       "dur": 2.6
      }
@@ -804,13 +805,14 @@
      "e": "tira",
      "id": "k2",
      "texto": "VEM DE DEUS",
-     "y": 975,
-     "fs": 104,
+     "y": 985,
+     "fs": 98,
      "em": "S11:vem-0.1",
      "rot": -1.3,
      "de": "dir",
      "som": 1.4,
-     "cor": "laranja"
+     "cor": "laranja",
+     "x": 50
     },
     {
      "e": "caneta",
