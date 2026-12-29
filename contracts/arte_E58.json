@@ -680,7 +680,7 @@
      "texto": "CORRUPÇÃO",
      "y": 972,
      "fs": 108,
-     "em": "S07:corrupção-0.35",
+     "em": "S07:corrupção-0.36",
      "rot": -1.3,
      "de": "baixo",
      "cor": "laranja",
@@ -724,8 +724,8 @@
      "e": "caneta",
      "forma": "sublinhado",
      "alvo": "h2",
-     "em": "S08:eterna",
-     "dur": 0.45
+     "em": "S08:eterna-0.12",
+     "dur": 0.32
     }
    ]
   },
@@ -771,7 +771,7 @@
      "texto": "LEMBRE DE JÓ",
      "y": 980,
      "fs": 96,
-     "em": "S09:lembre+0.1",
+     "em": "S09:lembre-0.28",
      "rot": -1.2,
      "de": "dir",
      "cor": "laranja"
@@ -846,7 +846,7 @@
      "texto": "SEMENTE",
      "y": 962,
      "fs": 118,
-     "em": "S11:semente-0.2",
+     "em": "S11:semente-0.39",
      "rot": 1.3,
      "de": "dir",
      "som": 1.4,
@@ -857,8 +857,8 @@
      "e": "caneta",
      "forma": "circulo",
      "alvo": "k2",
-     "em": "S11:semente+0.3",
-     "dur": 0.4
+     "em": "S11:semente-0.04",
+     "dur": 0.32
     }
    ]
   },
