@@ -10,15 +10,15 @@
   "objeto_simbolo": "o que está nas mãos: moedas no começo, pão, livro e a mão que cuida",
   "abertura": "a câmera cai do mural sobre as mãos nas moedas; perto de 2 s o fio leva ao rosto de uma idosa que olha para quem assiste",
   "transicao": "fio vermelho de foto em foto, em volta: rico, palavra, mordomo, pão, noite, cuidado",
-  "virada": "o fio volta à idosa do começo: OU SÓ PARA RICO? cai e entra O QUE DEUS CONFIOU?; o mural inteiro aparece ligado"
+  "virada": "o fio termina na avó que vela o neto: a tira cai, entra O QUE DEUS CONFIOU? e o mural inteiro aparece ligado, com a pergunta do rico pequena no canto"
  },
  "estacoes": {
   "A": [
-   1,
+   0,
    0
   ],
   "Z": [
-   0,
+   1,
    0
   ],
   "B": [
@@ -26,44 +26,41 @@
    0
   ],
   "C": [
-   1,
+   2,
    1
   ],
   "D": [
-   0,
+   1,
    1
   ],
   "E": [
    0,
-   2
+   1
   ],
   "F": [
    0,
-   3
+   2
   ],
   "G": [
    1,
-   3
+   2
   ],
   "H": [
-   1,
+   2,
    2
   ],
   "I": [
    2,
-   2
+   3
   ],
   "J": [
-   2,
+   1,
    3
   ],
   "K": [
-   2,
-   1
+   0,
+   3
   ]
- },
- "repete": {
-  "E84-voce": "a pergunta do começo volta para a mesma pessoa, agora respondida"
  },
  "capa": {
   "top": "E84-moedas"
@@ -328,8 +325,7 @@
      "de": "esq",
      "estacao": "Z",
      "dx": -14,
-     "cor": "laranja",
-     "sai": "S12+0.25"
+     "cor": "laranja"
     },
     {
      "e": "caneta",
@@ -821,18 +817,19 @@
      "rot": 1.2,
      "fs": 90,
      "de": "esq",
-     "cor": "laranja"
+     "cor": "laranja",
+     "sai": "S12+0.15"
     }
    ]
   },
   "S12": {
-   "estacao": "Z",
+   "estacao": "K",
    "camera": {
     "zoom": [
-     1.0,
-     1.05
+     1.05,
+     1.12
     ],
-    "giro": -0.8,
+    "giro": 1,
     "geral": {
      "em": "S12@fim-1.5",
      "tira": "l1"
@@ -844,14 +841,13 @@
      "id": "l1",
      "texto": "O QUE DEUS CONFIOU?",
      "y": 1004,
-     "em": "S12:confiou-0.1",
+     "em": "S12:confiou-0.15",
      "rot": 1.2,
      "fs": 60,
      "de": "esq",
-     "dx": -14,
-     "estacao": "Z",
      "cor": "laranja",
-     "som": 1.6
+     "som": 1.6,
+     "dx": -14
     },
     {
      "e": "caneta",
@@ -859,7 +855,6 @@
      "alvo": "l1",
      "em": "S12:mãos",
      "dur": 0.32,
-     "estacao": "Z",
      "sai": "S12@fim-1.6"
     }
    ]
