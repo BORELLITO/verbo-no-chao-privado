@@ -44,6 +44,12 @@ def motores():
     return r
 
 
+def suite():
+    """(run, resultado) da ultima suite completa que terminou no main; None sem internet ou sem gh."""
+    r = sh("gh", "api", "repos/{owner}/{repo}/actions/workflows/vnc-tests.yml/runs?branch=main&status=completed&per_page=15", "--jq", '[.workflow_runs[]|select(.conclusion!="cancelled")][0]|"\\(.id) \\(.conclusion)"')
+    return tuple(r.split()[:2]) if r and len(r.split()) == 2 and r.split()[0].isdigit() else None
+
+
 def fim():
     prob, e = [], eps()[-1]
     arm, linha = armados()
@@ -51,6 +57,8 @@ def fim():
     doc = (ROOT / "docs/01_ESTADO_ATUAL.md").read_text(encoding="utf8")
     if e["titulo"] not in doc: prob.append(f"docs/01 nao cita o ultimo episodio ({e['quadro']} {e['numero']} {e['titulo']})")
     prob += motores()
+    if len(doc.encode()) >= 12000: prob.append("docs/01 passou de 12 KB: arquivar o que ja passou em docs/arquivo/ (a suite reprova)")
+    if (v := suite()) and v[1] == "failure": print("FIM_AVISO a ultima suite completa no GitHub REPROVOU (run", v[0] + "): ler o motivo; se ja corrigiu, esperar a proxima ficar verde")
     if sh("git", "status", "--porcelain"): prob.append("ha mudancas nao commitadas")
     if sh("git", "log", "@{u}..", "--oneline"): prob.append("ha commits nao enviados (push)")
     for p in prob: print("FIM_PENDENTE", p)

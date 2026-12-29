@@ -38,7 +38,16 @@ Base comum: `motores/nucleo` v13. Código, instruções e memória: `motores/`. 
 5. Só anotado, porque muda imagem ou som: cor do vídeo sem etiqueta (BT.601; o celular pode mostrar os escuros um pouco diferentes); som em mono; cartão final com cerca de 7 s.
 
 ## 5. Auditoria e velocidade (28/12 20:56, pedido do dono)
-AUDITORIA_AQUI
+Resultado: os 3 motores íntegros (selos, identidade, planos e suíte). Nada mudou na imagem, no som, na legenda ou na capa: DORES 35 remontado (execução 52418837510) tem capa, áudio e legenda idênticos bit a bit ao aprovado; o vídeo difere só no ruído da compressão.
+Corrigido: suíte estava vermelha porque este painel passou do tamanho (o `--fim` não avisava; agora avisa); versão do motor DORES e situação do DORES 32 a 35 vencidas neste painel; docs 09, 20, 21, README e INSTRUCOES do DORES em dia.
+| Onde o tempo ia | Antes (28/12) | Agora (medido) |
+|---|---|---|
+| Busca de pinturas (Commons ocupado travava a fila) | média 8 min, até 14 | menos de 3 min numa busca de 10 temas |
+| Prévia do DORES (recortes refeitos 3 vezes; modelo baixado sempre) | 3 a 6 min | 3 min na primeira, 2 min nas seguintes |
+| Prévia repetida pela linha | 1,5 a 6 min | não roda se a avulsa passou sem avisos |
+| Montagem | 7,5 a 16 min | 8 min e 45 s no DORES 35 (antes 10 min e 38 s no mesmo vídeo) |
+| Suíte de testes | 8 a 11 min | 6 min e meio |
+O que ainda pesa: desenhar os quadros (4 a 5 min; só cai dividindo entre máquinas, não feito) e refazer vídeo por defeito visto só no fim (ordem nova em docs/09). O Commons ainda recusa alguns termos: a busca avisa quais.
 
 ## 6. Parado, sem urgência
 - HISTÓRIA NO CHÃO EP02 (Davi e Golias, longo): piloto das cenas 1 e 2 entregue em 21/12, não aprovado (docs/10 e 11).
