@@ -46,7 +46,7 @@ Corrigido: suíte estava vermelha porque este painel passou do tamanho (o `--fim
 | Prévia do DORES (recortes refeitos 3 vezes; modelo baixado sempre) | 3 a 6 min | 3 min na primeira, 2 min nas seguintes |
 | Prévia repetida pela linha | 1,5 a 6 min | não roda se a avulsa passou sem avisos |
 | Montagem | 7,5 a 16 min | 8 min e 45 s no DORES 35 (antes 10 min e 38 s no mesmo vídeo) |
-| Suíte de testes | 8 a 11 min | 6 min e meio |
+| Suíte de testes (roda à parte) | 8 a 11 min | 6 min e meio a 8 min |
 O que ainda pesa: desenhar os quadros (4 a 5 min; só cai dividindo entre máquinas, não feito) e refazer vídeo por defeito visto só no fim (ordem nova em docs/09). O Commons ainda recusa alguns termos: a busca avisa quais.
 
 ## 6. Parado, sem urgência
