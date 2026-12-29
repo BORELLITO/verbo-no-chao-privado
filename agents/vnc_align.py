@@ -216,11 +216,16 @@ def refine_trailing(words, samples, sr, duration):
     return words, {"trailing_measured": n, "voiced_spans": [[round(x, 3), round(y, 3)] for x, y in spans]}
 
 
+def _frase_nova(words, i, a):
+    """Primeira palavra de uma frase, marcada no restinho de som da frase anterior: a fala dela so comeca depois da pausa (FORA 23, 29/12/2026: "Mateus" acendia 0,6 s antes da voz)."""
+    w = words[i]; return i > 0 and words[i - 1]["text"][-1] in ".:;?!" and w["text"][-1] not in ".,:;?!" and w["end"] - a >= .6 * (w["end"] - w["start"])
+
+
 def tirar_do_silencio(words, samples, sr, duration, minimo=.35):
     """Palavra que o ASR (ou a interpolacao) comecou dentro de uma pausa vai para onde a voz realmente volta, medido na energia. Sem isso a legenda entra antes da fala (HISTORIAS 5: ate 1,5 s)."""
     sp = voiced_spans(samples, sr, 0, duration); n = 0
     for v, a, b in ((x[0], x[1], y[0]) for x, y in zip(sp, sp[1:]) if y[0] - x[1] >= minimo):
-        dentro = [i for i, w in enumerate(words) if w.get("start") is not None and (a - .05 <= w["start"] < b - .05 or (a - .15 <= w["start"] < a and w["end"] >= b - .05))]   # ou a palavra "atravessa" a pausa inteira
+        dentro = [i for i, w in enumerate(words) if w.get("start") is not None and (a - .05 <= w["start"] < b - .05 or (a - .15 <= w["start"] < a and (w["end"] >= b - .05 or _frase_nova(words, i, a))))]   # ou a palavra "atravessa" a pausa inteira, ou abre a frase seguinte
         if not dentro: continue
         i = dentro[0]   # ultima palavra da frase marcada tarde: se o som logo antes da pausa nao e de nenhuma palavra, ele e dela (FORA 21: "cre?" acendia 0,8 s depois de falada)
         if i and words[i - 1].get("end") is not None and words[i - 1]["end"] <= v + .05 and words[i - 1]["start"] < v - .05 and a - v >= .08 and words[i]["start"] <= a + .3 and words[i]["text"][-1] in ".,:;?!":

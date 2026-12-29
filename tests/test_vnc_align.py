@@ -104,6 +104,15 @@ class TirarDoSilencio(unittest.TestCase):   # HISTORIAS 5, 24/12/2026: "Davi" en
 
 
 
+    def test_primeira_palavra_da_frase_espera_a_voz_voltar(self):   # FORA 23, 29/12/2026: "Mateus" acendia 0,6 s antes
+        from agents import vnc_align as A
+        sr = 16000; s = [.2] * int(.9 * sr) + [0.0] * int(.5 * sr) + [.2] * sr   # carga. 0,5-0,87 | pausa 0,9-1,4 | Mateus 1,4
+        w = [{"text": "carga.", "start": .5, "end": .8}, {"text": "Mateus", "start": .82, "end": 1.27}, {"text": "dezenove,", "start": 1.8, "end": 2.3}]
+        r, m = A.tirar_do_silencio(w, s, sr, 2.4); self.assertAlmostEqual(r[1]["start"], 1.4, delta=.03); self.assertEqual((r[0]["start"], r[2]["start"]), (.5, 1.8))
+        w = [{"text": "na", "start": .5, "end": .8}, {"text": "carga", "start": .82, "end": 1.27}, {"text": "e", "start": 1.4, "end": 1.6}]
+        self.assertEqual(A.tirar_do_silencio(w, s, sr, 2.4)[0][1]["start"], .82)   # no meio da frase nao mexe
+
+
 class NumeroPorExtenso(unittest.TestCase):
     def test_algarismo_ouvido_vira_as_palavras_do_roteiro(self):
         from agents import vnc_align as A
