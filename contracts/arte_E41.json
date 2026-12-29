@@ -459,7 +459,7 @@
      "texto": "MEDO",
      "y": 912,
      "fs": 160,
-     "em": "S05:medo-0.3",
+     "em": "S05:medo-0.51",
      "rot": -2.0,
      "de": "esq",
      "som": 1.6,
@@ -518,8 +518,8 @@
      "e": "caneta",
      "forma": "sublinhado",
      "alvo": "d2",
-     "em": "S06:temas",
-     "dur": 0.45
+     "em": "S06:temas-0.09",
+     "dur": 0.32
     }
    ]
   },
@@ -560,7 +560,7 @@
      "texto": "OS BRAÇOS",
      "y": 640,
      "fs": 64,
-     "em": "S07:os-0.1",
+     "em": "S07:os-0.29",
      "rot": -1.4,
      "de": "dir",
      "x": 560
@@ -572,8 +572,8 @@
       "e1",
       "e2"
      ],
-     "em": "S07:braços",
-     "dur": 0.6
+     "em": "S07:braços-0.08",
+     "dur": 0.32
     }
    ]
   },
@@ -639,7 +639,7 @@
      "texto": "DO SENHOR",
      "y": 960,
      "fs": 116,
-     "em": "S08:vem+0.15",
+     "em": "S08:vem+0.09",
      "rot": -1.4,
      "de": "dir",
      "cor": "laranja"
@@ -648,8 +648,8 @@
      "e": "caneta",
      "forma": "circulo",
      "alvo": "f2",
-     "em": "S08:Senhor",
-     "dur": 0.6
+     "em": "S08:Senhor-0.20",
+     "dur": 0.32
     }
    ]
   },
@@ -763,8 +763,8 @@
      "e": "caneta",
      "forma": "risco",
      "alvo": "h2",
-     "em": "S10:salário+0.2",
-     "dur": 0.45
+     "em": "S10:salário-0.01",
+     "dur": 0.32
     }
    ]
   },
