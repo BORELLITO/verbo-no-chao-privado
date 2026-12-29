@@ -58,7 +58,7 @@ O que ainda pesa: desenhar os quadros (4 a 5 min; só cai dividindo entre máqui
 - HISTÓRIA NO CHÃO EP02 (Davi e Golias, longo): piloto das cenas 1 e 2 entregue em 21/12, não aprovado (docs/10 e 11).
 - Limpeza do GitHub: PR #4 (já está no main) e ramos antigos. Fechar e apagar exige ok do dono.
 - HISTÓRIAS 4: o canto do galo exige crédito na postagem (já nas legendas).
-- Diferenças antigas entre redes, só no ORANDO: Instagram sem o 4 e o 5; TikTok sem o 4.
+- Ordem conferida nas 4 redes em 29/12 (lista inteira de cada uma): DORES 1 a 18, FORA 1 a 16 e HISTÓRIAS 1 a 4 completos, sem repetição e em ordem crescente. Diferenças antigas, só no ORANDO (fora da grade): o 4 só está no YouTube (falta no TikTok, Instagram e Facebook); o 5 falta no Instagram; no Facebook, 1, 3 e 5 aparecem em posição diferente das outras redes.
 - As LEGENDAS DE POSTAGEM .txt no Drive dos vídeos da grade são a versão sem o convite: vale o texto de `vnc_postar.py ensaio`.
 - Ideia: a linha não tem modo "só o som"; trocar a música remonta tudo.
 
