@@ -290,8 +290,13 @@
     {
      "e": "foto",
      "obra": "E87-roda",
+<<<<<<< HEAD
      "x": 30,
      "y": 430,
+=======
+     "x": 26,
+     "y": 520,
+>>>>>>> ed7836f (FORA 33, 34 e 35 no desenho de cenas dos refeitos; trava da tira como segunda legenda)
      "w": 650,
      "rot": -1.2,
      "em": "S02-0.4",
@@ -301,25 +306,43 @@
      "e": "tira",
      "id": "b1",
      "texto": "A FILA",
+<<<<<<< HEAD
      "y": 500,
      "fs": 76,
      "em": "S02:dia+0.1",
      "rot": 1.5,
      "de": "dir",
      "x": 690
+=======
+     "y": 570,
+     "fs": 68,
+     "em": "S02:dia+0.1",
+     "rot": 1.5,
+     "de": "dir",
+     "x": 700
+>>>>>>> ed7836f (FORA 33, 34 e 35 no desenho de cenas dos refeitos; trava da tira como segunda legenda)
     },
     {
      "e": "tira",
      "id": "b2",
      "texto": "VIRA",
+<<<<<<< HEAD
      "y": 630,
      "fs": 112,
+=======
+     "y": 684,
+     "fs": 86,
+>>>>>>> ed7836f (FORA 33, 34 e 35 no desenho de cenas dos refeitos; trava da tira como segunda legenda)
      "em": "S02:vira-0.35",
      "rot": -1.4,
      "de": "dir",
      "som": 1.6,
      "cor": "laranja",
+<<<<<<< HEAD
      "x": 700
+=======
+     "x": 695
+>>>>>>> ed7836f (FORA 33, 34 e 35 no desenho de cenas dos refeitos; trava da tira como segunda legenda)
     }
    ]
   },
@@ -445,7 +468,7 @@
      "e": "foto",
      "obra": "E87-chama",
      "x": 30,
-     "y": 440,
+     "y": 520,
      "w": 1020,
      "rot": 0.8,
      "em": "S05-0.4",
@@ -455,7 +478,11 @@
      "e": "etiqueta",
      "texto": "MATEUS 20:1-16",
      "x": 90,
+<<<<<<< HEAD
      "y": 1030,
+=======
+     "y": 1040,
+>>>>>>> ed7836f (FORA 33, 34 e 35 no desenho de cenas dos refeitos; trava da tira como segunda legenda)
      "em": "S05:homens-0.2",
      "rot": -1.4,
      "z": 70
@@ -746,7 +773,11 @@
      "id": "k1",
      "texto": "TARDE",
      "y": 500,
+<<<<<<< HEAD
      "fs": 86,
+=======
+     "fs": 70,
+>>>>>>> ed7836f (FORA 33, 34 e 35 no desenho de cenas dos refeitos; trava da tira como segunda legenda)
      "em": "S11:tarde-0.3",
      "rot": 1.4,
      "de": "dir",
@@ -756,13 +787,22 @@
      "e": "tira",
      "id": "k2",
      "texto": "CEDO",
+<<<<<<< HEAD
      "y": 632,
      "fs": 100,
+=======
+     "y": 625,
+     "fs": 84,
+>>>>>>> ed7836f (FORA 33, 34 e 35 no desenho de cenas dos refeitos; trava da tira como segunda legenda)
      "em": "S11:cedo-0.3",
      "rot": -1.4,
      "de": "dir",
      "cor": "laranja",
+<<<<<<< HEAD
      "x": 700
+=======
+     "x": 695
+>>>>>>> ed7836f (FORA 33, 34 e 35 no desenho de cenas dos refeitos; trava da tira como segunda legenda)
     },
     {
      "e": "caneta",
