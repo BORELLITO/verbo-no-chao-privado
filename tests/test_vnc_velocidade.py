@@ -42,6 +42,9 @@ class Previa(unittest.TestCase):
             for d in ("episodes", "contracts", "data/linha"): shutil.copytree(R / d, r / d)
             (r / "data/linha/E83.json").unlink(); shutil.rmtree(r / "data/linha/previas", ignore_errors=True)
             self.assertEqual(L.modo("E83", r)[0], "completo"); L.previa_ok("E83", 7, r); self.assertEqual((L.modo("E83", r)[0], L.modo("E83", r, refazer=True)[0]), ("sem_previa",) * 2)
+            g = r / "data/linha/E83.json"; g.write_text(json.dumps({"episodio": "E83", "etapas": {"previa": {"ok": True, "run": "1", "quando": "antiga"}}}), encoding="utf8")
+            with mock.patch.dict(os.environ): os.environ.pop("GITHUB_OUTPUT", None); os.environ.pop("GITHUB_STEP_SUMMARY", None); L.registrar({"EPISODIO": "E83", "GITHUB_RUN_ID": "9", "MODO": "sem_previa", "MONTAGEM": "success", "CONFERENCIA": "success"}, r)
+            self.assertEqual((str(ler(g)["etapas"]["previa"]["run"]), ler(g)["etapas"]["montagem"]["run"]), ("7", "9")); g.unlink()   # vale a previa deste plano, nao a antiga
             f = r / "episodes/E83.json"; e = ler(f); e["audio_sha256"] = "outra voz"; f.write_text(json.dumps(e), encoding="utf8"); self.assertEqual(L.modo("E83", r)[0], "sem_previa")   # a voz nao entra na previa
             f = r / "contracts/arte_E83.json"; p = ler(f); p["cenas"]["S02"]["gama"] = 9; f.write_text(json.dumps(p), encoding="utf8"); self.assertEqual(L.modo("E83", r)[0], "completo")
 

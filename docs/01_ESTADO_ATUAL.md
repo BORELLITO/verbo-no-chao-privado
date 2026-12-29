@@ -1,4 +1,4 @@
-# ESTADO ATUAL — 28/12/2026 (painel único; só o que vale agora. O que passou, por inteiro: docs/arquivo/ESTADO_HISTORICO_ATE_20261228.md)
+# ESTADO ATUAL — 29/12/2026 (painel único; só o que vale agora. O que passou, por inteiro: docs/arquivo/ESTADO_HISTORICO_ATE_20261228.md)
 
 ## 1. Em uma olhada
 | Parte | Situação |
@@ -47,6 +47,9 @@ Corrigido: suíte estava vermelha porque este painel passou do tamanho (o `--fim
 | Prévia repetida pela linha | 1,5 a 6 min | não roda se a avulsa passou sem avisos |
 | Montagem | 7,5 a 16 min | 8 min e 45 s no DORES 35 (antes 10 min e 38 s no mesmo vídeo) |
 | Suíte de testes (roda à parte) | 8 a 11 min | 6 min e meio a 8 min |
+| **Linha inteira, do botão ao vídeo conferido** | 11,4 a 30 min; DORES 35: 15,5 a 21,5 | **10 min e 19 s** (DORES 35, execução 52438467315, com a prévia já pronta) |
+
+**Revisão desta entrega (29/12, pedido do dono 28/12 23:59).** Defeitos meus, corrigidos e com teste: (1) a linha podia pular a prévia depois de trocar logo ou fonte; (2) "imagem não se repete" era só texto: agora `motores/travas.py` reprova, salvo motivo escrito em `repete`, nos vídeos novos; (3) nada impedia o logo antigo de voltar: `contracts/vnc_style_lock_v1.json` guarda a digital dos dois arquivos; (4) a busca desistia cedo de termo recusado; (5) o registro guardava a prévia antiga; (6) o encurtador de pausas da voz só existia na máquina do agente: agora `tools/vnc_pausas.py`, com saída idêntica às vozes aprovadas de DORES 32, DORES 35 e HISTÓRIAS 20. O vídeo do teste tem capa, som e legenda idênticos ao aprovado; o aprovado continua valendo. Falta ver: um episódio totalmente novo pelo caminho novo.
 O que ainda pesa: desenhar os quadros (4 a 5 min; só cai dividindo entre máquinas, não feito) e refazer vídeo por defeito visto só no fim (ordem nova em docs/09). O Commons ainda recusa alguns termos: a busca avisa quais.
 
 ## 6. Parado, sem urgência

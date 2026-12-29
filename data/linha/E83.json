@@ -19,9 +19,9 @@
  "motivos": [],
  "tentativas": 0,
  "avisos_previa": 0,
- "modo": "sem_previa",
- "run_id": "52438467315",
- "pedido": null,
+ "modo": "completo",
+ "run_id": "52379941985",
+ "pedido": "384c155b7c",
  "impressao": {
   "roteiro": "c922942daf9c2db70fe4979e85010fb27e7b1595aa43adf49b691b36f11bbaa7",
   "voz": "48c576efeedb1c186b16cf5a5077c7f8222d6000276d9204b35291ac8f18b995",
@@ -29,9 +29,9 @@
   "capa": "4aee2e23c78b71c845efd2b43781d92f1abb7c0d92bbbdf754f5c12eca99c3cb"
  },
  "versoes": {
-  "nucleo": 13,
-  "dores_luz": 16,
-  "commit": "f6da51321c46"
+  "nucleo": 12,
+  "dores_luz": 14,
+  "commit": "014f9a76e5c6"
  },
  "etapas": {
   "previa": {
@@ -41,18 +41,18 @@
   },
   "montagem": {
    "ok": true,
-   "run": "52438467315",
-   "quando": "2026-12-29T03:17Z"
+   "run": "52402242174",
+   "quando": "2026-12-28T23:00Z"
   },
   "conferencia": {
    "ok": true,
-   "run": "52438467315",
-   "quando": "2026-12-29T03:17Z"
+   "run": "52402242174",
+   "quando": "2026-12-28T23:00Z"
   }
  },
- "quando": "2026-12-29T03:17Z",
- "dono_aprovou": false,
- "drive": null,
+ "quando": "2026-12-28T20:54Z",
+ "dono_aprovou": true,
+ "drive": "pedido",
  "historico": [
   {
    "estado": "PRONTO_PARA_ASSISTIR",
@@ -85,12 +85,6 @@
    "motivos": [
     "logo antigo; trocado pelo logo novo com ok do dono (28/12/2026 20:10)"
    ]
-  },
-  {
-   "estado": "PRONTO_PARA_ASSISTIR",
-   "run_id": "52379941985",
-   "quando": "2026-12-28T20:54Z",
-   "motivos": []
   }
  ]
 }

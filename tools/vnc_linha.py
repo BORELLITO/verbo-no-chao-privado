@@ -209,7 +209,7 @@ def registrar(env=os.environ, root=R, agora=None):
     ep, md = env["EPISODIO"], env.get("MODO") or "completo"; res = {k: env.get(k, "") for k in ("PREVIA", "MONTAGEM", "CONFERENCIA", "CAPA")}; av = int(env.get("AVISOS") or 0); mot = []; ant = registro(ep, root); et = {k: dict(v) for k, v in (ant.get("etapas") or {}).items()}
     q = (agora or datetime.datetime.now(datetime.timezone.utc)).strftime("%Y-%m-%dT%H:%MZ"); run = env["GITHUB_RUN_ID"]; imp = impressao(ep, root)
     if md == "completo": et = {"previa": {"ok": res["PREVIA"] == "success" and av == 0, "run": run, "quando": q}}
-    if md == "sem_previa" and not (et.get("previa") or {}).get("ok") and previa_vale(ep, root): pv = ler(root / f"data/linha/previas/{ep}.json"); et["previa"] = {"ok": True, "run": pv["run"], "quando": pv["quando"]}   # a previa avulsa conta
+    if md == "sem_previa" and previa_vale(ep, root): pv = ler(root / f"data/linha/previas/{ep}.json"); et["previa"] = {"ok": True, "run": pv["run"], "quando": pv["quando"]}   # a previa avulsa conta
     if md in ("completo", "sem_previa"): et["montagem"] = {"ok": res["MONTAGEM"] == "success", "run": run, "quando": q}
     if "cancelled" in res.values(): est = "INTERROMPIDA"; mot.append("a execucao foi interrompida: rodar de novo continua do ultimo ponto valido")
     elif md == "completo" and res["PREVIA"] != "success": est = "PAROU_NA_PREVIA"; mot.append("a previa falhou: ler o log")
