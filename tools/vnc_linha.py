@@ -45,10 +45,10 @@ def versoes(ep, root=R):
 
 
 def conteudo_previa(ep, root=R):
-    """Tudo que a previa desenha: plano, falas, capa e codigo dos motores. A voz nao entra: a previa usa tempo estimado pelo texto."""
+    """Tudo que a previa desenha: plano, falas, capa, logo, letras e codigo dos motores. A voz nao entra: a previa usa tempo estimado pelo texto."""
     from motores import travas as T
     e, p = (ler(f) if f.exists() else {} for f in (root / f"episodes/{ep}.json", root / f"contracts/arte_{ep}.json")); tp = root / f"contracts/tempos_{ep}.json"
-    return hashlib.sha256(json.dumps([p, [[s.get("id"), s.get("text")] for s in e.get("scenes", [])], {k: v for k, v in e.items() if k in SO_CAPA_EP}, T.hash_de("nucleo"), T.hash_de(p["motor"]) if p.get("motor") else None, sha(tp) if tp.exists() else None], sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+    return hashlib.sha256(json.dumps([p, [[s.get("id"), s.get("text")] for s in e.get("scenes", [])], {k: v for k, v in e.items() if k in SO_CAPA_EP}, T.hash_de("nucleo"), T.hash_de(p["motor"]) if p.get("motor") else None, sha(tp) if tp.exists() else None, [sha(f) for f in (R / "assets/vnc_logo.png", R / "tools/vnc_motor_previa.py", *sorted(x for x in (R / "motores/nucleo").iterdir() if x.suffix in (".ttf", ".woff2")))]], sort_keys=True, ensure_ascii=False).encode()).hexdigest()
 
 
 def previa_ok(ep, run, root=R, agora=None):

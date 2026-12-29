@@ -2,7 +2,7 @@
 Defeito que motivou (24/12/2026): `capa_motor.y` do FORA estava no plano e a capa gravava 430 por cima.
 A lista e conferida contra o codigo em tests/test_motores_campos.py: campo listado que nenhum arquivo do motor le derruba o teste."""
 INFO = {"url", "lic", "fonte", "titulo", "autor", "pagina", "id_fonte", "sha256"}   # ficha de direitos da obra
-TOPO = {"episode", "motor", "quadro", "variacao", "obras", "cenas", "capa", "capa_motor"}
+TOPO = {"episode", "motor", "quadro", "variacao", "obras", "cenas", "capa", "capa_motor", "repete"}   # repete: motivo da imagem que volta (lido pela trava)
 _P = {"e", "em", "sai", "de", "x", "y", "rot", "z", "id", "estacao"}
 CAMPOS = {
     "fora_mesa": {

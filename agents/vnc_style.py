@@ -114,7 +114,9 @@ def load_lock():
 
 def check_constants(lock=None):
     lock = lock or load_lock()
-    return [] if json.loads(json.dumps(constants())) == lock["constants"] else ["style_lock: constantes do codigo diferem do lock aprovado"]
+    e = [] if json.loads(json.dumps(constants())) == lock["constants"] else ["style_lock: constantes do codigo diferem do lock aprovado"]
+    raiz = Path(__file__).resolve().parents[1]   # marca aprovada (dono, 28/12/2026): o arquivo do logo nao muda sem o ok dele
+    return e + [f"style_lock: {f} nao e o logo aprovado" for f, h in lock.get("logo_arquivos", {}).items() if not (raiz / f).exists() or hashlib.sha256((raiz / f).read_bytes()).hexdigest() != h]
 
 
 def check_final_ass(at, adur, T, lock=None):

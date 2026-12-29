@@ -58,6 +58,20 @@ class Busca(unittest.TestCase):
         self.assertEqual(r, {"a": ["a"], "b": ["b"], "depois": ["depois"], "nunca": []}); self.assertEqual(n["a"], 1); self.assertLessEqual(sum(sono), 120)
 
 
+class Regras(unittest.TestCase):
+    def test_imagem_repetida_no_video_pede_motivo(self):
+        from motores import travas as T
+        p = ler(R / "contracts/arte_E83.json"); self.assertEqual(T.imagem_repetida(p), []); p["episode"] = "E999"; self.assertEqual(T.imagem_repetida(p), [])
+        q = json.loads(json.dumps(p)); o = q["cenas"]["S04"]["obra"]; q["cenas"]["S09"]["obra"] = o; self.assertIn(o, T.imagem_repetida(q)[0]); q["repete"] = {o: "curto"}; self.assertTrue(T.imagem_repetida(q))
+        q["repete"] = {o: "a fala da S09 volta aos evangelistas citados antes"}; self.assertEqual(T.imagem_repetida(q), [])
+        c = json.loads(json.dumps(p)); c["montagem"] = "costas"; c["pessoa"] = {"obra": "X"}; self.assertIn("X", T.imagem_repetida(c)[0])   # foi o que o dono reprovou no DORES 35
+        for m, mt in T.MESMA_IMAGEM: self.assertTrue(T.imagem_repetida({"episode": "E999", "motor": m, "montagem": mt, "cenas": {"S01": {"obra": "A"}}}), mt)
+
+    def test_logo_trocado_reprova(self):
+        from agents import vnc_style as ST
+        l = ST.load_lock(); self.assertEqual(ST.check_constants(l), []); l = json.loads(json.dumps(l)); l["logo_arquivos"]["assets/vnc_logo.png"] = "0"; self.assertIn("logo", ST.check_constants(l)[0])
+
+
 class Fluxo(unittest.TestCase):
     def test_modelo_guardado_na_pasta_certa_e_nada_pesado_sem_uso(self):
         w = (R / ".github/workflows/vnc-arte.yml").read_text(encoding="utf8")

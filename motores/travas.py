@@ -151,9 +151,23 @@ def obra_unica(p, raiz=R.parent):
         f"obra repetida: {i} ja apareceu como {j} ({m}); trocar, ou registrar em contracts/vnc_obras_aceitas_v1.json se forem pinturas diferentes" for j, i, m in obras(p, Path(raiz))]
 
 
+MESMA_IMAGEM = {("dores_luz", "pintura"), ("dores_luz", "costas"), ("fora_mesa", "pintura")}   # montagens que mostram uma imagem o tempo todo, por natureza
+
+
+def imagem_repetida(p):
+    """Dono, 28/12/2026 15:36: a imagem nao se repete dentro do video sem motivo no contexto. Do 84 (id interno) em diante, repeticao so com `repete`: {obra: motivo}."""
+    if int(re.sub(r"\D", "", str(p.get("episode") or "0")) or 0) < 84: return []
+    n, pes = {}, (p.get("pessoa") or {}).get("obra"); mot = p.get("repete") or {}
+    for s, c in p.get("cenas", {}).items():
+        for o in {c.get("obra")} | {x.get("obra") for x in c.get("elementos", [])} - {None}: n.setdefault(o, []).append(s)
+    rep = {o: v for o, v in n.items() if o and len(v) > 1}
+    if (p.get("motor"), p.get("montagem")) in MESMA_IMAGEM: rep.setdefault(pes or next((o for o in n if o), "?"), ["o video todo"])
+    return [f"imagem repetida no video sem motivo: {o} ({', '.join(v)}); trocar a cena, ou escrever `repete`: {{\"{o}\": \"por que a fala pede\"}}" for o, v in rep.items() if len(str(mot.get(o) or "").split()) < 5]
+
+
 def completo(p):
     from motores.campos import ignorados
-    return validar(p) or ignorados(p) + cadastro(p) + comparar(p, anteriores(p)) + obra_unica(p)
+    return validar(p) or ignorados(p) + cadastro(p) + comparar(p, anteriores(p)) + obra_unica(p) + imagem_repetida(p)
 
 
 def _montagem(p, mt, est, todos, vai, ger):

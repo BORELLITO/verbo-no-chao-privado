@@ -29,6 +29,7 @@
 - **Som (dono, 27/12/2026):** trilha composta por vídeo, no estilo do quadro, e efeitos gravados: pasta `som/`. Do FORA 31, DORES 31 e HISTÓRIAS 16 em diante a pré-voz e a linha exigem `contracts/som_<EP>.json`. As faixas prontas (`tools/vnc_trilha.py`) ficam só para vídeo antigo refeito.
 - **Motor do quadro obrigatório:** plano sem motor, ou com motor de outro quadro, não monta (`travas exigir`, primeiro passo do workflow).
 - **Montagem sorteada nos três quadros (dono, 26/12/2026):** seis montagens por quadro, no mesmo estilo, nunca igual às 3 últimas (`tools/vnc_montagem.py`, `contracts/vnc_montagens_v1.json`, `vnc_montagens_dores_v1.json` e `vnc_montagens_historias_v1.json`). `travas exigir` barra plano sem montagem, repetida ou diferente da sorteada.
+- **Imagem não se repete no vídeo (dono, 28/12/2026):** obra em mais de uma cena, ou montagem que mostra uma imagem só (`pintura` no FORA e no DORES, `costas`), só passa com `repete`: {"obra": "por que a fala pede"} no plano (do 84, id interno, em diante).
 - **Contra montagem engessada:** compara movimento, passagem e ideias da `variacao` dentro do episódio e com os anteriores do mesmo quadro.
 - **Parâmetro que o motor não lê reprova** (`motores/campos.py`, 24/12/2026): erro de digitação ou ajuste sem efeito não passa em silêncio.
 - **Comparação só com o passado:** episódio novo nunca reprova um antigo aprovado.
