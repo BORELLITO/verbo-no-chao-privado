@@ -1,0 +1,953 @@
+{
+ "episode": "E60",
+ "motor": "fora_mesa",
+ "paleta": "musgo",
+ "quadro": "FORA DO CONTEXTO",
+ "versiculo": "Vigiai e orai, para que não entreis em tentação; o espírito, na verdade, está pronto, mas a carne é fraca.",
+ "frase_final": "VIGIAI E ORAI",
+ "variacao": {
+  "objeto_simbolo": "o vigia que cochila ao lado da lanterna: quem devia vigiar dorme; no fim, um velho desperto em oração",
+  "abertura": "Pedro apontando para si mesmo, com o título; perto de 2 s ele sai e entra um homem de mãos abertas, com E PONTO FINAL? circulado",
+  "transicao": "a camera encosta em Jesus e no vigia que cochila, e varre o mar ate a mao que socorre",
+  "virada": "o homem que dá de ombros cai; no lugar dele entra um velho em oração com VIGIAI E ORAI"
+ },
+ "estacoes": {
+  "A": [
+   2,
+   0
+  ],
+  "B": [
+   2,
+   1
+  ],
+  "C": [
+   1,
+   1
+  ],
+  "D": [
+   0,
+   1
+  ],
+  "E": [
+   0,
+   2
+  ],
+  "F": [
+   1,
+   2
+  ],
+  "G": [
+   2,
+   2
+  ],
+  "H": [
+   3,
+   2
+  ],
+  "I": [
+   4,
+   2
+  ],
+  "J": [
+   4,
+   1
+  ],
+  "K": [
+   3,
+   1
+  ]
+ },
+ "capa": {
+  "top": "E60-pedro"
+ },
+ "capa_motor": {
+  "x": 150,
+  "w": 780,
+  "y": 392,
+  "dx": [
+   0,
+   0,
+   0
+  ]
+ },
+ "obras": {
+  "E60-pedro": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/De_verloochening_van_Petrus%2C_RP-P-OB-102.795.jpg?width=3000",
+   "titulo": "A negação de Pedro (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.06,
+    0.1,
+    0.64,
+    0.68
+   ]
+  },
+  "E60-ombros": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Poor_Charley_and_the_Income_Tax_gatherer._%28BM_1896%2C1118.104%29.jpg?width=3000",
+   "titulo": "Homem de mãos abertas (caricatura)",
+   "autor": "autor inglês, 1798",
+   "lic": "Public domain",
+   "caixa": [
+    0.09,
+    0.27,
+    0.5,
+    0.71
+   ]
+  },
+  "E60-riso": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laughter_%28from_Heads_Representing_the_Various_Passions_of_the_Soul%3B_as_they_are_Expressed_in_the_Human_Countenance-_Drawn_by_that_Great_Master_Monsieur_Le_Brun%29_MET_DP854026.jpg?width=3000",
+   "titulo": "O riso (gravura)",
+   "autor": "segundo Charles Le Brun",
+   "lic": "CC0",
+   "caixa": [
+    0.25,
+    0.16,
+    0.8,
+    0.69
+   ]
+  },
+  "E60-ora": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oude_man_met_gevouwen_handen%2C_RP-P-OB-73.697.jpg?width=3000",
+   "titulo": "Velho de mãos postas (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.03,
+    0.1,
+    0.93,
+    0.8
+   ]
+  },
+  "E60-jesus": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christ_in_Gethsemane.jpg?width=3000",
+   "titulo": "Cristo no Getsêmani",
+   "autor": "Heinrich Hofmann",
+   "lic": "Public domain",
+   "caixa": [
+    0.12,
+    0.2,
+    0.9,
+    0.66
+   ]
+  },
+  "E60-sono": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christus_op_de_olijfberg%2C_RP-P-1904-3664.jpg?width=3000",
+   "titulo": "Cristo no monte das Oliveiras (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.03,
+    0.3,
+    0.97,
+    0.9
+   ]
+  },
+  "E60-negou": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Verloochening_van_Petrus%2C_RP-P-OB-36.723.jpg?width=3000",
+   "titulo": "A criada e Pedro (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.04,
+    0.03,
+    0.96,
+    0.66
+   ]
+  },
+  "E60-aviso": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Buste_van_een_biddende_man%2C_RP-P-OB-46.589.jpg?width=3000",
+   "titulo": "Homem em oração (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.03,
+    0.06,
+    0.97,
+    0.95
+   ]
+  },
+  "E60-ajuda": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christus_loopt_over_het_water_tijdens_een_storm_op_het_meer_van_Galilea%2C_RP-P-1896-A-19368-2133%28R%29.jpg?width=3000",
+   "titulo": "Cristo socorre Pedro no mar (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.2,
+    0.2,
+    0.9,
+    0.8
+   ]
+  },
+  "E60-choro": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Petrus_met_de_haan%2C_RP-P-OB-74.798.jpg?width=3000",
+   "titulo": "Pedro e o galo (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.06,
+    0.2,
+    0.82,
+    0.66
+   ]
+  },
+  "E60-chamado": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christus_geeft_de_sleutels_van_de_kerk_aan_Petrus%2C_RP-P-BI-6560.jpg?width=3000",
+   "titulo": "Cristo entrega as chaves a Pedro (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.2,
+    0.25,
+    0.98,
+    0.72
+   ]
+  },
+  "E60-cochilo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Westminster_watchman_guarding_the_people%27s_property_%28BM_1868%2C0808.6788%29.jpg?width=3000",
+   "titulo": "O vigia que cochila (caricatura)",
+   "autor": "Robert Dighton",
+   "lic": "Public domain",
+   "caixa": [
+    0.09,
+    0.01,
+    0.91,
+    0.42
+   ]
+  },
+  "E60-rocha": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oude_man_in_gebed_bij_een_rots%2C_RP-P-1933-445.jpg?width=3000",
+   "titulo": "Velho em oração junto a uma rocha (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.2,
+    0.24,
+    0.82,
+    0.62
+   ]
+  }
+ },
+ "cenas": {
+  "S01": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.1,
+     1.1
+    ],
+    "giro": 1,
+    "foco": [
+     {
+      "em": "S01",
+      "x": 540,
+      "y": 820,
+      "z": 1.0,
+      "dur": 0.75
+     },
+     {
+      "em": "S01:disse-0.3",
+      "x": 540,
+      "y": 820,
+      "z": 1.04,
+      "dur": 3.0
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E60-pedro",
+     "x": 150,
+     "y": 392,
+     "w": 780,
+     "rot": -1.0,
+     "em": "S01",
+     "de": "esq",
+     "sai": "S01:disse-0.3"
+    },
+    {
+     "e": "tira",
+     "id": "a1",
+     "texto": "A CARNE",
+     "y": 776,
+     "em": "S01-0.5",
+     "rot": -1.2,
+     "fs": 86,
+     "sai": "S01:disse-0.25",
+     "x": 110
+    },
+    {
+     "e": "tira",
+     "id": "a2",
+     "texto": "É FRACA:",
+     "y": 876,
+     "em": "S01-0.5",
+     "rot": 1.2,
+     "fs": 86,
+     "sai": "S01:disse-0.2",
+     "x": 226
+    },
+    {
+     "e": "tira",
+     "id": "a0",
+     "texto": "É DESCULPA?",
+     "y": 984,
+     "em": "S01+0.45",
+     "rot": -1.2,
+     "fs": 86,
+     "cor": "laranja",
+     "de": "dir",
+     "sai": "S01:disse-0.12",
+     "som": 1.8,
+     "x": 76
+    },
+    {
+     "e": "foto",
+     "obra": "E60-ombros",
+     "x": 250,
+     "y": 396,
+     "w": 580,
+     "rot": 1.2,
+     "em": "S01:disse-0.3",
+     "de": "dir",
+     "som": 2.6,
+     "sai": "S12-0.1"
+    },
+    {
+     "e": "tira",
+     "id": "a3",
+     "texto": "A CARNE É FRACA",
+     "y": 866,
+     "em": "S01:carne-0.2",
+     "rot": 1.3,
+     "fs": 77,
+     "de": "esq",
+     "sai": "S12-0.15",
+     "x": 29
+    },
+    {
+     "e": "tira",
+     "id": "a4",
+     "texto": "E PONTO FINAL?",
+     "y": 994,
+     "em": "S01:fraca-0.15",
+     "rot": -1.2,
+     "fs": 85,
+     "cor": "laranja",
+     "de": "esq",
+     "sai": "S12-0.05",
+     "x": 27
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "a4",
+     "em": "S01:fraca+0.2",
+     "dur": 0.4,
+     "sai": "S12-0.25"
+    }
+   ]
+  },
+  "S02": {
+   "estacao": "B",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.07
+    ],
+    "giro": 1.0
+   },
+   "elementos": [
+    {
+     "e": "recorte",
+     "obra": "E60-riso",
+     "x": 190,
+     "y": 372,
+     "w": 700,
+     "rot": 0.8,
+     "em": "S02-0.4",
+     "de": "baixo"
+    },
+    {
+     "e": "tira",
+     "id": "b1",
+     "texto": "DESCULPA",
+     "y": 950,
+     "fs": 122,
+     "em": "S02:desculpa-0.35",
+     "rot": -1.5,
+     "de": "esq",
+     "cor": "laranja"
+    }
+   ]
+  },
+  "S03": {
+   "estacao": "C",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": 0.6,
+    "foco": [
+     {
+      "em": "S03:orai-0.2",
+      "x": 540,
+      "y": 790,
+      "z": 1.08,
+      "dur": 0.9
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "tira",
+     "id": "r1",
+     "texto": "MATEUS",
+     "y": 470,
+     "fs": 150,
+     "em": "S03-0.4",
+     "rot": -2.0,
+     "de": "esq",
+     "sai": "S03:vigiai-0.30"
+    },
+    {
+     "e": "tira",
+     "id": "r2",
+     "texto": "26:41",
+     "y": 745,
+     "fs": 190,
+     "em": "S03:vinte-0.2",
+     "rot": 1.6,
+     "de": "dir",
+     "sai": "S03:vigiai-0.22",
+     "som": 1.6,
+     "cor": "laranja"
+    },
+    {
+     "e": "pagina",
+     "cena": "S03",
+     "apos": 8,
+     "ref": "MATEUS 26:41",
+     "ref_em": "S03:vigiai-0.10",
+     "linhas": [
+      4,
+      3,
+      3,
+      3,
+      4,
+      3
+     ],
+     "marca": [
+      0,
+      2
+     ],
+     "marca_em": "S03:orai-0.2",
+     "y": 350,
+     "alt": 880,
+     "fs": 76,
+     "em": "S03:vigiai-0.4",
+     "de": "dir",
+     "z": 60
+    }
+   ]
+  },
+  "S04": {
+   "estacao": "D",
+   "camera": {
+    "zoom": [
+     1.07,
+     1.0
+    ],
+    "giro": -1.1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E60-ora",
+     "x": 26,
+     "y": 396,
+     "w": 600,
+     "rot": -1.4,
+     "em": "S04-0.4",
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "d1",
+     "texto": "VIGIAI",
+     "y": 520,
+     "fs": 88,
+     "em": "S04:vigiai-0.15",
+     "rot": 1.5,
+     "de": "dir",
+     "x": 620
+    },
+    {
+     "e": "tira",
+     "id": "d2",
+     "texto": "E ORAI",
+     "y": 648,
+     "fs": 84,
+     "em": "S04:orai-0.62",
+     "rot": -1.4,
+     "de": "dir",
+     "cor": "laranja",
+     "x": 610
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "d2",
+     "em": "S04:orai-0.27",
+     "dur": 0.32
+    }
+   ]
+  },
+  "S05": {
+   "estacao": "E",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": 0.6,
+    "foco": [
+     {
+      "em": "S05-1.6",
+      "x": 560,
+      "y": 720,
+      "z": 1.45,
+      "dur": 0.1
+     },
+     {
+      "em": "S05:profundamente-0.3",
+      "x": 540,
+      "y": 830,
+      "z": 1.0,
+      "dur": 1.0
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E60-jesus",
+     "x": 50,
+     "y": 396,
+     "w": 980,
+     "rot": -0.8,
+     "em": "S05-0.42",
+     "de": "cima"
+    },
+    {
+     "e": "tira",
+     "id": "e2",
+     "texto": "TRISTE",
+     "y": 940,
+     "fs": 132,
+     "em": "S05:triste-0.55",
+     "rot": 1.4,
+     "de": "dir",
+     "cor": "laranja"
+    }
+   ]
+  },
+  "S06": {
+   "estacao": "F",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "giro": -0.8
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E60-sono",
+     "x": 50,
+     "y": 610,
+     "w": 980,
+     "rot": 1.0,
+     "em": "S06-0.4",
+     "de": "baixo",
+     "caixa": [
+      0.03,
+      0.38,
+      0.97,
+      0.76
+     ]
+    },
+    {
+     "e": "tira",
+     "id": "f1",
+     "texto": "VIGIAI COMIGO",
+     "y": 345,
+     "fs": 88,
+     "em": "S06:vigiai-0.15",
+     "rot": -1.4,
+     "de": "esq",
+     "x": 40
+    },
+    {
+     "e": "tira",
+     "id": "f2",
+     "texto": "DORMIRAM",
+     "y": 470,
+     "fs": 104,
+     "em": "S06:dormiram-0.35",
+     "rot": 1.3,
+     "de": "dir",
+     "cor": "laranja",
+     "x": 200
+    }
+   ]
+  },
+  "S07": {
+   "estacao": "G",
+   "camera": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "giro": 0.9
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E60-negou",
+     "x": 50,
+     "y": 396,
+     "w": 980,
+     "rot": -0.9,
+     "em": "S07-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "g1",
+     "texto": "PROMETEU",
+     "y": 800,
+     "fs": 84,
+     "em": "S07:prometido-0.3",
+     "rot": -1.3,
+     "de": "esq",
+     "x": 50
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": "g1",
+     "em": "S07:negou-0.3",
+     "dur": 0.35
+    },
+    {
+     "e": "tira",
+     "id": "g2",
+     "texto": "NEGOU",
+     "y": 920,
+     "fs": 146,
+     "em": "S07:negou-0.57",
+     "rot": 1.6,
+     "de": "esq",
+     "som": 1.6,
+     "cor": "laranja"
+    }
+   ]
+  },
+  "S08": {
+   "estacao": "H",
+   "camera": {
+    "zoom": [
+     1.06,
+     1.0
+    ],
+    "giro": 1.1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E60-aviso",
+     "x": 430,
+     "y": 396,
+     "w": 610,
+     "rot": 1.4,
+     "em": "S08-0.4",
+     "de": "dir",
+     "caixa": [
+      0.1,
+      0.06,
+      0.97,
+      0.95
+     ]
+    },
+    {
+     "e": "tira",
+     "id": "h0",
+     "texto": "FRAQUEZA",
+     "y": 570,
+     "fs": 64,
+     "em": "S08:fraqueza-0.2",
+     "rot": -1.6,
+     "de": "esq",
+     "x": 24
+    },
+    {
+     "e": "tira",
+     "id": "h1",
+     "texto": "HUMANA",
+     "y": 680,
+     "fs": 76,
+     "em": "S08:humana-0.15",
+     "rot": 1.4,
+     "de": "esq",
+     "x": 50
+    },
+    {
+     "e": "tira",
+     "id": "h2",
+     "texto": "AVISOU ANTES",
+     "y": 985,
+     "fs": 96,
+     "em": "S08:avisou-0.2",
+     "rot": -1.2,
+     "de": "baixo",
+     "cor": "laranja",
+     "x": 40
+    }
+   ]
+  },
+  "S09": {
+   "estacao": "I",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "giro": 0.4,
+    "foco": [
+     {
+      "em": "S09-1.6",
+      "x": 340,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.1
+     },
+     {
+      "em": "S09:desculpa-0.2",
+      "x": 720,
+      "y": 830,
+      "z": 1.0,
+      "dur": 2.6
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E60-ajuda",
+     "x": -120,
+     "y": 396,
+     "w": 1320,
+     "rot": 0,
+     "em": "S09-0.42",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "i2",
+     "texto": "PEDIR AJUDA",
+     "y": 985,
+     "fs": 94,
+     "em": "S09:pedir-0.2",
+     "rot": 1.2,
+     "de": "dir",
+     "cor": "laranja",
+     "x": 215
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "i2",
+     "em": "S09:ajuda-0.12",
+     "dur": 0.32
+    }
+   ]
+  },
+  "S10": {
+   "estacao": "J",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "giro": -0.7
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E60-choro",
+     "x": 70,
+     "y": 396,
+     "w": 940,
+     "rot": 0.8,
+     "em": "S10-0.4",
+     "de": "cima",
+     "sai": "S10:jesus-0.1"
+    },
+    {
+     "e": "foto",
+     "obra": "E60-chamado",
+     "x": 70,
+     "y": 396,
+     "w": 940,
+     "rot": -0.8,
+     "em": "S10:jesus-0.15",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "j1",
+     "texto": "RECOMEÇAR",
+     "y": 985,
+     "fs": 98,
+     "em": "S10:recomeçar-0.3",
+     "rot": 1.3,
+     "de": "esq",
+     "cor": "laranja"
+    }
+   ]
+  },
+  "S11": {
+   "estacao": "K",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": 0.7,
+    "foco": [
+     {
+      "em": "S11-1.6",
+      "x": 600,
+      "y": 727,
+      "z": 1.4,
+      "dur": 0.1
+     },
+     {
+      "em": "S11:ore-0.6",
+      "x": 540,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.7
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E60-cochilo",
+     "x": 40,
+     "y": 396,
+     "w": 1000,
+     "rot": 0.8,
+     "em": "S11-0.42",
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "k2",
+     "texto": "ORE ANTES",
+     "y": 945,
+     "fs": 116,
+     "em": "S11:ore-0.25",
+     "rot": -1.4,
+     "de": "esq",
+     "cor": "laranja"
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "k2",
+     "em": "S11:antes-0.24",
+     "dur": 0.32
+    }
+   ]
+  },
+  "S12": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.04,
+     0.99
+    ],
+    "giro": -0.8
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E60-rocha",
+     "x": 150,
+     "y": 396,
+     "w": 780,
+     "rot": -1.0,
+     "em": "S12+0.05",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "a5",
+     "texto": "VIGIAI",
+     "y": 846,
+     "em": "S12:que-0.1",
+     "rot": 1.2,
+     "fs": 94,
+     "de": "esq",
+     "x": 290
+    },
+    {
+     "e": "tira",
+     "id": "a6",
+     "texto": "E ORAI",
+     "y": 972,
+     "em": "S12:precisa",
+     "rot": -1.2,
+     "fs": 94,
+     "cor": "laranja",
+     "de": "esq",
+     "som": 1.6,
+     "x": 232
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "a6",
+     "em": "S12:hoje",
+     "dur": 0.5
+    },
+    {
+     "e": "etiqueta",
+     "texto": "MATEUS 26:41",
+     "x": 150,
+     "y": 772,
+     "em": "S12:que"
+    }
+   ]
+  }
+ }
+}

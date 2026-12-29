@@ -331,7 +331,7 @@
      "e": "caneta",
      "forma": "circulo",
      "alvo": "z2",
-     "em": "S01:rico-0.22",
+     "em": "S01:rico+0.02",
      "dur": 0.32,
      "estacao": "Z",
      "sai": "S02-0.1"
@@ -373,7 +373,7 @@
      "id": "b2",
      "texto": "É RICO?",
      "y": 994,
-     "em": "S02:quem-0.33",
+     "em": "S02:quem+0.05",
      "rot": 1.2,
      "fs": 96,
      "de": "esq",
@@ -383,7 +383,7 @@
      "e": "caneta",
      "forma": "risco",
      "alvo": "b2",
-     "em": "S02:rico-0.30",
+     "em": "S02:rico+0.06",
      "dur": 0.32,
      "sai": "S03-0.1"
     }
@@ -393,51 +393,18 @@
    "estacao": "C",
    "camera": {
     "zoom": [
-     1.0,
-     1.0
+     0.98,
+     1.04
     ],
-    "giro": 0.6,
-    "foco": [
-     {
-      "em": "S03:confia-1.0",
-      "x": 540,
-      "y": 800,
-      "z": 1.06,
-      "dur": 0.9
-     }
-    ]
+    "giro": 0.8
    },
    "elementos": [
-    {
-     "e": "tira",
-     "id": "r1",
-     "texto": "LUCAS",
-     "y": 470,
-     "fs": 180,
-     "em": "S03-0.05",
-     "rot": -2.0,
-     "de": "dir",
-     "sai": "S03:àquele-0.35"
-    },
-    {
-     "e": "tira",
-     "id": "r2",
-     "texto": "12:48",
-     "y": 745,
-     "fs": 190,
-     "em": "S03:doze-0.2",
-     "rot": 1.6,
-     "de": "dir",
-     "sai": "S03:àquele-0.27",
-     "som": 1.6,
-     "cor": "laranja"
-    },
     {
      "e": "pagina",
      "cena": "S03",
      "apos": 5,
      "ref": "LUCAS 12:48",
-     "ref_em": "S03:àquele-0.15",
+     "ref_em": "S03:doze",
      "linhas": [
       4,
       3,
@@ -452,12 +419,11 @@
       16
      ],
      "marca_em": "S03:confia-1.0",
-     "y": 350,
+     "y": 336,
      "alt": 900,
      "fs": 74,
-     "em": "S03:àquele-0.45",
-     "de": "dir",
-     "z": 60
+     "em": "S01",
+     "de": "baixo"
     }
    ]
   },

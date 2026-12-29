@@ -8,7 +8,7 @@
  "variacao": {
   "objeto_simbolo": "o vigia que cochila ao lado da lanterna: quem devia vigiar dorme; no fim, um velho desperto em oração",
   "abertura": "Pedro apontando para si mesmo, com o título; perto de 2 s ele sai e entra um homem de mãos abertas, com E PONTO FINAL? circulado",
-  "transicao": "a camera encosta em Jesus e no vigia que cochila, e varre o mar ate a mao que socorre",
+  "transicao": "a mesa anda como ronda de vigia: desce, vai até a ponta esquerda, desce de novo, cruza tudo para a direita, sobe e fecha a volta no posto inicial",
   "virada": "o homem que dá de ombros cai; no lugar dele entra um velho em oração com VIGIAI E ORAI"
  },
  "estacoes": {
@@ -367,31 +367,50 @@
    "camera": {
     "zoom": [
      1.0,
-     1.07
+     1.06
     ],
-    "giro": 1.0
+    "giro": -1
    },
    "elementos": [
     {
      "e": "recorte",
      "obra": "E60-riso",
-     "x": 190,
-     "y": 372,
-     "w": 700,
-     "rot": 0.8,
+     "x": 245,
+     "y": 378,
+     "w": 590,
+     "rot": 1.0,
      "em": "S02-0.4",
      "de": "baixo"
     },
     {
      "e": "tira",
      "id": "b1",
-     "texto": "DESCULPA",
-     "y": 950,
-     "fs": 122,
+     "texto": "COMO DESCULPA",
+     "y": 866,
      "em": "S02:desculpa-0.35",
-     "rot": -1.5,
+     "rot": -1.3,
+     "fs": 81,
+     "cor": "laranja",
      "de": "esq",
-     "cor": "laranja"
+     "x": 24
+    },
+    {
+     "e": "tira",
+     "id": "b2",
+     "texto": "E ACABA ALI",
+     "y": 984,
+     "em": "S02:acaba-0.25",
+     "rot": 1.2,
+     "fs": 92,
+     "de": "esq",
+     "x": 127
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": "b2",
+     "em": "S02:ali",
+     "dur": 0.4
     }
    ]
   },
@@ -399,51 +418,18 @@
    "estacao": "C",
    "camera": {
     "zoom": [
-     1.0,
-     1.0
+     0.98,
+     1.05
     ],
-    "giro": 0.6,
-    "foco": [
-     {
-      "em": "S03:orai-0.2",
-      "x": 540,
-      "y": 790,
-      "z": 1.08,
-      "dur": 0.9
-     }
-    ]
+    "giro": 0.8
    },
    "elementos": [
-    {
-     "e": "tira",
-     "id": "r1",
-     "texto": "MATEUS",
-     "y": 470,
-     "fs": 150,
-     "em": "S03-0.4",
-     "rot": -2.0,
-     "de": "esq",
-     "sai": "S03:vigiai-0.30"
-    },
-    {
-     "e": "tira",
-     "id": "r2",
-     "texto": "26:41",
-     "y": 745,
-     "fs": 190,
-     "em": "S03:vinte-0.2",
-     "rot": 1.6,
-     "de": "dir",
-     "sai": "S03:vigiai-0.22",
-     "som": 1.6,
-     "cor": "laranja"
-    },
     {
      "e": "pagina",
      "cena": "S03",
      "apos": 8,
      "ref": "MATEUS 26:41",
-     "ref_em": "S03:vigiai-0.10",
+     "ref_em": "S03:versículo",
      "linhas": [
       4,
       3,
@@ -456,13 +442,12 @@
       0,
       2
      ],
-     "marca_em": "S03:orai-0.2",
-     "y": 350,
+     "marca_em": "S03:vigiai",
+     "y": 336,
      "alt": 880,
      "fs": 76,
-     "em": "S03:vigiai-0.4",
-     "de": "dir",
-     "z": 60
+     "em": "S03-0.4",
+     "de": "cima"
     }
    ]
   },
@@ -470,51 +455,51 @@
    "estacao": "D",
    "camera": {
     "zoom": [
-     1.07,
-     1.0
+     1.05,
+     0.99
     ],
-    "giro": -1.1
+    "giro": -1
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E60-ora",
-     "x": 26,
-     "y": 396,
-     "w": 600,
-     "rot": -1.4,
+     "x": 190,
+     "y": 392,
+     "w": 700,
+     "rot": 1.1,
      "em": "S04-0.4",
      "de": "esq"
     },
     {
      "e": "tira",
      "id": "d1",
-     "texto": "VIGIAI",
-     "y": 520,
-     "fs": 88,
-     "em": "S04:vigiai-0.15",
-     "rot": 1.5,
-     "de": "dir",
-     "x": 620
+     "texto": "COMEÇA COM",
+     "y": 866,
+     "em": "S04:começa-0.2",
+     "rot": 1.3,
+     "fs": 90,
+     "de": "esq",
+     "x": 59
     },
     {
      "e": "tira",
      "id": "d2",
-     "texto": "E ORAI",
-     "y": 648,
-     "fs": 84,
-     "em": "S04:orai-0.62",
-     "rot": -1.4,
-     "de": "dir",
+     "texto": "VIGIAI E ORAI",
+     "y": 982,
+     "em": "S04:vigiai-0.15",
+     "rot": -1.2,
+     "fs": 94,
      "cor": "laranja",
-     "x": 610
+     "de": "esq",
+     "x": 63
     },
     {
      "e": "caneta",
      "forma": "sublinhado",
      "alvo": "d2",
-     "em": "S04:orai-0.27",
-     "dur": 0.32
+     "em": "S04:orai",
+     "dur": 0.4
     }
    ]
   },
@@ -522,48 +507,44 @@
    "estacao": "E",
    "camera": {
     "zoom": [
-     1.0,
-     1.0
+     0.98,
+     1.05
     ],
-    "giro": 0.6,
-    "foco": [
-     {
-      "em": "S05-1.6",
-      "x": 560,
-      "y": 720,
-      "z": 1.45,
-      "dur": 0.1
-     },
-     {
-      "em": "S05:profundamente-0.3",
-      "x": 540,
-      "y": 830,
-      "z": 1.0,
-      "dur": 1.0
-     }
-    ]
+    "giro": 1
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E60-jesus",
-     "x": 50,
-     "y": 396,
-     "w": 980,
-     "rot": -0.8,
-     "em": "S05-0.42",
+     "x": 100,
+     "y": 400,
+     "w": 880,
+     "rot": -1.0,
+     "em": "S05-0.4",
      "de": "cima"
     },
     {
      "e": "tira",
+     "id": "e1",
+     "texto": "NO GETSÊMANI",
+     "y": 866,
+     "em": "S05:getsêmani-0.35",
+     "rot": -1.3,
+     "fs": 90,
+     "de": "esq",
+     "x": 28
+    },
+    {
+     "e": "tira",
      "id": "e2",
-     "texto": "TRISTE",
-     "y": 940,
-     "fs": 132,
-     "em": "S05:triste-0.55",
-     "rot": 1.4,
+     "texto": "TRISTEZA PROFUNDA",
+     "y": 996,
+     "em": "S05:profundamente-0.2",
+     "rot": 1.2,
+     "fs": 65,
+     "cor": "laranja",
      "de": "dir",
-     "cor": "laranja"
+     "x": 24
     }
    ]
   },
@@ -571,50 +552,51 @@
    "estacao": "F",
    "camera": {
     "zoom": [
-     1.0,
-     1.05
+     1.04,
+     0.98
     ],
-    "giro": -0.8
+    "giro": -0.9
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E60-sono",
-     "x": 50,
-     "y": 610,
-     "w": 980,
+     "x": 100,
+     "y": 398,
+     "w": 880,
      "rot": 1.0,
      "em": "S06-0.4",
-     "de": "baixo",
-     "caixa": [
-      0.03,
-      0.38,
-      0.97,
-      0.76
-     ]
+     "de": "dir"
     },
     {
      "e": "tira",
      "id": "f1",
      "texto": "VIGIAI COMIGO",
-     "y": 345,
-     "fs": 88,
+     "y": 866,
      "em": "S06:vigiai-0.15",
-     "rot": -1.4,
+     "rot": 1.3,
+     "fs": 92,
      "de": "esq",
-     "x": 40
+     "x": 31
     },
     {
      "e": "tira",
      "id": "f2",
-     "texto": "DORMIRAM",
-     "y": 470,
-     "fs": 104,
+     "texto": "ELES DORMIRAM",
+     "y": 996,
      "em": "S06:dormiram-0.35",
-     "rot": 1.3,
-     "de": "dir",
+     "rot": -1.2,
+     "fs": 83,
      "cor": "laranja",
-     "x": 200
+     "de": "esq",
+     "x": 27
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "f2",
+     "em": "S06:frase-0.2",
+     "dur": 0.45
     }
    ]
   },
@@ -622,19 +604,19 @@
    "estacao": "G",
    "camera": {
     "zoom": [
-     1.05,
-     1.0
+     1.0,
+     1.06
     ],
-    "giro": 0.9
+    "giro": 1
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E60-negou",
-     "x": 50,
-     "y": 396,
-     "w": 980,
-     "rot": -0.9,
+     "x": 110,
+     "y": 400,
+     "w": 860,
+     "rot": -1.1,
      "em": "S07-0.4",
      "de": "dir"
     },
@@ -642,31 +624,31 @@
      "e": "tira",
      "id": "g1",
      "texto": "PROMETEU",
-     "y": 800,
-     "fs": 84,
+     "y": 850,
      "em": "S07:prometido-0.3",
      "rot": -1.3,
+     "fs": 96,
      "de": "esq",
-     "x": 50
+     "x": 133
     },
     {
      "e": "caneta",
      "forma": "risco",
      "alvo": "g1",
-     "em": "S07:negou-0.3",
+     "em": "S07:negou-0.25",
      "dur": 0.35
     },
     {
      "e": "tira",
      "id": "g2",
-     "texto": "NEGOU",
-     "y": 920,
-     "fs": 146,
-     "em": "S07:negou-0.57",
-     "rot": 1.6,
+     "texto": "E NEGOU",
+     "y": 976,
+     "em": "S07:negou-0.2",
+     "rot": 1.3,
+     "fs": 94,
+     "cor": "laranja",
      "de": "esq",
-     "som": 1.6,
-     "cor": "laranja"
+     "x": 173
     }
    ]
   },
@@ -674,61 +656,44 @@
    "estacao": "H",
    "camera": {
     "zoom": [
-     1.06,
-     1.0
+     1.05,
+     0.99
     ],
-    "giro": 1.1
+    "giro": -1
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E60-aviso",
-     "x": 430,
-     "y": 396,
-     "w": 610,
-     "rot": 1.4,
+     "x": 170,
+     "y": 394,
+     "w": 740,
+     "rot": 1.0,
      "em": "S08-0.4",
-     "de": "dir",
-     "caixa": [
-      0.1,
-      0.06,
-      0.97,
-      0.95
-     ]
-    },
-    {
-     "e": "tira",
-     "id": "h0",
-     "texto": "FRAQUEZA",
-     "y": 570,
-     "fs": 64,
-     "em": "S08:fraqueza-0.2",
-     "rot": -1.6,
-     "de": "esq",
-     "x": 24
+     "de": "baixo"
     },
     {
      "e": "tira",
      "id": "h1",
-     "texto": "HUMANA",
-     "y": 680,
-     "fs": 76,
-     "em": "S08:humana-0.15",
-     "rot": 1.4,
+     "texto": "CARNE = FRAQUEZA",
+     "y": 866,
+     "em": "S08:fraqueza-0.3",
+     "rot": 1.2,
+     "fs": 69,
      "de": "esq",
-     "x": 50
+     "x": 25
     },
     {
      "e": "tira",
      "id": "h2",
-     "texto": "AVISOU ANTES",
-     "y": 985,
-     "fs": 96,
-     "em": "S08:avisou-0.2",
+     "texto": "AVISOU COM CUIDADO",
+     "y": 996,
+     "em": "S08:cuidado-0.2",
      "rot": -1.2,
-     "de": "baixo",
+     "fs": 62,
      "cor": "laranja",
-     "x": 40
+     "de": "esq",
+     "x": 29
     }
    ]
   },
@@ -736,56 +701,58 @@
    "estacao": "I",
    "camera": {
     "zoom": [
-     1.0,
-     1.03
+     0.98,
+     1.05
     ],
-    "giro": 0.4,
-    "foco": [
-     {
-      "em": "S09-1.6",
-      "x": 340,
-      "y": 830,
-      "z": 1.0,
-      "dur": 0.1
-     },
-     {
-      "em": "S09:desculpa-0.2",
-      "x": 720,
-      "y": 830,
-      "z": 1.0,
-      "dur": 2.6
-     }
-    ]
+    "giro": 0.9
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E60-ajuda",
-     "x": -120,
-     "y": 396,
-     "w": 1320,
-     "rot": 0,
-     "em": "S09-0.42",
+     "x": 100,
+     "y": 400,
+     "w": 880,
+     "rot": -1.0,
+     "em": "S09-0.4",
      "de": "dir"
     },
     {
      "e": "tira",
+     "id": "i1",
+     "texto": "É DESCULPA",
+     "y": 800,
+     "em": "S09:desculpa-0.3",
+     "rot": -1.3,
+     "fs": 96,
+     "de": "esq",
+     "x": 70
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": "i1",
+     "em": "S09:cair-0.1",
+     "dur": 0.4
+    },
+    {
+     "e": "tira",
      "id": "i2",
-     "texto": "PEDIR AJUDA",
-     "y": 985,
-     "fs": 94,
-     "em": "S09:pedir-0.2",
+     "texto": "É PEDIR AJUDA",
+     "y": 920,
+     "em": "S09:motivo-0.1",
      "rot": 1.2,
-     "de": "dir",
+     "fs": 92,
      "cor": "laranja",
-     "x": 215
+     "de": "esq",
+     "x": 25
     },
     {
      "e": "caneta",
      "forma": "sublinhado",
      "alvo": "i2",
-     "em": "S09:ajuda-0.12",
-     "dur": 0.32
+     "em": "S09:ajuda",
+     "dur": 0.4
     }
    ]
   },
@@ -793,19 +760,19 @@
    "estacao": "J",
    "camera": {
     "zoom": [
-     1.0,
-     1.05
+     1.04,
+     0.98
     ],
-    "giro": -0.7
+    "giro": -1
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E60-choro",
-     "x": 70,
+     "x": 130,
      "y": 396,
-     "w": 940,
-     "rot": 0.8,
+     "w": 820,
+     "rot": 1.1,
      "em": "S10-0.4",
      "de": "cima",
      "sai": "S10:jesus-0.1"
@@ -813,23 +780,35 @@
     {
      "e": "foto",
      "obra": "E60-chamado",
-     "x": 70,
+     "x": 130,
      "y": 396,
-     "w": 940,
-     "rot": -0.8,
+     "w": 820,
+     "rot": -1.1,
      "em": "S10:jesus-0.15",
      "de": "dir"
     },
     {
      "e": "tira",
      "id": "j1",
-     "texto": "RECOMEÇAR",
-     "y": 985,
-     "fs": 98,
-     "em": "S10:recomeçar-0.3",
+     "texto": "PODE RECOMEÇAR",
+     "y": 866,
+     "em": "S10:recomeçar-0.35",
      "rot": 1.3,
+     "fs": 74,
+     "cor": "laranja",
      "de": "esq",
-     "cor": "laranja"
+     "x": 29
+    },
+    {
+     "e": "tira",
+     "id": "j2",
+     "texto": "CHAMADO DE NOVO",
+     "y": 996,
+     "em": "S10:chamou-0.2",
+     "rot": -1.2,
+     "fs": 71,
+     "de": "esq",
+     "x": 23
     }
    ]
   },
@@ -838,54 +817,50 @@
    "camera": {
     "zoom": [
      1.0,
-     1.0
+     1.06
     ],
-    "giro": 0.7,
-    "foco": [
-     {
-      "em": "S11-1.6",
-      "x": 600,
-      "y": 727,
-      "z": 1.4,
-      "dur": 0.1
-     },
-     {
-      "em": "S11:ore-0.6",
-      "x": 540,
-      "y": 830,
-      "z": 1.0,
-      "dur": 0.7
-     }
-    ]
+    "giro": 1
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E60-cochilo",
-     "x": 40,
-     "y": 396,
-     "w": 1000,
-     "rot": 0.8,
-     "em": "S11-0.42",
+     "x": 100,
+     "y": 404,
+     "w": 880,
+     "rot": 1.0,
+     "em": "S11-0.4",
      "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "k1",
+     "texto": "NÃO ESPERE",
+     "y": 846,
+     "em": "S11:não-0.15",
+     "rot": -1.3,
+     "fs": 90,
+     "de": "esq",
+     "x": 130
     },
     {
      "e": "tira",
      "id": "k2",
      "texto": "ORE ANTES",
-     "y": 945,
-     "fs": 116,
-     "em": "S11:ore-0.25",
-     "rot": -1.4,
+     "y": 972,
+     "em": "S11:ore-0.15",
+     "rot": 1.3,
+     "fs": 94,
+     "cor": "laranja",
      "de": "esq",
-     "cor": "laranja"
+     "x": 94
     },
     {
      "e": "caneta",
      "forma": "circulo",
      "alvo": "k2",
-     "em": "S11:antes-0.24",
-     "dur": 0.32
+     "em": "S11:antes",
+     "dur": 0.4
     }
    ]
   },

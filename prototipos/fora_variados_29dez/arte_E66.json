@@ -1,0 +1,944 @@
+{
+ "episode": "E66",
+ "motor": "fora_mesa",
+ "paleta": "areia",
+ "quadro": "FORA DO CONTEXTO",
+ "versiculo": "Não só de pão viverá o homem, mas de toda palavra que procede da boca de Deus.",
+ "frase_final": "DE TODA PALAVRA",
+ "variacao": {
+  "objeto_simbolo": "o pão: no começo ele está inteiro na mesa; no fim a mesa dá lugar ao caminho, com DE TODA PALAVRA completando a frase",
+  "abertura": "pão grande na mesa, com o título; perto de 2 s ele sai e entra um menino com um pedaço de pão, com TERMINA? circulado",
+  "transicao": "a camera encosta em Jesus com fome, atravessa o povo do mana e abre na esmola",
+  "virada": "COM FESTA e COM DESCANSO são riscados; no fim a frase é completada pelo versículo"
+ },
+ "estacoes": {
+  "A": [
+   0,
+   0
+  ],
+  "B": [
+   1,
+   0
+  ],
+  "C": [
+   2,
+   0
+  ],
+  "D": [
+   2,
+   1
+  ],
+  "E": [
+   1,
+   1
+  ],
+  "F": [
+   0,
+   1
+  ],
+  "G": [
+   0,
+   2
+  ],
+  "H": [
+   1,
+   2
+  ],
+  "I": [
+   2,
+   2
+  ],
+  "J": [
+   2,
+   3
+  ],
+  "K": [
+   1,
+   3
+  ],
+  "L": [
+   0,
+   3
+  ]
+ },
+ "capa": {
+  "top": "E66-pao"
+ },
+ "capa_motor": {
+  "x": 100,
+  "w": 880,
+  "y": 392,
+  "dx": [
+   0,
+   0,
+   0
+  ]
+ },
+ "obras": {
+  "E66-pao": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Smith_-_Still_Life_of_Bread%2C_Butter_and_Cheese_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Pão, manteiga e queijo",
+   "autor": "George Smith",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.18,
+    0.98,
+    0.98
+   ]
+  },
+  "E66-menino": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/American_18th_Century%2C_Boy_with_a_Basket_of_Fruit%2C_c._1790%2C_NGA_52959.jpg?width=3000",
+   "titulo": "Menino com pão e frutas (cerca de 1790)",
+   "autor": "autor americano não identificado",
+   "lic": "CC0",
+   "caixa": [
+    0.1,
+    0.08,
+    0.92,
+    0.82
+   ]
+  },
+  "E66-festa": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Merry_company%2C_by_Dirck_Hals.jpg?width=3000",
+   "titulo": "Festa em casa",
+   "autor": "Dirck Hals",
+   "lic": "Public domain",
+   "caixa": [
+    0.2,
+    0.05,
+    0.9,
+    0.86
+   ]
+  },
+  "E66-deserto": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivan_Kramskoy_-_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE%D1%81_%D0%B2_%D0%BF%D1%83%D1%81%D1%82%D1%8B%D0%BD%D0%B5_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Cristo no deserto",
+   "autor": "Ivan Kramskoi",
+   "lic": "Public domain",
+   "caixa": [
+    0.28,
+    0.1,
+    0.82,
+    0.72
+   ]
+  },
+  "E66-pedras": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temptation-of-Christ-in-the-Wilderness.jpg?width=3000",
+   "titulo": "A tentação no deserto",
+   "autor": "Juan de Flandes",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.42,
+    0.92,
+    0.9
+   ]
+  },
+  "E66-fome": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christ_in_the_Wilderness_MET_DT200983.jpg?width=3000",
+   "titulo": "Cristo no deserto",
+   "autor": "Moretto da Brescia",
+   "lic": "CC0",
+   "caixa": [
+    0.5,
+    0.16,
+    0.99,
+    0.62
+   ]
+  },
+  "E66-moises": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moses_MET_DT1497.jpg?width=3000",
+   "titulo": "Moisés",
+   "autor": "Lorenzo Monaco",
+   "lic": "CC0",
+   "caixa": [
+    0.14,
+    0.14,
+    0.88,
+    0.66
+   ]
+  },
+  "E66-mana": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gathering_Manna_%28Dalziels%27_Bible_Gallery%29_MET_DP835829.jpg?width=3000",
+   "titulo": "O povo recolhe o maná (gravura)",
+   "autor": "Dalziel Brothers",
+   "lic": "CC0",
+   "caixa": [
+    0.02,
+    0.03,
+    0.98,
+    0.84
+   ]
+  },
+  "E66-esmola": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Almsgiving_%281864%29%2C._by_Silvestro_Lega.jpg?width=3000",
+   "titulo": "A esmola (1864)",
+   "autor": "Silvestro Lega",
+   "lic": "Public domain",
+   "caixa": [
+    0.2,
+    0.14,
+    0.99,
+    0.99
+   ]
+  },
+  "E66-multidao": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wonderbare_visvangst_en_wonderbare_spijziging%2C_RP-P-1951-595.jpg?width=3000",
+   "titulo": "Jesus dá pão à multidão (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.02,
+    0.03,
+    0.98,
+    0.88
+   ]
+  },
+  "E66-mesa": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ludovico_Carracci_-_Christ_in_the_Wilderness%2C_Served_by_Angels_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Cristo servido pelos anjos no deserto",
+   "autor": "Ludovico Carracci",
+   "lic": "Public domain",
+   "caixa": [
+    0.34,
+    0.2,
+    0.86,
+    0.74
+   ]
+  },
+  "E66-caminho": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peder_M%C3%B8nsted_-_Children_by_a_Stream_%281929%29.jpg?width=3000",
+   "titulo": "Caminho junto ao riacho (1929)",
+   "autor": "Peder Mønsted",
+   "lic": "Public domain",
+   "caixa": [
+    0.05,
+    0.03,
+    0.95,
+    0.97
+   ]
+  }
+ },
+ "cenas": {
+  "S01": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.1,
+     1.1
+    ],
+    "giro": 1,
+    "foco": [
+     {
+      "em": "S01",
+      "x": 540,
+      "y": 820,
+      "z": 1.0,
+      "dur": 0.75
+     },
+     {
+      "em": "S01:como-0.3",
+      "x": 540,
+      "y": 820,
+      "z": 1.04,
+      "dur": 3.0
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E66-pao",
+     "x": 100,
+     "y": 392,
+     "w": 880,
+     "rot": -1.0,
+     "em": "S01",
+     "de": "esq",
+     "sai": "S01:como-0.3"
+    },
+    {
+     "e": "tira",
+     "id": "a1",
+     "texto": "NEM SÓ DE PÃO",
+     "y": 776,
+     "em": "S01-0.5",
+     "rot": -1.2,
+     "fs": 86,
+     "sai": "S01:como-0.25",
+     "x": 29
+    },
+    {
+     "e": "tira",
+     "id": "a2",
+     "texto": "VIVE O HOMEM:",
+     "y": 876,
+     "em": "S01-0.5",
+     "rot": 1.2,
+     "fs": 86,
+     "sai": "S01:como-0.20",
+     "x": 44
+    },
+    {
+     "e": "tira",
+     "id": "a0",
+     "texto": "E DE QUE MAIS?",
+     "y": 984,
+     "em": "S01+0.45",
+     "rot": -1.2,
+     "fs": 86,
+     "cor": "laranja",
+     "de": "dir",
+     "sai": "S01:como-0.12",
+     "som": 1.8,
+     "x": 28
+    },
+    {
+     "e": "foto",
+     "obra": "E66-menino",
+     "x": 150,
+     "y": 396,
+     "w": 780,
+     "rot": 1.2,
+     "em": "S01:como-0.3",
+     "de": "dir",
+     "som": 2.6
+    },
+    {
+     "e": "tira",
+     "id": "a3",
+     "texto": "COMO VOCÊ",
+     "y": 866,
+     "em": "S01:como+0.1",
+     "rot": 1.3,
+     "fs": 90,
+     "de": "esq",
+     "x": 127
+    },
+    {
+     "e": "tira",
+     "id": "a4",
+     "texto": "TERMINA?",
+     "y": 982,
+     "em": "S01:termina-0.25",
+     "rot": -1.2,
+     "fs": 94,
+     "cor": "laranja",
+     "de": "esq",
+     "x": 143
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "a4",
+     "em": "S01:termina+0.35",
+     "dur": 0.35
+    }
+   ]
+  },
+  "S02": {
+   "estacao": "B",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "giro": 0.9
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E66-festa",
+     "x": 50,
+     "y": 610,
+     "w": 980,
+     "rot": 1.0,
+     "em": "S02-0.4",
+     "de": "baixo",
+     "caixa": [
+      0.2,
+      0.05,
+      0.9,
+      0.58
+     ]
+    },
+    {
+     "e": "tira",
+     "id": "b1",
+     "texto": "COM FESTA?",
+     "y": 345,
+     "fs": 92,
+     "em": "S02:festa-0.3",
+     "rot": -1.4,
+     "de": "esq",
+     "x": 50
+    },
+    {
+     "e": "tira",
+     "id": "b2",
+     "texto": "COM DESCANSO?",
+     "y": 470,
+     "fs": 80,
+     "em": "S02:descanso-0.35",
+     "rot": 1.3,
+     "de": "dir",
+     "cor": "laranja",
+     "x": 110
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": "b1",
+     "em": "S02:quiser-0.25",
+     "dur": 0.3
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": "b2",
+     "em": "S02:quiser-0.25",
+     "dur": 0.3
+    }
+   ]
+  },
+  "S03": {
+   "estacao": "C",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": 0.6,
+    "foco": [
+     {
+      "em": "S03:toda-0.4",
+      "x": 540,
+      "y": 800,
+      "z": 1.09,
+      "dur": 0.9
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "tira",
+     "id": "r1",
+     "texto": "MATEUS",
+     "y": 470,
+     "fs": 146,
+     "em": "S03-0.4",
+     "rot": -2.0,
+     "de": "esq",
+     "sai": "S03:não-0.30"
+    },
+    {
+     "e": "tira",
+     "id": "r2",
+     "texto": "4:4",
+     "y": 745,
+     "fs": 190,
+     "em": "S03:quatro-0.2",
+     "rot": 1.6,
+     "de": "dir",
+     "sai": "S03:não-0.22",
+     "som": 1.6,
+     "cor": "laranja"
+    },
+    {
+     "e": "pagina",
+     "cena": "S03",
+     "apos": 4,
+     "ref": "MATEUS 4:4",
+     "ref_em": "S03:não-0.10",
+     "linhas": [
+      4,
+      3,
+      3,
+      2,
+      2,
+      3
+     ],
+     "marca": [
+      7,
+      16
+     ],
+     "marca_em": "S03:toda-0.4",
+     "y": 350,
+     "alt": 900,
+     "fs": 74,
+     "em": "S03:não-0.4",
+     "de": "dir",
+     "z": 60
+    }
+   ]
+  },
+  "S04": {
+   "estacao": "D",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": -0.6,
+    "foco": [
+     {
+      "em": "S04-1.6",
+      "x": 560,
+      "y": 700,
+      "z": 1.42,
+      "dur": 0.1
+     },
+     {
+      "em": "S04:depois-0.2",
+      "x": 540,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.9
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E66-deserto",
+     "x": 70,
+     "y": 396,
+     "w": 940,
+     "rot": -0.7,
+     "em": "S04-0.42",
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "d2",
+     "texto": "QUARENTA DIAS",
+     "y": 985,
+     "fs": 88,
+     "em": "S04:quarenta-0.15",
+     "rot": 1.2,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 60
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "d2",
+     "em": "S04:jejum-0.18",
+     "dur": 0.32
+    }
+   ]
+  },
+  "S05": {
+   "estacao": "E",
+   "camera": {
+    "zoom": [
+     1.07,
+     1.0
+    ],
+    "giro": 1.0
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E66-pedras",
+     "x": 20,
+     "y": 396,
+     "w": 1040,
+     "rot": 0.8,
+     "em": "S05-0.4",
+     "de": "cima"
+    },
+    {
+     "e": "tira",
+     "id": "e1",
+     "texto": "PEDRAS",
+     "y": 840,
+     "fs": 84,
+     "em": "S05:pedras-0.25",
+     "rot": -1.4,
+     "de": "esq",
+     "x": 40
+    },
+    {
+     "e": "tira",
+     "id": "e2",
+     "texto": "EM PÃES",
+     "y": 955,
+     "fs": 120,
+     "em": "S05:pães-0.34",
+     "rot": 1.4,
+     "de": "dir",
+     "cor": "laranja",
+     "x": 240
+    }
+   ]
+  },
+  "S06": {
+   "estacao": "F",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": -0.6,
+    "foco": [
+     {
+      "em": "S06:importa-0.2",
+      "x": 580,
+      "y": 690,
+      "z": 1.34,
+      "dur": 2.6
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E66-fome",
+     "x": 70,
+     "y": 396,
+     "w": 940,
+     "rot": -0.7,
+     "em": "S06-0.4",
+     "de": "dir"
+    }
+   ]
+  },
+  "S07": {
+   "estacao": "G",
+   "camera": {
+    "zoom": [
+     1.06,
+     1.0
+    ],
+    "giro": 1.1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E66-moises",
+     "x": 410,
+     "y": 396,
+     "w": 630,
+     "rot": 1.4,
+     "em": "S07-0.4",
+     "de": "dir",
+     "caixa": [
+      0.22,
+      0.14,
+      0.8,
+      0.66
+     ]
+    },
+    {
+     "e": "tira",
+     "id": "g1",
+     "texto": "PALAVRAS",
+     "y": 590,
+     "fs": 64,
+     "em": "S07:palavras-0.25",
+     "rot": -1.6,
+     "de": "esq",
+     "x": 24
+    },
+    {
+     "e": "tira",
+     "id": "g2",
+     "texto": "DE MOISÉS",
+     "y": 968,
+     "fs": 112,
+     "em": "S07:moisés-0.3",
+     "rot": 1.2,
+     "de": "baixo",
+     "cor": "laranja"
+    }
+   ]
+  },
+  "S08": {
+   "estacao": "H",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.02
+    ],
+    "giro": 0.3,
+    "foco": [
+     {
+      "em": "S08-1.6",
+      "x": 330,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.1
+     },
+     {
+      "em": "S08:deus-0.2",
+      "x": 720,
+      "y": 830,
+      "z": 1.0,
+      "dur": 2.6
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E66-mana",
+     "x": -130,
+     "y": 396,
+     "w": 1340,
+     "rot": 0,
+     "em": "S08-0.42",
+     "de": "esq",
+     "caixa": [
+      0.02,
+      0.1,
+      0.98,
+      0.84
+     ]
+    },
+    {
+     "e": "tira",
+     "id": "h2",
+     "texto": "DIA APÓS DIA",
+     "y": 985,
+     "fs": 94,
+     "em": "S08:dia-0.3",
+     "rot": -1.2,
+     "de": "dir",
+     "cor": "laranja",
+     "x": 215
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "h2",
+     "em": "S08:dia+0.7",
+     "dur": 0.4
+    }
+   ]
+  },
+  "S09": {
+   "estacao": "I",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": 0.6,
+    "foco": [
+     {
+      "em": "S09-1.6",
+      "x": 780,
+      "y": 727,
+      "z": 1.42,
+      "dur": 0.1
+     },
+     {
+      "em": "S09:servir-0.3",
+      "x": 540,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.9
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E66-esmola",
+     "x": 50,
+     "y": 396,
+     "w": 980,
+     "rot": 0.7,
+     "em": "S09-0.42",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "i1",
+     "texto": "NEGAR COMIDA",
+     "y": 985,
+     "fs": 90,
+     "em": "S09:negar-0.2",
+     "rot": -1.3,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 60
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": "i1",
+     "em": "S09:comida+0.2",
+     "dur": 0.4
+    }
+   ]
+  },
+  "S10": {
+   "estacao": "J",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.07
+    ],
+    "giro": -0.9
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E66-multidao",
+     "x": 50,
+     "y": 396,
+     "w": 980,
+     "rot": -0.8,
+     "em": "S10-0.4",
+     "de": "baixo"
+    },
+    {
+     "e": "tira",
+     "id": "j2",
+     "texto": "DEU PÃO",
+     "y": 925,
+     "fs": 146,
+     "em": "S10:deu-0.2",
+     "rot": 1.5,
+     "de": "esq",
+     "som": 1.6,
+     "cor": "laranja"
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "j2",
+     "em": "S10:multidão-0.12",
+     "dur": 0.32
+    }
+   ]
+  },
+  "S11": {
+   "estacao": "K",
+   "camera": {
+    "zoom": [
+     1.06,
+     1.0
+    ],
+    "giro": 1.1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E66-mesa",
+     "x": 26,
+     "y": 396,
+     "w": 620,
+     "rot": -1.4,
+     "em": "S11-0.4",
+     "de": "esq",
+     "caixa": [
+      0.39,
+      0.13,
+      0.83,
+      0.74
+     ]
+    },
+    {
+     "e": "tira",
+     "id": "k0",
+     "texto": "SEM",
+     "y": 520,
+     "fs": 100,
+     "em": "S11:sem-0.2",
+     "rot": 1.5,
+     "de": "dir",
+     "x": 700
+    },
+    {
+     "e": "tira",
+     "id": "k2",
+     "texto": "ATALHO",
+     "y": 660,
+     "fs": 68,
+     "em": "S11:atalho-0.34",
+     "rot": -1.4,
+     "de": "dir",
+     "x": 640
+    },
+    {
+     "e": "tira",
+     "id": "k1",
+     "texto": "DEPENDER DE DEUS",
+     "y": 1000,
+     "fs": 69,
+     "em": "S11:depender-0.2",
+     "rot": 1.2,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 28
+    }
+   ]
+  },
+  "S12": {
+   "estacao": "L",
+   "camera": {
+    "zoom": [
+     1.04,
+     0.99
+    ],
+    "giro": -0.8
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E66-caminho",
+     "x": 100,
+     "y": 396,
+     "w": 880,
+     "rot": -1.0,
+     "em": "S12-0.4",
+     "de": "esq"
+    },
+    {
+     "e": "etiqueta",
+     "texto": "MATEUS 4:4",
+     "x": 150,
+     "y": 800,
+     "em": "S12:atalho"
+    },
+    {
+     "e": "tira",
+     "id": "l1",
+     "texto": "DE TODA PALAVRA",
+     "y": 978,
+     "em": "S12:deixar-0.2",
+     "rot": -1.2,
+     "fs": 76,
+     "de": "esq",
+     "som": 1.6,
+     "cor": "laranja",
+     "x": 26
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "l1",
+     "em": "S12:hoje",
+     "dur": 0.5
+    }
+   ]
+  }
+ }
+}

@@ -8,7 +8,7 @@
  "variacao": {
   "objeto_simbolo": "o vão que fica quando a primeira metade da frase cai",
   "abertura": "frase popular no alto e a forja de um ferreiro embaixo",
-  "transicao": "a camera comeca colada na mao do anjo e no cavalo, abre na vitoria e fecha no rosto de quem tem medo",
+  "transicao": "a mesa sobe e desce em zigue-zague, com duas voltas à forja",
   "virada": "metade da frase popular cai no começo; o lugar fica vazio até NÃO TEMAS entrar na última cena"
  },
  "estacoes": {
@@ -232,19 +232,10 @@
    "estacao": "A",
    "camera": {
     "zoom": [
-     1.1,
-     1.1
+     1.04,
+     0.98
     ],
-    "giro": -1,
-    "foco": [
-     {
-      "em": "S01",
-      "x": 540,
-      "y": 760,
-      "z": 1.0,
-      "dur": 0.75
-     }
-    ]
+    "giro": -1
    },
    "elementos": [
     {
@@ -261,7 +252,7 @@
      "id": "a1",
      "texto": "FAZ A TUA PARTE",
      "y": 340,
-     "em": "S01-0.5",
+     "em": "S01:Faz",
      "rot": -1.6,
      "fs": 85,
      "sai": "S04:antes+0.35"
@@ -271,23 +262,9 @@
      "id": "a2",
      "texto": "QUE EU TE AJUDO",
      "y": 462,
-     "em": "S01-0.5",
+     "em": "S01:que",
      "rot": 1.2,
      "fs": 81
-    },
-    {
-     "e": "tira",
-     "id": "a0",
-     "texto": "ESTÁ NA BÍBLIA?",
-     "y": 950,
-     "fs": 82,
-     "em": "S01+0.45",
-     "rot": -1.4,
-     "de": "dir",
-     "sai": "S02:versículo-0.25",
-     "som": 1.6,
-     "cor": "laranja",
-     "x": 60
     }
    ]
   },
@@ -296,18 +273,9 @@
    "camera": {
     "zoom": [
      1.0,
-     1.0
+     1.05
     ],
-    "giro": -0.8,
-    "foco": [
-     {
-      "em": "S02-1.6",
-      "x": 540,
-      "y": 830,
-      "z": 1.0,
-      "dur": 0.1
-     }
-    ]
+    "giro": 0.8
    },
    "elementos": [
     {
@@ -334,19 +302,10 @@
    "estacao": "B",
    "camera": {
     "zoom": [
-     1.0,
-     1.0
+     0.98,
+     1.03
     ],
-    "giro": 0.8,
-    "foco": [
-     {
-      "em": "S03:temas-0.5",
-      "x": 540,
-      "y": 790,
-      "z": 1.1,
-      "dur": 0.9
-     }
-    ]
+    "giro": 1
    },
    "elementos": [
     {
@@ -428,18 +387,18 @@
    "estacao": "C",
    "camera": {
     "zoom": [
-     1.0,
-     1.07
+     1.05,
+     0.98
     ],
-    "giro": -1
+    "giro": 1
    },
    "elementos": [
     {
      "e": "recorte",
      "obra": "E41-exilio",
-     "x": 60,
-     "y": 420,
-     "w": 960,
+     "x": 90,
+     "y": 430,
+     "w": 900,
      "rot": -1,
      "em": "S05-0.4",
      "de": "dir"
@@ -455,15 +414,24 @@
     },
     {
      "e": "tira",
+     "id": "c1",
+     "texto": "ISRAEL",
+     "y": 862,
+     "em": "S05:Israel-0.1",
+     "rot": -2,
+     "fs": 104,
+     "x": 292
+    },
+    {
+     "e": "tira",
      "id": "c2",
-     "texto": "MEDO",
-     "y": 912,
-     "fs": 160,
-     "em": "S05:medo-0.51",
-     "rot": -2.0,
-     "de": "esq",
-     "som": 1.6,
-     "cor": "laranja"
+     "texto": "PEQUENO E COM MEDO",
+     "y": 988,
+     "em": "S05:pequeno",
+     "rot": 1.2,
+     "fs": 60,
+     "cor": "laranja",
+     "x": 25
     }
    ]
   },
@@ -471,55 +439,49 @@
    "estacao": "D",
    "camera": {
     "zoom": [
-     1.0,
-     1.0
+     0.97,
+     1.07
     ],
-    "giro": 0.7,
-    "foco": [
-     {
-      "em": "S06-1.6",
-      "x": 540,
-      "y": 735,
-      "z": 1.42,
-      "dur": 0.1
-     },
-     {
-      "em": "S06:depois-0.2",
-      "x": 540,
-      "y": 830,
-      "z": 1.0,
-      "dur": 0.8
-     }
-    ]
+    "giro": -1
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E41-tobias",
-     "x": 100,
-     "y": 396,
-     "w": 880,
-     "rot": 0.8,
-     "em": "S06-0.42",
+     "x": 150,
+     "y": 398,
+     "w": 780,
+     "rot": 1.2,
+     "em": "S06-0.4",
      "de": "baixo"
     },
     {
      "e": "tira",
+     "id": "d1",
+     "texto": "1º  A MÃO",
+     "y": 906,
+     "em": "S06:mão-0.25",
+     "rot": -1.5,
+     "fs": 80,
+     "x": 22
+    },
+    {
+     "e": "tira",
      "id": "d2",
-     "texto": "NÃO TEMAS",
-     "y": 960,
-     "fs": 112,
-     "em": "S06:não-0.25",
-     "rot": -1.4,
-     "de": "esq",
-     "cor": "laranja"
+     "texto": "2º  NÃO TEMAS",
+     "y": 1006,
+     "em": "S06:não-0.3",
+     "rot": 1.2,
+     "fs": 88,
+     "cor": "laranja",
+     "x": 59
     },
     {
      "e": "caneta",
      "forma": "sublinhado",
      "alvo": "d2",
-     "em": "S06:temas-0.09",
-     "dur": 0.32
+     "em": "S06:temas",
+     "dur": 0.5
     }
    ]
   },
@@ -527,18 +489,18 @@
    "estacao": "E",
    "camera": {
     "zoom": [
-     1.05,
-     1.0
+     1.0,
+     1.05
     ],
-    "giro": -1
+    "giro": 1.2
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E41-bracos",
-     "x": 26,
-     "y": 440,
-     "w": 600,
+     "x": 190,
+     "y": 398,
+     "w": 700,
      "rot": -1.3,
      "em": "S07-0.4",
      "de": "cima"
@@ -546,34 +508,19 @@
     {
      "e": "tira",
      "id": "e1",
-     "texto": "CRUZAR",
-     "y": 520,
-     "fs": 72,
-     "em": "S07:cruzar-0.2",
+     "texto": "CRUZAR OS BRAÇOS",
+     "y": 975,
+     "em": "S07:Isso",
      "rot": 1.4,
-     "de": "dir",
-     "x": 640
-    },
-    {
-     "e": "tira",
-     "id": "e2",
-     "texto": "OS BRAÇOS",
-     "y": 640,
-     "fs": 64,
-     "em": "S07:os-0.29",
-     "rot": -1.4,
-     "de": "dir",
-     "x": 560
+     "fs": 68,
+     "x": 24
     },
     {
      "e": "caneta",
      "forma": "x",
-     "alvo": [
-      "e1",
-      "e2"
-     ],
-     "em": "S07:braços-0.08",
-     "dur": 0.32
+     "alvo": "e1",
+     "em": "S07:cruzar",
+     "dur": 0.5
     }
    ]
   },
@@ -581,75 +528,68 @@
    "estacao": "F",
    "camera": {
     "zoom": [
-     1.0,
-     1.0
+     1.05,
+     0.98
     ],
-    "giro": 0.9,
-    "foco": [
-     {
-      "em": "S08-1.6",
-      "x": 380,
-      "y": 727,
-      "z": 1.4,
-      "dur": 0.1
-     },
-     {
-      "em": "S08:mas-0.35",
-      "x": 540,
-      "y": 830,
-      "z": 1.0,
-      "dur": 0.8
-     }
-    ]
+    "giro": -1
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E41-cavalo",
-     "x": 90,
-     "y": 396,
-     "w": 900,
-     "rot": -0.8,
-     "em": "S08-0.42",
+     "x": 130,
+     "y": 398,
+     "w": 620,
+     "rot": -1.2,
+     "em": "S08-0.4",
      "de": "dir"
     },
     {
      "e": "etiqueta",
      "texto": "PROVÉRBIOS 21:31",
-     "x": 590,
-     "y": 430,
-     "em": "S08:mas-0.1",
+     "x": 560,
+     "y": 470,
+     "em": "S08:Provérbios",
      "rot": 1.6,
      "z": 70
     },
     {
      "e": "tira",
+     "id": "f1",
+     "texto": "PREPARE O CAVALO",
+     "y": 810,
+     "em": "S08:cavalo-0.45",
+     "rot": -1.6,
+     "fs": 70,
+     "x": 33
+    },
+    {
+     "e": "tira",
      "id": "f3",
      "texto": "A VITÓRIA VEM",
-     "y": 850,
-     "fs": 74,
-     "em": "S08:vitória-0.1",
+     "y": 908,
+     "em": "S08:vitória",
      "rot": 1.3,
-     "de": "esq",
-     "x": 60
+     "fs": 84,
+     "x": 51
     },
     {
      "e": "tira",
      "id": "f2",
      "texto": "DO SENHOR",
-     "y": 960,
-     "fs": 116,
-     "em": "S08:vem+0.09",
-     "rot": -1.4,
-     "de": "dir",
-     "cor": "laranja"
+     "y": 1010,
+     "em": "S08:vem+0.15",
+     "rot": -1.1,
+     "fs": 90,
+     "cor": "laranja",
+     "x": 134
     },
     {
      "e": "caneta",
      "forma": "circulo",
      "alvo": "f2",
-     "em": "S08:Senhor-0.20",
-     "dur": 0.32
+     "em": "S08:Senhor",
+     "dur": 0.7
     }
    ]
   },
@@ -657,55 +597,52 @@
    "estacao": "G",
    "camera": {
     "zoom": [
-     1.07,
-     1.0
+     0.97,
+     1.05
     ],
-    "giro": -1.2
+    "giro": 1
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E41-rendeira",
-     "x": 400,
-     "y": 396,
-     "w": 640,
+     "x": 420,
+     "y": 398,
+     "w": 560,
      "rot": 1.6,
      "em": "S09-0.4",
-     "de": "dir"
+     "de": "baixo"
     },
     {
      "e": "tira",
      "id": "g1",
      "texto": "TRABALHE",
-     "y": 540,
-     "fs": 76,
-     "em": "S09:trabalhe-0.1",
+     "y": 800,
+     "em": "S09:trabalhe",
      "rot": -2,
-     "de": "esq",
-     "x": 26
+     "fs": 88,
+     "x": 22
     },
     {
      "e": "tira",
      "id": "g2",
      "texto": "ESTUDE",
-     "y": 660,
-     "fs": 84,
-     "em": "S09:estude-0.1",
+     "y": 905,
+     "em": "S09:estude",
      "rot": 1.6,
-     "de": "esq",
-     "x": 50
+     "fs": 88,
+     "x": 22
     },
     {
      "e": "tira",
      "id": "g3",
      "texto": "PROCURE AJUDA",
-     "y": 985,
-     "fs": 86,
-     "em": "S09:procure-0.1",
+     "y": 1000,
+     "em": "S09:procure",
      "rot": -1.2,
-     "de": "baixo",
+     "fs": 82,
      "cor": "laranja",
-     "x": 30
+     "x": 28
     },
     {
      "e": "caneta",
@@ -721,50 +658,48 @@
    "camera": {
     "zoom": [
      1.0,
-     1.05
+     1.07
     ],
-    "giro": 0.7
+    "giro": -1
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E41-vinha",
-     "x": 50,
-     "y": 600,
-     "w": 980,
-     "rot": -1.0,
+     "x": 100,
+     "y": 410,
+     "w": 880,
+     "rot": -1.2,
      "em": "S10-0.4",
-     "de": "baixo"
+     "de": "esq"
     },
     {
      "e": "tira",
      "id": "h1",
      "texto": "AJUDA DE DEUS",
-     "y": 345,
-     "fs": 86,
-     "em": "S10:ajuda-0.15",
-     "rot": -1.4,
-     "de": "esq",
+     "y": 862,
+     "em": "S10:ajuda",
+     "rot": -1.6,
+     "fs": 87,
      "cor": "laranja",
-     "x": 40
+     "x": 25
     },
     {
      "e": "tira",
      "id": "h2",
      "texto": "SALÁRIO",
-     "y": 470,
-     "fs": 92,
+     "y": 975,
      "em": "S10:como-0.4",
-     "rot": 1.6,
-     "de": "dir",
-     "x": 330
+     "rot": 1.8,
+     "fs": 96,
+     "x": 207
     },
     {
      "e": "caneta",
      "forma": "risco",
      "alvo": "h2",
-     "em": "S10:salário-0.01",
-     "dur": 0.32
+     "em": "S10:salário+0.2",
+     "dur": 0.5
     }
    ]
   },
@@ -772,30 +707,41 @@
    "estacao": "I",
    "camera": {
     "zoom": [
-     1.0,
-     1.0
+     1.06,
+     0.98
     ],
-    "giro": -0.7,
-    "foco": [
-     {
-      "em": "S11:tenha-0.2",
-      "x": 540,
-      "y": 640,
-      "z": 1.32,
-      "dur": 2.4
-     }
-    ]
+    "giro": 1
    },
    "elementos": [
     {
      "e": "recorte",
      "obra": "E41-filosofo",
-     "x": 150,
+     "x": 230,
      "y": 372,
-     "w": 780,
+     "w": 640,
+     "rot": 1,
      "em": "S11-0.4",
-     "de": "dir",
-     "rot": 0.6
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "i1",
+     "texto": "JÁ FEZ DE TUDO",
+     "y": 878,
+     "em": "S11:feito",
+     "rot": -1.8,
+     "fs": 85,
+     "x": 27
+    },
+    {
+     "e": "tira",
+     "id": "i2",
+     "texto": "E AINDA TEM MEDO",
+     "y": 995,
+     "em": "S11:ainda",
+     "rot": 1.3,
+     "fs": 72,
+     "x": 24
     }
    ]
   },

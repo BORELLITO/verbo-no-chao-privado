@@ -8,7 +8,7 @@
  "variacao": {
   "objeto_simbolo": "a montanha que sai da mesa aos 2 s, trocada no fim pela semente na mão do semeador",
   "abertura": "título inteiro no primeiro quadro, E SE NÃO MOVER? em laranja antes de 1 s e a montanha saindo da mesa para dar lugar a um homem que ora",
-  "transicao": "a camera varre a tempestade, encosta nas costas do caminhante e abre no menino",
+  "transicao": "a mesa sobe em degraus como quem escala, chega ao topo no meio e desce do outro lado",
   "virada": "o homem que ora e a pergunta FOI POUCA FÉ caem; entra o semeador com a medida de Jesus"
  },
  "estacoes": {
@@ -369,10 +369,10 @@
    "estacao": "B",
    "camera": {
     "zoom": [
-     1.0,
-     1.0
+     0.98,
+     1.03
     ],
-    "giro": -0.8
+    "giro": -1
    },
    "elementos": [
     {
@@ -464,49 +464,42 @@
    "estacao": "C",
    "camera": {
     "zoom": [
-     1.0,
-     1.0
+     1.04,
+     0.98
     ],
-    "giro": 0.7,
-    "foco": [
-     {
-      "em": "S04-1.6",
-      "x": 400,
-      "y": 727,
-      "z": 1.42,
-      "dur": 0.1
-     },
-     {
-      "em": "S04:perguntaram-0.35",
-      "x": 540,
-      "y": 830,
-      "z": 1.0,
-      "dur": 0.8
-     }
-    ]
+    "giro": 1
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E47-menino",
-     "x": 50,
-     "y": 396,
-     "w": 980,
-     "rot": -0.8,
-     "em": "S04-0.42",
+     "x": 90,
+     "y": 405,
+     "w": 900,
+     "rot": -1.1,
+     "em": "S04-0.4",
      "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "c1",
+     "texto": "NÃO CONSEGUIRAM",
+     "y": 860,
+     "em": "S04:não",
+     "rot": -1.4,
+     "fs": 70,
+     "x": 25
     },
     {
      "e": "tira",
      "id": "c2",
      "texto": "POR QUÊ?",
-     "y": 950,
-     "fs": 128,
-     "em": "S04:perguntaram+0.1",
+     "y": 974,
+     "em": "S04:perguntaram-0.2",
      "rot": 1.5,
-     "de": "esq",
-     "som": 1.5,
-     "cor": "laranja"
+     "fs": 100,
+     "cor": "laranja",
+     "x": 212
     }
    ]
   },
@@ -514,51 +507,49 @@
    "estacao": "D",
    "camera": {
     "zoom": [
-     1.07,
-     1.0
+     0.97,
+     1.06
     ],
-    "giro": -1.1
+    "giro": -1
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E47-mostarda",
-     "x": 26,
-     "y": 396,
-     "w": 620,
-     "rot": -1.4,
+     "x": 170,
+     "y": 398,
+     "w": 740,
+     "rot": 1.2,
      "em": "S05-0.4",
-     "de": "esq"
+     "de": "cima"
     },
     {
      "e": "tira",
      "id": "d1",
      "texto": "POUCA FÉ",
-     "y": 560,
-     "fs": 66,
+     "y": 872,
      "em": "S05:pouca-0.2",
      "rot": 1.5,
-     "de": "dir",
-     "x": 610
+     "fs": 92,
+     "x": 48
     },
     {
      "e": "tira",
      "id": "d2",
-     "texto": "UM GRÃO",
-     "y": 972,
-     "fs": 112,
-     "em": "S05:grão-0.4",
+     "texto": "UM GRÃO DE MOSTARDA",
+     "y": 1004,
+     "em": "S05:Mas",
      "rot": -1.3,
-     "de": "baixo",
+     "fs": 57,
      "cor": "laranja",
-     "x": 60
+     "x": 29
     },
     {
      "e": "caneta",
-     "forma": "circulo",
+     "forma": "sublinhado",
      "alvo": "d2",
-     "em": "S05:grão+0.25",
-     "dur": 0.5
+     "em": "S05:grão",
+     "dur": 0.6
     }
    ]
   },
@@ -569,54 +560,46 @@
      1.0,
      1.05
     ],
-    "giro": 0.8
+    "giro": 1.1
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E47-mao",
-     "x": 60,
-     "y": 610,
-     "w": 960,
-     "rot": 1.0,
+     "x": 140,
+     "y": 398,
+     "w": 800,
+     "rot": -1.2,
      "em": "S06-0.4",
-     "de": "baixo",
-     "caixa": [
-      0.08,
-      0.1,
-      0.86,
-      0.44
-     ]
+     "de": "dir"
     },
     {
      "e": "tira",
      "id": "e1",
      "texto": "FÉ GIGANTE",
-     "y": 345,
-     "fs": 86,
-     "em": "S06:fé-0.1",
-     "rot": -1.4,
-     "de": "esq",
-     "x": 50
+     "y": 858,
+     "em": "S06:fé",
+     "rot": -1.6,
+     "fs": 92,
+     "x": 144
     },
     {
      "e": "caneta",
-     "forma": "risco",
+     "forma": "x",
      "alvo": "e1",
      "em": "S06:gigante+0.2",
-     "dur": 0.4
+     "dur": 0.5
     },
     {
      "e": "tira",
      "id": "e2",
      "texto": "POSTA EM DEUS",
-     "y": 470,
-     "fs": 88,
-     "em": "S06:sim-0.1",
+     "y": 992,
+     "em": "S06:sim",
      "rot": 1.3,
-     "de": "dir",
+     "fs": 86,
      "cor": "laranja",
-     "x": 110
+     "x": 28
     }
    ]
   },
@@ -624,30 +607,42 @@
    "estacao": "F",
    "camera": {
     "zoom": [
-     1.0,
-     1.0
+     1.05,
+     0.98
     ],
-    "giro": -0.6,
-    "foco": [
-     {
-      "em": "S07:montanhas-0.2",
-      "x": 540,
-      "y": 727,
-      "z": 1.3,
-      "dur": 2.8
-     }
-    ]
+    "giro": -1
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E47-alto",
-     "x": 60,
-     "y": 396,
-     "w": 960,
-     "rot": 0.6,
+     "x": 160,
+     "y": 398,
+     "w": 760,
+     "rot": 1,
      "em": "S07-0.4",
      "de": "cima"
+    },
+    {
+     "e": "tira",
+     "id": "f1",
+     "texto": "MOVER MONTANHAS",
+     "y": 872,
+     "em": "S07:Mover",
+     "rot": 1.4,
+     "fs": 68,
+     "x": 24
+    },
+    {
+     "e": "tira",
+     "id": "f2",
+     "texto": "= O IMPOSSÍVEL",
+     "y": 991,
+     "em": "S07:falar-0.1",
+     "rot": -1.4,
+     "fs": 87,
+     "cor": "laranja",
+     "x": 24
     }
    ]
   },
@@ -656,49 +651,48 @@
    "camera": {
     "zoom": [
      1.0,
-     1.03
+     1.06
     ],
-    "giro": 0.4,
-    "foco": [
-     {
-      "em": "S08-1.6",
-      "x": 320,
-      "y": 830,
-      "z": 1.0,
-      "dur": 0.1
-     },
-     {
-      "em": "S08:quem-0.1",
-      "x": 725,
-      "y": 830,
-      "z": 1.0,
-      "dur": 2.2
-     }
-    ]
+    "giro": 1
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E47-tempestade",
-     "x": -170,
-     "y": 396,
-     "w": 1420,
-     "rot": 0,
-     "em": "S08-0.42",
+     "x": 90,
+     "y": 420,
+     "w": 900,
+     "rot": -1,
+     "em": "S08-0.4",
      "de": "dir"
     },
     {
      "e": "tira",
      "id": "g1",
      "texto": "QUEM MOVE É DEUS",
-     "y": 985,
-     "fs": 64,
-     "em": "S08:deus-0.3",
+     "y": 866,
+     "em": "S08:quem",
      "rot": -1.3,
-     "de": "dir",
-     "som": 1.4,
+     "fs": 69,
      "cor": "laranja",
-     "x": 190
+     "x": 29
+    },
+    {
+     "e": "tira",
+     "id": "g2",
+     "texto": "DAR ORDENS",
+     "y": 984,
+     "em": "S08:não-0.2",
+     "rot": 1.6,
+     "fs": 92,
+     "x": 116
+    },
+    {
+     "e": "caneta",
+     "forma": "x",
+     "alvo": "g2",
+     "em": "S08:ordens-0.1",
+     "dur": 0.5
     }
    ]
   },
@@ -706,42 +700,58 @@
    "estacao": "H",
    "camera": {
     "zoom": [
-     1.05,
-     1.0
+     0.97,
+     1.04
     ],
-    "giro": 1.0
+    "giro": -0.8
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E47-paulo",
-     "x": 30,
-     "y": 396,
-     "w": 1020,
-     "rot": 1.0,
+     "x": 100,
+     "y": 410,
+     "w": 880,
+     "rot": 1.2,
      "em": "S09-0.4",
      "de": "baixo"
     },
     {
      "e": "etiqueta",
      "texto": "2 CORÍNTIOS 12:8-9",
-     "x": 66,
-     "y": 345,
+     "x": 560,
+     "y": 440,
      "em": "S09:Paulo",
-     "rot": -1.5,
+     "rot": 1.4,
      "z": 70
     },
     {
      "e": "tira",
+     "id": "h1",
+     "texto": "TRÊS VEZES",
+     "y": 852,
+     "em": "S09:três-0.2",
+     "rot": -1.5,
+     "fs": 92,
+     "x": 47
+    },
+    {
+     "e": "tira",
      "id": "h2",
-     "texto": "GRAÇA",
-     "y": 905,
-     "fs": 170,
-     "em": "S09:graça-0.39",
-     "rot": -2.0,
-     "de": "esq",
-     "som": 1.7,
-     "cor": "laranja"
+     "texto": "DEU GRAÇA",
+     "y": 979,
+     "em": "S09:sofrimento",
+     "rot": 1.4,
+     "fs": 96,
+     "cor": "laranja",
+     "x": 134
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "h2",
+     "em": "S09:Deu",
+     "dur": 0.6
     }
    ]
   },
@@ -749,61 +759,42 @@
    "estacao": "I",
    "camera": {
     "zoom": [
-     1.06,
-     1.0
+     1.05,
+     0.99
     ],
-    "giro": -1.2
+    "giro": 1
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E47-mae",
-     "x": 390,
-     "y": 396,
-     "w": 650,
-     "rot": 1.5,
+     "x": 110,
+     "y": 405,
+     "w": 860,
+     "rot": -1.2,
      "em": "S10-0.4",
-     "de": "dir",
-     "caixa": [
-      0.25,
-      0.08,
-      0.95,
-      0.95
-     ]
+     "de": "dir"
     },
     {
      "e": "tira",
      "id": "i1",
-     "texto": "NÃO",
-     "y": 560,
-     "fs": 92,
-     "em": "S10:não-0.1",
+     "texto": "NÃO CULPE",
+     "y": 872,
+     "em": "S10:Não-0.1",
      "rot": -1.6,
-     "de": "esq",
-     "x": 30
-    },
-    {
-     "e": "tira",
-     "id": "i0",
-     "texto": "CULPE",
-     "y": 690,
-     "fs": 92,
-     "em": "S10:culpe-0.15",
-     "rot": 1.4,
-     "de": "esq",
-     "x": 40
+     "fs": 96,
+     "x": 54
     },
     {
      "e": "tira",
      "id": "i2",
      "texto": "QUEM AINDA ESPERA",
-     "y": 1000,
-     "fs": 66,
-     "em": "S10:quem-0.1",
-     "rot": -1.2,
-     "de": "baixo",
+     "y": 1004,
+     "em": "S10:culpe",
+     "rot": 1.2,
+     "fs": 65,
      "cor": "laranja",
-     "x": 30
+     "x": 34
     }
    ]
   },
@@ -811,40 +802,52 @@
    "estacao": "J",
    "camera": {
     "zoom": [
-     1.0,
-     1.06
+     0.98,
+     1.05
     ],
-    "giro": 0.7
+    "giro": -1
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E47-medico",
-     "x": 70,
-     "y": 396,
-     "w": 940,
-     "rot": -0.8,
+     "x": 150,
+     "y": 398,
+     "w": 780,
+     "rot": 1.1,
      "em": "S11-0.4",
      "de": "baixo"
     },
     {
      "e": "tira",
-     "id": "j3",
-     "texto": "PRÓXIMO PASSO",
-     "y": 990,
-     "fs": 84,
-     "em": "S11:próximo-0.25",
-     "rot": 1.2,
-     "de": "esq",
-     "cor": "laranja",
-     "x": 40
+     "id": "j1",
+     "texto": "ORE",
+     "y": 800,
+     "em": "S11:Ore",
+     "rot": 1.6,
+     "fs": 86,
+     "x": 22
     },
     {
-     "e": "caneta",
-     "forma": "sublinhado",
-     "alvo": "j3",
-     "em": "S11:passo-0.15",
-     "dur": 0.32
+     "e": "tira",
+     "id": "j2",
+     "texto": "PROCURE AJUDA",
+     "y": 904,
+     "em": "S11:procure",
+     "rot": -1.3,
+     "fs": 80,
+     "x": 31
+    },
+    {
+     "e": "tira",
+     "id": "j3",
+     "texto": "PRÓXIMO PASSO",
+     "y": 1000,
+     "em": "S11:dê",
+     "rot": 1.2,
+     "fs": 80,
+     "cor": "laranja",
+     "x": 54
     }
    ]
   },

@@ -1,0 +1,938 @@
+{
+ "episode": "E62",
+ "motor": "fora_mesa",
+ "paleta": "cafe",
+ "quadro": "FORA DO CONTEXTO",
+ "versiculo": "Ó profundidade da riqueza, tanto da sabedoria como do conhecimento de Deus! Quão insondáveis são os seus juízos, e quão inescrutáveis, os seus caminhos!",
+ "frase_final": "OS SEUS CAMINHOS",
+ "variacao": {
+  "objeto_simbolo": "a pena e o papel: no começo o estudioso escreve a frase; no fim o mestre de escrita segura uma folha ainda em branco",
+  "abertura": "o estudioso levanta os olhos do livro, com o título; perto de 2 s ele sai e entram livros e pena, com ONDE? circulado",
+  "transicao": "a camera encosta em Paulo e em Jose de bracos abertos, caminha pela estrada e fecha nos olhos de quem sofre",
+  "virada": "José abre os braços aos irmãos; em seguida o mal é chamado de mal"
+ },
+ "estacoes": {
+  "A": [
+   0,
+   0
+  ],
+  "B": [
+   1,
+   0
+  ],
+  "C": [
+   1,
+   1
+  ],
+  "D": [
+   2,
+   1
+  ],
+  "E": [
+   2,
+   2
+  ],
+  "F": [
+   3,
+   2
+  ],
+  "G": [
+   3,
+   3
+  ],
+  "H": [
+   4,
+   3
+  ],
+  "I": [
+   4,
+   4
+  ],
+  "J": [
+   5,
+   4
+  ],
+  "K": [
+   5,
+   5
+  ],
+  "L": [
+   6,
+   5
+  ]
+ },
+ "capa": {
+  "top": "E62-pena"
+ },
+ "capa_motor": {
+  "x": 100,
+  "w": 880,
+  "y": 392,
+  "dx": [
+   0,
+   0,
+   0
+  ]
+ },
+ "obras": {
+  "E62-pena": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Scholar_at_his_desk_%281631%29%2C_by_Rembrandt_van_Rijn.jpg?width=3000",
+   "titulo": "O estudioso que escreve (1631)",
+   "autor": "Rembrandt",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.12,
+    0.86,
+    0.86
+   ]
+  },
+  "E62-livros": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hugo_Charlemont_Stillleben_mit_Folianten.jpg?width=3000",
+   "titulo": "Livros, papéis e pena",
+   "autor": "Hugo Charlemont",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.33,
+    0.98,
+    0.98
+   ]
+  },
+  "E62-parou": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Henry_Haines_-_Very_Important%2C_A_Man_Writing_at_a_Table_%281878%29.jpg?width=3000",
+   "titulo": "Homem que escreve à mesa (1878)",
+   "autor": "William Henry Haines",
+   "lic": "Public domain",
+   "caixa": [
+    0.06,
+    0.12,
+    0.98,
+    0.88
+   ]
+  },
+  "E62-paulo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint_Paul_Writing%2C_1520s%2C_Pier_Francesco_Sacchi.jpg?width=3000",
+   "titulo": "Paulo escreve (cerca de 1520)",
+   "autor": "Pier Francesco Sacchi",
+   "lic": "Public domain",
+   "caixa": [
+    0.0,
+    0.05,
+    0.84,
+    0.66
+   ]
+  },
+  "E62-estrada": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_Hackaert%2C_Landscape_with_a_Winding_Road%2C_NGA_53483.jpg?width=3000",
+   "titulo": "Paisagem com estrada sinuosa (gravura)",
+   "autor": "Jan Hackaert",
+   "lic": "CC0",
+   "caixa": [
+    0.03,
+    0.1,
+    0.97,
+    0.96
+   ]
+  },
+  "E62-venda": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adriaen_van_Nieulandt_%28attr%29_Joseph_sold_by_his_brothers.jpg?width=3000",
+   "titulo": "José vendido pelos irmãos",
+   "autor": "atribuído a Adriaen van Nieulandt",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.08,
+    0.6,
+    0.68
+   ]
+  },
+  "E62-abraco": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jozef_maakt_zich_bekend_aan_zijn_broers%2C_RP-P-OB-44.653.jpg?width=3000",
+   "titulo": "José se dá a conhecer aos irmãos (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.15,
+    0.1,
+    0.85,
+    0.75
+   ]
+  },
+  "E62-moedas": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Sold_by_his_Brothers_by_Francesco_Maffei%2C_San_Diego_Museum_of_Art.JPG?width=3000",
+   "titulo": "José vendido por moedas",
+   "autor": "Francesco Maffei",
+   "lic": "CC0",
+   "caixa": [
+    0.05,
+    0.02,
+    0.95,
+    0.98
+   ]
+  },
+  "E62-gorro": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Borstbeeld_van_een_oosterling_met_bontmuts%2C_RP-P-1988-394.jpg?width=3000",
+   "titulo": "Homem de gorro (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.2,
+    0.15,
+    0.85,
+    0.75
+   ]
+  },
+  "E62-dor": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent_van_Gogh_-_T%C3%AAte_de_paysanne_%C3%A0_la_coiffe_blanche_%281884%29.jpg?width=3000",
+   "titulo": "Camponesa de touca branca",
+   "autor": "Vincent van Gogh",
+   "lic": "Public domain",
+   "caixa": [
+    0.1,
+    0.1,
+    0.95,
+    0.75
+   ]
+  },
+  "E62-leitura": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tronie_of_portret_van_een_man%2C_mogelijk_Galileo_Galilei%2C_RP-P-1909-5679.jpg?width=3000",
+   "titulo": "Homem que lê (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.12,
+    0.1,
+    0.92,
+    0.72
+   ]
+  },
+  "E62-folha": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Print%2C_Lieven_Willemsz_van_Coppenol%2C_Writing-Master%2C_ca._1658_%28CH_18097201%29.jpg?width=3000",
+   "titulo": "O mestre de escrita e a folha em branco (gravura)",
+   "autor": "Rembrandt",
+   "lic": "Public domain",
+   "caixa": [
+    0.1,
+    0.1,
+    0.97,
+    0.82
+   ]
+  }
+ },
+ "cenas": {
+  "S01": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.1,
+     1.1
+    ],
+    "giro": 1,
+    "foco": [
+     {
+      "em": "S01",
+      "x": 540,
+      "y": 820,
+      "z": 1.0,
+      "dur": 0.75
+     },
+     {
+      "em": "S01:certo-0.3",
+      "x": 540,
+      "y": 820,
+      "z": 1.04,
+      "dur": 3.0
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E62-pena",
+     "x": 100,
+     "y": 392,
+     "w": 880,
+     "rot": -1.0,
+     "em": "S01",
+     "de": "esq",
+     "sai": "S01:certo-0.3"
+    },
+    {
+     "e": "tira",
+     "id": "a1",
+     "texto": "DEUS ESCREVE",
+     "y": 776,
+     "em": "S01-0.5",
+     "rot": -1.2,
+     "fs": 84,
+     "sai": "S01:certo-0.25",
+     "x": 38
+    },
+    {
+     "e": "tira",
+     "id": "a2",
+     "texto": "CERTO POR",
+     "y": 876,
+     "em": "S01-0.5",
+     "rot": 1.2,
+     "fs": 84,
+     "sai": "S01:certo-0.2",
+     "x": 167
+    },
+    {
+     "e": "tira",
+     "id": "a0",
+     "texto": "LINHAS TORTAS?",
+     "y": 984,
+     "em": "S01+0.45",
+     "rot": -1.2,
+     "fs": 82,
+     "cor": "laranja",
+     "de": "dir",
+     "sai": "S01:certo-0.12",
+     "som": 1.8,
+     "x": 24
+    },
+    {
+     "e": "foto",
+     "obra": "E62-livros",
+     "x": 100,
+     "y": 396,
+     "w": 880,
+     "rot": 1.2,
+     "em": "S01:certo-0.3",
+     "de": "dir",
+     "som": 2.6
+    },
+    {
+     "e": "tira",
+     "id": "a3",
+     "texto": "ESTÁ ESCRITO?",
+     "y": 866,
+     "em": "S01:linhas-0.2",
+     "rot": 1.3,
+     "fs": 89,
+     "de": "esq",
+     "x": 28
+    },
+    {
+     "e": "tira",
+     "id": "a4",
+     "texto": "ONDE?",
+     "y": 979,
+     "em": "S01:tortas-0.29",
+     "rot": -1.2,
+     "fs": 96,
+     "cor": "laranja",
+     "de": "esq",
+     "x": 231
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "a4",
+     "em": "S01:tortas+0.06",
+     "dur": 0.32
+    }
+   ]
+  },
+  "S02": {
+   "estacao": "B",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.07
+    ],
+    "giro": -0.9
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E62-parou",
+     "x": 90,
+     "y": 392,
+     "w": 900,
+     "rot": 0.8,
+     "em": "S02-0.4",
+     "de": "baixo"
+    },
+    {
+     "e": "tira",
+     "id": "b2",
+     "texto": "DITADO POPULAR",
+     "y": 990,
+     "fs": 80,
+     "em": "S02:ditado-0.25",
+     "rot": -1.3,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 60
+    }
+   ]
+  },
+  "S03": {
+   "estacao": "C",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": 0.6,
+    "foco": [
+     {
+      "em": "S03:caminhos-0.5",
+      "x": 540,
+      "y": 800,
+      "z": 1.08,
+      "dur": 0.9
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "tira",
+     "id": "r1",
+     "texto": "ROMANOS",
+     "y": 470,
+     "fs": 146,
+     "em": "S03-0.4",
+     "rot": -2.0,
+     "de": "esq",
+     "sai": "S03:profundidade-0.55"
+    },
+    {
+     "e": "tira",
+     "id": "r2",
+     "texto": "11:33",
+     "y": 745,
+     "fs": 190,
+     "em": "S03:onze-0.2",
+     "rot": 1.6,
+     "de": "dir",
+     "sai": "S03:profundidade-0.47",
+     "som": 1.6,
+     "cor": "laranja"
+    },
+    {
+     "e": "pagina",
+     "cena": "S03",
+     "apos": 6,
+     "ref": "ROMANOS 11:33",
+     "ref_em": "S03:profundidade-0.35",
+     "linhas": [
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      2,
+      2
+     ],
+     "marca": [
+      21,
+      23
+     ],
+     "marca_em": "S03:caminhos-0.5",
+     "y": 350,
+     "alt": 900,
+     "fs": 66,
+     "em": "S03:profundidade-0.65",
+     "de": "dir",
+     "z": 60
+    }
+   ]
+  },
+  "S04": {
+   "estacao": "D",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": 0.7,
+    "foco": [
+     {
+      "em": "S04-1.6",
+      "x": 620,
+      "y": 700,
+      "z": 1.42,
+      "dur": 0.1
+     },
+     {
+      "em": "S04:terminou-0.3",
+      "x": 540,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.8
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E62-paulo",
+     "x": 70,
+     "y": 396,
+     "w": 940,
+     "rot": 0.8,
+     "em": "S04-0.42",
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "d2",
+     "texto": "LOUVOR",
+     "y": 945,
+     "fs": 132,
+     "em": "S04:louvando-0.3",
+     "rot": -1.4,
+     "de": "esq",
+     "cor": "laranja"
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "d2",
+     "em": "S04:louvando+0.05",
+     "dur": 0.32
+    }
+   ]
+  },
+  "S05": {
+   "estacao": "E",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "giro": 0.4,
+    "foco": [
+     {
+      "em": "S05-1.6",
+      "x": 330,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.1
+     },
+     {
+      "em": "S05:passam-0.2",
+      "x": 720,
+      "y": 830,
+      "z": 1.0,
+      "dur": 2.8
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E62-estrada",
+     "x": -130,
+     "y": 396,
+     "w": 1340,
+     "rot": 0,
+     "em": "S05-0.42",
+     "de": "cima",
+     "caixa": [
+      0.03,
+      0.3,
+      0.97,
+      0.86
+     ]
+    },
+    {
+     "e": "tira",
+     "id": "e2",
+     "texto": "JUSTO E RETO",
+     "y": 985,
+     "fs": 94,
+     "em": "S05:justo-0.2",
+     "rot": 1.2,
+     "de": "dir",
+     "cor": "laranja",
+     "x": 215
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "e2",
+     "em": "S05:reto-0.15",
+     "dur": 0.32
+    }
+   ]
+  },
+  "S06": {
+   "estacao": "F",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "giro": -0.8
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E62-venda",
+     "x": 50,
+     "y": 610,
+     "w": 980,
+     "rot": 1.0,
+     "em": "S06-0.4",
+     "de": "baixo",
+     "caixa": [
+      0.02,
+      0.1,
+      0.6,
+      0.47
+     ]
+    },
+    {
+     "e": "tira",
+     "id": "f1",
+     "texto": "OS PRÓPRIOS",
+     "y": 345,
+     "fs": 88,
+     "em": "S06:próprios-0.2",
+     "rot": -1.4,
+     "de": "esq",
+     "x": 50
+    },
+    {
+     "e": "tira",
+     "id": "f2",
+     "texto": "IRMÃOS",
+     "y": 470,
+     "fs": 108,
+     "em": "S06:irmãos-0.2",
+     "rot": 1.3,
+     "de": "dir",
+     "cor": "laranja",
+     "x": 280
+    }
+   ]
+  },
+  "S07": {
+   "estacao": "G",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": -0.6,
+    "foco": [
+     {
+      "em": "S07-1.6",
+      "x": 560,
+      "y": 720,
+      "z": 1.42,
+      "dur": 0.1
+     },
+     {
+      "em": "S07:transformou-0.3",
+      "x": 540,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.9
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E62-abraco",
+     "x": 50,
+     "y": 396,
+     "w": 980,
+     "rot": -0.8,
+     "em": "S07-0.42",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "g2",
+     "texto": "VIROU BEM",
+     "y": 950,
+     "fs": 118,
+     "em": "S07:bem-0.58",
+     "rot": 1.4,
+     "de": "esq",
+     "som": 1.6,
+     "cor": "laranja"
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "g2",
+     "em": "S07:bem-0.23",
+     "dur": 0.32
+    }
+   ]
+  },
+  "S08": {
+   "estacao": "H",
+   "camera": {
+    "zoom": [
+     1.06,
+     1.0
+    ],
+    "giro": 1.1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E62-moedas",
+     "x": 26,
+     "y": 396,
+     "w": 600,
+     "rot": -1.4,
+     "em": "S08-0.4",
+     "de": "esq",
+     "caixa": [
+      0.3,
+      0.02,
+      0.8,
+      0.98
+     ]
+    },
+    {
+     "e": "tira",
+     "id": "h0",
+     "texto": "O MAL",
+     "y": 525,
+     "fs": 84,
+     "em": "S08:mal-0.1",
+     "rot": 1.5,
+     "de": "dir",
+     "x": 660
+    },
+    {
+     "e": "tira",
+     "id": "h1",
+     "texto": "FOI MAL",
+     "y": 650,
+     "fs": 68,
+     "em": "S08:sendo-0.2",
+     "rot": -1.4,
+     "de": "dir",
+     "x": 640
+    },
+    {
+     "e": "tira",
+     "id": "h2",
+     "texto": "CULPA DOS IRMÃOS",
+     "y": 995,
+     "fs": 72,
+     "em": "S08:culpa-0.2",
+     "rot": 1.2,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 30
+    }
+   ]
+  },
+  "S09": {
+   "estacao": "I",
+   "camera": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "giro": -1.0
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E62-gorro",
+     "x": 110,
+     "y": 396,
+     "w": 860,
+     "rot": -0.8,
+     "em": "S09-0.4",
+     "de": "dir",
+     "caixa": [
+      0.2,
+      0.15,
+      0.85,
+      0.68
+     ]
+    },
+    {
+     "e": "tira",
+     "id": "i1",
+     "texto": "DESCULPA",
+     "y": 990,
+     "fs": 104,
+     "em": "S09:desculpa-0.35",
+     "rot": -1.5,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 80
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": "i1",
+     "em": "S09:desculpa+0.25",
+     "dur": 0.4
+    }
+   ]
+  },
+  "S10": {
+   "estacao": "J",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": 0.6,
+    "foco": [
+     {
+      "em": "S10:quem-0.3",
+      "x": 540,
+      "y": 715,
+      "z": 1.34,
+      "dur": 2.4
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E62-dor",
+     "x": 90,
+     "y": 396,
+     "w": 900,
+     "rot": 0.6,
+     "em": "S10-0.4",
+     "de": "cima"
+    }
+   ]
+  },
+  "S11": {
+   "estacao": "K",
+   "camera": {
+    "zoom": [
+     1.06,
+     1.0
+    ],
+    "giro": -1.1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E62-leitura",
+     "x": 400,
+     "y": 396,
+     "w": 640,
+     "rot": 1.4,
+     "em": "S11-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "k0",
+     "texto": "SEM",
+     "y": 560,
+     "fs": 96,
+     "em": "S11:não-0.1",
+     "rot": -1.6,
+     "de": "esq",
+     "x": 40
+    },
+    {
+     "e": "tira",
+     "id": "k1",
+     "texto": "ENTENDER",
+     "y": 690,
+     "fs": 64,
+     "em": "S11:entender-0.25",
+     "rot": 1.4,
+     "de": "esq",
+     "x": 24
+    },
+    {
+     "e": "tira",
+     "id": "k2",
+     "texto": "CONFIAR",
+     "y": 950,
+     "fs": 124,
+     "em": "S11:confiar-0.3",
+     "rot": -1.3,
+     "de": "baixo",
+     "cor": "laranja"
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "k2",
+     "em": "S11:deus-0.67",
+     "dur": 0.32
+    }
+   ]
+  },
+  "S12": {
+   "estacao": "L",
+   "camera": {
+    "zoom": [
+     1.04,
+     0.99
+    ],
+    "giro": -0.8
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E62-folha",
+     "x": 110,
+     "y": 394,
+     "w": 860,
+     "rot": -1.0,
+     "em": "S12-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "etiqueta",
+     "texto": "ROMANOS 11:33",
+     "x": 150,
+     "y": 800,
+     "em": "S12:sua"
+    },
+    {
+     "e": "tira",
+     "id": "l1",
+     "texto": "OS SEUS CAMINHOS",
+     "y": 978,
+     "em": "S12:vida-0.1",
+     "rot": 1.2,
+     "fs": 69,
+     "cor": "laranja",
+     "de": "esq",
+     "som": 1.6,
+     "x": 26
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "l1",
+     "em": "S12:entende",
+     "dur": 0.5
+    }
+   ]
+  }
+ }
+}

@@ -12,7 +12,7 @@ class Copia(unittest.TestCase):
         for d in ("episodes", "contracts", "data/linha"): shutil.copytree(R / d, self.r / d)
         shutil.copy(R / "data/pautas.json", self.r / "data"); (self.r / "assets/voice").mkdir(parents=True); shutil.copy(R / "assets/voice/E37.mp3", self.r / "assets/voice"); (self.r / "run").mkdir()
         for m in ("nucleo", "fora_mesa", "dores_luz", "historias_pintura"): (self.r / f"motores/{m}").mkdir(parents=True); shutil.copy(R / f"motores/{m}/trava.json", self.r / f"motores/{m}")
-        shutil.copy(R / "motores/fora_mesa/paletas.json", self.r / "motores/fora_mesa"); (self.r / "data/linha/E37.json").unlink()
+        shutil.copy(R / "motores/fora_mesa/paletas.json", self.r / "motores/fora_mesa"); (self.r / "data/linha/E37.json").unlink(); (self.r / "data/linha/previas/E37.json").unlink(missing_ok=True)   # uma previa avulsa de verdade nao pode mudar o teste
         for f in (self.r / "data/linha").glob("E*.json"):   # uma producao real aberta nao pode derrubar os testes
             if json.loads(f.read_text(encoding="utf8")).get("estado") in ("EM_CRIACAO", "CANCELADA"): f.unlink()
     def json(self, p, f=None):
