@@ -1,0 +1,245 @@
+{
+ "id": "E87",
+ "number": 35,
+ "title_lines": [
+  "“Os últimos serão",
+  "os primeiros”:",
+  "é revanche?"
+ ],
+ "reference": "Mateus 20:16",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Você se alegra com\\No bem do outro? Comente."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "“Os últimos serão os primeiros”: é revanche?",
+  "resumo": "Jesus disse isso depois da história dos trabalhadores da vinha. O centro dela é a bondade do dono.",
+  "ponte": "Leia Mateus 20:1-16 (ARA).",
+  "pergunta": "Você se alegra quando Deus é bom com o outro?",
+  "chamada": "Compartilhe com quem acha que chegou tarde demais.",
+  "hashtags": [
+   "#foradocontexto",
+   "#mateus20",
+   "#palavradedeus",
+   "#biblia"
+  ],
+  "emoji": "🍇"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e87_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E87.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Mateus 20:16",
+  "texto": "Assim, os últimos serão primeiros, e os primeiros serão últimos",
+  "traducao": "ARA"
+ },
+ "cover_style": "quadro",
+ "cover_quadro": {
+  "kicker": "FORA DO CONTEXTO · EPISÓDIO 35",
+  "big": [
+   "“OS ÚLTIMOS SERÃO",
+   "OS PRIMEIROS”:",
+   "É REVANCHE?"
+  ],
+  "tagline": "O que o texto diz mesmo?"
+ },
+ "karaoke_color": "&H0066B3FF",
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Passaram na sua frente, e você pensou: os últimos serão os primeiros?",
+   "visual": {
+    "meaning": "Passaram na sua frente, e você pensou: o",
+    "meaning_en": "Passaram na sua frente, e você pensou: o",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Muita gente usa essa frase como revanche: um dia a fila vira.",
+   "visual": {
+    "meaning": "Muita gente usa essa frase como revanche",
+    "meaning_en": "Muita gente usa essa frase como revanche",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Mateus vinte, versículo dezesseis: Assim, os últimos serão primeiros, e os primeiros serão últimos.",
+   "visual": {
+    "meaning": "Mateus vinte, versículo dezesseis: Assim",
+    "meaning_en": "Mateus vinte, versículo dezesseis: Assim",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Jesus disse isso no fim de uma história sobre trabalho.",
+   "visual": {
+    "meaning": "Jesus disse isso no fim de uma história ",
+    "meaning_en": "Jesus disse isso no fim de uma história ",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "De madrugada, um dono de casa contratou homens para a sua vinha.",
+   "visual": {
+    "meaning": "De madrugada, um dono de casa contratou ",
+    "meaning_en": "De madrugada, um dono de casa contratou ",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "Voltou outras vezes, e contratou mais gente até o fim da tarde.",
+   "visual": {
+    "meaning": "Voltou outras vezes, e contratou mais ge",
+    "meaning_en": "Voltou outras vezes, e contratou mais ge",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Na hora de pagar, todos receberam o mesmo: um denário.",
+   "visual": {
+    "meaning": "Na hora de pagar, todos receberam o mesm",
+    "meaning_en": "Na hora de pagar, todos receberam o mesm",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Quem chegou primeiro reclamou. Mas tinha recebido o combinado.",
+   "visual": {
+    "meaning": "Quem chegou primeiro reclamou. Mas tinha",
+    "meaning_en": "Quem chegou primeiro reclamou. Mas tinha",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "O dono perguntou: são maus os teus olhos porque eu sou bom?",
+   "visual": {
+    "meaning": "O dono perguntou: são maus os teus olhos",
+    "meaning_en": "O dono perguntou: são maus os teus olhos",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "A frase não fala de revanche. Fala da bondade de Deus, que não se mede por tempo de casa.",
+   "visual": {
+    "meaning": "A frase não fala de revanche. Fala da bo",
+    "meaning_en": "A frase não fala de revanche. Fala da bo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Quem chegou tarde também pode ser recebido. E quem chegou cedo não perdeu nada.",
+   "visual": {
+    "meaning": "Quem chegou tarde também pode ser recebi",
+    "meaning_en": "Quem chegou tarde também pode ser recebi",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Você consegue se alegrar quando Deus é bom com o outro?",
+   "visual": {
+    "meaning": "Você consegue se alegrar quando Deus é b",
+    "meaning_en": "Você consegue se alegrar quando Deus é b",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "asr_pt_notation": true,
+ "audio_sha256": "PREENCHER",
+ "music_page": "propria"
+}

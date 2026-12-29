@@ -1,0 +1,245 @@
+{
+ "id": "E86",
+ "number": 34,
+ "title_lines": [
+  "“Deus ajuda",
+  "quem cedo madruga”:",
+  "e quem está cansado?"
+ ],
+ "reference": "Salmos 127:2",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "O que você deixa\\Nnas mãos de Deus? Comente."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "“Deus ajuda quem cedo madruga”: isso está na Bíblia?",
+  "resumo": "É um ditado do povo. O Salmo 127 não despreza o trabalho, mas lembra que nem tudo depende do nosso esforço.",
+  "ponte": "Leia o Salmo 127 (ARA).",
+  "pergunta": "O que você precisa deixar nas mãos de Deus?",
+  "chamada": "Compartilhe com quem trabalha muito e descansa pouco.",
+  "hashtags": [
+   "#foradocontexto",
+   "#salmo127",
+   "#palavradedeus",
+   "#biblia"
+  ],
+  "emoji": "🌅"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e86_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E86.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Salmos 127:2",
+  "texto": "Inútil vos será levantar de madrugada, repousar tarde, comer o pão que penosamente granjeastes; aos seus amados ele o dá enquanto dormem.",
+  "traducao": "ARA"
+ },
+ "cover_style": "quadro",
+ "cover_quadro": {
+  "kicker": "FORA DO CONTEXTO · EPISÓDIO 34",
+  "big": [
+   "“DEUS AJUDA",
+   "QUEM CEDO MADRUGA”:",
+   "E QUEM ESTÁ CANSADO?"
+  ],
+  "tagline": "O que o texto diz mesmo?"
+ },
+ "karaoke_color": "&H0066B3FF",
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Deus ajuda quem cedo madruga: você acha que está na Bíblia?",
+   "visual": {
+    "meaning": "Deus ajuda quem cedo madruga: você acha ",
+    "meaning_en": "Deus ajuda quem cedo madruga: você acha ",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Não está. É um provérbio do povo.",
+   "visual": {
+    "meaning": "Não está. É um provérbio do povo.",
+    "meaning_en": "Não está. É um provérbio do povo.",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Salmo cento e vinte e sete, versículo dois: Inútil vos será levantar de madrugada, repousar tarde, comer o pão que penosamente granjeastes; aos seus amados ele o dá enquanto dormem.",
+   "visual": {
+    "meaning": "Salmo cento e vinte e sete, versículo do",
+    "meaning_en": "Salmo cento e vinte e sete, versículo do",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Parece o contrário do ditado. Mas não é elogio à preguiça.",
+   "visual": {
+    "meaning": "Parece o contrário do ditado. Mas não é ",
+    "meaning_en": "Parece o contrário do ditado. Mas não é ",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "O versículo de antes diz: se o Senhor não edificar a casa, o trabalho é em vão.",
+   "visual": {
+    "meaning": "O versículo de antes diz: se o Senhor nã",
+    "meaning_en": "O versículo de antes diz: se o Senhor nã",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "O problema não é madrugar. É viver como se tudo dependesse de você.",
+   "visual": {
+    "meaning": "O problema não é madrugar. É viver como ",
+    "meaning_en": "O problema não é madrugar. É viver como ",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "Jesus também levantou de madrugada, e foi orar.",
+   "visual": {
+    "meaning": "Jesus também levantou de madrugada, e fo",
+    "meaning_en": "Jesus também levantou de madrugada, e fo",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "E dormiu no barco, no meio da tempestade.",
+   "visual": {
+    "meaning": "E dormiu no barco, no meio da tempestade",
+    "meaning_en": "E dormiu no barco, no meio da tempestade",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Trabalhar é bom. Mas Deus não ama você só quando produz.",
+   "visual": {
+    "meaning": "Trabalhar é bom. Mas Deus não ama você s",
+    "meaning_en": "Trabalhar é bom. Mas Deus não ama você s",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Se você acorda cedo por necessidade, ele conhece o seu cansaço.",
+   "visual": {
+    "meaning": "Se você acorda cedo por necessidade, ele",
+    "meaning_en": "Se você acorda cedo por necessidade, ele",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "E, quando o corpo pede, descansar também pode ser confiar.",
+   "visual": {
+    "meaning": "E, quando o corpo pede, descansar também",
+    "meaning_en": "E, quando o corpo pede, descansar também",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "O que você precisa deixar nas mãos de Deus?",
+   "visual": {
+    "meaning": "O que você precisa deixar nas mãos de De",
+    "meaning_en": "O que você precisa deixar nas mãos de De",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "asr_pt_notation": true,
+ "audio_sha256": "PREENCHER",
+ "music_page": "propria"
+}

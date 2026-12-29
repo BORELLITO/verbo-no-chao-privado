@@ -1,0 +1,245 @@
+{
+ "id": "E85",
+ "number": 33,
+ "title_lines": [
+  "“Maldito o homem",
+  "que confia no homem”:",
+  "e os amigos?"
+ ],
+ "reference": "Jeremias 17:5",
+ "timing": "whisper",
+ "cta": [
+  "Curta, compartilhe\\Ne inscreva-se no canal",
+  "Quem já te ajudou\\Nna hora difícil? Comente."
+ ],
+ "posting": {
+  "convite_redes": true,
+  "hook": "“Maldito o homem que confia no homem”: então não dá para confiar em ninguém?",
+  "resumo": "Jeremias falava de quem põe gente no lugar de Deus. E foi pelas mãos de um homem que ele saiu da cisterna.",
+  "ponte": "Leia Jeremias 17:5-8 e 38:6-13 (ARA).",
+  "pergunta": "Quem Deus já usou para cuidar de você?",
+  "chamada": "Compartilhe com quem já esteve ao seu lado.",
+  "hashtags": [
+   "#foradocontexto",
+   "#jeremias17",
+   "#palavradedeus",
+   "#biblia"
+  ],
+  "emoji": "🤝"
+ },
+ "_instrucoes": "Versao ARTE (gravuras e pinturas). Nao autoriza publicacao.",
+ "selection": "contracts/e85_scene_clip_selection.json",
+ "audio_link_file": "run/audio_link_E85.txt",
+ "sem_wikimedia": true,
+ "cover": {
+  "top": [
+   "arte",
+   0
+  ],
+  "bottom": [
+   "arte",
+   0
+  ]
+ },
+ "anchor_verse": {
+  "ref": "Jeremias 17:5",
+  "texto": "Maldito o homem que confia no homem, faz da carne mortal o seu braço e aparta o seu coração do Senhor!",
+  "traducao": "ARA"
+ },
+ "cover_style": "quadro",
+ "cover_quadro": {
+  "kicker": "FORA DO CONTEXTO · EPISÓDIO 33",
+  "big": [
+   "“MALDITO O HOMEM",
+   "QUE CONFIA NO HOMEM”:",
+   "E OS AMIGOS?"
+  ],
+  "tagline": "O que o texto diz mesmo?"
+ },
+ "karaoke_color": "&H0066B3FF",
+ "scenes": [
+  {
+   "id": "S01",
+   "block": "opening",
+   "text": "Você já disse, com mágoa: maldito o homem que confia no homem?",
+   "visual": {
+    "meaning": "Você já disse, com mágoa: maldito o home",
+    "meaning_en": "Você já disse, com mágoa: maldito o home",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S02",
+   "block": "connection",
+   "text": "Muita gente usa essa frase para não confiar em mais ninguém.",
+   "visual": {
+    "meaning": "Muita gente usa essa frase para não conf",
+    "meaning_en": "Muita gente usa essa frase para não conf",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S03",
+   "block": "biblical_reference",
+   "text": "Jeremias dezessete, versículo cinco: Maldito o homem que confia no homem, faz da carne mortal o seu braço e aparta o seu coração do Senhor!",
+   "visual": {
+    "meaning": "Jeremias dezessete, versículo cinco: Mal",
+    "meaning_en": "Jeremias dezessete, versículo cinco: Mal",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S04",
+   "block": "reflection",
+   "text": "Repare no fim: aparta o seu coração do Senhor.",
+   "visual": {
+    "meaning": "Repare no fim: aparta o seu coração do S",
+    "meaning_en": "Repare no fim: aparta o seu coração do S",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S05",
+   "block": "reflection",
+   "text": "Naquela época, Judá buscou socorro no Egito e se afastou de Deus.",
+   "visual": {
+    "meaning": "Naquela época, Judá buscou socorro no Eg",
+    "meaning_en": "Naquela época, Judá buscou socorro no Eg",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S06",
+   "block": "reflection",
+   "text": "O erro não era ter um amigo. Era colocar alguém no lugar de Deus.",
+   "visual": {
+    "meaning": "O erro não era ter um amigo. Era colocar",
+    "meaning_en": "O erro não era ter um amigo. Era colocar",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S07",
+   "block": "reflection",
+   "text": "O próprio Jeremias foi jogado numa cisterna. Quem o tirou de lá foi um homem.",
+   "visual": {
+    "meaning": "O próprio Jeremias foi jogado numa ciste",
+    "meaning_en": "O próprio Jeremias foi jogado numa ciste",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S08",
+   "block": "reflection",
+   "text": "Ebede-Meleque desceu cordas e panos, com cuidado.",
+   "visual": {
+    "meaning": "Ebede-Meleque desceu cordas e panos, com",
+    "meaning_en": "Ebede-Meleque desceu cordas e panos, com",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S09",
+   "block": "application",
+   "text": "Logo depois da frase dura, vem outra: Bendito o homem que confia no Senhor.",
+   "visual": {
+    "meaning": "Logo depois da frase dura, vem outra: Be",
+    "meaning_en": "Logo depois da frase dura, vem outra: Be",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S10",
+   "block": "application",
+   "text": "Confiar em Deus não impede pedir ajuda.",
+   "visual": {
+    "meaning": "Confiar em Deus não impede pedir ajuda.",
+    "meaning_en": "Confiar em Deus não impede pedir ajuda.",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S11",
+   "block": "application",
+   "text": "Se alguém te feriu, a cautela é justa. Mas você não precisa viver sozinho.",
+   "visual": {
+    "meaning": "Se alguém te feriu, a cautela é justa. M",
+    "meaning_en": "Se alguém te feriu, a cautela é justa. M",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  },
+  {
+   "id": "S12",
+   "block": "conclusion",
+   "text": "Quem Deus já usou para cuidar de você?",
+   "visual": {
+    "meaning": "Quem Deus já usou para cuidar de você?",
+    "meaning_en": "Quem Deus já usou para cuidar de você?",
+    "emotion": "",
+    "mood": "mid",
+    "queries": [],
+    "prefer": [],
+    "avoid": [],
+    "shot": "gravura ou pintura"
+   }
+  }
+ ],
+ "asr_pt_notation": true,
+ "audio_sha256": "PREENCHER",
+ "music_page": "propria"
+}
