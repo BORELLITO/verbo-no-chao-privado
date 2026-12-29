@@ -333,7 +333,7 @@
      "id": "a4",
      "texto": "PELA DOR?",
      "y": 982,
-     "em": "S01:pela-0.1",
+     "em": "S01:pela-0.37",
      "rot": -1.2,
      "fs": 94,
      "cor": "laranja",
@@ -344,8 +344,8 @@
      "e": "caneta",
      "forma": "circulo",
      "alvo": "a4",
-     "em": "S01:dor+0.15",
-     "dur": 0.35
+     "em": "S01:dor-0.30",
+     "dur": 0.32
     }
    ]
   },
@@ -526,7 +526,7 @@
      "texto": "OS OUTROS",
      "y": 965,
      "fs": 110,
-     "em": "S04:outros-0.35",
+     "em": "S04:outros-0.63",
      "rot": -1.2,
      "de": "baixo",
      "cor": "laranja"
@@ -592,8 +592,8 @@
      "e": "caneta",
      "forma": "circulo",
      "alvo": "e2",
-     "em": "S05:bondade+0.1",
-     "dur": 0.4
+     "em": "S05:bondade-0.05",
+     "dur": 0.32
     }
    ]
   },
@@ -794,8 +794,8 @@
      "e": "caneta",
      "forma": "risco",
      "alvo": "j2",
-     "em": "S10:cobrando+0.08",
-     "dur": 0.4
+     "em": "S10:cobrando-0.06",
+     "dur": 0.32
     }
    ]
   },
