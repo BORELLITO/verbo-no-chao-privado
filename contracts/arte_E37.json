@@ -492,7 +492,7 @@
      "texto": "AJUDAR ALGUÉM",
      "y": 960,
      "fs": 86,
-     "em": "S05:ajudar-0.15",
+     "em": "S05:ajudar-0.22",
      "rot": -1.2,
      "de": "esq",
      "cor": "laranja",
@@ -502,8 +502,8 @@
      "e": "caneta",
      "forma": "sublinhado",
      "alvo": "u3",
-     "em": "S05:alguém",
-     "dur": 0.5
+     "em": "S05:alguém-0.18",
+     "dur": 0.32
     }
    ]
   },
@@ -552,7 +552,7 @@
      "texto": "ARMADILHAS",
      "y": 990,
      "fs": 92,
-     "em": "S06:armadilhas-0.2",
+     "em": "S06:armadilhas-0.20",
      "rot": 1.4,
      "de": "dir",
      "cor": "laranja",
@@ -602,7 +602,7 @@
      "texto": "DORES",
      "y": 930,
      "fs": 150,
-     "em": "S07:dores-0.3",
+     "em": "S07:dores-0.43",
      "rot": -2.0,
      "de": "esq",
      "som": 1.6,
@@ -738,8 +738,8 @@
      "e": "caneta",
      "forma": "circulo",
      "alvo": "y3",
-     "em": "S09:ganho",
-     "dur": 0.6
+     "em": "S09:ganho-0.17",
+     "dur": 0.32
     }
    ]
   },
@@ -833,7 +833,7 @@
      "texto": "REPARTAM",
      "y": 950,
      "fs": 130,
-     "em": "S11:repartam-0.25",
+     "em": "S11:repartam-0.28",
      "rot": -1.8,
      "de": "esq",
      "som": 1.5,
