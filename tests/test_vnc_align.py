@@ -111,6 +111,8 @@ class TirarDoSilencio(unittest.TestCase):   # HISTORIAS 5, 24/12/2026: "Davi" en
         r, m = A.tirar_do_silencio(w, s, sr, 2.4); self.assertAlmostEqual(r[1]["start"], 1.4, delta=.03); self.assertEqual((r[0]["start"], r[2]["start"]), (.5, 1.8))
         w = [{"text": "na", "start": .5, "end": .8}, {"text": "carga", "start": .82, "end": 1.27}, {"text": "e", "start": 1.4, "end": 1.6}]
         self.assertEqual(A.tirar_do_silencio(w, s, sr, 2.4)[0][1]["start"], .82)   # no meio da frase nao mexe
+        w = [{"text": "verdade.", "start": .3, "end": .68}, {"text": "Ele", "start": .68, "end": 1.52}, {"text": "escrevia", "start": 1.8, "end": 2.3}]   # FORA 22: marcada 0,2 s antes do fim do som
+        self.assertAlmostEqual(A.tirar_do_silencio(w, s, sr, 2.4)[0][1]["start"], 1.4, delta=.03)
 
 
 class NumeroPorExtenso(unittest.TestCase):
