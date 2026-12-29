@@ -1,0 +1,44 @@
+{
+ "episodio": "E86",
+ "nome": "FORA DO CONTEXTO 34 — “DEUS AJUDA QUEM CEDO MADRUGA”: E QUEM ESTÁ CANSADO?",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
+ "tentativas": 0,
+ "avisos_previa": 0,
+ "modo": "completo",
+ "run_id": "52612822164",
+ "pedido": null,
+ "impressao": {
+  "roteiro": "a400bfb79a89e51cec2418865bf63b2d36a2dd5a688f72001b6ecf31231b96f8",
+  "voz": "236e243c5e2db7eec911f496e5af0a66affb1f11bdea55461044d27649507d24",
+  "plano": "68e7085ba9e288536ad543ec96d9a869da109fe3800e3bdb88ce11ceeaeb2621",
+  "capa": "233f019f64d26a8451c7e03eadf2c691d1ea91ae55951a3956d92ed505d2b6fd"
+ },
+ "versoes": {
+  "nucleo": 13,
+  "fora_mesa": 11,
+  "commit": "36058f2680d2"
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "52612822164",
+   "quando": "2026-12-29T21:25Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "52612822164",
+   "quando": "2026-12-29T21:25Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "52612822164",
+   "quando": "2026-12-29T21:25Z"
+  }
+ },
+ "quando": "2026-12-29T21:25Z",
+ "dono_aprovou": false,
+ "drive": null,
+ "historico": []
+}
