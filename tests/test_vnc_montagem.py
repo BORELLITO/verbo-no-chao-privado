@@ -5,7 +5,7 @@ from motores.campos import ignorados
 from tests import test_motores_render as G   # pelo modulo, para nao repetir os testes dele aqui
 from tools import vnc_montagem as V
 R, TEM, ler = G.R, G.TEM, G.ler
-M = list(V.regra()["montagens"]); P = lambda m: V.exemplo(ler(R / "contracts/arte_E66.json"), m)
+M = list(V.regra()["montagens"]); P = lambda m: V.exemplo(ler(R / "prototipos/fora_30_plano_original_26dez.json"), m)   # plano fixo de exemplo: o do episodio muda quando ele e refeito
 
 
 class Sorteio(unittest.TestCase):
