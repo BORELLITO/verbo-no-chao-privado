@@ -7,7 +7,7 @@
  "variacao": {
   "objeto_simbolo": "a frase popular em papel rasgado",
   "abertura": "casal contando moedas com a frase montada pela fala",
-  "transicao": "voo sobre a mesa",
+  "transicao": "a camera chega nas moedas, abre em Judas e caminha com as respigadeiras",
   "virada": "a palavra que faltava (O AMOR DO) entra na frase e o texto fica igual ao versículo"
  },
  "estacoes": {
@@ -225,10 +225,26 @@
    "estacao": "A",
    "camera": {
     "zoom": [
-     0.97,
-     1.0
+     1.1,
+     1.1
     ],
-    "giro": -1.2
+    "giro": -1.2,
+    "foco": [
+     {
+      "em": "S01",
+      "x": 540,
+      "y": 820,
+      "z": 1.0,
+      "dur": 0.75
+     },
+     {
+      "em": "S01:você-0.25",
+      "x": 500,
+      "y": 690,
+      "z": 1.32,
+      "dur": 0.7
+     }
+    ]
    },
    "sem_legenda": [
     [
@@ -250,7 +266,7 @@
      "id": "t1",
      "texto": "DINHEIRO É",
      "y": 764,
-     "em": "S01:Dinheiro",
+     "em": "S01-0.5",
      "rot": -2.4,
      "desce": {
       "em": "S04+0.65",
@@ -264,7 +280,7 @@
      "id": "t2",
      "texto": "A RAIZ DE",
      "y": 868,
-     "em": "S01:#2",
+     "em": "S01-0.5",
      "rot": 1.8,
      "sai": "S04+0.35",
      "x": 318,
@@ -275,7 +291,7 @@
      "id": "t3",
      "texto": "TODO MAL",
      "y": 972,
-     "em": "S01:todo",
+     "em": "S01-0.5",
      "rot": -1.4,
      "sai": "S04+0.5",
      "x": 207,
@@ -285,7 +301,7 @@
      "e": "caneta",
      "forma": "circulo",
      "alvo": "t3",
-     "em": "S01:também",
+     "em": "S01:raiz-0.2",
      "sai": "S02-0.1"
     }
    ]
@@ -294,10 +310,26 @@
    "estacao": "A",
    "camera": {
     "zoom": [
-     1.02,
-     1.05
+     1.0,
+     1.0
     ],
-    "giro": -0.6
+    "giro": -0.6,
+    "foco": [
+     {
+      "em": "S02-1.6",
+      "x": 500,
+      "y": 690,
+      "z": 1.32,
+      "dur": 0.1
+     },
+     {
+      "em": "S02-0.1",
+      "x": 540,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.6
+     }
+    ]
    },
    "elementos": [
     {
@@ -318,18 +350,51 @@
    "estacao": "B",
    "camera": {
     "zoom": [
-     0.98,
-     1.03
+     1.0,
+     1.0
     ],
-    "giro": 1.2
+    "giro": 0.6,
+    "foco": [
+     {
+      "em": "S03:amor-0.2",
+      "x": 540,
+      "y": 700,
+      "z": 1.08,
+      "dur": 0.9
+     }
+    ]
    },
    "elementos": [
+    {
+     "e": "tira",
+     "id": "r1",
+     "texto": "1 TIMÓTEO",
+     "y": 470,
+     "fs": 124,
+     "em": "S03-0.4",
+     "rot": -2.0,
+     "de": "esq",
+     "sai": "S03:porque-0.30"
+    },
+    {
+     "e": "tira",
+     "id": "r2",
+     "texto": "6:10",
+     "y": 745,
+     "fs": 190,
+     "em": "S03:seis-0.2",
+     "rot": 1.6,
+     "de": "dir",
+     "sai": "S03:porque-0.22",
+     "som": 1.6,
+     "cor": "laranja"
+    },
     {
      "e": "pagina",
      "cena": "S03",
      "apos": 5,
      "ref": "1 TIMÓTEO 6:10",
-     "ref_em": "S03:Timóteo",
+     "ref_em": "S03:porque-0.10",
      "linhas": [
       1,
       3,
@@ -341,19 +406,22 @@
       1,
       3
      ],
-     "marca_em": "S03:do",
-     "y": 330,
-     "em": "S03"
+     "marca_em": "S03:amor-0.2",
+     "y": 350,
+     "em": "S03:porque-0.4",
+     "de": "dir",
+     "z": 60,
+     "alt": 900
     },
     {
      "e": "recorte",
      "obra": "E37-paulo",
      "x": 592,
-     "y": 560,
+     "y": 590,
      "w": 392,
-     "em": "S03:versículo",
+     "em": "S03:dinheiro",
      "rot": 2,
-     "z": 60
+     "z": 61
     }
    ]
   },
@@ -402,51 +470,33 @@
    "estacao": "C",
    "camera": {
     "zoom": [
-     0.97,
-     1.04
-    ]
+     1.06,
+     1.0
+    ],
+    "giro": 1.0
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E37-pao",
-     "x": 110,
-     "y": 398,
-     "w": 860,
-     "rot": -1.2,
+     "x": 30,
+     "y": 396,
+     "w": 1020,
+     "rot": -1.0,
      "em": "S05-0.4",
      "de": "baixo"
     },
     {
      "e": "tira",
-     "id": "u1",
-     "texto": "O PÃO",
-     "y": 800,
-     "em": "S05:pão",
-     "rot": -2,
-     "x": 93,
-     "fs": 76
-    },
-    {
-     "e": "tira",
-     "id": "u2",
-     "texto": "O ALUGUEL",
-     "y": 898,
-     "em": "S05:aluguel",
-     "rot": 1.6,
-     "x": 316,
-     "fs": 76
-    },
-    {
-     "e": "tira",
      "id": "u3",
      "texto": "AJUDAR ALGUÉM",
-     "y": 1000,
-     "em": "S05:ajudar",
+     "y": 960,
+     "fs": 86,
+     "em": "S05:ajudar-0.15",
      "rot": -1.2,
+     "de": "esq",
      "cor": "laranja",
-     "x": 42,
-     "fs": 80
+     "x": 40
     },
     {
      "e": "caneta",
@@ -461,9 +511,10 @@
    "estacao": "D",
    "camera": {
     "zoom": [
-     0.98,
-     1.05
-    ]
+     1.0,
+     1.06
+    ],
+    "giro": -1
    },
    "elementos": [
     {
@@ -478,49 +529,34 @@
     {
      "e": "recorte",
      "obra": "E37-trapaca",
-     "x": 215,
+     "x": 120,
      "y": 425,
-     "w": 650,
+     "w": 800,
      "em": "S06-0.4",
      "de": "dir"
     },
     {
      "e": "tira",
-     "id": "v1",
-     "texto": "QUEM QUER FICAR RICO",
-     "y": 790,
-     "em": "S06:quem",
-     "fs": 57,
-     "rot": 1.2,
-     "x": 38
-    },
-    {
-     "e": "tira",
      "id": "v2",
      "texto": "TENTAÇÃO",
-     "y": 884,
-     "em": "S06:tentação",
-     "rot": -2.2,
-     "cor": "laranja",
-     "x": 54,
-     "fs": 80
+     "y": 880,
+     "fs": 76,
+     "em": "S06:tentação-0.2",
+     "rot": -2.0,
+     "de": "esq",
+     "x": 40
     },
     {
      "e": "tira",
      "id": "v3",
      "texto": "ARMADILHAS",
-     "y": 988,
-     "em": "S06:armadilhas",
+     "y": 990,
+     "fs": 92,
+     "em": "S06:armadilhas-0.2",
      "rot": 1.4,
+     "de": "dir",
      "cor": "laranja",
-     "x": 215,
-     "fs": 80
-    },
-    {
-     "e": "caneta",
-     "forma": "circulo",
-     "alvo": "v3",
-     "em": "S06:armadilhas+0.5"
+     "x": 150
     }
    ]
   },
@@ -529,46 +565,49 @@
    "camera": {
     "zoom": [
      1.0,
-     1.07
+     1.0
+    ],
+    "giro": 0.8,
+    "foco": [
+     {
+      "em": "S07-1.6",
+      "x": 760,
+      "y": 727,
+      "z": 1.45,
+      "dur": 0.1
+     },
+     {
+      "em": "S07:afastaram-0.3",
+      "x": 540,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.8
+     }
     ]
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E37-judas",
-     "x": 140,
-     "y": 398,
-     "w": 800,
-     "rot": 1.2,
-     "em": "S07-0.4",
+     "x": 40,
+     "y": 396,
+     "w": 1000,
+     "rot": 0.8,
+     "em": "S07-0.42",
      "de": "cima"
     },
     {
      "e": "tira",
-     "id": "w1",
-     "texto": "SE AFASTARAM DA FÉ",
-     "y": 868,
-     "em": "S07:afastaram",
-     "fs": 64,
-     "rot": -1.6,
-     "x": 41
-    },
-    {
-     "e": "tira",
      "id": "w2",
-     "texto": "E SE ENCHERAM DE DORES",
-     "y": 985,
-     "em": "S07:encheram",
-     "fs": 51,
-     "rot": 1.3,
-     "x": 41
-    },
-    {
-     "e": "caneta",
-     "forma": "sublinhado",
-     "alvo": "w2",
-     "em": "S07:dores",
-     "dur": 0.5
+     "texto": "DORES",
+     "y": 930,
+     "fs": 150,
+     "em": "S07:dores-0.3",
+     "rot": -2.0,
+     "de": "esq",
+     "som": 1.6,
+     "cor": "laranja",
+     "x": 60
     }
    ]
   },
@@ -637,9 +676,10 @@
    "estacao": "G",
    "camera": {
     "zoom": [
-     0.97,
-     1.04
-    ]
+     1.07,
+     1.0
+    ],
+    "giro": -1.1
    },
    "elementos": [
     {
@@ -654,49 +694,52 @@
     {
      "e": "recorte",
      "obra": "E37-gracas",
-     "x": 370,
+     "x": 30,
      "y": 440,
-     "w": 430,
+     "w": 480,
      "em": "S09-0.4",
-     "de": "baixo"
+     "de": "esq"
     },
     {
      "e": "tira",
      "id": "y1",
      "texto": "PIEDADE",
-     "y": 780,
-     "em": "S09:piedade",
-     "rot": -2,
-     "x": 108,
-     "fs": 78
+     "y": 540,
+     "fs": 72,
+     "em": "S09:piedade-0.2",
+     "rot": -1.6,
+     "de": "dir",
+     "x": 590
     },
     {
      "e": "tira",
      "id": "y2",
-     "texto": "+ CONTENTAMENTO",
-     "y": 880,
-     "em": "S09:contentamento",
-     "fs": 69,
+     "texto": "CONTENTAMENTO",
+     "y": 660,
+     "fs": 54,
+     "em": "S09:contentamento-0.2",
      "rot": 1.4,
-     "x": 45
+     "de": "dir",
+     "x": 480
     },
     {
      "e": "tira",
      "id": "y3",
      "texto": "GRANDE GANHO",
-     "y": 985,
-     "em": "S09:grande",
-     "cor": "laranja",
+     "y": 970,
+     "fs": 92,
+     "em": "S09:grande-0.15",
      "rot": -1.4,
-     "x": 45,
-     "fs": 84
+     "de": "baixo",
+     "cor": "laranja",
+     "x": 40
     },
     {
      "e": "caneta",
      "forma": "circulo",
      "alvo": "y3",
      "em": "S09:ganho",
-     "dur": 0.7
+     "dur": 0.6
     }
    ]
   },
@@ -704,47 +747,49 @@
    "estacao": "H",
    "camera": {
     "zoom": [
-     0.98,
-     1.05
+     1.0,
+     1.03
+    ],
+    "giro": 0.4,
+    "foco": [
+     {
+      "em": "S10-1.6",
+      "x": 330,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.1
+     },
+     {
+      "em": "S10:desistir-0.2",
+      "x": 700,
+      "y": 830,
+      "z": 1.0,
+      "dur": 2.4
+     }
     ]
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E37-respigas",
-     "x": 206,
-     "y": 398,
-     "w": 667,
-     "rot": -1.4,
-     "em": "S10-0.4",
+     "x": -130,
+     "y": 396,
+     "w": 1290,
+     "rot": 0,
+     "em": "S10-0.42",
      "de": "dir"
-    },
-    {
-     "e": "tira",
-     "id": "z1",
-     "texto": "DESISTIR",
-     "y": 856,
-     "em": "S10:desistir",
-     "rot": -2,
-     "x": 109,
-     "fs": 84
-    },
-    {
-     "e": "caneta",
-     "forma": "risco",
-     "alvo": "z1",
-     "em": "S10:desistir+0.45"
     },
     {
      "e": "tira",
      "id": "z2",
      "texto": "A FALTA NÃO MANDA",
-     "y": 980,
-     "em": "S10:falta",
+     "y": 990,
      "fs": 66,
+     "em": "S10:falta-0.15",
      "rot": 1.2,
+     "de": "dir",
      "cor": "laranja",
-     "x": 46
+     "x": 206
     }
    ]
   },
@@ -752,9 +797,10 @@
    "estacao": "I",
    "camera": {
     "zoom": [
-     0.97,
-     1.05
-    ]
+     1.0,
+     1.07
+    ],
+    "giro": -0.8
    },
    "elementos": [
     {
@@ -769,42 +815,24 @@
     {
      "e": "recorte",
      "obra": "E37-esmola",
-     "x": 210,
+     "x": 130,
      "y": 425,
-     "w": 660,
+     "w": 800,
      "em": "S11-0.4",
      "de": "cima"
     },
     {
      "e": "tira",
-     "id": "k1",
-     "texto": "CONFIEM EM DEUS",
-     "y": 772,
-     "em": "S11:confiem",
-     "fs": 74,
-     "rot": -1.6,
-     "x": 36
-    },
-    {
-     "e": "tira",
-     "id": "k2",
-     "texto": "SEJAM GENEROSOS",
-     "y": 874,
-     "em": "S11:sejam",
-     "fs": 70,
-     "rot": 1.2,
-     "x": 37
-    },
-    {
-     "e": "tira",
      "id": "k3",
      "texto": "REPARTAM",
-     "y": 980,
-     "em": "S11:repartam",
+     "y": 950,
+     "fs": 130,
+     "em": "S11:repartam-0.25",
+     "rot": -1.8,
+     "de": "esq",
+     "som": 1.5,
      "cor": "laranja",
-     "rot": -2,
-     "x": 228,
-     "fs": 86
+     "x": 60
     }
    ]
   },
@@ -812,64 +840,82 @@
    "estacao": "J",
    "camera": {
     "zoom": [
-     0.97,
-     1.06
-    ]
+     1.0,
+     1.07
+    ],
+    "giro": 1.0
    },
    "elementos": [
     {
      "e": "recorte",
      "obra": "E37-balanca",
-     "x": 305,
-     "y": 345,
-     "w": 470,
+     "x": 560,
+     "y": 372,
+     "w": 480,
      "em": "S12-0.4",
      "de": "dir"
     },
     {
      "e": "tira",
      "id": "m1",
-     "texto": "QUANTO VOCÊ TEM?",
-     "y": 790,
-     "em": "S12:quanto",
-     "fs": 67,
-     "rot": -1.4,
-     "x": 45
+     "texto": "QUANTO",
+     "y": 560,
+     "fs": 84,
+     "em": "S12:quanto-0.15",
+     "rot": -1.6,
+     "de": "esq",
+     "x": 40
+    },
+    {
+     "e": "tira",
+     "id": "m4",
+     "texto": "VOCÊ TEM?",
+     "y": 675,
+     "fs": 72,
+     "em": "S12:você-0.1",
+     "rot": 1.2,
+     "de": "esq",
+     "x": 26
     },
     {
      "e": "caneta",
      "forma": "risco",
-     "alvo": "m1",
-     "em": "S12:tem@fim"
+     "alvo": [
+      "m1",
+      "m4"
+     ],
+     "em": "S12:tem@fim",
+     "dur": 0.5
     },
     {
      "e": "tira",
      "id": "m2",
      "texto": "QUEM ESTÁ",
-     "y": 888,
-     "em": "S12:quem",
+     "y": 860,
+     "fs": 84,
+     "em": "S12:está-0.2",
      "rot": 1.4,
-     "cor": "laranja",
-     "x": 145,
-     "fs": 80
+     "de": "esq",
+     "x": 60
     },
     {
      "e": "tira",
      "id": "m3",
      "texto": "NO COMANDO?",
-     "y": 992,
-     "em": "S12:comando",
+     "y": 985,
+     "fs": 94,
+     "em": "S12:comando-0.1",
      "rot": -1.4,
+     "de": "baixo",
      "cor": "laranja",
-     "x": 141,
-     "fs": 80
+     "x": 40
     },
     {
      "e": "caneta",
      "forma": "circulo",
      "alvo": "m3",
      "em": "S12:comando@fim",
-     "dur": 0.9
+     "dur": 0.7
     }
    ]
   }
