@@ -10,7 +10,7 @@
 | Em produção | nada montando |
 | Marca | logo B nas 4 redes e no motor; só o DORES 35 e o FORA 32 do estoque têm o logo novo (volta: execução 52379941985, `vnc/dores35-bb63035c55`, `vnc/dores35-capa-a221a60f84`). Os outros 47 ficam com o antigo |
 | Postagem | LIBERADA pelo dono (25/12 16:05) só para a grade, pelo Chrome dele: docs/23. API da Meta fora de uso |
-| Retenção (TikTok Studio, 25/12, 5 vídeos no visual antigo) | tempo médio de 4,2 a 6,7 s; a maioria sai em 0:02; até o fim 0,5% a 4,9% |
+| Resultado nas redes (lido em 29/12, 09h) | Tabela na seção 7: Facebook disparou (5.272 no HISTÓRIAS 4 e 4.971 no FORA 16); YouTube parado (230 em 28 dias) |
 
 Execução e aprovação de cada vídeo: `data/linha/<EP>.json`. Ids da hospedagem: `publicacao/midia_v1.json`.
 
@@ -31,7 +31,7 @@ Base comum: `motores/nucleo` v13. Código, instruções e memória: `motores/`. 
 | ORANDO COM O VERBO | 1 a 5 | nenhum; fora da grade | parado |
 
 ## 4. Decisões abertas do dono
-1. YouTube tem 3 vídeos PRIVADOS no visual antigo (FORA 15, DORES 18, FORA 16): apagar exige ok.
+1. YouTube: os 3 vídeos no visual antigo que estavam privados (FORA 15 `ruuUocHa7fg`, DORES 18 `OC82qmJN9RI`, FORA 16 `BNTlD2Hvz-o`) estão PÚBLICOS desde 28/12, duplicando os novos (visto em 29/12; causa não verificada; 0 visualização). Voltar a privado, ou apagar, exige ok.
 2. Voz de HISTÓRIAS do 21 em diante (até a 20 já autorizadas).
 3. Colar docs/17 nas instruções do projeto no claude.ai (o texto de lá é o de 26/12).
 4. O que postar depois de 14/01.
@@ -61,3 +61,16 @@ O que ainda pesa: desenhar os quadros (4 a 5 min; só cai dividindo entre máqui
 - Diferenças antigas entre redes, só no ORANDO: Instagram sem o 4 e o 5; TikTok sem o 4.
 - As LEGENDAS DE POSTAGEM .txt no Drive dos vídeos da grade são a versão sem o convite: vale o texto de `vnc_postar.py ensaio`.
 - Ideia: a linha não tem modo "só o som"; trocar a música remonta tudo.
+
+## 7. Resultado nas redes (lido nas telas das 4 redes em 29/12, cerca de 09h; só leitura)
+| Vídeo | Facebook | TikTok (tempo médio) | Instagram | YouTube |
+|---|---|---|---|---|
+| FORA 15, 25/12 | 118 | 74 (4,1 s) | 25 | 5 |
+| DORES 18, 26/12 | 153 | 156 (4,8 s) | 14 | 4 |
+| HISTÓRIAS 4, 27/12 | 5.272 (9 s; 19 seguidores) | 229 (15,1 s) | 304 | 5 |
+| FORA 16, 28/12 | 4.971 (8 s; 6 seguidores) | 84 (8,3 s) | 9 | 2 |
+| Antes: HISTÓRIAS 1 / 2 / 3 | 212 / 229 / 222 | 106 (2,9 s) / 511 (3,4 s) / 471 (4,4 s) | 224 / 63 / 29 | 49 / 8 / 9 |
+- Facebook: 99,5% de quem viu não segue a Página; 45 anos ou mais = 69% no HISTÓRIAS 4 e 65% no FORA 16. Seguidores: 35.
+- Ainda perde a maioria em 0:01 ou 0:02, nas duas redes que mostram.
+- YouTube: 67% das visualizações dos Shorts vêm de busca e só 12% do feed.
+- Cuidado: 4 vídeos, idades diferentes. HIPÓTESE, não prova. Não muda a grade; reler depois do dia 02/01, com 3 HISTÓRIAS no motor novo.
