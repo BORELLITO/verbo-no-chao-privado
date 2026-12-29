@@ -159,10 +159,8 @@ def imagem_repetida(p):
     if int(re.sub(r"\D", "", str(p.get("episode") or "0")) or 0) < 84: return []
     n, pes = {}, (p.get("pessoa") or {}).get("obra"); mot = p.get("repete") or {}
     for s, c in p.get("cenas", {}).items():
-        for o in {c.get("obra")} | {x.get("obra") for x in c.get("elementos", [])} - {None}: n.setdefault(o, []).append(s)
-    ob, url = p.get("obras") or {}, {}   # a mesma pintura cadastrada com dois nomes tambem e repeticao
-    for o in n: url.setdefault((ob.get(o) or {}).get("url") or o, []).append(o)
-    rep = {g[0]: sorted({s for o in g for s in n[o]}) for g in url.values() if sum(len(n[o]) for o in g) > 1}
+        for o in ({c.get("obra")} | {x.get("obra") for x in c.get("elementos", [])}) - {None}: n.setdefault(o, []).append(s)
+    rep = {o: v for o, v in n.items() if len(v) > 1}   # a mesma pintura com dois nomes ja para em obra_unica
     if (p.get("motor"), p.get("montagem")) in MESMA_IMAGEM: rep.setdefault(pes or next((o for o in n if o), "?"), ["o video todo"])
     return [f"imagem repetida no video sem motivo: {o} ({', '.join(v)}); trocar a cena, ou escrever `repete`: {{\"{o}\": \"por que a fala pede\"}}" for o, v in rep.items() if len(str(mot.get(o) or "").split()) < 5]
 
