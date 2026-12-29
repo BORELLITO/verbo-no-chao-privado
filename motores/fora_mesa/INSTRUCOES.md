@@ -59,3 +59,10 @@ No TikTok, a maioria saía aos 2 s. Todo episódio novo: (1) quadro 0 já com im
 Como fazer aqui: tiras do título com `em: "S01-0.5"`, câmera com `foco` de zoom 1.1 para 1.0 em 0,75 s, tira laranja em +0,45 s, `foto` nova em `"S01:palavra-0.4"` com `som`, e a antiga com `sai` e `som_sai`.
 
 **Som:** estilo Investigação, trilha composta para as cenas do vídeo (`som/INSTRUCOES.md`, `python tools/vnc_som.py criar <EP>`). A hora de cada efeito sai deste motor; o som é o gravado.
+
+## Desenho das cenas (aprovado pelo dono em 29/12/2026: FORA 28 às 12:28, 23 às 13:54, demais às 15:50; cobrado em 29/12 19:16)
+Vale para TODO episódio e para as SEIS montagens, não só para a mesa. Modelo: planos do FORA 17 a 30 (`prototipos/fora_variados_29dez/`). FORA 31 e 32 NÃO são modelo: o 31 ficou com o plano de 27/12 e no 32 só mudou o versículo.
+- Cada cena com desenho próprio: close no rosto, imagem de lado com a palavra ao lado, cena larga com a câmera andando, palavra gigante, palavra em cima, cena sem palavra.
+- A tira não pode ser uma segunda legenda: a palavra que já está na legenda não se repete colada em cima dela, na mesma foto. Uma tira forte por cena; duas só quando há contraste (PEDRAS / EM PÃES), em lugares diferentes da foto.
+- Medida dos aprovados (17 a 30): duas tiras empilhadas junto da legenda em 1 a 4 cenas; palavras da fala repetidas em tira, 20% a 32%. Reprovados por isto: FORA 33, 34 e 35 na primeira versão (4, 6 e 10 cenas; 40%, 37% e 38%).
+- Antes de montar: medir isto no plano e pôr a prévia ao lado de um dos 14.
