@@ -13,7 +13,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: vnc-arte${{ inputs.episodio && '-linha' || '' }}   # a linha nao derruba da fila uma montagem avulsa
+  group: vnc-arte${{ inputs.episodio && '-linha' || format('-{0}', github.sha) }}   # montagens avulsas de episodios diferentes correm juntas; a linha continua uma por vez
   cancel-in-progress: false
 env:
   PIP_CONSTRAINT: ${{ github.workspace }}/contracts/pip_versoes.txt   # versoes unicas, medidas na montagem
