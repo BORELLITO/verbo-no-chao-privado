@@ -4,9 +4,9 @@
 | Parte | Situação |
 |---|---|
 | Motores (3) | prontos, aprovados, selos em dia; suíte de testes no main |
-| Último postado | FORA 16 (EIS QUE ESTOU À PORTA), 28/12, nas 4 redes; links em `data/postagens.json` |
-| Próximo a postar | DORES 19 (DEUS É O NOSSO REFÚGIO), 29/12 às 19:05; grade: `python tools/vnc_producao.py grade` |
-| Estoque | 49 vídeos aprovados, no Drive ESTOQUE e hospedados: 17 da grade liberada (29/12 a 14/01) e 32 fora dela (FORA 22 a 32, DORES 25 a 35, HISTÓRIAS 11 a 20), que só entram com liberação nova |
+| Último postado | DORES 19 (DEUS É O NOSSO REFÚGIO), 29/12 às 19:05, nas 4 redes; links em `data/postagens.json` |
+| Próximo a postar | HISTÓRIAS 5 (DAVI E GOLIAS), 30/12 às 21:49; grade: `python tools/vnc_producao.py grade` |
+| Estoque | 48 vídeos aprovados, no Drive ESTOQUE e hospedados: 16 da grade liberada (30/12 a 14/01) e 32 fora dela (FORA 22 a 32, DORES 25 a 35, HISTÓRIAS 11 a 20), que só entram com liberação nova |
 | Em produção | nada montando |
 | Marca | logo B nas 4 redes e no motor; no estoque, o DORES 35 e o FORA 17 a 32 têm o logo novo (volta: execução 52379941985, `vnc/dores35-bb63035c55`, `vnc/dores35-capa-a221a60f84`). Os demais do estoque ficam com o antigo |
 | Postagem | LIBERADA pelo dono (25/12 16:05) só para a grade, pelo Chrome dele: docs/23. API da Meta fora de uso |
@@ -25,14 +25,14 @@ Base comum: `motores/nucleo` v13. Código, instruções e memória: `motores/`. 
 ## 3. Vídeos
 | Quadro | Postados | No estoque, aprovados | Próximo número |
 |---|---|---|---|
-| DORES DA VIDA | 1 a 18 | 19 DEUS É O NOSSO REFÚGIO, 20 O SENHOR É O MEU PASTOR, 21 a 34, 35 FIEL E JUSTO PARA PERDOAR | 36 |
+| DORES DA VIDA | 1 a 19 | 20 O SENHOR É O MEU PASTOR, 21 a 34, 35 FIEL E JUSTO PARA PERDOAR | 36 |
 | FORA DO CONTEXTO | 1 a 16 | 17 RAIZ DE TODO MAL?, 18 a 31, 32 “A QUEM MUITO FOI DADO”: É SÓ PARA RICO? | 33 |
 | HISTÓRIAS DA BÍBLIA | 1 a 4 | 5 DAVI E GOLIAS, 6 a 19, 20 EMAÚS: O ESTRANHO NO CAMINHO | 21 |
 | ORANDO COM O VERBO | 1 a 5 | nenhum | ENCERRADO pelo dono (29/12 09:33); o que está no ar fica |
 
 ## 4. Decisões abertas do dono
 00. **FORA 23 variado: APROVADO pelo dono em 29/12 13:54** e trocado no Drive e na hospedagem (execução 52558898560, `vnc/fora23-754a6b732a`). Volta: 51867215877, `vnc/fora23-b82789fe72`.
-0000. **FORA 33, FORA 34 e FORA 35 (pedido do dono, 29/12 16:15): PRONTOS PARA ASSISTIR, sem aprovação ainda.** 33 “MALDITO O HOMEM QUE CONFIA NO HOMEM”: E OS AMIGOS?; 34 “DEUS AJUDA QUEM CEDO MADRUGA”: E QUEM ESTÁ CANSADO?; 35 “OS ÚLTIMOS SERÃO OS PRIMEIROS”: É REVANCHE?. Internos E85, E86, E87. Roteiro com 2 rodadas do revisor; 1 voz cada (1.242 créditos); montagens sorteadas uma pintura só, quebra-cabeça e dossiê. Vídeos e execuções: `data/linha/`. Depois do ok: guardar no Drive, hospedar, estoque 52.
+0000. **FORA 33, FORA 34 e FORA 35 (pedido do dono, 29/12 16:15): PRONTOS PARA ASSISTIR, sem aprovação ainda.** 33 “MALDITO O HOMEM QUE CONFIA NO HOMEM”: E OS AMIGOS?; 34 “DEUS AJUDA QUEM CEDO MADRUGA”: E QUEM ESTÁ CANSADO?; 35 “OS ÚLTIMOS SERÃO OS PRIMEIROS”: É REVANCHE?. Internos E85, E86, E87. Roteiro com 2 rodadas do revisor; 1 voz cada (1.242 créditos); montagens sorteadas uma pintura só, quebra-cabeça e dossiê. Vídeos e execuções: `data/linha/`. Depois do ok: guardar no Drive, hospedar, estoque 51.
 000. **FORA 17 a 22, 24 a 27 e 29 a 32 VARIADOS: APROVADOS pelo dono em 29/12 15:50 e trocados** no Drive, na hospedagem e no estoque local (com o 23 e o 28, os 16 do estoque estão na versão nova). Execuções novas e antigas: `data/linha/` (historico). Planos: `contracts/`, cópia em `prototipos/fora_variados_29dez/`. As antigas saíram do Drive; as cópias ocultas na hospedagem aguardam o ok do dono para apagar.
 0. **FORA 28 variado: APROVADO pelo dono em 29/12 12:28 ("O novo está sensacional, aprovado, os antigos pode apagar"). Trocado no Drive e na hospedagem.** Volta: execução 51989630839, `vnc/fora28-ada3095ff2`, `vnc/fora28-capa-d94bbdefdb`, plano `prototipos/fora_28_plano_original_26dez.json`. Ainda para decidir, desligado: variar o desenho das cenas por sorteio (`prototipos/sorteio_completo_fora.py`) e a cor nova `barro` #6C3220.
 1. RESOLVIDO em 29/12 09:24: os três repetidos do YouTube no visual antigo (FORA 15 `ruuUocHa7fg`, DORES 18 `OC82qmJN9RI`, FORA 16 `BNTlD2Hvz-o`; enviados em 23/12, 0 visualizações) foram EXCLUÍDOS para sempre, com confirmação do dono às 09:21. Conferido na lista de Shorts: ficou só a versão nova de cada um, pública. Causa de terem aparecido públicos em 28/12: não verificada.
