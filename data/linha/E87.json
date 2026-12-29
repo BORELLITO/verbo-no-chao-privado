@@ -1,15 +1,13 @@
 {
  "episodio": "E87",
  "nome": "FORA DO CONTEXTO 35 — “OS ÚLTIMOS SERÃO OS PRIMEIROS”: É REVANCHE?",
- "estado": "PAROU_NA_CONFERENCIA",
- "parou_em": "PAROU_NA_CONFERENCIA",
- "motivos": [
-  "o video reprovou na conferencia: ler conferencia.txt"
- ],
- "tentativas": 1,
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "parou_em": null,
+ "motivos": [],
+ "tentativas": 0,
  "avisos_previa": 0,
- "modo": "completo",
- "run_id": "52631157284",
+ "modo": "so_conferencia",
+ "run_id": "52636880182",
  "pedido": null,
  "impressao": {
   "roteiro": "3d75f1a69cd23f05d3053050f5bdaa2c9f5c66cc7995753065794268690c12e5",
@@ -20,7 +18,7 @@
  "versoes": {
   "nucleo": 13,
   "fora_mesa": 11,
-  "commit": "628253993a6e"
+  "commit": "f3138125050b"
  },
  "etapas": {
   "previa": {
@@ -30,11 +28,16 @@
   },
   "montagem": {
    "ok": true,
-   "run": "52631157284",
+   "run": "52636880182",
    "quando": "2026-12-29T23:16Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "52636880182",
+   "quando": "2026-12-29T23:41Z"
   }
  },
- "quando": "2026-12-29T23:16Z",
+ "quando": "2026-12-29T23:41Z",
  "dono_aprovou": false,
  "drive": null,
  "historico": [
@@ -51,6 +54,14 @@
    "run_id": "52608034516",
    "quando": "2026-12-29T21:00Z",
    "motivos": []
+  },
+  {
+   "estado": "PAROU_NA_CONFERENCIA",
+   "run_id": "52631157284",
+   "quando": "2026-12-29T23:16Z",
+   "motivos": [
+    "o video reprovou na conferencia: ler conferencia.txt"
+   ]
   }
  ]
 }
