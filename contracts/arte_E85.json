@@ -72,7 +72,7 @@
   },
   "I": {
    "ponto": [
-    0.62,
+    0.55,
     0.8
    ],
    "zoom": 2.8
@@ -94,7 +94,7 @@
   "L": {
    "ponto": [
     0.5,
-    0.5
+    0.62
    ],
    "zoom": 1.0
   }
@@ -178,7 +178,8 @@
      "em": "S01:confia+0.35",
      "dur": 0.4,
      "alvo": "a3",
-     "estacao": "Z"
+     "estacao": "Z",
+     "sai": "S02-0.45"
     }
    ]
   },
@@ -304,7 +305,7 @@
      "texto": "DO SENHOR",
      "y": 995,
      "fs": 90,
-     "em": "S04:senhor-0.4",
+     "em": "S04:coração-0.05",
      "rot": 1.3,
      "de": "esq",
      "cor": "laranja"
@@ -383,7 +384,8 @@
      "forma": "sublinhado",
      "em": "S06:deus-0.1",
      "dur": 0.4,
-     "alvo": "f2"
+     "alvo": "f2",
+     "sai": "S07-0.45"
     }
    ]
   },
@@ -414,7 +416,7 @@
      "texto": "NUMA CISTERNA",
      "y": 390,
      "fs": 96,
-     "em": "S07:cisterna-0.45",
+     "em": "S07:próprio-0.1",
      "rot": -1.3,
      "de": "esq",
      "sai": "S07:quem-0.5"
@@ -444,6 +446,17 @@
     "giro": 0.9
    },
    "elementos": [
+    {
+     "e": "tira",
+     "id": "h0",
+     "texto": "EBEDE-MELEQUE",
+     "y": 455,
+     "fs": 88,
+     "em": "S08-0.25",
+     "rot": 1.2,
+     "de": "dir",
+     "sai": "S08:cordas-0.45"
+    },
     {
      "e": "tira",
      "id": "h1",
@@ -528,7 +541,7 @@
      "texto": "PEDIR AJUDA",
      "y": 985,
      "fs": 96,
-     "em": "S10:pedir-0.35",
+     "em": "S10:impede-0.35",
      "rot": -1.2,
      "de": "esq",
      "cor": "laranja"
@@ -536,9 +549,10 @@
     {
      "e": "caneta",
      "forma": "sublinhado",
-     "em": "S10:ajuda-0.05",
+     "em": "S10:pedir",
      "dur": 0.35,
-     "alvo": "j1"
+     "alvo": "j1",
+     "sai": "S11-0.45"
     }
    ]
   },
@@ -593,7 +607,8 @@
      "em": "S11:sozinho-0.05",
      "dur": 0.35,
      "alvo": "k2",
-     "estacao": "K"
+     "estacao": "K",
+     "sai": "S12-0.45"
     }
    ]
   },
@@ -623,7 +638,7 @@
      "e": "tira",
      "id": "l1",
      "texto": "QUEM DEUS JÁ USOU?",
-     "y": 1018,
+     "y": 1026,
      "fs": 64,
      "em": "S12:usou-0.35",
      "rot": -1.0,
