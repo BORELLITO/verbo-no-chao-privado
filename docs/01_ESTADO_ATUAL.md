@@ -33,7 +33,7 @@ Base comum: `motores/nucleo` v13. Código, instruções e memória: `motores/`. 
 ## 4. Decisões abertas do dono
 1. RESOLVIDO em 29/12 09:24: os três repetidos do YouTube no visual antigo (FORA 15 `ruuUocHa7fg`, DORES 18 `OC82qmJN9RI`, FORA 16 `BNTlD2Hvz-o`; enviados em 23/12, 0 visualizações) foram EXCLUÍDOS para sempre, com confirmação do dono às 09:21. Conferido na lista de Shorts: ficou só a versão nova de cada um, pública. Causa de terem aparecido públicos em 28/12: não verificada.
 2. Voz de HISTÓRIAS do 21 em diante (até a 20 já autorizadas).
-3. Colar docs/17 nas instruções do projeto no claude.ai (o texto de lá é o de 26/12).
+3. Colar docs/17 nas instruções do projeto no claude.ai (o texto de lá é o de 26/12). FEITO em 29/12 (ok do dono às 10:44): entrou o ADENDO DE 29/12 no fim das instruções, sem tirar nada (texto em docs/24, seção 11).
 4. O que postar depois de 14/01.
 5. Só anotado, porque muda imagem ou som: cor do vídeo sem etiqueta (BT.601; o celular pode mostrar os escuros um pouco diferentes); som em mono; cartão final com cerca de 7 s.
 

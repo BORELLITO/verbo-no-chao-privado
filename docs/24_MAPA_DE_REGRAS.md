@@ -122,7 +122,7 @@ ORANDO COM O VERBO: encerrado pelo dono em 29/12/2026 09:33. Não produzir nem p
 ## 10. Conflitos e lacunas conhecidos em 29/12/2026
 | Nº | O quê | Situação |
 |---|---|---|
-| C1 | As instruções no claude.ai são de 26/12 (trilha sorteada, voz de HISTÓRIAS até a 10, ORANDO na voz, sem marca) | aguarda o ok do dono; adendo pronto na seção 11 |
+| C1 | As instruções no claude.ai são de 26/12 (trilha sorteada, voz de HISTÓRIAS até a 10, ORANDO na voz, sem marca) | aguarda o ok do dono; adendo pronto na seção 11. **RESOLVIDO em 29/12:** adendo acrescentado no claude.ai com o ok do dono (10:44) |
 | C2 | docs/10 cita 53 obras no HISTÓRIA NO CHÃO EP02; a memória cita 45; o registro real tem 49 desde 21/12 | vale o registro `hnc/ep02_obras.json` do repositório de render |
 | C3 | docs/10 sugere alternar com fotos preto e branco; o dono vetou em 09/12 | vale L2 |
 | C4 | V5, P2 e A8 dependem de quem executa: não há trava de código | anotado; criar trava só com pedido |
