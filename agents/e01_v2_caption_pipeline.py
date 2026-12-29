@@ -72,6 +72,8 @@ ALIGNMENT_ALIASES = {
     "rute": {"ruth"}, "moabe": {"moab"}, "obede": {"obed", "bede"}, "amarga": {"marga"}, "boaz": {"boas"}, "emaus": {"emmaus"},
     # FORA 24: mesma pronuncia, so a grafia muda (S no lugar de C)
     "ceifar": {"seifar"}, "ceifara": {"seifara"},
+    # FORA 33: idem (dois modelos ouviram "Maguaram": a pronuncia normal de "Magoaram")
+    "magoaram": {"maguaram"},
 }
 
 
