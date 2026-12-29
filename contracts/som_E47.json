@@ -54,10 +54,10 @@
  },
  "final": "maior",
  "sorteio": {
-  "semente": 1995177108,
-  "conjunto": "fagote",
+  "semente": 1345288248,
+  "conjunto": "madeira",
   "tom": "G",
-  "passo_s": 0.296,
+  "passo_s": 0.307,
   "desenho": [
    0,
    0,
@@ -69,17 +69,16 @@
    2
   ],
   "motivo": [
-   0,
+   2,
    1,
-   0,
-   1,
-   2
+   4,
+   5,
+   3
   ],
   "ritmo": [
    2,
-   2,
-   1.5,
    0.5,
+   1,
    2
   ],
   "harmonia": {
@@ -133,34 +132,34 @@
   },
   "tambor": [
    2,
-   4,
+   5,
    6,
    0
   ]
  },
  "efeitos": {
   "folha": [
-   1104,
-   2383
+   1105,
+   1104
   ],
   "tira": [
    2384,
-   2386,
-   2389
+   2380,
+   2996
   ],
   "caneta": [
-   2369
+   2367
   ],
   "ar": [
-   1490,
-   1474
+   1461,
+   2605
   ],
   "sopro": [
-   2604,
-   1468
+   1468,
+   2632
   ]
  },
  "extras": [],
  "ambientes": [],
- "assinatura": "7b7c12bbc8506c32"
+ "assinatura": "b65ff2915c0e4823"
 }
