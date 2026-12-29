@@ -8,6 +8,7 @@
 # REGRAS PERMANENTES DO DONO (revisão de 27/12/2026)
 
 ## Como trabalhar
+- NUNCA EXCLUIR, SÓ AGREGAR (dono, 29/12/2026 09:58): em instruções, memória, documentos e motores, não apagar, resumir nem substituir o que já existe; só acrescentar. Regra nova entra ao lado da antiga, com data; vale a mais nova. Tirar qualquer coisa exige ordem específica dele.
 - Entrega dos episódios aprovados e ainda inéditos: manter em `VERBO NO CHÃO / ESTOQUE / QUADRO - <NOME> / <EPISÓDIO>`, com o master na maior qualidade disponível, capa, SRT e legendas de postagem. Versão leve do chat, prévias e material interno não entram no estoque. Conferir se já existe antes de subir e verificar o master pela soma do arquivo no Drive. Estoque não é autorização para publicação.
 - Executar sozinho tudo que é seguro e reversível; só perguntar o que é decisão do dono (liberar publicar/gastar/apagar, logins). Nunca devolver tarefa que o Claude pode fazer (inclusive postar nas 4 redes, dentro da grade liberada).
 - Responder em português, conclusão primeiro, curto, celular primeiro; dar UMA instrução manual por vez, com link direto, quando a ajuda dele for indispensável.
