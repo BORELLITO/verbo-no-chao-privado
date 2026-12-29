@@ -1,0 +1,164 @@
+{
+ "episodio": "E62",
+ "quadro": "FORA",
+ "ideia": "Começa com a frase bonita que não é versículo, desce ao mal que José sofreu e abre em confiança sem explicação fácil.",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": "o estudioso ergue os olhos e a frase cai firme"
+  },
+  "S02": {
+   "funcao": "firme",
+   "porque": "não é versículo, é ditado: afirmação seca"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "Romanos é lido limpo até os seus caminhos"
+  },
+  "S04": {
+   "funcao": "calor",
+   "porque": "Paulo fala de misericórdia e termina louvando"
+  },
+  "S05": {
+   "funcao": "pulso",
+   "porque": "a estrada torta anda, mas Deus é reto"
+  },
+  "S06": {
+   "funcao": "descida",
+   "porque": "José é vendido pelos próprios irmãos"
+  },
+  "S07": {
+   "funcao": "abre",
+   "porque": "a virada: José abre os braços e o mal vira bem"
+  },
+  "S08": {
+   "funcao": "aperto",
+   "porque": "as moedas apertam: o mal continuou mal"
+  },
+  "S09": {
+   "funcao": "firme",
+   "porque": "o ditado não serve de desculpa para quem machuca"
+  },
+  "S10": {
+   "funcao": "quieto",
+   "porque": "o rosto de quem sofre, quase silêncio"
+  },
+  "S11": {
+   "funcao": "caminho",
+   "porque": "sem entender o caminho e ainda confiar"
+  },
+  "S12": {
+   "funcao": "volta",
+   "porque": "a folha em branco devolve a pergunta do começo"
+  }
+ },
+ "final": "aberto",
+ "sorteio": {
+  "semente": 3063109874,
+  "conjunto": "pizzicato",
+  "tom": "F#",
+  "passo_s": 0.286,
+  "desenho": [
+   0,
+   2,
+   0,
+   1,
+   0,
+   2,
+   3,
+   2
+  ],
+  "motivo": [
+   2,
+   3,
+   2,
+   4
+  ],
+  "ritmo": [
+   1,
+   1,
+   2,
+   2,
+   1.5
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "i",
+    "VI"
+   ],
+   "S03": [
+    "i",
+    "iv",
+    "V"
+   ],
+   "S04": [
+    "III",
+    "VII"
+   ],
+   "S05": [
+    "i",
+    "VII"
+   ],
+   "S06": [
+    "i"
+   ],
+   "S07": [
+    "iv",
+    "VII",
+    "III"
+   ],
+   "S08": [
+    "VI",
+    "V"
+   ],
+   "S09": [
+    "i",
+    "iv"
+   ],
+   "S10": [
+    "iv"
+   ],
+   "S11": [
+    "iv",
+    "VII"
+   ],
+   "S12": [
+    "i"
+   ]
+  },
+  "tambor": [
+   1,
+   2,
+   7,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1104,
+   1530
+  ],
+  "tira": [
+   2996,
+   2386,
+   2389
+  ],
+  "caneta": [
+   2376
+  ],
+  "ar": [
+   1461,
+   2607
+  ],
+  "sopro": [
+   1471,
+   2632
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "9267f5093bada0c7"
+}

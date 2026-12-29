@@ -1,0 +1,165 @@
+{
+ "episodio": "E41",
+ "quadro": "FORA",
+ "ideia": "Começa segura como ditado repetido, tira a cobrança da frase e termina com a mão de Deus segurando, sem euforia.",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": "o ditado popular entra firme sobre a forja do ferreiro"
+  },
+  "S02": {
+   "funcao": "aperto",
+   "porque": "a pergunta aperta: é versículo? e o xis responde"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "Isaías fala e o pulso para: não temas"
+  },
+  "S04": {
+   "funcao": "firme",
+   "porque": "a cobrança cai da frase e fica só o eu te ajudo"
+  },
+  "S05": {
+   "funcao": "recolhe",
+   "porque": "Israel pequeno e com medo no exílio, a música recolhe"
+  },
+  "S06": {
+   "funcao": "abre",
+   "porque": "a virada: primeiro ele segura a mão, depois diz não temas"
+  },
+  "S07": {
+   "funcao": "quieto",
+   "porque": "quase nada: braços que não ficam cruzados"
+  },
+  "S08": {
+   "funcao": "pulso",
+   "porque": "o cavalo se prepara e a história anda até a vitória do Senhor"
+  },
+  "S09": {
+   "funcao": "caminho",
+   "porque": "trabalhe, estude, procure ajuda: passos simples"
+  },
+  "S10": {
+   "funcao": "descida",
+   "porque": "a ajuda de Deus desce do lugar de salário"
+  },
+  "S11": {
+   "funcao": "calor",
+   "porque": "quem já fez de tudo e tem medo é acolhido"
+  },
+  "S12": {
+   "funcao": "volta",
+   "porque": "a frase volta sem a cobrança, com a mão que segura"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 290286368,
+  "conjunto": "fagote",
+  "tom": "D",
+  "passo_s": 0.317,
+  "desenho": [
+   0,
+   0,
+   0,
+   2,
+   0,
+   0,
+   1,
+   2
+  ],
+  "motivo": [
+   0,
+   -1,
+   1,
+   2,
+   3
+  ],
+  "ritmo": [
+   1.5,
+   1.5,
+   1,
+   0.5
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "VI",
+    "V"
+   ],
+   "S03": [
+    "i",
+    "VII",
+    "VI",
+    "V"
+   ],
+   "S04": [
+    "i",
+    "VI"
+   ],
+   "S05": [
+    "iv",
+    "V"
+   ],
+   "S06": [
+    "III",
+    "VII",
+    "IV"
+   ],
+   "S07": [
+    "i"
+   ],
+   "S08": [
+    "i"
+   ],
+   "S09": [
+    "VI",
+    "VII",
+    "III"
+   ],
+   "S10": [
+    "i"
+   ],
+   "S11": [
+    "VI",
+    "VII"
+   ],
+   "S12": [
+    "i"
+   ]
+  },
+  "tambor": [
+   2,
+   6,
+   7,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1104,
+   2383
+  ],
+  "tira": [
+   2386,
+   2996,
+   2380
+  ],
+  "caneta": [
+   2367
+  ],
+  "ar": [
+   2605,
+   1474
+  ],
+  "sopro": [
+   1468,
+   2604
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "61a41510b5d0e39d"
+}

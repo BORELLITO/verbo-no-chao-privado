@@ -56,7 +56,7 @@
  "tentativas": 0,
  "avisos_previa": 0,
  "modo": "sem_previa",
- "run_id": "52173855609",
+ "run_id": "52574805324",
  "pedido": "som-aprovado-2",
  "impressao": {
   "roteiro": "5913655e7e5e8227ab608c4f4afebc5a8fea465e9afcd6844b52bb31ae5772aa",
@@ -65,28 +65,28 @@
   "capa": "93cdcc9a6fe140b98c0b1d3a88c6559bf9c68e5a655fd684737f0b5c713ff9aa"
  },
  "versoes": {
-  "nucleo": 11,
+  "nucleo": 13,
   "fora_mesa": 11,
-  "commit": "731a2ad83676"
+  "commit": "52574805324"
  },
  "etapas": {
   "previa": {
    "ok": true,
-   "run": "52170342454",
-   "quando": "2026-12-27T21:21Z"
+   "run": "52574805324",
+   "quando": "2026-12-29T18:50Z"
   },
   "montagem": {
    "ok": true,
-   "run": "52173855609",
-   "quando": "2026-12-27T22:04Z"
+   "run": "52574805324",
+   "quando": "2026-12-29T18:50Z"
   },
   "conferencia": {
    "ok": true,
-   "run": "52173855609",
-   "quando": "2026-12-27T22:04Z"
+   "run": "52574805324",
+   "quando": "2026-12-29T18:50Z"
   }
  },
- "quando": "2026-12-27T22:04Z",
+ "quando": "2026-12-29T18:50Z",
  "dono_aprovou": true,
  "drive": "pedido",
  "historico": [
@@ -108,6 +108,14 @@
    "quando": "2026-12-27T21:21Z",
    "motivos": [
     "a montagem, a capa ou o audio reprovou: ler o log"
+   ]
+  },
+  {
+   "estado": "PRONTO_PARA_ASSISTIR",
+   "run_id": "52173855609",
+   "quando": "2026-12-27T22:04Z",
+   "motivos": [
+    "versao original; trocada pela variada com ok do dono (29/12/2026 15:50)"
    ]
   }
  ]

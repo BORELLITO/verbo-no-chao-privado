@@ -1,8 +1,32 @@
 {
  "episodio": "E37",
  "estado": "FEITO_ANTES_DA_LINHA",
- "run_id": "51642844149",
+ "run_id": "52580590431",
  "fonte": "docs/01_ESTADO_ATUAL.md em 24/12/2026",
  "dono_aprovou": true,
- "aprovacao": "dono 24/12/2026 15:53"
+ "aprovacao": "dono 24/12/2026 15:53",
+ "historico": [
+  {
+   "estado": "FEITO_ANTES_DA_LINHA",
+   "run_id": "51642844149",
+   "quando": null,
+   "motivos": [
+    "versao original; trocada pela variada com ok do dono (29/12/2026 15:50)"
+   ]
+  }
+ ],
+ "impressao": {
+  "roteiro": "00a8d21734b6480a1cf4c24181ece856f06a4db3b4d861048c48b9b4acb805b0",
+  "voz": "732681d03b78e9f1f12bbe3ec95f667979cc3b4b1bf3bcfb77cd0cb4197923a8",
+  "plano": "9a11b90a62c10f6fb0c11e14d3012926f2d4332291e4c87244dfe80a1a9fe7b2",
+  "capa": "dbc7c766349e770cb3bad404ee6e81f22b13374e00032d1e69b29aa37fa51f8c"
+ },
+ "quando": "2026-12-29T18:50Z",
+ "drive": "pedido",
+ "versoes": {
+  "nucleo": 13,
+  "fora_mesa": 11,
+  "commit": "52580590431"
+ },
+ "etapas": {}
 }

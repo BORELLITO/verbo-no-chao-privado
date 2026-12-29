@@ -8,7 +8,7 @@
  "variacao": {
   "objeto_simbolo": "a mesa cheia da família, que no fim vira a mesa de uma idosa sozinha em oração",
   "abertura": "família inteira à mesa com EU E A MINHA CASA; aos 2 s a mesa some e ficam duas mulheres de olhar preocupado",
-  "transicao": "a câmera dá a volta completa em torno da casa, no sentido do relógio, e só no fim entra de novo pela porta",
+  "transicao": "a camera se aproxima da familia, entra pela porta aberta e volta a mesa da idosa em oracao",
   "virada": "a palavra PROMESSA cai e a frase popular, que parava no meio, ganha o verbo que faltava: SERVIREMOS AO SENHOR"
  },
  "estacoes": {
@@ -450,42 +450,54 @@
    "estacao": "C",
    "camera": {
     "zoom": [
-     1.04,
-     0.98
+     1.0,
+     1.0
     ],
-    "giro": 1
+    "giro": -0.6,
+    "foco": [
+     {
+      "em": "S04-1.6",
+      "x": 600,
+      "y": 727,
+      "z": 1.4,
+      "dur": 0.1
+     },
+     {
+      "em": "S04:reuniu-0.2",
+      "x": 540,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.9
+     }
+    ]
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E50-povo",
-     "x": 120,
-     "y": 400,
-     "w": 840,
-     "rot": -1.1,
-     "em": "S04-0.4",
+     "x": 90,
+     "y": 396,
+     "w": 900,
+     "caixa": [
+      0.42,
+      0.38,
+      0.97,
+      0.73
+     ],
+     "rot": -0.8,
+     "em": "S04-0.42",
      "de": "dir"
     },
     {
      "e": "tira",
-     "id": "c1",
-     "texto": "JOSUÉ, JÁ IDOSO",
-     "y": 860,
-     "em": "S04:Josué",
-     "rot": -1.4,
-     "fs": 80,
-     "x": 26
-    },
-    {
-     "e": "tira",
      "id": "c2",
-     "texto": "UMA DECISÃO SÉRIA",
-     "y": 992,
-     "em": "S04:para-0.1",
+     "texto": "DECISÃO SÉRIA",
+     "y": 985,
+     "fs": 88,
+     "em": "S04:decisão-0.25",
      "rot": 1.3,
-     "fs": 67,
-     "cor": "laranja",
-     "x": 31
+     "de": "esq",
+     "cor": "laranja"
     }
    ]
   },
@@ -493,49 +505,57 @@
    "estacao": "D",
    "camera": {
     "zoom": [
-     0.97,
-     1.06
+     1.0,
+     1.05
     ],
-    "giro": -1
+    "giro": 0.8
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E50-idolo",
-     "x": 90,
-     "y": 402,
-     "w": 900,
-     "rot": 1.1,
+     "x": 60,
+     "y": 610,
+     "w": 960,
+     "rot": 1.0,
      "em": "S05-0.4",
-     "de": "dir"
+     "de": "baixo",
+     "caixa": [
+      0.04,
+      0.2,
+      0.66,
+      0.6
+     ]
     },
     {
      "e": "tira",
      "id": "d1",
      "texto": "OUTROS DEUSES",
-     "y": 864,
+     "y": 345,
+     "fs": 84,
      "em": "S05:outros-0.2",
-     "rot": 1.4,
-     "fs": 82,
-     "x": 24
+     "rot": -1.4,
+     "de": "esq",
+     "x": 40
     },
     {
      "e": "caneta",
      "forma": "x",
      "alvo": "d1",
      "em": "S05:eles+0.1",
-     "dur": 0.5
+     "dur": 0.45
     },
     {
      "e": "tira",
      "id": "d2",
      "texto": "A ESCOLHA",
-     "y": 974,
-     "em": "S05:escolha-0.4",
-     "rot": -1.3,
+     "y": 470,
      "fs": 100,
+     "em": "S05:escolha-0.35",
+     "rot": 1.3,
+     "de": "dir",
      "cor": "laranja",
-     "x": 122
+     "x": 220
     }
    ]
   },
@@ -543,51 +563,57 @@
    "estacao": "E",
    "camera": {
     "zoom": [
-     1.0,
-     1.05
+     1.07,
+     1.0
     ],
-    "giro": 1.1
+    "giro": -1.1
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E50-chefe",
-     "x": 130,
-     "y": 398,
-     "w": 820,
-     "rot": -1.2,
+     "x": 26,
+     "y": 396,
+     "w": 640,
+     "rot": -1.4,
      "em": "S06-0.4",
-     "de": "baixo"
+     "de": "esq",
+     "caixa": [
+      0.06,
+      0.1,
+      0.48,
+      0.72
+     ]
     },
     {
      "e": "tira",
-     "id": "e1",
-     "texto": "ANTES DA RESPOSTA",
-     "y": 866,
-     "em": "S06:antes",
-     "rot": -1.4,
-     "fs": 66,
+     "id": "e0",
+     "texto": "DEU",
+     "y": 505,
+     "fs": 96,
+     "em": "S06:deu-0.1",
+     "rot": 1.5,
      "de": "dir",
-     "x": 28
+     "x": 690
     },
     {
      "e": "tira",
      "id": "e2",
-     "texto": "DEU A SUA",
-     "y": 974,
-     "em": "S06:deu-0.1",
-     "rot": 1.4,
-     "fs": 100,
+     "texto": "A SUA",
+     "y": 638,
+     "fs": 96,
+     "em": "S06:sua-0.1",
+     "rot": -1.4,
+     "de": "dir",
      "cor": "laranja",
-     "de": "esq",
-     "x": 154
+     "x": 620
     },
     {
      "e": "caneta",
      "forma": "circulo",
      "alvo": "e2",
      "em": "S06:eu",
-     "dur": 0.6
+     "dur": 0.5
     }
    ]
   },
@@ -596,18 +622,18 @@
    "camera": {
     "zoom": [
      1.05,
-     0.98
+     1.0
     ],
-    "giro": -1
+    "giro": 1.0
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E50-maos",
-     "x": 190,
-     "y": 398,
-     "w": 700,
-     "rot": 1,
+     "x": 120,
+     "y": 396,
+     "w": 840,
+     "rot": -1.0,
      "em": "S07-0.4",
      "de": "baixo"
     },
@@ -615,31 +641,13 @@
      "e": "tira",
      "id": "f1",
      "texto": "COMPROMISSO",
-     "y": 856,
-     "em": "S07:compromisso-0.1",
-     "rot": -1.3,
+     "y": 970,
      "fs": 92,
-     "cor": "laranja",
+     "em": "S07:compromisso-0.15",
+     "rot": 1.3,
      "de": "esq",
-     "x": 28
-    },
-    {
-     "e": "tira",
-     "id": "f2",
-     "texto": "PROMESSA",
-     "y": 984,
-     "em": "S07:promessa-0.3",
-     "rot": 1.5,
-     "fs": 92,
-     "de": "dir",
-     "x": 186
-    },
-    {
-     "e": "caneta",
-     "forma": "x",
-     "alvo": "f2",
-     "em": "S07:sobre",
-     "dur": 0.5
+     "cor": "laranja",
+     "x": 70
     }
    ]
   },
@@ -648,39 +656,35 @@
    "camera": {
     "zoom": [
      1.0,
-     1.06
+     1.0
     ],
-    "giro": 1
+    "giro": -0.7,
+    "foco": [
+     {
+      "em": "S08:nem-0.4",
+      "x": 540,
+      "y": 727,
+      "z": 1.24,
+      "dur": 2.0
+     }
+    ]
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E50-casa",
-     "x": 130,
-     "y": 398,
-     "w": 820,
-     "rot": -1,
+     "x": 60,
+     "y": 396,
+     "w": 960,
+     "caixa": [
+      0.17,
+      0.12,
+      0.86,
+      0.82
+     ],
+     "rot": 0.6,
      "em": "S08-0.4",
-     "de": "esq"
-    },
-    {
-     "e": "tira",
-     "id": "g1",
-     "texto": "FÉ NÃO SE FORÇA",
-     "y": 980,
-     "em": "S08-0.05",
-     "rot": -1.3,
-     "fs": 78,
-     "cor": "laranja",
-     "de": "dir",
-     "x": 23
-    },
-    {
-     "e": "caneta",
-     "forma": "sublinhado",
-     "alvo": "g1",
-     "em": "S08:nem",
-     "dur": 0.5
+     "de": "dir"
     }
    ]
   },
@@ -688,40 +692,55 @@
    "estacao": "H",
    "camera": {
     "zoom": [
-     0.97,
-     1.05
+     1.0,
+     1.0
     ],
-    "giro": -0.8
+    "giro": 0.6,
+    "foco": [
+     {
+      "em": "S09-1.6",
+      "x": 560,
+      "y": 700,
+      "z": 1.36,
+      "dur": 0.1
+     },
+     {
+      "em": "S09:afastado-0.1",
+      "x": 540,
+      "y": 830,
+      "z": 1.0,
+      "dur": 1.0
+     }
+    ]
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E50-partida",
-     "x": 100,
-     "y": 402,
-     "w": 880,
-     "rot": 1.2,
-     "em": "S09-0.4",
+     "x": 60,
+     "y": 396,
+     "w": 960,
+     "rot": -0.8,
+     "em": "S09-0.42",
      "de": "esq"
     },
     {
      "e": "tira",
      "id": "h1",
      "texto": "NÃO ACUSA VOCÊ",
-     "y": 984,
-     "em": "S09:não-0.35",
-     "rot": -1.3,
+     "y": 990,
      "fs": 78,
-     "cor": "laranja",
+     "em": "S09:acusa-0.3",
+     "rot": -1.3,
      "de": "dir",
-     "x": 28
+     "cor": "laranja"
     },
     {
      "e": "caneta",
-     "forma": "circulo",
+     "forma": "sublinhado",
      "alvo": "h1",
-     "em": "S09:você-0.1",
-     "dur": 0.6
+     "em": "S09:você-0.25",
+     "dur": 0.32
     }
    ]
   },
@@ -729,55 +748,61 @@
    "estacao": "I",
    "camera": {
     "zoom": [
-     1.05,
-     0.99
+     1.06,
+     1.0
     ],
-    "giro": 1
+    "giro": -1.2
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E50-ensina",
-     "x": 130,
-     "y": 398,
-     "w": 820,
-     "rot": -1.1,
+     "x": 390,
+     "y": 396,
+     "w": 650,
+     "rot": 1.5,
      "em": "S10-0.4",
-     "de": "esq"
+     "de": "dir",
+     "caixa": [
+      0.2,
+      0.05,
+      0.98,
+      0.98
+     ]
     },
     {
      "e": "tira",
      "id": "i1",
      "texto": "SERVIR",
-     "y": 796,
+     "y": 540,
+     "fs": 82,
      "em": "S10:servir-0.1",
-     "rot": 1.5,
-     "fs": 86,
-     "de": "dir",
-     "x": 22
+     "rot": -1.6,
+     "de": "esq",
+     "x": 26
     },
     {
      "e": "tira",
      "id": "i2",
      "texto": "AMAR",
-     "y": 900,
+     "y": 665,
+     "fs": 92,
      "em": "S10:amar-0.1",
-     "rot": -1.4,
-     "fs": 86,
-     "de": "dir",
-     "x": 236
+     "rot": 1.4,
+     "de": "esq",
+     "x": 70
     },
     {
      "e": "tira",
      "id": "i3",
      "texto": "DAR EXEMPLO",
-     "y": 995,
-     "em": "S10:dar-0.15",
-     "rot": 1.2,
-     "fs": 84,
+     "y": 985,
+     "fs": 98,
+     "em": "S10:dar-0.35",
+     "rot": -1.2,
+     "de": "baixo",
      "cor": "laranja",
-     "de": "dir",
-     "x": 103
+     "x": 40
     }
    ]
   },
@@ -786,41 +811,29 @@
    "camera": {
     "zoom": [
      1.0,
-     1.08
+     1.0
     ],
-    "giro": -1
+    "giro": 0.7,
+    "foco": [
+     {
+      "em": "S11:deixe-0.2",
+      "x": 560,
+      "y": 740,
+      "z": 1.22,
+      "dur": 1.8
+     }
+    ]
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E50-porta",
-     "x": 180,
-     "y": 398,
-     "w": 720,
-     "rot": 1.0,
+     "x": 100,
+     "y": 396,
+     "w": 880,
+     "rot": 0.8,
      "em": "S11-0.4",
      "de": "cima"
-    },
-    {
-     "e": "tira",
-     "id": "j1",
-     "texto": "CONTINUE ORANDO",
-     "y": 870,
-     "em": "S11:Continue",
-     "rot": 1.4,
-     "fs": 70,
-     "x": 25
-    },
-    {
-     "e": "tira",
-     "id": "j2",
-     "texto": "A PORTA ABERTA",
-     "y": 999,
-     "em": "S11:deixe",
-     "rot": -1.2,
-     "fs": 81,
-     "cor": "laranja",
-     "x": 28
     }
    ]
   },

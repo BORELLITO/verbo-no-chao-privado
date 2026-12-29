@@ -8,7 +8,7 @@
  "variacao": {
   "objeto_simbolo": "a cadeira vazia: no começo ela está sozinha no quarto com sol; no fim há um banco com alguém ao lado",
   "abertura": "mulher que chora, com o título; perto de 2 s ela sai e entra a cadeira vazia, com DEUS TIROU? circulado",
-  "transicao": "a mesa cai em terra como Jó e só depois sobe devagar, em degraus, até a altura do começo",
+  "transicao": "a camera caminha da noticia ate Jo, encosta no lamento e passa devagar pelas pessoas sentadas",
   "virada": "A CULPA ERA DELE é riscada; a frase vira oração, e não ordem"
  },
  "estacoes": {
@@ -333,7 +333,7 @@
      "id": "a4",
      "texto": "DEUS TIROU?",
      "y": 982,
-     "em": "S01:tirou-0.2",
+     "em": "S01:tirou-0.41",
      "rot": -1.2,
      "fs": 94,
      "cor": "laranja",
@@ -344,8 +344,8 @@
      "e": "caneta",
      "forma": "circulo",
      "alvo": "a4",
-     "em": "S01:tirou+0.3",
-     "dur": 0.35
+     "em": "S01:tirou-0.06",
+     "dur": 0.32
     }
    ]
   },
@@ -353,51 +353,54 @@
    "estacao": "B",
    "camera": {
     "zoom": [
-     1.0,
-     1.06
+     1.05,
+     1.0
     ],
-    "giro": -1
+    "giro": -0.9
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E63-viuva",
-     "x": 140,
-     "y": 392,
-     "w": 800,
-     "rot": 1.0,
+     "x": 430,
+     "y": 396,
+     "w": 610,
+     "rot": 1.3,
      "em": "S02-0.4",
-     "de": "cima"
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "b0",
+     "texto": "QUER",
+     "y": 560,
+     "fs": 90,
+     "em": "S02:quer-0.15",
+     "rot": -1.5,
+     "de": "esq",
+     "x": 40
     },
     {
      "e": "tira",
      "id": "b1",
-     "texto": "QUER CONSOLAR",
-     "y": 866,
-     "em": "S02:consolar-0.3",
-     "rot": -1.2,
-     "fs": 80,
+     "texto": "CONSOLAR",
+     "y": 690,
+     "fs": 64,
+     "em": "S02:consolar-0.25",
+     "rot": 1.3,
      "de": "esq",
-     "x": 25
+     "x": 24
     },
     {
      "e": "tira",
      "id": "b2",
      "texto": "NÃO CHORE",
-     "y": 979,
-     "em": "S02:não-0.2",
-     "rot": 1.2,
-     "fs": 96,
-     "de": "esq",
-     "cor": "laranja",
-     "x": 129
-    },
-    {
-     "e": "caneta",
-     "forma": "circulo",
-     "alvo": "b2",
-     "em": "S02:chore+0.1",
-     "dur": 0.35
+     "y": 965,
+     "fs": 110,
+     "em": "S02:não-0.23",
+     "rot": -1.2,
+     "de": "baixo",
+     "cor": "laranja"
     }
    ]
   },
@@ -405,18 +408,51 @@
    "estacao": "C",
    "camera": {
     "zoom": [
-     0.98,
-     1.05
+     1.0,
+     1.0
     ],
-    "giro": 0.8
+    "giro": 0.6,
+    "foco": [
+     {
+      "em": "S03:deu-0.5",
+      "x": 540,
+      "y": 780,
+      "z": 1.07,
+      "dur": 0.9
+     }
+    ]
    },
    "elementos": [
+    {
+     "e": "tira",
+     "id": "r1",
+     "texto": "JÓ",
+     "y": 470,
+     "fs": 190,
+     "em": "S03-0.4",
+     "rot": -2.0,
+     "de": "esq",
+     "sai": "S03:saí-0.40"
+    },
+    {
+     "e": "tira",
+     "id": "r2",
+     "texto": "1:21",
+     "y": 745,
+     "fs": 190,
+     "em": "S03:um-0.2",
+     "rot": 1.6,
+     "de": "dir",
+     "sai": "S03:saí-0.32",
+     "som": 1.6,
+     "cor": "laranja"
+    },
     {
      "e": "pagina",
      "cena": "S03",
      "apos": 6,
      "ref": "JÓ 1:21",
-     "ref_em": "S03:versículo",
+     "ref_em": "S03:saí-0.20",
      "linhas": [
       4,
       5,
@@ -431,11 +467,12 @@
       18
      ],
      "marca_em": "S03:deu-0.5",
-     "y": 336,
+     "y": 350,
      "alt": 900,
      "fs": 72,
-     "em": "S03-0.4",
-     "de": "cima"
+     "em": "S03:saí-0.5",
+     "de": "dir",
+     "z": 60
     }
    ]
   },
@@ -443,44 +480,55 @@
    "estacao": "D",
    "camera": {
     "zoom": [
-     1.05,
-     0.99
+     1.0,
+     1.02
     ],
-    "giro": -1
+    "giro": 0.3,
+    "foco": [
+     {
+      "em": "S04-1.6",
+      "x": 340,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.1
+     },
+     {
+      "em": "S04:jó-0.2",
+      "x": 700,
+      "y": 830,
+      "z": 1.0,
+      "dur": 2.6
+     }
+    ]
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E63-noticia",
-     "x": 100,
+     "x": -130,
      "y": 396,
-     "w": 880,
-     "rot": 1.1,
-     "em": "S04-0.4",
+     "w": 1310,
+     "caixa": [
+      0.18,
+      0.15,
+      0.788,
+      0.372
+     ],
+     "rot": 0,
+     "em": "S04-0.42",
      "de": "esq"
-    },
-    {
-     "e": "tira",
-     "id": "d1",
-     "texto": "NO DIA EM QUE",
-     "y": 866,
-     "em": "S04:dia-0.3",
-     "rot": -1.2,
-     "fs": 86,
-     "de": "esq",
-     "x": 41
     },
     {
      "e": "tira",
      "id": "d2",
      "texto": "PERDEU OS FILHOS",
-     "y": 990,
+     "y": 995,
+     "fs": 72,
      "em": "S04:perdeu-0.2",
      "rot": 1.2,
-     "fs": 72,
-     "de": "esq",
+     "de": "dir",
      "cor": "laranja",
-     "x": 28
+     "x": 190
     }
    ]
   },
@@ -488,51 +536,32 @@
    "estacao": "E",
    "camera": {
     "zoom": [
-     0.98,
-     1.05
+     1.0,
+     1.08
     ],
-    "giro": 1
+    "giro": -0.7
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E63-adorou",
-     "x": 120,
+     "x": 60,
      "y": 396,
-     "w": 840,
-     "rot": -1.0,
+     "w": 960,
+     "rot": -0.7,
      "em": "S05-0.4",
      "de": "cima"
     },
     {
      "e": "tira",
-     "id": "e1",
-     "texto": "CAIU EM TERRA",
-     "y": 866,
-     "em": "S05:caiu-0.2",
-     "rot": -1.2,
-     "fs": 88,
-     "de": "esq",
-     "x": 27
-    },
-    {
-     "e": "tira",
      "id": "e2",
-     "texto": "E ADOROU",
-     "y": 979,
-     "em": "S05:adorou-0.3",
-     "rot": 1.2,
-     "fs": 96,
+     "texto": "ADOROU",
+     "y": 930,
+     "fs": 140,
+     "em": "S05:adorou-0.46",
+     "rot": 1.3,
      "de": "esq",
-     "cor": "laranja",
-     "x": 77
-    },
-    {
-     "e": "caneta",
-     "forma": "sublinhado",
-     "alvo": "e2",
-     "em": "S05:adorou+0.3",
-     "dur": 0.4
+     "cor": "laranja"
     }
    ]
   },
@@ -540,44 +569,61 @@
    "estacao": "F",
    "camera": {
     "zoom": [
-     1.04,
-     0.98
+     1.06,
+     1.0
     ],
-    "giro": -0.9
+    "giro": 1.0
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E63-fe",
-     "x": 160,
-     "y": 394,
-     "w": 760,
-     "rot": 1.0,
+     "x": 26,
+     "y": 396,
+     "w": 640,
+     "rot": -1.3,
      "em": "S06-0.4",
-     "de": "dir"
+     "de": "esq",
+     "caixa": [
+      0.12,
+      0.18,
+      0.9,
+      0.86
+     ]
+    },
+    {
+     "e": "tira",
+     "id": "f0",
+     "texto": "DOR",
+     "y": 505,
+     "fs": 100,
+     "em": "S06:dor-0.2",
+     "rot": 1.5,
+     "de": "dir",
+     "x": 720
     },
     {
      "e": "tira",
      "id": "f1",
-     "texto": "DOR E FÉ",
-     "y": 880,
-     "em": "S06:dor-0.2",
-     "rot": -1.2,
-     "fs": 98,
-     "de": "esq",
-     "cor": "laranja",
-     "x": 232
+     "texto": "E FÉ",
+     "y": 645,
+     "fs": 86,
+     "em": "S06:fé-0.2",
+     "rot": -1.4,
+     "de": "dir",
+     "x": 690
     },
     {
      "e": "tira",
      "id": "f2",
      "texto": "NO MESMO HOMEM",
-     "y": 990,
+     "y": 1000,
+     "fs": 74,
      "em": "S06:mesmo-0.25",
      "rot": 1.2,
-     "fs": 73,
      "de": "esq",
-     "x": 24
+     "cor": "laranja",
+     "x": 28
     }
    ]
   },
@@ -586,43 +632,49 @@
    "camera": {
     "zoom": [
      1.0,
-     1.06
+     1.04
     ],
-    "giro": 1
+    "giro": -0.6
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E63-amigos",
-     "x": 100,
-     "y": 396,
-     "w": 880,
-     "rot": -1.1,
+     "x": 50,
+     "y": 610,
+     "w": 980,
+     "rot": 0.8,
      "em": "S07-0.4",
-     "de": "dir"
+     "de": "baixo",
+     "caixa": [
+      0.1,
+      0.15,
+      0.9,
+      0.62
+     ]
     },
     {
      "e": "tira",
      "id": "g1",
      "texto": "SETE DIAS",
-     "y": 820,
+     "y": 345,
+     "fs": 94,
      "em": "S07:sete-0.2",
      "rot": -1.2,
-     "fs": 92,
      "de": "esq",
-     "x": 169
+     "x": 60
     },
     {
      "e": "tira",
      "id": "g2",
      "texto": "EM SILÊNCIO",
-     "y": 940,
+     "y": 470,
+     "fs": 92,
      "em": "S07:silêncio-0.35",
      "rot": 1.2,
-     "fs": 94,
-     "de": "esq",
+     "de": "dir",
      "cor": "laranja",
-     "x": 73
+     "x": 140
     }
    ]
   },
@@ -630,40 +682,49 @@
    "estacao": "H",
    "camera": {
     "zoom": [
-     1.05,
-     0.99
+     1.0,
+     1.0
     ],
-    "giro": -1
+    "giro": 0.6,
+    "foco": [
+     {
+      "em": "S08-1.6",
+      "x": 370,
+      "y": 727,
+      "z": 1.42,
+      "dur": 0.1
+     },
+     {
+      "em": "S08:muito-0.2",
+      "x": 540,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.9
+     }
+    ]
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E63-lamento",
-     "x": 100,
+     "x": 50,
      "y": 396,
-     "w": 880,
-     "rot": 1.0,
-     "em": "S08-0.4",
+     "w": 980,
+     "rot": 0.7,
+     "em": "S08-0.42",
      "de": "baixo"
     },
     {
      "e": "tira",
      "id": "h1",
-     "texto": "JÓ LAMENTOU",
-     "y": 950,
-     "em": "S08:lamentou-0.3",
-     "rot": -1.2,
-     "fs": 92,
+     "texto": "LAMENTOU",
+     "y": 955,
+     "fs": 106,
+     "em": "S08:muito+0.05",
+     "rot": -1.3,
      "de": "esq",
      "cor": "laranja",
-     "x": 32
-    },
-    {
-     "e": "caneta",
-     "forma": "sublinhado",
-     "alvo": "h1",
-     "em": "S08:muito",
-     "dur": 0.4
+     "x": 80
     }
    ]
   },
@@ -671,19 +732,19 @@
    "estacao": "I",
    "camera": {
     "zoom": [
-     0.98,
-     1.05
+     1.0,
+     1.06
     ],
-    "giro": 0.9
+    "giro": -0.8
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E63-culpa",
-     "x": 100,
+     "x": 40,
      "y": 396,
-     "w": 880,
-     "rot": -1.0,
+     "w": 1000,
+     "rot": -0.8,
      "em": "S09-0.4",
      "de": "dir"
     },
@@ -691,20 +752,20 @@
      "e": "tira",
      "id": "i1",
      "texto": "A CULPA ERA DELE",
-     "y": 880,
-     "em": "S09:culpa-0.3",
-     "rot": -1.2,
+     "y": 995,
      "fs": 74,
+     "em": "S09:culpa-0.3",
+     "rot": 1.2,
      "de": "esq",
      "cor": "laranja",
-     "x": 27
+     "x": 50
     },
     {
      "e": "caneta",
      "forma": "risco",
      "alvo": "i1",
-     "em": "S09:dele",
-     "dur": 0.4
+     "em": "S09:dele-0.17",
+     "dur": 0.32
     }
    ]
   },
@@ -712,19 +773,19 @@
    "estacao": "J",
    "camera": {
     "zoom": [
-     1.04,
-     0.98
+     1.05,
+     1.0
     ],
-    "giro": -1
+    "giro": 0.8
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E63-veu",
-     "x": 170,
-     "y": 394,
-     "w": 740,
-     "rot": 1.1,
+     "x": 120,
+     "y": 396,
+     "w": 840,
+     "rot": 0.9,
      "em": "S10-0.4",
      "de": "cima"
     },
@@ -732,28 +793,16 @@
      "e": "tira",
      "id": "j1",
      "texto": "É ORAÇÃO",
-     "y": 866,
+     "y": 950,
+     "fs": 122,
      "em": "S10:oração-0.3",
      "rot": -1.2,
-     "fs": 94,
      "de": "esq",
-     "x": 116
-    },
-    {
-     "e": "tira",
-     "id": "j2",
-     "texto": "NÃO É ORDEM",
-     "y": 984,
-     "em": "S10:não-0.15",
-     "rot": 1.2,
-     "fs": 92,
-     "de": "esq",
-     "cor": "laranja",
-     "x": 61
+     "cor": "laranja"
     },
     {
      "e": "caneta",
-     "forma": "circulo",
+     "forma": "sublinhado",
      "alvo": "j1",
      "em": "S10:sofre",
      "dur": 0.4
@@ -765,43 +814,42 @@
    "camera": {
     "zoom": [
      1.0,
-     1.06
+     1.0
     ],
-    "giro": 1
+    "giro": 0,
+    "foco": [
+     {
+      "em": "S11-1.6",
+      "x": 350,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.1
+     },
+     {
+      "em": "S11:velório-0.2",
+      "x": 720,
+      "y": 830,
+      "z": 1.04,
+      "dur": 3.4
+     }
+    ]
    },
    "elementos": [
     {
      "e": "foto",
      "obra": "E63-vizinhas",
-     "x": 100,
+     "x": -130,
      "y": 396,
-     "w": 880,
-     "rot": 1.0,
-     "em": "S11-0.4",
-     "de": "esq"
-    },
-    {
-     "e": "tira",
-     "id": "k1",
-     "texto": "SENTAR AO LADO",
-     "y": 820,
-     "em": "S11:sentar-0.2",
-     "rot": -1.2,
-     "fs": 80,
+     "w": 1340,
+     "rot": 0,
+     "em": "S11-0.42",
      "de": "esq",
-     "x": 26
-    },
-    {
-     "e": "tira",
-     "id": "k2",
-     "texto": "E FICAR",
-     "y": 940,
-     "em": "S11:ficar-0.3",
-     "rot": 1.2,
-     "fs": 96,
-     "de": "esq",
-     "cor": "laranja",
-     "x": 111
+     "caixa": [
+      0.24,
+      0.26,
+      0.975,
+      0.8
+     ]
     }
    ]
   },
