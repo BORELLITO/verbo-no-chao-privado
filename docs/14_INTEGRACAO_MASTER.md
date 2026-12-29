@@ -12,7 +12,7 @@
 
 ## Regras que precisam estar em qualquer assistente
 - Só este projeto. Repositório PÚBLICO. Publicar, agendar, gastar, merge ou apagar só com liberação específica.
-- Voz: autorizada para DORES e FORA (e ORANDO, hoje fora da grade), uma geração por episódio, após pré-voz OK; HISTÓRIAS DA BÍBLIA: número a número, com ok do dono (lista em `contracts/vnc_voice_v1.json`; fora dela a pré-voz bloqueia); vídeo longo: perguntar.
+- Voz: autorizada para DORES e FORA, uma geração por episódio, após pré-voz OK; HISTÓRIAS DA BÍBLIA: número a número, com ok do dono (lista em `contracts/vnc_voice_v1.json`; fora dela a pré-voz bloqueia); vídeo longo: perguntar.
 - Falar com o dono por QUADRO + número + título. Vídeo conferido (quadro a quadro 1 por segundo, áudio por máquina) antes de dizer "pronto".
 - 4 redes iguais, mesma capa e rótulo de IA. Aprovação do vídeo não libera publicação.
 - Arte dos Shorts: cada obra em um único episódio, dos três quadros; licença PD/CC0.

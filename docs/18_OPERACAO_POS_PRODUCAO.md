@@ -35,5 +35,5 @@ Vale a partir de 23/12/2026. Ordem única; a produção em si está em docs/09. 
 - Registrar em docs/01, `vnc_neutralizar --check`, `vnc_inicio --fim`.
 
 ## Fora deste fluxo
-- Vídeo longo HISTÓRIA NO CHÃO e ORANDO: repositório BORELLITO/historia-no-chao-render (docs/10 e 11). ORANDO fora da grade.
+- Vídeo longo HISTÓRIA NO CHÃO e ORANDO: repositório BORELLITO/historia-no-chao-render (docs/10 e 11). ORANDO encerrado (29/12).
 - Histórias da Bíblia curtas: mesmo fluxo dos outros quadros desde o 4 (docs/09). `series/historias-da-biblia/` é o fluxo antigo, sem uso.

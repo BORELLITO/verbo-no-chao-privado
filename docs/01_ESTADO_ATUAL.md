@@ -28,7 +28,7 @@ Base comum: `motores/nucleo` v13. Código, instruções e memória: `motores/`. 
 | DORES DA VIDA | 1 a 18 | 19 DEUS É O NOSSO REFÚGIO, 20 O SENHOR É O MEU PASTOR, 21 a 34, 35 FIEL E JUSTO PARA PERDOAR | 36 |
 | FORA DO CONTEXTO | 1 a 16 | 17 RAIZ DE TODO MAL?, 18 a 31, 32 “A QUEM MUITO FOI DADO”: É SÓ PARA RICO? | 33 |
 | HISTÓRIAS DA BÍBLIA | 1 a 4 | 5 DAVI E GOLIAS, 6 a 19, 20 EMAÚS: O ESTRANHO NO CAMINHO | 21 |
-| ORANDO COM O VERBO | 1 a 5 | nenhum; fora da grade | parado |
+| ORANDO COM O VERBO | 1 a 5 | nenhum | ENCERRADO pelo dono (29/12 09:33); o que está no ar fica |
 
 ## 4. Decisões abertas do dono
 1. RESOLVIDO em 29/12 09:24: os três repetidos do YouTube no visual antigo (FORA 15 `ruuUocHa7fg`, DORES 18 `OC82qmJN9RI`, FORA 16 `BNTlD2Hvz-o`; enviados em 23/12, 0 visualizações) foram EXCLUÍDOS para sempre, com confirmação do dono às 09:21. Conferido na lista de Shorts: ficou só a versão nova de cada um, pública. Causa de terem aparecido públicos em 28/12: não verificada.
@@ -58,7 +58,7 @@ O que ainda pesa: desenhar os quadros (4 a 5 min; só cai dividindo entre máqui
 - HISTÓRIA NO CHÃO EP02 (Davi e Golias, longo): piloto das cenas 1 e 2 entregue em 21/12, não aprovado (docs/10 e 11).
 - Limpeza do GitHub: PR #4 (já está no main) e ramos antigos. Fechar e apagar exige ok do dono.
 - HISTÓRIAS 4: o canto do galo exige crédito na postagem (já nas legendas).
-- Ordem conferida nas 4 redes em 29/12 (lista inteira de cada uma): DORES 1 a 18, FORA 1 a 16 e HISTÓRIAS 1 a 4 completos, sem repetição e em ordem crescente. Diferenças antigas, só no ORANDO (fora da grade): o 4 só está no YouTube (falta no TikTok, Instagram e Facebook); o 5 falta no Instagram; no Facebook, 1, 3 e 5 aparecem em posição diferente das outras redes.
+- Ordem conferida nas 4 redes em 29/12 (lista inteira de cada uma): DORES 1 a 18, FORA 1 a 16 e HISTÓRIAS 1 a 4 completos, sem repetição e em ordem crescente. Diferenças antigas, só no ORANDO (quadro encerrado; não corrigir): o 4 só está no YouTube (falta no TikTok, Instagram e Facebook); o 5 falta no Instagram; no Facebook, 1, 3 e 5 aparecem em posição diferente das outras redes.
 - As LEGENDAS DE POSTAGEM .txt no Drive dos vídeos da grade são a versão sem o convite: vale o texto de `vnc_postar.py ensaio`.
 - Ideia: a linha não tem modo "só o som"; trocar a música remonta tudo.
 

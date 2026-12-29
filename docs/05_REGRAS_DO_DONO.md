@@ -32,7 +32,7 @@
 - SOM (dono, 27/12/2026 17:26, "APROVADO… torna isso regra, para os 3 quadros"; modelo: FORA 31): cada quadro tem o seu estilo musical (FORA = Investigação, DORES = Colo, HISTÓRIAS = Cinema bíblico) e cada vídeo tem trilha própria, COMPOSTA para as cenas dele, que nunca se repete; os efeitos de som também variam. Antes de compor, estudar o texto e escrever o porquê da música em cada cena. Voz, efeitos e música cada um no seu lugar, sincronizados. Vale do FORA 31, DORES 31 e HISTÓRIAS 16 em diante; os aprovados antes ficam como estão. Como fazer: `som/INSTRUCOES.md`; ferramenta: `tools/vnc_som.py`. O banco antigo de faixas prontas (`tools/vnc_trilha.py`) fica só para refazer vídeo antigo.
 - Capa a melhor possível, sem repetição, só vertical. Título da postagem: gancho TODO EM MAIÚSCULAS com emoji; descrição normal; convite para seguir as outras redes em TODA legenda nova, nas 4 redes (`posting.convite_redes: true`; dono, 02/12, confirmado em 25/12 17:05; `tools/vnc_postar.py` recusa sem ele).
 - HISTÓRIA NO CHÃO (longo): legenda v4 sem karaokê (Atkinson Hyperlegible Next Bold branca, ≤2 linhas), rostos visíveis, sem repetir imagem, parallax/2.5D, trilha em 3 faixas Mixkit com fade, CTA próprio.
-- ORANDO COM O VERBO: fala direto com Deus, ~40 s, CTA na tela e capa própria. Fora da grade diária vigente.
+- ORANDO COM O VERBO: ENCERRADO pelo dono em 29/12/2026 09:33. Não produzir, gerar voz, postar, completar redes nem cobrar pendência. Os vídeos já publicados ficam no ar; apagar só com ordem dele.
 - HISTÓRIAS DA BÍBLIA (curto, não o longo): antes de produzir, conferir último número, aprovação e fontes no GitHub e no Drive. Revisão bíblica/editorial antes de usar créditos de voz. Gancho com entrega no próprio episódio, desfecho completo e depois CTA separado: comentar a próxima história e se inscrever. Visual no motor `historias_pintura`, com licença verificada; logo transparente discreta, legenda grande em área segura. Capas originais por episódio. Conferir imagem, narração, legenda, cortes, ortografia e direitos na versão exata antes de enviar ao dono.
 
 ## Publicação
@@ -42,7 +42,7 @@
 - Verificar frames (folha de contato) e áudio (máquina) antes de dizer "pronto"; nunca devolver "não vi/ouvi" como pendência.
 
 ## Limites
-Gasto zero de dinheiro; créditos de voz (Johnes Bittar): DORES, FORA e ORANDO têm autorização permanente, UMA geração por episódio e só com pré-voz OK; HISTÓRIAS DA BÍBLIA é autorizada número a número (5 a 10 em 24/12, 11 em 25/12, 12 a 15 em 27/12, 16 em 27/12 20:40, 17 a 20 em 28/12 08:20), do 21 em diante perguntar; a lista está em `contracts/vnc_voice_v1.json` e a pré-voz bloqueia fora dela; vídeo longo exige perguntar; sem vidIQ; chat só do VERBO NO CHÃO.
+Gasto zero de dinheiro; créditos de voz (Johnes Bittar): DORES e FORA têm autorização permanente, UMA geração por episódio e só com pré-voz OK; HISTÓRIAS DA BÍBLIA é autorizada número a número (5 a 10 em 24/12, 11 em 25/12, 12 a 15 em 27/12, 16 em 27/12 20:40, 17 a 20 em 28/12 08:20), do 21 em diante perguntar; a lista está em `contracts/vnc_voice_v1.json` e a pré-voz bloqueia fora dela; vídeo longo exige perguntar; sem vidIQ; chat só do VERBO NO CHÃO.
 
 - SINCRONIA (ordem do dono 09/12, trava permanente): as 4 redes sempre com os mesmos posts, ordem e horarios, sem pular numeracao; conferir status real em cada rede apos cada postagem (ver docs/02_TRAVAS_E_LICOES.md).
 
