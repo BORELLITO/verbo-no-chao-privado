@@ -1,55 +1,55 @@
 {
  "episodio": "E84",
  "quadro": "FORA",
- "ideia": "",
+ "ideia": "Uma investigação leve, de pizzicato, que começa desconfiada da palavra rico, aperta quando o servo maltrata quem devia cuidar e termina em calma: o muito são pessoas confiadas às nossas mãos.",
  "cenas": {
   "S01": {
    "funcao": "impacto",
-   "porque": ""
+   "porque": "as mãos nas moedas e a pergunta batem juntas: é só para rico?"
   },
   "S02": {
    "funcao": "pulso",
-   "porque": ""
+   "porque": "a ideia popular anda depressa e olha só para o mercador"
   },
   "S03": {
    "funcao": "versiculo",
-   "porque": ""
+   "porque": "o pulso para e a fala de Jesus fica limpa até a palavra confia"
   },
   "S04": {
-   "funcao": "pulso",
-   "porque": ""
+   "funcao": "quieto",
+   "porque": "Pedro pergunta baixo, e a música espera a resposta dele"
   },
   "S05": {
-   "funcao": "aperto",
-   "porque": ""
+   "funcao": "pulso",
+   "porque": "o mordomo recebe a tarefa e a história volta a andar"
   },
   "S06": {
-   "funcao": "quieto",
-   "porque": ""
+   "funcao": "calor",
+   "porque": "pão na hora certa: a parte boa do trabalho dele"
   },
   "S07": {
-   "funcao": "descida",
-   "porque": ""
+   "funcao": "aperto",
+   "porque": "o senhor demora e o servo passa a maltratar: a tensão sobe"
   },
   "S08": {
-   "funcao": "calor",
-   "porque": ""
+   "funcao": "descida",
+   "porque": "ele sabia e não fez: o baixo desce degrau por degrau"
   },
   "S09": {
    "funcao": "abre",
-   "porque": ""
+   "porque": "a virada: o muito também é quem foi confiado a você"
   },
   "S10": {
-   "funcao": "firme",
-   "porque": ""
+   "funcao": "recolhe",
+   "porque": "quem já carrega peso demais é acolhido, sem cobrança"
   },
   "S11": {
-   "funcao": "recolhe",
-   "porque": ""
+   "funcao": "calor",
+   "porque": "um neto, um vizinho: rostos perto, música perto"
   },
   "S12": {
    "funcao": "volta",
-   "porque": ""
+   "porque": "volta a pergunta do começo, agora para a pessoa certa, em paz"
   }
  },
  "final": "maior",
@@ -97,24 +97,23 @@
     "VII"
    ],
    "S04": [
-    "i",
-    "VII"
-   ],
-   "S05": [
-    "i",
-    "bII",
-    "V"
-   ],
-   "S06": [
     "iv",
     "i"
    ],
-   "S07": [
-    "i"
+   "S05": [
+    "i",
+    "VII"
    ],
-   "S08": [
+   "S06": [
     "III",
     "VI"
+   ],
+   "S07": [
+    "iv",
+    "V"
+   ],
+   "S08": [
+    "i"
    ],
    "S09": [
     "III",
@@ -122,12 +121,12 @@
     "IV"
    ],
    "S10": [
-    "i",
-    "VII"
+    "iv",
+    "V"
    ],
    "S11": [
     "VI",
-    "iv"
+    "III"
    ],
    "S12": [
     "i"
@@ -164,5 +163,5 @@
  },
  "extras": [],
  "ambientes": [],
- "assinatura": "033be2245ef71508"
+ "assinatura": "5516c2e0095b379e"
 }
