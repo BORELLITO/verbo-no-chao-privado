@@ -16,3 +16,4 @@ Só encanamento. Mudança aqui afeta os três motores: gerar a prévia dos exemp
 - v10 (2026-12-24): Logo clara ou escura conforme a paleta do episodio
 - v11 (2026-12-24): Capa dos motores passa por portao de legibilidade medido na imagem pronta (contraste da letra e tamanho do titulo)
 - v12 (2026-12-28): Marca nova: selo gravado no alto, 10% menor (189 px), e medalhao dourado no cartao final (dono, 28/12/2026 19:40)
+- v13 (2026-12-28): So velocidade: preparo identico e reaproveitado (arquivos iguais byte a byte); nada muda na imagem

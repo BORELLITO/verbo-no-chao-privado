@@ -17,7 +17,7 @@ Pedido do dono: terminou um passo, o próximo dispara; qualquer IA consegue toca
 | 7 | Aprovação | **dono assiste** | arte-build | ok ou ajuste | só vale para aquele vídeo | botão, etapa "guardar" |
 | 8 | Drive ESTOQUE | máquina | vídeo aprovado | pasta do episódio | mesmo vídeo que foi assistido | docs/18 |
 
-**O plano vem ANTES da voz** (mudou em 24/12). Assim o crédito só é gasto quando o resto já fecha, e a voz pronta vira vídeo sem ninguém apertar nada. Prévia avulsa antes da voz: `run/arte.json` com `"only":"previa"` (tempo estimado).
+**O plano vem ANTES da voz** (mudou em 24/12). Assim o crédito só é gasto quando o resto já fecha, e a voz pronta vira vídeo sem ninguém apertar nada. Prévia avulsa antes da voz: `run/arte.json` com `"only":"previa"` (tempo estimado). Sem avisos, ela vale para a linha.
 
 ## Como apertar
 1. https://github.com/BORELLITO/verbo-no-chao-privado/actions/workflows/vnc-linha.yml
@@ -45,7 +45,8 @@ O `--pacote` junta tudo isso na hora, sempre da versão vigente.
 | parou depois da prévia aprovada | montagem em diante |
 | parou depois da montagem | só a conferência |
 | roteiro, voz ou plano | tudo, desde a prévia; aprovação antiga não vale |
-`refazer` ignora essa economia. Pedido repetido (mesmo `nonce`) não roda duas vezes. Linha parada fica **vermelha** no GitHub.
+| prévia avulsa deste mesmo plano já passou sem avisos | montagem direto: a prévia não se repete (`data/linha/previas/<EP>.json`; 28/12) |
+`refazer` ignora essa economia, menos a da prévia avulsa. Pedido repetido (mesmo `nonce`) não roda duas vezes. Linha parada fica **vermelha** no GitHub.
 
 ## Se parar
 | Estado em `data/linha/<EP>.json` | O que fazer |

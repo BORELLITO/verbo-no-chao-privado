@@ -48,9 +48,12 @@ def conferir_licencas(obras, opener=None, sleep=None):
 
 
 def fetch(url, dest, tries=4):
+    c = Path(os.environ["VNC_CACHE_OBRAS"]) / hashlib.sha256(url.encode()).hexdigest()[:32] if os.environ.get("VNC_CACHE_OBRAS") else None   # original ja baixado numa rodada anterior
+    if c and c.exists(): b = c.read_bytes(); dest.write_bytes(b); return b
     for k in range(tries):
         try:
             b = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90).read()
+            if c: c.parent.mkdir(parents=True, exist_ok=True); c.write_bytes(b)
             dest.write_bytes(b); return b
         except Exception as e:
             print("VNC_ARTE_FETCH_ERRO", url[:90], repr(e)[:80], flush=True); time.sleep(6 * (k + 1))
@@ -154,7 +157,7 @@ def render_motor(plan, work, report):
     _, led = baixar({"obras": plan["obras"], "cenas": {"S01": [{"obra": o} for o in obras_do_motor(plan)]}}); report["arte_obras"] = led
     tp = json.loads((work / "palavras.json").read_text(encoding="utf8")); q = ENG / "quarentena"
     report["motor"] = M.renderizar(plan, tp, lambda i: q / f"{i}.jpg", work / "video.mp4", imageio_ffmpeg.get_ffmpeg_exe())
-    M.previa(plan, tp, lambda i: q / f"{i}.jpg", work / "arte_folha.jpg", larg=180); return work / "video.mp4"
+    M.previa(plan, tp, lambda i: q / f"{i}.jpg", work / "arte_folha.jpg", larg=180, avisar=False); return work / "video.mp4"
 
 
 def render_video(plan_path, refit, adur, work, report, tail_hold):

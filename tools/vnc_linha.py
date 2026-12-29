@@ -44,10 +44,28 @@ def versoes(ep, root=R):
     return {"nucleo": v("nucleo"), m: v(m), "commit": os.environ.get("GITHUB_SHA", "")[:12]} if m else {}
 
 
+def conteudo_previa(ep, root=R):
+    """Tudo que a previa desenha: plano, falas, capa e codigo dos motores. A voz nao entra: a previa usa tempo estimado pelo texto."""
+    from motores import travas as T
+    e, p = (ler(f) if f.exists() else {} for f in (root / f"episodes/{ep}.json", root / f"contracts/arte_{ep}.json")); tp = root / f"contracts/tempos_{ep}.json"
+    return hashlib.sha256(json.dumps([p, [[s.get("id"), s.get("text")] for s in e.get("scenes", [])], {k: v for k, v in e.items() if k in SO_CAPA_EP}, T.hash_de("nucleo"), T.hash_de(p["motor"]) if p.get("motor") else None, sha(tp) if tp.exists() else None], sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+
+
+def previa_ok(ep, run, root=R, agora=None):
+    """Chamado pelo GitHub depois de uma previa avulsa sem avisos: a linha nao repete a mesma previa."""
+    f = root / f"data/linha/previas/{ep}.json"; f.parent.mkdir(parents=True, exist_ok=True)
+    f.write_text(json.dumps({"episodio": ep, "conteudo": conteudo_previa(ep, root), "run": str(run), "quando": (agora or datetime.datetime.now(datetime.timezone.utc)).strftime("%Y-%m-%dT%H:%MZ")}, indent=1) + "\n", encoding="utf8"); return f
+
+
+def previa_vale(ep, root=R):
+    f = root / f"data/linha/previas/{ep}.json"; return f.exists() and ler(f).get("conteudo") == conteudo_previa(ep, root)
+
+
 def modo(ep, root=R, agora=None, refazer=False):
     """Menor trabalho que fecha o episodio: (modo, run com o video, explicacao). nada | completo | sem_previa | so_capa | so_conferencia."""
     g, i = registro(ep, root), impressao(ep, root); a = g.get("impressao") or {}; et = g.get("etapas") or {}; est = g.get("estado"); mt = et.get("montagem") or {}
-    if refazer: return "completo", None, "refazer pedido"
+    ja = previa_vale(ep, root)
+    if refazer: return ("sem_previa", None, "refazer pedido; a previa deste mesmo plano ja passou sem avisos") if ja else ("completo", None, "refazer pedido")
     if est == "CANCELADA": return "nada", None, "producao cancelada: use retomar para reabrir"
     if est == "FEITO_ANTES_DA_LINHA": return "nada", None, f"video feito antes da linha (run {g['run_id']}): para refazer, marque refazer"
     if est == "BLOQUEADO": return "nada", None, "bloqueado depois de " + str(g.get("tentativas")) + " tentativas com o mesmo defeito: " + "; ".join(g.get("motivos", [])) + ". Corrigir a causa e marcar refazer"
@@ -56,7 +74,7 @@ def modo(ep, root=R, agora=None, refazer=False):
     h = ((agora or datetime.datetime.now(datetime.timezone.utc)) - datetime.datetime.strptime(mt["quando"], "%Y-%m-%dT%H:%MZ").replace(tzinfo=datetime.timezone.utc)).total_seconds() / 3600 if mt.get("ok") else 1e9
     if vid and h < VALIDADE_H: return ("so_conferencia", mt["run"], "a montagem ja estava pronta: falta conferir") if cap else ("so_capa", mt["run"], "so a capa mudou: o video montado continua valendo")
     if vid and cap and (et.get("previa") or {}).get("ok"): return "sem_previa", None, "a previa ja tinha passado com este mesmo conteudo"
-    return "completo", None, "conteudo novo ou alterado"
+    return ("sem_previa", None, "a previa deste mesmo plano ja passou sem avisos") if ja else ("completo", None, "conteudo novo ou alterado")
 
 
 def etapas(ep, root=R):
@@ -191,6 +209,7 @@ def registrar(env=os.environ, root=R, agora=None):
     ep, md = env["EPISODIO"], env.get("MODO") or "completo"; res = {k: env.get(k, "") for k in ("PREVIA", "MONTAGEM", "CONFERENCIA", "CAPA")}; av = int(env.get("AVISOS") or 0); mot = []; ant = registro(ep, root); et = {k: dict(v) for k, v in (ant.get("etapas") or {}).items()}
     q = (agora or datetime.datetime.now(datetime.timezone.utc)).strftime("%Y-%m-%dT%H:%MZ"); run = env["GITHUB_RUN_ID"]; imp = impressao(ep, root)
     if md == "completo": et = {"previa": {"ok": res["PREVIA"] == "success" and av == 0, "run": run, "quando": q}}
+    if md == "sem_previa" and not (et.get("previa") or {}).get("ok") and previa_vale(ep, root): pv = ler(root / f"data/linha/previas/{ep}.json"); et["previa"] = {"ok": True, "run": pv["run"], "quando": pv["quando"]}   # a previa avulsa conta
     if md in ("completo", "sem_previa"): et["montagem"] = {"ok": res["MONTAGEM"] == "success", "run": run, "quando": q}
     if "cancelled" in res.values(): est = "INTERROMPIDA"; mot.append("a execucao foi interrompida: rodar de novo continua do ultimo ponto valido")
     elif md == "completo" and res["PREVIA"] != "success": est = "PAROU_NA_PREVIA"; mot.append("a previa falhou: ler o log")
@@ -223,5 +242,6 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     if not a: print(resumo())
     elif a[0] in ("preparo", "registrar", "guardar"): sys.exit(globals()[a[0]]())
+    elif a[0] == "previa_ok" and len(a) == 3 and ep_valido(a[1]): print("VNC_PREVIA_REGISTRADA", previa_ok(a[1], a[2]).relative_to(R))
     elif ep_valido(a[0]): print(pacote(a[0]) if "--pacote" in a else painel(a[0]))
     else: sys.exit(__doc__)

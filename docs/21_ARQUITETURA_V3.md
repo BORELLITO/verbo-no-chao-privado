@@ -19,7 +19,7 @@ Pedido do dono: "Prompt Master V3.0" (24/12/2026 17:03). Guia curto: `AGENTS.md`
 | Código | `motores/fora_mesa/` | `motores/dores_luz/` | `motores/historias_pintura/` |
 | Consumidor | `agents/vnc_master_build.py` | igual | igual |
 
-Base comum: `motores/nucleo/` v11 (tempo por palavra, legenda, logo, som, render, portão da capa). Nenhum motor importa outro.
+Base comum: `motores/nucleo/` (versão em `trava.json`) (tempo por palavra, legenda, logo, som, render, portão da capa). Nenhum motor importa outro.
 
 ## 3. Problemas encontrados
 | Gravidade | Problema | Causa | Situação |

@@ -18,7 +18,37 @@ def _chrome():
     raise RuntimeError("Chrome nao encontrado")
 
 
+def _chave(plano, obra_path):
+    """Identidade do preparo: plano + arquivo de cada obra + codigo do motor e do nucleo + versoes. Mudou qualquer um, prepara de novo."""
+    import hashlib
+    h = hashlib.sha256(json.dumps(plano, sort_keys=True, ensure_ascii=False).encode()); obras = set()
+    def ver(x):
+        if isinstance(x, dict): obras.update([x["obra"]] if isinstance(x.get("obra"), str) else []); [ver(v) for v in x.values()]
+        elif isinstance(x, list): [ver(v) for v in x]
+    ver({k: v for k, v in plano.items() if k != "obras"})
+    for o in sorted(obras): h.update(o.encode() + hashlib.sha256(Path(obra_path(o)).read_bytes()).digest())
+    for p in (NUC, RAIZ / "motores" / plano["motor"]):
+        for f in sorted(p.iterdir()):
+            if f.is_file() and f.suffix not in (".md", ".pyc") and f.name != "trava.json": h.update(f.name.encode() + f.read_bytes())
+    for f in ("assets/vnc_logo.png", "contracts/pip_versoes.txt", "motores/travas.py"): h.update((RAIZ / f).read_bytes())
+    return h.hexdigest()[:24]
+
+
 def montar(plano, obra_path, d, validar=True):
+    """Prepara a pasta do motor. Com VNC_CACHE_MOTOR, o preparo identico (recortes, fundos, papeis) e copiado em vez de refeito."""
+    base = os.environ.get("VNC_CACHE_MOTOR")
+    if not base: return _montar(plano, obra_path, d, validar)
+    from motores import travas
+    erros = travas.validar(plano)
+    if erros and validar: raise SystemExit("VNC_MOTOR_TRAVA " + " | ".join(erros))
+    k = _chave(plano, obra_path); c = Path(base) / k
+    if not (c / "plano.json").exists():
+        t = Path(tempfile.mkdtemp(prefix="novo_", dir=(Path(base).mkdir(parents=True, exist_ok=True) or base))); _montar(plano, obra_path, t, False); t.rename(c); print("VNC_CACHE_MOTOR novo", k)
+    else: print("VNC_CACHE_MOTOR reaproveitado", k)
+    shutil.copytree(c, d, dirs_exist_ok=True); return json.loads((d / "plano.json").read_text(encoding="utf8"))
+
+
+def _montar(plano, obra_path, d, validar=True):
     from motores.nucleo import arte
     from motores import travas
     m = plano["motor"]; assert m in MOTORES, f"motor desconhecido: {m}"
@@ -101,14 +131,14 @@ def avisos(pg, plano, tempos, instantes=()):
     return r
 
 
-def previa(plano, tempos, obra_path, saida, instantes=None, d=None, larg=216):
+def previa(plano, tempos, obra_path, saida, instantes=None, d=None, larg=216, avisar=True):
     import io
     from PIL import Image
     d = Path(d or tempfile.mkdtemp(prefix="motor_")); plano = montar(plano, obra_path, d); pg = Pagina(d, plano, tempos)
     if not instantes: instantes = [c["ini"] + (c["fim"] - c["ini"]) * f for c in tempos["cenas"] for f in (.12, .5, .92)]
     co = 9 if larg < 300 else 5; h = larg * 16 // 9; S = Image.new("RGB", (co * larg, -(-len(instantes) // co) * h))
     for i, t in enumerate(instantes): S.paste(Image.open(io.BytesIO(pg.foto(t, logo=True))).resize((larg - 4, h - 4), Image.LANCZOS), (i % co * larg, i // co * h))
-    for x in avisos(pg, plano, tempos, instantes): print("VNC_MOTOR_AVISO", x)
+    for x in avisos(pg, plano, tempos, instantes) if avisar else (): print("VNC_MOTOR_AVISO", x)
     pg.fim(); S.save(saida, quality=88); return instantes
 
 

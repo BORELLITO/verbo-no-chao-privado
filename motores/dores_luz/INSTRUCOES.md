@@ -51,7 +51,7 @@ O estilo é um só (preto e branco, um ponto dourado fixo, amanhecer no versícu
 - Capa: `pintura` usa a obra aberta e `costas` leva a pessoa junto; as outras seguem a cena do versículo (ou `capa_motor.cena`).
 
 ## Não fazer
-Segunda cor de destaque; cabeça atrás da logo; rosto ilegível de tão escuro (a prévia tem de ser lida no celular); prometer cura ou solução.
+Mesma imagem em várias cenas sem motivo na fala (dono, 28/12): `pintura` e `costas` mostram uma obra o tempo todo por natureza; se sair uma delas e o texto não pedir, sortear de novo com motivo escrito. Segunda cor de destaque; cabeça atrás da logo; rosto ilegível de tão escuro (a prévia tem de ser lida no celular); prometer cura ou solução.
 
 ## Abertura (padrão aprovado pelo dono em 25/12/2026, FORA 20)
 No TikTok, a maioria saía aos 2 s. Todo episódio novo: (1) quadro 0 já com imagem forte e título ou frase legível, e com câmera em movimento; (2) algo novo na tela antes de 1 s; (3) **troca de imagem perto de 2 s**, na pausa da voz, com som; (4) o fim responde à abertura. Texto na tela só do roteiro ou do título revisado. Muda a ideia a cada episódio: o padrão é o ritmo, não o truque. A conferência mede (`abertura`) e avisa.

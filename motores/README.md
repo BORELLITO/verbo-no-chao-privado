@@ -20,8 +20,8 @@
 1. Roteiro, teologia, revisão, música e voz: como em `docs/09` (nada mudou).
 2. Ler INSTRUCOES e MEMORIA do motor do quadro. Escrever `contracts/arte_<EP>.json` com `motor`, `quadro`, `variacao`, `obras`, `cenas`.
 3. `python -m motores.travas plano contracts/arte_<EP>.json` até PLANO_OK.
-4. Prévia (~4 min, sem vídeo): `run/arte.json` {"episode":"<EP>","only":"previa","nonce":".."}; `python tools/vnc_extrair_log.py <run_id>`: placas_0 = pinturas com grade; placas_1 = 36 quadros; placas_2 = capa; placas_3 = recortes ampliados. Ler também os `VNC_MOTOR_AVISO` (logo apagada, legenda fora da área, cena parada). Corrigir até ficar limpo.
-5. Vídeo: `run/arte.json` {"episode":"<EP>","nonce":".."}. Sai com voz, trilha licenciada, efeitos, logo, final e QA de áudio.
+4. Prévia (1 a 3 min, sem vídeo): `run/arte.json` {"episode":"<EP>","only":"previa","nonce":".."}; `python tools/vnc_extrair_log.py <run_id>`: placas_0 = pinturas com grade; placas_1 = 36 quadros; placas_2 = capa; placas_3 = recortes ampliados. Ler também os `VNC_MOTOR_AVISO` (logo apagada, legenda fora da área, cena parada). Corrigir até ficar limpo.
+5. Vídeo: `run/arte.json` {"episode":"<EP>","nonce":".."}. Sai com voz, trilha composta, efeitos, logo, final e QA de áudio.
 6. Olhar no mínimo 1 quadro por segundo (3 nas passagens) e só então entregar. Drive, docs/01 e FIM_OK como sempre.
 
 ## Travas (valem para os três)
@@ -37,7 +37,7 @@
 - Tempo sempre por palavra falada (`"S04:amor"`), nunca em segundos escritos à mão.
 - **Posição oficial da legenda (dono, 24/12/2026), igual nos três motores:** 76 px, entrelinha 107, base em y 1344 (576 px de baixo), como nos Shorts antigos, por causa dos ícones dos apps. Fica só em `nucleo.css`; nenhum motor redefine posição ou tamanho. No FORA, tiras e etiquetas terminam até y 1128 e a página do versículo até ~1390.
 - **Ícones da direita (24/12/2026):** abaixo de y 800, nenhum texto passa de x 930, nem legenda nem tira (no plano, borda da tira até x 890, por causa do zoom). A montagem mede e avisa.
-- Nada importante nos 380 px de baixo; logo novo (selo gravado) 189 px, y 105, 80%; no cartão final vira o medalhão dourado, nada fixo por baixo dela.
+- Nada importante nos 380 px de baixo; logo novo (selo gravado) 189 px, y 105, 80%, nada fixo por baixo dele; no cartão final vira o medalhão dourado.
 - Atkinson na narração; serifada só para texto bíblico. Karaokê só na palavra falada.
 - `variacao` obrigatória: objeto-símbolo, abertura, transição e virada próprios de cada episódio (política de conteúdo inautêntico do YouTube).
 - Obra só com licença conferida; mesma obra só volta na mesma estação ou no mesmo grupo, e nunca em outro episódio de nenhum quadro (`tools/vnc_obras_repetidas.py`: arquivo, código do museu, autor e título; pinturas diferentes do mesmo tema: olhar as duas e registrar em `contracts/vnc_obras_aceitas_v1.json`).
