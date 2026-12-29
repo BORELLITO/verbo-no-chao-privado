@@ -1,0 +1,166 @@
+{
+ "episodio": "E50",
+ "quadro": "FORA",
+ "ideia": "Começa como família reunida e cheia de dúvida, passa pela decisão de Josué e termina numa casa de porta aberta, em oração.",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": "a família à mesa e a pergunta: e quem não crê?"
+  },
+  "S02": {
+   "funcao": "aperto",
+   "porque": "a frase cobrada como promessa pesa sobre a família"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "Josué fala: escolhei hoje, com o pulso parado"
+  },
+  "S04": {
+   "funcao": "firme",
+   "porque": "o velho Josué reúne o povo para decidir"
+  },
+  "S05": {
+   "funcao": "descida",
+   "porque": "os outros deuses descem e a escolha fica diante do povo"
+  },
+  "S06": {
+   "funcao": "abre",
+   "porque": "a virada: antes da resposta deles ele deu a sua"
+  },
+  "S07": {
+   "funcao": "calor",
+   "porque": "mãos em oração: compromisso, não cobrança"
+  },
+  "S08": {
+   "funcao": "quieto",
+   "porque": "fé não se força, nem dentro de casa"
+  },
+  "S09": {
+   "funcao": "recolhe",
+   "porque": "o filho que partiu: o versículo não acusa você"
+  },
+  "S10": {
+   "funcao": "pulso",
+   "porque": "servir, amar, dar exemplo: a vida anda"
+  },
+  "S11": {
+   "funcao": "caminho",
+   "porque": "a porta fica aberta e a música sai por ela"
+  },
+  "S12": {
+   "funcao": "volta",
+   "porque": "a mesa cheia volta como a mesa de quem ora"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 513793893,
+  "conjunto": "madeira",
+  "tom": "B",
+  "passo_s": 0.323,
+  "desenho": [
+   0,
+   0,
+   1,
+   2,
+   0,
+   0,
+   2,
+   1
+  ],
+  "motivo": [
+   2,
+   5,
+   6,
+   5
+  ],
+  "ritmo": [
+   1,
+   1,
+   2,
+   0.5
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "i",
+    "bII",
+    "V"
+   ],
+   "S03": [
+    "i",
+    "VI",
+    "iv",
+    "V"
+   ],
+   "S04": [
+    "i",
+    "VII"
+   ],
+   "S05": [
+    "i"
+   ],
+   "S06": [
+    "iv",
+    "VII",
+    "III"
+   ],
+   "S07": [
+    "III",
+    "VI"
+   ],
+   "S08": [
+    "VI"
+   ],
+   "S09": [
+    "i",
+    "v"
+   ],
+   "S10": [
+    "i",
+    "iv"
+   ],
+   "S11": [
+    "VI",
+    "VII",
+    "III"
+   ],
+   "S12": [
+    "i"
+   ]
+  },
+  "tambor": [
+   1,
+   4,
+   6,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   2383,
+   1104
+  ],
+  "tira": [
+   2996,
+   2389,
+   2384
+  ],
+  "caneta": [
+   2367
+  ],
+  "ar": [
+   1490,
+   2605
+  ],
+  "sopro": [
+   1468,
+   2604
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "14e61feb26da2a41"
+}
