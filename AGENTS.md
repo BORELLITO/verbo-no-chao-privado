@@ -16,6 +16,7 @@ Dono: Victor. Responda em português do Brasil, conclusão primeiro, curto. Repo
 | Estilo do quadro | `docs/22_IDENTIDADE_DOS_QUADROS.md` + prancha, ANTES do plano e antes de entregar; `python -m motores.identidade check`. Nunca mudar estilo sem o ok do dono |
 | Som do episódio | `som/INSTRUCOES.md` + `python tools/vnc_som.py criar <EP>` (trilha composta para as cenas; nunca repetir) |
 | Conferir / onde está | `... validar`, `... resultado <EP>` |
+| Qual regra vale | `docs/24_MAPA_DE_REGRAS.md` (vigentes, substituídas e travas) |
 
 Detalhe: `docs/20_LINHA_INTEIRA.md`. Arquitetura, agentes, memórias e testes: `docs/21_ARQUITETURA_V3.md`.
 

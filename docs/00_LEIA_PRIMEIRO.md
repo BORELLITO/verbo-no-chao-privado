@@ -14,6 +14,7 @@ Antes de agir: (1) ler memória e instruções do projeto; (2) ler este arquivo,
 3b. Só se for vídeo LONGO (HISTÓRIA NO CHÃO): `docs/11_REGRAS_UNIVERSAIS_VIDEOS_LONGOS.md` (regras que valem para todo episódio) e `docs/10_VIDEOS_LONGOS_V2.md` (V2.0 + conflitos). Spec integral no repo historia-no-chao-render.
 4. Só se for mexer em código/segurança: `docs/03_AGENTES_E_PAPEIS.md`, `docs/04_TRAVAS_E_SEGURANCA.md`.
 5. `docs/05_REGRAS_DO_DONO.md` — regras permanentes (comunicação, estilo, publicação).
+5b. **`docs/24_MAPA_DE_REGRAS.md`** — todas as regras organizadas por assunto, com situação (vigente ou substituída), trava e fonte. Em dúvida entre dois textos, abrir este.
 6. `docs/06_MEMORIA_E_ECONOMIA_DE_TOKENS.md` — onde cada coisa vive e como gastar pouco.
 7. `docs/07_AUDITORIA_20261207.md` — achados da auditoria, conflitos entre documentos.
 8. `docs/21_ARQUITETURA_V3.md` — arquitetura, agentes, memórias, testes e pendências.

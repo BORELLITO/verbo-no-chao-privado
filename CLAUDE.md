@@ -6,6 +6,7 @@
 4. Postagem LIBERADA pelo dono em 25/12/2026 16:05: 1 vídeo por dia da grade, nas 4 redes, pelo Chrome dele (PC BORELLI), como em docs/23. Fora da grade, só com liberação nova.
 5. Grade vigente: `python tools/vnc_producao.py grade` (fonte: `data/grade_atual.json`; docs/14). Nada se agenda dentro das redes: o agente posta na hora, nas 4. ORANDO ENCERRADO pelo dono em 29/12 (docs/05). Postagem: `tools/vnc_postar.py` e docs/23 (travas de ordem, horário e repetição).
 6. Depois de produzir (Drive, hospedagem, POSTADOS); postar: docs/23: `docs/18_OPERACAO_POS_PRODUCAO.md`.
+7. NUNCA EXCLUIR, SÓ AGREGAR (dono, 29/12/2026 09:58). Qual regra vale, com trava e fonte: `docs/24_MAPA_DE_REGRAS.md`.
 
 # PASSO 0 (sempre, antes de tudo): ler memória e instruções do projeto (ficam fora do repo) e rodar `python tools/vnc_inicio.py`. No fim de toda produção: atualizar docs/01 + memória/instruções (se houver regra nova), `python tools/vnc_neutralizar.py`, push e `python tools/vnc_inicio.py --fim` (deve dar FIM_OK). Nunca deixar estado, instruções ou memória desatualizados.
 
