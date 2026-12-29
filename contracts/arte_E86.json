@@ -259,7 +259,7 @@
      "e": "foto",
      "obra": "E86-leitor",
      "x": 150,
-     "y": 396,
+     "y": 475,
      "w": 780,
      "rot": 1.2,
      "em": "S01",
@@ -270,16 +270,15 @@
      "e": "tira",
      "id": "a3",
      "texto": "ESTÁ NA BÍBLIA?",
-     "y": 990,
-     "fs": 76,
+     "y": 350,
+     "fs": 84,
      "em": "S01:bíblia-0.4",
      "rot": -1.3,
      "de": "esq",
      "estacao": "Z",
      "som": 1.6,
      "sai": "S02+0.25",
-     "cor": "laranja",
-     "x": 24
+     "cor": "laranja"
     },
     {
      "e": "caneta",
@@ -338,17 +337,6 @@
      "rot": -1.4,
      "de": "esq",
      "cor": "laranja"
-    },
-    {
-     "e": "tira",
-     "id": "b2",
-     "texto": "DITADO DO POVO",
-     "y": 955,
-     "fs": 76,
-     "em": "S02:ditado-0.3",
-     "rot": 1.2,
-     "de": "esq",
-     "x": 30
     }
    ]
   },
@@ -423,26 +411,15 @@
     },
     {
      "e": "tira",
-     "id": "d1",
-     "texto": "NÃO É ELOGIO",
-     "y": 885,
-     "fs": 90,
-     "em": "S04:elogio-0.4",
-     "rot": 1.3,
-     "de": "esq",
-     "x": 40
-    },
-    {
-     "e": "tira",
      "id": "d2",
-     "texto": "À PREGUIÇA",
-     "y": 1000,
-     "fs": 92,
+     "texto": "PREGUIÇA",
+     "y": 930,
+     "fs": 116,
      "em": "S04:preguiça-0.35",
      "rot": -1.2,
      "de": "esq",
      "cor": "laranja",
-     "x": 60
+     "x": 130
     },
     {
      "e": "caneta",
@@ -465,8 +442,8 @@
     "foco": [
      {
       "em": "S05-1.6",
-      "x": 600,
-      "y": 660,
+      "x": 380,
+      "y": 640,
       "z": 1.4,
       "dur": 0.1
      },
@@ -483,33 +460,51 @@
     {
      "e": "foto",
      "obra": "E86-torre",
-     "x": 20,
-     "y": 470,
-     "w": 1040,
-     "rot": 0.7,
+     "x": 30,
+     "y": 410,
+     "w": 650,
+     "rot": -1.3,
      "em": "S05-0.4",
-     "de": "baixo"
+     "de": "baixo",
+     "caixa": [
+      0.22,
+      0.0,
+      0.84,
+      0.92
+     ]
     },
     {
      "e": "etiqueta",
      "texto": "SALMOS 127:1",
-     "x": 80,
-     "y": 392,
+     "x": 150,
+     "y": 430,
      "em": "S05:versículo",
      "rot": -1.5,
      "z": 70
     },
     {
      "e": "tira",
+     "id": "e0",
+     "texto": "EM",
+     "y": 500,
+     "fs": 110,
+     "em": "S05:em-0.2",
+     "rot": 1.5,
+     "de": "dir",
+     "x": 735
+    },
+    {
+     "e": "tira",
      "id": "e1",
-     "texto": "EM VÃO",
-     "y": 945,
-     "fs": 118,
-     "em": "S05:vão-0.35",
+     "texto": "VÃO",
+     "y": 640,
+     "fs": 112,
+     "em": "S05:vão-0.2",
      "rot": -1.4,
-     "de": "esq",
+     "de": "dir",
      "som": 1.6,
-     "cor": "laranja"
+     "cor": "laranja",
+     "x": 690
     }
    ]
   },
@@ -518,7 +513,7 @@
    "camera": {
     "zoom": [
      1.0,
-     1.06
+     1.05
     ],
     "giro": -0.9
    },
@@ -526,35 +521,41 @@
     {
      "e": "foto",
      "obra": "E86-carga",
-     "x": 90,
+     "x": 410,
      "y": 396,
-     "w": 900,
-     "rot": 1.0,
+     "w": 640,
+     "rot": 1.4,
      "em": "S06-0.4",
-     "de": "esq"
+     "de": "dir",
+     "caixa": [
+      0.2,
+      0.16,
+      0.88,
+      0.72
+     ]
     },
     {
      "e": "tira",
      "id": "f1",
-     "texto": "TUDO DEPENDE",
-     "y": 890,
-     "fs": 84,
+     "texto": "TUDO",
+     "y": 530,
+     "fs": 100,
      "em": "S06:tudo-0.35",
-     "rot": -1.2,
+     "rot": -1.6,
      "de": "esq",
-     "x": 30
+     "x": 40
     },
     {
      "e": "tira",
      "id": "f2",
-     "texto": "DE VOCÊ?",
-     "y": 1000,
-     "fs": 96,
+     "texto": "VOCÊ?",
+     "y": 672,
+     "fs": 90,
      "em": "S06:você-0.4",
-     "rot": 1.3,
+     "rot": 1.4,
      "de": "esq",
      "cor": "laranja",
-     "x": 80
+     "x": 34
     }
    ]
   },
@@ -562,10 +563,19 @@
    "estacao": "G",
    "camera": {
     "zoom": [
-     1.06,
+     1.0,
      1.0
     ],
-    "giro": 0.8
+    "giro": 0.8,
+    "foco": [
+     {
+      "em": "S07:levantou-0.2",
+      "x": 560,
+      "y": 680,
+      "z": 1.3,
+      "dur": 2.6
+     }
+    ]
    },
    "elementos": [
     {
@@ -576,26 +586,14 @@
      "w": 940,
      "rot": -0.8,
      "em": "S07-0.4",
-     "de": "dir"
-    },
-    {
-     "e": "tira",
-     "id": "g1",
-     "texto": "E FOI ORAR",
-     "y": 990,
-     "fs": 100,
-     "em": "S07:foi-0.3",
-     "rot": -1.2,
-     "de": "esq",
-     "cor": "laranja",
-     "x": 60
+     "de": "esq"
     },
     {
      "e": "etiqueta",
      "texto": "MARCOS 1:35",
-     "x": 90,
-     "y": 372,
-     "em": "S07:orar",
+     "x": 230,
+     "y": 440,
+     "em": "S07:orar-0.3",
      "rot": 1.2,
      "z": 70
     }
@@ -682,22 +680,11 @@
      "de": "esq"
     },
     {
-     "e": "tira",
-     "id": "i1",
-     "texto": "TRABALHAR É BOM",
-     "y": 1000,
-     "fs": 72,
-     "em": "S09:bom-0.55",
-     "rot": -1.2,
-     "de": "esq",
-     "x": 26
-    },
-    {
      "e": "foto",
      "obra": "E86-abraco",
-     "x": 110,
-     "y": 396,
-     "w": 860,
+     "x": 120,
+     "y": 475,
+     "w": 840,
      "rot": -1.0,
      "em": "S09",
      "de": "dir",
@@ -706,27 +693,14 @@
     {
      "e": "tira",
      "id": "i2",
-     "texto": "AMOR NÃO DEPENDE",
-     "y": 345,
-     "fs": 80,
-     "em": "S09:depende-0.4",
+     "texto": "O AMOR DE DEUS",
+     "y": 350,
+     "fs": 84,
+     "em": "S09:amor-0.1",
      "rot": 1.2,
      "de": "esq",
      "estacao": "J",
-     "x": 40
-    },
-    {
-     "e": "tira",
-     "id": "i3",
-     "texto": "DE PRODUZIR",
-     "y": 995,
-     "fs": 86,
-     "em": "S09:produz-0.35",
-     "rot": -1.2,
-     "de": "esq",
-     "estacao": "J",
-     "cor": "laranja",
-     "x": 40
+     "cor": "laranja"
     }
    ]
   },
@@ -735,9 +709,18 @@
    "camera": {
     "zoom": [
      1.0,
-     1.06
+     1.0
     ],
-    "giro": -0.9
+    "giro": -0.9,
+    "foco": [
+     {
+      "em": "S10:necessidade-0.6",
+      "x": 520,
+      "y": 620,
+      "z": 1.34,
+      "dur": 2.8
+     }
+    ]
    },
    "elementos": [
     {
@@ -749,29 +732,6 @@
      "rot": 0.9,
      "em": "S10-0.4",
      "de": "baixo"
-    },
-    {
-     "e": "tira",
-     "id": "k1",
-     "texto": "DEUS CONHECE",
-     "y": 890,
-     "fs": 84,
-     "em": "S10:conhece-0.35",
-     "rot": -1.2,
-     "de": "esq",
-     "x": 40
-    },
-    {
-     "e": "tira",
-     "id": "k2",
-     "texto": "SEU CANSAÇO",
-     "y": 1000,
-     "fs": 88,
-     "em": "S10:cansaço-0.4",
-     "rot": 1.2,
-     "de": "esq",
-     "cor": "laranja",
-     "x": 50
     }
    ]
   },
@@ -797,26 +757,15 @@
     },
     {
      "e": "tira",
-     "id": "l1",
-     "texto": "DESCANSAR",
-     "y": 890,
-     "fs": 96,
-     "em": "S11:descansar-0.35",
-     "rot": 1.2,
-     "de": "esq",
-     "x": 60
-    },
-    {
-     "e": "tira",
      "id": "l2",
-     "texto": "É CONFIAR",
-     "y": 1000,
-     "fs": 96,
+     "texto": "CONFIAR",
+     "y": 930,
+     "fs": 120,
      "em": "S11:pode-0.1",
      "rot": -1.2,
      "de": "esq",
      "cor": "laranja",
-     "x": 70
+     "x": 150
     }
    ]
   },
@@ -833,9 +782,9 @@
     {
      "e": "foto",
      "obra": "E86-maos",
-     "x": 30,
-     "y": 440,
-     "w": 1020,
+     "x": 40,
+     "y": 475,
+     "w": 1000,
      "rot": 0.8,
      "em": "S12-0.4",
      "de": "cima"
@@ -844,13 +793,12 @@
      "e": "tira",
      "id": "m1",
      "texto": "NAS MÃOS DE DEUS?",
-     "y": 1000,
-     "fs": 66,
+     "y": 352,
+     "fs": 74,
      "em": "S12:mãos-0.5",
      "rot": -1.2,
      "de": "esq",
-     "cor": "laranja",
-     "x": 24
+     "cor": "laranja"
     },
     {
      "e": "caneta",
