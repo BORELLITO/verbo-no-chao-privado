@@ -51,3 +51,4 @@
 - v13 (2026-12-29): Topo limpo: sai a faixa e a mancha escura; a logo ganha so um contorno com a silhueta dela (dono, 29/12 21:06)
 - FORA 33, 34 e 35 (29/12): a primeira versão dos três foi recusada (19:16, tira como segunda legenda); a refeita foi aprovada: 34 e 35 às 21:06, 33 às 21:40 já com o topo limpo (v13). Na `pintura`, sem a faixa do alto, conferir em tamanho real: tira sobre os olhos, fita encostando na logo, pés no topo.
 - v14 (2026-12-29): Mural: linha de baixo mais longe (MY 980 para 1300); sem a faixa do topo, as tiras da linha de cima apareciam por cima da logo
+- Lição de 29/12 (auditoria): o topo limpo foi testado só na `pintura` e quebrou a `mural`. Mudança no motor se vê em prévia nas SEIS montagens antes de pedir o ok do dono. Falta ver `quebracabeca` e `dossie` com o topo novo.

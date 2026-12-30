@@ -17,7 +17,7 @@ Execução e aprovação de cada vídeo: `data/linha/<EP>.json`. Ids da hospedag
 ## 2. Motores
 | Quadro | Motor | Ideia | Vídeos feitos |
 |---|---|---|---|
-| FORA DO CONTEXTO | `fora_mesa` v11 | Mesa de investigação; cor de fundo (12) e montagem (6) sorteadas | FORA 15 a 31 |
+| FORA DO CONTEXTO | `fora_mesa` v13 (v14 em teste no FORA 32, mural) | Mesa de investigação; cor de fundo (12) e montagem (6) sorteadas | FORA 15 a 35 |
 | DORES DA VIDA | `dores_luz` v16 | Uma luz: preto e branco com um ponto dourado; montagem (6) sorteada | DORES 18 a 35 |
 | HISTÓRIAS DA BÍBLIA | `historias_pintura` v10 | Dentro da pintura; montagem (6) sorteada | HISTÓRIAS 4 a 20 |
 Base comum: `motores/nucleo` v13. Código, instruções e memória: `motores/`. Estilos travados: docs/22. Visual antigo (pintura em tela cheia, paisagem filmada): BLOQUEADO.
@@ -31,6 +31,7 @@ Base comum: `motores/nucleo` v13. Código, instruções e memória: `motores/`. 
 | ORANDO COM O VERBO | 1 a 5 | nenhum | ENCERRADO pelo dono (29/12 09:33); o que está no ar fica |
 
 ## 4. Decisões abertas do dono
+0. **AUDITORIA GERAL de 29/12 à noite (docs/auditorias/20261229_GERAL.md):** esperam o ok: abertura nova do HISTÓRIAS 5 e o mural corrigido (motor v14, FORA 32). Teste de estilo ABERTO: nenhum outro FORA monta até `identidade aprovar` ou `encerrar`.
 00. **FORA 23 variado: APROVADO pelo dono em 29/12 13:54** e trocado no Drive e na hospedagem (execução 52558898560, `vnc/fora23-754a6b732a`). Volta: 51867215877, `vnc/fora23-b82789fe72`.
 0000. **FORA 33, FORA 34 e FORA 35 (pedido do dono, 29/12 16:15): APROVADOS (dono, 29/12 21:06 e 21:40). A primeira versão foi recusada às 19:16: fora do desenho de cenas dos refeitos; planos REFEITOS em 29/12 à noite com a mesma voz e capa (tira não repete a legenda; trava `desenho_das_cenas`), FORA 34 e 35 APROVADOS pelo dono (29/12 21:06) e FORA 33 com o topo limpo (29/12 21:40), os três no Drive e na hospedagem; motor `fora_mesa` v13 é o padrão. FORA 31 e 32 também não têm esse desenho.** 33 “MALDITO O HOMEM QUE CONFIA NO HOMEM”: E OS AMIGOS?; 34 “DEUS AJUDA QUEM CEDO MADRUGA”: E QUEM ESTÁ CANSADO?; 35 “OS ÚLTIMOS SERÃO OS PRIMEIROS”: É REVANCHE?. Internos E85, E86, E87. Roteiro com 2 rodadas do revisor; 1 voz cada (1.242 créditos); montagens sorteadas uma pintura só, quebra-cabeça e dossiê. Vídeos e execuções: `data/linha/`. Depois do ok: guardar no Drive, hospedar, estoque 51.
 000. **FORA 17 a 22, 24 a 27 e 29 a 32 VARIADOS: APROVADOS pelo dono em 29/12 15:50 e trocados** no Drive, na hospedagem e no estoque local (com o 23 e o 28, os 16 do estoque estão na versão nova). Execuções novas e antigas: `data/linha/` (historico). Planos: `contracts/`, cópia em `prototipos/fora_variados_29dez/`. As antigas saíram do Drive; as cópias ocultas na hospedagem aguardam o ok do dono para apagar.
@@ -77,4 +78,5 @@ O que ainda pesa: desenhar os quadros (4 a 5 min; só cai dividindo entre máqui
 - Facebook: 99,5% de quem viu não segue a Página; 45 anos ou mais = 69% no HISTÓRIAS 4 e 65% no FORA 16. Seguidores: 35.
 - Ainda perde a maioria em 0:01 ou 0:02, nas duas redes que mostram.
 - YouTube: 67% das visualizações dos Shorts vêm de busca e só 12% do feed.
+- Releitura 29/12, 22h: YouTube 260 em 28 dias, 3 inscritos, 50,8% continuam vendo; TikTok 676 em 7 dias (-74,3%); Instagram 34 seguidores; Facebook FORA 16 5.145 e HISTÓRIAS 4 5.302.
 - Cuidado: 4 vídeos, idades diferentes. HIPÓTESE, não prova. Não muda a grade; reler depois do dia 02/01, com 3 HISTÓRIAS no motor novo.
