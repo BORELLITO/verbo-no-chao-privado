@@ -13,7 +13,7 @@
   "roteiro": "3d75f1a69cd23f05d3053050f5bdaa2c9f5c66cc7995753065794268690c12e5",
   "voz": "6ee97d61ce3ce5c7886f6fd23e5f2d88c81e629fe7305e44c292831b116aedda",
   "plano": "6417456354c927b7087af6c2df00fe46f9094ca11400c9078a34d82cda8732ad",
-  "capa": "b86d3e6b39612b2382b9b5469e953e7ac3fad5245dbeb0de3853531f8f8672f8"
+  "capa": "eceb19854303d1a75e4116a9d189696c14003e6fb3585ffe24a015f2f3072302"
  },
  "versoes": {
   "nucleo": 13,
@@ -61,6 +61,14 @@
    "quando": "2026-12-29T23:16Z",
    "motivos": [
     "o video reprovou na conferencia: ler conferencia.txt"
+   ]
+  },
+  {
+   "estado": "PRONTO_PARA_ASSISTIR",
+   "run_id": "52636880182",
+   "quando": "2026-12-30T14:19Z",
+   "motivos": [
+    "so a capa trocada (APROVADO (30/12 11:18)). Volta: vnc/fora35-capa-3920919b72"
    ]
   }
  ]
