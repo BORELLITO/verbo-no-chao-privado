@@ -17,6 +17,11 @@ def _mascara(im, *a, **k):
     h, w = im.shape[:2]; o = np.zeros((h, w), np.uint8); cv2.ellipse(o, (w // 2, h // 2), (w // 5, h // 3), 0, 0, 360, 1, -1); return o.astype("float32")
 
 
+def _rede(x):   # distancia de mentira (chao perto, ceu longe): o teste nao baixa modelo
+    import numpy as np
+    return np.linspace(0, 1, x.shape[2], dtype="float32")[:, None] * np.ones((1, x.shape[3]), "float32")
+
+
 @unittest.skipUnless(TEM, "sem Chrome/playwright")
 class Fumaca(unittest.TestCase):
     @classmethod
@@ -31,7 +36,7 @@ class Fumaca(unittest.TestCase):
         from PIL import Image
         from motores.nucleo import render as N
         d = Path(tempfile.mkdtemp())
-        with mock.patch.multiple("motores.nucleo.arte", mascara=_mascara, _isnet_na_regiao=lambda *a: None):
+        with mock.patch.multiple("motores.nucleo.arte", mascara=_mascara, _isnet_na_regiao=lambda *a: None), mock.patch("motores.historias_pintura.preparo._rede", _rede):
             p = N.montar(copy.deepcopy(plano), lambda i: self.t / "o.jpg", d); pg = N.Pagina(d, p, tempos)
             try:
                 self.assertTrue(pg.ev, "motor sem efeito sonoro nenhum"); self.assertEqual(pg.limites(tempos), [])
