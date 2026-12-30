@@ -10,6 +10,14 @@ def ob(i):
     f = q / f"{i}.jpg"
     if not f.exists(): fetch(p["obras"][i]["url"], f)
     return f
+if "obras" in sys.argv:
+    from PIL import Image, ImageDraw
+    Image.MAX_IMAGE_PIXELS = None
+    for c in p["cenas"].values():
+        k = c["obra"]; im = Image.open(ob(k)).convert("RGB"); x = c.get("caixa") or p["obras"][k].get("caixa") or [0, 0, 1, 1]; im = im.crop((int(x[0] * im.width), int(x[1] * im.height), int(x[2] * im.width), int(x[3] * im.height))); im.thumbnail((900, 900)); g = ImageDraw.Draw(im)
+        for n in range(1, 20): g.line([(im.width * n // 20, 0), (im.width * n // 20, im.height)], fill=(255, 60, 60) if n % 10 == 0 else (255, 230, 0) if n % 2 == 0 else (120, 120, 60)); g.line([(0, im.height * n // 20), (im.width, im.height * n // 20)], fill=(255, 60, 60) if n % 10 == 0 else (255, 230, 0) if n % 2 == 0 else (120, 120, 60))
+        im.save(o / f"OBRA_{k}.jpg", quality=88)
+    print("LAB_OK obras"); sys.exit()
 if W:
     ws, sc, i = [], [], 0; C = json.loads((R / f"episodes/{ep}.json").read_text())["scenes"]
     for s in C:
