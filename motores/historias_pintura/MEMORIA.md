@@ -47,3 +47,4 @@
 - v12 (2026-12-30): Profundidade: figura sai mais cedo e sem borrao quadrado (teste)
 - v13 (2026-12-30): Profundidade: figura sai inteira, cor harmonizada; capas por montagem (teste)
 - v14 (2026-12-30): Capa: nome cabe na largura; letra medida depois de carregar (teste)
+- v15 (2026-12-30): Profundidade: so gravura sem cor ganha sepia; luz da troca mais leve (teste)
