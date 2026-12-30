@@ -62,3 +62,6 @@ Como fazer aqui, sem quebrar a calma (v13): `S01` com `aceso: true` (não nasce 
 
 ## Topo limpo (dono, 29/12/2026 21:06; vale para os três quadros)
 Nada de faixa ou mancha escura no alto para a logo aparecer. Conferido em 29/12: não há faixa atrás da logo. O escurecimento suave nas bordas faz parte do estilo Uma luz, aprovado; não aumentar. Logo sem leitura: trocar enquadramento ou claridade da cena, nunca cobrir a imagem.
+
+## Capa por montagem (dono, 30/12/2026)
+A capa segue `montagem`: cenas (original), caminhada (troncos e título à esquerda), pintura (só um círculo de luz), porta (duas folhas abertas), vitral (janela em ogiva), costas (título à esquerda). Rosto cortado pela porta ou pela janela: `capa_motor.desloca` (px, positivo vai para a direita).

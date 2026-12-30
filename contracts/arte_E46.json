@@ -5,10 +5,10 @@
  "passagem": "Daniel 6",
  "passagem_em": "S04:rei",
  "variacao": {
-  "objeto_simbolo": "a boca do leão: imponente na abertura, fechada pela mão do anjo no fim",
-  "abertura": "perfil de um leão enorme com o nome DANIEL atrás da juba",
-  "transicao": "a tela fecha como uma vela quando a pedra cobre a cova e reabre na noite azul",
-  "virada": "da noite azul para Daniel de rosto erguido, ouvindo a voz do rei"
+  "objeto_simbolo": "a boca do leão: aberta para a ameaça e fechada pela mão do anjo",
+  "abertura": "o perfil do leão com o nome DANIEL aceso; em \"leões\" o fundo vira outro leão, de frente, e o primeiro passa pela câmera",
+  "transicao": "profundidade: o fundo da pintura muda primeiro, a figura fica mais um instante e passa pela câmera",
+  "virada": "da noite azul do rei para a manhã na boca da cova"
  },
  "capa": {
   "top": "E46-leao"
@@ -227,6 +227,54 @@
     0.88,
     0.88
    ]
+  },
+  "E46-frente": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosa_Bonheur_-_Portrait_of_a_Lion_-_Prado.jpg",
+   "titulo": "Retrato de um leão",
+   "autor": "Rosa Bonheur",
+   "lic": "Public domain"
+  },
+  "E46-banquete": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Martin_-_Belshazzar%27s_Feast_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "O banquete de Belsazar (palácio da Babilônia)",
+   "autor": "John Martin",
+   "lic": "Public domain"
+  },
+  "E46-corte": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Washington_Allston_-_Belshazzar%27s_Feast_-_55.515_-_Detroit_Institute_of_Arts.jpg",
+   "titulo": "O banquete de Belsazar",
+   "autor": "Washington Allston",
+   "lic": "Public domain"
+  },
+  "E46-salao": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Master_of_the_Feast_of_Belshazzar_-_The_Feast_of_Belshazzar.jpg",
+   "titulo": "O banquete de Belsazar",
+   "autor": "Mestre do Banquete de Belsazar",
+   "lic": "Public domain"
+  },
+  "E46-rubens": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_Peter_Paul_Rubens_-_Daniel_in_the_Lions%27_Den_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Daniel na cova dos leões (detalhe dos leões)",
+   "autor": "Peter Paul Rubens",
+   "lic": "Public domain",
+   "caixa": [
+    0.0,
+    0.12,
+    0.5,
+    0.98
+   ]
+  },
+  "E46-riviere": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel_in_the_Lions%27_Den%2C_by_Briton_Rivi%C3%A8re.jpg",
+   "titulo": "Daniel na cova dos leões",
+   "autor": "Briton Rivière",
+   "lic": "Public domain"
   }
  },
  "cenas": {
@@ -245,7 +293,6 @@
      1.1
     ]
    ],
-   "saida": "fusao",
    "titulo": "DANIEL",
    "corpo": 235,
    "frente": {
@@ -327,11 +374,30 @@
     ],
     "x0": 620,
     "x1": 625,
-    "y0": 962,
-    "y1": 952,
-    "z0": 0.8,
-    "z1": 0.84
-   }
+    "y0": 985,
+    "y1": 970,
+    "z0": 0.76,
+    "z1": 0.82,
+    "sombra": 0.5
+   },
+   "aceso": true
+  },
+  "S01b": {
+   "tipo": "passeio",
+   "obra": "E46-frente",
+   "pontos": [
+    [
+     0.5,
+     0.42,
+     1.25
+    ],
+    [
+     0.5,
+     0.4,
+     1.02
+    ]
+   ],
+   "em": "S01:leões-0.12"
   },
   "S02": {
    "tipo": "passeio",
@@ -339,16 +405,32 @@
    "pontos": [
     [
      0.3,
-     0.42,
-     1.05
+     0.4,
+     1.0
     ],
     [
-     0.42,
-     0.4,
-     1.45
+     0.38,
+     0.36,
+     1.14
+    ]
+   ]
+  },
+  "S02b": {
+   "tipo": "passeio",
+   "obra": "E46-banquete",
+   "pontos": [
+    [
+     0.35,
+     0.6,
+     1.15
+    ],
+    [
+     0.7,
+     0.5,
+     1.35
     ]
    ],
-   "saida": "fusao"
+   "em": "S02:importantes-0.4"
   },
   "S03": {
    "tipo": "passeio",
@@ -364,8 +446,24 @@
      0.6,
      1.95
     ]
+   ]
+  },
+  "S03b": {
+   "tipo": "passeio",
+   "obra": "E46-corte",
+   "pontos": [
+    [
+     0.45,
+     0.45,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.0
+    ]
    ],
-   "saida": "fusao"
+   "em": "S03:Não-0.3"
   },
   "S04": {
    "tipo": "passeio",
@@ -381,8 +479,24 @@
      0.5,
      1.05
     ]
+   ]
+  },
+  "S04b": {
+   "tipo": "passeio",
+   "obra": "E46-salao",
+   "pontos": [
+    [
+     0.5,
+     0.6,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
    ],
-   "saida": "fusao"
+   "em": "S04:ninguém-0.4"
   },
   "S05": {
    "tipo": "passeio",
@@ -404,7 +518,6 @@
      1.4
     ]
    ],
-   "saida": "fusao",
    "suave": true
   },
   "S06": {
@@ -421,8 +534,7 @@
      0.37,
      1.7
     ]
-   ],
-   "saida": "fusao"
+   ]
   },
   "S07": {
    "tipo": "passeio",
@@ -438,8 +550,7 @@
      0.55,
      1.35
     ]
-   ],
-   "saida": "vela"
+   ]
   },
   "S08": {
    "tipo": "passeio",
@@ -455,8 +566,7 @@
      0.42,
      1.55
     ]
-   ],
-   "saida": "vela"
+   ]
   },
   "S09": {
    "tipo": "passeio",
@@ -472,8 +582,7 @@
      0.31,
      1.95
     ]
-   ],
-   "saida": "fusao"
+   ]
   },
   "S10": {
    "tipo": "passeio",
@@ -494,8 +603,24 @@
      0.55,
      1.25
     ]
+   ]
+  },
+  "S10b": {
+   "tipo": "passeio",
+   "obra": "E46-rubens",
+   "pontos": [
+    [
+     0.45,
+     0.35,
+     1.6
+    ],
+    [
+     0.5,
+     0.5,
+     1.05
+    ]
    ],
-   "saida": "fusao"
+   "em": "S10:boca-0.7"
   },
   "S11": {
    "tipo": "passeio",
@@ -512,7 +637,6 @@
      1.15
     ]
    ],
-   "saida": "fusao",
    "harpa": [
     57,
     60,
@@ -522,22 +646,39 @@
     76
    ]
   },
+  "S11b": {
+   "tipo": "passeio",
+   "obra": "E46-riviere",
+   "pontos": [
+    [
+     0.78,
+     0.45,
+     1.0
+    ],
+    [
+     0.8,
+     0.42,
+     1.2
+    ]
+   ],
+   "em": "S11:porque-0.3"
+  },
   "S12": {
    "tipo": "passeio",
    "obra": "E46-retrato",
    "pontos": [
     [
-     0.48,
+     0.62,
      0.3,
      1.35
     ],
     [
-     0.48,
+     0.6,
      0.3,
-     1.18
+     1.28
     ]
-   ],
-   "saida": "fusao"
+   ]
   }
- }
+ },
+ "montagem": "profundidade"
 }

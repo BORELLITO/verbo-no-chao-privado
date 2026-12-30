@@ -43,3 +43,9 @@
 - HISTÓRIAS 6 refeito (29/12, APROVADO pelo dono às 23:39 como padrão dos demais): 21 imagens em vez de 12, segunda imagem em toda frase longa. No `mergulho`, o `olho` cai num ponto com sentido (porta da arca, relâmpago, luz no céu) e o fim da cena tem de deixar o rosto fora da logo. Figura com a cabeça no alto da pintura fica sem cabeça: trocar a obra.
 
 - HISTÓRIAS 7 e 8 refeitos (30/12, esperando o dono): no retrato do fim, a testa cai para o lado da logo (ponto x .60 a .62), porque a câmera que se afasta leva o rosto para trás dela.
+- v11 (2026-12-30): Montagem nova profundidade (3D da pintura) em teste, no lugar do mosaico aposentado
+- v12 (2026-12-30): Profundidade: figura sai mais cedo e sem borrao quadrado (teste)
+- v13 (2026-12-30): Profundidade: figura sai inteira, cor harmonizada; capas por montagem (teste)
+- v14 (2026-12-30): Capa: nome cabe na largura; letra medida depois de carregar (teste)
+- v15 (2026-12-30): Profundidade: so gravura sem cor ganha sepia; luz da troca mais leve (teste)
+- v16 (2026-12-30): Capa do mosaico aposentado usa a original (teste)

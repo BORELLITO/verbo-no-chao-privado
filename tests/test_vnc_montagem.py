@@ -137,6 +137,18 @@ class HistoriasDesenho(G.Fumaca):
         from tools.vnc_motor_previa import tempos
         for m in HistoriasSorteioERegras.N[1:]:
             with self.subTest(m): self.rodar(self.simples(m), tempos("E52")); self.capa(self.simples(m), ler(R / "episodes/E52.json"))
+    def test_profundidade_nao_tira_a_cor_de_pintura_escura(self):   # regressao de 30/12: o dourado do rei virava cinza
+        import io, tempfile
+        from pathlib import Path
+        from unittest import mock
+        import numpy as np
+        from PIL import Image
+        from motores.nucleo import render as N
+        from tools.vnc_motor_previa import tempos
+        tp = tempos("E52"); f = self.t / "escura.jpg"; x = np.zeros((1300, 1500, 3), "uint8"); x[:] = (52, 34, 14); x[300:900, 400:1100] = (84, 52, 18); Image.fromarray(x).save(f); d = Path(tempfile.mkdtemp())
+        with mock.patch.multiple("motores.nucleo.arte", mascara=G._mascara, _isnet_na_regiao=lambda *a: None), mock.patch("motores.historias_pintura.preparo._rede", G._rede): pg = N.Pagina(d, N.montar(self.simples("profundidade"), lambda i: f, d), tp)
+        try: c = tp["cenas"][3]; a = np.asarray(Image.open(io.BytesIO(pg.foto((c["ini"] + c["fim"]) / 2))).convert("RGB"), dtype=float)[500:900, 400:700]; self.assertGreater((a[..., 0] - a[..., 2]).mean() / a[..., 0].mean(), .4)
+        finally: pg.fim()
     def test_galeria_parede_nao_vaza_na_legenda(self):   # regressao de 26/12: parede larga demais cobria o escuro da legenda nos ultimos quadros
         import io, tempfile
         from pathlib import Path

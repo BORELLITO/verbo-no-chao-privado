@@ -23,8 +23,31 @@ def texturas(m, d):
         h = 1200; Y, X = np.mgrid[0:h, 0:h] / 150.; a, b = (X % 2) - 1, ((Y * .75) % 2) - 1; k = np.cos(2 * np.pi * (np.hypot(a, b) * 1.6 + .25 * np.cos(5 * np.arctan2(b, a)))); v = .55 + .16 * cv2.GaussianBlur(((k > .25) & (np.abs(np.sin(np.pi * X) * np.sin(np.pi * Y * .75)) > .08)).astype(np.float32), (0, 0), 1.4) + .05 * A.ruido(h, h, ((2, .5), (1, .5)), r); J("parede.jpg", np.stack([30 * v, 26 * v, 92 * v], 2) * 1.15)
 
 
+PROF = ("onnx-community/depth-anything-v2-small", "4472b7362082ad9968fee890ca0f1e5aca36b93d")   # Apache-2.0, versao fixa
+
+
+def _rede(x):
+    import onnxruntime as ort
+    from huggingface_hub import hf_hub_download
+    if not hasattr(_rede, "s"): _rede.s = ort.InferenceSession(hf_hub_download(PROF[0], "onnx/model.onnx", revision=PROF[1]), providers=["CPUExecutionProvider"])
+    return _rede.s.run(None, {_rede.s.get_inputs()[0].name: x})[0].squeeze()
+
+
+def profundidade(im):
+    """Mapa de distancia (255 = perto) e da vez de sair na troca, com a borda presa ao contorno das figuras (filtro guiado) para nada esticar."""
+    h, w = im.shape[:2]; k = 518 / min(h, w); H, W = (min(1036, max(14, round(v * k / 14) * 14)) for v in (h, w))
+    x = cv2.resize(im, (W, H), interpolation=cv2.INTER_AREA)[..., ::-1].astype(np.float32) / 255; x = ((x - (.485, .456, .406)) / (.229, .224, .225)).transpose(2, 0, 1)[None].astype(np.float32)
+    z = _rede(x).astype(np.float32); a, b = np.percentile(z, (2, 98)); z = np.clip((z - a) / max(b - a, 1e-4), 0, 1)
+    f = min(1, 1100 / max(h, w)); g = cv2.cvtColor(cv2.resize(im, (round(w * f), round(h * f)), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2GRAY).astype(np.float32) / 255; z = cv2.resize(z, g.shape[::-1], interpolation=cv2.INTER_CUBIC)
+    try: fig = cv2.resize(A.mascara(im), g.shape[::-1], interpolation=cv2.INTER_AREA)   # a figura inteira sai junta: cabeca e corpo com a mesma vez
+    except AssertionError: fig = np.zeros_like(g)
+    z = cv2.dilate(z, np.ones((5, 5))); r = (19, 19); m = lambda v: cv2.blur(v, r); mg, mz = m(g), m(z); A_ = (m(g * z) - mg * mz) / (m(g * g) - mg * mg + 1e-3); z = np.clip(m(A_) * g + m(mz - A_ * mg), 0, 1); dentro = fig > .5; vez = z * (1 - fig)
+    if dentro.any(): vez += fig * np.clip(max(.8, float(np.median(z[dentro]))) + .15 * (z - .5), .72, 1)   # ordem de saida: fundo primeiro, figura por ultimo e inteira
+    return (255 * np.dstack([z * 0, vez, z])).clip(0, 255).astype(np.uint8)   # BGR: vermelho = distancia, verde = vez de sair
+
+
 def preparar(plano, obra_path, d):
-    if plano.get("montagem"): texturas(plano["montagem"], d)
+    if plano.get("montagem") or plano.get("capa_modelo"): texturas(plano.get("montagem") or plano["capa_modelo"], d)
     for s, c in plano["cenas"].items():
         m = plano["obras"][c["obra"]]; im = A.abrir(obra_path(c["obra"]), c.get("caixa") or m.get("caixa"), 2600)
         if m.get("luz"): im = clarear(im, m["luz"])
@@ -37,4 +60,5 @@ def preparar(plano, obra_path, d):
                 a = np.maximum(a, cv2.GaussianBlur(cv2.erode(z, np.ones((k, k))).astype(np.float32), (0, 0), max(1.5, w / 700)))
             A.png(d / r, im, a); A.jpg(d / f, A.fundo(im, a, fr.get("desfoque", 0)))
         else: A.jpg(d / f, im)
+        if plano.get("montagem") == "profundidade" and not fr: c["arqs"]["z"] = f"{s}_z.png"; cv2.imwrite(str(d / c["arqs"]["z"]), profundidade(im))
     return plano
