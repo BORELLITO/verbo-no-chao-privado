@@ -124,7 +124,7 @@ def _exemplo_dores(p, m):
 def painel(root=R):
     """Tudo do sorteio numa folha: o que esta na roda, quantas vezes, e a montagem de cada video ainda nao postado. Gera docs/25_SORTEIO.md."""
     num_ = ler(root / "contracts/vnc_numeracao_v1.json")["episodios"]; me = ler(root / "data/melhoria_estoque.json"); te = me.get("em_teste") or {}; post = set(_postados(root))
-    so = {e: x["montagem"] for q in ("HDB", "DORES") for e, x in me[q]["sorteados"].items()}; L = ["# 25. Sorteio das montagens (folha única)", "", "> Gerada por `python tools/vnc_montagem.py painel`. Não editar à mão.", "", "**Regras:** sempre sorteada; nunca igual às 3 últimas do quadro; as menos usadas têm mais chance; troca só com motivo escrito.", ""]
+    so = {e: x["montagem"] for q in ("HDB", "DORES") for e, x in me[q]["sorteados"].items()}; so.update({e: "profundidade" for e in ("E75",) if e in me.get("trocas_de_montagem", {})}); L = ["# 25. Sorteio das montagens (folha única)", "", "> Gerada por `python tools/vnc_montagem.py painel`. Não editar à mão.", "", "**Regras:** sempre sorteada; nunca igual às 3 últimas do quadro; as menos usadas têm mais chance; troca só com motivo escrito.", ""]
     for q, nome in (("HDB", "HISTÓRIAS DA BÍBLIA"), ("DORES", "DORES DA VIDA"), ("FORA", "FORA DO CONTEXTO")):
         mo = QUADRO[q]; cat = regra(root, mo)["montagens"]; l = []
         for x in sorted((x for x in num_ if x["quadro"] == q), key=lambda x: x["numero"]):

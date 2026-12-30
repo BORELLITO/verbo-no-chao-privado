@@ -1,0 +1,705 @@
+{
+ "episode": "E75",
+ "motor": "historias_pintura",
+ "quadro": "HISTÓRIAS DA BÍBLIA",
+ "montagem": "profundidade",
+ "passagem": "1 Reis 3:16-28",
+ "passagem_em": "S02:Salomão",
+ "variacao": {
+  "objeto_simbolo": "a espada: pedida na abertura, ordenada no meio e vencida pelo pedido da mãe",
+  "abertura": "o rei coroado com o nome SALOMÃO aceso; o fundo vira as mulheres em disputa e o rei passa pela câmera até a lâmina erguida",
+  "transicao": "profundidade: cada cena muda por trás de quem fala, e a pessoa sai por último, como quem deixa o tribunal",
+  "virada": "o pedido da mãe: a câmera recua dela, mostra a frieza da outra e só então o bebê nos braços de quem o salvou"
+ },
+ "capa": {
+  "top": "E75-rei"
+ },
+ "capa_motor": {
+  "linhas": [
+   "e as duas",
+   "mães"
+  ],
+  "ajuste": {
+   "frente": {
+    "sombra": 0.5,
+    "perto": [
+     [
+      0.386,
+      0.156
+     ],
+     [
+      0.431,
+      0.07
+     ],
+     [
+      0.515,
+      0.03
+     ],
+     [
+      0.629,
+      0.044
+     ],
+     [
+      0.743,
+      0.107
+     ],
+     [
+      0.812,
+      0.237
+     ],
+     [
+      0.876,
+      0.404
+     ],
+     [
+      0.941,
+      0.607
+     ],
+     [
+      0.995,
+      0.83
+     ],
+     [
+      0.995,
+      0.985
+     ],
+     [
+      0.208,
+      0.985
+     ],
+     [
+      0.257,
+      0.83
+     ],
+     [
+      0.347,
+      0.644
+     ],
+     [
+      0.406,
+      0.533
+     ],
+     [
+      0.386,
+      0.404
+     ],
+     [
+      0.347,
+      0.319
+     ],
+     [
+      0.386,
+      0.256
+     ]
+    ],
+    "ancora": [
+     0.55,
+     0.3
+    ],
+    "desfoque": 14,
+    "x0": 540,
+    "x1": 540,
+    "y0": 885,
+    "y1": 885,
+    "z0": 0.8,
+    "z1": 0.8,
+    "passa": 560
+   }
+  },
+  "modelo": "profundidade"
+ },
+ "obras": {
+  "E75-rei": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Simeon_Solomon%2C_King_Solomon%2C_1872_or_1874%2C_NGA_76152_%28cropped%29.jpg?width=3000",
+   "titulo": "Rei Salomão",
+   "autor": "Simeon Solomon",
+   "lic": "CC0",
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  },
+  "E75-espada": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gaetano_Gandolfi_-_Judgement_of_Solomon.jpg?width=3000",
+   "titulo": "O julgamento de Salomão",
+   "autor": "Gaetano Gandolfi",
+   "lic": "Public domain",
+   "caixa": [
+    0.01,
+    0.01,
+    0.78,
+    0.62
+   ]
+  },
+  "E75-jovem": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter_Paul_Rubens_-_The_Judgement_of_Solomon_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "O julgamento de Salomão",
+   "autor": "Peter Paul Rubens",
+   "lic": "Public domain",
+   "caixa": [
+    0.05,
+    0.02,
+    0.62,
+    0.62
+   ]
+  },
+  "E75-casa": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolf_von_Becker_-_Presenting_the_Baby_-_A_I_109_-_Finnish_National_Gallery.jpg?width=3000",
+   "titulo": "Apresentando o bebê",
+   "autor": "Adolf von Becker",
+   "lic": "Public domain",
+   "caixa": [
+    0.1,
+    0.03,
+    0.92,
+    0.85
+   ]
+  },
+  "E75-noite": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christian_Krohg_-_Mother_at_her_Child%27s_Bed_-_Mor_ved_sitt_barns_seng_-_Nasjonalmuseet_-_NG.M.00964.jpg?width=3000",
+   "titulo": "Mãe junto à cama do filho",
+   "autor": "Christian Krohg",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.02,
+    0.72,
+    0.75
+   ]
+  },
+  "E75-dorme": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christian_Krohg_-_Mother_and_Child_-_NG.M.01033_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg?width=3000",
+   "titulo": "Mãe e filho",
+   "autor": "Christian Krohg",
+   "lic": "Public domain",
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ],
+   "luz": [
+    1.25,
+    0,
+    1.05
+   ]
+  },
+  "E75-outra": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Matthias_Stomer_-_The_Judgment_of_Solomon.jpg?width=3000",
+   "titulo": "O julgamento de Salomão",
+   "autor": "Matthias Stom",
+   "lic": "Public domain",
+   "caixa": [
+    0.28,
+    0.02,
+    0.8,
+    0.72
+   ]
+  },
+  "E75-ordem": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes_Wraghe_%28I%29_-_The_Judgement_of_Solomon.jpg?width=3000",
+   "titulo": "O julgamento de Salomão",
+   "autor": "Johannes Wraghe (I)",
+   "lic": "Public domain",
+   "caixa": [
+    0.44,
+    0.01,
+    0.95,
+    0.6
+   ]
+  },
+  "E75-pede": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Victor_Wolfvoet_%28II%29_Judgement_of_Solomon.jpg?width=3000",
+   "titulo": "O julgamento de Salomão",
+   "autor": "Victor Wolfvoet / After Peter Paul Rubens",
+   "lic": "Public domain",
+   "caixa": [
+    0.3,
+    0.3,
+    0.7,
+    0.85
+   ]
+  },
+  "E75-fria": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joachim_Beuckelaer_-_Judgement_of_Solomon.jpg?width=3000",
+   "titulo": "O julgamento de Salomão",
+   "autor": "Joachim Beuckelaer",
+   "lic": "Public domain",
+   "caixa": [
+    0.8,
+    0.03,
+    0.995,
+    0.55
+   ]
+  },
+  "E75-mae": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William-Adolphe_Bouguereau_%281825-1905%29_-_Maternal_Admiration_%281869%29FXD.jpg?width=3000",
+   "titulo": "Admiração materna (1869)",
+   "autor": "William-Adolphe Bouguereau",
+   "lic": "Public domain",
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.85
+   ]
+  },
+  "E75-trono": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_Edward_John_Poynter_-_The_visit_of_the_Queen_of_Sheba_to_King_Solomon_-_Google_Art_ProjectFXD.jpg?width=3000",
+   "titulo": "A visita da rainha de Sabá ao rei Salomão",
+   "autor": "Edward John Poynter",
+   "lic": "Public domain",
+   "caixa": [
+    0.5,
+    0.12,
+    0.92,
+    0.9
+   ]
+  },
+  "E75-zahrtmann": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/King_Solomon_%28Zahrtmann%29.jpg",
+   "titulo": "Rei Salomão",
+   "autor": "Kristian Zahrtmann",
+   "lic": "Public domain"
+  },
+  "E75-duas": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Neapolitan_women_playing_with_baby_at_the_sea_coast_%281848%29%2C_by_Frederik_Ludvig_Storch.jpg",
+   "titulo": "Mulheres napolitanas com um bebê à beira-mar (1848)",
+   "autor": "Frederik Storch",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.12,
+    0.98,
+    0.86
+   ]
+  },
+  "E75-gelder": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arent_de_Gelder_-_Old_Testament_Figure%2C_Probably_King_Solomon_-_AG-104_-_Leiden_Collection.jpg",
+   "titulo": "Figura do Antigo Testamento, provavelmente o rei Salomão",
+   "autor": "Arent de Gelder",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ]
+  },
+  "E75-poussin": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_Jugement_de_Salomon_-_1649_-_Nicolas_Poussin_-_Louvre_-_INV_7277_%3B_MR_2316_%282%29.jpg?width=3000",
+   "titulo": "O julgamento de Salomão (1649)",
+   "autor": "Nicolas Poussin",
+   "lic": "Public domain",
+   "caixa": [
+    0.17,
+    0.0,
+    0.83,
+    0.86
+   ]
+  },
+  "E75-israel": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_King_William_III_of_England_as_Solomon_%28by_Jan_van_Orley%29_%E2%80%93_Government_Art_Collection%2C_London.jpg?width=3000",
+   "titulo": "Guilherme III como Salomão",
+   "autor": "Jan van Orley",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.1,
+    0.98,
+    0.86
+   ],
+   "luz": [
+    0.8,
+    0.07,
+    0.55
+   ]
+  }
+ },
+ "cenas": {
+  "S01": {
+   "tipo": "revelar",
+   "obra": "E75-rei",
+   "aceso": true,
+   "titulo": "SALOMÃO",
+   "corpo": 188,
+   "pontos": [
+    [
+     0.52,
+     0.36,
+     1.08
+    ],
+    [
+     0.52,
+     0.37,
+     1.3
+    ]
+   ],
+   "frente": {
+    "sombra": 0.5,
+    "perto": [
+     [
+      0.386,
+      0.156
+     ],
+     [
+      0.431,
+      0.07
+     ],
+     [
+      0.515,
+      0.03
+     ],
+     [
+      0.629,
+      0.044
+     ],
+     [
+      0.743,
+      0.107
+     ],
+     [
+      0.812,
+      0.237
+     ],
+     [
+      0.876,
+      0.404
+     ],
+     [
+      0.941,
+      0.607
+     ],
+     [
+      0.995,
+      0.83
+     ],
+     [
+      0.995,
+      0.985
+     ],
+     [
+      0.208,
+      0.985
+     ],
+     [
+      0.257,
+      0.83
+     ],
+     [
+      0.347,
+      0.644
+     ],
+     [
+      0.406,
+      0.533
+     ],
+     [
+      0.386,
+      0.404
+     ],
+     [
+      0.347,
+      0.319
+     ],
+     [
+      0.386,
+      0.256
+     ]
+    ],
+    "ancora": [
+     0.55,
+     0.3
+    ],
+    "desfoque": 14,
+    "x0": 540,
+    "x1": 540,
+    "y0": 950,
+    "y1": 950,
+    "z0": 0.8,
+    "z1": 0.96,
+    "passa": 560
+   }
+  },
+  "S01b": {
+   "tipo": "passeio",
+   "obra": "E75-espada",
+   "pontos": [
+    [
+     0.3,
+     0.5,
+     1.35
+    ],
+    [
+     0.43,
+     0.3,
+     1.3
+    ]
+   ],
+   "em": "S01:mesmo+0.05"
+  },
+  "S02": {
+   "tipo": "passeio",
+   "obra": "E75-jovem",
+   "pontos": [
+    [
+     0.36,
+     0.24,
+     1.6
+    ],
+    [
+     0.34,
+     0.2,
+     2.1
+    ]
+   ]
+  },
+  "S02b": {
+   "tipo": "passeio",
+   "obra": "E75-zahrtmann",
+   "pontos": [
+    [
+     0.5,
+     0.3,
+     1.0
+    ],
+    [
+     0.5,
+     0.3,
+     1.12
+    ]
+   ],
+   "em": "S02:pedido-0.3"
+  },
+  "S03": {
+   "tipo": "passeio",
+   "obra": "E75-duas",
+   "pontos": [
+    [
+     0.56,
+     0.34,
+     1.5
+    ],
+    [
+     0.5,
+     0.38,
+     1.12
+    ]
+   ]
+  },
+  "S03b": {
+   "tipo": "passeio",
+   "obra": "E75-casa",
+   "pontos": [
+    [
+     0.36,
+     0.33,
+     1.35
+    ],
+    [
+     0.62,
+     0.36,
+     1.35
+    ]
+   ],
+   "em": "S03:cada-0.3"
+  },
+  "S04": {
+   "tipo": "passeio",
+   "obra": "E75-noite",
+   "pontos": [
+    [
+     0.55,
+     0.44,
+     1.2
+    ],
+    [
+     0.55,
+     0.42,
+     1.0
+    ]
+   ]
+  },
+  "S05": {
+   "tipo": "passeio",
+   "obra": "E75-dorme",
+   "pontos": [
+    [
+     0.44,
+     0.42,
+     1.5
+    ],
+    [
+     0.56,
+     0.52,
+     1.1
+    ]
+   ]
+  },
+  "S06": {
+   "tipo": "passeio",
+   "obra": "E75-outra",
+   "pontos": [
+    [
+     0.48,
+     0.33,
+     1.35
+    ],
+    [
+     0.66,
+     0.31,
+     1.5
+    ]
+   ]
+  },
+  "S07": {
+   "tipo": "passeio",
+   "obra": "E75-gelder",
+   "pontos": [
+    [
+     0.52,
+     0.42,
+     1.05
+    ],
+    [
+     0.54,
+     0.3,
+     1.5
+    ]
+   ]
+  },
+  "S07b": {
+   "tipo": "passeio",
+   "obra": "E75-ordem",
+   "pontos": [
+    [
+     0.32,
+     0.28,
+     1.35
+    ],
+    [
+     0.32,
+     0.26,
+     1.8
+    ]
+   ],
+   "em": "S07:Salomão-0.4"
+  },
+  "S08": {
+   "tipo": "passeio",
+   "obra": "E75-poussin",
+   "pontos": [
+    [
+     0.47,
+     0.2,
+     1.75
+    ],
+    [
+     0.5,
+     0.32,
+     1.15
+    ]
+   ]
+  },
+  "S09": {
+   "tipo": "passeio",
+   "obra": "E75-pede",
+   "pontos": [
+    [
+     0.5,
+     0.42,
+     1.4
+    ],
+    [
+     0.5,
+     0.45,
+     1.1
+    ]
+   ]
+  },
+  "S10": {
+   "tipo": "passeio",
+   "obra": "E75-fria",
+   "pontos": [
+    [
+     0.42,
+     0.36,
+     1.15
+    ],
+    [
+     0.42,
+     0.32,
+     1.5
+    ]
+   ]
+  },
+  "S11": {
+   "tipo": "passeio",
+   "obra": "E75-mae",
+   "pontos": [
+    [
+     0.5,
+     0.3,
+     1.4
+    ],
+    [
+     0.6,
+     0.42,
+     1.25
+    ]
+   ]
+  },
+  "S11b": {
+   "tipo": "passeio",
+   "obra": "E75-israel",
+   "pontos": [
+    [
+     0.52,
+     0.6,
+     1.15
+    ],
+    [
+     0.65,
+     0.55,
+     1.75
+    ]
+   ],
+   "em": "S11:Israel-0.4"
+  },
+  "S12": {
+   "tipo": "passeio",
+   "obra": "E75-trono",
+   "pontos": [
+    [
+     0.44,
+     0.48,
+     1.45
+    ],
+    [
+     0.48,
+     0.48,
+     1.0
+    ]
+   ]
+  }
+ }
+}

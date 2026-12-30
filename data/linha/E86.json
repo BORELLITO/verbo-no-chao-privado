@@ -13,7 +13,7 @@
   "roteiro": "a400bfb79a89e51cec2418865bf63b2d36a2dd5a688f72001b6ecf31231b96f8",
   "voz": "236e243c5e2db7eec911f496e5af0a66affb1f11bdea55461044d27649507d24",
   "plano": "41ac9eeaf7d8e2091010f8ba67ab2fc6e3c0309c29c69049f7dac126e1161a04",
-  "capa": "233f019f64d26a8451c7e03eadf2c691d1ea91ae55951a3956d92ed505d2b6fd"
+  "capa": "002ba84b802d2fc665e1a6672745594b80eda26ddfce64e7c28ece0a4346cb8d"
  },
  "versoes": {
   "nucleo": 13,
@@ -53,6 +53,14 @@
    "quando": "2026-12-29T22:50Z",
    "motivos": [
     "a montagem, a capa ou o audio reprovou: ler o log"
+   ]
+  },
+  {
+   "estado": "PRONTO_PARA_ASSISTIR",
+   "run_id": "52635237418",
+   "quando": "2026-12-30T14:19Z",
+   "motivos": [
+    "so a capa trocada (APROVADO (30/12 11:18)). Volta: vnc/fora34-capa-6889c3b378"
    ]
   }
  ]

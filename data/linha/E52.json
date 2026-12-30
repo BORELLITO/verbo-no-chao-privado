@@ -29,7 +29,7 @@
   "roteiro": "9a00916d5127f6caaab9f6c8642ee3da5798dfd2caa203ffa6a81b8466635045",
   "voz": "ec50fe186aefbc4a6502ced1f4ce7c3a47ab6b95d09110ffe7d447bf37d15ab5",
   "plano": "7bb041f4b37332fdaeec9eb4cc01d4a86718fed7b2eee4dfe2597dafab4319df",
-  "capa": "5bd49b4305ede533c99bc3f573bb4a48af9033f2318a6fa06e323070ae40df9f"
+  "capa": "d9ae28a486f85590918e49ce667b21e88ea2f7df1545276bcdf4229663902937"
  },
  "versoes": {
   "nucleo": 11,
@@ -56,5 +56,14 @@
  "quando": "2026-12-25T18:05Z",
  "dono_aprovou": true,
  "drive": "pedido",
- "historico": []
+ "historico": [
+  {
+   "estado": "PRONTO_PARA_ASSISTIR",
+   "run_id": "51825149615",
+   "quando": "2026-12-30T14:00Z",
+   "motivos": [
+    "so a capa trocada (APROVADO (30/12 10:42)). Volta: vnc/hdb10-capa-b2135dfa33"
+   ]
+  }
+ ]
 }

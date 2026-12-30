@@ -41,8 +41,9 @@ def profundidade(im):
     f = min(1, 1100 / max(h, w)); g = cv2.cvtColor(cv2.resize(im, (round(w * f), round(h * f)), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2GRAY).astype(np.float32) / 255; z = cv2.resize(z, g.shape[::-1], interpolation=cv2.INTER_CUBIC)
     try: fig = cv2.resize(A.mascara(im), g.shape[::-1], interpolation=cv2.INTER_AREA)   # a figura inteira sai junta: cabeca e corpo com a mesma vez
     except AssertionError: fig = np.zeros_like(g)
-    z = cv2.dilate(z, np.ones((5, 5))); r = (19, 19); m = lambda v: cv2.blur(v, r); mg, mz = m(g), m(z); A_ = (m(g * z) - mg * mz) / (m(g * g) - mg * mg + 1e-3); z = np.clip(m(A_) * g + m(mz - A_ * mg), 0, 1); dentro = fig > .5; vez = z * (1 - fig)
-    if dentro.any(): vez += fig * np.clip(max(.8, float(np.median(z[dentro]))) + .15 * (z - .5), .72, 1)   # ordem de saida: fundo primeiro, figura por ultimo e inteira
+    z = cv2.dilate(z, np.ones((5, 5))); r = (19, 19); m = lambda v: cv2.blur(v, r); mg, mz = m(g), m(z); A_ = (m(g * z) - mg * mz) / (m(g * g) - mg * mg + 1e-3); z = np.clip(m(A_) * g + m(mz - A_ * mg), 0, 1); b = lambda v, q: cv2.GaussianBlur(v, (0, 0), q)
+    fig = np.clip((b(fig, 12) - .35) / .3, 0, 1); grupo = b(np.maximum(fig, np.clip((b(z, 10) - .38) / .2, 0, 1)), 7)   # quem esta perto sai junto, com borda redonda e macia
+    vez = .55 * b(z, 10) * (1 - grupo) + .86 * grupo
     return (255 * np.dstack([z * 0, vez, z])).clip(0, 255).astype(np.uint8)   # BGR: vermelho = distancia, verde = vez de sair
 
 
