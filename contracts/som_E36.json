@@ -1,0 +1,163 @@
+{
+ "episodio": "E36",
+ "quadro": "DORES",
+ "ideia": "Sai do cansaço de quem não consegue desligar e chega ao descanso de quem percebe que não anda sozinho.",
+ "cenas": {
+  "S01": {
+   "funcao": "quieto",
+   "porque": "alguém acorda já cansado: um instrumento só, bem perto"
+  },
+  "S02": {
+   "funcao": "descida",
+   "porque": "a conta, o corpo e a cabeça que não para puxam a melodia para baixo"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "o Senhor é o meu pastor: a voz fica limpa e a música ampara"
+  },
+  "S04": {
+   "funcao": "recolhe",
+   "porque": "a promessa não é ter tudo: cuidado para não soar como triunfo"
+  },
+  "S05": {
+   "funcao": "firme",
+   "porque": "Davi conhecia o campo e o perigo: a música anda com ele"
+  },
+  "S06": {
+   "funcao": "abre",
+   "porque": "pastos verdes e águas de descanso: o ar entra"
+  },
+  "S07": {
+   "funcao": "descida",
+   "porque": "o vale escuro existe, e a música não finge que não"
+  },
+  "S08": {
+   "funcao": "calor",
+   "porque": "o centro do salmo é não andar sozinho"
+  },
+  "S09": {
+   "funcao": "oracao",
+   "porque": "um pedido curto de quem está no limite"
+  },
+  "S10": {
+   "funcao": "quieto",
+   "porque": "a pausa sem culpa precisa de silêncio em volta"
+  },
+  "S11": {
+   "funcao": "calor",
+   "porque": "conversar com alguém de confiança é companhia, não solução mágica"
+  },
+  "S12": {
+   "funcao": "caminho",
+   "porque": "o tema do começo retorna, agora acompanhado pelo pastor"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 2119223998,
+  "conjunto": "piano",
+  "tom": "D",
+  "passo_s": 0.457,
+  "desenho": [
+   0,
+   1,
+   2,
+   3,
+   2,
+   1
+  ],
+  "motivo": [
+   2,
+   1,
+   2,
+   3,
+   4
+  ],
+  "ritmo": [
+   2,
+   1,
+   0.5,
+   0.5,
+   1.5
+  ],
+  "harmonia": {
+   "S01": [
+    "VI"
+   ],
+   "S02": [
+    "i"
+   ],
+   "S03": [
+    "i",
+    "iv",
+    "V"
+   ],
+   "S04": [
+    "i",
+    "v"
+   ],
+   "S05": [
+    "i",
+    "VI"
+   ],
+   "S06": [
+    "VI",
+    "VII",
+    "III"
+   ],
+   "S07": [
+    "i"
+   ],
+   "S08": [
+    "III",
+    "VII"
+   ],
+   "S09": [
+    "i",
+    "VI"
+   ],
+   "S10": [
+    "iv"
+   ],
+   "S11": [
+    "VI",
+    "III"
+   ],
+   "S12": [
+    "iv",
+    "VII"
+   ]
+  },
+  "tambor": [
+   1,
+   4,
+   7,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1105,
+   1530
+  ],
+  "tira": [
+   2384,
+   2386,
+   2996
+  ],
+  "caneta": [
+   2376
+  ],
+  "ar": [
+   2607,
+   2605
+  ],
+  "sopro": [
+   2632,
+   2604
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "66c5f7b6e8979ecb"
+}
