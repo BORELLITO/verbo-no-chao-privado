@@ -55,3 +55,4 @@
 - v15 (2026-12-30): Capas: seis composicoes (dono, 30/12/2026)
 - v16 (2026-12-30): Capas: margens (teste)
 - v17 (2026-12-30): Capas: seis composicoes, dentro da area segura (dono, 30/12/2026)
+- v18 (2026-12-30): Capa mural: terceira foto mais baixa, sem tapar rosto

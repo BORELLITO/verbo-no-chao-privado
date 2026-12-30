@@ -28,7 +28,7 @@ def plano_capa(plano, cfg):
     elif mo == "pintura": fs = [por({**ft[0], "e": "foto"}, 8, 362, 1064, 0, 5)]
     elif mo == "dossie": fs = [por({**ft[0], "e": "foto"}, 190, y0 + n * dy + 60, 700, 2.2, 5)]; x = {"capa_pasta": y0 + n * dy - 40}
     else:
-        b = y0 + n * dy; fs = [por(f, *p) for f, p in zip(ft, ((40, b + 20, 500, -3, 5), (545, b + 50, 490, 2.6, 6), (530, b + 345, 470, -1, 7)))]
+        b = y0 + n * dy; fs = [por(f, *p) for f, p in zip(ft, ((40, b + 20, 500, -3, 5), (545, b + 50, 490, 2.6, 6), (530, b + 405, 470, -1, 7)))]
     if mo == "pintura": y0, dy = (1090, 150) if n < 3 else (985, 142)
     el = [{"e": "etiqueta", "texto": q["kicker"], "x": 86, "y": 335, "em": 0, "rot": -1.2, "z": 90}, *fs]
     if mo == "mesa": pass
