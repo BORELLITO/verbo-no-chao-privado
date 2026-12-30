@@ -29,7 +29,7 @@
 | 13 | JESUS ACALMA A TEMPESTADE | Galeria | na fila para refazer |
 | 14 | A RESSURREIÇÃO DE LÁZARO | Retábulo | na fila para refazer |
 | 15 | MOISÉS NO CESTO | Teatro | na fila para refazer |
-| 16 | SALOMÃO E AS DUAS MÃES | Profundidade | na fila para refazer |
+| 16 | SALOMÃO E AS DUAS MÃES | Profundidade | pronto no acabamento novo |
 | 17 | NOEMI E RUTE | Mergulho | na fila para refazer |
 | 18 | SAULO NO CAMINHO DE DAMASCO | Retábulo | na fila para refazer |
 | 19 | CINCO PÃES E DOIS PEIXES | Galeria | na fila para refazer |
@@ -50,7 +50,7 @@
 |---|---|---|---|
 | 20 | O SENHOR É O MEU PASTOR | A porta | pronto no acabamento novo |
 | 21 | SE DEUS É POR NÓS | Caminhada | pronto no acabamento novo |
-| 22 | NÃO SE PREOCUPE COM O AMANHÃ | De costas | na fila para refazer |
+| 22 | NÃO SE PREOCUPE COM O AMANHÃ | De costas | pronto no acabamento novo |
 | 23 | DARÁ ORDEM AOS SEUS ANJOS | Cena a cena | na fila para refazer |
 | 24 | O SENHOR É A MINHA LUZ | Vitral | na fila para refazer |
 | 25 | CONFIA NO SENHOR | Uma pintura só | na fila para refazer |
