@@ -2,7 +2,7 @@
 const PX=1560,PY=2060,LAR='#d9480f';let EL=[],ES={},CAM=[],MUDO=[];
 // MONTAGENS (dono, 26/12/2026): mesmo estilo e mesmas pecas; muda COMO as estacoes se ligam. 'mesa' e a original e nao mudou em nada.
 //  julgamento: folha rasgada sobe por cima | quebracabeca: cada ideia e um pedaco que encaixa | mural: fotos ligadas por fio e vista geral no fim | pintura: a camera anda dentro de uma obra so | dossie: paginas de uma pasta
-let MT='mesa',ORD={},VIS=[],FO={},FIOS=[],TELA=null,GERAL=null;const MX=1200,MY=980,TW=1000,FOLHAS=['julgamento','quebracabeca','dossie'],DUR={mesa:[.36,.3],mural:[.42,.36],pintura:[.5,.42]};
+let MT='mesa',ORD={},VIS=[],FO={},FIOS=[],TELA=null,GERAL=null;const MX=1200,MY=1300,TW=1000,FOLHAS=['julgamento','quebracabeca','dossie'],DUR={mesa:[.36,.3],mural:[.42,.36],pintura:[.5,.42]};
 const pos=k=>{const e=P.estacoes[k];return MT=='mesa'?[e[0]*PX,e[1]*PY]:MT=='mural'?[e[0]*MX,e[1]*MY]:[0,0]};
 const rasgo=(n,larg,amp,s)=>[...Array(n+1)].map((_,i)=>[i*larg/n,Math.sin(i*1.9+s)*amp*.5+Math.sin(i*.7+s*2)*amp*.6+((i*37+s*11)%13)/13*amp*.7]);
 const poli=l=>`polygon(${l.map(q=>q[0].toFixed(1)+'px '+q[1].toFixed(1)+'px').join(',')})`;

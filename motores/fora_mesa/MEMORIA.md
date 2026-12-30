@@ -50,3 +50,4 @@
 - v12 (2026-12-29): Topo limpo: sai a faixa e a mancha escura; a logo ganha so um contorno com a silhueta dela (dono, 29/12 21:06)
 - v13 (2026-12-29): Topo limpo: sai a faixa e a mancha escura; a logo ganha so um contorno com a silhueta dela (dono, 29/12 21:06)
 - FORA 33, 34 e 35 (29/12): a primeira versão dos três foi recusada (19:16, tira como segunda legenda); a refeita foi aprovada: 34 e 35 às 21:06, 33 às 21:40 já com o topo limpo (v13). Na `pintura`, sem a faixa do alto, conferir em tamanho real: tira sobre os olhos, fita encostando na logo, pés no topo.
+- v14 (2026-12-29): Mural: linha de baixo mais longe (MY 980 para 1300); sem a faixa do topo, as tiras da linha de cima apareciam por cima da logo
