@@ -78,7 +78,7 @@ class Integracao(unittest.TestCase):
     def test_quadro_do_cadastro(self): p = ler(R / "contracts/arte_E37.json"); p["episode"] = "E36"; self.assertTrue(T.cadastro(p))
 
     def test_montagem_engessada_reprova(self):
-        p = ler(R / "contracts/arte_E36.json")
+        p = ler(R / "prototipos/melhoria_estoque/originais/arte_E36.json")   # exemplo fixo em "cenas": o plano vigente pode trocar de montagem
         for c in p["cenas"].values(): c.update(z0=1, z1=1.08); [c.pop(k, None) for k in ("entra", "dx", "dy", "x1")]
         e = " ".join(T.validar(p)); self.assertIn("4 cenas seguidas", e); self.assertIn("mesmo movimento", e); self.assertIn("uma transicao so", e)
 

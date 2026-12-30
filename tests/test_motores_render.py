@@ -109,7 +109,7 @@ class Fumaca(unittest.TestCase):
 
     def solto(self, ep):
         """Plano real com pintura sintetica: tira o enquadramento fino, que depende da proporcao de cada obra."""
-        p = ler(R / f"contracts/arte_{ep}.json")
+        f = R / f"prototipos/melhoria_estoque/originais/arte_{ep}.json"; p = ler(f if f.exists() else R / f"contracts/arte_{ep}.json")   # exemplo fixo: o plano vigente pode trocar de montagem
         for c in p["cenas"].values():
             if "ponto" in c: c.update(ponto=[.5, .4], larg=3, dx=max(-150, min(150, c.get("dx", 0)))); c.pop("caixa", None)
         return p
