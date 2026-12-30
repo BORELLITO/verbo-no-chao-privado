@@ -5,10 +5,10 @@
  "passagem": "Gênesis 6 a 9",
  "passagem_em": "S03:Deus",
  "variacao": {
-  "objeto_simbolo": "a porta fechada e a folha de oliveira",
-  "abertura": "a arca inteira avança na tela com as letras atrás do casco",
-  "transicao": "a tela escurece quando a porta se fecha e o relâmpago abre o dilúvio",
-  "virada": "um raio de luz cai sobre a arca quando Deus se lembra de Noé"
+  "objeto_simbolo": "a porta: a que se fecha antes da água, a janela por onde a pomba sai e a porta por onde todos saem",
+  "abertura": "a arca acesa com o nome atrás; em 'dias' a câmera entra pela cabine e sai debaixo da chuva",
+  "transicao": "mergulho: cada cena entra num ponto da pintura (a porta, o relâmpago, a luz no céu, a pomba) e sai na seguinte",
+  "virada": "a câmera entra na claridade do céu escuro e cai no raio de luz sobre a arca, quando Deus se lembra de Noé"
  },
  "capa": {
   "top": "E40-arca"
@@ -236,6 +236,100 @@
    "titulo": "Noé (afresco)",
    "autor": "autor não identificado",
    "lic": "CC0"
+  },
+  "E40-chuva": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Augsburger_Wunderzeichenbuch_%E2%80%94_Folio_1_%28Genesis_7%2C_11-14%29_hi_res.jpg?width=3000",
+   "titulo": "O dilúvio (Livro dos Milagres de Augsburgo)",
+   "autor": "autor não identificado",
+   "lic": "Public domain",
+   "caixa": [
+    0.18,
+    0.02,
+    0.84,
+    0.62
+   ]
+  },
+  "E40-festa": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Bell_Scott_-_The_Eve_of_the_Deluge_-_Google_Art_Project.jpg",
+   "titulo": "A véspera do dilúvio",
+   "autor": "William Bell Scott",
+   "lic": "Public domain"
+  },
+  "E40-projeto": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bouw_van_de_ark_van_Noach%2C_RP-T-1903-A-4774.jpg?width=3000",
+   "titulo": "A construção da arca de Noé (projetos da arca)",
+   "autor": "Rijksmuseum, autor não identificado",
+   "lic": "CC0",
+   "caixa": [
+    0.1,
+    0.05,
+    0.92,
+    0.86
+   ],
+   "luz": 1.5
+  },
+  "E40-andaime": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tissot_Building_the_Ark.jpg",
+   "titulo": "A construção da arca",
+   "autor": "James Tissot",
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.56
+   ]
+  },
+  "E40-rampa": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bassano%2C_Jacopo_Entry_into_the_Ark.jpg?width=3000",
+   "titulo": "A entrada na arca",
+   "autor": "Jacopo Bassano",
+   "lic": "Public domain"
+  },
+  "E40-montes": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aivazovsky_-_Deluge.jpg",
+   "titulo": "O dilúvio",
+   "autor": "Ivan Aivazovsky",
+   "lic": "Public domain"
+  },
+  "E40-ararate": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dove_Sent_Forth_from_the_Ark_%2889393604%29.jpg?width=3000",
+   "titulo": "A pomba enviada da arca",
+   "autor": "Gustave Doré",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.02,
+    0.98,
+    0.5
+   ]
+  },
+  "E40-volta": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Millais_-_Die_R%C3%BCckkehr_der_Taube_zur_Arche_Noah.jpg",
+   "titulo": "A volta da pomba à arca",
+   "autor": "John Everett Millais",
+   "lic": "Public domain",
+   "caixa": [
+    0.17,
+    0.035,
+    0.86,
+    0.6
+   ]
+  },
+  "E40-arco": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bourgeois_Landscape_with_a_rainbow.jpg",
+   "titulo": "Paisagem com arco-íris",
+   "autor": "Francis Bourgeois",
+   "lic": "Public domain"
   }
  },
  "cenas": {
@@ -254,7 +348,6 @@
      1.1
     ]
    ],
-   "saida": "fusao",
    "titulo": "A ARCA",
    "corpo": 250,
    "frente": {
@@ -363,46 +456,121 @@
     ],
     "x0": 540,
     "x1": 540,
-    "y0": 830,
-    "y1": 810,
-    "z0": 1.0,
-    "z1": 1.07,
-    "cheio": true
-   }
+    "y0": 890,
+    "y1": 870,
+    "z0": 0.92,
+    "z1": 1.0,
+    "cheio": true,
+    "sombra": 0.5
+   },
+   "aceso": true,
+   "olho": [
+    0.46,
+    0.5
+   ]
+  },
+  "S01b": {
+   "tipo": "passeio",
+   "obra": "E40-chuva",
+   "pontos": [
+    [
+     0.5,
+     0.5,
+     1.5
+    ],
+    [
+     0.5,
+     0.45,
+     1.0
+    ]
+   ],
+   "olho": [
+    0.5,
+    0.5
+   ],
+   "em": "S01:dias-0.1"
   },
   "S02": {
+   "tipo": "passeio",
+   "obra": "E40-festa",
+   "pontos": [
+    [
+     0.3,
+     0.45,
+     1.35
+    ],
+    [
+     0.8,
+     0.45,
+     1.3
+    ]
+   ],
+   "olho": [
+    0.86,
+    0.45
+   ]
+  },
+  "S02b": {
    "tipo": "passeio",
    "obra": "E40-vespera",
    "pontos": [
     [
-     0.25,
-     0.6,
-     1.35
+     0.3,
+     0.55,
+     1.1
     ],
     [
-     0.72,
+     0.27,
      0.6,
-     1.4
+     1.7
     ]
    ],
-   "saida": "fusao"
+   "olho": [
+    0.26,
+    0.6
+   ],
+   "em": "S02:Noé-0.3"
   },
   "S03": {
    "tipo": "passeio",
    "obra": "E40-conversa",
    "pontos": [
     [
-     0.35,
-     0.4,
-     1.15
+     0.42,
+     0.42,
+     1.35
     ],
     [
-     0.55,
      0.45,
-     1.2
+     0.45,
+     1.02
     ]
    ],
-   "saida": "fusao"
+   "olho": [
+    0.6,
+    0.4
+   ]
+  },
+  "S03b": {
+   "tipo": "passeio",
+   "obra": "E40-projeto",
+   "pontos": [
+    [
+     0.5,
+     0.2,
+     1.5
+    ],
+    [
+     0.45,
+     0.62,
+     1.3
+    ]
+   ],
+   "olho": [
+    0.42,
+    0.55
+   ],
+   "em": "S03:arca-0.3"
   },
   "S04": {
    "tipo": "passeio",
@@ -419,7 +587,6 @@
      1.1
     ]
    ],
-   "saida": "atravessar",
    "frente": {
     "desfoque": 0,
     "perto": [
@@ -469,60 +636,135 @@
     "y0": 979,
     "y1": 805,
     "z0": 1,
-    "z1": 1,
-    "passa": 540
-   }
+    "z1": 1
+   },
+   "olho": [
+    0.73,
+    0.36
+   ]
+  },
+  "S04b": {
+   "tipo": "passeio",
+   "obra": "E40-andaime",
+   "pontos": [
+    [
+     0.4,
+     0.5,
+     1.35
+    ],
+    [
+     0.36,
+     0.5,
+     1.0
+    ]
+   ],
+   "olho": [
+    0.38,
+    0.3
+   ],
+   "em": "S04:tudo-0.2"
   },
   "S05": {
+   "tipo": "passeio",
+   "obra": "E40-rampa",
+   "pontos": [
+    [
+     0.25,
+     0.68,
+     1.35
+    ],
+    [
+     0.62,
+     0.42,
+     1.5
+    ]
+   ],
+   "olho": [
+    0.7,
+    0.3
+   ]
+  },
+  "S05b": {
    "tipo": "passeio",
    "obra": "E40-bichos",
    "pontos": [
     [
-     0.25,
-     0.65,
-     1.3
+     0.55,
+     0.6,
+     1.6
     ],
     [
-     0.68,
+     0.52,
      0.55,
-     1.3
+     1.0
     ]
    ],
-   "saida": "fusao"
+   "olho": [
+    0.52,
+    0.47
+   ],
+   "em": "S05:animais-0.3"
   },
   "S06": {
    "tipo": "passeio",
    "obra": "E40-monaco",
    "pontos": [
     [
-     0.5,
-     0.28,
-     1.2
+     0.55,
+     0.32,
+     1.1
     ],
     [
-     0.52,
-     0.28,
-     1.35
+     0.6,
+     0.38,
+     1.8
     ]
    ],
-   "saida": "vela"
+   "olho": [
+    0.74,
+    0.46
+   ]
   },
   "S07": {
    "tipo": "passeio",
    "obra": "E40-diluvio",
    "pontos": [
     [
-     0.3,
-     0.35,
-     1.2
-    ],
-    [
      0.62,
      0.5,
-     1.35
+     1.4
+    ],
+    [
+     0.36,
+     0.35,
+     1.2
     ]
    ],
-   "saida": "fusao"
+   "olho": [
+    0.36,
+    0.25
+   ]
+  },
+  "S07b": {
+   "tipo": "passeio",
+   "obra": "E40-montes",
+   "pontos": [
+    [
+     0.36,
+     0.42,
+     1.5
+    ],
+    [
+     0.33,
+     0.45,
+     1.0
+    ]
+   ],
+   "olho": [
+    0.14,
+    0.14
+   ],
+   "em": "S07:até-0.3"
   },
   "S08": {
    "tipo": "passeio",
@@ -531,7 +773,7 @@
     [
      0.5,
      0.45,
-     1.5
+     1.55
     ],
     [
      0.48,
@@ -539,7 +781,10 @@
      1.15
     ]
    ],
-   "saida": "fusao",
+   "olho": [
+    0.5,
+    0.45
+   ],
    "harpa": [
     57,
     60,
@@ -549,39 +794,87 @@
     76
    ]
   },
+  "S08b": {
+   "tipo": "passeio",
+   "obra": "E40-ararate",
+   "pontos": [
+    [
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     0.52,
+     0.48,
+     1.45
+    ]
+   ],
+   "olho": [
+    0.52,
+    0.5
+   ],
+   "em": "S08:águas-0.3"
+  },
   "S09": {
    "tipo": "passeio",
    "obra": "E40-solta",
    "pontos": [
     [
-     0.78,
-     0.35,
-     1.35
+     0.8,
+     0.38,
+     1.5
     ],
     [
-     0.64,
-     0.3,
-     1.35
+     0.62,
+     0.32,
+     1.25
     ]
    ],
-   "saida": "fusao"
+   "olho": [
+    0.65,
+    0.22
+   ]
   },
   "S10": {
    "tipo": "passeio",
    "obra": "E40-pomba",
    "pontos": [
     [
-     0.3,
      0.4,
-     1.1
+     0.4,
+     1.05
     ],
     [
-     0.464,
+     0.46,
      0.4,
-     1.25
+     1.35
     ]
    ],
-   "saida": "fusao"
+   "olho": [
+    0.5,
+    0.2
+   ]
+  },
+  "S10b": {
+   "tipo": "passeio",
+   "obra": "E40-volta",
+   "pontos": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.42,
+     1.3
+    ]
+   ],
+   "olho": [
+    0.46,
+    0.45
+   ],
+   "em": "S10:Ela-0.3"
   },
   "S11": {
    "tipo": "passeio",
@@ -590,15 +883,39 @@
     [
      0.6,
      0.62,
-     1.25
+     1.35
     ],
     [
      0.5,
-     0.3,
+     0.35,
      1.0
     ]
    ],
-   "saida": "fusao"
+   "olho": [
+    0.4,
+    0.2
+   ]
+  },
+  "S11b": {
+   "tipo": "passeio",
+   "obra": "E40-arco",
+   "pontos": [
+    [
+     0.45,
+     0.5,
+     1.1
+    ],
+    [
+     0.82,
+     0.4,
+     1.3
+    ]
+   ],
+   "olho": [
+    0.88,
+    0.4
+   ],
+   "em": "S11:Deus-0.45"
   },
   "S12": {
    "tipo": "passeio",
@@ -606,16 +923,16 @@
    "pontos": [
     [
      0.47,
-     0.35,
-     1.3
+     0.36,
+     1.35
     ],
     [
      0.47,
      0.33,
-     1.12
+     1.1
     ]
-   ],
-   "saida": "fusao"
+   ]
   }
- }
+ },
+ "montagem": "mergulho"
 }
