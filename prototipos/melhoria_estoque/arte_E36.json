@@ -1,0 +1,948 @@
+{
+ "episode": "E36",
+ "motor": "dores_luz",
+ "quadro": "DORES DA VIDA",
+ "luz": [
+  790,
+  470
+ ],
+ "amanhecer_dur": 3.4,
+ "variacao": {
+  "objeto_simbolo": "a porta do aprisco: fechada em volta de quem acorda cansado e aberta para o redil no fim",
+  "abertura": "o aprisco no escuro com um fio de ouro na porta; em 'cansado' a folha gira e o trabalhador curvado aparece do outro lado",
+  "transicao": "a câmera atravessa a porta e fica do lado de dentro; clarão nos pastos, escuro no vale, e volta à porta na última frase",
+  "virada": "a luz amanhece no versículo atrás do pastor, some quase toda no vale e termina sobre o redil visto pela porta"
+ },
+ "capa": {
+  "top": "E36-pastor"
+ },
+ "capa_motor": {
+  "cena": "S03"
+ },
+ "obras": {
+  "E36-enxada": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Millet%2C_Jean-Fran%C3%A7ois_-_Man_with_a_Hoe_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "O homem com a enxada",
+   "autor": "Jean-François Millet",
+   "lic": "Public domain"
+  },
+  "E36-noite": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edvard_Munch_-_Night_in_Saint-Cloud_-_NG.M.01111_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg?width=3000",
+   "titulo": "Noite em Saint-Cloud",
+   "autor": "Edvard Munch",
+   "lic": "Public domain"
+  },
+  "E36-pastor": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Francois_Millet_-_The_Shepherd_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "O pastor",
+   "autor": "Jean-François Millet",
+   "lic": "Public domain"
+  },
+  "E36-sombra": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Fran%C3%A7ois_Millet_-_Shepherdess_Sitting_at_the_Edge_of_the_Forest_-_17.1484_-_Museum_of_Fine_Arts.jpg?width=3000",
+   "titulo": "Pastora sentada à beira da floresta",
+   "autor": "Jean-François Millet",
+   "lic": "Public domain"
+  },
+  "E36-davi": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David_the_Shepherd%2C_Elizabeth_Jane_Gardner.jpg?width=3000",
+   "titulo": "Davi, o pastor",
+   "autor": "Elizabeth Jane Gardner",
+   "lic": "Public domain"
+  },
+  "E36-pastos": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peace_and_Plenty_MET_DP159755.jpg?width=3000",
+   "titulo": "Paz e fartura",
+   "autor": "George Inness",
+   "lic": "Public domain"
+  },
+  "E36-vale": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Cole_-_The_Voyage_of_Life_Manhood%2C_1842_%28National_Gallery_of_Art%29.jpg?width=3000",
+   "titulo": "A viagem da vida: maturidade",
+   "autor": "Thomas Cole",
+   "lic": "Public domain"
+  },
+  "E36-ombros": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Ossawa_Tanner_-_The_Good_Shepherd_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "O bom pastor",
+   "autor": "Henry Ossawa Tanner",
+   "lic": "Public domain"
+  },
+  "E36-ora": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gerrit_Dou_-_Praying_old_woman_-_M.Ob.553_MNW_-_National_Museum_in_Warsaw.jpg?width=3000",
+   "titulo": "Idosa em oração",
+   "autor": "Gerrit Dou",
+   "lic": "Public domain"
+  },
+  "E36-rebanho": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Fran%C3%A7ois_Millet_%28II%29_007.jpg?width=3000",
+   "titulo": "Pastora com o rebanho",
+   "autor": "Jean-François Millet",
+   "lic": "Public domain"
+  },
+  "E36-conversa": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille_Pissarro_-_Conversation_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Conversa",
+   "autor": "Camille Pissarro",
+   "lic": "Public domain"
+  },
+  "E36-luar": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Fran%C3%A7ois_Millet_-_The_Sheepfold%2C_Moonlight_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "O redil ao luar",
+   "autor": "Jean-François Millet",
+   "lic": "Public domain"
+  },
+  "E36-aprisco": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert_K%C3%B6nig_Schafstall_01.JPG?width=3000",
+   "titulo": "Aprisco (Schafstall)",
+   "autor": "Albert König",
+   "lic": "Public domain"
+  },
+  "E36-insone": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edvard_Munch_-_Sleepless_Night._Self-Portrait_in_Inner_Turmoil_-_MM.M.00076_-_Munch_Museum_%28cropped%29.jpg",
+   "titulo": "Noite sem dormir",
+   "autor": "Edvard Munch",
+   "lic": "Public domain"
+  },
+  "E36-aurora": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/August_Fink_-_Shepherd_with_his_Flock_in_the_Evening_Light.jpg?width=3000",
+   "titulo": "Pastor com o rebanho na luz da tarde",
+   "autor": "August Fink",
+   "lic": "Public domain"
+  },
+  "E36-lago": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P._C._Skovgaard_-_Stille_Sommeraften_ved_en_Inds%C3%B8.png",
+   "titulo": "Tarde calma de verão junto a um lago",
+   "autor": "P. C. Skovgaard",
+   "lic": "Public domain"
+  },
+  "E36-garganta": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Joseph_Vernet_-_Soldiers_in_a_Mountain_Gorge%2C_with_a_Storm_-_2001.7_-_Detroit_Institute_of_Arts.jpg",
+   "titulo": "Soldados numa garganta, com tempestade",
+   "autor": "Joseph Vernet",
+   "lic": "Public domain"
+  },
+  "E36-pausa": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%27Peasant_Woman_Resting%27_by_L%C3%A9on_Lhermitte%2C_Cincinnati_Art_Museum.JPG",
+   "titulo": "Camponesa em repouso",
+   "autor": "Léon Lhermitte",
+   "lic": "Public domain"
+  },
+  "E36-cuida": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nathaniel_Hill_-_CONVALESCENT_oil_on_canvas_signed_with_initials_h_40.jpg",
+   "titulo": "Convalescente",
+   "autor": "Nathaniel Hill",
+   "lic": "Public domain"
+  },
+  "E36-poente": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drawing%2C_Sunset_across_the_Hudson_Valley%2C_New_York%2C_September_1870_%28CH_18199685%29.jpg?width=3000",
+   "titulo": "Pôr do sol no vale do Hudson",
+   "autor": "Frederic Edwin Church",
+   "lic": "Public domain"
+  }
+ },
+ "cenas": {
+  "S01": {
+   "tipo": "porta",
+   "obra": "E36-aprisco",
+   "ponto": [
+    0.575,
+    0.45
+   ],
+   "larg": 2.7,
+   "vao": [
+    0.535,
+    0.335,
+    0.612,
+    0.61
+   ],
+   "aceso": true,
+   "gama": 0.95
+  },
+  "S01b": {
+   "tipo": "figura",
+   "obra": "E36-enxada",
+   "x": 680,
+   "y": 610,
+   "cx": 0.45,
+   "cy": 0.17,
+   "larg": 1.9,
+   "z0": 1.1,
+   "z1": 1.0,
+   "caixa": [
+    0,
+    0,
+    1,
+    0.85
+   ],
+   "em": "S01:cansado-0.35",
+   "aceso": true,
+   "fora": true
+  },
+  "S02": {
+   "tipo": "janela",
+   "obra": "E36-noite",
+   "ponto": [
+    0.72,
+    0.22
+   ],
+   "fonte": [
+    0.5,
+    0,
+    0.85,
+    0.42
+   ],
+   "larg": 1.75,
+   "z0": 1.1,
+   "z1": 1.0
+  },
+  "S02b": {
+   "tipo": "janela",
+   "obra": "E36-insone",
+   "ponto": [
+    0.73,
+    0.25
+   ],
+   "larg": 1.53,
+   "z0": 1.0,
+   "z1": 1.08,
+   "base": 1,
+   "em": "S02:cabeça-0.4",
+   "corte": 120,
+   "fonte": [
+    0.66,
+    0.2,
+    0.8,
+    0.33
+   ],
+   "halo": 1
+  },
+  "S03": {
+   "tipo": "figura",
+   "obra": "E36-pastor",
+   "x": 400,
+   "y": 420,
+   "cx": 0.42,
+   "cy": 0.23,
+   "larg": 1.9,
+   "z0": 1.02,
+   "z1": 1.06,
+   "gama": 1.5,
+   "claro": [
+    150,
+    140,
+    138
+   ],
+   "contraluz": true,
+   "verso": "S03:O",
+   "x1": 470,
+   "raios": 1
+  },
+  "S03b": {
+   "tipo": "paisagem",
+   "obra": "E36-aurora",
+   "ponto": [
+    0.62,
+    0.35
+   ],
+   "larg": 1.9,
+   "z0": 1.0,
+   "z1": 1.07,
+   "base": 1,
+   "em": "S03:nada-0.3",
+   "verso": "S03:nada",
+   "gama": 1.5,
+   "claro": [
+    205,
+    196,
+    186
+   ],
+   "raios": 1,
+   "recuo": 0.1
+  },
+  "S04": {
+   "tipo": "paisagem",
+   "obra": "E36-sombra",
+   "ponto": [
+    0.645,
+    0.262
+   ],
+   "larg": 1.3,
+   "z0": 1.1,
+   "z1": 1.0,
+   "caixa": [
+    0.03,
+    0.03,
+    0.97,
+    0.97
+   ],
+   "perto": [
+    [
+     0.288,
+     0.203
+    ],
+    [
+     0.42,
+     0.203
+    ],
+    [
+     0.453,
+     0.328
+    ],
+    [
+     0.523,
+     0.469
+    ],
+    [
+     0.625,
+     0.656
+    ],
+    [
+     0.625,
+     0.813
+    ],
+    [
+     0.399,
+     0.829
+    ],
+    [
+     0.276,
+     0.719
+    ],
+    [
+     0.173,
+     0.563
+    ],
+    [
+     0.215,
+     0.344
+    ]
+   ]
+  },
+  "S05": {
+   "tipo": "paisagem",
+   "obra": "E36-davi",
+   "ponto": [
+    0.656,
+    0.245
+   ],
+   "larg": 1.3,
+   "z0": 1.0,
+   "z1": 1.11,
+   "perto": [
+    [
+     0.319,
+     0.206
+    ],
+    [
+     0.477,
+     0.206
+    ],
+    [
+     0.532,
+     0.329
+    ],
+    [
+     0.723,
+     0.182
+    ],
+    [
+     0.787,
+     0.112
+    ],
+    [
+     0.872,
+     0.153
+    ],
+    [
+     0.809,
+     0.241
+    ],
+    [
+     0.681,
+     0.382
+    ],
+    [
+     0.66,
+     0.5
+    ],
+    [
+     0.745,
+     0.676
+    ],
+    [
+     0.681,
+     0.853
+    ],
+    [
+     0.128,
+     0.882
+    ],
+    [
+     0.17,
+     0.765
+    ],
+    [
+     0.34,
+     0.676
+    ],
+    [
+     0.238,
+     0.382
+    ],
+    [
+     0.319,
+     0.309
+    ]
+   ],
+   "prof": 1.7
+  },
+  "S06": {
+   "tipo": "paisagem",
+   "obra": "E36-pastos",
+   "ponto": [
+    0.62,
+    0.5
+   ],
+   "larg": 3.0,
+   "z0": 1.04,
+   "z1": 1.04,
+   "base": 1,
+   "entra": "clarao",
+   "dx": -170,
+   "perto": [
+    [
+     0.125,
+     0.416
+    ],
+    [
+     0.219,
+     0.385
+    ],
+    [
+     0.35,
+     0.416
+    ],
+    [
+     0.369,
+     0.597
+    ],
+    [
+     0.125,
+     0.62
+    ]
+   ],
+   "raios": 1
+  },
+  "S06b": {
+   "tipo": "janela",
+   "obra": "E36-lago",
+   "ponto": [
+    0.42,
+    0.25
+   ],
+   "larg": 2.25,
+   "z0": 1.08,
+   "z1": 1.0,
+   "base": 1,
+   "em": "S06:águas-0.3",
+   "gama": 0.75,
+   "recuo": 0.05,
+   "raios": 1,
+   "corte": 170,
+   "fonte": [
+    0.41,
+    0.24,
+    0.43,
+    0.26
+   ],
+   "halo": 1
+  },
+  "S07": {
+   "tipo": "paisagem",
+   "obra": "E36-vale",
+   "ponto": [
+    0.428,
+    0.65
+   ],
+   "larg": 3.2,
+   "z0": 1.0,
+   "z1": 1.12,
+   "base": 1,
+   "recuo": 0.55,
+   "entra": "escuro",
+   "perto": [
+    [
+     0.259,
+     0.863
+    ],
+    [
+     0.297,
+     0.744
+    ],
+    [
+     0.344,
+     0.73
+    ],
+    [
+     0.4,
+     0.82
+    ],
+    [
+     0.416,
+     0.9
+    ],
+    [
+     0.297,
+     0.934
+    ]
+   ]
+  },
+  "S07b": {
+   "tipo": "janela",
+   "obra": "E36-garganta",
+   "ponto": [
+    0.62,
+    0.25
+   ],
+   "larg": 1.22,
+   "z0": 1.0,
+   "z1": 1.08,
+   "base": 1,
+   "em": "S07:vale-0.3",
+   "gama": 0.85,
+   "recuo": 0.45,
+   "corte": 150,
+   "fonte": [
+    0.61,
+    0.24,
+    0.63,
+    0.26
+   ],
+   "halo": 1
+  },
+  "S08": {
+   "tipo": "paisagem",
+   "obra": "E36-ombros",
+   "ponto": [
+    0.36,
+    0.52
+   ],
+   "larg": 3.0,
+   "z0": 1.1,
+   "z1": 1.0,
+   "base": 1,
+   "gama": 1.35,
+   "perto": [
+    [
+     0.2,
+     0.635
+    ],
+    [
+     0.25,
+     0.635
+    ],
+    [
+     0.275,
+     0.72
+    ],
+    [
+     0.275,
+     0.84
+    ],
+    [
+     0.18,
+     0.84
+    ],
+    [
+     0.18,
+     0.72
+    ]
+   ]
+  },
+  "S09": {
+   "tipo": "paisagem",
+   "obra": "E36-ora",
+   "ponto": [
+    0.767,
+    0.24
+   ],
+   "larg": 1.28,
+   "z0": 1.0,
+   "z1": 1.15,
+   "caixa": [
+    0.13,
+    0.08,
+    0.86,
+    0.92
+   ],
+   "base": 1,
+   "perto": [
+    [
+     0.227,
+     0.36
+    ],
+    [
+     0.279,
+     0.248
+    ],
+    [
+     0.362,
+     0.185
+    ],
+    [
+     0.465,
+     0.153
+    ],
+    [
+     0.569,
+     0.153
+    ],
+    [
+     0.673,
+     0.185
+    ],
+    [
+     0.756,
+     0.269
+    ],
+    [
+     0.818,
+     0.43
+    ],
+    [
+     0.875,
+     0.675
+    ],
+    [
+     0.901,
+     1.032
+    ],
+    [
+     -0.033,
+     1.032
+    ],
+    [
+     0.009,
+     0.71
+    ],
+    [
+     0.123,
+     0.518
+    ]
+   ],
+   "macio": true,
+   "prof": 1.7
+  },
+  "S09b": {
+   "tipo": "paisagem",
+   "obra": "E36-rebanho",
+   "ponto": [
+    0.773,
+    0.225
+   ],
+   "larg": 2.5,
+   "z0": 1.03,
+   "z1": 1.03,
+   "gama": 2.1,
+   "dx": 150,
+   "perto": [
+    [
+     0.603,
+     0.233
+    ],
+    [
+     0.688,
+     0.241
+    ],
+    [
+     0.703,
+     0.35
+    ],
+    [
+     0.731,
+     0.584
+    ],
+    [
+     0.725,
+     0.817
+    ],
+    [
+     0.547,
+     0.817
+    ],
+    [
+     0.525,
+     0.331
+    ]
+   ],
+   "em": "S09:descanso-1.0",
+   "entra": "piscar"
+  },
+  "S10": {
+   "tipo": "paisagem",
+   "obra": "E36-pausa",
+   "ponto": [
+    0.78,
+    0.25
+   ],
+   "larg": 1.25,
+   "z0": 1.0,
+   "z1": 1.06,
+   "base": 1,
+   "perto": [
+    [
+     0.355,
+     0.27
+    ],
+    [
+     0.38,
+     0.18
+    ],
+    [
+     0.5,
+     0.155
+    ],
+    [
+     0.63,
+     0.19
+    ],
+    [
+     0.67,
+     0.3
+    ],
+    [
+     0.62,
+     0.36
+    ],
+    [
+     0.73,
+     0.42
+    ],
+    [
+     0.76,
+     0.58
+    ],
+    [
+     0.71,
+     0.7
+    ],
+    [
+     0.71,
+     0.99
+    ],
+    [
+     0.2,
+     0.99
+    ],
+    [
+     0.27,
+     0.75
+    ],
+    [
+     0.27,
+     0.6
+    ],
+    [
+     0.33,
+     0.45
+    ],
+    [
+     0.35,
+     0.36
+    ]
+   ],
+   "macio": true,
+   "gama": 1.2,
+   "recuo": 0.25,
+   "prof": 1.08
+  },
+  "S11": {
+   "tipo": "paisagem",
+   "obra": "E36-conversa",
+   "ponto": [
+    0.64,
+    0.195
+   ],
+   "larg": 1.9,
+   "z0": 1.09,
+   "z1": 1.0,
+   "perto": [
+    [
+     0.39,
+     0.141
+    ],
+    [
+     0.514,
+     0.162
+    ],
+    [
+     0.525,
+     0.294
+    ],
+    [
+     0.468,
+     0.382
+    ],
+    [
+     0.486,
+     0.559
+    ],
+    [
+     0.504,
+     0.765
+    ],
+    [
+     0.355,
+     0.882
+    ],
+    [
+     0.234,
+     0.779
+    ],
+    [
+     0.294,
+     0.559
+    ],
+    [
+     0.294,
+     0.324
+    ],
+    [
+     0.383,
+     0.265
+    ]
+   ]
+  },
+  "S11b": {
+   "tipo": "paisagem",
+   "obra": "E36-cuida",
+   "ponto": [
+    0.72,
+    0.2
+   ],
+   "larg": 1.5,
+   "z0": 1.05,
+   "z1": 1.0,
+   "base": 1,
+   "em": "S11:alguém-0.4",
+   "perto": [
+    [
+     0.14,
+     0.99
+    ],
+    [
+     0.14,
+     0.55
+    ],
+    [
+     0.22,
+     0.36
+    ],
+    [
+     0.34,
+     0.28
+    ],
+    [
+     0.46,
+     0.32
+    ],
+    [
+     0.52,
+     0.42
+    ],
+    [
+     0.58,
+     0.28
+    ],
+    [
+     0.7,
+     0.24
+    ],
+    [
+     0.82,
+     0.32
+    ],
+    [
+     0.86,
+     0.48
+    ],
+    [
+     0.97,
+     0.62
+    ],
+    [
+     0.97,
+     0.99
+    ]
+   ],
+   "macio": true,
+   "gama": 0.75,
+   "recuo": 0.3,
+   "prof": 1.05
+  },
+  "S12": {
+   "tipo": "janela",
+   "obra": "E36-poente",
+   "ponto": [
+    0.5,
+    0.38
+   ],
+   "larg": 1.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "base": 1,
+   "gama": 0.7,
+   "recuo": 0.1,
+   "corte": 150,
+   "fonte": [
+    0.35,
+    0.3,
+    0.65,
+    0.44
+   ],
+   "halo": 1
+  },
+  "S12b": {
+   "tipo": "paisagem",
+   "obra": "E36-luar",
+   "ponto": [
+    0.37,
+    0.48
+   ],
+   "larg": 3.6,
+   "z0": 1.08,
+   "z1": 1.0,
+   "gama": 2.5,
+   "claro": [
+    150,
+    140,
+    136
+   ],
+   "raios": 1,
+   "em": "S12:pastor-0.35",
+   "fora": true
+  }
+ },
+ "montagem": "porta"
+}
