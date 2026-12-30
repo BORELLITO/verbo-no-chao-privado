@@ -11,7 +11,7 @@
 ## FORA DO CONTEXTO: "Mesa de investigação"
 ![modelo](img/modelo_FORA.jpg)
 
-- **Motor:** `fora_mesa` v11. Aprovado: 26/12/2026 17:30, "SIMPLESMENTE SENSACIONAL, quero só que lapida o acabamento, refina... pode integrar e atualizar essa regra tudo no nosso motor... vamos randomizar sempre", cinco montagens novas vistas em amostra; estilo de 25/12 (FORA 20) mantido. Episódio-modelo: `contracts/arte_E47.json`.
+- **Motor:** `fora_mesa` v13. Aprovado: dono, 29/12/2026 21:40: "Aprovado" (FORA 33 e topo limpo como padrão do FORA: sem faixa nem mancha escura atrás da logo); estilo de 26/12/2026 17:30 ("SIMPLESMENTE SENSACIONAL") mantido. Episódio-modelo: `contracts/arte_E85.json`.
 - **Sempre igual:** foto em preto e branco com meio-tom, borda branca e fita; tiras de papel rasgado em maiúsculas; caneta vermelha; uma tira laranja por ideia; página de papel com o versículo e marca-texto; legenda em cartão claro, palavra falada em laranja.
 - **Muda a cada episódio:** montagem (6, sempre sorteada, nunca igual às 3 últimas): mesa, julgamento, quebra-cabeça, mural, uma pintura só, dossiê; cor de fundo (12 paletas, sorteada); objeto-símbolo; caminho das estações; gesto da caneta; o que cai na virada; trilha.
 - **Nunca:** pintura colorida; pintura em tela cheia fora da montagem 'uma pintura só' (sempre em preto e branco com meio-tom); paisagem filmada; fundo sempre branco; tira que repete a legenda inteira; faixa ou mancha escura no alto, atrás da logo (dono, 29/12/2026 21:06); duas tiras coladas em cima da legenda repetindo a fala (dono, 29/12/2026 19:16).
@@ -41,4 +41,4 @@ Legenda 76 px com base em y 1344, logo novo (selo gravado, 189 px) no topo e med
 ## Se precisar mudar um estilo
 1. `python -m motores.identidade testar <QUADRO> <EP> "o que muda"` (um por vez). 2. Montar e mostrar o antes e agora. 3. Só com o ok do dono: `aprovar` com a frase dele. Sem ok: `encerrar` e voltar o código.
 
-**Teste aberto agora:** FORA em E85: topo sem faixa nem mancha escura: contorno com a silhueta da logo
+**Teste aberto agora:** nenhum.
