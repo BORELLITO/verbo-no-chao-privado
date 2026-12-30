@@ -298,31 +298,11 @@
     ],
     "x0": 640,
     "x1": 630,
-    "y0": 690,
-    "y1": 675,
+    "y0": 530,
+    "y1": 515,
     "z0": 1.15,
-    "z1": 1.22,
-    "sombra": 0.5
-   },
-   "aceso": true
-  },
-  "S01b": {
-   "tipo": "passeio",
-   "obra": "E39-pesellino",
-   "em": "S01:desafiou-0.1",
-   "pontos": [
-    [
-     0.5,
-     0.5,
-     1.0
-    ],
-    [
-     0.55,
-     0.5,
-     1.12
-    ]
-   ],
-   "saida": "fusao"
+    "z1": 1.22
+   }
   },
   "S02": {
    "tipo": "passeio",
@@ -583,7 +563,7 @@
  },
  "variacao": {
   "objeto_simbolo": "a armadura que não serviu e as cinco pedras",
-  "abertura": "o gigante de lança na mão com o nome atrás, pronto no primeiro quadro; na palavra desafiou a câmera o atravessa e cai no exército de Israel",
+  "abertura": "o gigante de lança na mão com o nome atrás do corpo",
   "transicao": "a câmera passa por dentro do gigante e encontra o rosto do rapaz",
   "virada": "Golias aparece no chão e a câmera corre com o exército de Israel"
  },
