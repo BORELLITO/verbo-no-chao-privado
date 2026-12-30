@@ -41,4 +41,4 @@ Legenda 76 px com base em y 1344, logo novo (selo gravado, 189 px) no topo e med
 ## Se precisar mudar um estilo
 1. `python -m motores.identidade testar <QUADRO> <EP> "o que muda"` (um por vez). 2. Montar e mostrar o antes e agora. 3. Só com o ok do dono: `aprovar` com a frase dele. Sem ok: `encerrar` e voltar o código.
 
-**Teste aberto agora:** FORA em E84: mural sem a faixa do topo e sem peca da linha de cima atras da logo
+**Teste aberto agora:** HDB em E46: montagem nova Profundidade no lugar do mosaico (dono, 30/12/2026 08:33)

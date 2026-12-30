@@ -72,5 +72,34 @@ const MONT={dentro:{},
   q(t){const x=$('mz').getContext('2d'),{g,NX,NY,S}=G;x.clearRect(0,0,1080,1368);const o=CE.filter(o=>!o.i||t>=o.a-.3).pop(),t0=o.i?o.a-.3:-1.12,M=MONT.mosaico;if(t>t0+2.9){return}const at=t<t0+1.75,A=at?M.foto(o,0):null,B=at&&o.i?M.foto(CE[o.i-1],1):null,oz=$('oz'),br=C(1-(t-t0)/2.6);
    for(let i=0;i<NX*NY;i++){const X=i%NX*g,Y=(i/NX|0)*g,d=Math.hypot(X+36-o.on[0],Y+36-o.on[1])/1000,p=C((t-t0-d*.85-S[i]*.16)/.52);if(p>=1){if(at)x.drawImage(A,X,Y,g,g,X,Y,g,g);if(br>0){x.globalAlpha=br*.5;x.strokeStyle='#1a0c04';x.lineWidth=3;x.strokeRect(X,Y,g,g);x.globalAlpha=1}continue}
     const e=Math.max(.02,Math.abs(Math.cos(p*Math.PI))),vt=S[i]>.5,w=vt?g:g*e,h=vt?g*e:g,xx=X+(g-w)/2,yy=Y+(g-h)/2,ux=(i*97)%1300,uy=(i*53)%1300;x.fillStyle='#1c0d05';x.fillRect(X,Y,g,g);const im=p>=.5?A:B;im?x.drawImage(im,X,Y,g,g,xx,yy,w,h):x.drawImage(oz,ux,uy,g,g,xx,yy,w,h);
-    const k=p>0?Math.sin(Math.PI*p):0;if(k>0){x.globalAlpha=Math.min(1,k*1.3);x.drawImage(oz,ux,uy,g,g,xx,yy,w,h);x.globalAlpha=k*.55*S[i];x.fillStyle='#fff3c4';x.fillRect(xx,yy,w,h)}x.globalAlpha=p>0?1:.75*R(t,t0,t0+.35);x.strokeStyle='#1a0c04';x.lineWidth=3;x.strokeRect(xx,yy,w,h);x.globalAlpha=1}}}
+    const k=p>0?Math.sin(Math.PI*p):0;if(k>0){x.globalAlpha=Math.min(1,k*1.3);x.drawImage(oz,ux,uy,g,g,xx,yy,w,h);x.globalAlpha=k*.55*S[i];x.fillStyle='#fff3c4';x.fillRect(xx,yy,w,h)}x.globalAlpha=p>0?1:.75*R(t,t0,t0+.35);x.strokeStyle='#1a0c04';x.lineWidth=3;x.strokeRect(xx,yy,w,h);x.globalAlpha=1}}},
+ // PROFUNDIDADE: a pintura vira um lugar. O perto anda mais que o longe; na troca, o fundo muda primeiro e a figura fica, depois passa pela camera
+ profundidade:{tit:1,semlz:1,m(pl){const c=document.createElement('canvas');c.id='p3';c.width=1080;c.height=1368;c.style.cssText='position:absolute;left:0;top:0;z-index:60';MU.append(c);
+   const g=c.getContext('webgl2',{preserveDrawingBuffer:true,antialias:false,alpha:false});if(!g)throw Error('profundidade: navegador sem WebGL2');
+   const sh=(t,x)=>{const o=g.createShader(t);g.shaderSource(o,x);g.compileShader(o);if(!g.getShaderParameter(o,g.COMPILE_STATUS))throw Error('profundidade: '+g.getShaderInfoLog(o));g.attachShader(p,o)},p=g.createProgram();
+   sh(g.VERTEX_SHADER,`#version 300 es
+   in vec2 a;void main(){gl_Position=vec4(a,0,1);}`);
+   sh(g.FRAGMENT_SHADER,`#version 300 es
+   precision highp float;out vec4 o;uniform sampler2D C0,Z0,C1,Z1;uniform vec4 R0,R1,V0,V1,F0,F1;uniform float K,T;
+   // R: posicao da pintura na tela (x,y,largura,altura) | V: desvio x,y, avanco, plano parado | F: foco, desfoque, luz, -
+   float zt(sampler2D z,vec2 q,vec4 r){return texture(z,(q-r.xy)/r.zw).r;}
+   vec2 acha(sampler2D z,vec2 p,vec4 r,vec4 v,out float d){vec2 e=v.xy+(p-vec2(540.,600.))*v.z,q=p;float a=0.,pd=1.;d=1.;for(int i=0;i<=26;i++){float s=1.-float(i)/26.;q=p-(s-v.w)*e;float h=zt(z,q,r);if(h>=s){float k=clamp((h-s)/max(h-s+pd-a,1e-4),0.,1.);d=mix(s,s+1./26.,k*.5);q=p-(d-v.w)*e;d=h;return q;}pd=s;a=h;}d=0.;return p+v.w*e;}
+   vec3 cor(sampler2D c,vec2 q,vec4 r,float d,vec4 f){float b=f.y*(.25+abs(d-f.x)*1.5);vec2 u=(q-r.xy)/r.zw;if(b<.15)return texture(c,u).rgb*f.z;vec3 s=vec3(0);float n=0.;for(int i=0;i<14;i++){float t=float(i)*2.39996,m=sqrt((float(i)+.5)/14.)*b*5.;s+=textureLod(c,u+vec2(cos(t),sin(t))*m/r.zw,max(0.,log2(b)))
+     .rgb;n+=1.;}return s/n*f.z;}
+   void main(){vec2 p=vec2(gl_FragCoord.x,1368.-gl_FragCoord.y);float d1;vec2 q1=acha(Z1,p,R1,V1,d1);vec3 c=cor(C1,q1,R1,d1,F1);
+    if(K<1.&&T>.5){float d0;vec2 q0=acha(Z0,p,R0,V0,d0);float n=.035*sin(p.x*.011+p.y*.007)+.025*sin(p.y*.019-p.x*.013),l=mix(-.22,.72,smoothstep(0.,.62,K)),a=smoothstep(l-.1,l+.1,d0+n)*(1.-smoothstep(.66,.98,K));vec3 v=cor(C0,q0,R0,d0,F0);c=mix(c,v,a)+vec3(1.,.72,.38)*a*(1.-a)*.55*(1.-K);}
+    o=vec4(c,1);}`);
+   g.linkProgram(p);g.useProgram(p);const b=g.createBuffer();g.bindBuffer(g.ARRAY_BUFFER,b);g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);const l=g.getAttribLocation(p,'a');g.enableVertexAttribArray(l);g.vertexAttribPointer(l,2,g.FLOAT,false,0,0);
+   G={g,p,u:n=>g.getUniformLocation(p,n),tx:{},ordem:[]};['C0','Z0','C1','Z1'].forEach((n,i)=>g.uniform1i(G.u(n),i));
+   CE.forEach((o,i)=>{o.d.style.zIndex=o.c.frente?100-i:10;if(!o.c.frente){o.bg=o.d.querySelector('.bg');o.d.style.opacity=0;const z=new Image();z.src=o.c.arqs.z;z.style.display='none';pl.append(z);o.z=z}if(i){ev(o.a-.45,'voo',.3,0,1.3);ev(o.a+.35,'grave',.2)}})},
+  k:o=>[o.a-.45,o.a+.8],
+  tex(o){const {g,tx,ordem}=G;if(tx[o.s])return tx[o.s];if(ordem.length>2){const v=ordem.shift();tx[v].forEach(t=>g.deleteTexture(t));delete tx[v]}
+   tx[o.s]=[o.bg,o.z].map((im,j)=>{const t=g.createTexture();g.activeTexture(g.TEXTURE4);g.bindTexture(g.TEXTURE_2D,t);g.texImage2D(g.TEXTURE_2D,0,j?g.R8:g.RGBA8,j?g.RED:g.RGBA,g.UNSIGNED_BYTE,im);if(!j)g.generateMipmap(g.TEXTURE_2D);for(const [a,b] of [[g.TEXTURE_MIN_FILTER,j?g.LINEAR:g.LINEAR_MIPMAP_LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]])g.texParameteri(g.TEXTURE_2D,a,b);return t});ordem.push(o.s);return tx[o.s]},
+  entra(o,t){const M=MONT.profundidade,n=CE[o.i+1],k=n?C((t-M.k(n)[0])/1.25):0,a=o.i?M.k(o)[0]:-9;return{vis:t>=a&&k<1,op:o.c.frente?(o.i?R(t,a+.1,a+.8):1):0,f:(d,g)=>{o.k=k;if(!o.c.frente)return;
+     const s=1-R(k,0,.55);g('.bg').style.opacity=s;if(g('.tit'))g('.tit').style.opacity=s;const q=R(k,.35,1),F=g('.fg');if(q){T(F,`translate(${(o.i%2?-1:1)*L(0,260,q*q)}px,${L(0,140,q*q)}px) scale(${1+q*q*1.1})`);F.style.filter=`blur(${q*16}px)`;F.style.opacity=1-R(k,.6,.97)}else T(F,'none')}}},
+  q(t){const M=MONT.profundidade,{g,u}=G,l=CE.filter(o=>!o.i||t>=M.k(o)[0]),o=l.pop(),v=l.pop(),cv=$('p3');const K=o.i?C((t-M.k(o)[0])/1.25):1;if(o.c.frente&&(!v||v.c.frente||K>=1)){cv.style.display='none';return}cv.style.display='block';
+   const poe=(o,j,sai)=>{const s=o.bg.style,x=parseFloat(s.left),y=parseFloat(s.top),w=parseFloat(s.width),h=parseFloat(s.height),e=C((t-o.a)/(o.b-o.a)),r=o.c.arco||[(o.i%2?1:-1),.25],A=o.c.fundura||1,en=o.i&&!sai?1-R(K,.1,1):0,sa=sai?K*K:0;
+     const m=1.05;g.uniform4f(u('R'+j),540-(540-x)*m,600-(600-y)*m,w*m,h*m);g.uniform4f(u('V'+j),L(-1,1,e)*r[0]*44*A,L(-1,1,e)*r[1]*44*A,L(-.035,.075,e)*A-en*.1+sa*.9,.3);g.uniform4f(u('F'+j),o.c.nitido??.75,Math.max(en*4.5,sa*6),1,0);const T=M.tex(o);[0,1].forEach(q=>{g.activeTexture(g['TEXTURE'+(j*2+q)]);g.bindTexture(g.TEXTURE_2D,T[q])})};
+   if(o.c.frente){poe(v,1,0);for(const q of [0,1]){g.activeTexture(g['TEXTURE'+q]);g.bindTexture(g.TEXTURE_2D,M.tex(v)[q])}g.uniform1f(u('K'),1);g.uniform1f(u('T'),0);g.viewport(0,0,1080,1368);g.drawArrays(g.TRIANGLES,0,3);g.finish();return}
+   const dois=v&&!v.c.frente&&K<1;if(dois)poe(v,0,1);poe(o,1,0);if(!dois){for(const q of [0,1]){g.activeTexture(g['TEXTURE'+q]);g.bindTexture(g.TEXTURE_2D,M.tex(o)[q])}}g.uniform1f(u('K'),K);g.uniform1f(u('T'),dois?1:0);g.viewport(0,0,1080,1368);g.drawArrays(g.TRIANGLES,0,3);g.finish()}}
 };
