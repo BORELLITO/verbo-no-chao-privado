@@ -14,7 +14,7 @@
 - **Motor:** `fora_mesa` v11. Aprovado: 26/12/2026 17:30, "SIMPLESMENTE SENSACIONAL, quero só que lapida o acabamento, refina... pode integrar e atualizar essa regra tudo no nosso motor... vamos randomizar sempre", cinco montagens novas vistas em amostra; estilo de 25/12 (FORA 20) mantido. Episódio-modelo: `contracts/arte_E47.json`.
 - **Sempre igual:** foto em preto e branco com meio-tom, borda branca e fita; tiras de papel rasgado em maiúsculas; caneta vermelha; uma tira laranja por ideia; página de papel com o versículo e marca-texto; legenda em cartão claro, palavra falada em laranja.
 - **Muda a cada episódio:** montagem (6, sempre sorteada, nunca igual às 3 últimas): mesa, julgamento, quebra-cabeça, mural, uma pintura só, dossiê; cor de fundo (12 paletas, sorteada); objeto-símbolo; caminho das estações; gesto da caneta; o que cai na virada; trilha.
-- **Nunca:** pintura colorida; pintura em tela cheia fora da montagem 'uma pintura só' (sempre em preto e branco com meio-tom); paisagem filmada; fundo sempre branco; tira que repete a legenda inteira.
+- **Nunca:** pintura colorida; pintura em tela cheia fora da montagem 'uma pintura só' (sempre em preto e branco com meio-tom); paisagem filmada; fundo sempre branco; tira que repete a legenda inteira; faixa ou mancha escura no alto, atrás da logo (dono, 29/12/2026 21:06); duas tiras coladas em cima da legenda repetindo a fala (dono, 29/12/2026 19:16).
 - **Abertura:** padrão aprovado, com trava (INSTRUCOES do motor).
 
 ## DORES DA VIDA: "Uma luz"
@@ -23,7 +23,7 @@
 - **Motor:** `dores_luz` v16. Aprovado: dono, 28/12/2026 18:25: "APROVADO, TODOS". Episódio-modelo: `contracts/arte_E82.json`.
 - **Sempre igual:** mundo em preto e branco frio; um único ponto dourado, sempre no mesmo lugar da tela; a luz amanhece no versículo; pessoa na frente da luz, com profundidade; versículo em letra serifada; o resto em letra lisa; legenda branca, palavra falada em lilás.
 - **Muda a cada episódio:** montagem (6, sempre sorteada, nunca igual às 3 últimas): cena a cena, caminhada, uma pintura só, a porta, vitral, de costas; posição da luz a cada episódio; fonte do ouro (água, porta, janela, vela); câmera e passagens; trilha.
-- **Nunca:** segunda cor de destaque; papel, tiras ou caneta; tela preta nos primeiros 10 s; rosto escuro demais para o celular.
+- **Nunca:** segunda cor de destaque; papel, tiras ou caneta; tela preta nos primeiros 10 s; rosto escuro demais para o celular; faixa escura no alto por causa da logo (dono, 29/12/2026 21:06).
 - **Abertura:** padrão aprovado, com trava (INSTRUCOES do motor).
 
 ## HISTÓRIAS DA BÍBLIA: "Dentro da pintura"
@@ -32,7 +32,7 @@
 - **Motor:** `historias_pintura` v10. Aprovado: 26/12/2026 20:34, "Aprovado", cinco montagens novas (o estilo segue o do HISTÓRIAS 9). Episódio-modelo: `contracts/arte_E49.json`.
 - **Sempre igual:** pintura em cor plena ou gravura da própria história; câmera que entra na pintura (atravessa a figura na montagem original); nome grande dourado atrás da figura na abertura; legenda branca, palavra falada em dourado; história em terceira pessoa.
 - **Muda a cada episódio:** montagem (6, sempre sorteada, nunca igual às 3 últimas): dentro da pintura, galeria, teatro, retábulo, mergulho, mosaico; figura da abertura e a segunda pintura em que a câmera cai; caminho da câmera; travessias e saídas; sons ligados à cena; trilha.
-- **Nunca:** preto e branco com ponto dourado (é do DORES); papel e tiras (é do FORA); personagem de outra história com o nome trocado.
+- **Nunca:** preto e branco com ponto dourado (é do DORES); papel e tiras (é do FORA); personagem de outra história com o nome trocado; faixa escura no alto por causa da logo (dono, 29/12/2026 21:06).
 - **Abertura:** padrão aprovado, com trava (INSTRUCOES do motor).
 
 ## Igual nos três

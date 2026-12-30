@@ -59,3 +59,6 @@ No TikTok, a maioria saía aos 2 s. Todo episódio novo: (1) quadro 0 já com im
 Como fazer aqui, sem quebrar a calma (v13): `S01` com `aceso: true` (não nasce escura), `z0` 1.2 para `z1` 1.02; logo depois, `S01b` = segunda imagem na MESMA fala, com `em: "S01:palavra-0.12"` e `entra: "piscar"` (o mundo apaga por um instante e só o ponto dourado fica). A segunda imagem funciona melhor como `janela`, com ouro na água, porta ou janela. Nada de `escuro` antes dos 10 s: a tela preta no começo convida a sair. APROVADO pelo dono no DORES 23 (25/12 11:21): é o padrão, com trava.
 
 **Som:** estilo Colo, trilha composta para as cenas do vídeo (`som/INSTRUCOES.md`, `python tools/vnc_som.py criar <EP>`). A hora de cada efeito sai deste motor; o som é o gravado.
+
+## Topo limpo (dono, 29/12/2026 21:06; vale para os três quadros)
+Nada de faixa ou mancha escura no alto para a logo aparecer. Conferido em 29/12: não há faixa atrás da logo. O escurecimento suave nas bordas faz parte do estilo Uma luz, aprovado; não aumentar. Logo sem leitura: trocar enquadramento ou claridade da cena, nunca cobrir a imagem.

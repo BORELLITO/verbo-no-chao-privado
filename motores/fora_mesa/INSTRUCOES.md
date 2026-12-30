@@ -68,3 +68,10 @@ Vale para TODO episódio e para as SEIS montagens, não só para a mesa. Modelo:
 - Antes de montar: medir isto no plano e pôr a prévia ao lado de um dos 14.
 - Trava desde 29/12: `motores/travas.py`, `desenho_das_cenas` (do FORA 33 em diante): no máximo 3 cenas com duas tiras empilhadas junto da legenda, pelo menos 1 cena só com a imagem, até 33% das palavras da fala em tira.
 - Lições: em `quebracabeca` e `dossie`, tira coberta por outra folha leva `sai` 0,25 s depois da troca, senão a trava dos ícones a acusa mesmo escondida; duas tiras do lado direito cabem com x 672 a 700 e até 5 letras; em `pintura`, zoom de 1,3 a 1,6 no `foco` tira os pés do quadro (a tira cresce junto: conferir a conta da MEMORIA). Linha inteira: um pedido novo cancela o que está na fila; esperar o anterior começar.
+
+## Topo limpo (dono, 29/12/2026 21:06)
+A faixa de lado a lado (até y 370, em `mural` e `pintura`) e a mancha redonda atrás da logo (nas paletas escuras) saíram do motor. No lugar, `#veu`: a silhueta da própria logo, na cor da mesa, com desfoque de 7 a 14 px, só em `mural` e `pintura`; some 0,15 s antes de a logo descer.
+- Sem a faixa, o que está no alto APARECE. Olhar o topo de cada cena na prévia: pé, perna cortada, borda branca e fita que antes ficavam escondidos.
+- Borda da pintura: fora do quadro (y menor que 0) ou abaixo da logo (y 330 ou mais). Conta: `830 + (y da borda - y do foco) x zoom`.
+- Pé que não sai com o enquadramento fica atrás de uma tira em cima da imagem, que entra no começo da cena (`Sxx-0.2`).
+- Não voltar com faixa, degradê ou mancha para "dar leitura" à logo: `tests/test_vnc_topo_limpo.py` reprova.

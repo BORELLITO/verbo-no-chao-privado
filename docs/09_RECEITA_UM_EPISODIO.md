@@ -24,6 +24,7 @@ HISTÓRIAS DA BÍBLIA usa a mesma receita: quadro `HDB` no cadastro (1 a 3 são 
 1. UMA busca só, com todos os temas do episódio e do próximo; preferir `cat:` (não depende do buscador). `VNC_ACERVO_SEM_RESPOSTA` = servidor ocupado, não "não existe": repetir só esses termos.
 2. Enquanto a busca roda, escrever roteiro, dossiê e som. Enquanto a linha monta, preparar o próximo (sem armar outra linha).
 3. Prévia SEM avisos antes da voz: a linha pula a prévia e vai direto à montagem. Olhar nela a abertura (placas_4), rosto contra o logo, pés e imagem repetida: defeito visto aqui custa 2 min; visto no vídeo, 12.
+4. (29/12) Olhar o TOPO de cada quadro da prévia: sem faixa escura, sem pé, sem borda ou fita cruzando a logo; e a tira longe da legenda.
 4. Abrir TODA prévia, inclusive a última depois de um retoque, e conferir se a tira cobre o que dá sentido à cena (FORA 32: 16 min perdidos). Vídeo aprovado na conferência e visto por quadros vai ao dono na hora; suíte e fechamento depois.
 Receita antiga de paisagem e do ORANDO: `docs/arquivo/RECEITA_PAISAGEM_E_ORANDO_HISTORICO.md`.
 

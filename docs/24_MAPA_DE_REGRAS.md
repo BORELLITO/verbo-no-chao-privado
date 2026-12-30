@@ -75,6 +75,8 @@
 | V11 | Texto e teologia: revisor independente, com título final; nunca forjar nem reescrever o selo | 21/11 | CÓDIGO (selo por hash) | D05, D17 |
 | V12 | Antes de dizer "pronto": 1 quadro por segundo visto, áudio por máquina, capa no portão | 07/12 | parte CÓDIGO, parte MANUAL | D09 |
 | V13 | Aprovação final do vídeo: só o dono, assistindo | sempre | CÓDIGO (guardar exige aprovação) | D05, D20 |
+| V15 | Topo limpo: sem faixa nem mancha escura atrás da logo; imagem até o topo; borda da pintura e fita não cruzam a logo | 29/12 21:06 | CÓDIGO no FORA (`tests/test_vnc_topo_limpo.py`); borda e pés: MANUAL na prévia | D05, `motores/fora_mesa/INSTRUCOES.md` |
+| V16 | Tira do FORA não é segunda legenda: desenho das cenas dos FORA 17 a 30, nas seis montagens | 29/12 19:16 | CÓDIGO do FORA 33 em diante (`desenho_das_cenas`) | D05, `motores/fora_mesa/INSTRUCOES.md` |
 | V14 | Vídeos já aprovados não se refazem sem pedido (abertura, trilha, logo) | 25 e 28/12 | MANUAL | D05 |
 
 ## 6. Postagem

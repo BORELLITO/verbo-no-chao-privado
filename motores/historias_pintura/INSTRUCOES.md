@@ -47,3 +47,6 @@ No TikTok, a maioria saía aos 2 s. Todo episódio novo: (1) quadro 0 já com im
 Como fazer aqui (v9, APROVADO pelo dono no HISTÓRIAS 9 em 25/12 12:15, com trava): `S01` com `aceso: true` (nome e figura prontos no quadro 0), `frente.sombra: .5` (escurece o fundo para o nome dourado ler) e `saida: atravessar`; logo depois `S01b`, com outra obra e `em: "S01:palavra-0.1"` na pausa da voz. A pessoa abre, o assunto da frase entra em seguida. A capa pode continuar com outra cena: `capa_motor.cena`.
 
 **Som:** estilo Cinema bíblico, trilha composta para as cenas do vídeo (`som/INSTRUCOES.md`, `python tools/vnc_som.py criar <EP>`). A hora de cada efeito sai deste motor; o som é o gravado.
+
+## Topo limpo (dono, 29/12/2026 21:06; vale para os três quadros)
+Nada de faixa ou mancha escura no alto para a logo aparecer. Conferido em 29/12: a pintura já vai até o topo e não há faixa. Manter assim. Logo sem leitura: trocar enquadramento ou claridade da cena, nunca cobrir a imagem.

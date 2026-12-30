@@ -23,6 +23,8 @@ Substituem o texto anterior por inteiro. Só este projeto: não carregar CAPTAPR
 - HISTÓRIAS DA BÍBLIA: mesma linha de produção dos outros quadros; regras de roteiro em docs/05. HISTÓRIA NO CHÃO: vídeo longo. ORANDO COM O VERBO: encerrado em 29/12.
 - MARCA: logo B (medalhão gravado, livro, sol e caminho, com o nome dentro). Nas redes, o medalhão dourado e a frase "A Bíblia para a vida real". Nos vídeos e capas, o selo de uma cor no alto, com 189 px (10% menor que o antigo), que vira o medalhão dourado no cartão final. Vale para todo episódio novo; os prontos ficam com o logo antigo. O logo roxo não se usa mais.
 - Não repetir a mesma imagem dentro do vídeo sem motivo no contexto.
+- TOPO LIMPO (29/12 21:06): nos três quadros, nada de faixa ou mancha escura no alto por causa da logo; a imagem vai até o topo e a logo leva só um contorno com a silhueta dela. Borda da pintura e fita não cruzam a logo.
+- TIRA NÃO É SEGUNDA LEGENDA (29/12 19:16): no FORA, a palavra da tira não se repete colada em cima da legenda; cada cena com desenho próprio, modelo FORA 17 a 30 (motores/fora_mesa/INSTRUCOES.md).
 - Falar comigo sempre com QUADRO + número + título.
 
 ## 4. Autorizações
