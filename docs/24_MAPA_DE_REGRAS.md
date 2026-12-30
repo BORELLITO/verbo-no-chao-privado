@@ -148,3 +148,6 @@ ORANDO COM O VERBO: encerrado pelo dono em 29/12/2026 09:33. Não produzir nem p
 
 ## 12. Como manter
 Regra nova do dono: escrever em docs/05 com data e frase, acrescentar aqui e na memória. Regra que perdeu a validade: não apagar; acrescentar uma linha na seção 9.
+
+## Acréscimo de 30/12/2026, 20:39
+- LOGO NOVA mandada pelo dono: `marca/v6/`. Substitui a logo B (28/12) em toda montagem nova. Trava: `contracts/vnc_style_lock_v1.json`. Fonte: docs/05, LOGO NOVA.
