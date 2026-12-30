@@ -89,3 +89,7 @@ Teste do FORA na versão 11 (dono, 27/12 12:56): FORA 30 inteiro em quebra-cabe�
 
 ## Movido de docs/01 em 30/12/2026
 O que ainda pesa: desenhar os quadros (4 a 5 min; só cai dividindo entre máquinas, não feito) e refazer vídeo por defeito visto só no fim (ordem nova em docs/09). O Commons ainda recusa alguns termos: a busca avisa quais.
+
+
+(movido do painel em 30/12/2026, texto integral)
+00. **FORA 23 variado: APROVADO pelo dono em 29/12 13:54** e trocado no Drive e na hospedagem (execução 52558898560, `vnc/fora23-754a6b732a`). Volta: 51867215877, `vnc/fora23-b82789fe72`.
