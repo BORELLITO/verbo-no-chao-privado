@@ -4,12 +4,12 @@
  "ideia": "Sai do cansaço de quem não consegue desligar e chega ao descanso de quem percebe que não anda sozinho.",
  "cenas": {
   "S01": {
-   "funcao": "quieto",
-   "porque": "alguém acorda já cansado: um instrumento só, bem perto"
+   "funcao": "descida",
+   "porque": "alguém acorda já cansado: a melodia desce com os ombros dele, presente desde o primeiro segundo"
   },
   "S02": {
-   "funcao": "descida",
-   "porque": "a conta, o corpo e a cabeça que não para puxam a melodia para baixo"
+   "funcao": "recolhe",
+   "porque": "a conta, o corpo e a cabeça que não para: cuidado com quem está no limite"
   },
   "S03": {
    "funcao": "versiculo",
@@ -82,10 +82,11 @@
   ],
   "harmonia": {
    "S01": [
-    "VI"
+    "i"
    ],
    "S02": [
-    "i"
+    "iv",
+    "V"
    ],
    "S03": [
     "i",
@@ -159,5 +160,5 @@
  },
  "extras": [],
  "ambientes": [],
- "assinatura": "66c5f7b6e8979ecb"
+ "assinatura": "75697d37f81af9af"
 }
