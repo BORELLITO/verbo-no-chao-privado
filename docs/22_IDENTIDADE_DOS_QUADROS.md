@@ -20,7 +20,7 @@
 ## DORES DA VIDA: "Uma luz"
 ![modelo](img/modelo_DORES.jpg)
 
-- **Motor:** `dores_luz` v16. Aprovado: dono, 28/12/2026 18:25: "APROVADO, TODOS". Episódio-modelo: `contracts/arte_E82.json`.
+- **Motor:** `dores_luz` v18. Aprovado: dono, 30/12/2026 10:42: "APROVADO, e faz do FORA TAMBÉM" (montagem Profundidade e capas por montagem). Episódio-modelo: `contracts/arte_E82.json`.
 - **Sempre igual:** mundo em preto e branco frio; um único ponto dourado, sempre no mesmo lugar da tela; a luz amanhece no versículo; pessoa na frente da luz, com profundidade; versículo em letra serifada; o resto em letra lisa; legenda branca, palavra falada em lilás.
 - **Muda a cada episódio:** montagem (6, sempre sorteada, nunca igual às 3 últimas): cena a cena, caminhada, uma pintura só, a porta, vitral, de costas; posição da luz a cada episódio; fonte do ouro (água, porta, janela, vela); câmera e passagens; trilha.
 - **Nunca:** segunda cor de destaque; papel, tiras ou caneta; tela preta nos primeiros 10 s; rosto escuro demais para o celular; faixa escura no alto por causa da logo (dono, 29/12/2026 21:06).
@@ -29,9 +29,9 @@
 ## HISTÓRIAS DA BÍBLIA: "Dentro da pintura"
 ![modelo](img/modelo_HISTORIAS.jpg)
 
-- **Motor:** `historias_pintura` v10. Aprovado: 26/12/2026 20:34, "Aprovado", cinco montagens novas (o estilo segue o do HISTÓRIAS 9). Episódio-modelo: `contracts/arte_E49.json`.
+- **Motor:** `historias_pintura` v16. Aprovado: dono, 30/12/2026 10:42: "APROVADO, e faz do FORA TAMBÉM" (montagem Profundidade e capas por montagem). Episódio-modelo: `contracts/arte_E49.json`.
 - **Sempre igual:** pintura em cor plena ou gravura da própria história; câmera que entra na pintura (atravessa a figura na montagem original); nome grande dourado atrás da figura na abertura; legenda branca, palavra falada em dourado; história em terceira pessoa.
-- **Muda a cada episódio:** montagem (6, sempre sorteada, nunca igual às 3 últimas): dentro da pintura, galeria, teatro, retábulo, mergulho; mosaico APOSENTADO pelo dono em 30/12/2026, substituta em teste; figura da abertura e a segunda pintura em que a câmera cai; caminho da câmera; travessias e saídas; sons ligados à cena; trilha.
+- **Muda a cada episódio:** montagem (6, sempre sorteada, nunca igual às 3 últimas): dentro da pintura, galeria, teatro, retábulo, mergulho, profundidade (aprovada em 30/12/2026 no lugar do mosaico, aposentado); figura da abertura e a segunda pintura em que a câmera cai; caminho da câmera; travessias e saídas; sons ligados à cena; trilha.
 - **Nunca:** preto e branco com ponto dourado (é do DORES); papel e tiras (é do FORA); personagem de outra história com o nome trocado; faixa escura no alto por causa da logo (dono, 29/12/2026 21:06).
 - **Abertura:** padrão aprovado, com trava (INSTRUCOES do motor).
 

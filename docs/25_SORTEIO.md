@@ -13,15 +13,15 @@
 | Teatro | na roda | 2 |
 | Retábulo | na roda | 3 |
 | Mergulho | na roda | 3 |
-| Mosaico | fora de vez | 0 |
-| Profundidade | em teste | 2 |
+| Profundidade | na roda | 1 |
+| Mosaico | fora de vez | 1 |
 
 | Nº | Vídeo | Montagem | Estado |
 |---|---|---|---|
 | 5 | DAVI E GOLIAS | Dentro da pintura | pronto no acabamento novo |
 | 6 | A ARCA DE NOÉ | Mergulho | pronto no acabamento novo |
 | 7 | MOISÉS E O MAR | Galeria | pronto no acabamento novo |
-| 8 | DANIEL NA COVA DOS LEÕES | Profundidade | em teste, espera o dono |
+| 8 | DANIEL NA COVA DOS LEÕES | Profundidade | na fila para refazer |
 | 9 | JONAS E O GRANDE PEIXE | Dentro da pintura | na fila para refazer |
 | 10 | O FILHO PRÓDIGO | Retábulo | na fila para refazer |
 | 11 | A RAINHA ESTER | Teatro | na fila para refazer |
@@ -29,7 +29,7 @@
 | 13 | JESUS ACALMA A TEMPESTADE | Galeria | na fila para refazer |
 | 14 | A RESSURREIÇÃO DE LÁZARO | Retábulo | na fila para refazer |
 | 15 | MOISÉS NO CESTO | Teatro | na fila para refazer |
-| 16 | SALOMÃO E AS DUAS MÃES | Profundidade | em teste, espera o dono |
+| 16 | SALOMÃO E AS DUAS MÃES | Mosaico | na fila para refazer |
 | 17 | NOEMI E RUTE | Mergulho | na fila para refazer |
 | 18 | SAULO NO CAMINHO DE DAMASCO | Retábulo | na fila para refazer |
 | 19 | CINCO PÃES E DOIS PEIXES | Galeria | na fila para refazer |

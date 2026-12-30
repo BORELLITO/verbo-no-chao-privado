@@ -12,7 +12,7 @@
    },
    "E46": {
     "numero": 8,
-    "montagem": "mosaico"
+    "montagem": "profundidade"
    },
    "E49": {
     "numero": 9,
@@ -32,7 +32,7 @@
    "E70": "galeria",
    "E71": "retabulo",
    "E72": "teatro",
-   "E75": "mosaico",
+   "E75": "profundidade",
    "E76": "mergulho",
    "E77": "retabulo",
    "E78": "galeria",
@@ -88,16 +88,12 @@
    "E83": "porta"
   }
  },
- "em_teste": {
-  "montagem": "profundidade",
-  "episodios": [
-   "E46",
-   "E75"
-  ],
-  "motivo": "dono, 30/12/2026 08:33: mosaico fora; substituta espera o ok dele"
- },
  "prontos": {
   "E39": "abertura nova aprovada pelo dono em 29/12 22:34",
   "E81": "ja feito no acabamento de 28 e 29/12"
+ },
+ "trocas_de_montagem": {
+  "E46": "mosaico aposentado; profundidade aprovada em 30/12 10:42",
+  "E75": "mosaico aposentado; sorteio entre as livres (dentro, profundidade), a menos usada"
  }
 }

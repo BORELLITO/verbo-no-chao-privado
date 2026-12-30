@@ -32,7 +32,8 @@ O estilo é um só (pintura em cor plena, nome dourado atrás da figura, câmera
 | `teatro` | `cortina: true` na cena que vem depois da cortina fechar (2 a 5 no vídeo, contando a S01b, só nas viradas); nas outras, `cenario`: `sobe`, `esquerda` ou `direita` | S01b sempre com cortina |
 | `retabulo` | `painel` em toda cena: `esq`, `dir` ou `centro`. Um lado da história em cada painel (filho e pai, Davi e Golias); o centro fica fechado e se abre na virada (depois da S03); mínimo 2 cenas por painel; a última é no centro e a câmera mostra os três | S01 e S01b em painéis diferentes |
 | `mergulho` | `olho: [x, y]` em toda cena menos a última: o ponto DA PINTURA em que a câmera entra. Escolher olho, cabelo, sombra, boca de gruta; nunca fundo vazio. O ponto tem de estar visível no fim da cena | `olho` da S01 no rosto |
-| `mosaico` | `onda: [x, y]` (opcional): de onde a troca começa na tela, de preferência no assunto da fala. Sem `fogo` | as pedras se encaixam em volta do nome |
+| `profundidade` | nada obrigatório: a distância sai sozinha da pintura; o fundo muda primeiro e a figura sai por último, inteira. Opcional: `arco: [x, y]` (lado do movimento), `fundura` (força, padrão 1), `nitido` (foco de 0 longe a 1 perto). Preferir pintura com figura clara na frente; gravura ganha sépia sozinha. Monta em até 30 min | nome atrás da figura; perto de 2 s o fundo vira outra cena |
+| `mosaico` | APOSENTADA, não usar. `onda: [x, y]` (opcional): de onde a troca começa na tela, de preferência no assunto da fala. Sem `fogo` | as pedras se encaixam em volta do nome |
 
 - Quando evitar, mesmo sorteada: `teatro` em cena de cruz ou luto (soa encenado) e `retabulo` em história sem dois lados. Nesse caso, dizer ao dono e sortear de novo com motivo escrito; nunca trocar em silêncio.
 - Título: as montagens já diminuem o nome para caber na moldura; `corpo` continua sendo o da original.
@@ -50,3 +51,6 @@ Como fazer aqui (v9, APROVADO pelo dono no HISTÓRIAS 9 em 25/12 12:15, com trav
 
 ## Topo limpo (dono, 29/12/2026 21:06; vale para os três quadros)
 Nada de faixa ou mancha escura no alto para a logo aparecer. Conferido em 29/12: a pintura já vai até o topo e não há faixa. Manter assim. Logo sem leitura: trocar enquadramento ou claridade da cena, nunca cobrir a imagem.
+
+## Capa por montagem (dono, 30/12/2026)
+A capa segue `montagem`: dentro (original), galeria (moldura na parede), teatro (cortina), retabulo (arco dourado), mergulho (círculo de luz com a figura saindo dele), profundidade (título à esquerda com filete). `capa_motor.modelo` força outra só com motivo escrito. O nome se ajusta à largura.
