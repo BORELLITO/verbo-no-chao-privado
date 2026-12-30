@@ -17,7 +17,7 @@
 /* capas: uma por montagem */
 .m-galeria .cena{clip-path:inset(0 0 590px 0);transform-origin:0 0;transform:translate(238px,356px) scale(.56)}.m-galeria .som{background:linear-gradient(#0000 60%,#1206068c 68%,#120606d9 84%)}
 .drape{top:0;width:330px;height:1500px;z-index:150;clip-path:polygon(0 0,100% 0,78% 12%,61% 24%,50% 44%,43% 62%,40% 70%,50% 100%,0 100%);filter:brightness(.95)}
-.m-teatro .cena{transform-origin:540px 70px;transform:scale(.8)}.ourof{background:linear-gradient(#0d0602c4,#0d0602c4),url(ouro.jpg);background-size:auto,900px}.arcoc{left:194px;top:312px;width:692px;height:832px;border-radius:346px 346px 0 0/270px 270px 0 0;background:url(ouro.jpg);background-size:620px;box-shadow:0 0 0 7px #4a2c0c,0 0 0 13px #ecc87c,0 0 80px #000}
+.m-teatro .cena{transform-origin:540px 70px;transform:scale(.8);mask-image:linear-gradient(#000 50%,transparent 66%)}.ourof{background:linear-gradient(#0d0602c4,#0d0602c4),url(ouro.jpg);background-size:auto,900px}.arcoc{left:194px;top:312px;width:692px;height:832px;border-radius:346px 346px 0 0/270px 270px 0 0;background:url(ouro.jpg);background-size:620px;box-shadow:0 0 0 7px #4a2c0c,0 0 0 13px #ecc87c,0 0 80px #000}
 .m-retabulo .cena{clip-path:inset(0 0 590px 0 round 540px 540px 0 0/415px 415px 0 0);transform-origin:0 0;transform:translate(230px,348px) scale(.574)}.m-retabulo .som{background:linear-gradient(#0000 60%,#0d060280 70%,#0d0602cc 86%)}
 .portal{inset:0;background:radial-gradient(circle at 540px 712px,#0000 368px,#120806 372px)}.anel{left:170px;top:342px;width:740px;height:740px;border-radius:50%;box-shadow:0 0 0 8px #e9c67c,0 0 0 13px #6b430f,0 0 70px 8px #ffb45a66,inset 0 0 70px #000}
 .nevoac{inset:0;background:radial-gradient(ellipse 80% 40% at 50% 34%,#ffcf8a3d,#0000 75%)}
