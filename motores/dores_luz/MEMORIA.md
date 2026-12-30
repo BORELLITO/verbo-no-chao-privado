@@ -59,3 +59,4 @@
 - DORES 20 refeito (29/12, APROVADO pelo dono às 23:39 como padrão dos demais): 20 imagens em vez de 12, montagem porta. Pela porta, o mundo aparece pela metade do tamanho: posição na tela = luz + (x - luz) × 0,5; a pessoa da S01b precisa de rosto dentro do vão. `fonte` grande em céu vira quadrado laranja: usar 0,02 de lado com `halo`. "Conduz-me" não serve em `em` (hífen): usar a palavra seguinte com desconto.
 
 - DORES 21 refeito (30/12, esperando o dono): na `caminhada`, `sobe` para um crucificado mostra o quadril na passagem; usar rumo lateral.
+- v17 (2026-12-30): Capas por montagem (teste)

@@ -7,5 +7,5 @@ def plano_capa(plano, cfg):
     if m == "pintura": c = {**c, "vai": [], "abre": 1, "zoom": c["zoom"], "z1": c["zoom"]} if k.get("ajuste") else {**c, "vai": [], "abre": 1, "zoom": 1.25, "z1": 1.25}; x = {"montagem": m}   # a mesma obra do video, com a luz aberta
     if m == "costas" and not c.get("sem_pessoa"): x = {"montagem": m, "pessoa": plano["pessoa"]}
     c = {a: b for a, b in c.items() if a not in ("em", "entra")}
-    return {**x, "motor": plano["motor"], "luz": plano["luz"], "obras": plano["obras"], "cenas": {"S01": c},
+    return {**x, "capa_modelo": k.get("modelo") or plano.get("montagem", "cenas"), "motor": plano["motor"], "luz": plano["luz"], "obras": plano["obras"], "cenas": {"S01": c},
             "capa_texto": {"quadro": f"DORES DA VIDA · EPISÓDIO {cfg['number']}", "linhas": cfg["title_lines"], "ref": cfg["reference"]}}

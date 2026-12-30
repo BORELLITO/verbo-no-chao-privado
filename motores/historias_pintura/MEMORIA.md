@@ -45,3 +45,4 @@
 - HISTÓRIAS 7 e 8 refeitos (30/12, esperando o dono): no retrato do fim, a testa cai para o lado da logo (ponto x .60 a .62), porque a câmera que se afasta leva o rosto para trás dela.
 - v11 (2026-12-30): Montagem nova profundidade (3D da pintura) em teste, no lugar do mosaico aposentado
 - v12 (2026-12-30): Profundidade: figura sai mais cedo e sem borrao quadrado (teste)
+- v13 (2026-12-30): Profundidade: figura sai inteira, cor harmonizada; capas por montagem (teste)
