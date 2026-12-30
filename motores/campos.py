@@ -7,7 +7,7 @@ _P = {"e", "em", "sai", "de", "x", "y", "rot", "z", "id", "estacao"}
 CAMPOS = {
     "fora_mesa": {
         "topo": TOPO | {"paleta", "montagem", "estacoes", "versiculo", "frase_final"}, "obra": INFO | {"caixa", "apagar", "limiar", "gama"},
-        "cena": {"estacao", "camera", "elementos", "sem_legenda"}, "camera": {"zoom", "giro", "foco", "vai", "geral"}, "capa_motor": {"x", "y", "w", "dx", "caixa", "rot"},
+        "cena": {"estacao", "camera", "elementos", "sem_legenda"}, "camera": {"zoom", "giro", "foco", "vai", "geral"}, "capa_motor": {"x", "y", "w", "dx", "caixa", "rot", "modelo", "fotos"},
         "elemento": {"recorte": _P | {"obra", "w", "caixa", "limiar", "apagar", "gama", "desce"}, "foto": _P | {"obra", "w", "caixa", "gama", "desce", "som", "som_sai", "pedacos"}, "tela": {"e", "obra", "caixa", "gama"}, "quebra": {"e", "em", "x", "y", "alt", "fs", "cena", "apos", "linhas", "marca", "marca_em", "ref", "estacao"}, "tira": _P | {"texto", "dx", "fs", "cor", "desce", "som", "som_sai"},
                      "pagina": _P | {"fs", "alt", "cena", "apos", "linhas", "marca", "marca_em", "ref", "ref_em"}, "caneta": {"e", "forma", "alvo", "caixa", "de", "ate", "em", "dur", "sai", "detalhe", "estacao"}, "etiqueta": _P | {"texto"}}},
     "dores_luz": {
