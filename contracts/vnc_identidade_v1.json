@@ -7,7 +7,14 @@
   "sha256": "11492050ac0624e16df1d88202ef70f59e51443cf2db6f796d1ff2675a7b32b4",
   "aprovado": "28/12/2026 19:40, \"Aprovado, e já deixa como regra, atualiza tudo nas instruções, memória e etc, e deixa o logo no vídeo 10% menor\" (marca nova e logo 10% menor); antes, 24/12/2026: legenda na posição e no tamanho oficiais. v13: só velocidade, imagem idêntica byte a byte (dono, 28/12/2026 20:56: \"Tenta otimizar isso aí, tenta organizar certinho para ganhar, sem perder obviamente toda a configuração\")"
  },
- "em_teste": null,
+ "em_teste": {
+  "quadro": "FORA",
+  "episodio": "E85",
+  "motivo": "topo sem faixa nem mancha escura: contorno com a silhueta da logo",
+  "motores": [
+   "fora_mesa"
+  ]
+ },
  "quadros": {
   "FORA": {
    "motor": "fora_mesa",

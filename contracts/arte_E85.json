@@ -371,25 +371,10 @@
    "camera": {
     "zoom": [
      1.0,
-     1.0
+     1.06
     ],
-    "giro": -0.5,
-    "foco": [
-     {
-      "em": "S07-1.6",
-      "x": 520,
-      "y": 1012,
-      "z": 1.5,
-      "dur": 0.1
-     },
-     {
-      "em": "S07:jogado-0.2",
-      "x": 520,
-      "y": 1012,
-      "z": 1.6,
-      "dur": 1.6
-     }
-    ],
+    "giro": -1,
+    "foco": [],
     "vai": [
      {
       "em": "S07:quem-0.1",
@@ -402,6 +387,17 @@
     ]
    },
    "elementos": [
+    {
+     "e": "tira",
+     "id": "g1",
+     "texto": "NUMA CISTERNA",
+     "y": 512,
+     "fs": 92,
+     "em": "S07-0.45",
+     "rot": -1.2,
+     "de": "esq",
+     "sai": "S07:quem-0.45"
+    },
     {
      "e": "tira",
      "id": "g2",
@@ -422,45 +418,39 @@
    "camera": {
     "zoom": [
      1.0,
-     1.0
+     1.06
     ],
-    "giro": 0.5,
-    "foco": [
-     {
-      "em": "S08-1.6",
-      "x": 520,
-      "y": 1030,
-      "z": 1.5,
-      "dur": 0.1
-     }
-    ]
+    "giro": 0.9
    },
    "elementos": [
     {
      "e": "tira",
      "id": "h1",
      "texto": "CORDAS E PANOS",
-     "y": 1044,
-     "fs": 50,
-     "em": "S08:cordas-0.3",
+     "y": 480,
+     "fs": 92,
+     "em": "S08-0.45",
      "rot": -1.3,
      "de": "esq",
-     "cor": "laranja",
-     "x": 207
+     "cor": "laranja"
     },
     {
      "e": "caneta",
-     "forma": "sublinhado",
+     "forma": "circulo",
      "em": "S08:panos",
-     "dur": 0.4,
-     "alvo": "h1",
-     "sai": "S09-0.45"
+     "dur": 0.6,
+     "detalhe": [
+      0.46,
+      0.7,
+      0.64,
+      0.98
+     ]
     },
     {
      "e": "etiqueta",
      "texto": "JEREMIAS 38:11-13",
-     "x": 215,
-     "y": 975,
+     "x": 90,
+     "y": 1015,
      "em": "S08:panos",
      "rot": 1.5,
      "z": 70
