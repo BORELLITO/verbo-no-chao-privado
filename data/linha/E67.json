@@ -41,7 +41,7 @@
   "roteiro": "61ca50277670e481bf02980b07e625081f58ef3261f6db4f7fb8b2d5da17e17e",
   "voz": "1930926b0aa1d306b296ffc63592a2ae03aff7d86ddcd1eea10d688a14605aea",
   "plano": "c32e06ec6dd3bafd2a17fc62e54bab382d7e77310a1d5fc72734b970a80b8102",
-  "capa": "b318c19ac8b8110a743eef4ec2418e6cab44d4e4515f9c101bcc323f470eb162"
+  "capa": "8deb1363c027534a2177ea420f2ed8c8d33ec479b13b13595d1623b117c4e16e"
  },
  "versoes": {
   "nucleo": 11,
@@ -68,5 +68,14 @@
  "quando": "2026-12-27T00:57Z",
  "dono_aprovou": true,
  "drive": "pedido",
- "historico": []
+ "historico": [
+  {
+   "estado": "PRONTO_PARA_ASSISTIR",
+   "run_id": "52033066494",
+   "quando": "2026-12-30T14:00Z",
+   "motivos": [
+    "so a capa trocada (APROVADO (30/12 10:42)). Volta: vnc/dores29-capa-87c420e564"
+   ]
+  }
+ ]
 }

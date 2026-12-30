@@ -40,5 +40,14 @@
  "quando": "2026-12-28T13:36Z",
  "dono_aprovou": true,
  "drive": "pedido",
- "historico": []
+ "historico": [
+  {
+   "estado": "PRONTO_PARA_ASSISTIR",
+   "run_id": "52301236676",
+   "quando": "2026-12-30T14:00Z",
+   "motivos": [
+    "so a capa trocada (APROVADO (30/12 10:42)). Volta: vnc/hdb20-capa-9e97104230"
+   ]
+  }
+ ]
 }
