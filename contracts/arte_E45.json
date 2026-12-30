@@ -8,16 +8,17 @@
  ],
  "amanhecer_dur": 3.2,
  "variacao": {
-  "objeto_simbolo": "a cadeira de quem não dorme: a mesma mulher, de costas, vê a lua virar manhã",
-  "abertura": "de costas, acordada diante da lua entre nuvens; em \"tirado\" tudo pisca e surge um ancião acordado ao lado da vela",
-  "transicao": "o mundo muda diante dela: piscar na vigília, escuro antes do versículo, clarão quando o dia chega",
-  "virada": "quem velava sozinha diante da lua termina diante de Jesus, que olha para ela, com a luz entre os dois"
+  "objeto_simbolo": "a vela da madrugada que vira janela, porta aberta e sol nascendo",
+  "abertura": "ancião acordado ao lado da vela, olhando para quem assiste",
+  "transicao": "o mundo apaga antes do versículo e antes do fardo; clarão quando a porta se abre e no caminho final",
+  "virada": "a chama pequena do quarto dá lugar à manhã, e quem velava sozinho termina com Jesus ao lado"
  },
  "capa": {
   "top": "E45-emaus"
  },
  "capa_motor": {
-  "cena": "S12b"
+  "cena": "S12",
+  "modelo": "costas"
  },
  "obras": {
   "E45-vela": {
@@ -103,121 +104,10 @@
    "titulo": "Jesus no caminho de Emaús",
    "autor": "Gebhard Fugel",
    "lic": "Public domain"
-  },
-  "E45-pessoa": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wilhelm_Hammersh%C3%B8i_-_Rest_-_Google_Art_Project.jpg",
-   "titulo": "Repouso (1905)",
-   "autor": "Vilhelm Hammershøi",
-   "lic": "Public domain"
-  },
-  "E45-lua": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johan_Christian_Claussen_Dahl_-_En_sky_og_landskap_studie_av_m%C3%A5neskinn.jpg?width=3000",
-   "titulo": "Estudo de céu e paisagem ao luar",
-   "autor": "Johan Christian Dahl",
-   "lic": "Public domain"
-  },
-  "E45-estrelas": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Starry_Night_by_Jean-Fran%C3%A7ois_Millet.jpeg?width=3000",
-   "titulo": "Noite estrelada",
-   "autor": "Jean-François Millet",
-   "lic": "Public domain"
-  },
-  "E45-ovelhas": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maksymilian_Gierymski_-_Landscape_at_sunrise_-_MP_415_-_National_Museum_in_Warsaw.jpg",
-   "titulo": "Paisagem ao nascer do sol",
-   "autor": "Maksymilian Gierymski",
-   "lic": "Public domain"
-  },
-  "E45-larvik": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johan_Christian_Dahl_-_Larvik_by_Moonlight_-_Google_Art_Project.jpg?width=3000",
-   "titulo": "Larvik ao luar (1839)",
-   "autor": "Johan Christian Dahl",
-   "lic": "Public domain"
-  },
-  "E45-costura": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andr%C3%A9_Waroquy_-_Femme_cousant_pr%C3%A8s_d%27une_fen%C3%AAtre%2C_avec_un_enfant.jpg",
-   "titulo": "Mulher costurando junto à janela, com uma criança",
-   "autor": "André Waroquy",
-   "lic": "Public domain"
-  },
-  "E45-pardais": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bruno_Liljefors_-_Sparrows_at_oat_sheaf_1892.jpg",
-   "titulo": "Pardais no feixe de aveia (1892)",
-   "autor": "Bruno Liljefors",
-   "lic": "Public domain"
-  },
-  "E45-lavra": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sebastiaan_Vrancx_-_An_Allegory_of_Autumn.jpg",
-   "titulo": "Alegoria do outono",
-   "autor": "Sebastiaen Vrancx",
-   "lic": "Public domain"
-  },
-  "E45-visita": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wilhelm_Gause_Der_Krankenbesuch.jpg",
-   "titulo": "A visita à doente",
-   "autor": "Wilhelm Gause",
-   "lic": "Public domain"
-  },
-  "E45-mar": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederik_Larsen-S%C3%A6rsl%C3%B8v_-_Solopgang_ved_havet_-_1923.png",
-   "titulo": "Nascer do sol junto ao mar (1923)",
-   "autor": "Frederik Larsen-Særsløv",
-   "lic": "Public domain"
-  },
-  "E45-salgueiros": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste-Camille_Corot_-_The_Willows_of_Marissel_-_Walters_37194.jpg",
-   "titulo": "Os salgueiros de Marissel",
-   "autor": "Jean-Baptiste Camille Corot",
-   "lic": "Public domain"
-  },
-  "E45-costa": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar_David_Friedrich_-_K%C3%BCstenlandschaft_im_Morgenlicht_%28um_1817%29.jpg?width=3000",
-   "titulo": "Paisagem costeira na luz da manhã (c. 1817)",
-   "autor": "Caspar David Friedrich",
-   "lic": "Public domain"
-  },
-  "E45-jesus": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Guercino_Christ_et_la_samaritaine.jpg",
-   "titulo": "Cristo e a samaritana junto ao poço (c. 1640)",
-   "autor": "Guercino",
-   "lic": "Public domain"
   }
  },
  "cenas": {
   "S01": {
-   "tipo": "paisagem",
-   "obra": "E45-lua",
-   "ponto": [
-    0.3,
-    0.59
-   ],
-   "larg": 1.72,
-   "z0": 1.1,
-   "z1": 1.0,
-   "base": 1,
-   "gama": 0.8,
-   "caixa": [
-    0.01,
-    0.01,
-    0.99,
-    0.99
-   ],
-   "aceso": true
-  },
-  "S01b": {
    "tipo": "janela",
    "obra": "E45-vela",
    "ponto": [
@@ -252,11 +142,7 @@
     252,
     242,
     234
-   ],
-   "sem_pessoa": true,
-   "em": "S01:tirado-0.2",
-   "entra": "piscar",
-   "aceso": true
+   ]
   },
   "S02": {
    "tipo": "janela",
@@ -287,29 +173,7 @@
     0.4063
    ],
    "corte": 70,
-   "gama": 0.95,
-   "sem_pessoa": true
-  },
-  "S02b": {
-   "tipo": "paisagem",
-   "obra": "E45-estrelas",
-   "ponto": [
-    0.45,
-    0.5
-   ],
-   "larg": 1.62,
-   "z0": 1.0,
-   "z1": 1.08,
-   "base": 1,
-   "em": "S02:mas-0.3",
-   "gama": 0.55,
-   "caixa": [
-    0.01,
-    0.01,
-    0.99,
-    0.99
-   ],
-   "recuo": 0.1
+   "gama": 0.95
   },
   "S03": {
    "tipo": "paisagem",
@@ -344,49 +208,7 @@
    ],
    "base": 1
   },
-  "S03b": {
-   "tipo": "paisagem",
-   "obra": "E45-ovelhas",
-   "ponto": [
-    0.62,
-    0.45
-   ],
-   "larg": 1.75,
-   "z0": 1.0,
-   "z1": 1.07,
-   "base": 1,
-   "em": "S03:basta-0.3",
-   "gama": 1.35,
-   "caixa": [
-    0.01,
-    0.01,
-    0.99,
-    0.99
-   ],
-   "verso": "S03:Portanto",
-   "raios": 1
-  },
   "S04": {
-   "tipo": "paisagem",
-   "obra": "E45-larvik",
-   "ponto": [
-    0.6,
-    0.43
-   ],
-   "larg": 2.05,
-   "z0": 1.06,
-   "z1": 1.0,
-   "base": 1,
-   "gama": 1.0,
-   "caixa": [
-    0.01,
-    0.01,
-    0.99,
-    0.99
-   ],
-   "recuo": 0.45
-  },
-  "S04b": {
    "tipo": "paisagem",
    "obra": "E45-lenha",
    "ponto": [
@@ -496,9 +318,7 @@
    ],
    "base": 1,
    "gama": 1.1,
-   "prof": 1.5,
-   "sem_pessoa": true,
-   "em": "S04:hoje-0.3"
+   "prof": 1.5
   },
   "S05": {
    "tipo": "paisagem",
@@ -614,62 +434,18 @@
    ],
    "base": 1,
    "gama": 1.05,
-   "prof": 1.4,
-   "sem_pessoa": true
-  },
-  "S05b": {
-   "tipo": "paisagem",
-   "obra": "E45-costura",
-   "ponto": [
-    0.42,
-    0.31
-   ],
-   "larg": 1.58,
-   "z0": 1.06,
-   "z1": 1.0,
-   "base": 1,
-   "em": "S05:roupa-0.4",
-   "gama": 1.4,
-   "caixa": [
-    0.01,
-    0.01,
-    0.99,
-    0.99
-   ],
-   "sem_pessoa": true
+   "prof": 1.4
   },
   "S06": {
    "tipo": "paisagem",
-   "obra": "E45-pardais",
-   "ponto": [
-    0.42,
-    0.48
-   ],
-   "larg": 1.72,
-   "z0": 1.0,
-   "z1": 1.08,
-   "base": 1,
-   "gama": 1.35,
-   "caixa": [
-    0.01,
-    0.01,
-    0.99,
-    0.99
-   ]
-  },
-  "S06b": {
-   "tipo": "paisagem",
    "obra": "E45-pombas",
    "ponto": [
-    0.5,
+    0.3745,
     0.3228
    ],
-   "larg": 1.62,
-   "z0": 1.08,
-   "z1": 1.0,
-   "base": 1,
-   "em": "S06:você-0.3",
-   "gama": 1.35,
+   "larg": 1.25,
+   "z0": 1.05,
+   "z1": 1.05,
    "caixa": [
     0.01,
     0.01,
@@ -677,32 +453,16 @@
     0.99
    ],
    "margem": [
-    0,
+    0.08,
     0.06,
-    0.4,
+    0,
     0
-   ]
+   ],
+   "dx": -110,
+   "base": 1,
+   "gama": 1.35
   },
   "S07": {
-   "tipo": "paisagem",
-   "obra": "E45-lavra",
-   "ponto": [
-    0.24,
-    0.5
-   ],
-   "larg": 1.86,
-   "z0": 1.0,
-   "z1": 1.06,
-   "base": 1,
-   "gama": 1.3,
-   "caixa": [
-    0.01,
-    0.01,
-    0.99,
-    0.99
-   ]
-  },
-  "S07b": {
    "tipo": "paisagem",
    "obra": "E45-fardo",
    "ponto": [
@@ -792,9 +552,7 @@
     160
    ],
    "entra": "escuro",
-   "prof": 1.3,
-   "em": "S07:carregar-0.6",
-   "sem_pessoa": true
+   "prof": 1.3
   },
   "S08": {
    "tipo": "paisagem",
@@ -894,29 +652,7 @@
    ],
    "base": 1,
    "gama": 1.4,
-   "prof": 1.4,
-   "sem_pessoa": true
-  },
-  "S08b": {
-   "tipo": "paisagem",
-   "obra": "E45-visita",
-   "ponto": [
-    0.35,
-    0.37
-   ],
-   "larg": 1.16,
-   "z0": 1.06,
-   "z1": 1.0,
-   "base": 1,
-   "em": "S08:ajuda-0.5",
-   "gama": 0.8,
-   "caixa": [
-    0.01,
-    0.01,
-    0.99,
-    0.99
-   ],
-   "sem_pessoa": true
+   "prof": 1.4
   },
   "S09": {
    "tipo": "janela",
@@ -948,28 +684,7 @@
    ],
    "corte": 90,
    "base": 1,
-   "gama": 0.85,
-   "sem_pessoa": true
-  },
-  "S09b": {
-   "tipo": "paisagem",
-   "obra": "E45-mar",
-   "ponto": [
-    0.49,
-    0.6
-   ],
-   "larg": 2.75,
-   "z0": 1.0,
-   "z1": 1.06,
-   "base": 1,
-   "em": "S09:força-0.6",
-   "gama": 1.2,
-   "caixa": [
-    0.01,
-    0.01,
-    0.99,
-    0.99
-   ]
+   "gama": 0.85
   },
   "S10": {
    "tipo": "janela",
@@ -1001,28 +716,7 @@
    ],
    "corte": 90,
    "base": 1,
-   "gama": 0.8,
-   "sem_pessoa": true
-  },
-  "S10b": {
-   "tipo": "paisagem",
-   "obra": "E45-salgueiros",
-   "ponto": [
-    0.48,
-    0.58
-   ],
-   "larg": 1.36,
-   "z0": 1.0,
-   "z1": 1.08,
-   "base": 1,
-   "em": "S10:passo-0.5",
-   "gama": 1.3,
-   "caixa": [
-    0.01,
-    0.01,
-    0.99,
-    0.99
-   ]
+   "gama": 0.8
   },
   "S11": {
    "tipo": "janela",
@@ -1055,239 +749,118 @@
    "corte": 110,
    "base": 1,
    "entra": "clarao",
-   "gama": 1.1,
-   "sem_pessoa": true
+   "gama": 1.1
   },
   "S12": {
    "tipo": "paisagem",
-   "obra": "E45-costa",
+   "obra": "E45-emaus",
    "ponto": [
-    0.42,
-    0.5
+    0.5013,
+    0.3487
    ],
-   "larg": 2.0,
-   "z0": 1.06,
+   "larg": 1.3194444444444446,
+   "z0": 1.09,
    "z1": 1.0,
-   "base": 1,
-   "gama": 1.15,
    "caixa": [
     0.01,
     0.01,
     0.99,
-    0.99
-   ]
-  },
-  "S12b": {
-   "tipo": "paisagem",
-   "obra": "E45-jesus",
-   "ponto": [
-    0.5118,
-    0.4505
-   ],
-   "larg": 1.42,
-   "z0": 1.0,
-   "z1": 1.05,
-   "base": 1,
-   "em": "S12:hoje-0.6",
-   "entra": "clarao",
-   "caixa": [
-    0.005,
-    0.01,
-    0.575,
-    0.92
+    0.985
    ],
    "margem": [
-    0.15,
-    0.3,
-    0.6,
+    0,
+    0,
+    0.14,
     0
    ],
-   "raios": 1,
-   "gama": 1.25,
-   "prof": 1.3,
    "perto": [
     [
-     0.0807,
-     1.0
+     0.0985,
+     1.0154
     ],
     [
-     0.0907,
-     0.7295
+     0.1164,
+     0.6051
     ],
     [
-     0.1308,
-     0.645
+     0.1253,
+     0.4205
     ],
     [
-     0.1709,
-     0.6112
+     0.2148,
+     0.3692
     ],
     [
-     0.1308,
-     0.5013
+     0.2685,
+     0.2974
     ],
     [
-     0.201,
-     0.5013
+     0.3312,
+     0.2872
     ],
     [
-     0.2311,
-     0.5604
-    ],
-    [
-     0.2411,
-     0.5013
-    ],
-    [
-     0.2762,
-     0.3914
-    ],
-    [
-     0.3213,
-     0.3491
-    ],
-    [
-     0.3815,
-     0.3449
-    ],
-    [
-     0.4216,
-     0.3745
+     0.3759,
+     0.3077
     ],
     [
      0.4386,
-     0.4505
+     0.3179
     ],
     [
-     0.4266,
-     0.5013
+     0.4654,
+     0.4
     ],
     [
-     0.4115,
-     0.5435
+     0.5102,
+     0.4615
     ],
     [
-     0.4817,
-     0.5943
+     0.5639,
+     0.441
     ],
     [
-     0.582,
-     0.6872
+     0.5729,
+     0.359
     ],
     [
-     0.6371,
-     0.7718
+     0.5997,
+     0.2769
     ],
     [
-     0.6421,
-     0.8817
+     0.6534,
+     0.2513
     ],
     [
-     0.602,
-     1.0
+     0.7071,
+     0.2769
+    ],
+    [
+     0.7429,
+     0.3487
+    ],
+    [
+     0.8235,
+     0.4205
+    ],
+    [
+     0.8414,
+     0.6051
+    ],
+    [
+     0.7966,
+     1.0154
     ]
-   ]
+   ],
+   "entra": "clarao",
+   "raios": 1,
+   "base": 1,
+   "gama": 1.7,
+   "claro": [
+    190,
+    178,
+    172
+   ],
+   "prof": 1.3
   }
- },
- "montagem": "costas",
- "pessoa": {
-  "obra": "E45-pessoa",
-  "contorno": [
-   [
-    0.36,
-    0.28
-   ],
-   [
-    0.385,
-    0.17
-   ],
-   [
-    0.45,
-    0.12
-   ],
-   [
-    0.54,
-    0.12
-   ],
-   [
-    0.63,
-    0.17
-   ],
-   [
-    0.66,
-    0.27
-   ],
-   [
-    0.62,
-    0.39
-   ],
-   [
-    0.62,
-    0.44
-   ],
-   [
-    0.77,
-    0.49
-   ],
-   [
-    0.83,
-    0.6
-   ],
-   [
-    0.885,
-    0.74
-   ],
-   [
-    0.86,
-    0.84
-   ],
-   [
-    0.8,
-    0.9
-   ],
-   [
-    0.8,
-    0.985
-   ],
-   [
-    0.1,
-    0.985
-   ],
-   [
-    0.05,
-    0.92
-   ],
-   [
-    0.1,
-    0.78
-   ],
-   [
-    0.16,
-    0.62
-   ],
-   [
-    0.2,
-    0.5
-   ],
-   [
-    0.4,
-    0.44
-   ],
-   [
-    0.42,
-    0.39
-   ]
-  ],
-  "centro": [
-   0.5,
-   0.5
-  ],
-  "tela": [
-   775,
-   935
-  ],
-  "larg": 0.72,
-  "base_pessoa": 0.96,
-  "gama": 1.0
  }
 }
