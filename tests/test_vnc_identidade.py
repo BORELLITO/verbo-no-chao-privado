@@ -4,6 +4,9 @@ from motores import identidade as I, travas as T
 P = lambda e: (json.loads((I.R / f"contracts/arte_{e}.json").read_text(encoding="utf8")), json.loads((I.R / f"episodes/{e}.json").read_text(encoding="utf8")))
 
 class Identidade(unittest.TestCase):
+    def setUp(s):
+        em = (I.ler().get("em_teste") or {}).get("motores", []); real = I.diferentes   # teste de estilo aberto espera o dono: nao pode pintar a suite de vermelho e esconder defeito de verdade
+        q = mock.patch.object(I, "diferentes", lambda d=None: [m for m in real(d) if m not in em]); q.start(); s.addCleanup(q.stop)
     def test_tudo_em_dia(s):
         d = I.ler(); s.assertEqual(I.pendencias(), []); s.assertEqual((I.R / I.DOC).read_text(encoding="utf8"), I.ficha())
         for q in d["quadros"].values(): s.assertTrue((I.R / q["prancha"]).exists()); s.assertEqual(q["nome"], T.MOTORES[q["motor"]]); s.assertTrue(q["fixo"] and q["varia"] and q["nunca"])

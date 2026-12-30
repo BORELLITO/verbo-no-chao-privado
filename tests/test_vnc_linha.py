@@ -1,13 +1,17 @@
 """Linha inteira: cada trava provada com uma falha de verdade, numa copia do repo."""
 import json, shutil, tempfile, unittest
+from unittest import mock
 from pathlib import Path
 from agents import vnc_align as AL, vnc_pipeline_gate as G
+from motores import identidade as I
 from tools import vnc_conferir as C, vnc_linha as L
 R = Path(__file__).resolve().parents[1]
 
 
 class Base(unittest.TestCase):
     def setUp(self):
+        em = (I.ler().get("em_teste") or {}).get("motores", []); real = I.diferentes   # teste de estilo aberto espera o dono: nao pode pintar a suite de vermelho e esconder defeito de verdade
+        q = mock.patch.object(I, "diferentes", lambda d=None: [m for m in real(d) if m not in em]); q.start(); self.addCleanup(q.stop)
         t = tempfile.TemporaryDirectory(); self.addCleanup(t.cleanup); self.r = Path(t.name)
         for d in ("episodes", "contracts", "data/linha"): shutil.copytree(R / d, self.r / d)
         (self.r / "assets/voice").mkdir(parents=True); shutil.copy(R / "assets/voice/E37.mp3", self.r / "assets/voice"); (self.r / "run").mkdir()

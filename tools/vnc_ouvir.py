@@ -30,10 +30,15 @@ def avaliar(palavras, legendas):
     return er, {"palavras": n, "ouvidas": len(ok), "cobertura": round(cob, 3), "maior_omissao": len(maior), "legendas": len(ds), "desvio_mediano_s": round(med, 3), "legendas_fora": len(fora)}
 
 
-def ouvir(ep, video):
+def so_tempo(er):
+    """So o relogio do Whisper reclamou (nenhuma fala omitida, texto igual): vale uma segunda escuta, por outro caminho, antes de reprovar. Defeito de verdade reprova nas duas."""
+    return len(er) == 1 and er[0].startswith("legenda fora do tempo")
+
+
+def ouvir(ep, video, so_blocos=False):
     from agents import vnc_align as A
     canon, _ = A.words_from_scenes(json.loads((R / f"episodes/{ep}.json").read_text(encoding="utf8"))["scenes"]); dur = len(A.decode_mono16k(video)[0]) / 16000; best = None
-    for f in (lambda: A.transcribe(video, "small"), lambda: A.transcribe_blocos(video, "small")):   # o Whisper as vezes pula um trecho: segunda escuta em blocos antes de acusar omissao
+    for f in (lambda: A.transcribe(video, "small"), lambda: A.transcribe_blocos(video, "small"))[1 if so_blocos else 0:]:   # o Whisper as vezes pula um trecho: segunda escuta em blocos antes de acusar omissao
         ws, m = A.align(canon, f(), dur, strict=False, pt_notation=True)
         if best is None or m["unmatched"] < best[1]: best = (ws, m["unmatched"])
         if best[1] <= .04 * len(canon): break
@@ -43,6 +48,10 @@ def ouvir(ep, video):
 
 if __name__ == "__main__":
     from tools.vnc_conferir import legendas
-    ep, v, s = sys.argv[1:4]; ws = ouvir(ep, v); er, m = avaliar(ws, legendas(Path(s).read_text(encoding="utf8"))); print("VNC_ESCUTA", json.dumps(m)); print("VNC_ESCUTA_NAO_RECONHECIDAS", "; ".join(f"{w['scene']}: {w['text']}" for w in ws if w["start"] is None) or "nenhuma"); [print("VNC_ESCUTA_ERRO", x) for x in er]
+    ep, v, s = sys.argv[1:4]; ws = ouvir(ep, v); er, m = avaliar(ws, legendas(Path(s).read_text(encoding="utf8")))
+    if so_tempo(er):   # 29/12/2026, FORA 35: a mesma mistura reprovou com 0,44 s e passou na escuta seguinte; medida a parte, o atraso era 0,0 s
+        print("VNC_ESCUTA_SEGUNDA so o tempo reprovou:", er[0]); w2 = ouvir(ep, v, True); e2, m2 = avaliar(w2, legendas(Path(s).read_text(encoding="utf8")))
+        if not e2: ws, er, m = w2, e2, m2
+    print("VNC_ESCUTA", json.dumps(m)); print("VNC_ESCUTA_NAO_RECONHECIDAS", "; ".join(f"{w['scene']}: {w['text']}" for w in ws if w["start"] is None) or "nenhuma"); [print("VNC_ESCUTA_ERRO", x) for x in er]
     if len(sys.argv) > 4: Path(sys.argv[4]).write_text(json.dumps(ws, ensure_ascii=False), encoding="utf8")
     print("VNC_ESCUTA_STATUS", "REPROVADO" if er else "APROVADO"); sys.exit(1 if er else 0)

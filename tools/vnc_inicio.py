@@ -50,13 +50,22 @@ def suite():
     return tuple(r.split()[:2]) if r and len(r.split()) == 2 and r.split()[0].isdigit() else None
 
 
+def json_quebrados(raiz=ROOT):
+    """29/12/2026: um rebase deixou marcas de conflito em dois planos e o main ficou alguns minutos sem montar nada."""
+    r = []
+    for f in [x for d in ("contracts", "episodes", "data", "run", "publicacao") for x in (raiz / d).rglob("*.json")]:
+        try: json.loads(f.read_text(encoding="utf8"))
+        except ValueError: r.append(str(f.relative_to(raiz)))
+    return r
+
+
 def fim():
     prob, e = [], eps()[-1]
     arm, linha = armados()
     if arm: prob.append("gatilhos armados: " + " ".join(linha))
     doc = (ROOT / "docs/01_ESTADO_ATUAL.md").read_text(encoding="utf8")
     if e["titulo"] not in doc: prob.append(f"docs/01 nao cita o ultimo episodio ({e['quadro']} {e['numero']} {e['titulo']})")
-    prob += motores()
+    prob += motores() + [f"arquivo JSON quebrado (marca de conflito?): {x}" for x in json_quebrados()]
     if len(doc.encode()) >= 12000: prob.append("docs/01 passou de 12 KB: arquivar o que ja passou em docs/arquivo/ (a suite reprova)")
     if (v := suite()) and v[1] == "failure": print("FIM_AVISO a ultima suite completa no GitHub REPROVOU (run", v[0] + "): ler o motivo; se ja corrigiu, esperar a proxima ficar verde")
     if sh("git", "status", "--porcelain"): prob.append("ha mudancas nao commitadas")
