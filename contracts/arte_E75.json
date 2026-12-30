@@ -248,15 +248,20 @@
   },
   "E75-janela": {
    "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeanne-Elisabeth_Chaudet_-_Two_sisters_embracingFXD.jpg",
-   "titulo": "Duas irmãs que se abraçam",
-   "autor": "Jeanne-Élisabeth Chaudet",
-   "lic": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bartolom%C3%A9_Esteban_Murillo%2C_Two_Women_at_a_Window%2C_c._1655-1660%2C_NGA_1185.jpg?width=3000",
+   "titulo": "Duas mulheres à janela (c. 1655-1660)",
+   "autor": "Bartolomé Esteban Murillo",
+   "lic": "CC0",
    "caixa": [
-    0.08,
-    0.08,
-    0.97,
-    0.92
+    0.12,
+    0.28,
+    0.98,
+    0.97
+   ],
+   "luz": [
+    0.8,
+    0.02,
+    0.85
    ]
   },
   "E75-vela": {
@@ -495,14 +500,14 @@
    "obra": "E75-janela",
    "pontos": [
     [
-     0.5,
+     0.43,
      0.4,
      1.0
     ],
     [
-     0.52,
-     0.34,
-     1.55
+     0.46,
+     0.42,
+     1.4
     ]
    ]
   },
