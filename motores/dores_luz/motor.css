@@ -1,5 +1,6 @@
 #palco{background:#07070c}.cena{inset:0;overflow:hidden}
 .som{inset:0;background:linear-gradient(#0a0a10 0,#0a0a1000 18%,#0a0a1000 40%,#08080ec8 63%,#08080ee6 80%)}
+.som.alto{background:linear-gradient(#0a0a10 0,#0a0a1000 18%,#0a0a1000 46%,#08080e8c 61%,#08080e99 72%,#08080ebf 85%,#08080ee6 100%)}
 .luz{width:1800px;height:1800px;border-radius:50%;mix-blend-mode:screen}
 #leg{color:#fff;text-shadow:0 3px 26px #000,0 2px 6px #000c}
 
