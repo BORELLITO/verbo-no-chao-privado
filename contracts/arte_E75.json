@@ -218,24 +218,6 @@
     0.6
    ]
   },
-  "E75-sentenca": {
-   "fonte": "Wikimedia Commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/084.The_Judgment_of_Solomon.jpg?width=3000",
-   "titulo": "O julgamento de Salomão (gravura)",
-   "autor": "Gustave Doré",
-   "lic": "Public domain",
-   "caixa": [
-    0.05,
-    0.02,
-    0.78,
-    0.8
-   ],
-   "luz": [
-    1.35,
-    0,
-    1.05
-   ]
-  },
   "E75-pede": {
    "fonte": "Wikimedia Commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Victor_Wolfvoet_%28II%29_Judgement_of_Solomon.jpg?width=3000",
@@ -562,14 +544,14 @@
    "obra": "E75-dorme",
    "pontos": [
     [
-     0.52,
-     0.52,
-     1.1
-    ],
-    [
      0.44,
      0.42,
      1.5
+    ],
+    [
+     0.56,
+     0.52,
+     1.1
     ]
    ]
   },
@@ -624,36 +606,19 @@
   },
   "S08": {
    "tipo": "passeio",
-   "obra": "E75-sentenca",
-   "pontos": [
-    [
-     0.5,
-     0.24,
-     1.4
-    ],
-    [
-     0.72,
-     0.46,
-     1.4
-    ]
-   ]
-  },
-  "S08b": {
-   "tipo": "passeio",
    "obra": "E75-poussin",
    "pontos": [
     [
      0.47,
-     0.22,
-     1.6
+     0.2,
+     1.75
     ],
     [
      0.5,
-     0.3,
-     1.2
+     0.32,
+     1.15
     ]
-   ],
-   "em": "S08:deem-0.3"
+   ]
   },
   "S09": {
    "tipo": "passeio",
