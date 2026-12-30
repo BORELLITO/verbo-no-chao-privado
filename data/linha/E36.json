@@ -1,8 +1,53 @@
 {
  "episodio": "E36",
- "estado": "FEITO_ANTES_DA_LINHA",
- "run_id": "51637632984",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "run_id": "52662882366",
  "fonte": "docs/01_ESTADO_ATUAL.md em 24/12/2026",
  "dono_aprovou": true,
- "aprovacao": "dono 24/12/2026 15:53"
+ "aprovacao": "dono, 29/12/2026 23:39: Aprovado",
+ "parou_em": null,
+ "motivos": [],
+ "avisos_previa": 0,
+ "modo": "completo",
+ "impressao": {
+  "roteiro": "7c74967e4f3eccffef11df5f9862ad888706f6b46255de067c404b4a65d4a0ef",
+  "voz": "336889feda308313e60573f83d88ddf5c93400698b7bee223ffd56a12ba67462",
+  "plano": "75563974685095bf1129dfbf329d3451bc30d4604cc7102c96d7450a0599f8c8",
+  "capa": "6e0685733fc3c5f495ffb8b868e1e648fb80675b60f0eee65bae7cd4e4b0dbf2"
+ },
+ "versoes": {
+  "nucleo": 13,
+  "dores_luz": 16,
+  "commit": ""
+ },
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "52662882366",
+   "quando": "2026-12-30T02:40Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "52662882366",
+   "quando": "2026-12-30T02:40Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "52662882366",
+   "quando": "2026-12-30T02:40Z"
+  }
+ },
+ "quando": "2026-12-30T02:40Z",
+ "drive": null,
+ "historico": [
+  {
+   "estado": "FEITO_ANTES_DA_LINHA",
+   "run_id": "51637632984",
+   "quando": "2026-12-30T02:40Z",
+   "motivos": [
+    "versao anterior; trocada pela refeita com ok do dono (29/12/2026 23:39: Aprovado). Volta: vnc/dores20-472f675036, vnc/dores20-capa-28355fdea8, plano em prototipos/melhoria_estoque/originais/"
+   ]
+  }
+ ],
+ "nome": "DORES DA VIDA 20 — O SENHOR É O MEU PASTOR"
 }
