@@ -33,7 +33,7 @@ def historico(ep, root=R, motor="fora_mesa"):
 
 
 def escolher(ep, root=R, hist=None, motor=None):
-    motor = motor or motor_de(ep, root); d = regra(root, motor); hist = historico(ep, root, motor) if hist is None else hist; rec = [m for _, m in hist[:d["bloqueio"]]]; livres = [m for m in d["montagens"] if m not in rec]
+    motor = motor or motor_de(ep, root); d = regra(root, motor); hist = historico(ep, root, motor) if hist is None else hist; rec = [m for _, m in hist[:d["bloqueio"]]]; livres = [m for m, x in d["montagens"].items() if m not in rec and not x.get("aposentada")]
     uso = [m for _, m in hist[:d["janela"]]]; r = random.Random(int(hashlib.sha256(f"montagem|{'' if motor == 'fora_mesa' else motor + '|'}{ep}|{d['versao']}".encode()).hexdigest(), 16))
     m = r.choices(livres, [1 / (1 + uso.count(k)) ** 2 for k in livres])[0]; return {"nome": m, "ultimas": rec, **{k: d["montagens"][m][k] for k in ("ideia", "abertura")}, "versao": d["versao"]}
 
@@ -42,6 +42,7 @@ def conferir(p, anteriores, root=R):
     """Do episodio `desde` em diante a montagem e obrigatoria, existe no catalogo, e a sorteada e nao repete as ultimas."""
     mo = p.get("motor", "fora_mesa"); d = regra(root, mo); m = p.get("montagem"); ep = str(p.get("episode") or "")
     if m is not None and m not in d["montagens"]: return [f"montagem desconhecida: {m} (usar {', '.join(d['montagens'])})"]
+    if m and d["montagens"][m].get("aposentada") and ep not in d.get("aguardam_troca", []): return [f"montagem {m} aposentada pelo dono: sortear outra (python tools/vnc_montagem.py escolher {ep})"]
     if not re.fullmatch(r"E\d+", ep) or num(ep) < d["desde"]: return []
     if m is None: return [f"montagem obrigatoria e sorteada: python tools/vnc_montagem.py escolher {ep}"]
     e = [f"montagem {m} igual a do episodio {o['episode']}: nao repetir nenhuma das {d['bloqueio']} ultimas" for o in anteriores[:d["bloqueio"]] if o.get("montagem", CATALOGO[mo][1]) == m]
@@ -121,6 +122,6 @@ def _exemplo_dores(p, m):
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[:1] == ["escolher"] and len(a) == 2: print(json.dumps(escolher(a[1]), ensure_ascii=False, indent=1))
-    elif a[:1] == ["catalogo"]: mo = QUADRO[a[1] if a[1:] else "FORA"]; h = [m for _, m in historico("", motor=mo)]; print("\n".join(f"{k}: {v['nome']} ({h.count(k)}x). {v['ideia']}. Abertura: {v['abertura']}" for k, v in regra(motor=mo)["montagens"].items()))
+    elif a[:1] == ["catalogo"]: mo = QUADRO[a[1] if a[1:] else "FORA"]; h = [m for _, m in historico("", motor=mo)]; print("\n".join(f"{k}: {v['nome']} ({h.count(k)}x). {v['ideia']}. Abertura: {v['abertura']}" for k, v in regra(motor=mo)["montagens"].items() if not v.get("aposentada")))
     elif a[:1] == ["exemplo"] and len(a) == 4: Path(a[3]).write_text(json.dumps(exemplo(ler(R / f"contracts/arte_{a[1]}.json"), a[2]), ensure_ascii=False, indent=1), encoding="utf8")
     else: sys.exit(__doc__)

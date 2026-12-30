@@ -43,7 +43,7 @@ def montar(root=R):
         for n, e in ids.items():
             f = root / f"contracts/arte_{e}.json"
             if f.exists() and n not in ab: fx[n] = json.loads(f.read_text(encoding="utf8")).get("montagem", V.CATALOGO[MOTOR[q]][1])
-        d[q] = {"sorteados": {ids[n]: {"numero": n, "montagem": m} for n, m in sequencia(q, fx, list(ab), list(V.regra(root, MOTOR[q])["montagens"])).items()}, "ja_sorteados": {ids[n]: m for n, m in fx.items() if n > max(ab)}}
+        d[q] = {"sorteados": {ids[n]: {"numero": n, "montagem": m} for n, m in sequencia(q, fx, list(ab), [m for m, x in V.regra(root, MOTOR[q])["montagens"].items() if not x.get("aposentada")]).items()}, "ja_sorteados": {ids[n]: m for n, m in fx.items() if n > max(ab)}}
     return d
 
 

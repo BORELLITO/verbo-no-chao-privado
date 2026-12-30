@@ -31,7 +31,7 @@
 
 - **Motor:** `historias_pintura` v10. Aprovado: 26/12/2026 20:34, "Aprovado", cinco montagens novas (o estilo segue o do HISTÓRIAS 9). Episódio-modelo: `contracts/arte_E49.json`.
 - **Sempre igual:** pintura em cor plena ou gravura da própria história; câmera que entra na pintura (atravessa a figura na montagem original); nome grande dourado atrás da figura na abertura; legenda branca, palavra falada em dourado; história em terceira pessoa.
-- **Muda a cada episódio:** montagem (6, sempre sorteada, nunca igual às 3 últimas): dentro da pintura, galeria, teatro, retábulo, mergulho, mosaico; figura da abertura e a segunda pintura em que a câmera cai; caminho da câmera; travessias e saídas; sons ligados à cena; trilha.
+- **Muda a cada episódio:** montagem (6, sempre sorteada, nunca igual às 3 últimas): dentro da pintura, galeria, teatro, retábulo, mergulho; mosaico APOSENTADO pelo dono em 30/12/2026, substituta em teste; figura da abertura e a segunda pintura em que a câmera cai; caminho da câmera; travessias e saídas; sons ligados à cena; trilha.
 - **Nunca:** preto e branco com ponto dourado (é do DORES); papel e tiras (é do FORA); personagem de outra história com o nome trocado; faixa escura no alto por causa da logo (dono, 29/12/2026 21:06).
 - **Abertura:** padrão aprovado, com trava (INSTRUCOES do motor).
 

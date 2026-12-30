@@ -2,6 +2,7 @@
  "versao": 1,
  "ordem_do_dono": "26/12/2026 17:13, 17:30 e 20:34 (\"Aprovado\"): manter o estilo visual e alternar a montagem, sempre sorteada, para nenhum video parecer molde.",
  "desde": 67,
+ "aguardam_troca": ["E75"],
  "bloqueio": 3,
  "janela": 8,
  "montagens": {
@@ -10,6 +11,6 @@
   "teatro": {"nome": "Teatro", "ideia": "cortina de veludo e cenários que sobem ou correm para o lado; a cortina fecha antes das viradas", "abertura": "a cortina termina de abrir sobre a figura; perto de 2 s fecha e reabre em outra cena"},
   "retabulo": {"nome": "Retábulo", "ideia": "um altar de três painéis: um lado, o outro lado e uma porta dourada no meio, que só se abre na virada; no fim, os três juntos", "abertura": "figura no painel de um lado; perto de 2 s a câmera passa pela porta fechada e chega ao outro lado"},
   "mergulho": {"nome": "Mergulho", "ideia": "a câmera nunca para: entra num olho, no cabelo ou numa sombra e sai dentro da pintura seguinte", "abertura": "perto de 2 s a câmera mergulha no rosto da figura"},
-  "mosaico": {"nome": "Mosaico", "ideia": "pedrinhas de ouro viram em onda e formam a cena seguinte", "abertura": "as últimas pedrinhas se encaixam em volta do nome; perto de 2 s a imagem vira outra"}
+  "mosaico": {"aposentada": "dono, 30/12/2026 08:33: \"é muito ruim, não gosto\"; fora do sorteio de vez. O código fica guardado, sem uso", "nome": "Mosaico", "ideia": "pedrinhas de ouro viram em onda e formam a cena seguinte", "abertura": "as últimas pedrinhas se encaixam em volta do nome; perto de 2 s a imagem vira outra"}
  }
 }

@@ -59,6 +59,8 @@
 | Como montar | `motores/fora_mesa/INSTRUCOES.md` | `motores/dores_luz/INSTRUCOES.md` | `motores/historias_pintura/INSTRUCOES.md` |
 | Lições aprendidas | `motores/fora_mesa/MEMORIA.md` | `motores/dores_luz/MEMORIA.md` | `motores/historias_pintura/MEMORIA.md` |
 
+**Aposentada (dono, 30/12/2026 08:33):** mosaico, em HISTÓRIAS DA BÍBLIA. Não sortear nem usar; substituta em teste, só entra com o ok dele.
+
 ## 5. Regras de vídeo (valem para os três)
 | Nº | Regra | Desde | Trava | Fonte |
 |---|---|---|---|---|
