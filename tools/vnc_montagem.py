@@ -1,5 +1,6 @@
 """Montagem de cada episodio dos tres quadros: sempre sorteada, nunca igual a nenhuma das 3 ultimas (dono, 26/12/2026). O estilo visual nao muda.
   python tools/vnc_montagem.py escolher <EP>          sorteio repetivel (semente = episodio), com preferencia para as menos usadas
+  python tools/vnc_montagem.py painel              folha unica: a roda e a montagem de cada video nao postado (grava docs/25_SORTEIO.md)
   python tools/vnc_montagem.py catalogo [FORA|DORES|HDB]               as montagens, a ideia de cada uma e quantas vezes ja foi usada
   python tools/vnc_montagem.py exemplo <EP> <montagem> <saida.json>   converte um plano da montagem original em outra (ponto de partida e prova; nao vira episodio sozinho)"""
 import copy, hashlib, json, random, re, sys
@@ -119,9 +120,38 @@ def _exemplo_dores(p, m):
     return p
 
 
+
+def painel(root=R):
+    """Tudo do sorteio numa folha: o que esta na roda, quantas vezes, e a montagem de cada video ainda nao postado. Gera docs/25_SORTEIO.md."""
+    num_ = ler(root / "contracts/vnc_numeracao_v1.json")["episodios"]; me = ler(root / "data/melhoria_estoque.json"); te = me.get("em_teste") or {}; post = set(_postados(root))
+    so = {e: x["montagem"] for q in ("HDB", "DORES") for e, x in me[q]["sorteados"].items()}; L = ["# 25. Sorteio das montagens (folha única)", "", "> Gerada por `python tools/vnc_montagem.py painel`. Não editar à mão.", "", "**Regras:** sempre sorteada; nunca igual às 3 últimas do quadro; as menos usadas têm mais chance; troca só com motivo escrito.", ""]
+    for q, nome in (("HDB", "HISTÓRIAS DA BÍBLIA"), ("DORES", "DORES DA VIDA"), ("FORA", "FORA DO CONTEXTO")):
+        mo = QUADRO[q]; cat = regra(root, mo)["montagens"]; l = []
+        for x in sorted((x for x in num_ if x["quadro"] == q), key=lambda x: x["numero"]):
+            f = root / f"contracts/arte_{x['id']}.json"
+            if not f.exists() or x["id"] in post: continue
+            p = ler(f)
+            if p.get("motor") != mo: continue
+            m = te["montagem"] if x["id"] in te.get("episodios", []) else so.get(x["id"]) or p.get("montagem") or CATALOGO[mo][1]; novo = len(p["cenas"]) >= 17 and p.get("montagem", CATALOGO[mo][1]) == m
+            l.append((x["numero"], x["titulo"], m, "em teste, espera o dono" if x["id"] in te.get("episodios", []) else "pronto no acabamento novo" if novo or q == "FORA" or x["id"] in me.get("prontos", {}) else "na fila para refazer"))
+        c = [m for *_, m, _ in l]; L += [f"## {nome}", "", "| Montagem | Situação | Vídeos não postados |", "|---|---|---|"] + [f"| {v['nome']} | {'fora de vez' if v.get('aposentada') else 'na roda'} | {c.count(k)} |" for k, v in cat.items()]
+        if q == "HDB" and te: L.append(f"| {te['montagem'].capitalize()} | em teste | {c.count(te['montagem'])} |") if te["montagem"] not in cat else None
+        L += ["", "| Nº | Vídeo | Montagem | Estado |", "|---|---|---|---|"] + [f"| {n} | {t} | {cat.get(m, {}).get('nome', m.capitalize())} | {s} |" for n, t, m, s in l] + [""]
+    (root / "docs/25_SORTEIO.md").write_text("\n".join(L), encoding="utf8"); return "\n".join(L)
+
+
+def _postados(root):
+    """Ids ja postados: tudo ate o maior numero postado de cada quadro na grade."""
+    m = {}
+    for x in ler(root / "data/grade_atual.json")["itens"]:
+        if x.get("postado"): m[x["quadro"]] = max(m.get(x["quadro"], 0), x["numero"])
+    return [x["id"] for x in ler(root / "contracts/vnc_numeracao_v1.json")["episodios"] if x["numero"] <= m.get(x["quadro"], 0)]
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[:1] == ["escolher"] and len(a) == 2: print(json.dumps(escolher(a[1]), ensure_ascii=False, indent=1))
     elif a[:1] == ["catalogo"]: mo = QUADRO[a[1] if a[1:] else "FORA"]; h = [m for _, m in historico("", motor=mo)]; print("\n".join(f"{k}: {v['nome']} ({h.count(k)}x). {v['ideia']}. Abertura: {v['abertura']}" for k, v in regra(motor=mo)["montagens"].items() if not v.get("aposentada")))
     elif a[:1] == ["exemplo"] and len(a) == 4: Path(a[3]).write_text(json.dumps(exemplo(ler(R / f"contracts/arte_{a[1]}.json"), a[2]), ensure_ascii=False, indent=1), encoding="utf8")
+    elif a == ["painel"]: print(painel())
     else: sys.exit(__doc__)
