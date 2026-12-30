@@ -305,10 +305,17 @@
   },
   "E43-cavaleiros": {
    "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jordaens_Crossing_of_the_Red_Sea.jpg",
-   "titulo": "A travessia do Mar Vermelho",
-   "autor": "atribuído a Hans Jordaens I",
-   "lic": "Public domain"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vernietiging_van_het_Egyptische_leger_in_de_Rode_Zee_Van_Moyses_en_Pharao_%28serietitel%29_Geschiedenis_van_Mozes_voor_de_Exodus_%28serietitel%29_Den_Grooten_Figuer-Bibel_%28..%29_%28serietitel%29%2C_RP-P-1982-306-88.jpg?width=3000",
+   "titulo": "A destruição do exército egípcio no Mar Vermelho (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.07,
+    0.08,
+    0.94,
+    0.86
+   ],
+   "luz": 1.45
   },
   "E43-praia": {
    "fonte": "commons",
@@ -681,14 +688,14 @@
    "obra": "E43-aoki",
    "pontos": [
     [
-     0.5,
-     0.42,
-     1.0
+     0.2,
+     0.3,
+     1.35
     ],
     [
-     0.48,
+     0.2,
      0.3,
-     1.25
+     1.48
     ]
    ],
    "em": "S06:Senhor-0.35"
@@ -780,14 +787,14 @@
    "obra": "E43-caminho",
    "pontos": [
     [
-     0.42,
-     0.5,
-     1.5
+     0.2,
+     0.45,
+     1.75
     ],
     [
+     0.24,
      0.45,
-     0.5,
-     1.0
+     1.3
     ]
    ],
    "em": "S09:Israel-0.3"
@@ -797,14 +804,14 @@
    "obra": "E43-cavaleiros",
    "pontos": [
     [
-     0.62,
-     0.5,
-     1.05
+     0.72,
+     0.6,
+     1.35
     ],
     [
-     0.84,
-     0.5,
-     1.3
+     0.45,
+     0.55,
+     1.05
     ]
    ]
   },
