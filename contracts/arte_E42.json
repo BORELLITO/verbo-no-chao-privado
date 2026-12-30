@@ -8,10 +8,10 @@
  ],
  "amanhecer_dur": 3.2,
  "variacao": {
-  "objeto_simbolo": "a luz do outro lado: quem aparece sozinho no começo termina acompanhado diante dela",
-  "abertura": "homem de rosto na mão, com o mar e um fio de claridade atrás",
-  "transicao": "o mundo apaga antes do versículo e antes da cruz; clarão na janela da casa e no fim",
-  "virada": "a figura solitária das portas fechadas vira gente junta: a idosa que consola, a menina no remo, os três na pedra"
+  "objeto_simbolo": "a luz do outro lado: quem aparece sozinho na praia termina acompanhado diante dela",
+  "abertura": "homem de rosto na mão, aceso desde o primeiro quadro; em \"tudo\" a câmera anda e encontra um navio no meio da tempestade",
+  "transicao": "caminhada: a câmera vai de uma pintura à outra; desce nas perdas, sobe no versículo e na cruz, volta à esquerda na oração",
+  "virada": "o mar da ameaça amanhece no versículo e a figura sozinha vira três pessoas juntas na pedra"
  },
  "capa": {
   "top": "E42-mar"
@@ -103,6 +103,62 @@
    "titulo": "A lua nasce sobre o mar (1822)",
    "autor": "Caspar David Friedrich",
    "lic": "Public domain"
+  },
+  "E42-vagalhao": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Raden_Sarief_Bustaman_Saleh_-_Dutch_ship_in_storm_%281836%29.jpg?width=3000",
+   "titulo": "Navio holandês na tempestade (1836)",
+   "autor": "Raden Saleh",
+   "lic": "Public domain"
+  },
+  "E42-costas": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Woman_Viewed_from_Behind_A32612.jpg?width=3000",
+   "titulo": "Mulher vista de costas",
+   "autor": "Edgar Degas",
+   "lic": "Public domain"
+  },
+  "E42-sicilia": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sunset_after_a_Storm_on_the_Coast_of_Sicily_MET_DT12075.jpg?width=3000",
+   "titulo": "Pôr do sol depois da tempestade na costa da Sicília",
+   "autor": "Andreas Achenbach",
+   "lic": "CC0"
+  },
+  "E42-criancas": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ranftl-Begging_children%2C_Vienna%2C_1852.jpg",
+   "titulo": "Crianças pedindo esmola",
+   "autor": "Matthias Ranftl",
+   "lic": "Public domain"
+  },
+  "E42-pedras": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste_de_Champaigne_-_The_Stoning_of_St._Paul_-_Arnot_Art_Museum.jpg",
+   "titulo": "O apedrejamento de Paulo",
+   "autor": "Jean-Baptiste de Champaigne",
+   "lic": "Public domain"
+  },
+  "E42-calvario": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Francisco_de_Zurbar%C3%A1n_-_Cristo_en_la_cruz.jpg",
+   "titulo": "Cristo na cruz",
+   "autor": "Francisco de Zurbarán",
+   "lic": "Public domain"
+  },
+  "E42-contas": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karol_Schweikart_-_Portret_Wilhelminy_Skibi%C5%84skiej%2C_ok._1830.jpg?width=3000",
+   "titulo": "Retrato à luz da lâmpada",
+   "autor": "Karl Gottlieb Schweikart",
+   "lic": "Public domain"
+  },
+  "E42-fragata": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Storm_tossed_frigate.jpg?width=3000",
+   "titulo": "Fragata na tempestade",
+   "autor": "Thomas Chambers",
+   "lic": "Public domain"
   }
  },
  "cenas": {
@@ -114,8 +170,8 @@
     0.3956
    ],
    "larg": 1.34,
-   "z0": 1.0,
-   "z1": 1.1,
+   "z0": 1.14,
+   "z1": 1.0,
    "caixa": [
     0.01,
     0.01,
@@ -180,7 +236,39 @@
    ],
    "base": 1,
    "gama": 1.05,
-   "prof": 1.6
+   "prof": 1.6,
+   "aceso": true,
+   "recuo": 0.05
+  },
+  "S01b": {
+   "tipo": "janela",
+   "obra": "E42-vagalhao",
+   "ponto": [
+    0.36,
+    0.36
+   ],
+   "larg": 1.75,
+   "z0": 1.1,
+   "z1": 1.0,
+   "base": 1,
+   "gama": 0.8,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ],
+   "aceso": true,
+   "fonte": [
+    0.35,
+    0.35,
+    0.37,
+    0.37
+   ],
+   "halo": 1,
+   "corte": 150,
+   "em": "S01:tudo-0.2",
+   "rumo": "direita"
   },
   "S02": {
    "tipo": "paisagem",
@@ -263,7 +351,94 @@
     ]
    ],
    "gama": 0.9,
-   "prof": 1.6
+   "prof": 1.6,
+   "rumo": "direita"
+  },
+  "S02b": {
+   "tipo": "paisagem",
+   "obra": "E42-costas",
+   "ponto": [
+    0.36,
+    0.33
+   ],
+   "larg": 1.55,
+   "z0": 1.0,
+   "z1": 1.06,
+   "base": 1,
+   "em": "S02:alguém-0.3",
+   "rumo": "esquerda",
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ],
+   "gama": 0.9,
+   "recuo": 0.2,
+   "prof": 1.1,
+   "macio": true,
+   "perto": [
+    [
+     0.55,
+     0.37
+    ],
+    [
+     0.59,
+     0.24
+    ],
+    [
+     0.7,
+     0.16
+    ],
+    [
+     0.85,
+     0.19
+    ],
+    [
+     0.86,
+     0.37
+    ],
+    [
+     0.77,
+     0.45
+    ],
+    [
+     0.83,
+     0.56
+    ],
+    [
+     0.86,
+     0.72
+    ],
+    [
+     0.8,
+     0.8
+    ],
+    [
+     0.86,
+     0.99
+    ],
+    [
+     0.48,
+     0.99
+    ],
+    [
+     0.5,
+     0.8
+    ],
+    [
+     0.46,
+     0.66
+    ],
+    [
+     0.53,
+     0.52
+    ],
+    [
+     0.57,
+     0.45
+    ]
+   ]
   },
   "S03": {
    "tipo": "paisagem",
@@ -287,7 +462,6 @@
     0,
     0.12
    ],
-   "entra": "escuro",
    "raios": 1,
    "verso": "S03:Se",
    "gama": 1.7,
@@ -296,7 +470,39 @@
     170,
     164
    ],
-   "base": 1
+   "base": 1,
+   "rumo": "sobe"
+  },
+  "S03b": {
+   "tipo": "janela",
+   "obra": "E42-sicilia",
+   "ponto": [
+    0.5,
+    0.38
+   ],
+   "larg": 1.86,
+   "z0": 1.0,
+   "z1": 1.07,
+   "base": 1,
+   "gama": 0.78,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ],
+   "raios": 1,
+   "fonte": [
+    0.49,
+    0.37,
+    0.51,
+    0.39
+   ],
+   "halo": 1,
+   "corte": 150,
+   "em": "S03:quem-0.3",
+   "verso": "S03:quem",
+   "rumo": "sobe"
   },
   "S04": {
    "tipo": "paisagem",
@@ -316,7 +522,8 @@
    ],
    "dx": -150,
    "gama": 1.0,
-   "recuo": 0.45
+   "recuo": 0.45,
+   "rumo": "desce"
   },
   "S05": {
    "tipo": "paisagem",
@@ -416,7 +623,86 @@
    ],
    "base": 1,
    "gama": 1.35,
-   "prof": 1.5
+   "prof": 1.5,
+   "rumo": "direita"
+  },
+  "S05b": {
+   "tipo": "paisagem",
+   "obra": "E42-criancas",
+   "ponto": [
+    0.23,
+    0.34
+   ],
+   "larg": 1.27,
+   "z0": 1.06,
+   "z1": 1.0,
+   "base": 1,
+   "em": "S05:fome-0.4",
+   "rumo": "direita",
+   "caixa": [
+    0.02,
+    0.02,
+    0.98,
+    0.97
+   ],
+   "gama": 1.2,
+   "recuo": 0.3,
+   "prof": 1.06,
+   "macio": true,
+   "perto": [
+    [
+     0.27,
+     0.99
+    ],
+    [
+     0.23,
+     0.7
+    ],
+    [
+     0.27,
+     0.45
+    ],
+    [
+     0.29,
+     0.27
+    ],
+    [
+     0.38,
+     0.18
+    ],
+    [
+     0.48,
+     0.22
+    ],
+    [
+     0.53,
+     0.2
+    ],
+    [
+     0.64,
+     0.14
+    ],
+    [
+     0.76,
+     0.21
+    ],
+    [
+     0.76,
+     0.36
+    ],
+    [
+     0.84,
+     0.5
+    ],
+    [
+     0.84,
+     0.75
+    ],
+    [
+     0.78,
+     0.99
+    ]
+   ]
   },
   "S06": {
    "tipo": "paisagem",
@@ -500,7 +786,38 @@
    ],
    "base": 1,
    "gama": 0.8,
-   "prof": 1.5
+   "prof": 1.5,
+   "rumo": "esquerda"
+  },
+  "S06b": {
+   "tipo": "janela",
+   "obra": "E42-pedras",
+   "ponto": [
+    0.37,
+    0.42
+   ],
+   "larg": 1.22,
+   "z0": 1.0,
+   "z1": 1.07,
+   "base": 1,
+   "gama": 0.75,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.93
+   ],
+   "fonte": [
+    0.36,
+    0.41,
+    0.38,
+    0.43
+   ],
+   "halo": 1,
+   "corte": 150,
+   "em": "S06:apedrejado-0.7",
+   "rumo": "direita",
+   "recuo": 0.2
   },
   "S07": {
    "tipo": "paisagem",
@@ -598,9 +915,39 @@
      0.3766
     ]
    ],
-   "entra": "escuro",
    "gama": 0.95,
-   "prof": 1.4
+   "prof": 1.4,
+   "rumo": "sobe"
+  },
+  "S07b": {
+   "tipo": "janela",
+   "obra": "E42-calvario",
+   "ponto": [
+    0.23,
+    0.285
+   ],
+   "larg": 1.56,
+   "z0": 1.05,
+   "z1": 1.0,
+   "base": 1,
+   "gama": 0.75,
+   "caixa": [
+    0.02,
+    0.02,
+    0.98,
+    0.8
+   ],
+   "fonte": [
+    0.22,
+    0.27499999999999997,
+    0.24000000000000002,
+    0.295
+   ],
+   "halo": 1,
+   "corte": 150,
+   "em": "S07:mas-0.3",
+   "rumo": "esquerda",
+   "recuo": 0.1
   },
   "S08": {
    "tipo": "janela",
@@ -632,7 +979,7 @@
    ],
    "corte": 70,
    "gama": 0.75,
-   "entra": "clarao"
+   "rumo": "direita"
   },
   "S09": {
    "tipo": "paisagem",
@@ -745,7 +1092,8 @@
    "base": 1,
    "gama": 0.75,
    "prof": 1.4,
-   "macio": true
+   "macio": true,
+   "rumo": "esquerda"
   },
   "S10": {
    "tipo": "paisagem",
@@ -837,7 +1185,43 @@
    ],
    "dx": 140,
    "gama": 1.3,
-   "prof": 1.4
+   "prof": 1.4,
+   "rumo": "direita"
+  },
+  "S10b": {
+   "tipo": "janela",
+   "obra": "E42-contas",
+   "ponto": [
+    0.285,
+    0.41
+   ],
+   "larg": 1.47,
+   "z0": 1.0,
+   "z1": 1.06,
+   "base": 1,
+   "gama": 0.8,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ],
+   "margem": [
+    0,
+    0.12,
+    0,
+    0
+   ],
+   "corte": 110,
+   "fonte": [
+    0.255,
+    0.348,
+    0.315,
+    0.49
+   ],
+   "halo": 1,
+   "em": "S10:conta-0.5",
+   "rumo": "direita"
   },
   "S11": {
    "tipo": "paisagem",
@@ -929,9 +1313,45 @@
    ],
    "base": 1,
    "gama": 1.3,
-   "prof": 1.4
+   "prof": 1.4,
+   "rumo": "sobe"
   },
   "S12": {
+   "tipo": "janela",
+   "obra": "E42-fragata",
+   "ponto": [
+    0.236,
+    0.425
+   ],
+   "larg": 1.45,
+   "z0": 1.06,
+   "z1": 1.0,
+   "base": 1,
+   "gama": 0.85,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ],
+   "margem": [
+    0,
+    0.3,
+    0,
+    0
+   ],
+   "fonte": [
+    0.22599999999999998,
+    0.415,
+    0.246,
+    0.435
+   ],
+   "halo": 1,
+   "corte": 150,
+   "rumo": "desce",
+   "recuo": 0.3
+  },
+  "S12b": {
    "tipo": "paisagem",
    "obra": "E42-pedra",
    "ponto": [
@@ -1023,7 +1443,6 @@
      0.5641
     ]
    ],
-   "entra": "clarao",
    "raios": 1,
    "base": 1,
    "gama": 1.6,
@@ -1033,7 +1452,10 @@
     172
    ],
    "silhueta": 112,
-   "prof": 1.35
+   "prof": 1.35,
+   "rumo": "sobe",
+   "em": "S12:Nenhuma-0.3"
   }
- }
+ },
+ "montagem": "caminhada"
 }
