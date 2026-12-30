@@ -85,3 +85,7 @@ Teste do FORA na versão 11 (dono, 27/12 12:56): FORA 30 inteiro em quebra-cabe�
 - HISTÓRIAS 4: o canto do galo exige crédito na postagem (já nas legendas).
 - Diferenças antigas entre redes, só no ORANDO: Instagram sem o 4 e o 5; TikTok sem o 4.
 - Ideia (25/12, sem decisão do dono): o cartão final ocupa cerca de 7 s de tela preta em todo Short; encurtar pode ajudar a conclusão. Mexe na cauda travada de `vnc_endings`.
+
+
+## Movido de docs/01 em 30/12/2026
+O que ainda pesa: desenhar os quadros (4 a 5 min; só cai dividindo entre máquinas, não feito) e refazer vídeo por defeito visto só no fim (ordem nova em docs/09). O Commons ainda recusa alguns termos: a busca avisa quais.
