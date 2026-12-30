@@ -28,11 +28,11 @@ def plano_capa(plano, cfg):
     elif mo == "pintura": fs = [por({**ft[0], "e": "foto"}, 8, 362, 1064, 0, 5)]
     elif mo == "dossie": fs = [por({**ft[0], "e": "foto"}, 190, y0 + n * dy + 60, 700, 2.2, 5)]; x = {"capa_pasta": y0 + n * dy - 40}
     else:
-        b = y0 + n * dy; fs = [por(f, *p) for f, p in zip(ft, ((40, b + 20, 500, -3, 5), (545, b + 50, 490, 2.6, 6), (300, b + 330, 500, -1, 7)))]
+        b = y0 + n * dy; fs = [por(f, *p) for f, p in zip(ft, ((40, b + 20, 500, -3, 5), (545, b + 50, 490, 2.6, 6), (530, b + 345, 470, -1, 7)))]
     if mo == "pintura": y0, dy = (1090, 150) if n < 3 else (985, 142)
     el = [{"e": "etiqueta", "texto": q["kicker"], "x": 86, "y": 335, "em": 0, "rot": -1.2, "z": 90}, *fs]
     if mo == "mesa": pass
-    else: dxs = {"julgamento": (0, 0, 0), "quebracabeca": (-30, 30, 0), "mural": (-32, -20, 32), "pintura": (-32, -20, 32), "dossie": (0, 0, 0)}[mo]
+    else: dxs = {"julgamento": (0, 0, 0), "quebracabeca": (-15, 15, 0), "mural": (-15, 0, 15), "pintura": (-15, 0, 15), "dossie": (0, 0, 0)}[mo]
     for i, t in enumerate(q["big"]): el.append({"e": "tira", "id": f"c{i}", "texto": t, "y": y0 + i * dy, "dx": dxs[i % len(dxs)], "rot": (-2.2, 1.6, -1.2)[i % 3], "fs": 124, "em": 0, "z": 60 + i, **({"cor": "laranja"} if i == n - 1 else {})})
-    y = 1450 if topo else min(1466, y0 + n * dy + 40); lx = 430 if mo in ("dossie", "mural") else 150; el.append({"e": "etiqueta", "texto": q["tagline"], "x": lx if mo != "dossie" else 90, "y": y, "em": 0, "rot": .8, "z": 91}); el.append({"e": "etiqueta", "texto": cfg["reference"], "x": lx if mo != "dossie" else 90, "y": y + 88, "em": 0, "rot": -.6, "z": 92})
+    y = 1450 if topo else min(1466, y0 + n * dy + 40); lx = 56 if mo == "mural" else 90 if mo == "dossie" else 150; el.append({"e": "etiqueta", "texto": q["tagline"], "x": lx, "y": y, "em": 0, "rot": .8, "z": 91}); el.append({"e": "etiqueta", "texto": cfg["reference"], "x": lx, "y": y + 88, "em": 0, "rot": -.6, "z": 92})
     return {**x, "motor": plano["motor"], "paleta": plano.get("paleta", "papel"), "obras": plano["obras"], "estacoes": {"A": [0, 0]}, "cenas": {"S01": {"estacao": "A", "camera": {"zoom": [1, 1], "giro": 0}, "elementos": el}}}

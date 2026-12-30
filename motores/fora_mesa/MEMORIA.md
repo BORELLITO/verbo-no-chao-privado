@@ -54,3 +54,4 @@
 - Lição de 29/12 (auditoria): o topo limpo foi testado só na `pintura` e quebrou a `mural`. Mudança no motor se vê em prévia nas SEIS montagens antes de pedir o ok do dono. Falta ver `quebracabeca` e `dossie` com o topo novo.
 - v15 (2026-12-30): Capas: seis composicoes (dono, 30/12/2026)
 - v16 (2026-12-30): Capas: margens (teste)
+- v17 (2026-12-30): Capas: seis composicoes, dentro da area segura (dono, 30/12/2026)

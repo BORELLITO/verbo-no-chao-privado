@@ -1,4 +1,4 @@
-"""Ensaio: capas de varios episodios na composicao da montagem sorteada, no log (VNC_PLACASB64). Nao grava capa oficial."""
+"""Capas de varios episodios de uma vez, na composicao da montagem: tamanho final em /tmp/capas e folha no log (VNC_PLACASB64)."""
 import json, sys, time
 from pathlib import Path
 from PIL import Image
@@ -18,6 +18,6 @@ for i, ep in enumerate(eps):
                     try: fetch(p["obras"][o]["url"], f); break
                     except Exception as e: print("espera", o, str(e)[:80]); f.unlink(missing_ok=True); time.sleep(20 * (n + 1))
             return f
-        im, e = N.capa(p, ler(f"episodes/{ep}.json"), obra); print("CAPA_LAB", ep, mp[ep], e or "OK", flush=True); im.save(f"/tmp/obras/capa_{ep}.png"); S.paste(im.convert("RGB").resize((266, 473), Image.LANCZOS), (i % 8 * 270, i // 8 * 480))
+        im, e = N.capa(p, ler(f"episodes/{ep}.json"), obra); print("CAPA_LAB", ep, mp[ep], e or "OK", flush=True); Path("/tmp/capas").mkdir(exist_ok=True); im.convert("RGB").save(f"/tmp/capas/{ep}.jpg", "JPEG", quality=95, subsampling=0); S.paste(im.convert("RGB").resize((266, 473), Image.LANCZOS), (i % 8 * 270, i // 8 * 480))
     except BaseException as e: print("CAPA_LAB", ep, mp[ep], "FALHOU", repr(e)[:300], flush=True)
 emitir(S, int(sys.argv[1]))
