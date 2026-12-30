@@ -45,7 +45,7 @@ def preparar(plano, obra_path, d):
     A.jpg(d / "mesa.jpg", (np.array(cor["mesa"][::-1]) + n[..., None]).clip(0, 255).astype(np.uint8))
     mt = plano.get("montagem", "mesa"); plano["cor_mesa"] = ",".join(map(str, cor["mesa"]))
     if mt in ("julgamento", "quebracabeca"): A.jpg(d / "mesa2.jpg", (np.array(segunda_cor(plano.get("paleta", "papel"))[::-1]) + n[..., None]).clip(0, 255).astype(np.uint8))
-    if mt == "dossie": A.jpg(d / "kraft.jpg", (np.array((104, 146, 184)) + A.ruido(1010, 1000, ((200, 5), (30, 4), (3, 4), (1, 4)), r)[..., None]).clip(0, 255).astype(np.uint8)); papel(d / "folha.png", 1000, 1010, r, 4, (226, 240, 246))
+    if mt == "dossie" or plano.get("capa_pasta"): A.jpg(d / "kraft.jpg", (np.array((104, 146, 184)) + A.ruido(1010, 1000, ((200, 5), (30, 4), (3, 4), (1, 4)), r)[..., None]).clip(0, 255).astype(np.uint8)); papel(d / "folha.png", 1000, 1010, r, 4, (226, 240, 246))
     feitas = {}
     for s, c in plano["cenas"].items():
         for i, e in enumerate(c.get("elementos", [])):

@@ -1,6 +1,7 @@
 """Troca do video do estoque pela versao refeita, depois do ok do dono (29/12/2026). So registra; quem envia sao o vnc-media e a etapa guardar.
   python tools/vnc_trocar.py registrar <EP> <run do vnc-arte> <pasta com video.mp4, capa.jpg, legenda.srt> "<frase e hora do ok>"
   python tools/vnc_trocar.py ids <EP> <public_id do video> <public_id da capa>
+  python tools/vnc_trocar.py capa <EP> <public_id novo> "<frase e hora do ok>"      so a capa
 Plano e som novos vem de prototipos/melhoria_estoque/. O plano antigo fica em prototipos/melhoria_estoque/originais/ e os ids antigos no historico: a volta e sempre possivel."""
 import datetime, json, shutil, sys
 from pathlib import Path
@@ -34,8 +35,24 @@ def ids(ep, video, capa, root=R):
     json.loads(s); f.write_text(s, encoding="utf8"); print("IDS_OK", ep, video, capa)
 
 
+
+def capa(ep, nova, frase, root=R):
+    """So a capa mudou: grava o id novo e guarda o antigo no historico. O video continua o mesmo."""
+    from tools import vnc_linha as L
+    f = root / "publicacao/midia_v1.json"; s = f.read_text(encoding="utf8"); velha = json.loads(s)["capas"].get(ep)
+    if not velha or "-capa-" not in nova or nova.rsplit("-capa-", 1)[0] != velha.rsplit("-capa-", 1)[0]: raise SystemExit(f"{ep}: id de capa fora do esperado ({velha} -> {nova})")
+    if nova == velha: print("CAPA_IGUAL", ep); return
+    s = s.replace(f'"{ep}": "{velha}"', f'"{ep}": "{nova}"', 1); json.loads(s); f.write_text(s, encoding="utf8"); g = root / f"data/linha/{ep}.json"
+    if g.exists():
+        d = ler(g); q = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"); d["historico"] = ((d.get("historico") or []) + [{"estado": d.get("estado"), "run_id": d.get("run_id"), "quando": q, "motivos": [f"so a capa trocada ({frase}). Volta: {velha}"]}])[-10:]
+        if d.get("impressao"): d["impressao"]["capa"] = L.impressao(ep, root)["capa"]
+        gravar(g, d)
+    print("CAPA_OK", ep, nova, "| volta:", velha)
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[:1] == ["registrar"] and len(a) == 5: registrar(*a[1:])
     elif a[:1] == ["ids"] and len(a) == 4: ids(*a[1:])
+    elif a[:1] == ["capa"] and len(a) == 4: capa(*a[1:])
     else: sys.exit(__doc__)
