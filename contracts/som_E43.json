@@ -1,0 +1,174 @@
+{
+ "episodio": "E43",
+ "quadro": "HDB",
+ "ideia": "Sai do pânico de quem está preso entre um exército e o mar e chega à confiança de quem atravessou.",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": "o exército atrás e o mar na frente: não há saída logo na primeira frase"
+  },
+  "S02": {
+   "funcao": "firme",
+   "porque": "a libertação do Egito ainda é recente e o povo anda de cabeça erguida"
+  },
+  "S03": {
+   "funcao": "aperto",
+   "porque": "os carros do faraó voltam: a música fecha o cerco"
+  },
+  "S04": {
+   "funcao": "pulso",
+   "porque": "o povo vê a poeira chegando e o coração acelera"
+  },
+  "S05": {
+   "funcao": "descida",
+   "porque": "a queixa puxa todos para trás, de volta à escravidão"
+  },
+  "S06": {
+   "funcao": "firme",
+   "porque": "não tenham medo: Moisés fala sem gritar"
+  },
+  "S07": {
+   "funcao": "quieto",
+   "porque": "a nuvem entra no meio e separa os dois acampamentos"
+  },
+  "S08": {
+   "funcao": "pulso",
+   "porque": "o vento sopra a noite inteira e a mão continua estendida"
+  },
+  "S09": {
+   "funcao": "vitoria",
+   "porque": "o mar se abre e há chão seco: é o ponto mais alto"
+  },
+  "S10": {
+   "funcao": "aperto",
+   "porque": "as águas voltam sobre o exército, sem festa pela morte de ninguém"
+  },
+  "S11": {
+   "funcao": "calor",
+   "porque": "do outro lado, o povo confia: a música descansa"
+  },
+  "S12": {
+   "funcao": "volta",
+   "porque": "o tema da abertura volta em paz, na margem segura"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 1601329716,
+  "conjunto": "deserto",
+  "tom": "G",
+  "passo_s": 0.338,
+  "desenho": [
+   0,
+   1,
+   2,
+   1,
+   3,
+   1,
+   2,
+   1
+  ],
+  "motivo": [
+   2,
+   5,
+   4,
+   3,
+   1
+  ],
+  "ritmo": [
+   2,
+   1,
+   2
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "i",
+    "VII"
+   ],
+   "S03": [
+    "i",
+    "bII",
+    "V"
+   ],
+   "S04": [
+    "i"
+   ],
+   "S05": [
+    "i"
+   ],
+   "S06": [
+    "i",
+    "iv"
+   ],
+   "S07": [
+    "i"
+   ],
+   "S08": [
+    "i"
+   ],
+   "S09": [
+    "VI",
+    "VII",
+    "i"
+   ],
+   "S10": [
+    "VI",
+    "V"
+   ],
+   "S11": [
+    "VI",
+    "VII"
+   ],
+   "S12": [
+    "i"
+   ]
+  },
+  "tambor": [
+   3,
+   6,
+   7,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1530,
+   1105
+  ],
+  "tira": [
+   2384,
+   2996,
+   2380
+  ],
+  "caneta": [
+   2376
+  ],
+  "ar": [
+   1474,
+   1490
+  ],
+  "sopro": [
+   2604,
+   2632
+  ]
+ },
+ "extras": [],
+ "ambientes": [
+  {
+   "id": 1267,
+   "de": "S08",
+   "ate": "S08",
+   "nivel": -36
+  },
+  {
+   "id": 1200,
+   "de": "S10",
+   "ate": "S10",
+   "nivel": -35
+  }
+ ],
+ "assinatura": "e14d6ba579f90a41"
+}
