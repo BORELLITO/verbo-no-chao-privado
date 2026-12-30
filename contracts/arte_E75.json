@@ -174,37 +174,6 @@
     0.75
    ]
   },
-  "E75-dorme": {
-   "fonte": "Wikimedia Commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christian_Krohg_-_Mother_and_Child_-_NG.M.01033_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg?width=3000",
-   "titulo": "Mãe e filho",
-   "autor": "Christian Krohg",
-   "lic": "Public domain",
-   "caixa": [
-    0.01,
-    0.01,
-    0.99,
-    0.99
-   ],
-   "luz": [
-    1.25,
-    0,
-    1.05
-   ]
-  },
-  "E75-outra": {
-   "fonte": "Wikimedia Commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Matthias_Stomer_-_The_Judgment_of_Solomon.jpg?width=3000",
-   "titulo": "O julgamento de Salomão",
-   "autor": "Matthias Stom",
-   "lic": "Public domain",
-   "caixa": [
-    0.28,
-    0.02,
-    0.8,
-    0.72
-   ]
-  },
   "E75-ordem": {
    "fonte": "Wikimedia Commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes_Wraghe_%28I%29_-_The_Judgement_of_Solomon.jpg?width=3000",
@@ -215,7 +184,7 @@
     0.44,
     0.01,
     0.95,
-    0.6
+    0.5
    ]
   },
   "E75-pede": {
@@ -241,7 +210,7 @@
     0.8,
     0.03,
     0.995,
-    0.55
+    0.47
    ]
   },
   "E75-mae": {
@@ -277,17 +246,48 @@
    "autor": "Kristian Zahrtmann",
    "lic": "Public domain"
   },
-  "E75-duas": {
+  "E75-janela": {
    "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Neapolitan_women_playing_with_baby_at_the_sea_coast_%281848%29%2C_by_Frederik_Ludvig_Storch.jpg",
-   "titulo": "Mulheres napolitanas com um bebê à beira-mar (1848)",
-   "autor": "Frederik Storch",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bartolom%C3%A9_Esteban_Murillo%2C_Two_Women_at_a_Window%2C_c._1655-1660%2C_NGA_1185.jpg?width=3000",
+   "titulo": "Duas mulheres à janela (c. 1655-1660)",
+   "autor": "Bartolomé Esteban Murillo",
+   "lic": "CC0",
+   "caixa": [
+    0.12,
+    0.12,
+    0.98,
+    0.97
+   ]
+  },
+  "E75-vela": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Slapende_jonge_vrouw_naast_een_kaars%2C_RP-P-OB-32.961.jpg?width=3000",
+   "titulo": "Jovem dormindo ao lado de uma vela (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.13,
+    0.14,
+    0.87,
+    0.79
+   ],
+   "luz": [
+    0.75,
+    0.03,
+    0.72
+   ]
+  },
+  "E75-abraco": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Bertling_Junge_R%C3%B6merin_mit_Kind_1877.jpg?width=3000",
+   "titulo": "Jovem romana com o filho (1877)",
+   "autor": "Carl Bertling",
    "lic": "Public domain",
    "caixa": [
     0.02,
-    0.12,
+    0.03,
     0.98,
-    0.86
+    0.575
    ]
   },
   "E75-gelder": {
@@ -492,17 +492,17 @@
   },
   "S03": {
    "tipo": "passeio",
-   "obra": "E75-duas",
+   "obra": "E75-janela",
    "pontos": [
     [
-     0.56,
-     0.34,
-     1.5
+     0.5,
+     0.4,
+     1.0
     ],
     [
      0.5,
-     0.38,
-     1.12
+     0.5,
+     1.35
     ]
    ]
   },
@@ -541,33 +541,33 @@
   },
   "S05": {
    "tipo": "passeio",
-   "obra": "E75-dorme",
+   "obra": "E75-vela",
    "pontos": [
     [
-     0.44,
-     0.42,
-     1.5
+     0.45,
+     0.55,
+     1.0
     ],
     [
-     0.56,
-     0.52,
-     1.1
+     0.5,
+     0.6,
+     1.5
     ]
    ]
   },
   "S06": {
    "tipo": "passeio",
-   "obra": "E75-outra",
+   "obra": "E75-abraco",
    "pontos": [
     [
      0.48,
-     0.33,
-     1.35
+     0.45,
+     1.0
     ],
     [
-     0.66,
-     0.31,
-     1.5
+     0.5,
+     0.36,
+     1.35
     ]
    ]
   },
