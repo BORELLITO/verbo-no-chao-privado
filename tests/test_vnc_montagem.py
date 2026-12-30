@@ -149,6 +149,22 @@ class HistoriasDesenho(G.Fumaca):
         with mock.patch.multiple("motores.nucleo.arte", mascara=G._mascara, _isnet_na_regiao=lambda *a: None), mock.patch("motores.historias_pintura.preparo._rede", G._rede): pg = N.Pagina(d, N.montar(self.simples("profundidade"), lambda i: f, d), tp)
         try: c = tp["cenas"][3]; a = np.asarray(Image.open(io.BytesIO(pg.foto((c["ini"] + c["fim"]) / 2))).convert("RGB"), dtype=float)[500:900, 400:700]; self.assertGreater((a[..., 0] - a[..., 2]).mean() / a[..., 0].mean(), .4)
         finally: pg.fim()
+    def test_profundidade_pinta_ate_o_fim_e_a_figura_sai_inteira(self):   # dono, 30/12 15:43: preto embaixo desperdica a tela; recorte com degrau reprovado
+        import io, tempfile
+        from pathlib import Path
+        from unittest import mock
+        import numpy as np
+        from PIL import Image
+        from motores.historias_pintura import preparo as PR
+        from motores.nucleo import render as N
+        from tools.vnc_motor_previa import tempos
+        tp = tempos("E52"); f = self.t / "clara.jpg"; Image.fromarray(np.full((1300, 1500, 3), 190, "uint8")).save(f); d = Path(tempfile.mkdtemp())
+        with mock.patch.multiple("motores.nucleo.arte", mascara=G._mascara, _isnet_na_regiao=lambda *a: None), mock.patch("motores.historias_pintura.preparo._rede", G._rede): pg = N.Pagina(d, N.montar(self.simples("profundidade"), lambda i: f, d), tp)
+        try: c = tp["cenas"][3]; a = np.asarray(Image.open(io.BytesIO(pg.foto((c["ini"] + c["fim"]) / 2))).convert("L"), dtype=float); self.assertGreater(a[1420:1560].mean(), 45); self.assertLess(a[1420:1560].mean(), a[500:900].mean() * .8)
+        finally: pg.fim()
+        q = np.zeros((800, 600), np.float32); q[200:600, 200:400] = 1   # recorte quadrado: a borda da vez de sair tem de ser macia
+        with mock.patch("motores.nucleo.arte.mascara", lambda im, *a, **k: q), mock.patch("motores.historias_pintura.preparo._rede", G._rede): v = PR.profundidade(np.full((800, 600, 3), 120, np.uint8))[..., 1].astype(float)
+        self.assertLess(np.abs(np.diff(v, axis=1)).max(), 25)
     def test_galeria_parede_nao_vaza_na_legenda(self):   # regressao de 26/12: parede larga demais cobria o escuro da legenda nos ultimos quadros
         import io, tempfile
         from pathlib import Path

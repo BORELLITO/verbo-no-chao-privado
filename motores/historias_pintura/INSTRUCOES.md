@@ -54,3 +54,11 @@ Nada de faixa ou mancha escura no alto para a logo aparecer. Conferido em 29/12:
 
 ## Capa por montagem (dono, 30/12/2026)
 A capa segue `montagem`: dentro (original), galeria (moldura na parede), teatro (cortina), retabulo (arco dourado), mergulho (círculo de luz com a figura saindo dele), profundidade (título à esquerda com filete). `capa_motor.modelo` força outra só com motivo escrito. O nome se ajusta à largura.
+
+## Pintura até o fim da tela (dono, 30/12/2026 15:43 e 17:19, APROVADO no HISTÓRIAS 16)
+O dono: "Esse fade preto em baixo, não perde muito espaço aproveitado?". Antes a pintura parava em 69% da altura e 31% da tela ficava preta. Na `profundidade` ela agora cobre os 1920 px, com um escurecido leve no rodapé só para a legenda ler. A legenda não muda de lugar.
+Ao escrever o plano, com mais pintura à mostra:
+- rosto acima de y 1090 (57% da altura): a legenda fica entre 1165 e 1310. Subir com `caixa` (cortar o alto da pintura) ou com zoom;
+- conferir a metade de baixo: pé, bebê sem roupa e decote que antes o preto escondia. Reenquadrar ou trocar a pintura;
+- figura que sai inteira: preferir pessoa inteiriça na frente. Conferir cada troca de cena em quadros seguidos, não só o meio da cena (recorte com degrau foi reprovado pelo dono).
+As outras montagens ainda usam a altura antiga: levar o formato para elas só com teste e ok do dono.

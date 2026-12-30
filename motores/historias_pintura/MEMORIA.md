@@ -49,3 +49,4 @@
 - v14 (2026-12-30): Capa: nome cabe na largura; letra medida depois de carregar (teste)
 - v15 (2026-12-30): Profundidade: so gravura sem cor ganha sepia; luz da troca mais leve (teste)
 - v16 (2026-12-30): Capa do mosaico aposentado usa a original (teste)
+- v17 (2026-12-30): Profundidade: pintura ate o fim da tela e figura sai inteira com borda macia (aprovado 30/12 17:19)

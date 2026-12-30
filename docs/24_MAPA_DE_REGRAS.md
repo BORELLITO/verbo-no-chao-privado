@@ -60,6 +60,7 @@
 | Lições aprendidas | `motores/fora_mesa/MEMORIA.md` | `motores/dores_luz/MEMORIA.md` | `motores/historias_pintura/MEMORIA.md` |
 
 **Aposentada (dono, 30/12/2026 08:33):** mosaico, em HISTÓRIAS DA BÍBLIA. Não sortear nem usar; substituta em teste, só entra com o ok dele. Substituta: PROFUNDIDADE, aprovada em 30/12/2026 10:42. A capa segue a montagem (mesma data).
+**Pintura até o fim da tela (dono, 30/12/2026 15:43 e 17:19):** sem bloco preto embaixo e sem recorte com degrau na troca de cena. Aprovada na Profundidade (HISTÓRIAS 16). Trava: `tests/test_vnc_montagem.py`. Fonte: docs/05.
 
 ## 5. Regras de vídeo (valem para os três)
 | Nº | Regra | Desde | Trava | Fonte |
