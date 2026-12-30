@@ -48,5 +48,5 @@ def montar(root=R):
 
 
 if __name__ == "__main__":
-    d = montar(); (R / SAIDA).write_text(json.dumps({"pedido": "dono, 29/12/2026 22:37", **d}, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
+    d = montar(); v = json.loads((R / SAIDA).read_text(encoding="utf8")) if (R / SAIDA).exists() else {}; (R / SAIDA).write_text(json.dumps({"pedido": "dono, 29/12/2026 22:37", **{k: x for k, x in v.items() if k in ("em_teste", "prontos")}, **d}, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
     for q, v in d.items(): print(q, "|", " ".join(f"{x['numero']}={x['montagem']}" for x in v["sorteados"].values()), "| depois:", " ".join(v["ja_sorteados"].values()))
