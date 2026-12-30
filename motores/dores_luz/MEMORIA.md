@@ -61,3 +61,4 @@
 - DORES 21 refeito (30/12, esperando o dono): na `caminhada`, `sobe` para um crucificado mostra o quadril na passagem; usar rumo lateral.
 - v17 (2026-12-30): Capas por montagem (teste)
 - v18 (2026-12-30): Capa: letra medida depois de carregar; deslocar figura (teste)
+- v19 (2026-12-30): Cena a cena: pintura ate o fim da tela, crescendo em volta da luz; TESTE no DORES 23 (dono, 30/12 19:07)
