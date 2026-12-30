@@ -11,7 +11,7 @@
   "objeto_simbolo": "a cadeira de quem não dorme: a mesma mulher, de costas, vê a lua virar manhã",
   "abertura": "de costas, acordada diante da lua entre nuvens; em \"tirado\" tudo pisca e surge um ancião acordado ao lado da vela",
   "transicao": "o mundo muda diante dela: piscar na vigília, escuro antes do versículo, clarão quando o dia chega",
-  "virada": "quem velava sozinha diante da lua termina diante de Jesus, com o sol atrás dele"
+  "virada": "quem velava sozinha diante da lua termina diante de Jesus, que olha para ela, com a luz entre os dois"
  },
  "capa": {
   "top": "E45-emaus"
@@ -187,6 +187,13 @@
    "titulo": "Paisagem costeira na luz da manhã (c. 1817)",
    "autor": "Caspar David Friedrich",
    "lic": "Public domain"
+  },
+  "E45-jesus": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Guercino_Christ_et_la_samaritaine.jpg",
+   "titulo": "Cristo e a samaritana junto ao poço (c. 1640)",
+   "autor": "Guercino",
+   "lic": "Public domain"
   }
  },
  "cenas": {
@@ -349,7 +356,7 @@
    "z1": 1.07,
    "base": 1,
    "em": "S03:basta-0.3",
-   "gama": 1.3,
+   "gama": 1.7,
    "caixa": [
     0.01,
     0.01,
@@ -654,12 +661,15 @@
    "tipo": "paisagem",
    "obra": "E45-pombas",
    "ponto": [
-    0.3745,
+    0.5,
     0.3228
    ],
-   "larg": 1.25,
-   "z0": 1.05,
-   "z1": 1.05,
+   "larg": 1.62,
+   "z0": 1.0,
+   "z1": 1.06,
+   "base": 1,
+   "em": "S06:você-0.3",
+   "gama": 1.35,
    "caixa": [
     0.01,
     0.01,
@@ -667,15 +677,11 @@
     0.99
    ],
    "margem": [
-    0.08,
-    0.06,
     0,
+    0.06,
+    0.4,
     0
-   ],
-   "dx": -110,
-   "base": 1,
-   "gama": 1.35,
-   "em": "S06:você-0.3"
+   ]
   },
   "S07": {
    "tipo": "paisagem",
@@ -1073,115 +1079,114 @@
   },
   "S12b": {
    "tipo": "paisagem",
-   "obra": "E45-emaus",
+   "obra": "E45-jesus",
    "ponto": [
-    0.655,
-    0.3487
+    0.5118,
+    0.4505
    ],
-   "larg": 1.95,
+   "larg": 1.42,
    "z0": 1.0,
    "z1": 1.05,
+   "base": 1,
+   "em": "S12:hoje-0.6",
+   "entra": "clarao",
    "caixa": [
+    0.005,
     0.01,
-    0.01,
-    0.99,
-    0.985
+    0.575,
+    0.92
    ],
    "margem": [
-    0,
-    0,
-    0.14,
+    0.15,
+    0.3,
+    0.6,
     0
    ],
+   "raios": 1,
+   "gama": 1.25,
+   "prof": 1.3,
    "perto": [
     [
-     0.0985,
-     1.0154
+     0.0807,
+     1.0
     ],
     [
-     0.1164,
-     0.6051
+     0.0907,
+     0.7295
     ],
     [
-     0.1253,
-     0.4205
+     0.1308,
+     0.645
     ],
     [
-     0.2148,
-     0.3692
+     0.1709,
+     0.6112
     ],
     [
-     0.2685,
-     0.2974
+     0.1308,
+     0.5013
     ],
     [
-     0.3312,
-     0.2872
+     0.201,
+     0.5013
     ],
     [
-     0.3759,
-     0.3077
+     0.2311,
+     0.5604
+    ],
+    [
+     0.2411,
+     0.5013
+    ],
+    [
+     0.2762,
+     0.3914
+    ],
+    [
+     0.3213,
+     0.3491
+    ],
+    [
+     0.3815,
+     0.3449
+    ],
+    [
+     0.4216,
+     0.3745
     ],
     [
      0.4386,
-     0.3179
+     0.4505
     ],
     [
-     0.4654,
-     0.4
+     0.4266,
+     0.5013
     ],
     [
-     0.5102,
-     0.4615
+     0.4115,
+     0.5435
     ],
     [
-     0.5639,
-     0.441
+     0.4817,
+     0.5943
     ],
     [
-     0.5729,
-     0.359
+     0.582,
+     0.6872
     ],
     [
-     0.5997,
-     0.2769
+     0.6371,
+     0.7718
     ],
     [
-     0.6534,
-     0.2513
+     0.6421,
+     0.8817
     ],
     [
-     0.7071,
-     0.2769
-    ],
-    [
-     0.7429,
-     0.3487
-    ],
-    [
-     0.8235,
-     0.4205
-    ],
-    [
-     0.8414,
-     0.6051
-    ],
-    [
-     0.7966,
-     1.0154
+     0.602,
+     1.0
     ]
-   ],
-   "entra": "clarao",
-   "raios": 1,
-   "base": 1,
-   "gama": 1.7,
-   "claro": [
-    190,
-    178,
-    172
-   ],
-   "prof": 1.3,
-   "em": "S12:hoje-0.6"
+   ]
   }
  },
  "montagem": "costas",
