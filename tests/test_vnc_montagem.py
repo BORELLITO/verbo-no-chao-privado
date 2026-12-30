@@ -68,7 +68,7 @@ class DoresSorteioERegras(unittest.TestCase):   # dono, 26/12/2026 19:18
     def test_nunca_repete_as_tres_ultimas_e_usa_todas(self):
         h = []
         for n in range(67, 167): m = V.escolher(f"E{n}", hist=h, motor="dores_luz")["nome"]; self.assertNotIn(m, [x for _, x in h[:3]]); h.insert(0, (f"E{n}", m))
-        self.assertEqual(set(self.N), {x for _, x in h}); cat = V.regra(motor=self.MO)["montagens"]; self.assertGreaterEqual(min(sum(x == m for _, x in h) for m in self.N if not cat[m].get("aposentada")), 10)
+        self.assertEqual(set(self.N), {x for _, x in h}); self.assertGreaterEqual(min(sum(x == m for _, x in h) for m in self.N), 10)
     def test_quadros_nao_se_misturam(self):
         self.assertTrue(V.conferir({"episode": "E99", "motor": "dores_luz", "montagem": "mesa"}, [])); self.assertTrue(V.conferir({"episode": "E99", "motor": "fora_mesa", "montagem": "vitral"}, []))
         self.assertTrue(V.conferir({"episode": "E99", "motor": "dores_luz"}, [])); self.assertEqual(V.conferir({"episode": "E61", "motor": "dores_luz"}, []), []); self.assertTrue(V.conferir({"episode": "E99", "motor": "dores_luz", "montagem": "cenas"}, [{"episode": "E61"}]))
