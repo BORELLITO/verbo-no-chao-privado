@@ -24,7 +24,7 @@ def ignorados(p):
     c = CAMPOS.get(p.get("motor")); e = []
     if not c: return e
     def ver(onde, d, ok): e.extend(f"{onde}: campo {k!r} nao e lido pelo motor (erro de digitacao ou parametro sem efeito)" for k in sorted(set(d) - ok))
-    ver("plano", p, c["topo"]); ver("capa_motor", p.get("capa_motor") or {}, c["capa_motor"])
+    ver("plano", p, set(c["topo"]) | {"tela_cheia"}); ver("capa_motor", p.get("capa_motor") or {}, c["capa_motor"])
     for k in ("vitral", "pessoa"):
         if k in c: ver(k, p.get(k) or {}, c[k])
     for k, o in p.get("obras", {}).items(): ver(f"obra {k}", o, c["obra"])
