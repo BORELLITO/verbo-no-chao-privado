@@ -83,16 +83,21 @@
    ]
   },
   "E72-cesto": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_de_Bray_-_Pharaoh%27s_Daughter_with_Her_Attendants_and_Moses_in_the_Reed_Basket_-_with_frame.jpg?width=3000",
-   "titulo": "A filha do faraó e Moisés no cesto",
-   "autor": "Jan de Bray",
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moses_im_Binsenk%C3%B6rbchen_am_Nile_ausgesetzt.JPG?width=3000",
+   "titulo": "Moisés no cesto de juncos (gravura)",
+   "autor": "Bernhard Rode",
    "lic": "Public domain",
    "caixa": [
-    0.11,
-    0.14,
-    0.9,
-    0.87
+    0.07,
+    0.08,
+    0.93,
+    0.9
+   ],
+   "luz": [
+    1.3,
+    0,
+    1.1
    ]
   },
   "E72-deixa": {
@@ -132,16 +137,16 @@
    ]
   },
   "E72-princesa": {
-   "fonte": "Wikimedia Commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans_III_Jordaens_-_Finding_of_Moses.jpg?width=3000",
-   "titulo": "O achado de Moisés",
-   "autor": "Hans Jordaens III",
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_de_Bray_-_Pharaoh%27s_Daughter_with_Her_Attendants_and_Moses_in_the_Reed_Basket_-_with_frame.jpg?width=3000",
+   "titulo": "A filha do faraó e Moisés no cesto",
+   "autor": "Jan de Bray",
    "lic": "Public domain",
    "caixa": [
-    0.008,
-    0.008,
-    0.992,
-    0.992
+    0.11,
+    0.14,
+    0.9,
+    0.87
    ]
   },
   "E72-compaixao": {
@@ -386,7 +391,7 @@
   },
   "S01b": {
    "tipo": "passeio",
-   "obra": "E72-cesto",
+   "obra": "E72-princesa",
    "pontos": [
     [
      0.48,
