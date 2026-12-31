@@ -1,6 +1,6 @@
 #palco{background:#07070c}.cena{inset:0;overflow:hidden}
 .som{inset:0;background:linear-gradient(#0a0a10 0,#0a0a1000 18%,#0a0a1000 40%,#08080ec8 63%,#08080ee6 80%)}
-.som.alto{background:linear-gradient(#0a0a1078 0,#0a0a1000 11%,#0a0a1000 46%,#08080e8c 61%,#08080e99 72%,#08080ebf 85%,#08080ee6 100%)}
+.som.alto{background:linear-gradient(#0a0a10 0,#0a0a1000 18%,#0a0a1000 46%,#08080e8c 61%,#08080e99 72%,#08080ebf 85%,#08080ee6 100%)}
 .luz{width:1800px;height:1800px;border-radius:50%;mix-blend-mode:screen}
 #leg{color:#fff;text-shadow:0 3px 26px #000,0 2px 6px #000c}
 
@@ -8,9 +8,8 @@
 .capa .k{font:44px/1 H;letter-spacing:.14em;color:#ffd79a;margin-bottom:26px}.capa .l{font:128px/1.08 H}.capa .u{color:#cdb4ff}.capa .r{font:600 58px/1 L;margin-top:34px}
 .veu{background:#05050a;opacity:0}#cl{opacity:0}
 /* montagens */
-.anda>.cena{mask-image:linear-gradient(90deg,rgba(0,0,0,calc(1 - var(--m,0))) 0,#000 calc(17%*var(--m,0)),#000 calc(100% - 17%*var(--m,0)),rgba(0,0,0,calc(1 - var(--m,0))) 100%),linear-gradient(rgba(0,0,0,calc(1 - var(--m,0))) 0,#000 calc(320px*var(--m,0)),#000 calc(100% - 320px*var(--m,0)),rgba(0,0,0,calc(1 - var(--m,0))) 100%);mask-composite:intersect}.tronco{visibility:hidden}
+.anda>.cena{mask-image:linear-gradient(90deg,rgba(0,0,0,calc(1 - var(--m,0))) 0,#000 calc(17%*var(--m,0)),#000 calc(100% - 17%*var(--m,0)),rgba(0,0,0,calc(1 - var(--m,0))) 100%),linear-gradient(rgba(0,0,0,calc(1 - var(--m,0))) 0,#000 calc(320px*var(--m,0)),#000 1200px,transparent 1500px);mask-composite:intersect}.tronco{visibility:hidden}
 
 /* capas: uma por montagem */
 .troncoc{top:0;height:1920px;background:linear-gradient(90deg,transparent,#040408 34%,#040408 66%,transparent)}.m-caminhada .capa,.m-costas .capa{align-items:flex-start;padding-left:92px}
 .folhac{top:0;width:200px;height:1920px;background:linear-gradient(90deg,#0a0a10,#17161d 55%,#23222b 88%,#0d0d13);box-shadow:26px 0 60px #ffbe6e2e}.folhac i{position:absolute;left:34px;top:360px;width:112px;height:380px;box-shadow:0 0 0 4px #2d2b36,inset 0 0 26px #000}.folhac i+i{top:800px;height:460px}.folhac b{position:absolute;right:-3px;top:0;width:5px;height:1920px;background:linear-gradient(#ffd08a00,#ffd08a 22%,#ffd08a 40%,#ffd08a00 52%)}
-#lgs{display:none}#veu{width:226px;left:427px;top:86px;z-index:203}
