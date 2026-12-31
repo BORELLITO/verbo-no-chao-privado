@@ -30,7 +30,8 @@ def plano_capa(plano, cfg):
     else:
         b = y0 + n * dy; fs = [por(f, *p) for f, p in zip(ft, ((40, b + 20, 500, -3, 5), (545, b + 50, 490, 2.6, 6), (530, b + 405, 470, -1, 7)))]
     if mo == "pintura": y0, dy = (1090, 150) if n < 3 else (985, 142)
-    el = [{"e": "etiqueta", "texto": q["kicker"], "x": 86, "y": 335, "em": 0, "rot": -1.2, "z": 90}, *fs]
+    es = [{a: b for a, b in e.items() if a in ("e", "obra", "forca", "ponto", "caixa")} for c in plano["cenas"].values() for e in c["elementos"] if e["e"] == "estampa"][:1]   # mesa forrada tambem na capa (dono, 30/12/2026 21:33)
+    el = [*es, {"e": "etiqueta", "texto": q["kicker"], "x": 86, "y": 335, "em": 0, "rot": -1.2, "z": 90}, *fs]
     if mo == "mesa": pass
     else: dxs = {"julgamento": (0, 0, 0), "quebracabeca": (-15, 15, 0), "mural": (-15, 0, 15), "pintura": (-15, 0, 15), "dossie": (0, 0, 0)}[mo]
     for i, t in enumerate(q["big"]): el.append({"e": "tira", "id": f"c{i}", "texto": t, "y": y0 + i * dy, "dx": dxs[i % len(dxs)], "rot": (-2.2, 1.6, -1.2)[i % 3], "fs": 124, "em": 0, "z": 60 + i, **({"cor": "laranja"} if i == n - 1 else {})})
