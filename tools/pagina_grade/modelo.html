@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Grade VERBO NO CHÃO</title>
+<meta name="claude:search" content="Grade de postagem do VERBO NO CHÃO, um calendário semanal com a capa, o dia e a hora de cada vídeo de FORA DO CONTEXTO, DORES DA VIDA e HISTÓRIAS DA BÍBLIA. Dá para filtrar por quadro, ver o próximo vídeo e abrir os já postados. Também: agenda, cronograma, calendário editorial.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b100c);--ink:light-dark(#2a1510,#f7ece2);--mut:light-dark(#6f564d,#c4aa9c);--band:#4a1d14;--line:light-dark(#e3d6cd,#432a21);--gold:#f0b43c;
+--fora:light-dark(#b8470c,#ff9a4d);--dores:light-dark(#6a4bb3,#bda4ff);--historias:light-dark(#87600a,#eebf55)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2{font-stretch:80%;font-weight:800;line-height:1.05}a{color:inherit}
+.w{max-width:1240px;margin:auto;padding-inline:16px}
+.fora{--q:var(--fora)}.dores{--q:var(--dores)}.historias{--q:var(--historias)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--band);color:#fff}
+header .w{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 28px;align-items:center;padding-block:24px}
+.t{display:flex;gap:16px;align-items:center}.t img{width:76px;height:76px;flex:none}
+h1{font-size:clamp(30px,6vw,48px)}header p{color:#f1d9cc}
+#prox{display:flex;gap:16px;align-items:center;max-width:460px}
+#prox img{width:104px;border-radius:6px;flex:none;display:block}#prox b{display:block;font-size:20px;line-height:1.2;margin-block:2px 6px}#prox strong{color:var(--gold);font-size:18px}
+@media(max-width:760px){header .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header><div class="w"><div class="t"><img src="c/logo.png" alt=""><div><h1>Grade de postagem</h1><p>Um vídeo por dia, nas 4 redes, até 18 de fevereiro</p></div></div><div id="prox"></div></div></header>
+<style>
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .w{display:flex;gap:8px;overflow-x:auto;padding-block:10px}
+button{flex:none;min-height:44px;padding:0 16px;font:600 16px Archivo,system-ui,sans-serif;color:var(--ink);background:none;border:1px solid var(--line);border-radius:6px;cursor:pointer}
+button[aria-pressed=true]{background:var(--band);border-color:var(--band);color:#fff}
+section{padding-block:28px 4px}h2{font-size:26px;margin-bottom:14px}h2 small{font-size:16px;font-weight:500;font-stretch:100%;color:var(--mut);margin-left:8px;white-space:nowrap}
+.g{display:grid;gap:20px 14px;grid-template-columns:repeat(7,minmax(0,1fr))}
+@media(max-width:1000px){.g{grid-template-columns:repeat(4,minmax(0,1fr))}}@media(max-width:620px){.g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.g img{width:100%;height:auto;aspect-ratio:9/16;display:block;border-radius:6px;background:var(--line)}
+.d{display:flex;justify-content:space-between;align-items:baseline;gap:6px;margin-bottom:6px}.d b{font-size:18px}.d span{font-variant-numeric:tabular-nums}
+.q{color:var(--q);font-weight:700;font-size:14px;line-height:1.25;margin-top:8px}.n{font-weight:600;font-size:15px;line-height:1.3;margin-top:2px}
+.s{font-size:14px;color:var(--mut);margin-top:4px}.s a{display:inline-block;padding:4px 8px 4px 0}
+.hoje img{outline:4px solid var(--gold);outline-offset:2px}.aviso{background:var(--band);color:#fff;margin-top:32px}.aviso p{padding-block:16px;font-size:17px}
+footer{padding-block:32px 48px;color:var(--mut)}
+</style>
+<nav aria-label="Filtrar por quadro"><div class="w" id="f"></div></nav>
+<main id="m"></main>
+<footer class="w"><p>Horários de Brasília. FORA DO CONTEXTO sai entre 11h40 e 13h20, DORES DA VIDA entre 18h10 e 19h50, HISTÓRIAS DA BÍBLIA entre 20h50 e 22h40.</p></footer>
+<script>{
+// [quando, quadro, número, título, links dos postados: YouTube, TikTok, Instagram, Facebook]
+const D=[
+["2026-12-25T17:00", "fora", 15, "VIDA EM ABUNDÂNCIA", ["https://youtube.com/shorts/70qW3hl_WHk", "https://www.tiktok.com/@verbonochao/video/7723323723943660820", "https://www.instagram.com/verbonochao/reel/DhYg9dDM0EL/", "https://www.facebook.com/reel/2246067749315094/"]],
+["2026-12-26T18:24", "dores", 18, "DEUS CUIDA DE VOCÊ", ["https://youtube.com/shorts/t4N29fT1Gdw", "https://www.tiktok.com/@verbonochao/video/7723726723732360454", "https://www.instagram.com/verbonochao/reel/DhbUmlNM9A3/", "https://www.facebook.com/reel/980022641708372/"]],
+["2026-12-27T22:20", "historias", 4, "PEDRO NEGOU JESUS", ["https://youtube.com/shorts/aUB1FKXk91A", "https://www.tiktok.com/@verbonochao/video/7724158556823424257", "https://www.instagram.com/verbonochao/reel/DheTsaDM86z/", "https://www.facebook.com/reel/2684411802064426/"]],
+["2026-12-28T11:53", "fora", 16, "EIS QUE ESTOU À PORTA", ["https://youtube.com/shorts/QP2coN5N6dU", "https://www.tiktok.com/@verbonochao/video/7724367923715820852", "https://www.instagram.com/verbonochao/reel/DhfwpeEMK38/", "https://www.facebook.com/reel/2337417877040140/"]],
+["2026-12-29T19:05", "dores", 19, "DEUS É O NOSSO REFÚGIO", ["https://youtube.com/shorts/5rRWPTBNvfo", "https://www.tiktok.com/@verbonochao/video/7724850599832898837", "https://www.instagram.com/verbonochao/reel/DhjHAPUMsYi/", "https://www.facebook.com/reel/1930715498114689/"]],
+["2026-12-30T21:49", "historias", 5, "DAVI E GOLIAS", ["https://youtube.com/shorts/EuyMVn1tskE", "https://www.tiktok.com/@verbonochao/video/7725274452480642324", "https://www.instagram.com/verbonochao/reel/DhmDG79MR5d/", "https://www.facebook.com/reel/2403823133795533/"]],
+["2026-12-31T12:30", "fora", 17, "RAIZ DE TODO MAL?", ["https://youtube.com/shorts/SrqSnxiewiQ", "https://www.tiktok.com/@verbonochao/video/7725491017746631957", "https://www.instagram.com/verbonochao/reel/DhnjZNfsM8e/", "https://www.facebook.com/reel/1776242037403287/"]],
+["2027-01-01T18:15", "dores", 20, "O SENHOR É O MEU PASTOR"],
+["2027-01-02T22:14", "historias", 6, "A ARCA DE NOÉ"],
+["2027-01-03T11:48", "fora", 18, "“FAZ A TUA PARTE QUE EU TE AJUDO” ESTÁ NA BÍBLIA?"],
+["2027-01-04T18:53", "dores", 21, "SE DEUS É POR NÓS"],
+["2027-01-05T22:40", "historias", 7, "MOISÉS E O MAR"],
+["2027-01-06T12:55", "fora", 19, "“OLHO POR OLHO” É LICENÇA PARA VINGANÇA?"],
+["2027-01-07T19:44", "dores", 22, "NÃO SE PREOCUPE COM O AMANHÃ"],
+["2027-01-08T20:59", "historias", 8, "DANIEL NA COVA DOS LEÕES"],
+["2027-01-09T12:10", "fora", 20, "“A FÉ MOVE MONTANHAS”: E SE NÃO MOVER?"],
+["2027-01-10T18:56", "dores", 23, "DARÁ ORDEM AOS SEUS ANJOS"],
+["2027-01-11T21:22", "historias", 9, "JONAS E O GRANDE PEIXE"],
+["2027-01-12T12:24", "fora", 21, "“EU E A MINHA CASA”: PROMESSA OU ESCOLHA?"],
+["2027-01-13T19:38", "dores", 24, "O SENHOR É A MINHA LUZ"],
+["2027-01-14T22:31", "historias", 10, "O FILHO PRÓDIGO"],
+["2027-01-15T13:01", "fora", 22, "“O AMOR TUDO SUPORTA”: ATÉ A INJUSTIÇA?"],
+["2027-01-16T18:38", "dores", 25, "CONFIA NO SENHOR"],
+["2027-01-17T21:44", "historias", 11, "A RAINHA ESTER"],
+["2027-01-18T12:01", "fora", 23, "O CAMELO E A AGULHA: ERA UMA PORTA?"],
+["2027-01-19T18:17", "dores", 26, "BEM-AVENTURADOS OS QUE CHORAM"],
+["2027-01-20T22:08", "historias", 12, "O BOM SAMARITANO"],
+["2027-01-21T13:14", "fora", 24, "O QUE O HOMEM SEMEAR: É PRAGA PARA OS OUTROS?"],
+["2027-01-22T18:46", "dores", 27, "DEUS AMOU O MUNDO"],
+["2027-01-23T12:20", "fora", 25, "A CARNE É FRACA: É DESCULPA?"],
+["2027-01-24T21:23", "historias", 13, "JESUS ACALMA A TEMPESTADE"],
+["2027-01-25T19:50", "dores", 28, "NADA NOS SEPARARÁ DO AMOR DE DEUS"],
+["2027-01-26T11:40", "fora", 26, "DEUS ESCREVE CERTO POR LINHAS TORTAS?"],
+["2027-01-27T21:37", "historias", 14, "A RESSURREIÇÃO DE LÁZARO"],
+["2027-01-28T12:26", "fora", 27, "DEUS DEU, DEUS TIROU: CALA O LUTO?"],
+["2027-01-29T19:12", "dores", 29, "A MINHA GRAÇA TE BASTA"],
+["2027-01-30T21:20", "historias", 15, "MOISÉS NO CESTO"],
+["2027-01-31T12:14", "fora", 28, "NÃO TOQUEIS NOS UNGIDOS: QUEM SÃO ELES?"],
+["2027-02-01T18:34", "dores", 30, "ELE ENXUGARÁ TODA LÁGRIMA"],
+["2027-02-02T11:44", "fora", 29, "QUEM NÃO VEM PELO AMOR VEM PELA DOR?"],
+["2027-02-03T22:34", "historias", 16, "SALOMÃO E AS DUAS MÃES"],
+["2027-02-04T19:11", "dores", 31, "QUANDO PASSARES PELAS ÁGUAS"],
+["2027-02-05T12:26", "fora", 30, "NEM SÓ DE PÃO VIVE O HOMEM: E DE QUE MAIS?"],
+["2027-02-06T21:18", "historias", 17, "NOEMI E RUTE"],
+["2027-02-07T11:52", "fora", 31, "“ATIRE A PRIMEIRA PEDRA”: E DEPOIS?"],
+["2027-02-08T18:38", "dores", 32, "TENDE BOM ÂNIMO"],
+["2027-02-09T12:53", "fora", 32, "“A QUEM MUITO FOI DADO”: É SÓ PARA RICO?"],
+["2027-02-10T22:04", "historias", 18, "SAULO NO CAMINHO DE DAMASCO"],
+["2027-02-11T18:17", "dores", 33, "EM PAZ ME DEITO"],
+["2027-02-12T12:22", "fora", 33, "“MALDITO O HOMEM QUE CONFIA NO HOMEM”: E OS AMIGOS?"],
+["2027-02-13T21:44", "historias", 19, "CINCO PÃES E DOIS PEIXES"],
+["2027-02-14T19:37", "dores", 34, "NÃO ME ESQUECEREI DE TI"],
+["2027-02-15T13:01", "fora", 34, "“DEUS AJUDA QUEM CEDO MADRUGA”: E QUEM ESTÁ CANSADO?"],
+["2027-02-16T21:15", "historias", 20, "EMAÚS: O ESTRANHO NO CAMINHO"],
+["2027-02-17T18:31", "dores", 35, "FIEL E JUSTO PARA PERDOAR"],
+["2027-02-18T12:24", "fora", 35, "“OS ÚLTIMOS SERÃO OS PRIMEIROS”: É REVANCHE?"]
+];
+const ATE='2027-01-14';
+const Q={fora:'FORA DO CONTEXTO',dores:'DORES DA VIDA',historias:'HISTÓRIAS DA BÍBLIA'},R=['YouTube','TikTok','Instagram','Facebook'];
+const W=['dom','seg','ter','qua','qui','sex','sáb'],M=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'],$=i=>document.getElementById(i);
+const V=D.map(([k,q,n,t,l])=>({k,q,n,t,l,d:new Date(k.slice(0,10)+'T12:00:00'),h:k.slice(11).replace(':','h'),c:`c/${q}-${n}.jpg`}));
+const dia=d=>`${W[d.getDay()]} ${d.getDate()} ${M[d.getMonth()]}`,cur=d=>`${d.getDate()} ${M[d.getMonth()]}`;
+const p=V.find(v=>!v.l);
+$('prox').innerHTML=p?`<img src="${p.c}" alt="Capa: ${p.t}"><div>Próximo<b>${Q[p.q]} ${p.n}: ${p.t}</b><strong>${dia(p.d)}, ${p.h}</strong></div>`:'';
+const card=v=>`<article class="${v.q}${v===p?' hoje':''}"><div class="d"><b>${dia(v.d)}</b><span>${v.h}</span></div><img src="${v.c}" alt="" loading="lazy" width="360" height="640"><p class="q">${Q[v.q]} ${v.n}</p><h3 class="n">${v.t}</h3><p class="s">${v.l?'Postado<br>'+v.l.map((u,i)=>`<a href="${u}">${R[i]}</a>`).join(' '):v.k.slice(0,10)<=ATE?'Pronto e liberado':'Pronto, falta liberar'}</p></article>`;
+let sel='todos';
+const draw=()=>{
+  $('f').innerHTML=[['todos','Todos'],...Object.entries(Q)].map(([k,n])=>`<button id="b-${k}" data-k="${k}" aria-pressed="${k===sel}">${n} (${V.filter(v=>k==='todos'||v.q===k).length})</button>`).join('');
+  const S=new Map();
+  for(const v of V){if(v.l||sel!=='todos'&&v.q!==sel)continue;const i=new Date(v.d);i.setDate(i.getDate()-(i.getDay()+6)%7);const k=+i;S.has(k)||S.set(k,[]);S.get(k).push(v)}
+  let av=false;
+  $('m').innerHTML=[...S].map(([k,l])=>{const a=new Date(k),b=new Date(k);b.setDate(b.getDate()+6);
+    let h='';if(!av&&l.some(v=>v.k.slice(0,10)>ATE)){av=true;h='<div class="aviso"><p class="w">A postagem está liberada até 14 de janeiro. De 15 de janeiro em diante, falta a liberação do Victor.</p></div>'}
+    return h+`<section class="w"><h2>Semana de ${cur(a)} a ${cur(b)}<small>${l.length} ${l.length>1?'vídeos':'vídeo'}</small></h2><div class="g">${l.map(card).join('')}</div></section>`}).join('');
+  const F=V.filter(v=>v.l&&(sel==='todos'||v.q===sel)).reverse();
+  if(F.length)$('m').innerHTML+=`<section class="w"><h2>Já postados<small>${F.length} ${F.length>1?'vídeos':'vídeo'}</small></h2><div class="g">${F.map(card).join('')}</div></section>`};
+$('f').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sel=b.dataset.k;draw();$('b-'+sel).focus()});
+draw();
+}</script></body></html>

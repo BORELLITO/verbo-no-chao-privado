@@ -34,6 +34,12 @@ def liberacao(g):
     return e
 
 
+def fora_da_liberacao(x, g):
+    """Estar na grade nao libera postar: depois de `liberada_ate`, so com liberacao nova do dono (31/12/2026)."""
+    ate = g.get("liberada_ate")
+    return f"POSTAGEM NAO LIBERADA: a liberacao do dono vai ate {ate}; este video e de {x['quando'][:10]}" if ate and x["quando"][:10] > ate else None
+
+
 def textos(ep, root=R):
     t = render_posting(ler(root / f"episodes/{ep}.json"))
     return {"youtube": {"titulo": t["youtube_titulo"], "descricao": t["youtube_descricao"]}, "tiktok": {"descricao": t["tiktok"]},
@@ -72,6 +78,7 @@ def vez(ep, agora, root=R):
     """Falhas de ordem, horario e repeticao."""
     g, post, e = grade(root), feitos(root), []; x = next((i for i in g["itens"] if i["id"] == ep), None)
     if not x: return ["fora da grade"]
+    if (f := fora_da_liberacao(x, g)): e.append(f)
     mesmo = [f"{i['quadro']} {i['numero']}" for i in g["itens"] if i["id"] != ep and i["quando"][:10] == x["quando"][:10]]
     if mesmo: e.append(f"grade com dois videos no mesmo dia (tambem {', '.join(mesmo)}): e 1 por dia")
     if completo(ep, post): return ["ja publicado nas 4 redes: nao repetir"]
@@ -121,6 +128,7 @@ def registrar(ep, rede, estado, link=None, root=R, agora=None):
     if rede not in REDES or estado not in ESTADOS: raise Trava(f"rede {REDES}, estado {ESTADOS}")
     if liberacao(grade(root)): raise Trava("BLOQUEADO: sem liberacao nao existe postagem para registrar")
     if not any(x["id"] == ep for x in grade(root)["itens"]): raise Trava("fora da grade: so entra com liberacao nova do dono, e antes na grade")
+    if (f := fora_da_liberacao(next(x for x in grade(root)["itens"] if x["id"] == ep), grade(root))): raise Trava(f"BLOQUEADO: {f}")
     if estado == "publicado" and not str(link or "").startswith("https://"): raise Trava("publicado exige o link conferido")
     d = feitos(root); d.setdefault(ep, {})
     if d[ep].get(rede, {}).get("estado") == "publicado" and d[ep][rede].get("link") != link: raise Trava("ja publicado com outro link: possivel duplicidade, conferir o perfil")

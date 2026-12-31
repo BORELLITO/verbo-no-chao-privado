@@ -6,7 +6,7 @@
 | Motores (3) | prontos, aprovados, selos em dia; suíte de testes no main |
 | Último postado | FORA 17 (RAIZ DE TODO MAL?), 31/12 às 12:33, nas 4 redes; links em `data/postagens.json` |
 | Próximo a postar | DORES 20 (O SENHOR É O MEU PASTOR), 01/01 às 18:15, versão nova já no Drive e hospedada; grade: `python tools/vnc_producao.py grade` |
-| Estoque | 49 vídeos aprovados, no Drive ESTOQUE e hospedados: 14 da grade liberada (01/01 a 14/01) e 35 fora dela (FORA 22 a 35, DORES 25 a 35, HISTÓRIAS 11 a 20), que só entram com liberação nova |
+| Estoque | 49 vídeos aprovados, no Drive ESTOQUE e hospedados: TODOS na grade (31/12 12:42): 14 com postagem liberada (01/01 a 14/01) e 35 marcados de 15/01 a 18/02 (FORA 22 a 35, DORES 25 a 35, HISTÓRIAS 11 a 20), travados até a liberação dele (`liberada_ate`) |
 | Em produção | nada em aberto. **Tela cheia concluída em 31/12:** os 50 não postados (DORES 20 a 35, FORA 17 a 35, HISTÓRIAS 6 a 20) estão na versão nova, aprovados pelo dono (31/12 05:28 e 09:17), no Drive ESTOQUE e na hospedagem, conferidos arquivo por arquivo. Exclusão das cópias antigas da hospedagem pedida por ele às 09:17: lista em `publicacao/hospedagem_antigos_20261231.json`; sim dele em 31/12 11:34, FEITA às 11:36: 82 vídeos e 127 capas apagados; os 50 novos conferidos. Auditoria dos 50 (31/12 11:09): sem erro; ressalva FORA 17 a 30 todos na montagem mesa: `docs/arquivo/AUDITORIA_ESTOQUE_20261231.md` |
 | Marca | logo nova (30/12 20:39, `marca/v6`) nos 50 do estoque, nas capas, no motor e nas 4 redes |
 | Postagem | LIBERADA pelo dono (25/12 16:05) só para a grade, pelo Chrome dele: docs/23. API da Meta fora de uso |
@@ -36,7 +36,7 @@ Base comum: `motores/nucleo` v14. Código, instruções e memória: `motores/`. 
 1. RESOLVIDO em 29/12 09:24: os três repetidos do YouTube no visual antigo (FORA 15 `ruuUocHa7fg`, DORES 18 `OC82qmJN9RI`, FORA 16 `BNTlD2Hvz-o`; enviados em 23/12, 0 visualizações) foram EXCLUÍDOS para sempre, com confirmação do dono às 09:21. Conferido na lista de Shorts: ficou só a versão nova de cada um, pública. Causa de terem aparecido públicos em 28/12: não verificada.
 2. Voz de HISTÓRIAS do 21 em diante (até a 20 já autorizadas).
 3. Colar docs/17 nas instruções do projeto no claude.ai (o texto de lá é o de 26/12). FEITO em 29/12 (ok do dono às 10:44): entrou o ADENDO DE 29/12 no fim das instruções, sem tirar nada (texto em docs/24, seção 11).
-4. O que postar depois de 14/01.
+4. Liberar a postagem de 15/01 a 18/02 (a grade já está montada, docs/14; faltam a liberação e as tarefas agendadas).
 5. Só anotado, porque muda imagem ou som: cor do vídeo sem etiqueta (BT.601; o celular pode mostrar os escuros um pouco diferentes); som em mono; cartão final com cerca de 7 s.
 
 ## 5. Auditoria e velocidade (28/12 20:56, pedido do dono)

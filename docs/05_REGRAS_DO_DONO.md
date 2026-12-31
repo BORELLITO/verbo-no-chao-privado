@@ -3,6 +3,7 @@
 - Produção sem desvio: um vídeo por vez até o fim.
 - Postagem LIBERADA pelo dono em 25/12/2026 16:05, 1 vídeo por dia da grade, nas 4 redes, pelo Chrome dele no PC BORELLI. Vídeo fora da grade continua exigindo liberação.
 - Grade: 1 vídeo por dia nas 4 redes, quadros alternados, HISTÓRIAS DA BÍBLIA incluída, 25/12 a 14/01, horários sorteados (dono, 25/12 15:39; docs/14 e docs/23; substitui os 3 por dia de 24/12). Nada fica agendado dentro das redes: o agente posta na hora, nas 4 redes, e o dono não posta nada (dono, 24/12 18:46 e 18:51). ORANDO fora da grade.
+- Grade estendida (dono, 31/12 12:42): todo o estoque entrou, 15/01 a 18/02, em docs/14. Postagem liberada só até 14/01.
 - Episódio novo de DORES/FORA: só quando o dono pedir.
 
 # REGRAS PERMANENTES DO DONO (revisão de 27/12/2026)

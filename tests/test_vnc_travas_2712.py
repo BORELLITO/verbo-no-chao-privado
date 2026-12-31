@@ -75,7 +75,7 @@ class Travas2712(unittest.TestCase):
         ag = dt.datetime.fromisoformat(g[n]["quando"]); self.assertNotIn("mesmo dia", " ".join(V.vez(g[n]["id"], ag, r)))
         self.muda(r / "data/grade_atual.json", lambda d: d["itens"][n + 1].update(quando=d["itens"][n]["quando"][:10] + "T11:00:00-03:00"))
         self.assertIn("mesmo dia", " ".join(V.vez(g[n]["id"], ag, r)))
-        with self.assertRaisesRegex(V.Trava, "fora da grade"): V.registrar("E72", "youtube", "publicado", "https://x", root=r)
+        with self.assertRaisesRegex(V.Trava, "fora da grade"): V.registrar("E99", "youtube", "publicado", "https://x", root=r)
 
     def test_posta_so_o_que_foi_aprovado(self):
         r = self.raiz("data", "episodes", "publicacao", "contracts", "assets/voice"); self.assertEqual([x for x in V.conteudo("E39", r)], [])

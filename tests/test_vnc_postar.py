@@ -26,6 +26,10 @@ class Postar(unittest.TestCase):
         for x in self.I: self.assertEqual(P.conteudo(x["id"], self.r), [], x)
     def test_legenda_sem_convite_nao_passa(self):
         ep = self.I[1]["id"]; f = self.r / f"episodes/{ep}.json"; c = json.loads(f.read_text()); c["posting"].pop("convite_redes"); P.gravar(f, c); self.assertIn("convite", " ".join(P.conteudo(ep, self.r)))
+    def test_na_grade_mas_depois_da_liberacao_nao_posta(self):   # dono, 31/12/2026: a grade cresceu, a liberacao nao
+        self.abre(); self.g["liberada_ate"] = "2027-01-14"; self.salva(); x = next(i for i in self.I if i["quando"][:10] == "2027-01-15"); h = dt.datetime.fromisoformat(x["quando"])
+        self.assertIn("NAO LIBERADA", " ".join(P.vez(x["id"], h, self.r))); self.assertRaisesRegex(P.Trava, "NAO LIBERADA", P.registrar, x["id"], "youtube", "publicado", "https://x", self.r)
+        y = next(i for i in self.I if i["quando"][:10] == "2027-01-14"); self.assertNotIn("NAO LIBERADA", " ".join(P.vez(y["id"], h, self.r)))
     def test_ordem_e_horario(self):
         self.abre(); self.assertRaisesRegex(P.Trava, "fora de ordem", self.arm, self.I[1]["id"]); self.assertRaisesRegex(P.Trava, "cedo", self.arm, None, self.h - dt.timedelta(hours=2)); self.assertRaisesRegex(P.Trava, "passou", self.arm, None, self.h + dt.timedelta(hours=2)); self.assertEqual(self.arm(), ["facebook", "instagram"])
     def test_so_conta_postado_com_as_4_e_nao_repete(self):

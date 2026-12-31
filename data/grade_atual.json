@@ -1,7 +1,7 @@
 {
- "_": "GRADE VIGENTE (fonte unica). Dono, 25/12/2026: 1 video por dia nas 4 redes, quadros alternados, de 25/12 a 14/01, horarios sorteados; postagem liberada as 16:05, pelo Chrome dele.",
+ "_": "GRADE VIGENTE (fonte unica). Dono, 25/12/2026: 1 video por dia nas 4 redes, quadros alternados, de 25/12 a 14/01, horarios sorteados; postagem liberada as 16:05, pelo Chrome dele. Em 31/12/2026 12:42 o dono mandou incluir todo o estoque: mais 35 videos, 15/01 a 18/02, mesma regra. 'liberada_ate' = ultimo dia com postagem liberada; depois dele a trava segura ate nova liberacao.",
  "semente": 2812,
- "situacao": "APROVADA (ritmo, 25/12 15:39) e LIBERADA (25/12 16:05)",
+ "situacao": "APROVADA (ritmo, 25/12 15:39) e LIBERADA (25/12 16:05); ESTENDIDA a 18/02 (31/12 12:42), com postagem liberada so ate 14/01",
  "postagem_liberada_pelo_dono": true,
  "como_postar": "na hora, pelo agente, nas 4 redes; nada fica agendado dentro das redes (dono, 24/12/2026 18:46 e 18:51)",
  "redes": [
@@ -165,6 +165,251 @@
    "numero": 10,
    "titulo": "O FILHO PRÓDIGO",
    "id": "E52"
+  },
+  {
+   "quando": "2027-01-15T13:01:00-03:00",
+   "quadro": "FORA",
+   "numero": 22,
+   "titulo": "“O AMOR TUDO SUPORTA”: ATÉ A INJUSTIÇA?",
+   "id": "E53"
+  },
+  {
+   "quando": "2027-01-16T18:38:00-03:00",
+   "quadro": "DORES",
+   "numero": 25,
+   "titulo": "CONFIA NO SENHOR",
+   "id": "E54"
+  },
+  {
+   "quando": "2027-01-17T21:44:00-03:00",
+   "quadro": "HDB",
+   "numero": 11,
+   "titulo": "A RAINHA ESTER",
+   "id": "E55"
+  },
+  {
+   "quando": "2027-01-18T12:01:00-03:00",
+   "quadro": "FORA",
+   "numero": 23,
+   "titulo": "O CAMELO E A AGULHA: ERA UMA PORTA?",
+   "id": "E56"
+  },
+  {
+   "quando": "2027-01-19T18:17:00-03:00",
+   "quadro": "DORES",
+   "numero": 26,
+   "titulo": "BEM-AVENTURADOS OS QUE CHORAM",
+   "id": "E57"
+  },
+  {
+   "quando": "2027-01-20T22:08:00-03:00",
+   "quadro": "HDB",
+   "numero": 12,
+   "titulo": "O BOM SAMARITANO",
+   "id": "E69"
+  },
+  {
+   "quando": "2027-01-21T13:14:00-03:00",
+   "quadro": "FORA",
+   "numero": 24,
+   "titulo": "O QUE O HOMEM SEMEAR: É PRAGA PARA OS OUTROS?",
+   "id": "E58"
+  },
+  {
+   "quando": "2027-01-22T18:46:00-03:00",
+   "quadro": "DORES",
+   "numero": 27,
+   "titulo": "DEUS AMOU O MUNDO",
+   "id": "E59"
+  },
+  {
+   "quando": "2027-01-23T12:20:00-03:00",
+   "quadro": "FORA",
+   "numero": 25,
+   "titulo": "A CARNE É FRACA: É DESCULPA?",
+   "id": "E60"
+  },
+  {
+   "quando": "2027-01-24T21:23:00-03:00",
+   "quadro": "HDB",
+   "numero": 13,
+   "titulo": "JESUS ACALMA A TEMPESTADE",
+   "id": "E70"
+  },
+  {
+   "quando": "2027-01-25T19:50:00-03:00",
+   "quadro": "DORES",
+   "numero": 28,
+   "titulo": "NADA NOS SEPARARÁ DO AMOR DE DEUS",
+   "id": "E61"
+  },
+  {
+   "quando": "2027-01-26T11:40:00-03:00",
+   "quadro": "FORA",
+   "numero": 26,
+   "titulo": "DEUS ESCREVE CERTO POR LINHAS TORTAS?",
+   "id": "E62"
+  },
+  {
+   "quando": "2027-01-27T21:37:00-03:00",
+   "quadro": "HDB",
+   "numero": 14,
+   "titulo": "A RESSURREIÇÃO DE LÁZARO",
+   "id": "E71"
+  },
+  {
+   "quando": "2027-01-28T12:26:00-03:00",
+   "quadro": "FORA",
+   "numero": 27,
+   "titulo": "DEUS DEU, DEUS TIROU: CALA O LUTO?",
+   "id": "E63"
+  },
+  {
+   "quando": "2027-01-29T19:12:00-03:00",
+   "quadro": "DORES",
+   "numero": 29,
+   "titulo": "A MINHA GRAÇA TE BASTA",
+   "id": "E67"
+  },
+  {
+   "quando": "2027-01-30T21:20:00-03:00",
+   "quadro": "HDB",
+   "numero": 15,
+   "titulo": "MOISÉS NO CESTO",
+   "id": "E72"
+  },
+  {
+   "quando": "2027-01-31T12:14:00-03:00",
+   "quadro": "FORA",
+   "numero": 28,
+   "titulo": "NÃO TOQUEIS NOS UNGIDOS: QUEM SÃO ELES?",
+   "id": "E64"
+  },
+  {
+   "quando": "2027-02-01T18:34:00-03:00",
+   "quadro": "DORES",
+   "numero": 30,
+   "titulo": "ELE ENXUGARÁ TODA LÁGRIMA",
+   "id": "E68"
+  },
+  {
+   "quando": "2027-02-02T11:44:00-03:00",
+   "quadro": "FORA",
+   "numero": 29,
+   "titulo": "QUEM NÃO VEM PELO AMOR VEM PELA DOR?",
+   "id": "E65"
+  },
+  {
+   "quando": "2027-02-03T22:34:00-03:00",
+   "quadro": "HDB",
+   "numero": 16,
+   "titulo": "SALOMÃO E AS DUAS MÃES",
+   "id": "E75"
+  },
+  {
+   "quando": "2027-02-04T19:11:00-03:00",
+   "quadro": "DORES",
+   "numero": 31,
+   "titulo": "QUANDO PASSARES PELAS ÁGUAS",
+   "id": "E74"
+  },
+  {
+   "quando": "2027-02-05T12:26:00-03:00",
+   "quadro": "FORA",
+   "numero": 30,
+   "titulo": "NEM SÓ DE PÃO VIVE O HOMEM: E DE QUE MAIS?",
+   "id": "E66"
+  },
+  {
+   "quando": "2027-02-06T21:18:00-03:00",
+   "quadro": "HDB",
+   "numero": 17,
+   "titulo": "NOEMI E RUTE",
+   "id": "E76"
+  },
+  {
+   "quando": "2027-02-07T11:52:00-03:00",
+   "quadro": "FORA",
+   "numero": 31,
+   "titulo": "“ATIRE A PRIMEIRA PEDRA”: E DEPOIS?",
+   "id": "E73"
+  },
+  {
+   "quando": "2027-02-08T18:38:00-03:00",
+   "quadro": "DORES",
+   "numero": 32,
+   "titulo": "TENDE BOM ÂNIMO",
+   "id": "E80"
+  },
+  {
+   "quando": "2027-02-09T12:53:00-03:00",
+   "quadro": "FORA",
+   "numero": 32,
+   "titulo": "“A QUEM MUITO FOI DADO”: É SÓ PARA RICO?",
+   "id": "E84"
+  },
+  {
+   "quando": "2027-02-10T22:04:00-03:00",
+   "quadro": "HDB",
+   "numero": 18,
+   "titulo": "SAULO NO CAMINHO DE DAMASCO",
+   "id": "E77"
+  },
+  {
+   "quando": "2027-02-11T18:17:00-03:00",
+   "quadro": "DORES",
+   "numero": 33,
+   "titulo": "EM PAZ ME DEITO",
+   "id": "E81"
+  },
+  {
+   "quando": "2027-02-12T12:22:00-03:00",
+   "quadro": "FORA",
+   "numero": 33,
+   "titulo": "“MALDITO O HOMEM QUE CONFIA NO HOMEM”: E OS AMIGOS?",
+   "id": "E85"
+  },
+  {
+   "quando": "2027-02-13T21:44:00-03:00",
+   "quadro": "HDB",
+   "numero": 19,
+   "titulo": "CINCO PÃES E DOIS PEIXES",
+   "id": "E78"
+  },
+  {
+   "quando": "2027-02-14T19:37:00-03:00",
+   "quadro": "DORES",
+   "numero": 34,
+   "titulo": "NÃO ME ESQUECEREI DE TI",
+   "id": "E82"
+  },
+  {
+   "quando": "2027-02-15T13:01:00-03:00",
+   "quadro": "FORA",
+   "numero": 34,
+   "titulo": "“DEUS AJUDA QUEM CEDO MADRUGA”: E QUEM ESTÁ CANSADO?",
+   "id": "E86"
+  },
+  {
+   "quando": "2027-02-16T21:15:00-03:00",
+   "quadro": "HDB",
+   "numero": 20,
+   "titulo": "EMAÚS: O ESTRANHO NO CAMINHO",
+   "id": "E79"
+  },
+  {
+   "quando": "2027-02-17T18:31:00-03:00",
+   "quadro": "DORES",
+   "numero": 35,
+   "titulo": "FIEL E JUSTO PARA PERDOAR",
+   "id": "E83"
+  },
+  {
+   "quando": "2027-02-18T12:24:00-03:00",
+   "quadro": "FORA",
+   "numero": 35,
+   "titulo": "“OS ÚLTIMOS SERÃO OS PRIMEIROS”: É REVANCHE?",
+   "id": "E87"
   }
  ],
  "meta_liberada_pelo_dono": true,
@@ -172,5 +417,6 @@
   "frase": "Vamos fazer pelo navegador meu, do PC BORELLI, sem complicações, você faz a postagem como se eu tivesse fazendo, sabe? Inclusive, já começa hoje",
   "quando": "25/12/2026 16:05"
  },
- "via": "navegador Chrome do dono (PC BORELLI), nas 4 redes; API da Meta fora de uso"
+ "via": "navegador Chrome do dono (PC BORELLI), nas 4 redes; API da Meta fora de uso",
+ "liberada_ate": "2027-01-14"
 }

@@ -131,7 +131,7 @@ def grade(root=R):
 
 def painel_grade(root=R):
     d = L.ler(root / "data/grade_atual.json"); r = grade(root); c = lambda s: sum(x[2] == s for x in r)
-    return "\n".join([f"{q:%d/%m %H:%M}  {n}  [{s}]" for q, n, s in r] + ["", f"{len(r)} videos | postados {c('POSTADO')} | prontos {c('PRONTO')} | a produzir {c('A PRODUZIR')}", "POSTAGEM: " + ("LIBERADA pelo dono" if d.get("postagem_liberada_pelo_dono") else "SUSPENSA (so o dono libera)")])
+    return "\n".join([f"{q:%d/%m %H:%M}  {n}  [{s}]" for q, n, s in r] + ["", f"{len(r)} videos | postados {c('POSTADO')} | prontos {c('PRONTO')} | a produzir {c('A PRODUZIR')}", "POSTAGEM: " + ("LIBERADA pelo dono" + (f" ate {d['liberada_ate']}; depois disso falta a liberacao dele" if d.get("liberada_ate") else "") if d.get("postagem_liberada_pelo_dono") else "SUSPENSA (so o dono libera)")])
 
 
 def main(a=None):
