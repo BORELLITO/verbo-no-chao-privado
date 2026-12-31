@@ -4,9 +4,9 @@
 | Parte | Situação |
 |---|---|
 | Motores (3) | prontos, aprovados, selos em dia; suíte de testes no main |
-| Último postado | HISTÓRIAS 5 (DAVI E GOLIAS), 30/12 às 22:33, nas 4 redes; links em `data/postagens.json` |
-| Próximo a postar | FORA 17 (RAIZ DE TODO MAL?), 31/12 às 12:30, versão nova já no Drive e hospedada; grade: `python tools/vnc_producao.py grade` |
-| Estoque | 50 vídeos aprovados, no Drive ESTOQUE e hospedados: 15 da grade liberada (31/12 a 14/01) e 35 fora dela (FORA 22 a 35, DORES 25 a 35, HISTÓRIAS 11 a 20), que só entram com liberação nova |
+| Último postado | FORA 17 (RAIZ DE TODO MAL?), 31/12 às 12:33, nas 4 redes; links em `data/postagens.json` |
+| Próximo a postar | DORES 20 (O SENHOR É O MEU PASTOR), 01/01 às 18:15, versão nova já no Drive e hospedada; grade: `python tools/vnc_producao.py grade` |
+| Estoque | 49 vídeos aprovados, no Drive ESTOQUE e hospedados: 14 da grade liberada (01/01 a 14/01) e 35 fora dela (FORA 22 a 35, DORES 25 a 35, HISTÓRIAS 11 a 20), que só entram com liberação nova |
 | Em produção | nada em aberto. **Tela cheia concluída em 31/12:** os 50 não postados (DORES 20 a 35, FORA 17 a 35, HISTÓRIAS 6 a 20) estão na versão nova, aprovados pelo dono (31/12 05:28 e 09:17), no Drive ESTOQUE e na hospedagem, conferidos arquivo por arquivo. Exclusão das cópias antigas da hospedagem pedida por ele às 09:17: lista em `publicacao/hospedagem_antigos_20261231.json`; sim dele em 31/12 11:34, FEITA às 11:36: 82 vídeos e 127 capas apagados; os 50 novos conferidos. Auditoria dos 50 (31/12 11:09): sem erro; ressalva FORA 17 a 30 todos na montagem mesa: `docs/arquivo/AUDITORIA_ESTOQUE_20261231.md` |
 | Marca | logo nova (30/12 20:39, `marca/v6`) nos 50 do estoque, nas capas, no motor e nas 4 redes |
 | Postagem | LIBERADA pelo dono (25/12 16:05) só para a grade, pelo Chrome dele: docs/23. API da Meta fora de uso |
