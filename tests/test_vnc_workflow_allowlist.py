@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 WF = ROOT / ".github" / "workflows"
-PERMITIDOS = {"vnc-curate.yml", "vnc-drive.yml", "vnc-ingest-voice.yml", "vnc-overlays.yml", "vnc-runflow.yml", "vnc-voice.yml", "vnc-media.yml", "vnc-tests.yml", "vnc-qa-lab.yml", "vnc-instagram.yml", "vnc-facebook.yml", "vnc-drive-organizar.yml", "vnc-orando.yml", "vnc-gemini-teste.yml", "vnc-arte.yml", "vnc-linha.yml"}
+PERMITIDOS = {"vnc-curate.yml", "vnc-drive.yml", "vnc-ingest-voice.yml", "vnc-overlays.yml", "vnc-runflow.yml", "vnc-voice.yml", "vnc-media.yml", "vnc-tests.yml", "vnc-qa-lab.yml", "vnc-instagram.yml", "vnc-facebook.yml", "vnc-drive-organizar.yml", "vnc-orando.yml", "vnc-gemini-teste.yml", "vnc-arte.yml", "vnc-linha.yml", "vnc-voz-ator.yml"}
 DISPATCH_OK = {"vnc-drive.yml", "vnc-linha.yml"}   # vnc-linha: um botao para o episodio inteiro, pedido do dono em 24/12/2026
 SEGREDOS_OK = {"ELEVENLABS_API_KEY", "GDRIVE_CLIENT_ID", "GDRIVE_CLIENT_SECRET", "GDRIVE_REFRESH_TOKEN", "COVERR_API_KEY", "PEXELS_API_KEY", "PIXABAY_API_KEY", "GITHUB_TOKEN", "BUFFER_API_KEY", "CLOUDINARY_CLOUD_NAME", "CLOUDINARY_API_KEY", "CLOUDINARY_API_SECRET", "IG_TOKEN", "GEMINI_API_KEY_VNC"}
 CAMINHOS_OPERACIONAIS = {
@@ -26,6 +26,7 @@ CAMINHOS_OPERACIONAIS = {
     "vnc-voice.yml": "run/voice.json",
     "vnc-gemini-teste.yml": "run/gemini_teste.json",
     "vnc-arte.yml": "run/arte.json",
+    "vnc-voz-ator.yml": "run/voz_ator.json",   # 31/12/2026: voz gratuita do video longo, so amostra em branch isolada
 }
 CAMINHOS_CI = {
     "agents/**", "contracts/**", "data/**", "docs/**", "CLAUDE.md", ".claude/**", "editorial/**", "engine/**",
