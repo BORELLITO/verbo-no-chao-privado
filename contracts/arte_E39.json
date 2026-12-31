@@ -18,7 +18,7 @@
    "titulo": "Davi e Golias (detalhe)",
    "autor": "Caravaggio",
    "lic": "Public domain",
-   "luz": 0.8
+   "luz": 0.62
   },
   "E39-morgan27": {
    "fonte": "Wikimedia Commons",
@@ -67,13 +67,6 @@
    "autor": "Becquet frères",
    "lic": "Public domain"
   },
-  "E39-courtois": {
-   "fonte": "Wikimedia Commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Guillaime_Courtois_-_David_and_Goliath_-_Google_Art_Project.jpg?width=3000",
-   "titulo": "Davi e Golias",
-   "autor": "Guillaume Courtois",
-   "lic": "Public domain"
-  },
   "E39-tempesta": {
    "fonte": "Wikimedia Commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Collection_Motais_de_Narbonne_-_David_tuant_Goliath_-_Grisaille_sur_bois_-_Antonio_Tempesta.jpg?width=3000",
@@ -95,13 +88,6 @@
    "autor": "Johan Zoffany",
    "lic": "Public domain"
   },
-  "E39-artemisia": {
-   "fonte": "Wikimedia Commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David_with_the_head_of_Goliath).jpg?width=3000",
-   "titulo": "Davi",
-   "autor": "Artemisia Gentileschi",
-   "lic": "Public domain"
-  },
   "E39-gigante": {
    "fonte": "Wikimedia Commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David_and_Goliath_LCCN2008661714.jpg?width=3000",
@@ -119,6 +105,56 @@
     0.06,
     0.9
    ]
+  },
+  "E39-vale": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Italianiserend_landschap_met_een_oudtestamentisch_onderwerp%2C_SK-A-4825.jpg?width=3000",
+   "titulo": "Paisagem com cena do Antigo Testamento",
+   "autor": "Cornelis van Poelenburch (Rijksmuseum)",
+   "lic": "CC0"
+  },
+  "E39-tissot": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tissot_Drawing_267_David_slings_the_stone_1_Samuel_17_49_for_Brunoff_255_David_lance_sa_fronde.jpg?width=3000",
+   "titulo": "Davi lança a pedra",
+   "autor": "James Tissot",
+   "lic": "Public domain"
+  },
+  "E39-riacho": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert_Bierstadt_-_Mountain_Brook_-_1997.365_-_Art_Institute_of_Chicago.jpg",
+   "titulo": "Riacho da montanha",
+   "autor": "Albert Bierstadt",
+   "lic": "Public domain",
+   "luz": 0.42
+  },
+  "E39-ceu": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David_with_the_Head_of_Goliath%2C_by_Giovanni_Francesco_Barbieri%2C_called_Guercino%2C_c._1650%2C_oil_on_canvas_-_National_Museum_of_Western_Art%2C_Tokyo_-_DSC08206.JPG?width=3000",
+   "titulo": "Davi com a cabeça de Golias (olhar ao céu)",
+   "autor": "Guercino",
+   "lic": "Public domain"
+  },
+  "E39-fuga": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David_onthoofdt_Goliath%2C_RP-P-OB-12.100.jpg?width=3000",
+   "titulo": "Davi e Golias",
+   "autor": "Marcantonio Raimondi",
+   "lic": "CC0"
+  },
+  "E39-triunfo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Poussin%2C_Nicolas_-_The_Triumph_of_David_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "O triunfo de Davi",
+   "autor": "Nicolas Poussin",
+   "lic": "Public domain"
+  },
+  "E39-aponta": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Guercino_%28Francesco_Barbieri%29_-_David_met_het_hoofd_van_Goliath_-_BRL_2016-21_%28OK%29_-_Museum_Boijmans_Van_Beuningen.jpg",
+   "titulo": "Davi com a cabeça de Golias",
+   "autor": "Guercino",
+   "lic": "Public domain"
   }
  },
  "cenas": {
@@ -341,6 +377,30 @@
    ],
    "saida": "fusao"
   },
+  "S02b": {
+   "tipo": "passeio",
+   "obra": "E39-vale",
+   "pontos": [
+    [
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     0.58,
+     0.5,
+     1.12
+    ]
+   ],
+   "em": "S02:ido-0.3",
+   "saida": "fusao",
+   "caixa": [
+    0.45,
+    0.3,
+    0.75,
+    0.98
+   ]
+  },
   "S03": {
    "tipo": "passeio",
    "obra": "E39-morgan27",
@@ -363,17 +423,47 @@
    "obra": "E39-soldados",
    "pontos": [
     [
-     0.3,
+     0.35,
      0.45,
-     1.65
+     1.0
     ],
     [
      0.5,
      0.45,
-     1.75
+     1.1
     ]
    ],
-   "saida": "fusao"
+   "saida": "fusao",
+   "caixa": [
+    0.155,
+    0.15,
+    0.715,
+    0.79
+   ]
+  },
+  "S04b": {
+   "tipo": "passeio",
+   "obra": "E39-tissot",
+   "pontos": [
+    [
+     0.36,
+     0.4,
+     1.12
+    ],
+    [
+     0.38,
+     0.4,
+     1.0
+    ]
+   ],
+   "em": "S04:enfrentar-0.4",
+   "saida": "fusao",
+   "caixa": [
+    0.1,
+    0.15,
+    0.92,
+    0.7
+   ]
   },
   "S05": {
    "tipo": "passeio",
@@ -390,120 +480,96 @@
      1.95
     ]
    ],
-   "saida": "atravessar",
-   "frente": {
-    "desfoque": 0,
-    "perto": [
-     [
-      0.66,
-      0.2
-     ],
-     [
-      0.7,
-      0.13
-     ],
-     [
-      0.78,
-      0.15
-     ],
-     [
-      0.84,
-      0.25
-     ],
-     [
-      0.95,
-      0.33
-     ],
-     [
-      1,
-      0.5
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      0.55,
-      1
-     ],
-     [
-      0.55,
-      0.5
-     ],
-     [
-      0.6,
-      0.35
-     ],
-     [
-      0.6,
-      0.24
-     ]
-    ],
-    "ancora": [
-     0.86,
-     0.42
-    ],
-    "x0": 910,
-    "x1": 1079,
-    "y0": 921,
-    "y1": 1089,
-    "z0": 1,
-    "z1": 1,
-    "passa": 700
-   }
+   "saida": "fusao"
   },
   "S06": {
    "tipo": "passeio",
    "obra": "E39-morgan28",
    "pontos": [
     [
-     0.7,
-     0.275,
-     2.35
+     0.62,
+     0.4,
+     1.0
     ],
     [
-     0.7,
-     0.275,
-     2.6
+     0.68,
+     0.4,
+     1.08
     ]
    ],
    "saida": "fusao",
-   "grupo": "folio28"
+   "grupo": "folio28",
+   "caixa": [
+    0.475,
+    0.105,
+    0.84,
+    0.4
+   ]
   },
   "S07": {
    "tipo": "passeio",
    "obra": "E39-morgan28",
    "pontos": [
     [
-     0.7,
-     0.3,
-     2.5
+     0.66,
+     0.62,
+     2.8
     ],
     [
-     0.7,
-     0.62,
+     0.66,
+     0.6,
      2.5
     ]
    ],
    "saida": "fusao",
    "grupo": "folio28"
   },
+  "S07b": {
+   "tipo": "passeio",
+   "obra": "E39-riacho",
+   "pontos": [
+    [
+     0.55,
+     0.6,
+     1.0
+    ],
+    [
+     0.58,
+     0.62,
+     1.14
+    ]
+   ],
+   "em": "S07:pedras-0.35",
+   "saida": "fusao",
+   "caixa": [
+    0.24,
+    0.42,
+    0.86,
+    0.99
+   ]
+  },
   "S08": {
    "tipo": "passeio",
    "obra": "E39-gigante",
    "pontos": [
     [
-     0.44,
-     0.5,
-     1.0
+     0.46,
+     0.3,
+     1.12
     ],
     [
      0.5,
-     0.5,
-     1.08
+     0.3,
+     1.0
     ]
    ],
-   "saida": "fusao"
+   "saida": "fusao",
+   "caixa": [
+    0.4,
+    0.035,
+    0.975,
+    0.76
+   ]
   },
   "S09": {
    "tipo": "passeio",
@@ -520,13 +586,37 @@
      1.35
     ]
    ],
-   "saida": "vela",
    "harpa": [
     57,
     60,
     64,
     69,
     72
+   ],
+   "saida": "fusao"
+  },
+  "S09b": {
+   "tipo": "passeio",
+   "obra": "E39-ceu",
+   "pontos": [
+    [
+     0.5,
+     0.3,
+     1.08
+    ],
+    [
+     0.5,
+     0.28,
+     1.0
+    ]
+   ],
+   "em": "S09:batalha-0.5",
+   "saida": "vela",
+   "caixa": [
+    0.055,
+    0.05,
+    0.945,
+    0.8
    ]
   },
   "S10": {
@@ -535,16 +625,46 @@
    "pontos": [
     [
      0.3,
-     0.6,
-     1.45
+     0.5,
+     1.0
     ],
     [
-     0.42,
-     0.55,
-     1.25
+     0.33,
+     0.5,
+     1.12
     ]
    ],
-   "saida": "fusao"
+   "saida": "fusao",
+   "caixa": [
+    0.1,
+    0.29,
+    0.66,
+    0.9
+   ]
+  },
+  "S10b": {
+   "tipo": "passeio",
+   "obra": "E39-fuga",
+   "pontos": [
+    [
+     0.75,
+     0.4,
+     1.0
+    ],
+    [
+     0.6,
+     0.4,
+     1.12
+    ]
+   ],
+   "em": "S10:Os-0.3",
+   "saida": "fusao",
+   "caixa": [
+    0.03,
+    0.05,
+    0.97,
+    0.95
+   ]
   },
   "S11": {
    "tipo": "passeio",
@@ -553,39 +673,93 @@
     [
      0.25,
      0.6,
-     1.5
+     1.0
     ],
     [
-     0.75,
      0.6,
-     1.5
+     0.6,
+     1.12
     ]
    ],
-   "saida": "fusao"
+   "saida": "fusao",
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.93
+   ]
+  },
+  "S11b": {
+   "tipo": "passeio",
+   "obra": "E39-triunfo",
+   "pontos": [
+    [
+     0.5,
+     0.4,
+     1.0
+    ],
+    [
+     0.5,
+     0.4,
+     1.1
+    ]
+   ],
+   "em": "S11:veio-0.6",
+   "saida": "fusao",
+   "caixa": [
+    0.015,
+    0.16,
+    0.4,
+    0.88
+   ]
   },
   "S12": {
    "tipo": "passeio",
    "obra": "E39-zoffany",
    "pontos": [
     [
-     0.5,
-     0.28,
-     1.7
+     0.55,
+     0.3,
+     1.12
     ],
     [
-     0.52,
-     0.26,
-     1.5
+     0.55,
+     0.28,
+     1.0
     ]
    ],
    "saida": "fusao"
+  },
+  "S12b": {
+   "tipo": "passeio",
+   "obra": "E39-aponta",
+   "pontos": [
+    [
+     0.5,
+     0.3,
+     1.0
+    ],
+    [
+     0.5,
+     0.3,
+     1.08
+    ]
+   ],
+   "em": "S12:Conta-0.4",
+   "saida": "fusao",
+   "caixa": [
+    0.02,
+    0.02,
+    0.98,
+    0.7
+   ]
   }
  },
  "variacao": {
-  "objeto_simbolo": "a armadura que não serviu e as cinco pedras",
-  "abertura": "o gigante de lança na mão com o nome atrás, pronto no primeiro quadro; na palavra desafiou a câmera o atravessa e cai no exército de Israel",
-  "transicao": "a câmera passa por dentro do gigante e encontra o rosto do rapaz",
-  "virada": "Golias aparece no chão e a câmera corre com o exército de Israel"
+  "objeto_simbolo": "as cinco pedras: do riacho para a mão de quem ninguém esperava",
+  "abertura": "o gigante com o nome GOLIAS atrás; em \"desafiou\" a câmera atravessa a figura e cai no meio da batalha",
+  "transicao": "a câmera atravessa Golias; as outras pinturas se fundem; a vela apaga antes da queda",
+  "virada": "da resposta de Davi, olhando para o céu, para o gigante no chão"
  },
  "capa_motor": {
   "cena": "S09",
