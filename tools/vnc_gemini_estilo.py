@@ -5,7 +5,7 @@ import base64, json, os, time, urllib.error, urllib.request, wave
 from pathlib import Path
 
 OUT = Path("out")
-CENAS = json.loads((Path(__file__).parent / "gemini_estilo_cenas.json").read_text(encoding="utf8"))
+CENAS = json.loads((Path(__file__).parent / __import__("os").environ.get("VNC_CENAS","gemini_estilo_cenas.json")).read_text(encoding="utf8"))
 
 
 def chamar(chave, c):
