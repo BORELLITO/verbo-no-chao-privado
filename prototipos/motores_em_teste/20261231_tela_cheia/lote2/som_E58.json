@@ -1,0 +1,165 @@
+{
+ "episodio": "E58",
+ "quadro": "FORA",
+ "ideia": "Começa com a praga jogada no outro, vira o olhar para a própria semente e termina com coragem de fazer o bem.",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": "o rosto de cólera e a frase caem juntos"
+  },
+  "S02": {
+   "funcao": "aperto",
+   "porque": "os dedos apontados apertam como praga"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "Gálatas é lido limpo, sem pulso"
+  },
+  "S04": {
+   "funcao": "firme",
+   "porque": "ceifar é colher e o aviso começa por quem lê"
+  },
+  "S05": {
+   "funcao": "calor",
+   "porque": "Jesus corrige com brandura quem caiu"
+  },
+  "S06": {
+   "funcao": "pulso",
+   "porque": "levar a carga do outro anda no passo da cruz"
+  },
+  "S07": {
+   "funcao": "descida",
+   "porque": "a caveira mostra o que a carne colhe"
+  },
+  "S08": {
+   "funcao": "abre",
+   "porque": "a virada: o Espírito colhe vida eterna"
+  },
+  "S09": {
+   "funcao": "recolhe",
+   "porque": "Jó sofre sem culpa e a música recolhe com ele"
+  },
+  "S10": {
+   "funcao": "quieto",
+   "porque": "a respigadora cansada, quase silêncio, sem desistir"
+  },
+  "S11": {
+   "funcao": "caminho",
+   "porque": "as mãos plantam a própria semente"
+  },
+  "S12": {
+   "funcao": "volta",
+   "porque": "o semeador volta, agora fazendo o bem"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 2876157848,
+  "conjunto": "metais",
+  "tom": "A",
+  "passo_s": 0.287,
+  "desenho": [
+   0,
+   0,
+   2,
+   0,
+   1,
+   0,
+   2
+  ],
+  "motivo": [
+   0,
+   -1,
+   2,
+   3
+  ],
+  "ritmo": [
+   2,
+   1,
+   1.5,
+   2,
+   1.5
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "VI",
+    "V"
+   ],
+   "S03": [
+    "i",
+    "VII",
+    "VI",
+    "V"
+   ],
+   "S04": [
+    "i",
+    "iv"
+   ],
+   "S05": [
+    "VI",
+    "III"
+   ],
+   "S06": [
+    "i",
+    "iv"
+   ],
+   "S07": [
+    "i"
+   ],
+   "S08": [
+    "VI",
+    "VII",
+    "III"
+   ],
+   "S09": [
+    "VI",
+    "iv"
+   ],
+   "S10": [
+    "iv",
+    "i"
+   ],
+   "S11": [
+    "iv",
+    "VII"
+   ],
+   "S12": [
+    "i"
+   ]
+  },
+  "tambor": [
+   1,
+   2,
+   6,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1105,
+   2383
+  ],
+  "tira": [
+   2384,
+   2386,
+   2996
+  ],
+  "caneta": [
+   2998
+  ],
+  "ar": [
+   1474,
+   1461
+  ],
+  "sopro": [
+   2604,
+   1468
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "d9d8480a0e5c538d"
+}

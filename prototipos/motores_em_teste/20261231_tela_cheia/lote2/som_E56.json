@@ -1,0 +1,166 @@
+{
+ "episodio": "E56",
+ "quadro": "FORA",
+ "ideia": "Começa curiosa com a lenda da porta, aperta quando a agulha é agulha mesmo e abre em paz quando o impossível fica possível para Deus.",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": "a cabeça do camelo e a pergunta entram juntas, com firmeza"
+  },
+  "S02": {
+   "funcao": "pulso",
+   "porque": "a lenda anda no passo do camelo que se ajoelha"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "o pulso para e o versículo da agulha é lido limpo"
+  },
+  "S04": {
+   "funcao": "firme",
+   "porque": "o monge no livro afirma com calma: não há prova dessa porta"
+  },
+  "S05": {
+   "funcao": "aperto",
+   "porque": "o maior animal dali diante de um furo minúsculo: aperta"
+  },
+  "S06": {
+   "funcao": "recolhe",
+   "porque": "o moço rico sai triste e a música recolhe com ele"
+  },
+  "S07": {
+   "funcao": "descida",
+   "porque": "os discípulos descem do espanto à pergunta: quem pode ser salvo"
+  },
+  "S08": {
+   "funcao": "quieto",
+   "porque": "a rua apertada, quase silêncio, enquanto a câmera entra no arco"
+  },
+  "S09": {
+   "funcao": "abre",
+   "porque": "a virada: para Deus tudo é possível"
+  },
+  "S10": {
+   "funcao": "firme",
+   "porque": "alerta sério ao rico, sem condenar todo rico"
+  },
+  "S11": {
+   "funcao": "calor",
+   "porque": "a salvação vem de Deus, com o homem ajoelhado acolhido"
+  },
+  "S12": {
+   "funcao": "volta",
+   "porque": "volta o camelo do começo, agora com a resposta certa"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 1978883583,
+  "conjunto": "fagote",
+  "tom": "C",
+  "passo_s": 0.307,
+  "desenho": [
+   0,
+   1,
+   2,
+   1,
+   3,
+   1,
+   2,
+   1
+  ],
+  "motivo": [
+   4,
+   3,
+   2,
+   4,
+   5
+  ],
+  "ritmo": [
+   2,
+   2,
+   1,
+   2,
+   2
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "i",
+    "VII"
+   ],
+   "S03": [
+    "i",
+    "VII",
+    "VI",
+    "V"
+   ],
+   "S04": [
+    "i",
+    "VI"
+   ],
+   "S05": [
+    "VI",
+    "V"
+   ],
+   "S06": [
+    "VI",
+    "iv"
+   ],
+   "S07": [
+    "i"
+   ],
+   "S08": [
+    "i"
+   ],
+   "S09": [
+    "iv",
+    "VII",
+    "III"
+   ],
+   "S10": [
+    "i",
+    "VI"
+   ],
+   "S11": [
+    "III",
+    "VII"
+   ],
+   "S12": [
+    "i"
+   ]
+  },
+  "tambor": [
+   1,
+   5,
+   7,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1105,
+   1104
+  ],
+  "tira": [
+   2996,
+   2389,
+   2384
+  ],
+  "caneta": [
+   2367
+  ],
+  "ar": [
+   1461,
+   2605
+  ],
+  "sopro": [
+   1468,
+   2632
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "fc28ef61d837a577"
+}

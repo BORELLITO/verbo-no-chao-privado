@@ -1,0 +1,668 @@
+{
+ "episode": "E78",
+ "motor": "historias_pintura",
+ "quadro": "HISTÓRIAS DA BÍBLIA",
+ "montagem": "galeria",
+ "passagem": "João 6:1-14",
+ "passagem_em": "S02:seguia",
+ "variacao": {
+  "objeto_simbolo": "a comida do menino: pouca na abertura, repartida no meio e sobrando em cestos no fim",
+  "abertura": "um menino do campo, com CINCO aceso atrás; em Jesus a câmera anda pela parede e entra no quadro da multidão",
+  "transicao": "galeria: a câmera percorre a parede do museu, do menino a Jesus e à multidão",
+  "virada": "Jesus dá graças: a câmera sai do pão para o rosto dele"
+ },
+ "capa": {
+  "top": "E78-menino"
+ },
+ "capa_motor": {
+  "linhas": [
+   "pães e",
+   "dois peixes"
+  ],
+  "ajuste": {
+   "frente": {
+    "sombra": 0.5,
+    "perto": [
+     [
+      0.407,
+      0.212
+     ],
+     [
+      0.425,
+      0.177
+     ],
+     [
+      0.496,
+      0.164
+     ],
+     [
+      0.566,
+      0.182
+     ],
+     [
+      0.593,
+      0.23
+     ],
+     [
+      0.578,
+      0.29
+     ],
+     [
+      0.608,
+      0.357
+     ],
+     [
+      0.625,
+      0.472
+     ],
+     [
+      0.619,
+      0.546
+     ],
+     [
+      0.578,
+      0.599
+     ],
+     [
+      0.563,
+      0.668
+     ],
+     [
+      0.566,
+      0.848
+     ],
+     [
+      0.419,
+      0.848
+     ],
+     [
+      0.378,
+      0.772
+     ],
+     [
+      0.36,
+      0.668
+     ],
+     [
+      0.342,
+      0.518
+     ],
+     [
+      0.378,
+      0.415
+     ],
+     [
+      0.416,
+      0.35
+     ],
+     [
+      0.437,
+      0.323
+     ],
+     [
+      0.41,
+      0.276
+     ]
+    ],
+    "ancora": [
+     0.501,
+     0.272
+    ],
+    "desfoque": 14,
+    "x0": 540,
+    "x1": 540,
+    "y0": 840,
+    "y1": 840,
+    "z0": 1.15,
+    "z1": 1.15
+   }
+  }
+ },
+ "obras": {
+  "E78-menino": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stanis%C5%82aw_Lentz_-_Shepherd_boy_-_MP_72_-_National_Museum_in_Warsaw.jpg?width=3000",
+   "titulo": "Menino pastor",
+   "autor": "Stanisław Lentz",
+   "lic": "Public domain",
+   "caixa": [
+    0.017,
+    0.0178,
+    0.9801,
+    0.9844
+   ]
+  },
+  "E78-multidao": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tadeusz_Kuntze_-_Cudowne_rozmno%C5%BCenie_chleba_i_ryb.jpg?width=3000",
+   "titulo": "A multiplicação dos pães e dos peixes",
+   "autor": "Tadeusz Kuntze",
+   "lic": "Public domain",
+   "caixa": [
+    0.0145,
+    0.3529,
+    0.9855,
+    0.9835
+   ]
+  },
+  "E78-segue": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sermon_on_the_Mount_by_I.Makarov.jpg?width=3000",
+   "titulo": "O Sermão do Monte",
+   "autor": "Ivan Makarov",
+   "lic": "Public domain",
+   "caixa": [
+    0.0135,
+    0.0401,
+    0.9865,
+    0.8753
+   ],
+   "luz": [
+    0.9,
+    0,
+    0.92
+   ]
+  },
+  "E78-monte": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marten_van_Valckenborch_-_Feeding_the_Five_Thousand_%28July%29.jpg?width=3000",
+   "titulo": "A alimentação dos cinco mil (julho)",
+   "autor": "Marten van Valckenborch",
+   "lic": "Public domain",
+   "caixa": [
+    0.0103,
+    0.0398,
+    0.9897,
+    0.9403
+   ],
+   "luz": [
+    0.8,
+    0.01,
+    0.9
+   ]
+  },
+  "E78-pergunta": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hendrick_de_Clerck_-_Speisung_der_F%C3%BCnftausend_-_GG_3573_-_Kunsthistorisches_Museum.jpg?width=3000",
+   "titulo": "A alimentação dos cinco mil",
+   "autor": "Hendrick de Clerck",
+   "lic": "Public domain",
+   "caixa": [
+    0.0135,
+    0.0222,
+    0.9865,
+    0.7667
+   ],
+   "luz": [
+    0.85,
+    0.01,
+    0.9
+   ]
+  },
+  "E78-filipe": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anthony_van_Dyck_-_Saint_Philip_l20034-bj4js-01.jpg?width=3000",
+   "titulo": "O apóstolo Filipe",
+   "autor": "Anthony van Dyck",
+   "lic": "Public domain",
+   "caixa": [
+    0.009,
+    0.0067,
+    0.991,
+    0.9778
+   ]
+  },
+  "E78-andre": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucas_Cranach_%28I%29_-_The_miracle_of_the_five_loaves_and_two_fish_DSC6845.jpg?width=3000",
+   "titulo": "O milagre dos cinco pães e dois peixes",
+   "autor": "Lucas Cranach, o Velho",
+   "lic": "Public domain",
+   "caixa": [
+    0.0807,
+    0.1108,
+    0.9234,
+    0.8892
+   ]
+  },
+  "E78-duvida": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob_Jordaens_-_Study_for_the_apostle_Saint_Andrew.jpg?width=3000",
+   "titulo": "Estudo para o apóstolo André",
+   "autor": "Jacob Jordaens",
+   "lic": "Public domain",
+   "caixa": [
+    0.0072,
+    0.0067,
+    0.9903,
+    0.9889
+   ]
+  },
+  "E78-povo": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_Brueghel_the_Elder_-_The_Sermon_on_the_Mount_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "O Sermão do Monte",
+   "autor": "Jan Brueghel, o Velho",
+   "lic": "Public domain",
+   "caixa": [
+    0.0083,
+    0.0113,
+    0.9917,
+    0.9859
+   ]
+  },
+  "E78-gracas": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Miracle_of_the_Loaves_and_Fishes_MET_DT5476.jpg?width=3000",
+   "titulo": "O milagre dos pães e dos peixes",
+   "autor": "Jacopo Tintoretto",
+   "lic": "CC0",
+   "caixa": [
+    0.0586,
+    0.1328,
+    0.9483,
+    0.7109
+   ],
+   "luz": [
+    0.8,
+    0.01,
+    0.9
+   ]
+  },
+  "E78-comem": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Miracle_of_the_loaves_and_fishes_by_F.Bassano_%28Hermitage%29.jpg?width=3000",
+   "titulo": "O milagre dos pães e dos peixes",
+   "autor": "Francesco Bassano",
+   "lic": "Public domain",
+   "caixa": [
+    0.0083,
+    0.3428,
+    0.9917,
+    0.9887
+   ],
+   "luz": [
+    0.62,
+    0.01,
+    0.72
+   ]
+  },
+  "E78-cestos": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brotvermehrungskirche_BW_3-2.JPG?width=3000",
+   "titulo": "Mosaico dos pães e dos peixes, Tabgha",
+   "autor": "Fotografia de Berthold Werner",
+   "lic": "Public domain",
+   "caixa": [
+    0.0103,
+    0.0149,
+    0.9897,
+    0.9851
+   ],
+   "luz": [
+    1.15,
+    0,
+    1.02
+   ]
+  },
+  "E78-maos": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Santi_Nabore_e_Felice_%28Sirtori%29_-_Luigi_Morgari_-_Multiplication_of_the_Loaves_and_Fishes.jpg?width=3000",
+   "titulo": "A multiplicação dos pães",
+   "autor": "Luigi Morgari",
+   "lic": "CC0",
+   "caixa": [
+    0.1153,
+    0.147,
+    0.9017,
+    0.8486
+   ]
+  },
+  "E78-fim": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lorrain%2C_Claude_-_The_Sermon_on_the_Mount_%28Frick_Collection%3B_c._1656%29.jpg?width=3000",
+   "titulo": "O Sermão do Monte (c. 1656)",
+   "autor": "Claude Lorrain",
+   "lic": "Public domain",
+   "caixa": [
+    0.0103,
+    0.0159,
+    0.9897,
+    0.9841
+   ],
+   "luz": [
+    0.62,
+    0.01,
+    0.85
+   ]
+  }
+ },
+ "cenas": {
+  "S01": {
+   "tipo": "revelar",
+   "obra": "E78-menino",
+   "aceso": true,
+   "titulo": "CINCO",
+   "corpo": 290,
+   "pontos": [
+    [
+     0.501,
+     0.415,
+     1.3
+    ],
+    [
+     0.501,
+     0.392,
+     1.55
+    ]
+   ],
+   "frente": {
+    "sombra": 0.5,
+    "perto": [
+     [
+      0.407,
+      0.212
+     ],
+     [
+      0.425,
+      0.177
+     ],
+     [
+      0.496,
+      0.164
+     ],
+     [
+      0.566,
+      0.182
+     ],
+     [
+      0.593,
+      0.23
+     ],
+     [
+      0.578,
+      0.29
+     ],
+     [
+      0.608,
+      0.357
+     ],
+     [
+      0.625,
+      0.472
+     ],
+     [
+      0.619,
+      0.546
+     ],
+     [
+      0.578,
+      0.599
+     ],
+     [
+      0.563,
+      0.668
+     ],
+     [
+      0.566,
+      0.848
+     ],
+     [
+      0.419,
+      0.848
+     ],
+     [
+      0.378,
+      0.772
+     ],
+     [
+      0.36,
+      0.668
+     ],
+     [
+      0.342,
+      0.518
+     ],
+     [
+      0.378,
+      0.415
+     ],
+     [
+      0.416,
+      0.35
+     ],
+     [
+      0.437,
+      0.323
+     ],
+     [
+      0.41,
+      0.276
+     ]
+    ],
+    "ancora": [
+     0.501,
+     0.272
+    ],
+    "desfoque": 14,
+    "x0": 540,
+    "x1": 540,
+    "y0": 860,
+    "y1": 860,
+    "z0": 1.15,
+    "z1": 1.3
+   }
+  },
+  "S01b": {
+   "tipo": "passeio",
+   "obra": "E78-multidao",
+   "pontos": [
+    [
+     0.372,
+     0.44,
+     1.1
+    ],
+    [
+     0.355,
+     0.366,
+     1.7
+    ]
+   ],
+   "em": "S01:Jesus-0.1"
+  },
+  "S02": {
+   "tipo": "passeio",
+   "obra": "E78-segue",
+   "pontos": [
+    [
+     0.5,
+     0.467,
+     1.05
+    ],
+    [
+     0.472,
+     0.4,
+     1.45
+    ]
+   ]
+  },
+  "S03": {
+   "tipo": "passeio",
+   "obra": "E78-monte",
+   "pontos": [
+    [
+     0.5,
+     0.641,
+     1.9
+    ],
+    [
+     0.271,
+     0.652,
+     1.6
+    ]
+   ]
+  },
+  "S04": {
+   "tipo": "passeio",
+   "obra": "E78-pergunta",
+   "pontos": [
+    [
+     0.5,
+     0.537,
+     1.1
+    ],
+    [
+     0.45,
+     0.493,
+     1.8
+    ]
+   ]
+  },
+  "S05": {
+   "tipo": "passeio",
+   "obra": "E78-filipe",
+   "pontos": [
+    [
+     0.358,
+     0.291,
+     1.5
+    ],
+    [
+     0.385,
+     0.279,
+     1.38
+    ]
+   ]
+  },
+  "S06": {
+   "tipo": "passeio",
+   "obra": "E78-andre",
+   "pontos": [
+    [
+     0.43,
+     0.285,
+     1.8
+    ],
+    [
+     0.258,
+     0.345,
+     2.6
+    ]
+   ]
+  },
+  "S07": {
+   "tipo": "passeio",
+   "obra": "E78-duvida",
+   "pontos": [
+    [
+     0.354,
+     0.423,
+     1.0
+    ],
+    [
+     0.3,
+     0.378,
+     1.35
+    ]
+   ]
+  },
+  "S08": {
+   "tipo": "passeio",
+   "obra": "E78-povo",
+   "pontos": [
+    [
+     0.469,
+     0.687,
+     2.3
+    ],
+    [
+     0.501,
+     0.513,
+     1.05
+    ]
+   ]
+  },
+  "S09": {
+   "tipo": "passeio",
+   "obra": "E78-gracas",
+   "pontos": [
+    [
+     0.554,
+     0.5,
+     1.02
+    ],
+    [
+     0.539,
+     0.446,
+     1.18
+    ]
+   ]
+  },
+  "S10": {
+   "tipo": "passeio",
+   "obra": "E78-comem",
+   "pontos": [
+    [
+     0.206,
+     0.482,
+     1.35
+    ],
+    [
+     0.773,
+     0.482,
+     1.35
+    ]
+   ]
+  },
+  "S11": {
+   "tipo": "passeio",
+   "obra": "E78-cestos",
+   "pontos": [
+    [
+     0.5,
+     0.439,
+     1.6
+    ],
+    [
+     0.5,
+     0.464,
+     1.05
+    ]
+   ]
+  },
+  "S11b": {
+   "tipo": "passeio",
+   "obra": "E78-maos",
+   "pontos": [
+    [
+     0.427,
+     0.397,
+     1.0
+    ],
+    [
+     0.397,
+     0.317,
+     1.4
+    ]
+   ],
+   "em": "S11:pouco-0.15"
+  },
+  "S12": {
+   "tipo": "passeio",
+   "obra": "E78-fim",
+   "pontos": [
+    [
+     0.694,
+     0.798,
+     2.0
+    ],
+    [
+     0.5,
+     0.508,
+     1.0
+    ]
+   ]
+  }
+ },
+ "tela_cheia": 1
+}

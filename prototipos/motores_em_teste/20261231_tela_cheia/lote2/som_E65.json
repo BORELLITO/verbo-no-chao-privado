@@ -1,0 +1,166 @@
+{
+ "episodio": "E65",
+ "quadro": "FORA",
+ "ideia": "Começa apertada pela ameaça da dor, abre no nascer da bondade e corre com o pai até o abraço.",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": "as mãos apertadas e a ameaça entram firmes"
+  },
+  "S02": {
+   "funcao": "recolhe",
+   "porque": "a mulher que chora é protegida: nenhum versículo diz isso"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "Romanos fala da bondade com o pulso parado"
+  },
+  "S04": {
+   "funcao": "firme",
+   "porque": "Paulo se dirige a quem julga"
+  },
+  "S05": {
+   "funcao": "abre",
+   "porque": "a virada: o sol nasce e a bondade conduz"
+  },
+  "S06": {
+   "funcao": "descida",
+   "porque": "o filho sai de casa e chega à fome"
+  },
+  "S07": {
+   "funcao": "quieto",
+   "porque": "sozinho entre os animais, ele lembra da casa"
+  },
+  "S08": {
+   "funcao": "calor",
+   "porque": "o pai corre e abraça"
+  },
+  "S09": {
+   "funcao": "pulso",
+   "porque": "Deus corrige os filhos que ama, passo a passo"
+  },
+  "S10": {
+   "funcao": "aperto",
+   "porque": "apontar a dor do outro aperta e é riscado"
+  },
+  "S11": {
+   "funcao": "caminho",
+   "porque": "sofrer não prova que Deus está contra você"
+  },
+  "S12": {
+   "funcao": "volta",
+   "porque": "as mãos do começo agora se abrem para a janela"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 2622272877,
+  "conjunto": "madeira",
+  "tom": "A",
+  "passo_s": 0.322,
+  "desenho": [
+   0,
+   1,
+   2,
+   1,
+   3,
+   1,
+   2,
+   1
+  ],
+  "motivo": [
+   4,
+   5,
+   7,
+   5
+  ],
+  "ritmo": [
+   2,
+   0.5,
+   1,
+   0.5
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "iv",
+    "i"
+   ],
+   "S03": [
+    "i",
+    "VI",
+    "iv",
+    "V"
+   ],
+   "S04": [
+    "i",
+    "iv"
+   ],
+   "S05": [
+    "III",
+    "VII",
+    "IV"
+   ],
+   "S06": [
+    "i"
+   ],
+   "S07": [
+    "i"
+   ],
+   "S08": [
+    "III",
+    "VII"
+   ],
+   "S09": [
+    "i",
+    "iv"
+   ],
+   "S10": [
+    "i",
+    "bII",
+    "V"
+   ],
+   "S11": [
+    "VI",
+    "VII",
+    "III"
+   ],
+   "S12": [
+    "i"
+   ]
+  },
+  "tambor": [
+   2,
+   4,
+   6,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1104,
+   1530
+  ],
+  "tira": [
+   2384,
+   2386,
+   2996
+  ],
+  "caneta": [
+   2369
+  ],
+  "ar": [
+   1474,
+   1490
+  ],
+  "sopro": [
+   1468,
+   1471
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "f0003a913ddf1734"
+}

@@ -1,0 +1,638 @@
+{
+ "episode": "E77",
+ "motor": "historias_pintura",
+ "quadro": "HISTÓRIAS DA BÍBLIA",
+ "montagem": "retabulo",
+ "passagem": "Atos 9:1-22",
+ "passagem_em": "S02:Escrituras",
+ "variacao": {
+  "objeto_simbolo": "a luz: derruba na abertura, cega no meio e volta aos olhos quando Ananias o chama de irmão",
+  "abertura": "Saulo com a espada e o nome aceso, no painel da esquerda; em até que uma luz, o altar corre para o painel da direita e o feixe de luz cai sobre ele",
+  "transicao": "retábulo: à esquerda o perseguidor, à direita quem ele persegue e a luz que o alcança",
+  "virada": "a porta dourada do centro só se abre quando ele ouve a voz de Jesus"
+ },
+ "capa": {
+  "top": "E77-saulo"
+ },
+ "capa_motor": {
+  "linhas": [
+   "no caminho",
+   "de Damasco"
+  ],
+  "ajuste": {
+   "frente": {
+    "sombra": 0.5,
+    "perto": [
+     [
+      0.272,
+      0.17
+     ],
+     [
+      0.289,
+      0.073
+     ],
+     [
+      0.365,
+      0.011
+     ],
+     [
+      0.471,
+      0.0
+     ],
+     [
+      0.617,
+      0.015
+     ],
+     [
+      0.675,
+      0.093
+     ],
+     [
+      0.693,
+      0.192
+     ],
+     [
+      0.711,
+      0.281
+     ],
+     [
+      0.792,
+      0.358
+     ],
+     [
+      0.924,
+      0.409
+     ],
+     [
+      1.0,
+      0.502
+     ],
+     [
+      1.0,
+      1.0
+     ],
+     [
+      0.0,
+      1.0
+     ],
+     [
+      0.0,
+      0.58
+     ],
+     [
+      0.105,
+      0.462
+     ],
+     [
+      0.237,
+      0.374
+     ],
+     [
+      0.295,
+      0.292
+     ]
+    ],
+    "ancora": [
+     0.5,
+     0.237
+    ],
+    "desfoque": 14,
+    "x0": 540,
+    "x1": 540,
+    "y0": 850,
+    "y1": 850,
+    "z0": 0.66,
+    "z1": 0.66
+   }
+  }
+ },
+ "obras": {
+  "E77-saulo": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dyck_Apostel_Paulus%40Nieders._Landesmuseum20160811.JPG?width=3000",
+   "titulo": "O apóstolo Paulo",
+   "autor": "Anthony van Dyck",
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  "E77-luz": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Domenico_Morelli_-_Conversione_di_san_Paolo.png?width=3000",
+   "titulo": "A conversão de São Paulo",
+   "autor": "Domenico Morelli",
+   "lic": "Public domain",
+   "caixa": [
+    0.0207,
+    0.1261,
+    0.9834,
+    0.9226
+   ]
+  },
+  "E77-letras": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zelfportret_als_de_apostel_Paulus_Rijksmuseum_SK-A-4050.jpeg?width=3000",
+   "titulo": "Autorretrato como o apóstolo Paulo (1661)",
+   "autor": "Rembrandt",
+   "lic": "Public domain",
+   "caixa": [
+    0.0177,
+    0.0148,
+    0.9867,
+    0.8667
+   ],
+   "luz": [
+    0.72,
+    0.02,
+    0.8
+   ]
+  },
+  "E77-presa": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drawing%2C_Study_for_%22Early_Christian_Prisoners%22%2C_1840_%28CH_18565791%29.jpg?width=3000",
+   "titulo": "Estudo para \"Cristãos na prisão\" (1840)",
+   "autor": "Daniel Huntington",
+   "lic": "Public domain",
+   "caixa": [
+    0.0855,
+    0.051,
+    0.9053,
+    0.8095
+   ],
+   "luz": [
+    1.15,
+    0,
+    1
+   ]
+  },
+  "E77-estrada": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gillis_van_Coninxloo_%28style_of%29_Landscape_with_a_scene_from_the_life_of_St_Paul_2.jpg?width=3000",
+   "titulo": "Paisagem com cena da vida de São Paulo",
+   "autor": "Follower of Gillis van Coninxloo",
+   "lic": "Public domain",
+   "caixa": [
+    0.0103,
+    0.012,
+    0.9918,
+    0.9849
+   ]
+  },
+  "E77-queda": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Simon_Johannes_van_Douw_-_The_Fall_of_Saul.jpg?width=3000",
+   "titulo": "A queda de Saulo",
+   "autor": "Simon Johannes van Douw",
+   "lic": "Public domain",
+   "caixa": [
+    0.0082,
+    0.0129,
+    0.9918,
+    0.9838
+   ]
+  },
+  "E77-voz": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Denys_Calvaert_-_The_Conversion_of_Saint_Paul.jpg?width=3000",
+   "titulo": "A conversão de São Paulo",
+   "autor": "Denys Calvaert",
+   "lic": "Public domain",
+   "caixa": [
+    0.0095,
+    0.0066,
+    0.9905,
+    0.9668
+   ]
+  },
+  "E77-jesus": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rubens-Rubenshuis-saint_Paul.jpg?width=3000",
+   "titulo": "A conversão de São Paulo",
+   "autor": "Peter Paul Rubens e oficina",
+   "lic": "Public domain",
+   "caixa": [
+    0.0351,
+    0.0132,
+    0.9835,
+    0.8598
+   ]
+  },
+  "E77-cego": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bekering_van_Paulus_Handelingen_van_de_apostelen_%28serietitel%29_Acta_Apostolorum_%28serietitel%29%2C_RP-P-OB-6551.jpg?width=3000",
+   "titulo": "Saulo cego é levado a Damasco (gravura)",
+   "autor": "Philip Galle, segundo Maarten van Heemskerck",
+   "lic": "CC0",
+   "caixa": [
+    0.0619,
+    0.0587,
+    0.9423,
+    0.7653
+   ],
+   "luz": [
+    1.35,
+    0,
+    1
+   ]
+  },
+  "E77-ananias": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jordaens_Apostle.jpg?width=3000",
+   "titulo": "Apóstolo em oração",
+   "autor": "Jacob Jordaens",
+   "lic": "Public domain",
+   "caixa": [
+    0.0072,
+    0.0051,
+    0.9928,
+    0.9932
+   ]
+  },
+  "E77-irmao": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_II_Restout_-_Ananias_Restoring_the_Sight_of_St_Paul_-_WGA19317.jpg?width=3000",
+   "titulo": "Ananias devolve a vista a São Paulo",
+   "autor": "Jean Restout",
+   "lic": "Public domain",
+   "caixa": [
+    0.0108,
+    0.0088,
+    0.9892,
+    0.8916
+   ]
+  },
+  "E77-prega": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint_Paul_preaching_at_Ephesus_by_Eustache_Le_Sueur.jpg?width=3000",
+   "titulo": "São Paulo prega em Éfeso",
+   "autor": "Eustache Le Sueur",
+   "lic": "Public domain",
+   "caixa": [
+    0.0106,
+    0.0088,
+    0.9894,
+    0.7257
+   ]
+  },
+  "E77-paulo": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/St.Paul_by_El_Greco.jpg?width=3000",
+   "titulo": "São Paulo",
+   "autor": "El Greco",
+   "lic": "Public domain",
+   "caixa": [
+    0.0144,
+    0.0088,
+    0.9885,
+    0.9912
+   ]
+  },
+  "E77-ruinas": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni_Paolo_Pannini_-_Saint_Paul_Preaching_in_Campagna_-_O_3763_-_Slovak_National_Gallery.jpg?width=3000",
+   "titulo": "São Paulo prega entre ruínas",
+   "autor": "Giovanni Paolo Panini",
+   "lic": "Public domain",
+   "caixa": [
+    0.0069,
+    0.0102,
+    0.9931,
+    0.9898
+   ]
+  }
+ },
+ "cenas": {
+  "S01": {
+   "tipo": "revelar",
+   "obra": "E77-saulo",
+   "aceso": true,
+   "titulo": "SAULO",
+   "corpo": 290,
+   "pontos": [
+    [
+     0.5,
+     0.414,
+     1.05
+    ],
+    [
+     0.5,
+     0.392,
+     1.22
+    ]
+   ],
+   "painel": "esq",
+   "frente": {
+    "sombra": 0.5,
+    "perto": [
+     [
+      0.272,
+      0.17
+     ],
+     [
+      0.289,
+      0.073
+     ],
+     [
+      0.365,
+      0.011
+     ],
+     [
+      0.471,
+      0.0
+     ],
+     [
+      0.617,
+      0.015
+     ],
+     [
+      0.675,
+      0.093
+     ],
+     [
+      0.693,
+      0.192
+     ],
+     [
+      0.711,
+      0.281
+     ],
+     [
+      0.792,
+      0.358
+     ],
+     [
+      0.924,
+      0.409
+     ],
+     [
+      1.0,
+      0.502
+     ],
+     [
+      1.0,
+      1.0
+     ],
+     [
+      0.0,
+      1.0
+     ],
+     [
+      0.0,
+      0.58
+     ],
+     [
+      0.105,
+      0.462
+     ],
+     [
+      0.237,
+      0.374
+     ],
+     [
+      0.295,
+      0.292
+     ]
+    ],
+    "ancora": [
+     0.5,
+     0.237
+    ],
+    "desfoque": 14,
+    "x0": 540,
+    "x1": 540,
+    "y0": 850,
+    "y1": 850,
+    "z0": 0.62,
+    "z1": 0.72
+   }
+  },
+  "S01b": {
+   "tipo": "passeio",
+   "obra": "E77-luz",
+   "pontos": [
+    [
+     0.526,
+     0.319,
+     1.1
+    ],
+    [
+     0.647,
+     0.681,
+     1.5
+    ]
+   ],
+   "em": "S01:até-0.05",
+   "painel": "dir"
+  },
+  "S02": {
+   "tipo": "passeio",
+   "obra": "E77-letras",
+   "pontos": [
+    [
+     0.479,
+     0.304,
+     1.15
+    ],
+    [
+     0.447,
+     0.261,
+     1.5
+    ]
+   ],
+   "painel": "esq"
+  },
+  "S03": {
+   "tipo": "passeio",
+   "obra": "E77-presa",
+   "pontos": [
+    [
+     0.437,
+     0.428,
+     1.45
+    ],
+    [
+     0.442,
+     0.444,
+     1.05
+    ]
+   ],
+   "painel": "dir"
+  },
+  "S04": {
+   "tipo": "passeio",
+   "obra": "E77-estrada",
+   "pontos": [
+    [
+     0.664,
+     0.684,
+     1.9
+    ],
+    [
+     0.454,
+     0.529,
+     1.2
+    ]
+   ],
+   "painel": "esq"
+  },
+  "S05": {
+   "tipo": "passeio",
+   "obra": "E77-queda",
+   "pontos": [
+    [
+     0.514,
+     0.503,
+     1.2
+    ],
+    [
+     0.734,
+     0.72,
+     1.9
+    ]
+   ],
+   "painel": "dir"
+  },
+  "S06": {
+   "tipo": "passeio",
+   "obra": "E77-voz",
+   "pontos": [
+    [
+     0.65,
+     0.378,
+     1.2
+    ],
+    [
+     0.699,
+     0.332,
+     1.9
+    ]
+   ],
+   "painel": "centro"
+  },
+  "S07": {
+   "tipo": "passeio",
+   "obra": "E77-jesus",
+   "pontos": [
+    [
+     0.374,
+     0.234,
+     1.75
+    ],
+    [
+     0.374,
+     0.281,
+     1.3
+    ]
+   ],
+   "painel": "centro"
+  },
+  "S08": {
+   "tipo": "passeio",
+   "obra": "E77-cego",
+   "pontos": [
+    [
+     0.445,
+     0.458,
+     1.5
+    ],
+    [
+     0.452,
+     0.422,
+     2.1
+    ]
+   ],
+   "painel": "esq"
+  },
+  "S09": {
+   "tipo": "passeio",
+   "obra": "E77-ananias",
+   "pontos": [
+    [
+     0.606,
+     0.324,
+     1.65
+    ],
+    [
+     0.635,
+     0.341,
+     1.45
+    ]
+   ],
+   "painel": "dir"
+  },
+  "S10": {
+   "tipo": "passeio",
+   "obra": "E77-irmao",
+   "pontos": [
+    [
+     0.431,
+     0.499,
+     2.0
+    ],
+    [
+     0.486,
+     0.424,
+     1.35
+    ]
+   ],
+   "painel": "centro"
+  },
+  "S11": {
+   "tipo": "passeio",
+   "obra": "E77-prega",
+   "pontos": [
+    [
+     0.507,
+     0.522,
+     2.2
+    ],
+    [
+     0.507,
+     0.537,
+     1.3
+    ]
+   ],
+   "painel": "centro"
+  },
+  "S11b": {
+   "tipo": "passeio",
+   "obra": "E77-paulo",
+   "pontos": [
+    [
+     0.5,
+     0.324,
+     1.2
+    ],
+    [
+     0.494,
+     0.286,
+     1.7
+    ]
+   ],
+   "em": "S11:É-0.15",
+   "painel": "dir"
+  },
+  "S12": {
+   "tipo": "passeio",
+   "obra": "E77-ruinas",
+   "pontos": [
+    [
+     0.29,
+     0.736,
+     2.0
+    ],
+    [
+     0.483,
+     0.503,
+     1.0
+    ]
+   ],
+   "painel": "centro"
+  }
+ },
+ "tela_cheia": 1
+}

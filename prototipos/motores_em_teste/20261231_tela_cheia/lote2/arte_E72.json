@@ -1,0 +1,624 @@
+{
+ "episode": "E72",
+ "motor": "historias_pintura",
+ "quadro": "HISTÓRIAS DA BÍBLIA",
+ "montagem": "teatro",
+ "passagem": "Êxodo 1-2",
+ "passagem_em": "S02:faraó",
+ "variacao": {
+  "objeto_simbolo": "o cesto: tocado pela mãe na abertura, feito e deixado no rio no meio, aberto pela princesa na virada",
+  "abertura": "a mãe e a irmã entre os juncos, com o nome atrás; na palavra cesto a imagem passa à mãe que põe o menino nele",
+  "transicao": "teatro: a cortina fecha antes das viradas (o bebê escondido, a chegada da princesa e o desfecho); no resto, o cenário sobe ou corre",
+  "virada": "o choro do menino faz a câmera chegar ao rosto dele no cesto, diante da princesa"
+ },
+ "capa": {
+  "top": "E72-mae"
+ },
+ "capa_motor": {
+  "linhas": [
+   "no cesto"
+  ]
+ },
+ "obras": {
+  "E72-mae": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elizabeth_Jane_Gardner_-_Moses_in_the_Bulrushes.jpg?width=3000",
+   "titulo": "Moisés entre os juncos",
+   "autor": "Elizabeth Jane Gardner",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ]
+  },
+  "E72-poe": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mozes_wordt_in_het_biezen_mandje_gelegd%2C_RP-P-OB-70.569.jpg?width=3000",
+   "titulo": "Moisés é posto no cesto (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.225,
+    0.205,
+    0.772,
+    0.755
+   ]
+  },
+  "E72-farao": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacopo_Vignali_-_Pharao%27s_daughter_presents_Moses_-_A_I_372_-_Finnish_National_Gallery.jpg?width=3000",
+   "titulo": "A filha do faraó apresenta Moisés",
+   "autor": "Jacopo Vignali",
+   "lic": "Public domain",
+   "caixa": [
+    0.1,
+    0.15,
+    0.9,
+    0.85
+   ]
+  },
+  "E72-nilo": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_William_Cooke_-_On_the_Nile_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "No Nilo",
+   "autor": "Edward William Cooke",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ],
+   "luz": [
+    1.0,
+    0.12,
+    0.8
+   ]
+  },
+  "E72-esconde": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Good_Mother_by_Jean-Honor%C3%A9_Fragonard.JPG?width=3000",
+   "titulo": "A boa mãe",
+   "autor": "Jean-Honoré Fragonard",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ],
+   "luz": [
+    1.1,
+    0.06,
+    0.9
+   ]
+  },
+  "E72-cesto": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moses_im_Binsenk%C3%B6rbchen_am_Nile_ausgesetzt.JPG?width=3000",
+   "titulo": "Moisés no cesto de juncos (gravura)",
+   "autor": "Bernhard Rode",
+   "lic": "Public domain",
+   "caixa": [
+    0.07,
+    0.08,
+    0.93,
+    0.9
+   ],
+   "luz": [
+    1.3,
+    0,
+    1.1
+   ]
+  },
+  "E72-deixa": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mozes_wordt_in_een_biezen_mandje_in_de_Nijl_gelegd_Mozes_in_het_water_geworpen_%28titel_op_object%29%2C_RP-P-1905-829.jpg?width=3000",
+   "titulo": "Os pais deixam Moisés no rio (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.02,
+    0.02,
+    0.97,
+    0.66
+   ],
+   "luz": [
+    1.15,
+    0,
+    1.05
+   ]
+  },
+  "E72-irma": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Miriam_Watching_the_Finding_of_Moses_in_the_Bulrushes_MET_DP805083.jpg?width=3000",
+   "titulo": "Miriã observa entre os juncos",
+   "autor": "Simeon Solomon",
+   "lic": "CC0",
+   "caixa": [
+    0.15,
+    0.12,
+    0.86,
+    0.82
+   ],
+   "luz": [
+    1.3,
+    0,
+    1.08
+   ]
+  },
+  "E72-princesa": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans_III_Jordaens_-_Finding_of_Moses.jpg?width=3000",
+   "titulo": "O achado de Moisés",
+   "autor": "Hans Jordaens III",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ]
+  },
+  "E72-compaixao": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Studio_of_Peter_Paul_Rubens_-_The_finding_of_Moses.jpg?width=3000",
+   "titulo": "O achado de Moisés",
+   "autor": "Oficina de Peter Paul Rubens",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ]
+  },
+  "E72-ama": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jozef_Geirnaert_-_Finding_of_Moses.jpg?width=3000",
+   "titulo": "O achado de Moisés",
+   "autor": "Jozef Geirnaert",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ]
+  },
+  "E72-paga": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Hogarth_045.jpg?width=3000",
+   "titulo": "Moisés levado à filha do faraó",
+   "autor": "William Hogarth",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ],
+   "luz": [
+    0.8,
+    0.02,
+    0.85
+   ]
+  },
+  "E72-fim": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Femmedecervara_W-A_Bouguereau.JPG?width=3000",
+   "titulo": "Mulher de Cervara e seu filho",
+   "autor": "William-Adolphe Bouguereau",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ]
+  }
+ },
+ "cenas": {
+  "S01": {
+   "tipo": "revelar",
+   "obra": "E72-mae",
+   "aceso": true,
+   "titulo": "MOISÉS",
+   "corpo": 250,
+   "pontos": [
+    [
+     0.55,
+     0.35,
+     1.1
+    ],
+    [
+     0.55,
+     0.36,
+     1.22
+    ]
+   ],
+   "frente": {
+    "sombra": 0.5,
+    "cheio": true,
+    "perto": [
+     [
+      0.35,
+      0.2
+     ],
+     [
+      0.385,
+      0.17
+     ],
+     [
+      0.44,
+      0.165
+     ],
+     [
+      0.485,
+      0.185
+     ],
+     [
+      0.5,
+      0.23
+     ],
+     [
+      0.49,
+      0.26
+     ],
+     [
+      0.55,
+      0.27
+     ],
+     [
+      0.6,
+      0.3
+     ],
+     [
+      0.62,
+      0.345
+     ],
+     [
+      0.66,
+      0.335
+     ],
+     [
+      0.69,
+      0.36
+     ],
+     [
+      0.7,
+      0.392
+     ],
+     [
+      0.722,
+      0.402
+     ],
+     [
+      0.735,
+      0.43
+     ],
+     [
+      0.745,
+      0.48
+     ],
+     [
+      0.72,
+      0.52
+     ],
+     [
+      0.74,
+      0.6
+     ],
+     [
+      0.79,
+      0.66
+     ],
+     [
+      0.83,
+      0.72
+     ],
+     [
+      0.3,
+      0.72
+     ],
+     [
+      0.36,
+      0.66
+     ],
+     [
+      0.38,
+      0.6
+     ],
+     [
+      0.37,
+      0.5
+     ],
+     [
+      0.348,
+      0.43
+     ],
+     [
+      0.3,
+      0.418
+     ],
+     [
+      0.245,
+      0.385
+     ],
+     [
+      0.205,
+      0.345
+     ],
+     [
+      0.215,
+      0.318
+     ],
+     [
+      0.238,
+      0.322
+     ],
+     [
+      0.27,
+      0.362
+     ],
+     [
+      0.31,
+      0.385
+     ],
+     [
+      0.335,
+      0.365
+     ],
+     [
+      0.342,
+      0.33
+     ],
+     [
+      0.355,
+      0.3
+     ],
+     [
+      0.378,
+      0.275
+     ],
+     [
+      0.362,
+      0.24
+     ]
+    ],
+    "ancora": [
+     0.52,
+     0.35
+    ],
+    "desfoque": 14,
+    "x0": 540,
+    "x1": 540,
+    "y0": 925,
+    "y1": 925,
+    "z0": 0.95,
+    "z1": 1.02,
+    "passa": 560
+   }
+  },
+  "S01b": {
+   "tipo": "passeio",
+   "obra": "E72-poe",
+   "pontos": [
+    [
+     0.38,
+     0.42,
+     1.3
+    ],
+    [
+     0.36,
+     0.38,
+     1.45
+    ]
+   ],
+   "em": "S01:cesto-0.25",
+   "cortina": true
+  },
+  "S02": {
+   "tipo": "passeio",
+   "obra": "E72-farao",
+   "pontos": [
+    [
+     0.42,
+     0.4,
+     1.05
+    ],
+    [
+     0.37,
+     0.34,
+     1.3
+    ]
+   ],
+   "cenario": "sobe"
+  },
+  "S03": {
+   "tipo": "passeio",
+   "obra": "E72-nilo",
+   "pontos": [
+    [
+     0.36,
+     0.6,
+     1.45
+    ],
+    [
+     0.52,
+     0.58,
+     1.2
+    ]
+   ],
+   "cenario": "direita"
+  },
+  "S04": {
+   "tipo": "passeio",
+   "obra": "E72-esconde",
+   "pontos": [
+    [
+     0.42,
+     0.5,
+     1.0
+    ],
+    [
+     0.4,
+     0.48,
+     1.12
+    ]
+   ],
+   "cortina": true
+  },
+  "S05": {
+   "tipo": "passeio",
+   "obra": "E72-cesto",
+   "pontos": [
+    [
+     0.35,
+     0.5,
+     1.4
+    ],
+    [
+     0.27,
+     0.52,
+     2.0
+    ]
+   ],
+   "cenario": "esquerda"
+  },
+  "S06": {
+   "tipo": "passeio",
+   "obra": "E72-deixa",
+   "pontos": [
+    [
+     0.58,
+     0.55,
+     1.42
+    ],
+    [
+     0.6,
+     0.5,
+     1.0
+    ]
+   ],
+   "cenario": "direita"
+  },
+  "S07": {
+   "tipo": "passeio",
+   "obra": "E72-irma",
+   "pontos": [
+    [
+     0.6,
+     0.35,
+     1.3
+    ],
+    [
+     0.62,
+     0.32,
+     1.9
+    ]
+   ],
+   "cenario": "sobe"
+  },
+  "S08": {
+   "tipo": "passeio",
+   "obra": "E72-princesa",
+   "pontos": [
+    [
+     0.5,
+     0.42,
+     1.7
+    ],
+    [
+     0.28,
+     0.66,
+     1.9
+    ]
+   ],
+   "suave": true,
+   "cortina": true
+  },
+  "S09": {
+   "tipo": "passeio",
+   "obra": "E72-compaixao",
+   "pontos": [
+    [
+     0.62,
+     0.44,
+     1.7
+    ],
+    [
+     0.64,
+     0.44,
+     1.9
+    ]
+   ],
+   "cenario": "esquerda"
+  },
+  "S10": {
+   "tipo": "passeio",
+   "obra": "E72-ama",
+   "pontos": [
+    [
+     0.62,
+     0.58,
+     2.0
+    ],
+    [
+     0.55,
+     0.48,
+     1.4
+    ]
+   ],
+   "cenario": "direita"
+  },
+  "S11": {
+   "tipo": "passeio",
+   "obra": "E72-paga",
+   "pontos": [
+    [
+     0.24,
+     0.33,
+     1.9
+    ],
+    [
+     0.26,
+     0.35,
+     1.8
+    ],
+    [
+     0.68,
+     0.47,
+     1.7
+    ],
+    [
+     0.7,
+     0.46,
+     1.85
+    ]
+   ],
+   "suave": true,
+   "cortina": true
+  },
+  "S12": {
+   "tipo": "passeio",
+   "obra": "E72-fim",
+   "pontos": [
+    [
+     0.46,
+     0.2,
+     1.7
+    ],
+    [
+     0.46,
+     0.2,
+     1.5
+    ]
+   ],
+   "cenario": "sobe"
+  }
+ },
+ "tela_cheia": 1
+}

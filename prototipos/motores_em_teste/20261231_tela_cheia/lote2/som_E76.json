@@ -1,0 +1,164 @@
+{
+ "episodio": "E76",
+ "quadro": "HDB",
+ "ideia": "Sai do luto e do vazio de Noemi e chega ao menino no colo: a música começa contida, se abre na promessa de Rute e volta quente no fim.",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": "a perda vem na primeira frase: abre firme, com o peso do luto, sem gritar"
+  },
+  "S02": {
+   "funcao": "pulso",
+   "porque": "a família sai de Belém com fome: a história anda no passo da viagem"
+  },
+  "S03": {
+   "funcao": "recolhe",
+   "porque": "três viúvas: a música se recolhe em volta delas"
+  },
+  "S04": {
+   "funcao": "pulso",
+   "porque": "Noemi pega o caminho de volta: o passo retoma"
+  },
+  "S05": {
+   "funcao": "quieto",
+   "porque": "o beijo de despedida de Orfa: quase silêncio"
+  },
+  "S06": {
+   "funcao": "abre",
+   "porque": "a promessa de Rute é a virada: a harmonia se abre no 'eu irei'"
+  },
+  "S07": {
+   "funcao": "descida",
+   "porque": "ela pede para ser chamada de amarga: a melodia desce degrau por degrau"
+  },
+  "S08": {
+   "funcao": "calor",
+   "porque": "Rute colhe espigas para as duas: a casa volta a ter calor"
+  },
+  "S09": {
+   "funcao": "firme",
+   "porque": "Boaz protege Rute: chão firme pela primeira vez"
+  },
+  "S10": {
+   "funcao": "calor",
+   "porque": "casamento e filho: cordas quentes, sem euforia"
+  },
+  "S11": {
+   "funcao": "volta",
+   "porque": "o tema do começo volta, agora com o colo cheio"
+  },
+  "S12": {
+   "funcao": "caminho",
+   "porque": "convite: segue em paz, com a cor da casa"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 2433293361,
+  "conjunto": "casa",
+  "tom": "F",
+  "passo_s": 0.342,
+  "desenho": [
+   0,
+   2,
+   0,
+   1,
+   0,
+   2,
+   3,
+   2
+  ],
+  "motivo": [
+   2,
+   5,
+   4,
+   6,
+   8
+  ],
+  "ritmo": [
+   1,
+   1,
+   1,
+   0.5
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "i",
+    "VI"
+   ],
+   "S03": [
+    "iv",
+    "V"
+   ],
+   "S04": [
+    "i",
+    "VI"
+   ],
+   "S05": [
+    "iv"
+   ],
+   "S06": [
+    "iv",
+    "VII",
+    "III"
+   ],
+   "S07": [
+    "i"
+   ],
+   "S08": [
+    "VI",
+    "III"
+   ],
+   "S09": [
+    "i",
+    "VI"
+   ],
+   "S10": [
+    "VI",
+    "VII"
+   ],
+   "S11": [
+    "i"
+   ],
+   "S12": [
+    "VI",
+    "VII",
+    "III"
+   ]
+  },
+  "tambor": [
+   4,
+   5,
+   7,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   2383,
+   1105
+  ],
+  "tira": [
+   2380,
+   2386,
+   2996
+  ],
+  "caneta": [
+   2998
+  ],
+  "ar": [
+   1461,
+   2607
+  ],
+  "sopro": [
+   2632,
+   2604
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "8ca2267dfd4ced1b"
+}

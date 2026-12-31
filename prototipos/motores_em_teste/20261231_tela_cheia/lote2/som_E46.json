@@ -1,0 +1,172 @@
+{
+ "episodio": "E46",
+ "quadro": "HDB",
+ "ideia": "Sai da injustiça de uma cova fechada e chega à calma de quem confiou e saiu sem um arranhão.",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": "uma cova com leões por causa de uma oração: o choque vem na primeira frase"
+  },
+  "S02": {
+   "funcao": "firme",
+   "porque": "Daniel é honrado no reino, e a música o apresenta com respeito"
+  },
+  "S03": {
+   "funcao": "aperto",
+   "porque": "os rivais procuram um erro e não acham: a armadilha começa"
+  },
+  "S04": {
+   "funcao": "pulso",
+   "porque": "a lei absurda corre pelo palácio e fecha o cerco"
+  },
+  "S05": {
+   "funcao": "oracao",
+   "porque": "a janela aberta, três vezes ao dia, como sempre"
+  },
+  "S06": {
+   "funcao": "descida",
+   "porque": "o rei tenta salvar o amigo e percebe que não consegue"
+  },
+  "S07": {
+   "funcao": "aperto",
+   "porque": "a pedra fecha a entrada da cova"
+  },
+  "S08": {
+   "funcao": "quieto",
+   "porque": "a noite sem comida e sem sono de quem espera o pior"
+  },
+  "S09": {
+   "funcao": "pulso",
+   "porque": "o rei corre de manhã e grita com medo da resposta"
+  },
+  "S10": {
+   "funcao": "abre",
+   "porque": "Daniel responde lá de dentro: um anjo fechou a boca dos leões"
+  },
+  "S11": {
+   "funcao": "vitoria",
+   "porque": "ele sai sem nenhum ferimento: é o ponto mais alto"
+  },
+  "S12": {
+   "funcao": "volta",
+   "porque": "o tema da abertura volta manso, com os leões calados"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 2172302407,
+  "conjunto": "palacio",
+  "tom": "E",
+  "passo_s": 0.351,
+  "desenho": [
+   0,
+   0,
+   2,
+   0,
+   1,
+   0,
+   2,
+   0
+  ],
+  "motivo": [
+   4,
+   5,
+   6,
+   5,
+   6
+  ],
+  "ritmo": [
+   1,
+   2,
+   1,
+   2,
+   1.5
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "i",
+    "iv"
+   ],
+   "S03": [
+    "bII",
+    "V"
+   ],
+   "S04": [
+    "i",
+    "iv"
+   ],
+   "S05": [
+    "i",
+    "VI"
+   ],
+   "S06": [
+    "i"
+   ],
+   "S07": [
+    "i",
+    "bII",
+    "V"
+   ],
+   "S08": [
+    "iv"
+   ],
+   "S09": [
+    "i"
+   ],
+   "S10": [
+    "III",
+    "VII",
+    "IV"
+   ],
+   "S11": [
+    "III",
+    "VII",
+    "i"
+   ],
+   "S12": [
+    "i"
+   ]
+  },
+  "tambor": [
+   3,
+   4,
+   6,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1104,
+   1530
+  ],
+  "tira": [
+   2380,
+   2384,
+   2996
+  ],
+  "caneta": [
+   2376
+  ],
+  "ar": [
+   1474,
+   1461
+  ],
+  "sopro": [
+   1468,
+   1471
+  ]
+ },
+ "extras": [],
+ "ambientes": [
+  {
+   "id": 1789,
+   "de": "S08",
+   "ate": "S08",
+   "nivel": -37
+  }
+ ],
+ "assinatura": "e272726bd19c1e31"
+}

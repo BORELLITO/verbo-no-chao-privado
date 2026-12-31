@@ -1,0 +1,166 @@
+{
+ "episodio": "E60",
+ "quadro": "FORA",
+ "ideia": "Começa com a desculpa pronta, passa pela noite triste do Getsêmani e termina acordada, em vigia e oração.",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": "Pedro aponta para si e a desculpa cai firme"
+  },
+  "S02": {
+   "funcao": "pulso",
+   "porque": "a desculpa anda leve, com riso de quem encerra o assunto"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "vigiai e orai, lido com o pulso parado"
+  },
+  "S04": {
+   "funcao": "firme",
+   "porque": "o versículo começa pela ordem, não pela desculpa"
+  },
+  "S05": {
+   "funcao": "recolhe",
+   "porque": "noite no Getsêmani e Jesus triste"
+  },
+  "S06": {
+   "funcao": "quieto",
+   "porque": "os amigos dormem, quase silêncio"
+  },
+  "S07": {
+   "funcao": "descida",
+   "porque": "da promessa à negação de Pedro, degrau por degrau"
+  },
+  "S08": {
+   "funcao": "calor",
+   "porque": "Jesus conhecia a fraqueza e avisou com cuidado"
+  },
+  "S09": {
+   "funcao": "abre",
+   "porque": "a virada no mar: fraqueza é motivo para pedir ajuda"
+  },
+  "S10": {
+   "funcao": "caminho",
+   "porque": "Pedro chora e é chamado de novo"
+  },
+  "S11": {
+   "funcao": "aperto",
+   "porque": "o vigia cochila e o tempo aperta: ore antes"
+  },
+  "S12": {
+   "funcao": "volta",
+   "porque": "no lugar da desculpa, alguém acordado em oração"
+  }
+ },
+ "final": "menor",
+ "sorteio": {
+  "semente": 3327942114,
+  "conjunto": "madeira",
+  "tom": "D",
+  "passo_s": 0.319,
+  "desenho": [
+   0,
+   2,
+   1,
+   2,
+   0,
+   2,
+   3,
+   1
+  ],
+  "motivo": [
+   4,
+   5,
+   4,
+   6,
+   7
+  ],
+  "ritmo": [
+   1.5,
+   1.5,
+   1.5,
+   2,
+   2
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "i",
+    "VI"
+   ],
+   "S03": [
+    "i",
+    "VI",
+    "iv",
+    "V"
+   ],
+   "S04": [
+    "i",
+    "VII"
+   ],
+   "S05": [
+    "iv",
+    "i"
+   ],
+   "S06": [
+    "i"
+   ],
+   "S07": [
+    "i"
+   ],
+   "S08": [
+    "III",
+    "VI"
+   ],
+   "S09": [
+    "VI",
+    "VII",
+    "III"
+   ],
+   "S10": [
+    "iv",
+    "VII"
+   ],
+   "S11": [
+    "iv",
+    "V"
+   ],
+   "S12": [
+    "i"
+   ]
+  },
+  "tambor": [
+   2,
+   4,
+   7,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1530,
+   2383
+  ],
+  "tira": [
+   2380,
+   2384,
+   2389
+  ],
+  "caneta": [
+   2369
+  ],
+  "ar": [
+   1490,
+   2607
+  ],
+  "sopro": [
+   2604,
+   2632
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "dbc80ac2c562a271"
+}
