@@ -6,8 +6,8 @@
  "passagem_em": "S02:Mordecai",
  "variacao": {
   "objeto_simbolo": "a carta: na mão de Ester na abertura, a ordem de Hamã no meio e a carta que ela escreve no fim",
-  "abertura": "Ester de pé com a carta na mão e o nome atrás; na palavra entrar a câmera a atravessa e cai na sala do trono",
-  "transicao": "atravessa Ester na abertura; a luz se fecha nos três dias de jejum e reabre com ela diante do rei",
+  "abertura": "Ester de pé com a carta na mão e o nome atrás; na palavra entrar a cortina fecha e reabre na sala do trono",
+  "transicao": "teatro: a cortina fecha na entrada proibida, na ordem de Hamã, no terceiro dia e na queda dele; no resto o cenário corre ou sobe",
   "virada": "o dedo do rei aponta: a câmera vai dele até Hamã"
  },
  "capa": {
@@ -19,7 +19,7 @@
   ],
   "ajuste": {
    "titulo": "ESTER",
-   "corpo": 300,
+   "corpo": 250,
    "frente": {
     "desfoque": 14,
     "sombra": 0.5,
@@ -359,7 +359,7 @@
    "obra": "E55-ester",
    "aceso": true,
    "titulo": "ESTER",
-   "corpo": 300,
+   "corpo": 250,
    "pontos": [
     [
      0.47,
@@ -372,7 +372,6 @@
      1.45
     ]
    ],
-   "saida": "atravessar",
    "frente": {
     "desfoque": 14,
     "sombra": 0.5,
@@ -515,8 +514,8 @@
      1.6
     ]
    ],
-   "saida": "fusao",
-   "em": "S01:entrar-0.1"
+   "em": "S01:entrar-0.1",
+   "cortina": true
   },
   "S02": {
    "tipo": "passeio",
@@ -533,7 +532,7 @@
      1.35
     ]
    ],
-   "saida": "fusao"
+   "cenario": "direita"
   },
   "S03": {
    "tipo": "passeio",
@@ -550,7 +549,7 @@
      2.8
     ]
    ],
-   "saida": "fusao"
+   "cenario": "esquerda"
   },
   "S04": {
    "tipo": "passeio",
@@ -577,8 +576,8 @@
      1.85
     ]
    ],
-   "saida": "fusao",
-   "suave": true
+   "suave": true,
+   "cortina": true
   },
   "S05": {
    "tipo": "passeio",
@@ -605,8 +604,8 @@
      1.7
     ]
    ],
-   "saida": "fusao",
-   "suave": true
+   "suave": true,
+   "cenario": "esquerda"
   },
   "S06": {
    "tipo": "passeio",
@@ -623,7 +622,7 @@
      1.95
     ]
    ],
-   "saida": "vela"
+   "cenario": "sobe"
   },
   "S07": {
    "tipo": "passeio",
@@ -640,7 +639,7 @@
      1.45
     ]
    ],
-   "saida": "fusao"
+   "cortina": true
   },
   "S08": {
    "tipo": "passeio",
@@ -667,8 +666,8 @@
      1.8
     ]
    ],
-   "saida": "fusao",
-   "suave": true
+   "suave": true,
+   "cenario": "direita"
   },
   "S09": {
    "tipo": "passeio",
@@ -695,8 +694,8 @@
      1.9
     ]
    ],
-   "saida": "fusao",
-   "suave": true
+   "suave": true,
+   "cenario": "esquerda"
   },
   "S10": {
    "tipo": "passeio",
@@ -713,8 +712,8 @@
      1.8
     ]
    ],
-   "saida": "fusao",
-   "suave": true
+   "suave": true,
+   "cortina": true
   },
   "S11": {
    "tipo": "passeio",
@@ -731,7 +730,7 @@
      2.0
     ]
    ],
-   "saida": "fusao"
+   "cenario": "sobe"
   },
   "S11b": {
    "tipo": "passeio",
@@ -748,8 +747,8 @@
      1.6
     ]
    ],
-   "saida": "vela",
-   "em": "S11:Mesmo-0.15"
+   "em": "S11:Mesmo-0.15",
+   "cenario": "direita"
   },
   "S12": {
    "tipo": "passeio",
@@ -766,7 +765,9 @@
      1.4
     ]
    ],
-   "saida": "fusao"
+   "cenario": "sobe"
   }
- }
+ },
+ "montagem": "teatro",
+ "tela_cheia": 1
 }

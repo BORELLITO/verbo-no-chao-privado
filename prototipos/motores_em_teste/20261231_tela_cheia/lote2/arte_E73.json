@@ -294,6 +294,13 @@
    "autor": "Isaac Levitan",
    "lic": "Public domain"
   },
+  "E73-goyen5": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_van_Goyen_-_Landscape_with_Two_Oaks_-_WGA10186.jpg",
+   "titulo": "Carvalhos ao vento",
+   "autor": "Jan van Goyen",
+   "lic": "Public domain"
+  },
   "E73-levitan11": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Issak_Levitan_-_The_Oak.jpg",
@@ -340,6 +347,15 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E73-goyen5",
+     "ponto": [
+      0.5,
+      0.5
+     ],
+     "estacao": "Z"
+    },
     {
      "e": "estampa",
      "obra": "E73-levitan4",

@@ -1,0 +1,165 @@
+{
+ "episodio": "E55",
+ "quadro": "HDB",
+ "ideia": "Sai do medo de entrar na sala do rei sem ser chamada e chega a um povo que sobreviveu.",
+ "cenas": {
+  "S01": {
+   "funcao": "aperto",
+   "porque": "ela podia morrer só por entrar"
+  },
+  "S02": {
+   "funcao": "caminho",
+   "porque": "a órfã criada pelo primo vira rainha da Pérsia"
+  },
+  "S03": {
+   "funcao": "quieto",
+   "porque": "o segredo sobre o seu povo"
+  },
+  "S04": {
+   "funcao": "aperto",
+   "porque": "Hamã consegue a ordem de morte"
+  },
+  "S05": {
+   "funcao": "firme",
+   "porque": "quem sabe foi para uma hora como esta: decisão firme"
+  },
+  "S06": {
+   "funcao": "recolhe",
+   "porque": "três dias de jejum: a música quase some"
+  },
+  "S07": {
+   "funcao": "pulso",
+   "porque": "ela se veste de rainha e entra na sala"
+  },
+  "S08": {
+   "funcao": "abre",
+   "porque": "o cetro estendido: a música se abre"
+  },
+  "S09": {
+   "funcao": "aperto",
+   "porque": "o banquete vira acusação contra Hamã"
+  },
+  "S10": {
+   "funcao": "descida",
+   "porque": "Hamã cai e a ordem muda"
+  },
+  "S11": {
+   "funcao": "vitoria",
+   "porque": "o povo sobreviveu, mesmo sem o nome de Deus no texto"
+  },
+  "S12": {
+   "funcao": "volta",
+   "porque": "a melodia do começo volta em paz"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 2217424198,
+  "conjunto": "noite",
+  "tom": "D",
+  "passo_s": 0.308,
+  "desenho": [
+   0,
+   1,
+   0,
+   2,
+   0,
+   1,
+   3
+  ],
+  "motivo": [
+   2,
+   0,
+   2,
+   3,
+   4
+  ],
+  "ritmo": [
+   2,
+   2,
+   2,
+   0.5
+  ],
+  "harmonia": {
+   "S01": [
+    "iv",
+    "V"
+   ],
+   "S02": [
+    "iv",
+    "VII"
+   ],
+   "S03": [
+    "i"
+   ],
+   "S04": [
+    "bII",
+    "V"
+   ],
+   "S05": [
+    "i",
+    "VII"
+   ],
+   "S06": [
+    "iv",
+    "i"
+   ],
+   "S07": [
+    "i",
+    "VI"
+   ],
+   "S08": [
+    "iv",
+    "VII",
+    "III"
+   ],
+   "S09": [
+    "i",
+    "bII",
+    "V"
+   ],
+   "S10": [
+    "i"
+   ],
+   "S11": [
+    "VI",
+    "VII",
+    "i"
+   ],
+   "S12": [
+    "i"
+   ]
+  },
+  "tambor": [
+   2,
+   4,
+   6,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1105,
+   1530
+  ],
+  "tira": [
+   2996,
+   2386,
+   2384
+  ],
+  "caneta": [
+   2998
+  ],
+  "ar": [
+   2607,
+   2605
+  ],
+  "sopro": [
+   2604,
+   2632
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "0404d544dca1687f"
+}
