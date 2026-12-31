@@ -218,6 +218,100 @@
     0.98,
     0.68
    ]
+  },
+  "E37-galhos": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/St_Jacob%27s_church%2C_Winterswijk%2C_by_Piet_Mondriaan.jpg",
+   "titulo": "Igreja de São Tiago, Winterswijk (árvore)",
+   "autor": "Piet Mondrian",
+   "lic": "Public domain"
+  },
+  "E37-nave": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%27Interior_of_a_Church%27%2C_oil_on_canvas_painting_by_Emanuel_de_Witte%2C_c._1680%2C_Cleveland_Museum_of_Art.JPG",
+   "titulo": "Interior de uma igreja",
+   "autor": "Emanuel de Witte",
+   "lic": "Public domain"
+  },
+  "E37-feira": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Old_Fish_Market%2C_Exeter.jpg",
+   "titulo": "O velho mercado de peixe, Exeter",
+   "autor": "Autor desconhecido",
+   "lic": "Public domain"
+  },
+  "E37-dados": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/De_dobbelaars_Rijksmuseum_SK-C-300.jpeg?width=3000",
+   "titulo": "Os jogadores de dados",
+   "autor": "David Teniers, o Jovem",
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.64
+   ]
+  },
+  "E37-naufragio": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Matthieu_van_Plattenberg_-_A_Dutch_Ship_Running_on_to_a_Rocky_Coast.jpg",
+   "titulo": "Navio contra a costa rochosa",
+   "autor": "Matthieu van Plattenberg",
+   "lic": "Public domain"
+  },
+  "E37-porto": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Merchants_in_a_Southern_Port_by_Thomas_Wyck_c1660.jpg?width=3000",
+   "titulo": "Mercadores num porto do sul",
+   "autor": "Thomas Wijck",
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.6
+   ]
+  },
+  "E37-mesa": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haarlem-17th_Century_Dutch_-_A_Still_Life_of_a_Roemer%2C_plate%2C_lemon_and_bread_on_a_table_-_1628_-_1032015T161331.jpg",
+   "titulo": "Natureza-morta com pão, limão e taça",
+   "autor": "Monogramista DVH",
+   "lic": "Public domain",
+   "caixa": [
+    0.03,
+    0.03,
+    0.97,
+    0.96
+   ]
+  },
+  "E37-trigo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Weizenfeld_hinter_dem_Hospital_Saint-Paul_%28Die_Ernte%29.jpeg?width=3000",
+   "titulo": "Campo de trigo atrás do hospital Saint-Paul",
+   "autor": "Vincent van Gogh",
+   "lic": "Public domain"
+  },
+  "E37-sopa": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laurits_Andersen_Ring_-_Interi%C3%B8r_fra_Landsbyen_Ring_-_1882.png?width=3000",
+   "titulo": "Interior na aldeia de Ring",
+   "autor": "Laurits Andersen Ring",
+   "lic": "Public domain"
+  },
+  "E37-porta": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammersh%C3%B8i%2C_Interi%C3%B8r_Den_gamle_bil%C3%A6ggerovn_Albertines_Lyst%2C_Lyngby%2C_1888%2C_KMS7246%2C_Statens_Museum_for_Kunst.jpg?width=3000",
+   "titulo": "Interior com o velho fogão, Lyngby",
+   "autor": "Vilhelm Hammershøi",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ]
   }
  },
  "cenas": {
@@ -253,6 +347,10 @@
     ]
    ],
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E37-galhos"
+    },
     {
      "e": "recorte",
      "obra": "E37-cambista",
@@ -366,6 +464,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E37-nave",
+     "ponto": [
+      0.5,
+      0.45
+     ]
+    },
+    {
      "e": "tira",
      "id": "r1",
      "texto": "1 TIMÓTEO",
@@ -477,6 +583,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E37-feira",
+     "ponto": [
+      0.45,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E37-pao",
      "x": 30,
@@ -518,6 +632,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E37-dados",
+     "ponto": [
+      0.45,
+      0.5
+     ]
+    },
+    {
      "e": "etiqueta",
      "texto": "1 TIMÓTEO 6:9",
      "x": 66,
@@ -539,7 +661,7 @@
      "e": "tira",
      "id": "v2",
      "texto": "TENTAÇÃO",
-     "y": 880,
+     "y": 835,
      "fs": 76,
      "em": "S06:tentação-0.2",
      "rot": -2.0,
@@ -550,7 +672,7 @@
      "e": "tira",
      "id": "v3",
      "texto": "ARMADILHAS",
-     "y": 990,
+     "y": 940,
      "fs": 92,
      "em": "S06:armadilhas-0.20",
      "rot": 1.4,
@@ -587,6 +709,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E37-naufragio",
+     "ponto": [
+      0.3,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E37-judas",
      "x": 40,
@@ -620,6 +750,14 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E37-porto",
+     "ponto": [
+      0.42,
+      0.5
+     ]
+    },
     {
      "e": "recorte",
      "obra": "E37-pesador",
@@ -682,6 +820,14 @@
     "giro": -1.1
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E37-mesa",
+     "ponto": [
+      0.36,
+      0.5
+     ]
+    },
     {
      "e": "etiqueta",
      "texto": "1 TIMÓTEO 6:6",
@@ -770,6 +916,15 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E37-trigo",
+     "ponto": [
+      0.6,
+      0.5
+     ],
+     "w": 1760
+    },
+    {
      "e": "foto",
      "obra": "E37-respigas",
      "x": -130,
@@ -809,6 +964,14 @@
     "giro": -0.8
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E37-sopa",
+     "ponto": [
+      0.62,
+      0.5
+     ]
+    },
     {
      "e": "etiqueta",
      "texto": "1 TIMÓTEO 6:17-18",
@@ -852,6 +1015,14 @@
     "giro": 1.0
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E37-porta",
+     "ponto": [
+      0.6,
+      0.5
+     ]
+    },
     {
      "e": "recorte",
      "obra": "E37-balanca",

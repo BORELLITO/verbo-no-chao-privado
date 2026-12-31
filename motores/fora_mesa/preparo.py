@@ -33,6 +33,16 @@ def papel(out, w, h, r, rug=6, cor=(247, 250, 252)):
     A.png(out, c.clip(0, 255).astype(np.uint8), cv2.GaussianBlur(o, (0, 0), .9)); return W, H
 
 
+def estampa(im, out, cor, forca=.62, ponto=(.5, .5), W=1400, H=2260):
+    """Mesa forrada (dono, 30/12/2026 21:33: a pintura ocupa o video todo): a pintura impressa em meio-tom na propria cor da mesa, de ponta a ponta, por baixo dos recortes. Nunca compete com a peca nem com a legenda."""
+    h, w = im.shape[:2]; k = max(W / w, H / h); im = cv2.resize(im, (round(w * k) + 1, round(h * k) + 1), interpolation=cv2.INTER_CUBIC if k > 1 else cv2.INTER_AREA); h, w = im.shape[:2]
+    x, y = (int(np.clip(p * n - m / 2, 0, n - m)) for p, n, m in ((ponto[0], w, W), (ponto[1], h, H))); im = im[y:y + H, x:x + W]
+    l = cv2.createCLAHE(2.2, (5, 5)).apply(cv2.cvtColor(im, cv2.COLOR_BGR2GRAY)).astype(np.float32) / 255; a, b = np.percentile(l, (2, 98)); l = np.clip((l - a) / (b - a + 1e-6), 0, 1)
+    yy, xx = np.mgrid[0:H, 0:W]; u, v = (xx + yy) * .7071 * np.pi / 7, (yy - xx) * .7071 * np.pi / 7; l = .6 * l + .4 * np.clip((l - (.5 + .155 * (np.cos(u) + np.cos(v)))) * 5 + .5, 0, 1)
+    c = np.array(cor[::-1], np.float32); esc = c * (1 - forca) ; clr = np.minimum(c * (1 + .42 * forca) + 40 * forca, 255); o = esc + (clr - esc) * l[..., None] ** 1.05
+    A.jpg(out, (o + A.ruido(H, W, ((3, 1.6), (1, 1.8)), np.random.default_rng(5))[..., None]).clip(0, 255).astype(np.uint8))
+
+
 def segunda_cor(nome):
     """Outra cor do mesmo catalogo, a mais distante com a MESMA claridade: assim a logo e a caneta continuam legiveis nas duas folhas."""
     p = json.loads((Path(__file__).parent / "paletas.json").read_text(encoding="utf8")); a = np.array(p[nome]["mesa"], float)
@@ -56,6 +66,9 @@ def preparar(plano, obra_path, d):
                     a = None if e["e"] == "foto" else A.mascara(im, *(m.get("limiar") or (50, 130)), apagar=e.get("apagar") or m.get("apagar") or ())
                     feitas[k] = (f, recorte(im, a, d / f, e.get("gama") or m.get("gama", .8), 0 if e["e"] == "foto" else 15))
                 e["arq"], sh = feitas[k]; e["h"] = round((e["w"] - (36 if e["e"] == "foto" else 0)) * sh[0] / sh[1]) + (40 if e["e"] == "foto" else 0)
+            elif e["e"] == "estampa":
+                m = plano["obras"][e["obra"]]; e["arq"] = f"e_{s}_{i}.jpg"; e.setdefault("w", 1400); e.setdefault("h", 2260); e.setdefault("x", 540 - e["w"] // 2); e.setdefault("y", -170)
+                estampa(A.abrir(obra_path(e["obra"]), e.get("caixa") or m.get("caixa"), 2600), d / e["arq"], cor["mesa"], e.get("forca", .62), e.get("ponto", (.5, .5)), e["w"], e["h"])
             elif e["e"] == "tira":
                 fs = e.get("fs", 86); lg = lambda z: ImageFont.truetype(str(NUC / "ArchivoBlack-Regular.ttf"), z).getlength(e["texto"]) - .02 * z * len(e["texto"])
                 while lg(fs) > 850: fs -= 1
