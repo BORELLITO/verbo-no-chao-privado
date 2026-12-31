@@ -4,7 +4,7 @@ Entrada: run/media.json {"mode": "check|upload|check_capa|upload_capa", "episode
 Fonte dos mp4: artefato vnc-build do run indicado em "runs" ({"E08": <run_id>}; vale 3 dias) ou, sem run, pasta indicada em VNC_MEDIA_SRC (padrao fonte/backfill; no workflow e a branch de recarga ou o artefato vnc-build).
 Credenciais: CLOUDINARY_CLOUD_NAME, CLOUDINARY_API_KEY, CLOUDINARY_API_SECRET (segredos do repo); o segredo nunca e impresso.
 public_id = vnc/<quadro><numero>-<10 primeiros hex do sha256>: estavel, repetivel e nao adivinhavel."""
-import hashlib, json, os, sys, time, urllib.request, urllib.error
+import hashlib, json, os, re, sys, time, urllib.request, urllib.error
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -151,16 +151,58 @@ def conferir_url(url, tamanho):
         return {"http": e.code, "content_type": "", "tamanho_ok": False, "tamanho_remoto": -1}
 
 
+def listar_hospedagem(cloud, key, secret):
+    """So leitura: tudo que esta em vnc/ na hospedagem [{public_id, tipo, bytes, criado}]."""
+    import requests
+    out = []
+    for tipo in ("video", "image"):
+        cur = None
+        while True:
+            r = requests.get(f"https://api.cloudinary.com/v1_1/{cloud}/resources/{tipo}/upload", params={"prefix": "vnc/", "max_results": 500, **({"next_cursor": cur} if cur else {})}, auth=(key, secret), timeout=60)
+            if r.status_code != 200: raise MediaError(f"listar falhou HTTP {r.status_code}: {r.text[:200]}")
+            d = r.json(); out += [{"public_id": x["public_id"], "tipo": tipo, "bytes": x.get("bytes"), "criado": x.get("created_at")} for x in d.get("resources", [])]; cur = d.get("next_cursor")
+            if not cur: break
+    return out
+
+
+def em_uso(root=ROOT):
+    """Ids que nunca se apagam: todos os citados em publicacao/midia_v1.json (o que se posta e o que ja foi postado)."""
+    d = json.loads((root / "publicacao/midia_v1.json").read_text(encoding="utf8"))
+    return {x for v in d.values() if isinstance(v, dict) for x in v.values() if isinstance(x, str) and x.startswith("vnc/")}
+
+
+def excluir_hospedagem(cfg, cloud, key, secret, root=ROOT):
+    """Definitivo. So com a frase do dono, id por id, e nunca um id em uso."""
+    import requests
+    ids = cfg.get("excluir") or []
+    if cfg.get("exclusao_liberada_pelo_dono") is not True or len(str(cfg.get("frase_do_dono", ""))) < 10: raise MediaError("falta a liberacao do dono para excluir")
+    ruim = [i for i in ids if not re.fullmatch(r"vnc/[a-z]+\d+(-capa)?-[0-9a-f]{10}", i)]; uso = sorted(set(ids) & em_uso(root))
+    if not ids or ruim or uso: raise MediaError(f"exclusao recusada: formato {ruim[:3]} em uso {uso[:3]}")
+    res = {}
+    for i in ids:
+        tipo = "image" if "-capa-" in i else "video"; ts = int(time.time()); p = {"invalidate": "true", "public_id": i, "timestamp": ts}
+        r = requests.post(f"https://api.cloudinary.com/v1_1/{cloud}/{tipo}/destroy", data={**p, "api_key": key, "signature": assinar(p, secret)}, timeout=60)
+        res[i] = r.json().get("result") if r.status_code == 200 else f"HTTP {r.status_code}"
+    return res
+
+
 def main(argv):
     cfg = json.loads((ROOT / "run/media.json").read_text(encoding="utf8"))
     mode = argv[0] if argv else cfg.get("mode", "check")
-    if mode not in ("check", "upload", "check_capa", "upload_capa", "verify_remoto", "upload_seguro"):
+    if mode not in ("check", "upload", "check_capa", "upload_capa", "verify_remoto", "upload_seguro", "listar", "excluir"):
         raise MediaError(f"modo invalido: {mode}")
     raiz = os.environ.get("VNC_MEDIA_SRC", "fonte/backfill")
     cloud = os.environ.get("CLOUDINARY_CLOUD_NAME", "")
     key, secret = os.environ.get("CLOUDINARY_API_KEY", ""), os.environ.get("CLOUDINARY_API_SECRET", "")
-    if mode in ("upload", "upload_capa", "upload_seguro") and not (cloud and key and secret):
+    if mode in ("upload", "upload_capa", "upload_seguro", "listar", "excluir") and not (cloud and key and secret):
         raise MediaError("credenciais Cloudinary ausentes")
+    if mode == "listar":
+        for x in listar_hospedagem(cloud, key, secret): print("VNC_MEDIA_ITEM " + json.dumps(x), flush=True)
+        return []
+    if mode == "excluir":
+        r = excluir_hospedagem(cfg, cloud, key, secret); [print("VNC_MEDIA_EXCLUIDO", k, v, flush=True) for k, v in r.items()]
+        if any(v not in ("ok", "not found") for v in r.values()): raise MediaError("alguma exclusao falhou")
+        return []
     out = []
     for ep in cfg["episodes"]:
         if mode.endswith("_capa"):

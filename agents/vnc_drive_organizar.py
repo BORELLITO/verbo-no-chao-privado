@@ -13,7 +13,7 @@ from agents import vnc_naming as N
 
 ROOT = Path(__file__).resolve().parents[1]
 DESTINOS = {"estoque": "ESTOQUE", "postados": "POSTADOS"}
-MODOS = ("listar", "organizar", "padronizar", "arrumar")
+MODOS = ("listar", "organizar", "padronizar", "arrumar", "inventario")
 
 
 class DriveOrgError(RuntimeError):
@@ -84,6 +84,9 @@ def main(argv=None):
     if mode == "padronizar":
         from agents.vnc_drive_padronizar import main as _pad
         return _pad()
+    if mode == "inventario":   # so leitura: cada arquivo do ESTOQUE (31/12/2026)
+        for x in json.loads(D.rc(["lsjson", "-R", "--files-only", "--hash", f"gd:{D.ROOT_NAME}/ESTOQUE"], D.rclone_env()) or "[]"): print("VNC_DRIVE_ITEM", json.dumps({"p": x["Path"], "b": x["Size"], "m": x["ModTime"][:19], "md5": (x.get("Hashes") or {}).get("md5")}, ensure_ascii=False))
+        return 0
     if mode == "arrumar":
         from agents.vnc_drive_arrumar import main as _arr
         return _arr(cfg, D.rclone_env())
