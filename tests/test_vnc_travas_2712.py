@@ -33,8 +33,9 @@ class Travas2712(unittest.TestCase):
             q = copy.deepcopy(p); q["obras"][k]["lic"] = lic; self.assertTrue([x for x in T.validar(q) if "licenca" in x], lic)
 
     def test_trilha_trocada_depois_do_registro(self):
-        c = ler("episodes/E72.json"); self.assertEqual(P.music_check("E72", c, R), [])
-        c["music_page"] = ler("episodes/E71.json")["music_page"]; self.assertTrue([x for x in P.music_check("E72", c, R) if "nao e a registrada" in x])
+        r = self.raiz("data", "episodes", "contracts"); (r / "contracts/som_E72.json").unlink(missing_ok=True)   # desde 31/12 o E72 tem trilha composta; aqui vale o caminho da trilha registrada
+        c = ler("episodes/E72.json"); self.assertEqual(P.music_check("E72", c, r), [])
+        c["music_page"] = ler("episodes/E71.json")["music_page"]; self.assertTrue([x for x in P.music_check("E72", c, r) if "nao e a registrada" in x])
 
     def test_capa_diferente_da_hospedada_nao_posta(self):
         r = self.raiz("data", "episodes", "publicacao", "contracts", "assets/voice"); self.assertFalse([x for x in V.conteudo("E72", r) if "capa" in x])
