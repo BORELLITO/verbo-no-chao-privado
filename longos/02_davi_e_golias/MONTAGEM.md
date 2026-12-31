@@ -17,3 +17,10 @@ Pendente: decidir o FUGEL no encontro (bloco 7) ou só na abertura; 15 a 20 obra
 - Clipes Mixkit usados, todos "Stock Video Free License", não guardados no repositório: 5026, 5028, 1944, 4059, 1962, 1968, 50947, 50951, 4426, 51585. Descartados por licença restrita: 27438, 14899, 9704, 35524, 45298, 47285, 5943.
 - Som: trilha composta para as cenas, passos do gigante e da corrida no compasso da imagem, trovão, multidão, rio, silêncio após a queda. -15,8 LUFS, pico -1,3.
 - Scripts: `amostra_estilo/abertura_v2/`.
+
+## ESTILO APROVADO PELO DONO (31/12/2026 18:38, "Autorizo") e abertura v3 com voz
+- Aprovado: filmagem real + pinturas em camadas (abertura v2) como estilo de montagem do Davi e Golias. Vale para este vídeo longo; os Shorts não mudam.
+- Autorizada a voz gratuita (Chatterbox) SÓ da abertura. O resto da narração depende de novo ok do dono.
+- Voz: 54 tomadas (6 linhas, 3 intensidades, 3 cada), workflow `hnc-voz-tomadas` no repo do vídeo longo, run 53042606834, ramo `voz-ep02v3-abertura`. Escolhidas: L1_C2, L2_B1, L3_A1, L4_B1, L5_C0, L6_C1 (Whisper médio ouviu todas as palavras certas; timbre entre 93 e 111 Hz). Texto selado sem mudar palavra.
+- v3: 41 s; legendas no tempo da fala; "a queda" dita junto com o tombo; pernas de Davi articuladas; estalo de fogo alto demais (v2, 3,8 s) corrigido. Voz 11,5 dB acima da música; -16,1 LUFS, pico -1,9.
+- Estado: v3 TESTADA por máquina e vista quadro a quadro; NÃO aprovada pelo dono ainda. Scripts em `amostra_estilo/abertura_v3/`.
