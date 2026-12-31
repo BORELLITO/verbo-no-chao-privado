@@ -152,3 +152,4 @@ Regra nova do dono: escrever em docs/05 com data e frase, acrescentar aqui e na 
 ## Acréscimo de 30/12/2026, 20:39
 - LOGO NOVA mandada pelo dono: `marca/v6/`. Substitui a logo B (28/12) em toda montagem nova. Trava: `contracts/vnc_style_lock_v1.json`. Fonte: docs/05, LOGO NOVA.
 - 30/12, 21:33 e 23:07: SEM FADE cobrindo o vídeo e NÍVEL do FORA 17 em todos (docs/05). No FORA, mesa forrada (`estampa`).
+- 31/12, 05:28: TELA CHEIA nas seis montagens dos três quadros, motores v20 (DORES e HISTÓRIAS) e v19 (FORA); refazer TODOS os não postados nesse nível, na ordem da grade e depois os de fora dela; cada um vai ao dono antes da troca. Trava: `tela_cheia` em `motores/travas.py` e `tests/test_vnc_dores_tela_cheia.py`. Substitui o que as INSTRUCOES diziam de valer só na Cena a cena.

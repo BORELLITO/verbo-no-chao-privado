@@ -81,3 +81,8 @@ A faixa de lado a lado (até y 370, em `mural` e `pintura`) e a mancha redonda a
 - Uma pintura diferente por estação, ligada à fala (raiz = galhos, armadilhas = jogadores, dores = naufrágio). Paisagem, interior e natureza-morta funcionam melhor que figura inteira.
 - Olhar o terço de baixo: é ali que aparecem pés. Cortar com `caixa` antes dos joelhos.
 - A capa usa sozinha a primeira estampa do plano. Gerador de exemplo: `prototipos/melhoria_estoque/gera_f17.py`.
+
+## Mesa forrada em TODO vídeo novo ou refeito (dono, 30/12 23:07 e 31/12/2026 05:28)
+- Plano leva `"tela_cheia": 1`; a trava (`motores/travas.py`, `tela_cheia`) reprova estação sem `estampa`. Vale nas seis montagens.
+- Câmera da página até z 1.02 para nada encostar na logo; tiras acima de y 900, longe da legenda e sem repetir a palavra dela.
+- Modelos aprovados: FORA 17, 18 e 19.

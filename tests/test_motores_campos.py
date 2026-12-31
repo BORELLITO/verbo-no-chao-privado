@@ -25,7 +25,7 @@ class Campos(unittest.TestCase):
 
     def test_altura_do_recorte_na_capa_e_respeitada(self):
         from motores.fora_mesa.capa import plano_capa
-        p = copy.deepcopy(next(x for x in PLANOS if x["episode"] == "E37")); cfg = ler(R / "episodes/E37.json"); y = lambda: next(e for e in plano_capa(p, cfg)["cenas"]["S01"]["elementos"] if "obra" in e)["y"]
+        p = copy.deepcopy(next(x for x in PLANOS if x["episode"] == "E37")); cfg = ler(R / "episodes/E37.json"); y = lambda: next(e for e in plano_capa(p, cfg)["cenas"]["S01"]["elementos"] if "obra" in e and e["e"] != "estampa")["y"]
         self.assertEqual(y(), 430); p["capa_motor"]["y"] = 470; self.assertEqual(y(), 470)
 
     def test_trocar_so_a_cor_nao_faz_capa_nova(self):

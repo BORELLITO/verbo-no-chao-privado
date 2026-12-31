@@ -73,7 +73,21 @@ def validar(p):
         if t[:1] != ["revelar"]: e.append("a primeira cena deve ser 'revelar' (rosto visivel desde o primeiro quadro)")
         if not p.get("passagem"): e.append("passagem biblica obrigatoria")
         e += _historias(p)
-    return e + _engessado(p)
+    return e + _engessado(p) + tela_cheia(p)
+
+
+def tela_cheia(p):
+    """Dono, 30/12 21:33 e 31/12/2026 05:28: a pintura ocupa o video todo. Em DORES e HISTORIAS o proprio motor garante; no FORA depende do plano (`estampa` em cada estacao). Vale para plano marcado com `tela_cheia: 1` (todo plano novo ou refeito); os antigos ja aprovados ficam como estao."""
+    if not p.get("tela_cheia"): return []
+    e = []; cs = p.get("cenas", {})
+    if p.get("motor") == "fora_mesa":
+        vis = {}
+        for s, c in cs.items():
+            k = c.get("estacao") or s
+            if k not in vis: vis[k] = s
+            if any(x.get("e") == "estampa" for x in c.get("elementos", [])): vis[k] = None
+        e += [f"{s}: a mesa esta sem pintura de fundo (falta `estampa` nesta estacao)" for s in vis.values() if s]
+    return e
 
 
 def assinatura(p):

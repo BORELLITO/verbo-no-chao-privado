@@ -1,0 +1,912 @@
+{
+ "episode": "E43",
+ "motor": "historias_pintura",
+ "quadro": "HISTÓRIAS DA BÍBLIA",
+ "passagem": "Êxodo 14",
+ "passagem_em": "S03:faraó",
+ "variacao": {
+  "objeto_simbolo": "a mão estendida entre o exército e o mar",
+  "abertura": "o rosto de Moisés com o nome aceso dentro da moldura; em \"exército\" a câmera corre pela parede e para no carro do faraó",
+  "transicao": "galeria: cada cena é um quadro pendurado; a câmera anda pela parede, entra na pintura e segue para a próxima",
+  "virada": "o quadro escuro do vento dá lugar ao caminho aberto no meio do mar"
+ },
+ "capa": {
+  "top": "E43-novelli"
+ },
+ "capa_motor": {
+  "linhas": [
+   "e o mar"
+  ],
+  "ajuste": {
+   "titulo": "MOISÉS",
+   "corpo": 235,
+   "frente": {
+    "desfoque": 26,
+    "perto": [
+     [
+      0.21,
+      0.33
+     ],
+     [
+      0.22,
+      0.22
+     ],
+     [
+      0.28,
+      0.13
+     ],
+     [
+      0.37,
+      0.07
+     ],
+     [
+      0.47,
+      0.05
+     ],
+     [
+      0.6,
+      0.055
+     ],
+     [
+      0.72,
+      0.1
+     ],
+     [
+      0.8,
+      0.18
+     ],
+     [
+      0.82,
+      0.27
+     ],
+     [
+      0.79,
+      0.37
+     ],
+     [
+      0.72,
+      0.43
+     ],
+     [
+      0.67,
+      0.52
+     ],
+     [
+      0.64,
+      0.62
+     ],
+     [
+      0.62,
+      0.75
+     ],
+     [
+      0.66,
+      0.82
+     ],
+     [
+      0.65,
+      0.9
+     ],
+     [
+      0.6,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      0.52
+     ],
+     [
+      0.12,
+      0.53
+     ],
+     [
+      0.28,
+      0.58
+     ],
+     [
+      0.33,
+      0.5
+     ],
+     [
+      0.31,
+      0.42
+     ],
+     [
+      0.24,
+      0.4
+     ]
+    ],
+    "ancora": [
+     0.55,
+     0.3
+    ],
+    "x0": 500,
+    "x1": 505,
+    "y0": 850,
+    "y1": 850,
+    "z0": 0.88,
+    "z1": 0.94
+   }
+  }
+ },
+ "obras": {
+  "E43-novelli": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mos%C3%A8,_Pietro_Novelli.jpg?width=3000",
+   "titulo": "Moisés",
+   "autor": "Pietro Novelli",
+   "lic": "Public domain"
+  },
+  "E43-saida": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David_Roberts-IsraelitesLeavingEgypt_1828.jpg?width=3000",
+   "titulo": "A saída dos israelitas do Egito (1828)",
+   "autor": "David Roberts",
+   "lic": "Public domain"
+  },
+  "E43-carros": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Circle_of_Juan_de_la_Corte_-_The_Israelites_crossing_the_Red_Sea_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Os israelitas e o Mar Vermelho (os carros do faraó)",
+   "autor": "Círculo de Juan de la Corte",
+   "lic": "Public domain"
+  },
+  "E43-medo": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Passage_de_la_mer_Rouge_LCCN2004669582.jpg?width=3000",
+   "titulo": "Passagem do Mar Vermelho (litografia)",
+   "autor": "autor não identificado (Library of Congress)",
+   "lic": "Public domain",
+   "caixa": [
+    0.115,
+    0.14,
+    0.895,
+    0.785
+   ]
+  },
+  "E43-cranach": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucas_Cranach_d._%C3%84._(Werkst.)_-_Moses_und_die_Wolkens%C3%A4ule_(nach_1530).jpg?width=3000",
+   "titulo": "Moisés e a coluna de nuvem",
+   "autor": "Ateliê de Lucas Cranach, o Velho",
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.84
+   ]
+  },
+  "E43-pepijn": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marten_Pepijn_-_Crossing_of_the_Red_Sea.jpg?width=3000",
+   "titulo": "A travessia do Mar Vermelho",
+   "autor": "Maarten Pepyn",
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.66
+   ]
+  },
+  "E43-nuvem": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A_Column_of_Oriental_Travelers_Scattered_by_a_Dust_Storm_(The_Israelites_Passing_through_the_Wilderness_Preceded_by_the_Pillar_of_Clouds)_MET_DP805116.jpg?width=3000",
+   "titulo": "Os israelitas guiados pela coluna de luz",
+   "autor": "William West",
+   "lic": "CC0",
+   "caixa": [
+    0.025,
+    0.035,
+    0.975,
+    0.9
+   ]
+  },
+  "E43-gesto": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans_Jordaens_III_-_Jews_crossing_the_Red_Sea_(Exodus_14-21-28)_-_M.Ob.2418_-_National_Museum_in_Warsaw.jpg?width=3000",
+   "titulo": "Os israelitas atravessam o Mar Vermelho",
+   "autor": "Hans Jordaens III (atribuído)",
+   "lic": "Public domain",
+   "caixa": [
+    0.01,
+    0.02,
+    0.985,
+    0.9128
+   ]
+  },
+  "E43-travessia": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans_Jordaens_(III)_-_The_crossing_of_the_Red_Sea.jpg?width=3000",
+   "titulo": "A travessia do Mar Vermelho",
+   "autor": "Hans Jordaens III",
+   "lic": "Public domain"
+  },
+  "E43-martin": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Destruction_of_Pharaoh's_Host,_by_John_Martin_(Getty_103QTX).jpg?width=3000",
+   "titulo": "As águas cobrem o exército do faraó",
+   "autor": "John Martin",
+   "lic": "CC0",
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.97
+   ]
+  },
+  "E43-margem": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hieronymus_Francken_III_-_The_Israelites_after_crossing_the_Red_Sea.jpg?width=3000",
+   "titulo": "Os israelitas depois da travessia",
+   "autor": "Hieronymus Francken III",
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0.2772,
+    1,
+    0.66
+   ]
+  },
+  "E43-rosto": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Church_of_Panagia_tou_Arakos,_nave,_center_bay,_drum,_wall_paintings,_Lagoudera,_Cyprus_-_Prophet_Moses,_detail_of_head_-_MSBZ004_BF_T_Lag_E_22_2_-_Dumbarton_Oaks.jpg?width=3000",
+   "titulo": "O profeta Moisés (afresco, Lagoudera, Chipre)",
+   "autor": "mestre bizantino anônimo, séc. XII",
+   "lic": "CC0"
+  },
+  "E43-exercito": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Pharaoh_Tutankhamun_destroying_his_enemies.jpg?width=3000",
+   "titulo": "O faraó Tutancâmon contra os inimigos (arca pintada)",
+   "autor": "artista egípcio desconhecido",
+   "lic": "Public domain",
+   "caixa": [
+    0.17,
+    0.16,
+    0.83,
+    0.84
+   ]
+  },
+  "E43-escravos": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1867_Edward_Poynter_-_Israel_in_Egypt.jpg",
+   "titulo": "Israel no Egito",
+   "autor": "Edward Poynter",
+   "lic": "Public domain"
+  },
+  "E43-deserto": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Israelites_in_the_Wilderness.jpg",
+   "titulo": "Os israelitas no deserto",
+   "autor": "Jacopo Bassano",
+   "lic": "Public domain"
+  },
+  "E43-aoki": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AokiShigeru-1906-Moses_at_the_Red_Sea.png",
+   "titulo": "Moisés no Mar Vermelho",
+   "autor": "Shigeru Aoki",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.02,
+    0.98,
+    0.74
+   ]
+  },
+  "E43-coluna": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chrispijn_van_den_Broeck_%28Attr.%29_-_The_crossing_of_the_Red_Sea.jpeg",
+   "titulo": "A travessia do Mar Vermelho",
+   "autor": "atribuído a Crispijn van den Broeck",
+   "lic": "Public domain"
+  },
+  "E43-vento": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent_Malo_-_Moses_parting_the_Red_Sea.jpg",
+   "titulo": "Moisés abre o Mar Vermelho",
+   "autor": "Vincent Malo",
+   "lic": "Public domain"
+  },
+  "E43-caminho": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucas_Cranach_d.%C3%84._-_Zug_der_Israeliten_durch_das_Rote_Meer_%28Staatsgalerie_Aschaffenburg%29.jpg?width=3000",
+   "titulo": "A passagem dos israelitas pelo Mar Vermelho",
+   "autor": "Lucas Cranach, o Velho",
+   "lic": "Public domain"
+  },
+  "E43-cavaleiros": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vernietiging_van_het_Egyptische_leger_in_de_Rode_Zee_Van_Moyses_en_Pharao_%28serietitel%29_Geschiedenis_van_Mozes_voor_de_Exodus_%28serietitel%29_Den_Grooten_Figuer-Bibel_%28..%29_%28serietitel%29%2C_RP-P-1982-306-88.jpg?width=3000",
+   "titulo": "A destruição do exército egípcio no Mar Vermelho (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.07,
+    0.08,
+    0.94,
+    0.86
+   ],
+   "luz": 1.45
+  },
+  "E43-praia": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cornelis_de_Wael_-_Crossing_of_the_Red_Sea.jpg",
+   "titulo": "A travessia do Mar Vermelho",
+   "autor": "Cornelis de Wael",
+   "lic": "Public domain"
+  }
+ },
+ "cenas": {
+  "S01": {
+   "tipo": "revelar",
+   "obra": "E43-novelli",
+   "pontos": [
+    [
+     0.55,
+     0.4,
+     1.0
+    ],
+    [
+     0.55,
+     0.36,
+     1.1
+    ]
+   ],
+   "titulo": "MOISÉS",
+   "corpo": 235,
+   "frente": {
+    "desfoque": 26,
+    "perto": [
+     [
+      0.21,
+      0.33
+     ],
+     [
+      0.22,
+      0.22
+     ],
+     [
+      0.28,
+      0.13
+     ],
+     [
+      0.37,
+      0.07
+     ],
+     [
+      0.47,
+      0.05
+     ],
+     [
+      0.6,
+      0.055
+     ],
+     [
+      0.72,
+      0.1
+     ],
+     [
+      0.8,
+      0.18
+     ],
+     [
+      0.82,
+      0.27
+     ],
+     [
+      0.79,
+      0.37
+     ],
+     [
+      0.72,
+      0.43
+     ],
+     [
+      0.67,
+      0.52
+     ],
+     [
+      0.64,
+      0.62
+     ],
+     [
+      0.62,
+      0.75
+     ],
+     [
+      0.66,
+      0.82
+     ],
+     [
+      0.65,
+      0.9
+     ],
+     [
+      0.6,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      0.52
+     ],
+     [
+      0.12,
+      0.53
+     ],
+     [
+      0.28,
+      0.58
+     ],
+     [
+      0.33,
+      0.5
+     ],
+     [
+      0.31,
+      0.42
+     ],
+     [
+      0.24,
+      0.4
+     ]
+    ],
+    "ancora": [
+     0.55,
+     0.3
+    ],
+    "x0": 500,
+    "x1": 505,
+    "y0": 965,
+    "y1": 950,
+    "z0": 1.08,
+    "z1": 1.14,
+    "sombra": 0.5
+   },
+   "aceso": true
+  },
+  "S01b": {
+   "tipo": "passeio",
+   "obra": "E43-exercito",
+   "pontos": [
+    [
+     0.42,
+     0.5,
+     1.5
+    ],
+    [
+     0.55,
+     0.5,
+     1.05
+    ]
+   ],
+   "em": "S01:exército-0.1"
+  },
+  "S02": {
+   "tipo": "passeio",
+   "obra": "E43-saida",
+   "pontos": [
+    [
+     0.56,
+     0.56,
+     1.0
+    ],
+    [
+     0.6,
+     0.62,
+     1.42
+    ]
+   ]
+  },
+  "S02b": {
+   "tipo": "passeio",
+   "obra": "E43-escravos",
+   "pontos": [
+    [
+     0.72,
+     0.62,
+     1.25
+    ],
+    [
+     0.42,
+     0.68,
+     1.5
+    ]
+   ],
+   "em": "S02:escravidão-0.4"
+  },
+  "S03": {
+   "tipo": "passeio",
+   "obra": "E43-carros",
+   "pontos": [
+    [
+     0.3,
+     0.55,
+     1.5
+    ],
+    [
+     0.62,
+     0.5,
+     1.65
+    ]
+   ]
+  },
+  "S04": {
+   "tipo": "passeio",
+   "obra": "E43-medo",
+   "pontos": [
+    [
+     0.42,
+     0.55,
+     1.55
+    ],
+    [
+     0.4,
+     0.5,
+     1.2
+    ]
+   ]
+  },
+  "S05": {
+   "tipo": "passeio",
+   "obra": "E43-cranach",
+   "pontos": [
+    [
+     0.82,
+     0.5,
+     1.2
+    ],
+    [
+     0.5,
+     0.4762,
+     1.3
+    ]
+   ]
+  },
+  "S05b": {
+   "tipo": "passeio",
+   "obra": "E43-deserto",
+   "pontos": [
+    [
+     0.3,
+     0.5,
+     1.4
+    ],
+    [
+     0.35,
+     0.5,
+     1.0
+    ]
+   ],
+   "em": "S05:morrer-0.4"
+  },
+  "S06": {
+   "tipo": "passeio",
+   "obra": "E43-pepijn",
+   "pontos": [
+    [
+     0.52,
+     0.6364,
+     1.2
+    ],
+    [
+     0.55,
+     0.6364,
+     1.3
+    ]
+   ],
+   "frente": {
+    "desfoque": 7,
+    "perto": [
+     [
+      0.545,
+      0.197
+     ],
+     [
+      0.56,
+      0.1288
+     ],
+     [
+      0.595,
+      0.1288
+     ],
+     [
+      0.62,
+      0.2121
+     ],
+     [
+      0.68,
+      0.2424
+     ],
+     [
+      0.75,
+      0.197
+     ],
+     [
+      0.83,
+      0.1515
+     ],
+     [
+      0.83,
+      0.197
+     ],
+     [
+      0.76,
+      0.2879
+     ],
+     [
+      0.68,
+      0.3333
+     ],
+     [
+      0.66,
+      0.4545
+     ],
+     [
+      0.69,
+      0.6364
+     ],
+     [
+      0.66,
+      0.8485
+     ],
+     [
+      0.63,
+      1
+     ],
+     [
+      0.53,
+      1
+     ],
+     [
+      0.46,
+      0.9394
+     ],
+     [
+      0.48,
+      0.7273
+     ],
+     [
+      0.52,
+      0.5455
+     ],
+     [
+      0.51,
+      0.3939
+     ],
+     [
+      0.545,
+      0.303
+     ]
+    ],
+    "ancora": [
+     0.6,
+     0.6364
+    ],
+    "x0": 600,
+    "x1": 590,
+    "y0": 1345,
+    "y1": 1350,
+    "z0": 1.04,
+    "z1": 1.06
+   }
+  },
+  "S06b": {
+   "tipo": "passeio",
+   "obra": "E43-aoki",
+   "pontos": [
+    [
+     0.2,
+     0.3,
+     1.35
+    ],
+    [
+     0.2,
+     0.3,
+     1.48
+    ]
+   ],
+   "em": "S06:Senhor-0.35"
+  },
+  "S07": {
+   "tipo": "passeio",
+   "obra": "E43-nuvem",
+   "pontos": [
+    [
+     0.42,
+     0.55,
+     1.4
+    ],
+    [
+     0.45,
+     0.5,
+     1.02
+    ]
+   ]
+  },
+  "S07b": {
+   "tipo": "passeio",
+   "obra": "E43-coluna",
+   "pontos": [
+    [
+     0.4,
+     0.3,
+     1.5
+    ],
+    [
+     0.48,
+     0.45,
+     1.02
+    ]
+   ],
+   "em": "S07:entre-0.4"
+  },
+  "S08": {
+   "tipo": "passeio",
+   "obra": "E43-gesto",
+   "pontos": [
+    [
+     0.425,
+     0.6452,
+     1.75
+    ],
+    [
+     0.445,
+     0.6129,
+     1.6
+    ]
+   ]
+  },
+  "S08b": {
+   "tipo": "passeio",
+   "obra": "E43-vento",
+   "pontos": [
+    [
+     0.74,
+     0.45,
+     1.0
+    ],
+    [
+     0.76,
+     0.45,
+     1.4
+    ]
+   ],
+   "em": "S08:vento-0.4"
+  },
+  "S09": {
+   "tipo": "passeio",
+   "obra": "E43-travessia",
+   "pontos": [
+    [
+     0.18,
+     0.55,
+     1.25
+    ],
+    [
+     0.62,
+     0.62,
+     1.4
+    ]
+   ]
+  },
+  "S09b": {
+   "tipo": "passeio",
+   "obra": "E43-caminho",
+   "pontos": [
+    [
+     0.2,
+     0.45,
+     1.75
+    ],
+    [
+     0.24,
+     0.45,
+     1.3
+    ]
+   ],
+   "em": "S09:Israel-0.3"
+  },
+  "S10": {
+   "tipo": "passeio",
+   "obra": "E43-cavaleiros",
+   "pontos": [
+    [
+     0.72,
+     0.6,
+     1.35
+    ],
+    [
+     0.62,
+     0.55,
+     1.05
+    ]
+   ]
+  },
+  "S10b": {
+   "tipo": "passeio",
+   "obra": "E43-martin",
+   "pontos": [
+    [
+     0.42,
+     0.62,
+     1.65
+    ],
+    [
+     0.47,
+     0.56,
+     1.03
+    ]
+   ],
+   "em": "S10:águas-0.4"
+  },
+  "S11": {
+   "tipo": "passeio",
+   "obra": "E43-margem",
+   "pontos": [
+    [
+     0.44,
+     0.5036,
+     1.7
+    ],
+    [
+     0.42,
+     0.5821,
+     2.05
+    ]
+   ],
+   "harpa": [
+    57,
+    60,
+    64,
+    69,
+    72,
+    76
+   ]
+  },
+  "S11b": {
+   "tipo": "passeio",
+   "obra": "E43-praia",
+   "pontos": [
+    [
+     0.35,
+     0.6,
+     1.45
+    ],
+    [
+     0.4,
+     0.55,
+     1.0
+    ]
+   ],
+   "em": "S11:confiou-0.4"
+  },
+  "S12": {
+   "tipo": "passeio",
+   "obra": "E43-rosto",
+   "pontos": [
+    [
+     0.54,
+     0.48,
+     1.14
+    ],
+    [
+     0.52,
+     0.47,
+     1.0
+    ]
+   ]
+  }
+ },
+ "montagem": "galeria"
+}

@@ -2,7 +2,7 @@ name: VNC versao arte dos Shorts (privado)
 # Gatilho: run/arte.json {"episode":"E37","nonce":".."}. Monta o Short no MOTOR DO QUADRO (pasta motores/) com a voz ja gerada. Plano sem motor nao monta (visual antigo bloqueado). Nao gera voz, nao gasta, nao publica. Saida: artefato "arte-build" (3 dias). O gatilho se consome no fim.
 on:
   push:
-    branches: ["main", "teste/historias-profundidade"]
+    branches: ["main"]
     paths: ["run/arte.json"]
   workflow_call:   # a linha inteira (vnc-linha.yml) usa este mesmo workflow, com as mesmas travas
     inputs:
@@ -143,7 +143,7 @@ jobs:
         run: echo 'VNC_COVER_REPROVADA - o video esta no artefato, mas falta a capa' && exit 1
   consome:
     needs: build
-    if: ${{ !cancelled() && inputs.episodio == '' && github.ref == 'refs/heads/main' }}   # chamado pela linha, quem consome o gatilho e a linha
+    if: ${{ !cancelled() && inputs.episodio == '' }}   # chamado pela linha, quem consome o gatilho e a linha
     runs-on: ubuntu-24.04
     permissions:
       contents: write

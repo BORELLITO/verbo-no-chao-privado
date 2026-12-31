@@ -7,14 +7,7 @@
   "sha256": "3e5bf52dba86b9618d877079775e49d19eb2943debb44d853790b0f49b579cbd",
   "aprovado": "28/12/2026 19:40, \"Aprovado, e já deixa como regra, atualiza tudo nas instruções, memória e etc, e deixa o logo no vídeo 10% menor\" (marca nova e logo 10% menor); antes, 24/12/2026: legenda na posição e no tamanho oficiais. v13: só velocidade, imagem idêntica byte a byte (dono, 28/12/2026 20:56: \"Tenta otimizar isso aí, tenta organizar certinho para ganhar, sem perder obviamente toda a configuração\"). v14: só o prazo de espera do navegador, imagem igual"
  },
- "em_teste": {
-  "quadro": "DORES",
-  "episodio": "E45",
-  "motivo": "pintura na tela inteira nas seis montagens, sem escurecer o pe do quadro",
-  "motores": [
-   "dores_luz"
-  ]
- },
+ "em_teste": null,
  "quadros": {
   "FORA": {
    "motor": "fora_mesa",
@@ -54,10 +47,10 @@
   },
   "DORES": {
    "motor": "dores_luz",
-   "modelo": "E48",
-   "aprovado": "dono, 30/12/2026 21:26: \"Aprovado\" (DORES 23 com a pintura até o fim da tela na montagem Cena a cena, já com a logo nova)",
-   "versao": 19,
-   "sha256": "6e98da7201c33eeec2ce54632626031d8f86d28d64b5ebb61e88ff214a7c504e",
+   "modelo": "E45",
+   "aprovado": "31/12/2026 05:28: \"Aprovado, ja vamos aproveitar e ajustar todos videos que não foram atualizados\"",
+   "versao": 20,
+   "sha256": "cb2b0148ef05466cc0e1e2accb1b6273e07bdc248752bfc78a2a0e6b1bb89a52",
    "nome": "DORES DA VIDA",
    "estilo": "Uma luz",
    "prancha": "docs/img/modelo_DORES.jpg",
@@ -87,10 +80,10 @@
   },
   "HDB": {
    "motor": "historias_pintura",
-   "modelo": "E39",
-   "aprovado": "30/12/2026 21:33, HISTÓRIAS 5: \"esses fade cobrindo boa área do video não está aprovado, isso deve sair dos motores, a pintura deve ocupar o vídeo todo, como você fez agora nos últimos vídeos\"",
-   "versao": 19,
-   "sha256": "ece22f91df220a49c098a4d7cac27cf9b6c7b8d51f0b782405e92612657f370a",
+   "modelo": "E43",
+   "aprovado": "31/12/2026 05:28: \"Aprovado, ja vamos aproveitar e ajustar todos videos que não foram atualizados\"",
+   "versao": 20,
+   "sha256": "d533d87641f2e12a02424f155862d8e4cde111cbd4eff7e3e3ff6b2c88f35c2a",
    "nome": "HISTÓRIAS DA BÍBLIA",
    "estilo": "Dentro da pintura",
    "prancha": "docs/img/modelo_HISTORIAS.jpg",

@@ -20,7 +20,7 @@
 ## DORES DA VIDA: "Uma luz"
 ![modelo](img/modelo_DORES.jpg)
 
-- **Motor:** `dores_luz` v19. Aprovado: dono, 30/12/2026 21:26: "Aprovado" (DORES 23 com a pintura até o fim da tela na montagem Cena a cena, já com a logo nova). Episódio-modelo: `contracts/arte_E48.json`.
+- **Motor:** `dores_luz` v20. Aprovado: 31/12/2026 05:28: "Aprovado, ja vamos aproveitar e ajustar todos videos que não foram atualizados". Episódio-modelo: `contracts/arte_E45.json`.
 - **Sempre igual:** mundo em preto e branco frio; um único ponto dourado, sempre no mesmo lugar da tela; a luz amanhece no versículo; pessoa na frente da luz, com profundidade; versículo em letra serifada; o resto em letra lisa; legenda branca, palavra falada em lilás.
 - **Muda a cada episódio:** montagem (6, sempre sorteada, nunca igual às 3 últimas): cena a cena, caminhada, uma pintura só, a porta, vitral, de costas; posição da luz a cada episódio; fonte do ouro (água, porta, janela, vela); câmera e passagens; trilha.
 - **Nunca:** segunda cor de destaque; papel, tiras ou caneta; tela preta nos primeiros 10 s; rosto escuro demais para o celular; faixa escura no alto por causa da logo (dono, 29/12/2026 21:06).
@@ -29,7 +29,7 @@
 ## HISTÓRIAS DA BÍBLIA: "Dentro da pintura"
 ![modelo](img/modelo_HISTORIAS.jpg)
 
-- **Motor:** `historias_pintura` v19. Aprovado: 30/12/2026 21:33, HISTÓRIAS 5: "esses fade cobrindo boa área do video não está aprovado, isso deve sair dos motores, a pintura deve ocupar o vídeo todo, como você fez agora nos últimos vídeos". Episódio-modelo: `contracts/arte_E39.json`.
+- **Motor:** `historias_pintura` v20. Aprovado: 31/12/2026 05:28: "Aprovado, ja vamos aproveitar e ajustar todos videos que não foram atualizados". Episódio-modelo: `contracts/arte_E43.json`.
 - **Sempre igual:** pintura em cor plena ou gravura da própria história; câmera que entra na pintura (atravessa a figura na montagem original); nome grande dourado atrás da figura na abertura; legenda branca, palavra falada em dourado; história em terceira pessoa.
 - **Muda a cada episódio:** montagem (6, sempre sorteada, nunca igual às 3 últimas): dentro da pintura, galeria, teatro, retábulo, mergulho, profundidade (aprovada em 30/12/2026 no lugar do mosaico, aposentado); figura da abertura e a segunda pintura em que a câmera cai; caminho da câmera; travessias e saídas; sons ligados à cena; trilha.
 - **Nunca:** preto e branco com ponto dourado (é do DORES); papel e tiras (é do FORA); personagem de outra história com o nome trocado; faixa escura no alto por causa da logo (dono, 29/12/2026 21:06).
@@ -41,4 +41,7 @@ Legenda 76 px com base em y 1344, logo novo (selo gravado, 189 px) no topo e med
 ## Se precisar mudar um estilo
 1. `python -m motores.identidade testar <QUADRO> <EP> "o que muda"` (um por vez). 2. Montar e mostrar o antes e agora. 3. Só com o ok do dono: `aprovar` com a frase dele. Sem ok: `encerrar` e voltar o código.
 
-**Teste aberto agora:** DORES em E45: pintura na tela inteira nas seis montagens, sem escurecer o pe do quadro
+**Teste aberto agora:** nenhum.
+
+## Tela cheia (dono, 30/12/2026 21:33 e 31/12/2026 05:28)
+Faz parte da identidade dos três quadros: a pintura ocupa o vídeo inteiro, do topo ao pé, nas seis montagens de cada quadro (no FORA, a mesa é forrada com `estampa`). Modelos aprovados: DORES 20 a 23, FORA 17 a 19, HISTÓRIAS 5 a 7.

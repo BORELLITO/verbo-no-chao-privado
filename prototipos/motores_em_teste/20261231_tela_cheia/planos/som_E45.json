@@ -1,0 +1,164 @@
+{
+ "episodio": "E45",
+ "quadro": "DORES",
+ "ideia": "Começa na vigília de quem não dorme com medo do amanhã e chega à manhã em que ninguém está sozinho.",
+ "cenas": {
+  "S01": {
+   "funcao": "descida",
+   "porque": "o medo do amanhã rouba o sono: a melodia já entra descendo"
+  },
+  "S02": {
+   "funcao": "recolhe",
+   "porque": "a casa dorme e só a cabeça anda: quase nada de música"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "basta ao dia o seu próprio mal: a voz fica limpa"
+  },
+  "S04": {
+   "funcao": "firme",
+   "porque": "Jesus não prometeu amanhã fácil, e a música não promete"
+  },
+  "S05": {
+   "funcao": "recolhe",
+   "porque": "comida e roupa: preocupação de casa simples"
+  },
+  "S06": {
+   "funcao": "abre",
+   "porque": "as aves são sustentadas, e você vale mais"
+  },
+  "S07": {
+   "funcao": "caminho",
+   "porque": "planejar sim, carregar o amanhã não"
+  },
+  "S08": {
+   "funcao": "calor",
+   "porque": "procurar ajuda também é cuidado: alguém segura a mão"
+  },
+  "S09": {
+   "funcao": "oracao",
+   "porque": "eu te entrego o amanhã: um instrumento só"
+  },
+  "S10": {
+   "funcao": "caminho",
+   "porque": "um passo escrito no papel"
+  },
+  "S11": {
+   "funcao": "abre",
+   "porque": "a luz do dia chega"
+  },
+  "S12": {
+   "funcao": "calor",
+   "porque": "o amanhã não chegou, e hoje há companhia"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 2345946743,
+  "conjunto": "violoncelo",
+  "tom": "C",
+  "passo_s": 0.454,
+  "desenho": [
+   0,
+   1,
+   2,
+   3,
+   2,
+   1
+  ],
+  "motivo": [
+   2,
+   1,
+   0,
+   2
+  ],
+  "ritmo": [
+   2,
+   1,
+   1
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "i",
+    "v"
+   ],
+   "S03": [
+    "VI",
+    "III",
+    "VII"
+   ],
+   "S04": [
+    "i",
+    "VI"
+   ],
+   "S05": [
+    "iv",
+    "V"
+   ],
+   "S06": [
+    "III",
+    "VII",
+    "IV"
+   ],
+   "S07": [
+    "VI",
+    "VII"
+   ],
+   "S08": [
+    "VI",
+    "VII"
+   ],
+   "S09": [
+    "iv",
+    "III"
+   ],
+   "S10": [
+    "VI",
+    "VII"
+   ],
+   "S11": [
+    "VI",
+    "VII",
+    "III"
+   ],
+   "S12": [
+    "VI",
+    "VII"
+   ]
+  },
+  "tambor": [
+   1,
+   5,
+   7,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1104,
+   1530
+  ],
+  "tira": [
+   2996,
+   2384,
+   2380
+  ],
+  "caneta": [
+   2376
+  ],
+  "ar": [
+   1490,
+   2607
+  ],
+  "sopro": [
+   2632,
+   2604
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "19668d2c7e69316e"
+}

@@ -4,10 +4,10 @@
 | Parte | Situação |
 |---|---|
 | Motores (3) | prontos, aprovados, selos em dia; suíte de testes no main |
-| Último postado | DORES 19 (DEUS É O NOSSO REFÚGIO), 29/12 às 19:05, nas 4 redes; links em `data/postagens.json` |
-| Próximo a postar | HISTÓRIAS 5 (DAVI E GOLIAS), 30/12 às 21:49; grade: `python tools/vnc_producao.py grade` |
-| Estoque | 51 vídeos aprovados, no Drive ESTOQUE e hospedados: 16 da grade liberada (30/12 a 14/01) e 35 fora dela (FORA 22 a 35, DORES 25 a 35, HISTÓRIAS 11 a 20), que só entram com liberação nova |
-| Em produção | nada montando |
+| Último postado | HISTÓRIAS 5 (DAVI E GOLIAS), 30/12 às 22:33, nas 4 redes; links em `data/postagens.json` |
+| Próximo a postar | FORA 17 (RAIZ DE TODO MAL?), 31/12 às 12:30, versão nova já no Drive e hospedada; grade: `python tools/vnc_producao.py grade` |
+| Estoque | 50 vídeos aprovados, no Drive ESTOQUE e hospedados: 15 da grade liberada (31/12 a 14/01) e 35 fora dela (FORA 22 a 35, DORES 25 a 35, HISTÓRIAS 11 a 20), que só entram com liberação nova |
+| Em produção | **Refazer TODOS os não postados em tela cheia (dono, 31/12 05:28).** Já trocados no Drive e na hospedagem: DORES 20 a 23, FORA 17 a 19, HISTÓRIAS 5 a 7. Na fila: HISTÓRIAS 8, FORA 20, HISTÓRIAS 9, FORA 21, DORES 24, HISTÓRIAS 10; depois FORA 22 a 35, DORES 25 a 35, HISTÓRIAS 11 a 20. Cada um vai ao dono antes da troca |
 | Marca | logo B nas 4 redes e no motor; no estoque, o DORES 35 e o FORA 17 a 32 têm o logo novo (volta: execução 52379941985, `vnc/dores35-bb63035c55`, `vnc/dores35-capa-a221a60f84`). Os demais do estoque ficam com o antigo |
 | Postagem | LIBERADA pelo dono (25/12 16:05) só para a grade, pelo Chrome dele: docs/23. API da Meta fora de uso |
 | Resultado nas redes (lido em 29/12, 09h) | Tabela na seção 7: Facebook disparou (5.272 no HISTÓRIAS 4 e 4.971 no FORA 16); YouTube parado (230 em 28 dias) |
@@ -17,23 +17,22 @@ Execução e aprovação de cada vídeo: `data/linha/<EP>.json`. Ids da hospedag
 ## 2. Motores
 | Quadro | Motor | Ideia | Vídeos feitos |
 |---|---|---|---|
-| FORA DO CONTEXTO | `fora_mesa` v13 (v14 em teste no FORA 32, mural) | Mesa de investigação; cor de fundo (12) e montagem (6) sorteadas | FORA 15 a 35 |
-| DORES DA VIDA | `dores_luz` v16 | Uma luz: preto e branco com um ponto dourado; montagem (6) sorteada | DORES 18 a 35 |
-| HISTÓRIAS DA BÍBLIA | `historias_pintura` v10 | Dentro da pintura; montagem (6) sorteada | HISTÓRIAS 4 a 20 |
-Base comum: `motores/nucleo` v13. Código, instruções e memória: `motores/`. Estilos travados: docs/22. Visual antigo (pintura em tela cheia, paisagem filmada): BLOQUEADO.
+| FORA DO CONTEXTO | `fora_mesa` v19 | Mesa de investigação FORRADA com pintura; cor de fundo (12) e montagem (6) sorteadas | FORA 15 a 35 |
+| DORES DA VIDA | `dores_luz` v20 | Uma luz: preto e branco com um ponto dourado; montagem (6) sorteada | DORES 18 a 35 |
+| HISTÓRIAS DA BÍBLIA | `historias_pintura` v20 | Dentro da pintura; montagem (6) sorteada | HISTÓRIAS 4 a 20 |
+Base comum: `motores/nucleo` v14. Código, instruções e memória: `motores/`. Estilos travados: docs/22. Visual antigo (pintura em tela cheia, paisagem filmada): BLOQUEADO.
 
 ## 3. Vídeos
 | Quadro | Postados | No estoque, aprovados | Próximo número |
 |---|---|---|---|
 | DORES DA VIDA | 1 a 19 | 20 O SENHOR É O MEU PASTOR, 21 a 34, 35 FIEL E JUSTO PARA PERDOAR | 36 |
 | FORA DO CONTEXTO | 1 a 16 | 17 RAIZ DE TODO MAL?, 18 a 31, 32 “A QUEM MUITO FOI DADO”: É SÓ PARA RICO?, 33 a 35 | 36 |
-| HISTÓRIAS DA BÍBLIA | 1 a 4 | 5 DAVI E GOLIAS, 6 a 19, 20 EMAÚS: O ESTRANHO NO CAMINHO | 21 |
+| HISTÓRIAS DA BÍBLIA | 1 a 5 | 6 A ARCA DE NOÉ, 7 a 19, 20 EMAÚS: O ESTRANHO NO CAMINHO | 21 |
 | ORANDO COM O VERBO | 1 a 5 | nenhum | ENCERRADO pelo dono (29/12 09:33); o que está no ar fica |
 
 ## 4. Decisões abertas do dono
 0. **AUDITORIA GERAL de 29/12 à noite (docs/auditorias/20261229_GERAL.md):** **PEDIDO DO DONO 22:37: melhorar TODOS os não postados dos 3 quadros, começando por HISTÓRIAS e DORES, como nos FORA variados.** HISTÓRIAS 6 e DORES 20 refeitos: APROVADOS (23:39) e trocados; padrão aprovado para HISTÓRIAS 7 a 20 e DORES 21 a 35. Sorteio: `data/melhoria_estoque.json`; planos, som e originais: `prototipos/melhoria_estoque/`; troca: `tools/vnc_trocar.py`. (o que já fechou em 29 e 30/12: docs/arquivo). DORES 22: ok 13:50, trocado (Drive OK). HISTÓRIAS 16: ok 17:19, trocado. PINTURA ATÉ O FIM DA TELA aprovada na Profundidade (motor v17, docs/05). HISTÓRIAS 8 idem: ok 18:52, trocado (Drive OK). DORES: teste em quadros do DORES 23 até o fim da tela (ramo de teste, só montagem `cenas`) APROVADO 19:07; DORES 23 refeito inteiro (run 52867060691, no ramo) espera o ok do dono assistindo (remontado com a LOGO NOVA de 30/12 20:39, marca/v6); depois, adotar o formato no motor e trocar. Até o ok de cada um, `contracts/` guarda o aprovado. Mural (motor v14, FORA 32): falta tirar o fio de trás da logo. Teste de estilo ABERTO: nenhum outro FORA monta até `identidade aprovar` ou `encerrar`. **PEDIDO 30/12 21:33: SEM FADE cobrindo o vídeo, nos 3 quadros; refazer todos os não postados na ordem da grade (docs/05).** HISTÓRIAS 5 refeito: ok 22:20, trocado e POSTADO nas 4 redes (30/12 22:33). FORA 17 com MESA FORRADA (ramo, run 52882024005): espera ok.
 0000. **FORA 33, FORA 34 e FORA 35 (pedido do dono, 29/12 16:15): APROVADOS (dono, 29/12 21:06 e 21:40). A primeira versão foi recusada às 19:16: fora do desenho de cenas dos refeitos; planos REFEITOS em 29/12 à noite com a mesma voz e capa (tira não repete a legenda; trava `desenho_das_cenas`), FORA 34 e 35 APROVADOS pelo dono (29/12 21:06) e FORA 33 com o topo limpo (29/12 21:40), os três no Drive e na hospedagem; motor `fora_mesa` v13 é o padrão. FORA 31 e 32 também não têm esse desenho.** 33 “MALDITO O HOMEM QUE CONFIA NO HOMEM”: E OS AMIGOS?; 34 “DEUS AJUDA QUEM CEDO MADRUGA”: E QUEM ESTÁ CANSADO?; 35 “OS ÚLTIMOS SERÃO OS PRIMEIROS”: É REVANCHE?. Internos E85, E86, E87. Roteiro com 2 rodadas do revisor; 1 voz cada (1.242 créditos); montagens sorteadas uma pintura só, quebra-cabeça e dossiê. Vídeos e execuções: `data/linha/`. Depois do ok: guardar no Drive, hospedar, estoque 51.
-000. **FORA 17 a 22, 24 a 27 e 29 a 32 VARIADOS: APROVADOS pelo dono em 29/12 15:50 e trocados** no Drive, na hospedagem e no estoque local (com o 23 e o 28, os 16 do estoque estão na versão nova). Execuções novas e antigas: `data/linha/` (historico). Planos: `contracts/`, cópia em `prototipos/fora_variados_29dez/`. As antigas saíram do Drive; as cópias ocultas na hospedagem aguardam o ok do dono para apagar.
 1. RESOLVIDO em 29/12 09:24: os três repetidos do YouTube no visual antigo (FORA 15 `ruuUocHa7fg`, DORES 18 `OC82qmJN9RI`, FORA 16 `BNTlD2Hvz-o`; enviados em 23/12, 0 visualizações) foram EXCLUÍDOS para sempre, com confirmação do dono às 09:21. Conferido na lista de Shorts: ficou só a versão nova de cada um, pública. Causa de terem aparecido públicos em 28/12: não verificada.
 2. Voz de HISTÓRIAS do 21 em diante (até a 20 já autorizadas).
 3. Colar docs/17 nas instruções do projeto no claude.ai (o texto de lá é o de 26/12). FEITO em 29/12 (ok do dono às 10:44): entrou o ADENDO DE 29/12 no fim das instruções, sem tirar nada (texto em docs/24, seção 11).

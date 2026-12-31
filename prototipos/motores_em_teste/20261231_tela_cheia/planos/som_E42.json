@@ -1,0 +1,164 @@
+{
+ "episodio": "E42",
+ "quadro": "DORES",
+ "ideia": "Sai da sensação de estar cercado e chega à certeza de que nada separa quem é amado por Cristo.",
+ "cenas": {
+  "S01": {
+   "funcao": "descida",
+   "porque": "o peso de achar que tudo está contra: a melodia já entra descendo"
+  },
+  "S02": {
+   "funcao": "recolhe",
+   "porque": "a porta fechada e as costas viradas doem: a música só acompanha"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "se Deus é por nós: a voz fica limpa"
+  },
+  "S04": {
+   "funcao": "firme",
+   "porque": "não é promessa de vida sem adversário, e a música não exagera"
+  },
+  "S05": {
+   "funcao": "descida",
+   "porque": "angústia, fome e perigo, ditos sem drama"
+  },
+  "S06": {
+   "funcao": "firme",
+   "porque": "Paulo fala de dentro da própria dor"
+  },
+  "S07": {
+   "funcao": "abre",
+   "porque": "Deus não poupou o próprio Filho: aqui está a prova"
+  },
+  "S08": {
+   "funcao": "calor",
+   "porque": "o amor não se mede pelo tamanho do problema"
+  },
+  "S09": {
+   "funcao": "oracao",
+   "porque": "lembra-me de que tu estás comigo: um instrumento só"
+  },
+  "S10": {
+   "funcao": "quieto",
+   "porque": "a conversa difícil e a conta ainda estão lá"
+  },
+  "S11": {
+   "funcao": "caminho",
+   "porque": "um passo só, e alguém ao lado"
+  },
+  "S12": {
+   "funcao": "calor",
+   "porque": "nenhuma delas separa: o tema pousa acompanhado"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 4031371228,
+  "conjunto": "orgao",
+  "tom": "F",
+  "passo_s": 0.512,
+  "desenho": [
+   0,
+   1,
+   2,
+   3,
+   2,
+   1
+  ],
+  "motivo": [
+   4,
+   3,
+   1,
+   -1,
+   0
+  ],
+  "ritmo": [
+   2,
+   1,
+   2,
+   0.5
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "i",
+    "v"
+   ],
+   "S03": [
+    "i",
+    "VII",
+    "VI",
+    "V"
+   ],
+   "S04": [
+    "i",
+    "iv"
+   ],
+   "S05": [
+    "i"
+   ],
+   "S06": [
+    "i",
+    "VII"
+   ],
+   "S07": [
+    "iv",
+    "VII",
+    "III"
+   ],
+   "S08": [
+    "VI",
+    "III"
+   ],
+   "S09": [
+    "iv",
+    "III"
+   ],
+   "S10": [
+    "i"
+   ],
+   "S11": [
+    "iv",
+    "VII"
+   ],
+   "S12": [
+    "III",
+    "VII"
+   ]
+  },
+  "tambor": [
+   1,
+   4,
+   7,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1530,
+   2383
+  ],
+  "tira": [
+   2386,
+   2380,
+   2389
+  ],
+  "caneta": [
+   2367
+  ],
+  "ar": [
+   2605,
+   1461
+  ],
+  "sopro": [
+   2632,
+   1471
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "c000398ce289b449"
+}

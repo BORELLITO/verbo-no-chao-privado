@@ -223,6 +223,88 @@
     0.95,
     0.78
    ]
+  },
+  "E50-lar": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Hols%C3%B8e_-_Interi%C3%B8r_med_mor_og_barn_ved_morgenbordet.png?width=3000",
+   "titulo": "Mãe e filho à mesa do café",
+   "autor": "Carl Holsøe",
+   "lic": "Public domain"
+  },
+  "E50-jordao": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benjamin_West_-_Joshua_passing_the_River_Jordan_with_the_Ark_of_the_Covenant_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Josué atravessa o Jordão",
+   "autor": "Benjamin West",
+   "lic": "Public domain"
+  },
+  "E50-travessia": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mander_-_The_Crossing_of_River_Jordan_-_with_frame.jpg?width=3000",
+   "titulo": "A travessia do Jordão",
+   "autor": "Karel van Mander",
+   "lic": "Public domain",
+   "caixa": [
+    0.08,
+    0.13,
+    0.92,
+    0.86
+   ]
+  },
+  "E50-templo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hubert_Robert_-_Arches_in_Ruins.jpg?width=3000",
+   "titulo": "Arcos em ruínas",
+   "autor": "Hubert Robert",
+   "lic": "Public domain"
+  },
+  "E50-terra": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_Lear_-_Jerusalem_from_the_Mount_of_Olives_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Jerusalém vista do monte das Oliveiras",
+   "autor": "Edward Lear",
+   "lic": "Public domain"
+  },
+  "E50-igreja": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johann_Nepomuk_Sch%C3%B6dlberger_-_Das_Innere_einer_italienischen_Kirche_-_3556_-_Kunsthistorisches_Museum.jpg?width=3000",
+   "titulo": "Interior de uma igreja italiana",
+   "autor": "Johann Nepomuk Schödlberger",
+   "lic": "Public domain"
+  },
+  "E50-celeiro": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Herman_Saftleven%2C_Barn_Interior%2C_1634.jpg?width=3000",
+   "titulo": "Interior de um celeiro",
+   "autor": "Herman Saftleven",
+   "lic": "CC0"
+  },
+  "E50-vale": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anton_Doll_-_A_river_valley%2C.jpg?width=3000",
+   "titulo": "Um vale com rio",
+   "autor": "Anton Doll",
+   "lic": "Public domain"
+  },
+  "E50-meninas": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christian_Eduard_Boettcher_Zwei_M%C3%A4dchen_mit_Kornblumenkranz_1885.jpg",
+   "titulo": "Duas meninas com coroa de flores",
+   "autor": "Christian Eduard Boettcher",
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.8
+   ]
+  },
+  "E50-patio": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rudolf_von_Alt_%E2%80%93_Main_Courtyard_of_the_Khan%E2%80%99s_Palace_in_Bakhchisaray.jpg?width=3000",
+   "titulo": "Pátio de um palácio",
+   "autor": "Rudolf von Alt",
+   "lic": "Public domain"
   }
  },
  "cenas": {
@@ -252,6 +334,14 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E50-lar",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E50-mesa",
@@ -377,6 +467,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E50-jordao",
+     "ponto": [
+      0.6,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E50-josue",
      "x": 130,
@@ -474,6 +572,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E50-travessia",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E50-povo",
      "x": 90,
@@ -493,7 +599,7 @@
      "e": "tira",
      "id": "c2",
      "texto": "DECISÃO SÉRIA",
-     "y": 985,
+     "y": 900,
      "fs": 88,
      "em": "S04:decisão-0.25",
      "rot": 1.3,
@@ -512,6 +618,14 @@
     "giro": 0.8
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E50-templo",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E50-idolo",
@@ -571,6 +685,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E50-terra",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E50-chefe",
      "x": 26,
@@ -629,6 +751,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E50-igreja",
+     "ponto": [
+      0.4,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E50-maos",
      "x": 120,
@@ -642,7 +772,7 @@
      "e": "tira",
      "id": "f1",
      "texto": "COMPROMISSO",
-     "y": 970,
+     "y": 890,
      "fs": 92,
      "em": "S07:compromisso-0.15",
      "rot": 1.3,
@@ -671,6 +801,14 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E50-celeiro",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E50-casa",
@@ -716,6 +854,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E50-vale",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E50-partida",
      "x": 60,
@@ -729,7 +875,7 @@
      "e": "tira",
      "id": "h1",
      "texto": "NÃO ACUSA VOCÊ",
-     "y": 990,
+     "y": 905,
      "fs": 78,
      "em": "S09:acusa-0.3",
      "rot": -1.3,
@@ -755,6 +901,14 @@
     "giro": -1.2
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E50-meninas",
+     "ponto": [
+      0.5,
+      0.45
+     ]
+    },
     {
      "e": "foto",
      "obra": "E50-ensina",
@@ -797,7 +951,7 @@
      "e": "tira",
      "id": "i3",
      "texto": "DAR EXEMPLO",
-     "y": 985,
+     "y": 890,
      "fs": 98,
      "em": "S10:dar-0.35",
      "rot": -1.2,
@@ -826,6 +980,14 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E50-patio",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E50-porta",
@@ -903,5 +1065,6 @@
     }
    ]
   }
- }
+ },
+ "tela_cheia": 1
 }

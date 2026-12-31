@@ -36,7 +36,7 @@ class Motores(unittest.TestCase):
     def test_obra_sem_licenca(self): self.p["obras"]["E37-paulo"].pop("lic"); self.erro("sem url/licenca")
     def test_obra_em_dois_lugares(self): self.p["cenas"]["S12"]["elementos"][0]["obra"] = "E37-paulo"; self.erro("obra repetida")
     def test_invade_logo_e_legenda(self):
-        e = self.p["cenas"]["S05"]["elementos"]; e[0]["y"] = 200; e[1]["y"] = 1400; self.erro("invade a logo"); self.erro("invade a legenda")
+        e = [x for x in self.p["cenas"]["S05"]["elementos"] if x["e"] != "estampa"]; e[0]["y"] = 200; e[1]["y"] = 1400; self.erro("invade a logo"); self.erro("invade a legenda")   # a estampa forra a mesa e nao tem altura
     def test_sem_pagina(self): self.p["cenas"]["S03"]["elementos"] = []; self.erro("falta a pagina")
 
     def test_referencias_de_tempo_existem_no_roteiro(self):

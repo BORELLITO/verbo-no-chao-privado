@@ -173,14 +173,26 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucas_Cranach_d._%C3%84._(Werkst.)_-_Moses_und_die_Wolkens%C3%A4ule_(nach_1530).jpg?width=3000",
    "titulo": "Moisés e a coluna de nuvem",
    "autor": "Ateliê de Lucas Cranach, o Velho",
-   "lic": "Public domain"
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.84
+   ]
   },
   "E43-pepijn": {
    "fonte": "Wikimedia Commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marten_Pepijn_-_Crossing_of_the_Red_Sea.jpg?width=3000",
    "titulo": "A travessia do Mar Vermelho",
    "autor": "Maarten Pepyn",
-   "lic": "Public domain"
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.66
+   ]
   },
   "E43-nuvem": {
    "fonte": "Wikimedia Commons",
@@ -205,7 +217,7 @@
     0.01,
     0.02,
     0.985,
-    0.98
+    0.9128
    ]
   },
   "E43-travessia": {
@@ -233,7 +245,13 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hieronymus_Francken_III_-_The_Israelites_after_crossing_the_Red_Sea.jpg?width=3000",
    "titulo": "Os israelitas depois da travessia",
    "autor": "Hieronymus Francken III",
-   "lic": "Public domain"
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0.2772,
+    1,
+    0.66
+   ]
   },
   "E43-rosto": {
    "fonte": "Wikimedia Commons",
@@ -449,10 +467,10 @@
     ],
     "x0": 500,
     "x1": 505,
-    "y0": 930,
-    "y1": 915,
-    "z0": 0.84,
-    "z1": 0.9,
+    "y0": 965,
+    "y1": 950,
+    "z0": 1.08,
+    "z1": 1.14,
     "sombra": 0.5
    },
    "aceso": true
@@ -545,12 +563,12 @@
    "pontos": [
     [
      0.82,
-     0.42,
+     0.5,
      1.2
     ],
     [
      0.5,
-     0.4,
+     0.4762,
      1.3
     ]
    ]
@@ -578,12 +596,12 @@
    "pontos": [
     [
      0.52,
-     0.42,
+     0.6364,
      1.2
     ],
     [
      0.55,
-     0.42,
+     0.6364,
      1.3
     ]
    ],
@@ -592,93 +610,93 @@
     "perto": [
      [
       0.545,
-      0.13
+      0.197
      ],
      [
       0.56,
-      0.085
+      0.1288
      ],
      [
       0.595,
-      0.085
+      0.1288
      ],
      [
       0.62,
-      0.14
+      0.2121
      ],
      [
       0.68,
-      0.16
+      0.2424
      ],
      [
       0.75,
-      0.13
+      0.197
      ],
      [
       0.83,
-      0.1
+      0.1515
      ],
      [
       0.83,
-      0.13
+      0.197
      ],
      [
       0.76,
-      0.19
+      0.2879
      ],
      [
       0.68,
-      0.22
+      0.3333
      ],
      [
       0.66,
-      0.3
+      0.4545
      ],
      [
       0.69,
-      0.42
+      0.6364
      ],
      [
       0.66,
-      0.56
+      0.8485
      ],
      [
       0.63,
-      0.72
+      1
      ],
      [
       0.53,
-      0.72
+      1
      ],
      [
       0.46,
-      0.62
+      0.9394
      ],
      [
       0.48,
-      0.48
+      0.7273
      ],
      [
       0.52,
-      0.36
+      0.5455
      ],
      [
       0.51,
-      0.26
+      0.3939
      ],
      [
       0.545,
-      0.2
+      0.303
      ]
     ],
     "ancora": [
      0.6,
-     0.42
+     0.6364
     ],
     "x0": 600,
     "x1": 590,
-    "y0": 900,
-    "y1": 915,
+    "y0": 1345,
+    "y1": 1350,
     "z0": 1.04,
     "z1": 1.06
    }
@@ -739,12 +757,12 @@
    "pontos": [
     [
      0.425,
-     0.6,
+     0.6452,
      1.75
     ],
     [
      0.445,
-     0.57,
+     0.6129,
      1.6
     ]
    ]
@@ -809,7 +827,7 @@
      1.35
     ],
     [
-     0.45,
+     0.62,
      0.55,
      1.05
     ]
@@ -837,13 +855,13 @@
    "obra": "E43-margem",
    "pontos": [
     [
-     0.5,
-     0.47,
+     0.44,
+     0.5036,
      1.7
     ],
     [
-     0.46,
-     0.5,
+     0.42,
+     0.5821,
      2.05
     ]
    ],

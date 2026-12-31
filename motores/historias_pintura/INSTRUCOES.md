@@ -62,3 +62,12 @@ Ao escrever o plano, com mais pintura à mostra:
 - conferir a metade de baixo: pé, bebê sem roupa e decote que antes o preto escondia. Reenquadrar ou trocar a pintura;
 - figura que sai inteira: preferir pessoa inteiriça na frente. Conferir cada troca de cena em quadros seguidos, não só o meio da cena (recorte com degrau foi reprovado pelo dono).
 As outras montagens ainda usam a altura antiga: levar o formato para elas só com teste e ok do dono.
+
+## Tela cheia nas SEIS montagens (dono, 31/12/2026 05:28)
+- Motor v20: a pintura ocupa os 1920 px em todas as montagens (moldura, palco, arco e círculo também crescem) e o pé fica visível. Trava: `tests/test_vnc_dores_tela_cheia.py`.
+- Plano novo ou refeito leva `"tela_cheia": 1`. Pés e nudez saem no corte da obra, antes do cadastro.
+- Uma pintura por ideia, ligada à fala; o último ponto de cada cena não pode levar cabeça até a logo.
+- Capa: figura recortada tem de chegar até a base. Recorte que termina em linha reta reprova. Capa diferente das vizinhas do quadro.
+- `profundidade` leva de 29 a 45 min para montar: não é travamento, não cancelar.
+- Som: se `vnc_som validar` acusar efeitos iguais aos do episódio vizinho, sortear de novo com outro `--nonce` e validar os vizinhos também.
+- Modelos aprovados: HISTÓRIAS 5 (dentro da pintura), 6 (mergulho), 7 (galeria).
