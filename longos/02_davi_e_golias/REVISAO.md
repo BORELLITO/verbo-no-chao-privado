@@ -10,3 +10,7 @@
 - Arte: mapa_obras.json (48 obras; a página 27r da Bíblia Morgan saiu porque já está em HISTÓRIAS DA BÍBLIA 5). Falta reforçar os blocos 4 e 7.
 - Rodada 3 (redação final): APROVADO, sha256 6f323a98891e7258ed976c20139578a7afbdb02f2f19dcd7abf99f6ee5a6d0e3 (igual ao arquivo no repositório). Qualquer mudança de texto pede nova leitura.
 - Amostra de estilo (31/12, 15:3x): 6 quadros parados 1920x1080 em amostra_estilo/ (folha.jpg, prep.py, gera.py; obras na branch ep02-obras do repo de render). NÃO aprovada pelo dono. Obras fora do mapa que entraram: ELA-FOTO (CC0), CLE-CORINTIO (CC0), ISAIAS-CH53 (domínio público, só fundo). Proposta: tirar do vídeo as obras com a cabeça cortada.
+- 31/12, 15:4x: roteiro LAPIDADO a pedido do dono (ele enviou uma lista de 25 gatilhos de viralização de um perfil do Instagram). V1 preservada em ROTEIRO_V1_20261231.md. Entraram: abertura curta (cerca de 30 s), gancho no fim de cada bloco, contagem na tela (cinco pedras), frase de 1 Samuel 17:37 plantada e retomada, identificação, "mande esta história", pergunta de responder com um número e chamada com curiosidade para o próximo. Recusados: erro de propósito, medo de perder, polêmica, prova social, corte a cada 2 s.
+- Revisor: APROVADO COM AJUSTES (1 ponto importante e 2 opcionais, aplicados). Duração estimada: cerca de 9:20 com cartão final.
+- Pôr na descrição: algumas Bíblias (ARC) chamam o vale de Elá de vale do Carvalho.
+- Selo da versão lapidada: APROVADO, sha256 30c2be88450ca34439b28827e388cb3c6e74b374f81fad0ea43810a0ff9388a4.
