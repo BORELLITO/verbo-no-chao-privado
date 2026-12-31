@@ -4,7 +4,7 @@
 Quem matou Golias? Davi.
 Mas, em muitas Bíblias, existe um versículo que parece dizer outro nome. Elanã.
 Contradição? Existem explicações. E a gente chega nelas, com respeito ao texto.
-São cinco detalhes que quase sempre ficam de fora. O último é o de Elanã. O primeiro começa com um rapaz levando comida.
+São cinco detalhes que quase sempre ficam de fora. Um deles é o de Elanã. O primeiro começa com um rapaz levando comida.
 
 ## 2. O vale
 Vale de Elá, em Judá. Os filisteus num monte. Israel no outro. O vale no meio.
@@ -22,8 +22,7 @@ O pai dele, Jessé, tinha três filhos naquele exército. E mandou o mais novo c
 Davi chega, e Golias repete o desafio. Davi pergunta quem é aquele homem, para afrontar os exércitos do Deus vivo.
 E o primeiro a se voltar contra Davi não é Golias. É Eliabe, o irmão mais velho. Ele acusa Davi de orgulho. Diz que ele só desceu para ver a guerra. E pergunta com quem ficaram aquelas poucas ovelhas.
 Antes de enfrentar o gigante, Davi ouviu isso do próprio irmão. Tem palavra que dói mais porque vem de dentro de casa.
-Davi responde, vira para outro, e continua perguntando.
-Mas de que tamanho era esse gigante? Aqui, os manuscritos não dizem a mesma coisa.
+E esse gigante, de que tamanho era? Aqui, os manuscritos não dizem a mesma coisa.
 
 ## 4. Segundo detalhe: a altura
 Segundo detalhe. A altura de Golias.
@@ -46,7 +45,7 @@ Parece pouco. Até você entender o que era aquela funda.
 ## 6. Quarto detalhe: a funda
 Quarto detalhe. A funda não era brinquedo.
 Não era um estilingue de elástico. Eram duas tiras, com um apoio no meio para a pedra. Girava, e soltava.
-Era arma de guerra. No livro de Juízes, setecentos homens escolhidos, canhotos, acertavam com a funda um fio de cabelo, e não erravam. É o jeito de o texto dizer: pontaria impressionante.
+Era arma de guerra. No livro de Juízes, setecentos homens escolhidos, canhotos, acertavam com a funda um fio de cabelo, e não erravam.
 Golias olha para Davi, e despreza. Sou eu algum cão, para você vir a mim com paus?
 E vem a resposta.
 Você vem a mim com espada, com lança e com escudo. Eu vou a você em nome do Senhor dos Exércitos.
@@ -57,11 +56,10 @@ A história podia terminar aqui. Só que ainda falta o versículo do começo.
 
 ## 7. Quinto detalhe: o outro nome
 Quinto detalhe. Primeiro Samuel dezessete conta, com detalhes, a vitória de Davi. Então por que outro versículo fala de Elanã?
-Em Segundo Samuel, vinte e um, dezenove, o texto hebraico diz que Elanã, de Belém, matou Golias, de Gate. Algumas Bíblias dizem feriu. Outras já trazem: o irmão de Golias.
+Em Segundo Samuel, capítulo vinte e um, o texto hebraico diz que Elanã, de Belém, matou Golias, de Gate. Algumas Bíblias dizem feriu. Outras já trazem: o irmão de Golias.
 Existe uma passagem paralela, em Primeiro Crônicas, capítulo vinte. Ali, Elanã mata Lami, irmão de Golias.
 Uma explicação bastante defendida é um erro de cópia. Em hebraico, a palavra para irmão se parece com outra, bem pequena, e um copista pode ter trocado uma pela outra.
-Há estudiosos que explicam de outro jeito. Não há acordo entre todos.
-Prefiro te contar isso a fingir que a dúvida não existe.
+Há estudiosos que explicam de outro jeito. Não há acordo entre todos. E é honesto dizer isso.
 E agora, a frase que eu pedi para você guardar.
 
 ## 8. O que fica
@@ -71,6 +69,8 @@ E, no vale, ele diz que o Senhor salva, não com espada, nem com lança. Porque 
 Ali, ele não fala da própria coragem. Nem da própria pontaria.
 O texto não promete que todo gigante vai cair amanhã. Ele conta o que aconteceu naquele vale, e em quem Davi confiou.
 Na mão, Davi levava pouco. Na memória, levava muito.
-Se você conhece alguém que anda ouvindo a voz do medo de manhã e de tarde, mande esta história para essa pessoa.
+Se alguém perto de você anda com medo, mande esta história.
 E me conte nos comentários: qual dos cinco detalhes você não conhecia? Escreva só o número.
-Davi tinha um irmão mais velho que ficou com raiva dele. No próximo vídeo, outro irmão mais velho, o do filho pródigo, do lado de fora de uma festa. E a Bíblia não conta se ele entrou. Inscreva-se para não perder.
+
+## 9. Chamada para o próximo (gravar à parte)
+Davi tinha um irmão mais velho que ficou com raiva dele. No próximo vídeo, outro irmão mais velho, o do filho pródigo, do lado de fora de uma festa. E a Bíblia não conta se ele entrou.

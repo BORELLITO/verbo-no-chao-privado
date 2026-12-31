@@ -14,3 +14,8 @@
 - Revisor: APROVADO COM AJUSTES (1 ponto importante e 2 opcionais, aplicados). Duração estimada: cerca de 9:20 com cartão final.
 - Pôr na descrição: algumas Bíblias (ARC) chamam o vale de Elá de vale do Carvalho.
 - Selo da versão lapidada: APROVADO, sha256 30c2be88450ca34439b28827e388cb3c6e74b374f81fad0ea43810a0ff9388a4.
+- 31/12, 16:0x: MASTER a pedido do dono. V2 preservada em ROTEIRO_V2_20261231.md. Corrigido: abertura revelava que Elanã era o último detalhe; duração acima de 9 min (agora cerca de 8:55); quatro pedidos seguidos no fim (agora dois falados, inscrição só na tela); chamada do próximo em bloco separado. Revisor: APROVADO; dois ajustes de fala aplicados como escritos.
+- Capa proposta: "QUEM MATOU GOLIAS?" (o título traz "Davi e Golias"; a capa traz a pergunta que abre o vídeo).
+- Na tela, obrigatórios: 1 Samuel 17, Juízes 20:16, 2 Samuel 21:19, 1 Crônicas 20:5. Marcador de cinco pedras é só contagem, nunca dito como símbolo.
+- Mapa de obras refeito vendo cada uma em folha: 48 -> 33 aproveitadas + 3 novas = 36; 15 retiradas com motivo (V1 preservada). Faltam 15 a 20, coloridas de preferência.
+- Amostra: 7 quadros (entrou a tela da pergunta). A frase da tela 1 e da 3 passou a seguir o roteiro; o rolo de Isaías ao fundo ganhou aviso.

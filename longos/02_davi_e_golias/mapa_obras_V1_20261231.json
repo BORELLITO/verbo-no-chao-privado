@@ -1,0 +1,74 @@
+{
+ "estado": "PROPOSTA (nada montado)",
+ "regra": "cada obra uma unica vez no video; fonte: hnc/ep02_obras.json do repo historia-no-chao-render",
+ "blocos": {
+  "1 Abertura": [
+   "FRANCKEN-1579-DAVI-GOLIAS",
+   "XILO-DAVI-GOLIAS-TENDAS",
+   "CAPACETE-NAMA-15153",
+   "MET-DP880859",
+   "RIJKS-OB-22308"
+  ],
+  "2 O vale": [
+   "MATSON-22878-ELA-COLORIDA",
+   "QEIYAFA-FOTO",
+   "LAVAL-BNF-LAT920-157V",
+   "LUYKEN-47824",
+   "CLE-1923.414-PENCZ-SAUL"
+  ],
+  "3 A comida": [
+   "NGA-39354-HIRSCHVOGEL-JESSE",
+   "RIJKS-OB-17832",
+   "FIG-148-COMIDA",
+   "MORGAN-M638-FOL27V",
+   "MORGAN-M638-FOL25V",
+   "SCHNORR-089",
+   "ARTBIBLE-PASTOR"
+  ],
+  "4 A altura": [
+   "TISSOT-264",
+   "NGA-54340-HEEMSKERCK-CAO",
+   "W-V0007104"
+  ],
+  "5 A armadura": [
+   "FIG-147-SAUL-DAVI",
+   "NGA-54338-HEEMSKERCK-SAUL",
+   "RIJKS-OB-16176-LEAO-URSO",
+   "TISSOT-265",
+   "RIJKS-PK-1889-P-10-ARMADURA",
+   "NGA-54339-HEEMSKERCK-ARMA",
+   "ARTBIBLE-DAVI-RIACHO"
+  ],
+  "6 A funda": [
+   "LACHISH-FUNDEIROS",
+   "TISSOT-266",
+   "REMBRANDT-ETCHING",
+   "FUGEL",
+   "SCHNORR-092",
+   "RIJKS-1934-235",
+   "DORE-071A",
+   "TISSOT-268"
+  ],
+  "7 O outro nome": [
+   "MEJANES-MS22-P161",
+   "FETTI-NM159249-DAVI",
+   "NGA-54341-HEEMSKERCK-CABECA",
+   "MORGAN-M638-FOL26R"
+  ],
+  "8 O que fica": [
+   "HOECKE",
+   "ISRAELS",
+   "LACMA-HARPA",
+   "SCHNORR-134",
+   "SCHNORR-135",
+   "SCHNORR-136",
+   "FIG-146-UNCAO",
+   "SCHNORR-091",
+   "RIJKS-OB-45329"
+  ]
+ },
+ "retiradas": {
+  "MORGAN-M638-FOL27R": "ja usada em HISTORIAS DA BIBLIA 5 (regra: uma obra, um episodio)"
+ },
+ "conferencia_repeticao": "por nome de arquivo e autor contra os planos de arte do repo em 31/12/2026; falta olhar as imagens lado a lado"
+}
