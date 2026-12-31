@@ -206,19 +206,6 @@
     0.994
    ]
   },
-  "E52-abraco": {
-   "fonte": "Wikimedia Commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eugene_Burnand_-_Heimgefunden.jpg?width=3000",
-   "titulo": "De volta ao lar",
-   "autor": "Eugène Burnand",
-   "lic": "Public domain",
-   "caixa": [
-    0.006,
-    0.006,
-    0.994,
-    0.994
-   ]
-  },
   "E52-pequei": {
    "fonte": "Wikimedia Commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Italian_(Neapolitan)_-_The_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg?width=3000",
@@ -347,8 +334,8 @@
     ],
     [
      0.29,
-     0.2,
-     1.95
+     0.13,
+     1.65
     ]
    ],
    "painel": "dir"
@@ -375,14 +362,14 @@
    "obra": "E52-taverna",
    "pontos": [
     [
-     0.5,
-     0.5,
-     1.3
+     0.38,
+     0.62,
+     1.6
     ],
     [
-     0.55,
-     0.45,
-     1.05
+     0.42,
+     0.6,
+     1.3
     ]
    ],
    "em": "S03:vivendo-0.1",
@@ -411,13 +398,13 @@
    "pontos": [
     [
      0.36,
-     0.5,
-     1.5
+     0.64,
+     1.6
     ],
     [
      0.42,
-     0.5,
-     1.2
+     0.62,
+     1.35
     ]
    ],
    "painel": "esq"
@@ -475,22 +462,21 @@
   },
   "S08b": {
    "tipo": "passeio",
-   "obra": "E52-abraco",
+   "obra": "E52-longe",
    "pontos": [
     [
      0.55,
-     0.24,
-     1.05
+     0.15,
+     1.0
     ],
     [
      0.55,
-     0.24,
-     1.25
+     0.17,
+     1.2
     ]
    ],
-   "suave": true,
-   "em": "S08:pai-0.15",
-   "painel": "centro"
+   "painel": "centro",
+   "em": "S08:pai-0.15"
   },
   "S09": {
    "tipo": "passeio",

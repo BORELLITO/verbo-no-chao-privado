@@ -425,7 +425,7 @@
    "macio": true
   },
   "S03b": {
-   "tipo": "paisagem",
+   "tipo": "janela",
    "obra": "E51-castelo",
    "ponto": [
     0.625,
@@ -444,7 +444,15 @@
     0.01,
     0.99,
     0.98
-   ]
+   ],
+   "fonte": [
+    0.613,
+    0.45599999999999996,
+    0.637,
+    0.484
+   ],
+   "halo": 1,
+   "corte": 150
   },
   "S04": {
    "tipo": "paisagem",
@@ -661,7 +669,7 @@
    "gama": 0.5
   },
   "S07b": {
-   "tipo": "paisagem",
+   "tipo": "janela",
    "obra": "E51-farol",
    "ponto": [
     0.59,
@@ -679,7 +687,15 @@
     0.01,
     0.99,
     0.98
-   ]
+   ],
+   "fonte": [
+    0.578,
+    0.286,
+    0.602,
+    0.314
+   ],
+   "halo": 1,
+   "corte": 150
   },
   "S08": {
    "tipo": "paisagem",
