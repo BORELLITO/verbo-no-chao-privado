@@ -16,6 +16,6 @@ jobs:
       - uses: actions/cache@v4
         with: {path: "~/.rembg", key: "vnc-modelos-previa-v2-lab"}
       - run: python -m pip install --disable-pip-version-check -q imageio-ffmpeg pillow numpy opencv-python-headless playwright "rembg[cpu]" scipy soundfile faster-whisper onnxruntime huggingface_hub
-      - run: python -u tools/lab_tela.py E69 
+      - run: python -u tools/lab_tela.py E70 
       - uses: actions/upload-artifact@v4
         with: {name: capas, path: /tmp/capas, retention-days: 3}
