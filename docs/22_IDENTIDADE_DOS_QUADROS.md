@@ -41,4 +41,4 @@ Legenda 76 px com base em y 1344, logo novo (selo gravado, 189 px) no topo e med
 ## Se precisar mudar um estilo
 1. `python -m motores.identidade testar <QUADRO> <EP> "o que muda"` (um por vez). 2. Montar e mostrar o antes e agora. 3. Só com o ok do dono: `aprovar` com a frase dele. Sem ok: `encerrar` e voltar o código.
 
-**Teste aberto agora:** HDB em E43: pintura na tela inteira em todas as montagens, sem escurecer o pe do quadro
+**Teste aberto agora:** DORES em E45: pintura na tela inteira nas seis montagens, sem escurecer o pe do quadro
