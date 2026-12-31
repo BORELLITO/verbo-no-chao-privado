@@ -56,3 +56,4 @@
 - v16 (2026-12-30): Capas: margens (teste)
 - v17 (2026-12-30): Capas: seis composicoes, dentro da area segura (dono, 30/12/2026)
 - v18 (2026-12-30): Capa mural: terceira foto mais baixa, sem tapar rosto
+- v19 (2026-12-30): mesa forrada: a pintura impressa na mesa ocupa o video todo (teste, dono 30/12 21:33)
