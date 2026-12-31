@@ -18,7 +18,11 @@
  },
  "capa_motor": {
   "cena": "S03",
-  "modelo": "vitral"
+  "modelo": "cenas",
+  "ajuste": {
+   "z0": 1,
+   "z1": 1
+  }
  },
  "obras": {
   "E51-homem": {
@@ -232,7 +236,8 @@
    "base": 1,
    "em": "S01:quando-0.12",
    "aceso": true,
-   "gama": 0.8,
+   "gama": 1.7,
+   "recuo": 0.45,
    "fonte": [
     0.723,
     0.39599999999999996,
