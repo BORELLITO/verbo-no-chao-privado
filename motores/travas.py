@@ -86,6 +86,7 @@ def tela_cheia(p):
             k = c.get("estacao") or s
             if k not in vis: vis[k] = s
             if any(x.get("e") == "estampa" for x in c.get("elementos", [])): vis[k] = None
+        if p.get("montagem") == "pintura" and None in vis.values(): vis = {}   # uma pintura so: as estacoes dividem o mesmo lugar, uma `estampa` forra todas
         e += [f"{s}: a mesa esta sem pintura de fundo (falta `estampa` nesta estacao)" for s in vis.values() if s]
     return e
 
