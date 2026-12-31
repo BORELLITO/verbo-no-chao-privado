@@ -53,3 +53,4 @@
 - v18 (2026-12-30): Dentro da pintura vai ate o fim da tela, sem fade cobrindo o video; topo limpo, so a silhueta da logo (dono, 30/12/2026 21:33)
 - v19 (2026-12-30): silhueta da logo acende junto com a logo; capa de Dentro da pintura tambem ate o fim da tela (dono, 30/12/2026 21:33)
 - v20 (2026-12-31): pintura na tela inteira em todas as montagens, pe do quadro sem escurecer, logo so com silhueta (ok do dono 31/12 05:28)
+- v20 APROVADO pelo dono em 31/12 05:28, vendo HISTÓRIAS 6 e 7 em tela cheia: "Aprovado, ja vamos aproveitar e ajustar todos videos que não foram atualizados".

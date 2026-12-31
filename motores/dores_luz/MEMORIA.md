@@ -63,3 +63,4 @@
 - v18 (2026-12-30): Capa: letra medida depois de carregar; deslocar figura (teste)
 - v19 (2026-12-30): Cena a cena: pintura ate o fim da tela, crescendo em volta da luz (dono, 30/12 21:26, DORES 23)
 - v20 (2026-12-31): pintura na tela inteira em todas as montagens, pe do quadro sem escurecer, logo so com silhueta (ok do dono 31/12 05:28)
+- v20 APROVADO pelo dono em 31/12 05:28, vendo DORES 20, 21 e 22 em tela cheia: "Aprovado, ja vamos aproveitar e ajustar todos videos que não foram atualizados".

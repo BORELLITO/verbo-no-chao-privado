@@ -95,6 +95,7 @@ class DoresDesenho(G.Fumaca):
             for c in p["cenas"].values():   # pintura sintetica: tira o enquadramento fino de cada obra
                 if c["tipo"] in ("paisagem", "janela"): [c.pop(k, None) for k in ("caixa", "margem", "silhueta")]; c.update(ponto=[.5, .4], larg=3)
                 if c["tipo"] == "porta": c.update(larg=2.6, ponto=[.5, .4], vao=[.4, .28, .6, .62])
+            p["capa_motor"] = {**(p.get("capa_motor") or {}), "ajuste": {**((p.get("capa_motor") or {}).get("ajuste") or {}), "gama": 1.7}}   # tela cheia (31/12): imagem clara atras da letra se resolve no plano, a trava de contraste segue igual
             with self.subTest(m): self.rodar(p, tempos("E61")); self.capa(p, ler(R / "episodes/E61.json"))
     def test_camera_da_pintura_anda_e_o_escuro_abre(self):   # regressao de 26/12: o tempo da S01b vinha em palavra e a camera ficava parada
         import tempfile

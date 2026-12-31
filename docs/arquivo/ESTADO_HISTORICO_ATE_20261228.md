@@ -111,3 +111,6 @@ O que ainda pesa: desenhar os quadros (4 a 5 min; só cai dividindo entre máqui
 | HISTÓRIAS DA BÍBLIA | `historias_pintura` v10 | Dentro da pintura; montagem (6) sorteada | HISTÓRIAS 4 a 20 |
 | HISTÓRIAS DA BÍBLIA | 1 a 4 | 5 DAVI E GOLIAS, 6 a 19, 20 EMAÚS: O ESTRANHO NO CAMINHO | 21 |
 000. **FORA 17 a 22, 24 a 27 e 29 a 32 VARIADOS: APROVADOS pelo dono em 29/12 15:50 e trocados** no Drive, na hospedagem e no estoque local (com o 23 e o 28, os 16 do estoque estão na versão nova). Execuções novas e antigas: `data/linha/` (historico). Planos: `contracts/`, cópia em `prototipos/fora_variados_29dez/`. As antigas saíram do Drive; as cópias ocultas na hospedagem aguardam o ok do dono para apagar.
+
+(movido do painel em 31/12/2026)
+| Em produção | **REFEITOS em tela cheia (31/12, madrugada), ESPERAM O OK DO DONO para trocar:** DORES 20, 21 e 22, FORA 18 e 19, HISTÓRIAS 6 e 7 (HISTÓRIAS 8 ainda montando). Planos, som, motores candidatos e execuções: `prototipos/motores_em_teste/20261231_tela_cheia/`. No `main` segue o aprovado. Depois: HISTÓRIAS 9, DORES 24, HISTÓRIAS 10 e os de fora da grade |

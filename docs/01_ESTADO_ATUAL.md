@@ -7,7 +7,7 @@
 | Último postado | HISTÓRIAS 5 (DAVI E GOLIAS), 30/12 às 22:33, nas 4 redes; links em `data/postagens.json` |
 | Próximo a postar | FORA 17 (RAIZ DE TODO MAL?), 31/12 às 12:30, versão nova já no Drive e hospedada; grade: `python tools/vnc_producao.py grade` |
 | Estoque | 50 vídeos aprovados, no Drive ESTOQUE e hospedados: 15 da grade liberada (31/12 a 14/01) e 35 fora dela (FORA 22 a 35, DORES 25 a 35, HISTÓRIAS 11 a 20), que só entram com liberação nova |
-| Em produção | **REFEITOS em tela cheia (31/12, madrugada), ESPERAM O OK DO DONO para trocar:** DORES 20, 21 e 22, FORA 18 e 19, HISTÓRIAS 6 e 7 (HISTÓRIAS 8 ainda montando). Planos, som, motores candidatos e execuções: `prototipos/motores_em_teste/20261231_tela_cheia/`. No `main` segue o aprovado. Depois: HISTÓRIAS 9, DORES 24, HISTÓRIAS 10 e os de fora da grade |
+| Em produção | **Refazer TODOS os não postados em tela cheia (dono, 31/12 05:28).** Já trocados no Drive e na hospedagem: DORES 20 a 23, FORA 17 a 19, HISTÓRIAS 5 a 7. Na fila: HISTÓRIAS 8, FORA 20, HISTÓRIAS 9, FORA 21, DORES 24, HISTÓRIAS 10; depois FORA 22 a 35, DORES 25 a 35, HISTÓRIAS 11 a 20. Cada um vai ao dono antes da troca |
 | Marca | logo B nas 4 redes e no motor; no estoque, o DORES 35 e o FORA 17 a 32 têm o logo novo (volta: execução 52379941985, `vnc/dores35-bb63035c55`, `vnc/dores35-capa-a221a60f84`). Os demais do estoque ficam com o antigo |
 | Postagem | LIBERADA pelo dono (25/12 16:05) só para a grade, pelo Chrome dele: docs/23. API da Meta fora de uso |
 | Resultado nas redes (lido em 29/12, 09h) | Tabela na seção 7: Facebook disparou (5.272 no HISTÓRIAS 4 e 4.971 no FORA 16); YouTube parado (230 em 28 dias) |
@@ -18,9 +18,9 @@ Execução e aprovação de cada vídeo: `data/linha/<EP>.json`. Ids da hospedag
 | Quadro | Motor | Ideia | Vídeos feitos |
 |---|---|---|---|
 | FORA DO CONTEXTO | `fora_mesa` v19 | Mesa de investigação FORRADA com pintura; cor de fundo (12) e montagem (6) sorteadas | FORA 15 a 35 |
-| DORES DA VIDA | `dores_luz` v19 (candidato em teste no ramo) | Uma luz: preto e branco com um ponto dourado; montagem (6) sorteada | DORES 18 a 35 |
-| HISTÓRIAS DA BÍBLIA | `historias_pintura` v19 (candidato em teste no ramo) | Dentro da pintura; montagem (6) sorteada | HISTÓRIAS 4 a 20 |
-Base comum: `motores/nucleo` v13. Código, instruções e memória: `motores/`. Estilos travados: docs/22. Visual antigo (pintura em tela cheia, paisagem filmada): BLOQUEADO.
+| DORES DA VIDA | `dores_luz` v20 | Uma luz: preto e branco com um ponto dourado; montagem (6) sorteada | DORES 18 a 35 |
+| HISTÓRIAS DA BÍBLIA | `historias_pintura` v20 | Dentro da pintura; montagem (6) sorteada | HISTÓRIAS 4 a 20 |
+Base comum: `motores/nucleo` v14. Código, instruções e memória: `motores/`. Estilos travados: docs/22. Visual antigo (pintura em tela cheia, paisagem filmada): BLOQUEADO.
 
 ## 3. Vídeos
 | Quadro | Postados | No estoque, aprovados | Próximo número |

@@ -68,3 +68,11 @@ A capa segue `montagem`: cenas (original), caminhada (troncos e título à esque
 
 ## Pintura até o fim da tela, montagem Cena a cena (dono, 30/12/2026 21:26)
 O motor aumenta a pintura em volta do ponto de luz (a luz não sai do lugar) até a base passar de 1920, no máximo 1,5 vez. No plano: rosto acima de y 1090; conferir a metade de baixo, porque o que antes sumia no preto agora aparece. Pés: cortar a pintura acima deles pela `caixa`, com margem de baixo 0, e deixar o motor crescer. Margem escura embaixo só quando a pintura já passa de 1180 e termina em chão. Modelo: DORES 23. As outras montagens ainda não usam: teste e ok do dono antes.
+
+## Tela cheia nas SEIS montagens (dono, 31/12/2026 05:28; vale sobre "As outras montagens ainda não usam", acima)
+- Motor v20: a pintura vai até 1920 nas seis montagens, crescendo em volta da luz até 2,1 vezes. O pé só tem um escurecido leve atrás da legenda (até 60%). Trava: `tests/test_vnc_dores_tela_cheia.py`.
+- Plano novo ou refeito leva `"tela_cheia": 1`. Pés: cortar a obra acima deles antes de cadastrar (margem de baixo 0) e deixar o motor crescer. Margem escura embaixo não se usa mais.
+- Com o crescimento, conferir em cada cena: rosto entre y 300 e 1090, logo fora do rosto, fundo sem borrão, nada cortado em linha reta.
+- Uma pintura por ideia, ligada à fala: 16 a 20 imagens em 62 a 72 s. `paisagem` com gente leva `perto`.
+- Capa: rosto grande e nítido, diferente das vizinhas do quadro. Imagem clara atrás da letra se resolve com `capa_motor.ajuste.gama` (1.4 a 1.7).
+- Modelos aprovados: DORES 20 (porta), 21 (caminhada), 22 (de costas), 23 (cena a cena).
