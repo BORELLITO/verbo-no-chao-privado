@@ -19,3 +19,4 @@
 - Na tela, obrigatórios: 1 Samuel 17, Juízes 20:16, 2 Samuel 21:19, 1 Crônicas 20:5. Marcador de cinco pedras é só contagem, nunca dito como símbolo.
 - Mapa de obras refeito vendo cada uma em folha: 48 -> 33 aproveitadas + 3 novas = 36; 15 retiradas com motivo (V1 preservada). Faltam 15 a 20, coloridas de preferência.
 - Amostra: 7 quadros (entrou a tela da pergunta). A frase da tela 1 e da 3 passou a seguir o roteiro; o rolo de Isaías ao fundo ganhou aviso.
+- Selo da MASTER: APROVADO, sha256 b16a61485912eb90c0bd09cdc05174230b4873aaf1ff9eea06921f455531b373.
