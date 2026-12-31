@@ -1,8 +1,10 @@
 """Exclusao na hospedagem (dono, 31/12/2026 09:17): so com a frase dele, id por id, e nunca o que esta em uso."""
 import pytest
+import sys, types
 from unittest import mock
 from agents import vnc_media as M
 
+sys.modules.setdefault("requests", types.SimpleNamespace(post=None, get=None))   # a maquina de testes nao tem o pacote; so o envio real precisa dele
 OK = {"exclusao_liberada_pelo_dono": True, "frase_do_dono": "dono, 31/12/2026: exclui os antigos"}
 
 
