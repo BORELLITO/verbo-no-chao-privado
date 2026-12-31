@@ -1,0 +1,40 @@
+[
+ {
+  "cena": "AT1_Charon",
+  "modelo": "gemini-3.8-flash-tts",
+  "http": 200,
+  "erro": "",
+  "arquivo": "estilo_AT1_Charon.wav",
+  "segundos": 25.4
+ },
+ {
+  "cena": "AT2_Enceladus",
+  "modelo": "gemini-3.8-flash-tts",
+  "http": 200,
+  "erro": "",
+  "arquivo": "estilo_AT2_Enceladus.wav",
+  "segundos": 28.7
+ },
+ {
+  "cena": "AT3_Algieba",
+  "modelo": "gemini-3.8-flash-tts",
+  "http": 200,
+  "erro": "",
+  "arquivo": "estilo_AT3_Algieba.wav",
+  "segundos": 27.7
+ },
+ {
+  "cena": "AT4_Algenib",
+  "modelo": "gemini-3.8-flash-tts",
+  "http": 200,
+  "erro": "",
+  "arquivo": "estilo_AT4_Algenib.wav",
+  "segundos": 28.3
+ },
+ {
+  "cena": "AT5_Iapetus",
+  "modelo": "gemini-3.8-flash-tts",
+  "http": 429,
+  "erro": "Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 8h12m49s or upgrade your tier at https://aistudio.google.com/rate-limit."
+ }
+]
