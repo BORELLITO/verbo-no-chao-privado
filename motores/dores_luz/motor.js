@@ -1,7 +1,8 @@
 // MOTOR DORES DA VIDA - "Uma luz". Mundo sem cor; um unico ponto dourado, SEMPRE no mesmo lugar da tela, que cresce ate amanhecer no versiculo.
 const LIL='#cdb4ff';let CE=[],VS=[],SOL0,SOL1,MO,MU,CHEIA=0;
-// pintura ate o fim da tela: cresce em volta do ponto de luz (a luz nao sai do lugar) ate a base passar de 1920, no maximo 1,5 vez
-const cresce=(c,p,Y)=>{if(!CHEIA)return 1;const W=1080*(c.larg||1)*Math.min(c.z0??1,c.z1??1.08);return C((1920-Y-Math.min(0,c.dy||0))/((1-c.ponto[1])*W*p*.97),1,1.5)};
+// pintura ate o fim da tela: cresce em volta do ponto de luz (a luz nao sai do lugar) ate a base passar de 1920, no maximo 2,1 vezes
+const cresce=(c,p,Y)=>{if(!CHEIA)return 1;const W=1080*(c.larg||1)*Math.min(c.z0??1,c.z1??1.08);return C((1920-Y-Math.min(0,c.dy||0))/((1-c.ponto[1])*W*p*.97),1,2.1)};
+const falta=(c,p,Y)=>{const W=1080*(c.larg||1)*Math.min(c.z0??1,c.z1??1.08);return (1920-Y-Math.min(0,c.dy||0))/((1-c.ponto[1])*W*p*.97)>2.1};   // so quando a pintura nao alcanca o pe da tela a borda se dissolve
 window.montar=p=>{const pl=$('palco');pl.innerHTML='';let i=0;MO=MONT[p.montagem||'cenas'];if(!MO)throw Error('montagem desconhecida: '+p.montagem);MU=pl;CHEIA=1;if(MO!=MONT.cenas){pl.innerHTML='<div class=f id=mundo></div>';MU=$('mundo')}
  for(const s in p.cenas){const c=p.cenas[s],b2=/^(S\d\d)b$/.exec(s),k0=CENA[b2?b2[1]:s],k={ini:b2?ref(c.em):k0.ini,fim:p.cenas[s+'b']?ref(p.cenas[s+'b'].em):k0.fim},d=document.createElement('div');d.className='cena';const o={c,s,d,a:k.ini,b:k.fim,i:i++};
   if(c.tipo=='figura')d.innerHTML=`<img class="f bg" src=${c.arqs.f}><div class="f sol"></div><img class=nv src=nevoa.png style="width:2700px;top:540px"><img class=fg src=${c.arqs.r}><div class="f sb" style="mix-blend-mode:multiply"></div><img class=nv2 src=nevoa.png style="width:3000px;top:860px">`;
@@ -9,7 +10,7 @@ window.montar=p=>{const pl=$('palco');pl.innerHTML='';let i=0;MO=MONT[p.montagem
   else if(c.tipo=='paisagem')d.innerHTML=`<img class=bg src=${c.arqs.f}><div class="f sol" style="mix-blend-mode:screen"></div><img class=nv src=nevoa.png style="width:2700px;top:620px">`+(c.arqs.n?`<img class=pt src=${c.arqs.n}>`:'');
   else if(c.tipo=='detalhe'||c.tipo=='porta')d.style.visibility='hidden';   // desenhadas pela montagem
   else throw Error('tipo de cena desconhecido: '+c.tipo);if(!['fusao','escuro','clarao','piscar'].includes(c.entra||'fusao'))throw Error('entrada desconhecida: '+c.entra);
-  if(c.base)d.querySelectorAll('.bg,.pt').forEach(q=>q.style.maskImage='linear-gradient(#000 86%,transparent 99%)');MU.append(d);CE.push(o);if(c.verso)VS.push([ref(c.verso),k.fim]);if(c.entra=='piscar'){ev(k.ini-.05,'grave',.75);ev(k.ini-.12,'sopro',.45,0,.7)}else if(o.i)ev(k.ini-.75,'sopro',c.entra=='clarao'?.3:c.entra=='escuro'?.12:.2,0,1.6);if(c.entra=='clarao')ev(k.ini-.1,'grave',.2)}
+  if(c.base&&c.ponto&&falta(c,c.arqs.p,P.luz[1]))d.querySelectorAll('.bg,.pt').forEach(q=>q.style.maskImage='linear-gradient(#000 86%,transparent 99%)');MU.append(d);CE.push(o);if(c.verso)VS.push([ref(c.verso),k.fim]);if(c.entra=='piscar'){ev(k.ini-.05,'grave',.75);ev(k.ini-.12,'sopro',.45,0,.7)}else if(o.i)ev(k.ini-.75,'sopro',c.entra=='clarao'?.3:c.entra=='escuro'?.12:.2,0,1.6);if(c.entra=='clarao')ev(k.ini-.1,'grave',.2)}
  const v=Object.entries(p.cenas).find(([s,c])=>c.verso);SOL0=CENA[v[0]].ini;SOL1=ref(v[1].verso)+(p.amanhecer_dur||3.4);ev(.02,'grave',.22);ev(ref(v[1].verso),'grave',.26);if(MO.m)MO.m(pl);
  pl.insertAdjacentHTML('beforeend','<div class="f veu" id=vu></div><div class="f" id=cl></div><div class=luz id=lu></div><div class=som id=somb></div><div class=vg></div>');$('somb').classList.add('alto');{const v=new Image();v.src='logo.png';v.className='veu2';v.id='veu';v.style.filter=`brightness(0) ${[4,7,12].map(r=>`drop-shadow(0 0 ${r}px #05050ab0)`).join(' ')}`;pl.append(v)}if(p.capa_texto)capa(p.capa_texto)};
 // capa: mesma cena do versiculo com a luz plena; titulo ajustado para caber em 900 px
