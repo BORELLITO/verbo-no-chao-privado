@@ -1,0 +1,167 @@
+{
+ "episodio": "E68",
+ "quadro": "DORES",
+ "ideia": "Sai da casa que ficou quieta e chega à promessa de que o próprio Deus enxuga cada lágrima.",
+ "cenas": {
+  "S01": {
+   "funcao": "descida",
+   "porque": "a saudade de quem partiu"
+  },
+  "S02": {
+   "funcao": "recolhe",
+   "porque": "a casa quieta"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "enxugará dos olhos toda lágrima: a voz fica limpa"
+  },
+  "S04": {
+   "funcao": "firme",
+   "porque": "é promessa para um dia"
+  },
+  "S05": {
+   "funcao": "recolhe",
+   "porque": "ainda há luto, e chorar não é falta de esperança"
+  },
+  "S06": {
+   "funcao": "calor",
+   "porque": "o próprio Deus vai enxugar"
+  },
+  "S07": {
+   "funcao": "caminho",
+   "porque": "Deus vem morar com seu povo"
+  },
+  "S08": {
+   "funcao": "abre",
+   "porque": "a morte não terá a última palavra"
+  },
+  "S09": {
+   "funcao": "quieto",
+   "porque": "chorar na presença dele, sem pressa"
+  },
+  "S10": {
+   "funcao": "oracao",
+   "porque": "tu vês o meu choro: um instrumento só"
+  },
+  "S11": {
+   "funcao": "calor",
+   "porque": "procurar alguém também é cuidado"
+  },
+  "S12": {
+   "funcao": "abre",
+   "porque": "o choro não é para sempre"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 4179534629,
+  "conjunto": "orgao",
+  "tom": "B",
+  "passo_s": 0.476,
+  "desenho": [
+   0,
+   1,
+   2,
+   3,
+   2,
+   1
+  ],
+  "motivo": [
+   0,
+   2,
+   4,
+   3,
+   4
+  ],
+  "ritmo": [
+   1,
+   2,
+   0.5,
+   1
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "VI",
+    "iv"
+   ],
+   "S03": [
+    "i",
+    "VI",
+    "iv",
+    "V"
+   ],
+   "S04": [
+    "i",
+    "VI"
+   ],
+   "S05": [
+    "iv",
+    "i"
+   ],
+   "S06": [
+    "III",
+    "VI"
+   ],
+   "S07": [
+    "VI",
+    "VII",
+    "III"
+   ],
+   "S08": [
+    "iv",
+    "VII",
+    "III"
+   ],
+   "S09": [
+    "i"
+   ],
+   "S10": [
+    "iv",
+    "III"
+   ],
+   "S11": [
+    "III",
+    "VI"
+   ],
+   "S12": [
+    "III",
+    "VII",
+    "IV"
+   ]
+  },
+  "tambor": [
+   1,
+   5,
+   7,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1530,
+   2383
+  ],
+  "tira": [
+   2996,
+   2389,
+   2384
+  ],
+  "caneta": [
+   2367
+  ],
+  "ar": [
+   2605,
+   1461
+  ],
+  "sopro": [
+   1471,
+   1468
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "5ef5abb843f4223b"
+}

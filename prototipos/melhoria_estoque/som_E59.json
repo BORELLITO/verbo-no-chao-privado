@@ -1,0 +1,165 @@
+{
+ "episodio": "E59",
+ "quadro": "DORES",
+ "ideia": "Sai da culpa antiga de quem parou diante da porta e chega a um amor que veio primeiro.",
+ "cenas": {
+  "S01": {
+   "funcao": "recolhe",
+   "porque": "não me sinto digno: quase nada de música"
+  },
+  "S02": {
+   "funcao": "descida",
+   "porque": "a culpa antiga pesa"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "Deus amou ao mundo: a voz fica limpa"
+  },
+  "S04": {
+   "funcao": "quieto",
+   "porque": "Nicodemos chega de noite, sem barulho"
+  },
+  "S05": {
+   "funcao": "pulso",
+   "porque": "o líder respeitado também precisava"
+  },
+  "S06": {
+   "funcao": "abre",
+   "porque": "Deus amou primeiro: a música se abre"
+  },
+  "S07": {
+   "funcao": "firme",
+   "porque": "veio para salvar"
+  },
+  "S08": {
+   "funcao": "caminho",
+   "porque": "quem crê não é condenado: a história segue"
+  },
+  "S09": {
+   "funcao": "calor",
+   "porque": "nessa frase cabe você"
+  },
+  "S10": {
+   "funcao": "oracao",
+   "porque": "eu creio, me ajuda: um instrumento só"
+  },
+  "S11": {
+   "funcao": "calor",
+   "porque": "procurar alguém também é cuidado"
+  },
+  "S12": {
+   "funcao": "abre",
+   "porque": "a porta aberta para chegar perto"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 2561171307,
+  "conjunto": "orgao",
+  "tom": "D",
+  "passo_s": 0.486,
+  "desenho": [
+   0,
+   3,
+   2,
+   4
+  ],
+  "motivo": [
+   4,
+   6,
+   5,
+   7,
+   8
+  ],
+  "ritmo": [
+   2,
+   1,
+   1.5,
+   2
+  ],
+  "harmonia": {
+   "S01": [
+    "i",
+    "v"
+   ],
+   "S02": [
+    "i"
+   ],
+   "S03": [
+    "i",
+    "VII",
+    "VI",
+    "V"
+   ],
+   "S04": [
+    "VI"
+   ],
+   "S05": [
+    "i",
+    "iv"
+   ],
+   "S06": [
+    "III",
+    "VII",
+    "IV"
+   ],
+   "S07": [
+    "i",
+    "iv"
+   ],
+   "S08": [
+    "VI",
+    "VII",
+    "III"
+   ],
+   "S09": [
+    "III",
+    "VII"
+   ],
+   "S10": [
+    "i",
+    "VI"
+   ],
+   "S11": [
+    "III",
+    "VII"
+   ],
+   "S12": [
+    "III",
+    "VII",
+    "IV"
+   ]
+  },
+  "tambor": [
+   2,
+   5,
+   6,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1530,
+   1104
+  ],
+  "tira": [
+   2380,
+   2384,
+   2386
+  ],
+  "caneta": [
+   2367
+  ],
+  "ar": [
+   1461,
+   1474
+  ],
+  "sopro": [
+   1468,
+   1471
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "4f190b47aa355dc8"
+}

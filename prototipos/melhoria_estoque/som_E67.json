@@ -1,0 +1,168 @@
+{
+ "episodio": "E67",
+ "quadro": "DORES",
+ "ideia": "Sai do cansaço de pedir sem resposta e chega a uma graça que sustenta no meio da dor.",
+ "cenas": {
+  "S01": {
+   "funcao": "recolhe",
+   "porque": "cansou de pedir: quase nada de música"
+  },
+  "S02": {
+   "funcao": "descida",
+   "porque": "ora, espera e a dor continua"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "a minha graça te basta: a voz fica limpa"
+  },
+  "S04": {
+   "funcao": "quieto",
+   "porque": "o espinho na carne"
+  },
+  "S05": {
+   "funcao": "descida",
+   "porque": "três vezes pediu e o espinho ficou"
+  },
+  "S06": {
+   "funcao": "abre",
+   "porque": "não foi alívio, foi graça"
+  },
+  "S07": {
+   "funcao": "firme",
+   "porque": "a dor não é prova de pouca fé"
+  },
+  "S08": {
+   "funcao": "calor",
+   "porque": "Deus chega perto de quem está fraco"
+  },
+  "S09": {
+   "funcao": "recolhe",
+   "porque": "Jesus também orou três vezes"
+  },
+  "S10": {
+   "funcao": "oracao",
+   "porque": "me sustenta: um instrumento só"
+  },
+  "S11": {
+   "funcao": "caminho",
+   "porque": "cuidar do corpo também"
+  },
+  "S12": {
+   "funcao": "abre",
+   "porque": "a graça basta"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 3211159522,
+  "conjunto": "piano",
+  "tom": "F",
+  "passo_s": 0.473,
+  "desenho": [
+   0,
+   2,
+   1,
+   3,
+   2,
+   4,
+   3,
+   2
+  ],
+  "motivo": [
+   0,
+   1,
+   3,
+   2,
+   3
+  ],
+  "ritmo": [
+   1.5,
+   1,
+   2,
+   2,
+   1.5
+  ],
+  "harmonia": {
+   "S01": [
+    "iv",
+    "i"
+   ],
+   "S02": [
+    "i"
+   ],
+   "S03": [
+    "i",
+    "iv",
+    "V"
+   ],
+   "S04": [
+    "iv"
+   ],
+   "S05": [
+    "i"
+   ],
+   "S06": [
+    "VI",
+    "VII",
+    "III"
+   ],
+   "S07": [
+    "i",
+    "VII"
+   ],
+   "S08": [
+    "VI",
+    "VII"
+   ],
+   "S09": [
+    "i",
+    "v"
+   ],
+   "S10": [
+    "iv",
+    "III"
+   ],
+   "S11": [
+    "VI",
+    "VII",
+    "III"
+   ],
+   "S12": [
+    "iv",
+    "VII",
+    "III"
+   ]
+  },
+  "tambor": [
+   2,
+   5,
+   6,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1104,
+   1530
+  ],
+  "tira": [
+   2386,
+   2996,
+   2384
+  ],
+  "caneta": [
+   2376
+  ],
+  "ar": [
+   1474,
+   1461
+  ],
+  "sopro": [
+   1471,
+   2632
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "24af33b0d3111862"
+}

@@ -10,7 +10,7 @@
  "variacao": {
   "objeto_simbolo": "a luz baixa, na altura da mão, que só mostra o próximo passo: lanterna, vela, trilha e, no fim, a estrada",
   "abertura": "velho de olhos arregalados com a lanterna na mão; na hora do quando, o mundo pisca e sobra a trilha dourada no meio da mata fechada",
-  "transicao": "o caminho aparece entre uma casa e outra: mata, campo, estrada de inverno, trilha junto às árvores; clarão só na última estrada",
+  "transicao": "a câmera caminha de uma pintura para a outra: segue a estrada, desce na pedra e sobe no versículo, na oração e na última estrada",
   "virada": "a trilha perdida da abertura vira estrada aberta depois da chuva, com alguém andando nela"
  },
  "capa": {
@@ -18,7 +18,7 @@
  },
  "capa_motor": {
   "cena": "S10",
-  "modelo": "pintura"
+  "modelo": "caminhada"
  },
  "obras": {
   "E54-velho": {
@@ -224,8 +224,8 @@
    "base": 1,
    "gama": 0.7,
    "aceso": true,
-   "entra": "piscar",
-   "em": "S01:quando-0.12"
+   "em": "S01:quando-0.12",
+   "rumo": "direita"
   },
   "S02": {
    "tipo": "paisagem",
@@ -306,7 +306,8 @@
    "base": 1,
    "gama": 0.8,
    "prof": 1.2,
-   "macio": true
+   "macio": true,
+   "rumo": "esquerda"
   },
   "S03": {
    "tipo": "paisagem",
@@ -377,7 +378,8 @@
    "base": 1,
    "gama": 0.95,
    "prof": 1.15,
-   "silhueta": 105
+   "silhueta": 105,
+   "rumo": "sobe"
   },
   "S04": {
    "tipo": "paisagem",
@@ -407,7 +409,8 @@
     190,
     182,
     176
-   ]
+   ],
+   "rumo": "direita"
   },
   "S05": {
    "tipo": "janela",
@@ -439,7 +442,8 @@
    ],
    "corte": 150,
    "base": 1,
-   "gama": 1.5
+   "gama": 1.5,
+   "rumo": "esquerda"
   },
   "S06": {
    "tipo": "paisagem",
@@ -539,7 +543,8 @@
    ],
    "base": 1,
    "gama": 1.0,
-   "prof": 1.2
+   "prof": 1.2,
+   "rumo": "direita"
   },
   "S07": {
    "tipo": "paisagem",
@@ -565,7 +570,8 @@
    ],
    "dx": -70,
    "base": 1,
-   "gama": 1.0
+   "gama": 1.0,
+   "rumo": "desce"
   },
   "S08": {
    "tipo": "janela",
@@ -597,7 +603,8 @@
    ],
    "corte": 130,
    "base": 1,
-   "gama": 1.6
+   "gama": 1.6,
+   "rumo": "direita"
   },
   "S09": {
    "tipo": "paisagem",
@@ -690,7 +697,8 @@
    "base": 1,
    "gama": 0.95,
    "prof": 1.2,
-   "macio": true
+   "macio": true,
+   "rumo": "esquerda"
   },
   "S10": {
    "tipo": "paisagem",
@@ -815,7 +823,8 @@
     185,
     178,
     172
-   ]
+   ],
+   "rumo": "sobe"
   },
   "S11": {
    "tipo": "paisagem",
@@ -919,7 +928,8 @@
    ],
    "base": 1,
    "gama": 0.9,
-   "prof": 1.2
+   "prof": 1.2,
+   "rumo": "direita"
   },
   "S12": {
    "tipo": "janela",
@@ -952,7 +962,10 @@
    "corte": 52,
    "base": 1,
    "entra": "clarao",
-   "gama": 0.78
+   "gama": 0.78,
+   "rumo": "sobe"
   }
- }
+ },
+ "tela_cheia": 1,
+ "montagem": "caminhada"
 }
