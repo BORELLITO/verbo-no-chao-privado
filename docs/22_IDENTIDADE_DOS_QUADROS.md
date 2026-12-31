@@ -44,4 +44,4 @@ Faz parte da identidade dos três quadros: a pintura ocupa o vídeo inteiro, do 
 ## Se precisar mudar um estilo
 1. `python -m motores.identidade testar <QUADRO> <EP> "o que muda"` (um por vez). 2. Montar e mostrar o antes e agora. 3. Só com o ok do dono: `aprovar` com a frase dele. Sem ok: `encerrar` e voltar o código.
 
-**Teste aberto agora:** FORA em E85: uma pintura so: mesa forrada atras da obra
+**Teste aberto agora:** DORES em E67: vitral: janela maior, para a pintura ocupar o video
