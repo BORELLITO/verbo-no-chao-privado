@@ -442,12 +442,12 @@
     [
      0.5,
      0.4,
-     1.0
+     1.12
     ],
     [
      0.5,
      0.4,
-     1.1
+     1.0
     ]
    ],
    "em": "S04:enfrentar-0.4",
@@ -474,67 +474,7 @@
      1.95
     ]
    ],
-   "saida": "atravessar",
-   "frente": {
-    "desfoque": 0,
-    "perto": [
-     [
-      0.66,
-      0.2
-     ],
-     [
-      0.7,
-      0.13
-     ],
-     [
-      0.78,
-      0.15
-     ],
-     [
-      0.84,
-      0.25
-     ],
-     [
-      0.95,
-      0.33
-     ],
-     [
-      1,
-      0.5
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      0.55,
-      1
-     ],
-     [
-      0.55,
-      0.5
-     ],
-     [
-      0.6,
-      0.35
-     ],
-     [
-      0.6,
-      0.24
-     ]
-    ],
-    "ancora": [
-     0.86,
-     0.42
-    ],
-    "x0": 910,
-    "x1": 1079,
-    "y0": 921,
-    "y1": 1089,
-    "z0": 1,
-    "z1": 1,
-    "passa": 700
-   }
+   "saida": "fusao"
   },
   "S06": {
    "tipo": "passeio",
@@ -566,13 +506,13 @@
    "pontos": [
     [
      0.66,
-     0.6,
-     2.55
+     0.62,
+     2.8
     ],
     [
      0.66,
-     0.62,
-     2.75
+     0.6,
+     2.5
     ]
    ],
    "saida": "fusao",
@@ -603,12 +543,12 @@
     [
      0.46,
      0.3,
-     1.0
+     1.12
     ],
     [
      0.5,
      0.3,
-     1.1
+     1.0
     ]
    ],
    "saida": "fusao",
@@ -806,7 +746,7 @@
  "variacao": {
   "objeto_simbolo": "as cinco pedras: do riacho para a mão de quem ninguém esperava",
   "abertura": "o gigante com o nome GOLIAS atrás; em \"desafiou\" a câmera atravessa a figura e cai no meio da batalha",
-  "transicao": "a câmera atravessa Golias e Saul; as outras pinturas se fundem; a vela apaga antes da queda",
+  "transicao": "a câmera atravessa Golias; as outras pinturas se fundem; a vela apaga antes da queda",
   "virada": "da resposta de Davi, olhando para o céu, para o gigante no chão"
  },
  "capa_motor": {
