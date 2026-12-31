@@ -147,7 +147,13 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/'Noah,_The_Eve_of_the_Deluge'_by_John_Linnell,_1848.jpg?width=3000",
    "titulo": "Noé: a véspera do dilúvio",
    "autor": "John Linnell",
-   "lic": "CC0"
+   "lic": "CC0",
+   "caixa": [
+    0,
+    0.42,
+    1,
+    0.88
+   ]
   },
   "E40-conversa": {
    "fonte": "Wikimedia Commons",
@@ -172,7 +178,13 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Loggia_di_raffaello,_03,_01.jpg?width=3000",
    "titulo": "A construção da arca",
    "autor": "Ateliê de Rafael",
-   "lic": "Public domain"
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.86
+   ]
   },
   "E40-bichos": {
    "fonte": "Wikimedia Commons",
@@ -186,7 +198,13 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Noah_MET_DT1496.jpg?width=3000",
    "titulo": "Noé",
    "autor": "Lorenzo Monaco",
-   "lic": "CC0"
+   "lic": "CC0",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.83
+   ]
   },
   "E40-diluvio": {
    "fonte": "Wikimedia Commons",
@@ -208,7 +226,13 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni_Benedetto_Castiglione_-_In_Front_of_Noah's_Ark_-_WGA04548.jpg?width=3000",
    "titulo": "Diante da arca de Noé",
    "autor": "Giovanni Benedetto Castiglione",
-   "lic": "Public domain"
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.7
+   ]
   },
   "E40-pomba": {
    "fonte": "Wikimedia Commons",
@@ -228,7 +252,13 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/No%C3%A9_y_su_familia_despu%C3%A9s_del_Diluvio,_de_Juan_Antonio_de_Fr%C3%ADas_y_Escalante_(Museo_del_Prado).jpg?width=3000",
    "titulo": "Noé e sua família depois do dilúvio",
    "autor": "Juan Antonio de Frías y Escalante",
-   "lic": "Public domain"
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.84
+   ]
   },
   "E40-rosto": {
    "fonte": "Wikimedia Commons",
@@ -510,18 +540,18 @@
    "pontos": [
     [
      0.3,
-     0.55,
-     1.1
+     0.45,
+     1.0
     ],
     [
      0.27,
-     0.6,
-     1.7
+     0.5,
+     1.35
     ]
    ],
    "olho": [
     0.26,
-    0.6
+    0.3913
    ],
    "em": "S02:Noé-0.3"
   },
@@ -572,18 +602,18 @@
    "pontos": [
     [
      0.78,
-     0.35,
+     0.407,
      1.35
     ],
     [
      0.74,
-     0.33,
+     0.3837,
      1.1
     ]
    ],
    "olho": [
     0.73,
-    0.36
+    0.4186
    ]
   },
   "S04b": {
@@ -654,18 +684,18 @@
    "pontos": [
     [
      0.55,
-     0.3,
+     0.3614,
      1.08
     ],
     [
      0.6,
-     0.33,
+     0.3976,
      1.45
     ]
    ],
    "olho": [
     0.79,
-    0.47
+    0.5663
    ]
   },
   "S07": {
@@ -764,18 +794,18 @@
    "pontos": [
     [
      0.8,
-     0.38,
+     0.5429,
      1.5
     ],
     [
      0.62,
-     0.32,
+     0.4571,
      1.25
     ]
    ],
    "olho": [
     0.65,
-    0.22
+    0.3143
    ]
   },
   "S10": {
@@ -825,18 +855,18 @@
    "pontos": [
     [
      0.6,
-     0.62,
+     0.7381,
      1.35
     ],
     [
      0.5,
-     0.35,
+     0.4167,
      1.0
     ]
    ],
    "olho": [
     0.4,
-    0.2
+    0.2381
    ]
   },
   "S11b": {
