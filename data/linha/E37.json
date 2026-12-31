@@ -1,10 +1,10 @@
 {
  "episodio": "E37",
- "estado": "FEITO_ANTES_DA_LINHA",
- "run_id": "52580590431",
+ "estado": "PRONTO_PARA_ASSISTIR",
+ "run_id": "52882024005",
  "fonte": "docs/01_ESTADO_ATUAL.md em 24/12/2026",
  "dono_aprovou": true,
- "aprovacao": "dono 24/12/2026 15:53",
+ "aprovacao": "dono, Simplesmente perfeito, 30/12/2026 23:07",
  "historico": [
   {
    "estado": "FEITO_ANTES_DA_LINHA",
@@ -21,20 +21,49 @@
    "motivos": [
     "so a capa trocada (APROVADO (30/12 11:18)). Volta: vnc/fora17-capa-6245f62098"
    ]
+  },
+  {
+   "estado": "FEITO_ANTES_DA_LINHA",
+   "run_id": "52580590431",
+   "quando": "2026-12-29T18:50Z",
+   "motivos": [
+    "versao anterior; trocada pela refeita com ok do dono (Simplesmente perfeito, 30/12/2026 23:07). Volta: vnc/fora17-a9652c4cac, vnc/fora17-capa-fe619ce0df, plano em prototipos/melhoria_estoque/originais/"
+   ]
   }
  ],
  "impressao": {
   "roteiro": "00a8d21734b6480a1cf4c24181ece856f06a4db3b4d861048c48b9b4acb805b0",
   "voz": "732681d03b78e9f1f12bbe3ec95f667979cc3b4b1bf3bcfb77cd0cb4197923a8",
-  "plano": "9a11b90a62c10f6fb0c11e14d3012926f2d4332291e4c87244dfe80a1a9fe7b2",
+  "plano": "ba31c74daca807da8c4e8afbf3885edeb9e5633a201f25e836d0cd683664736b",
   "capa": "3f504c81dcf498e893ac6b6a5a4b9bef071aef34c1465ca89d012c895b6aada1"
  },
- "quando": "2026-12-29T18:50Z",
- "drive": "pedido",
+ "quando": "2026-12-31T02:07Z",
+ "drive": null,
  "versoes": {
-  "nucleo": 13,
-  "fora_mesa": 11,
-  "commit": "52580590431"
+  "nucleo": 14,
+  "fora_mesa": 19,
+  "commit": ""
  },
- "etapas": {}
+ "etapas": {
+  "previa": {
+   "ok": true,
+   "run": "52882024005",
+   "quando": "2026-12-31T02:07Z"
+  },
+  "montagem": {
+   "ok": true,
+   "run": "52882024005",
+   "quando": "2026-12-31T02:07Z"
+  },
+  "conferencia": {
+   "ok": true,
+   "run": "52882024005",
+   "quando": "2026-12-31T02:07Z"
+  }
+ },
+ "parou_em": null,
+ "motivos": [],
+ "avisos_previa": 0,
+ "modo": "completo",
+ "nome": "FORA DO CONTEXTO 17 — RAIZ DE TODO MAL?"
 }

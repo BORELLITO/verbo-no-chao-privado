@@ -96,3 +96,7 @@ O que ainda pesa: desenhar os quadros (4 a 5 min; só cai dividindo entre máqui
 
 (movido do painel em 30/12/2026, texto integral)
 0. **FORA 28 variado: APROVADO pelo dono em 29/12 12:28 ("O novo está sensacional, aprovado, os antigos pode apagar"). Trocado no Drive e na hospedagem.** Volta: execução 51989630839, `vnc/fora28-ada3095ff2`, `vnc/fora28-capa-d94bbdefdb`, plano `prototipos/fora_28_plano_original_26dez.json`. Ainda para decidir, desligado: variar o desenho das cenas por sorteio (`prototipos/sorteio_completo_fora.py`) e a cor nova `barro` #6C3220.
+
+## Movido de docs/01 em 30/12/2026 23:05 (já concluído, texto inteiro)
+- HISTÓRIAS 5 com abertura nova APROVADO (29/12 22:34) e trocado: `vnc/hdb5-a92dd6f93b`; volta `vnc/hdb5-fa3ad4cf88`.
+- HISTÓRIAS 7, 8 e DORES 21: APROVADOS e trocados (30/12). MOSAICO aposentado; PROFUNDIDADE no lugar (aprovada 10:42). Capa segue a montagem: aplicada nos 3 quadros (FORA 17 a 35: ok 11:18, no Drive). Folha do sorteio: docs/25.

@@ -75,3 +75,9 @@ A faixa de lado a lado (até y 370, em `mural` e `pintura`) e a mancha redonda a
 - Borda da pintura: fora do quadro (y menor que 0) ou abaixo da logo (y 330 ou mais). Conta: `830 + (y da borda - y do foco) x zoom`.
 - Pé que não sai com o enquadramento fica atrás de uma tira em cima da imagem, que entra no começo da cena (`Sxx-0.2`).
 - Não voltar com faixa, degradê ou mancha para "dar leitura" à logo: `tests/test_vnc_topo_limpo.py` reprova.
+
+## Mesa forrada (dono, 30/12/2026 23:07, modelo FORA 17)
+`{"e": "estampa", "obra": "E37-galhos", "ponto": [.5, .5]}` como primeiro elemento da primeira cena de cada estação: a pintura entra impressa em meio-tom na cor da mesa e cobre a tela inteira, por baixo dos recortes. Campos: `ponto` (centro do corte), `caixa` (corte), `w` (1400; 1760 se a câmera anda para o lado), `forca` (.62).
+- Uma pintura diferente por estação, ligada à fala (raiz = galhos, armadilhas = jogadores, dores = naufrágio). Paisagem, interior e natureza-morta funcionam melhor que figura inteira.
+- Olhar o terço de baixo: é ali que aparecem pés. Cortar com `caixa` antes dos joelhos.
+- A capa usa sozinha a primeira estampa do plano. Gerador de exemplo: `prototipos/melhoria_estoque/gera_f17.py`.

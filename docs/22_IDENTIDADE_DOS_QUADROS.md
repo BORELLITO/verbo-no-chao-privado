@@ -11,7 +11,7 @@
 ## FORA DO CONTEXTO: "Mesa de investigação"
 ![modelo](img/modelo_FORA.jpg)
 
-- **Motor:** `fora_mesa` v13. Aprovado: dono, 29/12/2026 21:40: "Aprovado" (FORA 33 e topo limpo como padrão do FORA: sem faixa nem mancha escura atrás da logo); estilo de 26/12/2026 17:30 ("SIMPLESMENTE SENSACIONAL") mantido. Episódio-modelo: `contracts/arte_E47.json`.
+- **Motor:** `fora_mesa` v19. Aprovado: 30/12/2026 23:07, FORA 17: "Simplesmente perfeito, quero todos com esse nível de execução e montagem e profissionalismo". Episódio-modelo: `contracts/arte_E37.json`.
 - **Sempre igual:** foto em preto e branco com meio-tom, borda branca e fita; tiras de papel rasgado em maiúsculas; caneta vermelha; uma tira laranja por ideia; página de papel com o versículo e marca-texto; legenda em cartão claro, palavra falada em laranja.
 - **Muda a cada episódio:** montagem (6, sempre sorteada, nunca igual às 3 últimas): mesa, julgamento, quebra-cabeça, mural, uma pintura só, dossiê; cor de fundo (12 paletas, sorteada); objeto-símbolo; caminho das estações; gesto da caneta; o que cai na virada; trilha.
 - **Nunca:** pintura colorida; pintura em tela cheia fora da montagem 'uma pintura só' (sempre em preto e branco com meio-tom); paisagem filmada; fundo sempre branco; tira que repete a legenda inteira; faixa ou mancha escura no alto, atrás da logo (dono, 29/12/2026 21:06); duas tiras coladas em cima da legenda repetindo a fala (dono, 29/12/2026 19:16).
@@ -29,7 +29,7 @@
 ## HISTÓRIAS DA BÍBLIA: "Dentro da pintura"
 ![modelo](img/modelo_HISTORIAS.jpg)
 
-- **Motor:** `historias_pintura` v17. Aprovado: 30/12/2026 17:19, HISTORIAS 16: "Simplesmente maravilhoso, aprovado, é isso que eu busco, conteúdo premium". Episódio-modelo: `contracts/arte_E75.json`.
+- **Motor:** `historias_pintura` v19. Aprovado: 30/12/2026 21:33, HISTÓRIAS 5: "esses fade cobrindo boa área do video não está aprovado, isso deve sair dos motores, a pintura deve ocupar o vídeo todo, como você fez agora nos últimos vídeos". Episódio-modelo: `contracts/arte_E39.json`.
 - **Sempre igual:** pintura em cor plena ou gravura da própria história; câmera que entra na pintura (atravessa a figura na montagem original); nome grande dourado atrás da figura na abertura; legenda branca, palavra falada em dourado; história em terceira pessoa.
 - **Muda a cada episódio:** montagem (6, sempre sorteada, nunca igual às 3 últimas): dentro da pintura, galeria, teatro, retábulo, mergulho, profundidade (aprovada em 30/12/2026 no lugar do mosaico, aposentado); figura da abertura e a segunda pintura em que a câmera cai; caminho da câmera; travessias e saídas; sons ligados à cena; trilha.
 - **Nunca:** preto e branco com ponto dourado (é do DORES); papel e tiras (é do FORA); personagem de outra história com o nome trocado; faixa escura no alto por causa da logo (dono, 29/12/2026 21:06).
@@ -41,4 +41,4 @@ Legenda 76 px com base em y 1344, logo novo (selo gravado, 189 px) no topo e med
 ## Se precisar mudar um estilo
 1. `python -m motores.identidade testar <QUADRO> <EP> "o que muda"` (um por vez). 2. Montar e mostrar o antes e agora. 3. Só com o ok do dono: `aprovar` com a frase dele. Sem ok: `encerrar` e voltar o código.
 
-**Teste aberto agora:** HDB em E46: montagem nova Profundidade no lugar do mosaico (dono, 30/12/2026 08:33)
+**Teste aberto agora:** DORES em E36: pintura na tela inteira nas seis montagens e logo so com silhueta
