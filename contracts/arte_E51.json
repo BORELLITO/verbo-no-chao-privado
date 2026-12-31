@@ -8,10 +8,10 @@
  ],
  "amanhecer_dur": 3.2,
  "variacao": {
-  "objeto_simbolo": "a chama pequena que passa de mão em mão: vela, lanterna, janela e, no fim, o sol dentro da casa",
+  "objeto_simbolo": "a janela de vidro que se abre no versículo",
   "abertura": "homem de olhos arregalados com a vela na mão; quando a voz diz que a luz se apaga, o mundo escurece e sobra uma única chama, no mesmo lugar da tela",
-  "transicao": "a luz some de verdade na abertura e só volta inteira no fim, com um clarão; o mar da guerra e do clamor deixa o ponto dourado mais fraco",
-  "virada": "da noite de quem vela sozinho para a casa que amanhece com o sol no chão"
+  "transicao": "os vidros da janela trocam de imagem um a um",
+  "virada": "a janela se abre inteira quando o Senhor é chamado de luz e fortaleza"
  },
  "capa": {
   "top": "E51-davi"
@@ -110,6 +110,20 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter_Ilsted_-_Morgensol_-_1913_-_Statens_Museum_for_Kunst_-2020903_KKS9024_%28cropped%29.jpg?width=3000",
    "titulo": "Sol da manhã (1913)",
    "autor": "Peter Ilsted",
+   "lic": "Public domain"
+  },
+  "E51-castelo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert_de_Marees_-_Coast_at_Night_with_Lighthouse.jpg?width=3000",
+   "titulo": "Costa à noite com farol",
+   "autor": "Albert de Marees",
+   "lic": "Public domain"
+  },
+  "E51-farol": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Rebell_-_Leuchtturm_im_Hafen_von_Neapel_bei_Mondschein_-_6217_-_%C3%96sterreichische_Galerie_Belvedere.jpg?width=3000",
+   "titulo": "Farol no porto de Nápoles ao luar",
+   "autor": "Josef Rebell",
    "lic": "Public domain"
   }
  },
@@ -244,7 +258,6 @@
    "base": 1,
    "gama": 0.8,
    "aceso": true,
-   "entra": "piscar",
    "em": "S01:quando-0.12"
   },
   "S02": {
@@ -410,6 +423,28 @@
    "gama": 0.85,
    "prof": 1.25,
    "macio": true
+  },
+  "S03b": {
+   "tipo": "paisagem",
+   "obra": "E51-castelo",
+   "ponto": [
+    0.625,
+    0.47
+   ],
+   "larg": 1.9,
+   "z0": 1.0,
+   "z1": 1.08,
+   "base": 1,
+   "em": "S03:fortaleza-0.3",
+   "aberta": true,
+   "gama": 0.85,
+   "recuo": 0.2,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.98
+   ]
   },
   "S04": {
    "tipo": "paisagem",
@@ -625,6 +660,27 @@
    "base": 1,
    "gama": 0.5
   },
+  "S07b": {
+   "tipo": "paisagem",
+   "obra": "E51-farol",
+   "ponto": [
+    0.59,
+    0.3
+   ],
+   "larg": 1.7,
+   "z0": 1.08,
+   "z1": 1.0,
+   "base": 1,
+   "em": "S07:Mostra-0.15",
+   "gama": 0.85,
+   "recuo": 0.3,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.98
+   ]
+  },
   "S08": {
    "tipo": "paisagem",
    "obra": "E51-abraco",
@@ -721,7 +777,8 @@
     190,
     182,
     176
-   ]
+   ],
+   "aberta": true
   },
   "S09": {
    "tipo": "paisagem",
@@ -746,7 +803,8 @@
     0
    ],
    "base": 1,
-   "gama": 0.8
+   "gama": 0.8,
+   "aberta": true
   },
   "S10": {
    "tipo": "paisagem",
@@ -890,10 +948,15 @@
    ],
    "corte": 60,
    "base": 1,
-   "entra": "clarao",
    "raios": 1,
    "gama": 0.75
   }
  },
- "tela_cheia": 1
+ "tela_cheia": 1,
+ "montagem": "vitral",
+ "vitral": {
+  "forma": "reta",
+  "colunas": 2,
+  "linhas": 2
+ }
 }

@@ -328,6 +328,27 @@
     0.03,
     0.7
    ]
+  },
+  "E49-dorme": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_van_Rijn%2C_Een_oude_man_slapend_bij_het_vuur%2C_mogelijk_%27De_Luiheid%27%2C_1629%2C_Galleria_Sabauda%2C_Torino.jpg",
+   "titulo": "Velho dormindo junto ao fogo",
+   "autor": "Rembrandt",
+   "lic": "Public domain"
+  },
+  "E49-rochas": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ludolf_Bakhuizen_-_Ships_in_Distress_off_a_Rocky_Coast_-_WGA01128.jpg?width=3000",
+   "titulo": "Navios em perigo junto a uma costa rochosa",
+   "autor": "Ludolf Bakhuizen",
+   "lic": "Public domain"
+  },
+  "E49-calmo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans_Maexmontan_-_Nattig_seglats%2C_1890.jpg?width=3000",
+   "titulo": "Velejando à noite",
+   "autor": "Frans Maexmontan",
+   "lic": "Public domain"
   }
  },
  "cenas": {
@@ -548,6 +569,24 @@
    ],
    "saida": "fusao"
   },
+  "S04b": {
+   "tipo": "passeio",
+   "obra": "E49-dorme",
+   "pontos": [
+    [
+     0.5,
+     0.42,
+     1.25
+    ],
+    [
+     0.55,
+     0.38,
+     1.7
+    ]
+   ],
+   "em": "S04:Jonas-0.12",
+   "saida": "fusao"
+  },
   "S05": {
    "tipo": "passeio",
    "obra": "E49-rosto",
@@ -582,6 +621,24 @@
    ],
    "saida": "fusao"
   },
+  "S06b": {
+   "tipo": "passeio",
+   "obra": "E49-rochas",
+   "pontos": [
+    [
+     0.72,
+     0.5,
+     1.2
+    ],
+    [
+     0.45,
+     0.52,
+     1.35
+    ]
+   ],
+   "em": "S06:Eles-0.12",
+   "saida": "fusao"
+  },
   "S07": {
    "tipo": "passeio",
    "obra": "E49-lancado",
@@ -598,6 +655,25 @@
     ]
    ],
    "saida": "fusao"
+  },
+  "S07b": {
+   "tipo": "passeio",
+   "obra": "E49-calmo",
+   "pontos": [
+    [
+     0.72,
+     0.5,
+     1.3
+    ],
+    [
+     0.6,
+     0.5,
+     1.05
+    ]
+   ],
+   "em": "S07:tempestade-0.2",
+   "saida": "fusao",
+   "suave": true
   },
   "S08": {
    "tipo": "passeio",

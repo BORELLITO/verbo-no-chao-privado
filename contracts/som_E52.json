@@ -1,0 +1,164 @@
+{
+ "episodio": "E52",
+ "quadro": "HDB",
+ "ideia": "Sai da pressa de ir embora, passa pela vergonha e chega ao abraço do pai.",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": "pedir a herança com o pai vivo é uma pancada"
+  },
+  "S02": {
+   "funcao": "caminho",
+   "porque": "o filho parte com os bolsos cheios"
+  },
+  "S03": {
+   "funcao": "pulso",
+   "porque": "a festa sem limites corre depressa demais"
+  },
+  "S04": {
+   "funcao": "descida",
+   "porque": "a fome chega e ele desce até os porcos"
+  },
+  "S05": {
+   "funcao": "quieto",
+   "porque": "ninguém lhe dá nada: quase silêncio"
+  },
+  "S06": {
+   "funcao": "abre",
+   "porque": "cai em si: a primeira nota de esperança"
+  },
+  "S07": {
+   "funcao": "caminho",
+   "porque": "o caminho de volta, passo a passo"
+  },
+  "S08": {
+   "funcao": "vitoria",
+   "porque": "o pai corre e abraça: é aqui que tudo muda"
+  },
+  "S09": {
+   "funcao": "quieto",
+   "porque": "a confissão pede voz limpa"
+  },
+  "S10": {
+   "funcao": "calor",
+   "porque": "roupa, anel e festa em casa"
+  },
+  "S11": {
+   "funcao": "aperto",
+   "porque": "o irmão fica do lado de fora: resta uma tensão"
+  },
+  "S12": {
+   "funcao": "volta",
+   "porque": "o tema da abertura volta como quem voltou para casa"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 2505536262,
+  "conjunto": "casa",
+  "tom": "G",
+  "passo_s": 0.319,
+  "desenho": [
+   0,
+   0,
+   3,
+   0,
+   2,
+   0,
+   1,
+   0
+  ],
+  "motivo": [
+   4,
+   6,
+   4,
+   5,
+   7
+  ],
+  "ritmo": [
+   1,
+   1.5,
+   0.5
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "VI",
+    "VII",
+    "III"
+   ],
+   "S03": [
+    "i",
+    "VI"
+   ],
+   "S04": [
+    "i"
+   ],
+   "S05": [
+    "iv",
+    "i"
+   ],
+   "S06": [
+    "iv",
+    "VII",
+    "III"
+   ],
+   "S07": [
+    "iv",
+    "VII"
+   ],
+   "S08": [
+    "i",
+    "VI",
+    "VII"
+   ],
+   "S09": [
+    "i"
+   ],
+   "S10": [
+    "III",
+    "VI"
+   ],
+   "S11": [
+    "iv",
+    "V"
+   ],
+   "S12": [
+    "i"
+   ]
+  },
+  "tambor": [
+   1,
+   5,
+   7,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   2383,
+   1530
+  ],
+  "tira": [
+   2996,
+   2389,
+   2384
+  ],
+  "caneta": [
+   2376
+  ],
+  "ar": [
+   2607,
+   1474
+  ],
+  "sopro": [
+   2632,
+   1468
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "7ce457feb618011d"
+}
