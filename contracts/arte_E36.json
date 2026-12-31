@@ -14,10 +14,10 @@
   "virada": "a luz amanhece no versículo atrás do pastor, some quase toda no vale e termina sobre o redil visto pela porta"
  },
  "capa": {
-  "top": "E36-pastor"
+  "top": "E36-davi"
  },
  "capa_motor": {
-  "cena": "S03"
+  "cena": "S05"
  },
  "obras": {
   "E36-enxada": {
@@ -502,7 +502,6 @@
    "z1": 1.12,
    "base": 1,
    "recuo": 0.55,
-   "entra": "escuro",
    "perto": [
     [
      0.259,
@@ -708,8 +707,7 @@
      0.331
     ]
    ],
-   "em": "S09:descanso-1.0",
-   "entra": "piscar"
+   "em": "S09:descanso-1.0"
   },
   "S10": {
    "tipo": "paisagem",
