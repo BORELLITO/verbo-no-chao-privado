@@ -3,9 +3,9 @@
  "ordem_do_dono": "25/12/2026 11:21: nunca se perder nem desviar dos estilos visuais durante as produções.",
  "regra": "O estilo de cada quadro é o que está aqui e na prancha-modelo. Motor com código diferente do aprovado NÃO monta, a não ser no único episódio aberto em `em_teste`. Só o ok do dono, com a frase dele, muda o aprovado.",
  "nucleo": {
-  "versao": 13,
-  "sha256": "11492050ac0624e16df1d88202ef70f59e51443cf2db6f796d1ff2675a7b32b4",
-  "aprovado": "28/12/2026 19:40, \"Aprovado, e já deixa como regra, atualiza tudo nas instruções, memória e etc, e deixa o logo no vídeo 10% menor\" (marca nova e logo 10% menor); antes, 24/12/2026: legenda na posição e no tamanho oficiais. v13: só velocidade, imagem idêntica byte a byte (dono, 28/12/2026 20:56: \"Tenta otimizar isso aí, tenta organizar certinho para ganhar, sem perder obviamente toda a configuração\")"
+  "versao": 14,
+  "sha256": "3e5bf52dba86b9618d877079775e49d19eb2943debb44d853790b0f49b579cbd",
+  "aprovado": "28/12/2026 19:40, \"Aprovado, e já deixa como regra, atualiza tudo nas instruções, memória e etc, e deixa o logo no vídeo 10% menor\" (marca nova e logo 10% menor); antes, 24/12/2026: legenda na posição e no tamanho oficiais. v13: só velocidade, imagem idêntica byte a byte (dono, 28/12/2026 20:56: \"Tenta otimizar isso aí, tenta organizar certinho para ganhar, sem perder obviamente toda a configuração\"). v14: só o prazo de espera do navegador, imagem igual"
  },
  "em_teste": {
   "quadro": "DORES",
@@ -55,10 +55,10 @@
   },
   "DORES": {
    "motor": "dores_luz",
-   "modelo": "E82",
-   "aprovado": "dono, 30/12/2026 10:42: \"APROVADO, e faz do FORA TAMBÉM\" (montagem Profundidade e capas por montagem)",
-   "versao": 18,
-   "sha256": "7b8111bf4659b5e2270708499f6ec88dc2405a69b293a229e2ae437ffd8681e1",
+   "modelo": "E48",
+   "aprovado": "dono, 30/12/2026 21:26: \"Aprovado\" (DORES 23 com a pintura até o fim da tela na montagem Cena a cena, já com a logo nova)",
+   "versao": 19,
+   "sha256": "6e98da7201c33eeec2ce54632626031d8f86d28d64b5ebb61e88ff214a7c504e",
    "nome": "DORES DA VIDA",
    "estilo": "Uma luz",
    "prancha": "docs/img/modelo_DORES.jpg",

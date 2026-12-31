@@ -65,3 +65,6 @@ Nada de faixa ou mancha escura no alto para a logo aparecer. Conferido em 29/12:
 
 ## Capa por montagem (dono, 30/12/2026)
 A capa segue `montagem`: cenas (original), caminhada (troncos e título à esquerda), pintura (só um círculo de luz), porta (duas folhas abertas), vitral (janela em ogiva), costas (título à esquerda). Rosto cortado pela porta ou pela janela: `capa_motor.desloca` (px, positivo vai para a direita).
+
+## Pintura até o fim da tela, montagem Cena a cena (dono, 30/12/2026 21:26)
+O motor aumenta a pintura em volta do ponto de luz (a luz não sai do lugar) até a base passar de 1920, no máximo 1,5 vez. No plano: rosto acima de y 1090; conferir a metade de baixo, porque o que antes sumia no preto agora aparece. Pés: cortar a pintura acima deles pela `caixa`, com margem de baixo 0, e deixar o motor crescer. Margem escura embaixo só quando a pintura já passa de 1180 e termina em chão. Modelo: DORES 23. As outras montagens ainda não usam: teste e ok do dono antes.
