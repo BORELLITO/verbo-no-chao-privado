@@ -1,0 +1,165 @@
+{
+ "episodio": "E37",
+ "quadro": "FORA",
+ "ideia": "Começa afirmando a frase que todo mundo repete, aperta quando o apego vira armadilha e termina em decisão calma: quem está no comando.",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": "a frase popular bate firme com o casal contando moedas"
+  },
+  "S02": {
+   "funcao": "firme",
+   "porque": "a frase é riscada: a Bíblia não diz bem assim"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "o pulso para e o texto de Timóteo é lido limpo"
+  },
+  "S04": {
+   "funcao": "abre",
+   "porque": "a virada: a palavra que faltava, o amor, entra na frase"
+  },
+  "S05": {
+   "funcao": "calor",
+   "porque": "pão, aluguel e ajuda: o dinheiro no lugar bom dele"
+  },
+  "S06": {
+   "funcao": "aperto",
+   "porque": "quem quer ficar rico cai na armadilha dos trapaceiros"
+  },
+  "S07": {
+   "funcao": "descida",
+   "porque": "Judas com as moedas: a queda degrau por degrau até as dores"
+  },
+  "S08": {
+   "funcao": "pulso",
+   "porque": "muito ou pouco, o apego anda dos dois lados"
+  },
+  "S09": {
+   "funcao": "quieto",
+   "porque": "a oração antes da refeição, contentamento em voz baixa"
+  },
+  "S10": {
+   "funcao": "caminho",
+   "porque": "as respigadeiras seguem trabalhando, sem desistir"
+  },
+  "S11": {
+   "funcao": "firme",
+   "porque": "aos ricos, o pedido claro: repartam"
+  },
+  "S12": {
+   "funcao": "volta",
+   "porque": "a balança devolve a pergunta do começo, agora entendida"
+  }
+ },
+ "final": "aberto",
+ "sorteio": {
+  "semente": 400328350,
+  "conjunto": "madeira",
+  "tom": "C",
+  "passo_s": 0.299,
+  "desenho": [
+   0,
+   1,
+   2,
+   1,
+   3,
+   1,
+   2,
+   1
+  ],
+  "motivo": [
+   2,
+   3,
+   6,
+   4
+  ],
+  "ritmo": [
+   1,
+   2,
+   1,
+   1
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "i",
+    "iv"
+   ],
+   "S03": [
+    "i",
+    "VII",
+    "VI",
+    "V"
+   ],
+   "S04": [
+    "III",
+    "VII",
+    "IV"
+   ],
+   "S05": [
+    "VI",
+    "VII"
+   ],
+   "S06": [
+    "bII",
+    "V"
+   ],
+   "S07": [
+    "i"
+   ],
+   "S08": [
+    "i",
+    "iv"
+   ],
+   "S09": [
+    "i"
+   ],
+   "S10": [
+    "VI",
+    "VII",
+    "III"
+   ],
+   "S11": [
+    "i",
+    "VI"
+   ],
+   "S12": [
+    "i"
+   ]
+  },
+  "tambor": [
+   4,
+   5,
+   7,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1105,
+   1530
+  ],
+  "tira": [
+   2996,
+   2380,
+   2389
+  ],
+  "caneta": [
+   2376
+  ],
+  "ar": [
+   2607,
+   2605
+  ],
+  "sopro": [
+   1471,
+   1468
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "14d331803acdb1dc"
+}
