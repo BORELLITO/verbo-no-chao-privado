@@ -133,7 +133,7 @@ def painel(root=R):
             p = ler(f)
             if p.get("motor") != mo: continue
             m = te["montagem"] if x["id"] in te.get("episodios", []) else so.get(x["id"]) or p.get("montagem") or CATALOGO[mo][1]; novo = len(p["cenas"]) >= 17 and p.get("montagem", CATALOGO[mo][1]) == m
-            l.append((x["numero"], x["titulo"], m, "em teste, espera o dono" if x["id"] in te.get("episodios", []) else "pronto no acabamento novo" if novo or q == "FORA" or x["id"] in me.get("prontos", {}) else "na fila para refazer"))
+            l.append((x["numero"], x["titulo"], m, "em teste, espera o dono" if x["id"] in te.get("episodios", []) else "pronto no acabamento novo" if novo or q == "FORA" or x["id"] in me.get("prontos", {}) or p.get("tela_cheia") else "na fila para refazer"))
         c = [m for *_, m, _ in l]; L += [f"## {nome}", "", "| Montagem | Situação | Vídeos não postados |", "|---|---|---|"] + [f"| {v['nome']} | {'fora de vez' if v.get('aposentada') else 'na roda'} | {c.count(k)} |" for k, v in cat.items()]
         if q == "HDB" and te: L.append(f"| {te['montagem'].capitalize()} | em teste | {c.count(te['montagem'])} |") if te["montagem"] not in cat else None
         L += ["", "| Nº | Vídeo | Montagem | Estado |", "|---|---|---|---|"] + [f"| {n} | {t} | {cat.get(m, {}).get('nome', m.capitalize())} | {s} |" for n, t, m, s in l] + [""]

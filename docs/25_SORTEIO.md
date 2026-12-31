@@ -21,18 +21,18 @@
 | 6 | A ARCA DE NOÉ | Mergulho | pronto no acabamento novo |
 | 7 | MOISÉS E O MAR | Galeria | pronto no acabamento novo |
 | 8 | DANIEL NA COVA DOS LEÕES | Profundidade | pronto no acabamento novo |
-| 9 | JONAS E O GRANDE PEIXE | Dentro da pintura | na fila para refazer |
-| 10 | O FILHO PRÓDIGO | Retábulo | na fila para refazer |
-| 11 | A RAINHA ESTER | Teatro | na fila para refazer |
-| 12 | O BOM SAMARITANO | Mergulho | na fila para refazer |
-| 13 | JESUS ACALMA A TEMPESTADE | Galeria | na fila para refazer |
-| 14 | A RESSURREIÇÃO DE LÁZARO | Retábulo | na fila para refazer |
-| 15 | MOISÉS NO CESTO | Teatro | na fila para refazer |
+| 9 | JONAS E O GRANDE PEIXE | Dentro da pintura | pronto no acabamento novo |
+| 10 | O FILHO PRÓDIGO | Retábulo | pronto no acabamento novo |
+| 11 | A RAINHA ESTER | Teatro | pronto no acabamento novo |
+| 12 | O BOM SAMARITANO | Mergulho | pronto no acabamento novo |
+| 13 | JESUS ACALMA A TEMPESTADE | Galeria | pronto no acabamento novo |
+| 14 | A RESSURREIÇÃO DE LÁZARO | Retábulo | pronto no acabamento novo |
+| 15 | MOISÉS NO CESTO | Teatro | pronto no acabamento novo |
 | 16 | SALOMÃO E AS DUAS MÃES | Profundidade | pronto no acabamento novo |
-| 17 | NOEMI E RUTE | Mergulho | na fila para refazer |
-| 18 | SAULO NO CAMINHO DE DAMASCO | Retábulo | na fila para refazer |
-| 19 | CINCO PÃES E DOIS PEIXES | Galeria | na fila para refazer |
-| 20 | EMAÚS: O ESTRANHO NO CAMINHO | Dentro da pintura | na fila para refazer |
+| 17 | NOEMI E RUTE | Mergulho | pronto no acabamento novo |
+| 18 | SAULO NO CAMINHO DE DAMASCO | Retábulo | pronto no acabamento novo |
+| 19 | CINCO PÃES E DOIS PEIXES | Galeria | pronto no acabamento novo |
+| 20 | EMAÚS: O ESTRANHO NO CAMINHO | Dentro da pintura | pronto no acabamento novo |
 
 ## DORES DA VIDA
 
@@ -51,14 +51,14 @@
 | 21 | SE DEUS É POR NÓS | Caminhada | pronto no acabamento novo |
 | 22 | NÃO SE PREOCUPE COM O AMANHÃ | De costas | pronto no acabamento novo |
 | 23 | DARÁ ORDEM AOS SEUS ANJOS | Cena a cena | pronto no acabamento novo |
-| 24 | O SENHOR É A MINHA LUZ | Vitral | na fila para refazer |
-| 25 | CONFIA NO SENHOR | Caminhada | na fila para refazer |
-| 26 | BEM-AVENTURADOS OS QUE CHORAM | De costas | na fila para refazer |
-| 27 | DEUS AMOU O MUNDO | A porta | na fila para refazer |
-| 28 | NADA NOS SEPARARÁ DO AMOR DE DEUS | Cena a cena | na fila para refazer |
-| 29 | A MINHA GRAÇA TE BASTA | Vitral | na fila para refazer |
-| 30 | ELE ENXUGARÁ TODA LÁGRIMA | De costas | na fila para refazer |
-| 31 | QUANDO PASSARES PELAS ÁGUAS | A porta | na fila para refazer |
+| 24 | O SENHOR É A MINHA LUZ | Vitral | pronto no acabamento novo |
+| 25 | CONFIA NO SENHOR | Caminhada | pronto no acabamento novo |
+| 26 | BEM-AVENTURADOS OS QUE CHORAM | De costas | pronto no acabamento novo |
+| 27 | DEUS AMOU O MUNDO | A porta | pronto no acabamento novo |
+| 28 | NADA NOS SEPARARÁ DO AMOR DE DEUS | Cena a cena | pronto no acabamento novo |
+| 29 | A MINHA GRAÇA TE BASTA | Vitral | pronto no acabamento novo |
+| 30 | ELE ENXUGARÁ TODA LÁGRIMA | De costas | pronto no acabamento novo |
+| 31 | QUANDO PASSARES PELAS ÁGUAS | A porta | pronto no acabamento novo |
 | 32 | TENDE BOM ÂNIMO | Cena a cena | pronto no acabamento novo |
 | 33 | EM PAZ ME DEITO | Vitral | pronto no acabamento novo |
 | 34 | NÃO ME ESQUECEREI DE TI | Caminhada | pronto no acabamento novo |
