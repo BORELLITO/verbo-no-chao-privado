@@ -1,0 +1,1015 @@
+{
+ "episode": "E41",
+ "motor": "fora_mesa",
+ "paleta": "papel",
+ "quadro": "FORA DO CONTEXTO",
+ "versiculo": "Porque eu, o Senhor, teu Deus, te tomo pela tua mão direita e te digo: Não temas, que eu te ajudo.",
+ "frase_final": "NÃO TEMAS, QUE EU TE AJUDO",
+ "variacao": {
+  "objeto_simbolo": "o vão que fica quando a primeira metade da frase cai",
+  "abertura": "frase popular no alto e a forja de um ferreiro embaixo",
+  "transicao": "a camera comeca colada na mao do anjo e no cavalo, abre na vitoria e fecha no rosto de quem tem medo",
+  "virada": "metade da frase popular cai no começo; o lugar fica vazio até NÃO TEMAS entrar na última cena"
+ },
+ "estacoes": {
+  "A": [
+   1,
+   1
+  ],
+  "B": [
+   1,
+   0
+  ],
+  "C": [
+   2,
+   0
+  ],
+  "D": [
+   2,
+   1
+  ],
+  "E": [
+   2,
+   2
+  ],
+  "F": [
+   3,
+   2
+  ],
+  "G": [
+   3,
+   1
+  ],
+  "H": [
+   3,
+   0
+  ],
+  "I": [
+   4,
+   0
+  ]
+ },
+ "capa": {
+  "top": "E41-forja"
+ },
+ "capa_motor": {
+  "x": 130,
+  "w": 820,
+  "y": 420,
+  "dx": [
+   0,
+   0,
+   0
+  ],
+  "modelo": "quebracabeca"
+ },
+ "obras": {
+  "E41-forja": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis_Le_Nain_004.jpg?width=3000",
+   "titulo": "A forja",
+   "autor": "Louis Le Nain",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.07,
+    1,
+    0.62
+   ]
+  },
+  "E41-isaias": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1%D0%BD%D0%B2_ugolino-nerio-isaiah-London_NG.jpg?width=3000",
+   "titulo": "O profeta Isaías",
+   "autor": "Ugolino di Nerio",
+   "lic": "Public domain",
+   "caixa": [
+    0.06,
+    0.28,
+    0.8,
+    0.97
+   ],
+   "apagar": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0.38,
+      0
+     ],
+     [
+      0.38,
+      0.42
+     ],
+     [
+      0.34,
+      0.455
+     ],
+     [
+      0.22,
+      0.53
+     ],
+     [
+      0.12,
+      0.62
+     ],
+     [
+      0,
+      0.75
+     ]
+    ]
+   ]
+  },
+  "E41-exilio": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jews_Mourning_in_Exile_-_Eduard_Bendemann_-_Wallraf-Richartz-Museum_%26_Fondation_Corboud-6071_%28without_frame%29.jpg?width=3000",
+   "titulo": "Os judeus em luto no exílio",
+   "autor": "Eduard Bendemann",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.12,
+    0.98,
+    0.84
+   ]
+  },
+  "E41-tobias": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tobias_and_the_Angel_-_Filippino_Lippi.jpg?width=3000",
+   "titulo": "Tobias e o anjo (detalhe)",
+   "autor": "Filippino Lippi",
+   "lic": "Public domain",
+   "caixa": [
+    0.08,
+    0.08,
+    0.98,
+    0.58
+   ]
+  },
+  "E41-bracos": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Wright_-_An_Iron_Forge_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "A forja de ferro (detalhe)",
+   "autor": "Joseph Wright of Derby",
+   "lic": "Public domain",
+   "caixa": [
+    0.43,
+    0.4,
+    0.7,
+    0.64
+   ],
+   "gama": 0.7
+  },
+  "E41-cavalo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%A9ricault-%C3%A9tude_de_cheval_gris.jpg?width=3000",
+   "titulo": "Estudo de cavalo cinza",
+   "autor": "Théodore Géricault",
+   "lic": "Public domain",
+   "caixa": [
+    0.03,
+    0.05,
+    0.98,
+    0.74
+   ]
+  },
+  "E41-rendeira": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La_Dentelli%C3%A8re%2C_Johannes_Vermeer%2C_1669-1670.jpg?width=3000",
+   "titulo": "A rendeira",
+   "autor": "Johannes Vermeer",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.03,
+    0.98,
+    0.86
+   ]
+  },
+  "E41-vinha": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gelijkenis_van_de_arbeiders_in_de_wijngaard%2C_RP-P-OB-43.387.jpg?width=3000",
+   "titulo": "A parábola dos trabalhadores na vinha (gravura)",
+   "autor": "segundo Rembrandt (Rijksmuseum)",
+   "lic": "CC0",
+   "caixa": [
+    0.36,
+    0.3,
+    0.8,
+    0.6
+   ]
+  },
+  "E41-filosofo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Study_of_a_Philosopher.jpg?width=3000",
+   "titulo": "Estudo de um filósofo",
+   "autor": "Joseph Wright of Derby",
+   "lic": "Public domain",
+   "caixa": [
+    0.08,
+    0.05,
+    1,
+    0.86
+   ]
+  },
+  "E41-pedro": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eero_J%C3%A4rnefelt_Kristus_k%C3%A4y_vetten_p%C3%A4%C3%A4%C3%A4ll%C3%A4_luonnos_1891.jpg?width=3000",
+   "titulo": "Cristo anda sobre as águas (esboço, 1891)",
+   "autor": "Eero Järnefelt",
+   "lic": "Public domain",
+   "caixa": [
+    0.22,
+    0.17,
+    0.94,
+    0.62
+   ]
+  },
+  "E41-barcos": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraham_Hulk_the_Elder_-_Fishing_boats_on_a_shore.jpg",
+   "titulo": "Barcos de pesca na praia",
+   "autor": "Abraham Hulk, o Velho",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.02,
+    0.98,
+    0.97
+   ]
+  },
+  "E41-jerusalem": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_Lear_-_Jerusalem_from_the_Mount_of_Olives%2C_Sunrise.jpg?width=3000",
+   "titulo": "Jerusalém vista do monte das Oliveiras, ao nascer do sol",
+   "autor": "Edward Lear",
+   "lic": "Public domain"
+  },
+  "E41-babilonia": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PeinturesMus%C3%A9eFabre003.jpg?width=3000",
+   "titulo": "Semíramis e a construção da Babilônia",
+   "autor": "Louis de Caullery",
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.97
+   ]
+  },
+  "E41-tigre": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abdul_Qadir_al-Rassam_-_River_Scene_on_the_Banks_of_the_Tigris_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Cena de rio às margens do Tigre",
+   "autor": "Abdul Qadir al-Rassam",
+   "lic": "Public domain"
+  },
+  "E41-fazenda": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernest_Lawson_-_An_abandoned_farm.jpg",
+   "titulo": "Uma fazenda abandonada",
+   "autor": "Ernest Lawson",
+   "lic": "Public domain",
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.93
+   ]
+  },
+  "E41-acampamento": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Een_legerkamp%2C_SK-C-272.jpg?width=3000",
+   "titulo": "Um acampamento militar",
+   "autor": "Philips Wouwerman",
+   "lic": "CC0",
+   "caixa": [
+    0.02,
+    0.02,
+    0.98,
+    0.97
+   ]
+  },
+  "E41-livros": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Still_Life_with_Pitcher%2C_Candle%2C_and_Books_by_John_Frederick_Peto.JPG?width=3000",
+   "titulo": "Natureza-morta com jarro, vela e livros",
+   "autor": "John Frederick Peto",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.03,
+    0.98,
+    0.98
+   ]
+  },
+  "E41-parreiral": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Landscape_with_vineyards.jpg",
+   "titulo": "Paisagem com vinhedos",
+   "autor": "Jean-Baptiste Antoine Guillemet",
+   "lic": "Public domain",
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.94
+   ]
+  },
+  "E41-noite": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lev_Kamenev_-_Moonlit_Night_on_the_River.jpg",
+   "titulo": "Noite de luar no rio",
+   "autor": "Lev Kamenev",
+   "lic": "Public domain"
+  }
+ },
+ "cenas": {
+  "S01": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.1,
+     1.1
+    ],
+    "giro": -1,
+    "foco": [
+     {
+      "em": "S01",
+      "x": 540,
+      "y": 760,
+      "z": 1.0,
+      "dur": 0.75
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E41-barcos",
+     "ponto": [
+      0.62,
+      0.55
+     ]
+    },
+    {
+     "e": "foto",
+     "obra": "E41-forja",
+     "x": 160,
+     "y": 596,
+     "w": 760,
+     "rot": 1.1,
+     "sai": "S12-0.1"
+    },
+    {
+     "e": "tira",
+     "id": "a1",
+     "texto": "FAZ A TUA PARTE",
+     "y": 340,
+     "em": "S01-0.5",
+     "rot": -1.6,
+     "fs": 85,
+     "sai": "S04:antes+0.35"
+    },
+    {
+     "e": "tira",
+     "id": "a2",
+     "texto": "QUE EU TE AJUDO",
+     "y": 462,
+     "em": "S01-0.5",
+     "rot": 1.2,
+     "fs": 81
+    },
+    {
+     "e": "tira",
+     "id": "a0",
+     "texto": "ESTÁ NA BÍBLIA?",
+     "y": 950,
+     "fs": 82,
+     "em": "S01+0.45",
+     "rot": -1.4,
+     "de": "dir",
+     "sai": "S02:versículo-0.25",
+     "som": 1.6,
+     "cor": "laranja",
+     "x": 60
+    }
+   ]
+  },
+  "S02": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": -0.8,
+    "foco": [
+     {
+      "em": "S02-1.6",
+      "x": 540,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.1
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "tira",
+     "id": "a3",
+     "texto": "É VERSÍCULO?",
+     "y": 985,
+     "em": "S02:versículo-0.15",
+     "rot": -1.8,
+     "fs": 96,
+     "sai": "S03-0.1",
+     "x": 24
+    },
+    {
+     "e": "caneta",
+     "forma": "x",
+     "alvo": "a3",
+     "em": "S02:não",
+     "sai": "S03-0.1"
+    }
+   ]
+  },
+  "S03": {
+   "estacao": "B",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": 0.8,
+    "foco": [
+     {
+      "em": "S03:temas-0.5",
+      "x": 540,
+      "y": 790,
+      "z": 1.02,
+      "dur": 0.9
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E41-jerusalem",
+     "ponto": [
+      0.62,
+      0.5
+     ]
+    },
+    {
+     "e": "recorte",
+     "obra": "E41-isaias",
+     "x": 220,
+     "y": 372,
+     "w": 640,
+     "rot": -1.2,
+     "em": "S03-0.4",
+     "de": "cima",
+     "sai": "S03:Porque-0.45"
+    },
+    {
+     "e": "etiqueta",
+     "texto": "ISAÍAS 41:13",
+     "x": 380,
+     "y": 1010,
+     "em": "S03:um",
+     "rot": 1.2,
+     "z": 70,
+     "sai": "S03:Porque-0.4"
+    },
+    {
+     "e": "pagina",
+     "cena": "S03",
+     "apos": 6,
+     "ref": "ISAÍAS 41:13",
+     "ref_em": "S03:Porque-0.1",
+     "linhas": [
+      4,
+      4,
+      4,
+      3,
+      2,
+      4
+     ],
+     "marca": [
+      15,
+      20
+     ],
+     "marca_em": "S03:Não",
+     "y": 328,
+     "alt": 900,
+     "fs": 78,
+     "em": "S03:Porque-0.4",
+     "de": "cima"
+    }
+   ]
+  },
+  "S04": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.07
+    ],
+    "giro": -0.8
+   },
+   "elementos": [
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "a2",
+     "em": "S04:ajudo",
+     "dur": 0.5
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": "a1",
+     "em": "S04:cobrança",
+     "dur": 0.6,
+     "sai": "S04:antes+0.4"
+    }
+   ]
+  },
+  "S05": {
+   "estacao": "C",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.07
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E41-babilonia",
+     "ponto": [
+      0.42,
+      0.5
+     ]
+    },
+    {
+     "e": "recorte",
+     "obra": "E41-exilio",
+     "x": 60,
+     "y": 420,
+     "w": 960,
+     "rot": -1,
+     "em": "S05-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "etiqueta",
+     "texto": "ISAÍAS 41:14",
+     "x": 66,
+     "y": 345,
+     "em": "S05:Deus",
+     "rot": -1.5,
+     "z": 70
+    },
+    {
+     "e": "tira",
+     "id": "c2",
+     "texto": "MEDO",
+     "y": 912,
+     "fs": 160,
+     "em": "S05:medo-0.51",
+     "rot": -2.0,
+     "de": "esq",
+     "som": 1.6,
+     "cor": "laranja"
+    }
+   ]
+  },
+  "S06": {
+   "estacao": "D",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": 0.7,
+    "foco": [
+     {
+      "em": "S06-1.6",
+      "x": 540,
+      "y": 735,
+      "z": 1.36,
+      "dur": 0.1
+     },
+     {
+      "em": "S06:depois-0.2",
+      "x": 540,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.8
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E41-tigre",
+     "ponto": [
+      0.35,
+      0.5
+     ]
+    },
+    {
+     "e": "foto",
+     "obra": "E41-tobias",
+     "x": 100,
+     "y": 396,
+     "w": 880,
+     "rot": 0.8,
+     "em": "S06-0.42",
+     "de": "baixo"
+    },
+    {
+     "e": "tira",
+     "id": "d2",
+     "texto": "PRIMEIRO A MÃO",
+     "y": 940,
+     "fs": 80,
+     "em": "S06:não-0.25",
+     "rot": -1.4,
+     "de": "esq",
+     "cor": "laranja"
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "d2",
+     "em": "S06:temas-0.09",
+     "dur": 0.32
+    }
+   ]
+  },
+  "S07": {
+   "estacao": "E",
+   "camera": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E41-fazenda",
+     "ponto": [
+      0.45,
+      0.5
+     ]
+    },
+    {
+     "e": "foto",
+     "obra": "E41-bracos",
+     "x": 26,
+     "y": 440,
+     "w": 600,
+     "rot": -1.3,
+     "em": "S07-0.4",
+     "de": "cima"
+    },
+    {
+     "e": "tira",
+     "id": "e1",
+     "texto": "CRUZAR",
+     "y": 520,
+     "fs": 72,
+     "em": "S07:cruzar-0.2",
+     "rot": 1.4,
+     "de": "dir",
+     "x": 640
+    },
+    {
+     "e": "tira",
+     "id": "e2",
+     "texto": "OS BRAÇOS",
+     "y": 640,
+     "fs": 64,
+     "em": "S07:os-0.29",
+     "rot": -1.4,
+     "de": "dir",
+     "x": 560
+    },
+    {
+     "e": "caneta",
+     "forma": "x",
+     "alvo": [
+      "e1",
+      "e2"
+     ],
+     "em": "S07:braços-0.08",
+     "dur": 0.32
+    }
+   ]
+  },
+  "S08": {
+   "estacao": "F",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": 0.9,
+    "foco": [
+     {
+      "em": "S08-1.6",
+      "x": 380,
+      "y": 727,
+      "z": 1.4,
+      "dur": 0.1
+     },
+     {
+      "em": "S08:mas-0.35",
+      "x": 540,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.8
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E41-acampamento",
+     "ponto": [
+      0.35,
+      0.5
+     ]
+    },
+    {
+     "e": "foto",
+     "obra": "E41-cavalo",
+     "x": 90,
+     "y": 396,
+     "w": 900,
+     "rot": -0.8,
+     "em": "S08-0.42",
+     "de": "dir"
+    },
+    {
+     "e": "etiqueta",
+     "texto": "PROVÉRBIOS 21:31",
+     "x": 590,
+     "y": 430,
+     "em": "S08:mas-0.1",
+     "rot": 1.6,
+     "z": 70
+    },
+    {
+     "e": "tira",
+     "id": "f3",
+     "texto": "A VITÓRIA VEM",
+     "y": 850,
+     "fs": 74,
+     "em": "S08:vitória-0.1",
+     "rot": 1.3,
+     "de": "esq",
+     "x": 60
+    },
+    {
+     "e": "tira",
+     "id": "f2",
+     "texto": "DO SENHOR",
+     "y": 960,
+     "fs": 116,
+     "em": "S08:vem+0.09",
+     "rot": -1.4,
+     "de": "dir",
+     "cor": "laranja"
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "f2",
+     "em": "S08:Senhor-0.20",
+     "dur": 0.32
+    }
+   ]
+  },
+  "S09": {
+   "estacao": "G",
+   "camera": {
+    "zoom": [
+     1.07,
+     1.0
+    ],
+    "giro": -1.2
+   },
+   "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E41-livros",
+     "ponto": [
+      0.62,
+      0.5
+     ]
+    },
+    {
+     "e": "foto",
+     "obra": "E41-rendeira",
+     "x": 400,
+     "y": 396,
+     "w": 640,
+     "rot": 1.6,
+     "em": "S09-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "g1",
+     "texto": "TRABALHE",
+     "y": 540,
+     "fs": 76,
+     "em": "S09:trabalhe-0.1",
+     "rot": -2,
+     "de": "esq",
+     "x": 26
+    },
+    {
+     "e": "tira",
+     "id": "g2",
+     "texto": "ESTUDE",
+     "y": 660,
+     "fs": 84,
+     "em": "S09:estude-0.1",
+     "rot": 1.6,
+     "de": "esq",
+     "x": 50
+    },
+    {
+     "e": "tira",
+     "id": "g3",
+     "texto": "PROCURE AJUDA",
+     "y": 790,
+     "fs": 58,
+     "em": "S09:procure-0.1",
+     "rot": -1.2,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 26
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "g3",
+     "em": "S09:cuide",
+     "dur": 0.5
+    }
+   ]
+  },
+  "S10": {
+   "estacao": "H",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "giro": 0.7
+   },
+   "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E41-parreiral",
+     "ponto": [
+      0.55,
+      0.5
+     ]
+    },
+    {
+     "e": "foto",
+     "obra": "E41-vinha",
+     "x": 50,
+     "y": 600,
+     "w": 980,
+     "rot": -1.0,
+     "em": "S10-0.4",
+     "de": "baixo"
+    },
+    {
+     "e": "tira",
+     "id": "h1",
+     "texto": "AJUDA DE DEUS",
+     "y": 345,
+     "fs": 86,
+     "em": "S10:ajuda-0.15",
+     "rot": -1.4,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 40
+    },
+    {
+     "e": "tira",
+     "id": "h2",
+     "texto": "SALÁRIO",
+     "y": 470,
+     "fs": 92,
+     "em": "S10:como-0.4",
+     "rot": 1.6,
+     "de": "dir",
+     "x": 330
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": "h2",
+     "em": "S10:salário-0.01",
+     "dur": 0.32
+    }
+   ]
+  },
+  "S11": {
+   "estacao": "I",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": -0.7,
+    "foco": [
+     {
+      "em": "S11:tenha-0.2",
+      "x": 540,
+      "y": 640,
+      "z": 1.32,
+      "dur": 2.4
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E41-noite",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "e": "recorte",
+     "obra": "E41-filosofo",
+     "x": 150,
+     "y": 372,
+     "w": 780,
+     "em": "S11-0.4",
+     "de": "dir",
+     "rot": 0.6
+    }
+   ]
+  },
+  "S12": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     0.97,
+     1.02
+    ],
+    "giro": -0.8
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E41-pedro",
+     "x": 245,
+     "y": 592,
+     "w": 590,
+     "rot": -1.1,
+     "em": "S12+0.1",
+     "de": "baixo"
+    },
+    {
+     "e": "tira",
+     "id": "a5",
+     "texto": "NÃO TEMAS,",
+     "y": 354,
+     "em": "S12:lembre",
+     "rot": -1.6,
+     "fs": 86,
+     "cor": "laranja",
+     "de": "dir"
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "a5",
+     "em": "S12:mão@fim",
+     "dur": 0.9
+    }
+   ]
+  }
+ }
+}

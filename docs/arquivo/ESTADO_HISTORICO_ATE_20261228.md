@@ -100,3 +100,14 @@ O que ainda pesa: desenhar os quadros (4 a 5 min; só cai dividindo entre máqui
 ## Movido de docs/01 em 30/12/2026 23:05 (já concluído, texto inteiro)
 - HISTÓRIAS 5 com abertura nova APROVADO (29/12 22:34) e trocado: `vnc/hdb5-a92dd6f93b`; volta `vnc/hdb5-fa3ad4cf88`.
 - HISTÓRIAS 7, 8 e DORES 21: APROVADOS e trocados (30/12). MOSAICO aposentado; PROFUNDIDADE no lugar (aprovada 10:42). Capa segue a montagem: aplicada nos 3 quadros (FORA 17 a 35: ok 11:18, no Drive). Folha do sorteio: docs/25.
+
+
+## Linhas movidas do painel em 31/12/2026 (texto inteiro)
+| Último postado | DORES 19 (DEUS É O NOSSO REFÚGIO), 29/12 às 19:05, nas 4 redes; links em `data/postagens.json` |
+| Próximo a postar | HISTÓRIAS 5 (DAVI E GOLIAS), 30/12 às 21:49; grade: `python tools/vnc_producao.py grade` |
+| Em produção | nada montando |
+| FORA DO CONTEXTO | `fora_mesa` v13 (v14 em teste no FORA 32, mural) | Mesa de investigação; cor de fundo (12) e montagem (6) sorteadas | FORA 15 a 35 |
+| DORES DA VIDA | `dores_luz` v16 | Uma luz: preto e branco com um ponto dourado; montagem (6) sorteada | DORES 18 a 35 |
+| HISTÓRIAS DA BÍBLIA | `historias_pintura` v10 | Dentro da pintura; montagem (6) sorteada | HISTÓRIAS 4 a 20 |
+| HISTÓRIAS DA BÍBLIA | 1 a 4 | 5 DAVI E GOLIAS, 6 a 19, 20 EMAÚS: O ESTRANHO NO CAMINHO | 21 |
+000. **FORA 17 a 22, 24 a 27 e 29 a 32 VARIADOS: APROVADOS pelo dono em 29/12 15:50 e trocados** no Drive, na hospedagem e no estoque local (com o 23 e o 28, os 16 do estoque estão na versão nova). Execuções novas e antigas: `data/linha/` (historico). Planos: `contracts/`, cópia em `prototipos/fora_variados_29dez/`. As antigas saíram do Drive; as cópias ocultas na hospedagem aguardam o ok do dono para apagar.

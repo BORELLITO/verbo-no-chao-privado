@@ -1,0 +1,166 @@
+{
+ "episodio": "E40",
+ "quadro": "HDB",
+ "ideia": "Sai do medo de uma porta fechada em plena chuva e chega ao alívio de uma folha verde e de um arco no céu.",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": "a chuva já começou e a arca parece pequena diante dela"
+  },
+  "S02": {
+   "funcao": "aperto",
+   "porque": "a terra cheia de violência pesa, com um homem só andando diferente"
+  },
+  "S03": {
+   "funcao": "firme",
+   "porque": "a ordem é clara: madeira, medida e trabalho"
+  },
+  "S04": {
+   "funcao": "pulso",
+   "porque": "o martelo bate no ritmo de quem obedece dia após dia"
+  },
+  "S05": {
+   "funcao": "calor",
+   "porque": "família e animais entram em pares, sem pressa"
+  },
+  "S06": {
+   "funcao": "quieto",
+   "porque": "quem fecha a porta é o Senhor: a música se cala junto"
+  },
+  "S07": {
+   "funcao": "aperto",
+   "porque": "a água sobe até cobrir os montes e não sobra chão"
+  },
+  "S08": {
+   "funcao": "abre",
+   "porque": "Deus se lembrou de Noé: é aqui que a história vira"
+  },
+  "S09": {
+   "funcao": "recolhe",
+   "porque": "a pomba volta sem achar lugar: a esperança ainda espera"
+  },
+  "S10": {
+   "funcao": "calor",
+   "porque": "a folha nova no bico diz que existe terra outra vez"
+  },
+  "S11": {
+   "funcao": "vitoria",
+   "porque": "altar, arco e aliança: o ponto mais alto e mais claro"
+  },
+  "S12": {
+   "funcao": "volta",
+   "porque": "o tema da chuva volta manso, agora sem ameaça"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 1054552695,
+  "conjunto": "epico",
+  "tom": "E",
+  "passo_s": 0.341,
+  "desenho": [
+   0,
+   3,
+   2,
+   3,
+   1,
+   3,
+   2,
+   0
+  ],
+  "motivo": [
+   4,
+   3,
+   4,
+   2,
+   4,
+   7
+  ],
+  "ritmo": [
+   1.5,
+   2,
+   0.5,
+   1
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "iv",
+    "V"
+   ],
+   "S03": [
+    "i",
+    "VI"
+   ],
+   "S04": [
+    "i",
+    "VII"
+   ],
+   "S05": [
+    "VI",
+    "VII"
+   ],
+   "S06": [
+    "iv"
+   ],
+   "S07": [
+    "bII",
+    "V"
+   ],
+   "S08": [
+    "III",
+    "VII",
+    "IV"
+   ],
+   "S09": [
+    "VI",
+    "iv"
+   ],
+   "S10": [
+    "VI",
+    "VII"
+   ],
+   "S11": [
+    "III",
+    "VII",
+    "i"
+   ],
+   "S12": [
+    "i"
+   ]
+  },
+  "tambor": [
+   3,
+   5,
+   7,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   2383,
+   1105
+  ],
+  "tira": [
+   2380,
+   2389,
+   2996
+  ],
+  "caneta": [
+   2376
+  ],
+  "ar": [
+   1461,
+   1490
+  ],
+  "sopro": [
+   1471,
+   1468
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "7f67965835ff96a4"
+}
