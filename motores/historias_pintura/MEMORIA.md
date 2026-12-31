@@ -52,3 +52,4 @@
 - v17 (2026-12-30): Profundidade: pintura ate o fim da tela e figura sai inteira com borda macia (aprovado 30/12 17:19)
 - v18 (2026-12-30): Dentro da pintura vai ate o fim da tela, sem fade cobrindo o video; topo limpo, so a silhueta da logo (dono, 30/12/2026 21:33)
 - v19 (2026-12-30): silhueta da logo acende junto com a logo; capa de Dentro da pintura tambem ate o fim da tela (dono, 30/12/2026 21:33)
+- v20 (2026-12-30): TESTE: pintura na tela inteira em todas as montagens
