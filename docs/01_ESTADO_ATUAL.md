@@ -6,7 +6,7 @@
 | Motores (3) | prontos, aprovados, selos em dia; suíte de testes no main |
 | Último postado | FORA 17 (RAIZ DE TODO MAL?), 31/12 às 12:33, nas 4 redes; links em `data/postagens.json` |
 | Próximo a postar | DORES 20 (O SENHOR É O MEU PASTOR), 01/01 às 18:15, versão nova já no Drive e hospedada; grade: `python tools/vnc_producao.py grade` |
-| Estoque | 49 vídeos aprovados, no Drive ESTOQUE e hospedados: TODOS na grade (31/12 12:42): 14 com postagem liberada (01/01 a 14/01) e 35 marcados de 15/01 a 18/02 (FORA 22 a 35, DORES 25 a 35, HISTÓRIAS 11 a 20), travados até a liberação dele (`liberada_ate`) |
+| Estoque | 49 vídeos aprovados, no Drive ESTOQUE e hospedados: TODOS na grade e com postagem LIBERADA, de 01/01 a 18/02 (dono, 31/12 13:17), cada um com tarefa agendada 20 min antes |
 | Em produção | nada em aberto. **Tela cheia concluída em 31/12:** os 50 não postados (DORES 20 a 35, FORA 17 a 35, HISTÓRIAS 6 a 20) estão na versão nova, aprovados pelo dono (31/12 05:28 e 09:17), no Drive ESTOQUE e na hospedagem, conferidos arquivo por arquivo. Exclusão das cópias antigas da hospedagem pedida por ele às 09:17: lista em `publicacao/hospedagem_antigos_20261231.json`; sim dele em 31/12 11:34, FEITA às 11:36: 82 vídeos e 127 capas apagados; os 50 novos conferidos. Auditoria dos 50 (31/12 11:09): sem erro; ressalva FORA 17 a 30 todos na montagem mesa: `docs/arquivo/AUDITORIA_ESTOQUE_20261231.md` |
 | Marca | logo nova (30/12 20:39, `marca/v6`) nos 50 do estoque, nas capas, no motor e nas 4 redes |
 | Postagem | LIBERADA pelo dono (25/12 16:05) só para a grade, pelo Chrome dele: docs/23. API da Meta fora de uso |
@@ -35,7 +35,7 @@ Base comum: `motores/nucleo` v14. Código, instruções e memória: `motores/`. 
 0000. **FORA 33, FORA 34 e FORA 35 (pedido do dono, 29/12 16:15): APROVADOS (dono, 29/12 21:06 e 21:40). A primeira versão foi recusada às 19:16: fora do desenho de cenas dos refeitos; planos REFEITOS em 29/12 à noite com a mesma voz e capa (tira não repete a legenda; trava `desenho_das_cenas`), FORA 34 e 35 APROVADOS pelo dono (29/12 21:06) e FORA 33 com o topo limpo (29/12 21:40), os três no Drive e na hospedagem; motor `fora_mesa` v13 é o padrão. FORA 31 e 32 também não têm esse desenho.** 33 “MALDITO O HOMEM QUE CONFIA NO HOMEM”: E OS AMIGOS?; 34 “DEUS AJUDA QUEM CEDO MADRUGA”: E QUEM ESTÁ CANSADO?; 35 “OS ÚLTIMOS SERÃO OS PRIMEIROS”: É REVANCHE?. Internos E85, E86, E87. Roteiro com 2 rodadas do revisor; 1 voz cada (1.242 créditos); montagens sorteadas uma pintura só, quebra-cabeça e dossiê. Vídeos e execuções: `data/linha/`. Depois do ok: guardar no Drive, hospedar, estoque 51.
 2. Voz de HISTÓRIAS do 21 em diante (até a 20 já autorizadas).
 3. Colar docs/17 nas instruções do projeto no claude.ai (o texto de lá é o de 26/12). FEITO em 29/12 (ok do dono às 10:44): entrou o ADENDO DE 29/12 no fim das instruções, sem tirar nada (texto em docs/24, seção 11).
-4. Liberar a postagem de 15/01 a 18/02 (grade montada e auditada, docs/14 e docs/auditorias/20261231_GRADE.md; faltam a liberação e as tarefas agendadas: `vnc_grade.py liberar` e `tarefas`).
+4. O que postar depois de 18/02.
 5. Só anotado, porque muda imagem ou som: cor do vídeo sem etiqueta (BT.601; o celular pode mostrar os escuros um pouco diferentes); som em mono; cartão final com cerca de 7 s.
 
 ## 5. Auditoria e velocidade (28/12 20:56, pedido do dono)

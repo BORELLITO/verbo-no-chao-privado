@@ -157,3 +157,4 @@ Regra nova do dono: escrever em docs/05 com data e frase, acrescentar aqui e na 
 ## Acréscimo de 31/12/2026 12:42 (grade)
 - A grade inclui todo o estoque: mais 35 vídeos, 15/01 a 18/02, mesma regra de 1 por dia (docs/14). A liberação de postagem NÃO cresceu com ela: vale até 14/01 (`liberada_ate` em `data/grade_atual.json`; trava em `tools/vnc_postar.py`).
 - Regras da grade com trava (31/12, 12:47): sem relógio repetido, 12 min de distância no mesmo quadro, quadro nunca em dias seguidos, número nunca pula, texto e mídia prontos. CÓDIGO: `python tools/vnc_grade.py auditar` e `tests/test_vnc_grade.py`.
+- **31/12 13:17: o dono LIBEROU a postagem de 15/01 a 18/02** (35 vídeos, 1 por dia, 4 redes, pelo Chrome dele). A liberação vigente vai de 25/12 a 18/02 e atualiza a regra A1.
