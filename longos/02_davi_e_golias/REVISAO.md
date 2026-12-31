@@ -26,3 +26,5 @@
 - Revisor em dois papéis (bíblico e editor de retenção): 3 rodadas, ajustes aplicados.
 - Pendente: dono confirmar que lê os comentários ("Eu quero ler"). Amostras 1, 6 e 7 eram do roteiro em lista e precisam ser refeitas; mapa de obras precisa ser redistribuído pelos blocos novos.
 - Selo do roteiro novo: APROVADO, sha256 1ba160ce99c648406ae2df2fd9b25f8ccb17790a956f7e5e18b4d7a31c9256e6 (cerca de 8:50 com cartão).
+- 31/12, 16:4x: gancho refeito (abre no meio da ação e volta no tempo). V4 preservada. Revisor preferiu o novo ao anterior e deu a redação final. Selo: APROVADO, sha256 ae9d43d5f39a2926e7122334255ae23b6243be550dd810089170785b3c271338.
+- Teste de abertura em movimento, sem voz. Direção em MONTAGEM.md.

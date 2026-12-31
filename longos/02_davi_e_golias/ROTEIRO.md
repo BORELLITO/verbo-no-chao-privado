@@ -1,20 +1,23 @@
 # HISTÓRIA NO CHÃO 2 — DAVI E GOLIAS: POR QUE SÓ ELE CORREU PARA O GIGANTE? 📖
 
 ## 1. Abertura
-Um exército inteiro fugia daquele homem.
-Ele aparecia de manhã. Voltava à tarde. E ninguém descia.
-Até que chegou um rapaz que só tinha vindo trazer comida. Ele não levava espada. E, quando o gigante avançou, o rapaz correu. Na direção dele.
-O que Davi viu naquele vale, que um exército inteiro não viu?
-A resposta começa bem antes da pedra.
+O gigante avança. E o rapaz corre.
+Qualquer um correria. Um exército inteiro já tinha corrido.
+Mas Davi corre na direção dele.
+Você conhece o final. A pedra, a queda.
+E por que um rapaz sem espada correu para onde ninguém queria ir?
+Davi deu a razão antes da luta. E não falou da própria coragem.
+
+[cartão do título, 3 segundos, sem voz]
 
 ## 2. A voz
-Vale de Elá, em Judá. Os filisteus num monte, Israel no outro, e o vale no meio.
+Tudo começou semanas antes, no vale de Elá, em Judá. Os filisteus num monte, Israel no outro, e o vale no meio.
 Do lado filisteu sai Golias. Capacete de bronze. Couraça de bronze. Bronze nas pernas. Só a ponta da lança pesava perto de sete quilos.
 A maioria das nossas Bíblias dá a ele quase três metros. Um manuscrito muito antigo dá pouco mais de dois. Com um número ou com o outro, ninguém quis descer.
 E ele grita: escolham um homem. Se ele me vencer, nós seremos servos de vocês. Se eu vencer, vocês serão nossos servos.
 Quem descesse não arriscava só a própria vida. Arriscava a liberdade de todo mundo que ficou no monte.
 O rei Saul e o exército ouviram, e tiveram muito medo.
-Isso durou quarenta dias. De manhã e de tarde, a mesma voz.
+E ele voltou no dia seguinte. E no outro. Quarenta dias, de manhã e de tarde, a mesma voz.
 Tem medo que a gente para de enfrentar. Só aprende a contornar.
 
 ## 3. A entrega
@@ -53,7 +56,7 @@ Sou eu algum cão, para você vir a mim com paus? Venha, e eu darei a sua carne 
 Davi respondeu:
 Você vem a mim com espada, com lança e com escudo. Eu vou a você em nome do Senhor dos Exércitos. E toda esta multidão vai saber que o Senhor salva, não com espada, nem com lança. Porque do Senhor é a guerra.
 Golias avançou.
-E Davi correu. Na direção dele.
+E Davi correu.
 A mão na bolsa. Uma pedra. A funda girando.
 A pedra acertou a testa. E o gigante caiu com o rosto em terra.
 Davi correu até ele, e terminou a luta com a espada do próprio Golias.
@@ -63,8 +66,8 @@ Depois de quarenta dias, aquela voz se calou.
 Agora olhe para o outro monte. Para os homens que tinham fugido.
 Eles se levantaram, com gritos de vitória, e perseguiram os filisteus.
 Eram os mesmos homens, no mesmo vale. Só que o gigante tinha caído. E alguém tinha descido primeiro.
-Então, o que Davi viu, que eles não viram?
-Nada. O gigante era o mesmo para todos.
+Então, o que fez Davi correr para onde ninguém queria ir?
+O gigante era o mesmo para todos.
 Talvez ajude não ter ouvido aquela voz por quarenta dias. Mas Davi deu outra razão: o Senhor já o tinha livrado do leão e do urso.
 Eles olhavam para o gigante. Davi se lembrava de Deus.
 O texto não promete que todo gigante vai cair amanhã. Ele mostra em quem Davi confiou antes de a pedra sair da funda.
