@@ -54,45 +54,47 @@ Fonte única: `data/grade_atual.json`. Ver a situação na hora: `python tools/v
 | 14/01 qui | 22:31 | Histórias da Bíblia | 10 O FILHO PRÓDIGO |
 
 ## Grade estendida 15/01 a 18/02 (dono, 31/12/2026 12:42: "Atualiza a grade, inclui todos do estoque, na sequência")
-Continua a de cima, sem mudar nada até 14/01. 35 vídeos, 1 por dia, horário sorteado na janela de cada quadro (semente 1501), nunca o mesmo quadro em dias seguidos, sem pular número. FORA tem mais vídeos (14) que DORES (11) e HISTÓRIAS (10), por isso aparece mais vezes, espalhado. **Postagem liberada só até 14/01** (`liberada_ate`): depois disso a trava segura até nova liberação do dono.
+Continua a de cima, sem mudar nada até 14/01. 35 vídeos, 1 por dia, montados por `python tools/vnc_grade.py estender 2027-01-15 --semente 31 --gravar`: hora sorteada na faixa do quadro, sem repetir relógio; nunca o mesmo quadro em dias seguidos; número nunca pula; cada quadro passa por todos os dias da semana; livros iguais da Bíblia não ficam em dias seguidos. FORA tem 14, DORES 11 e HISTÓRIAS 10, espalhados até o fim. **Postagem liberada só até 14/01** (`liberada_ate`): depois disso a trava segura até nova liberação do dono. Conferir: `python tools/vnc_grade.py auditar`. A primeira versão (12:46, sorteio 1501) tinha 6 horários repetidos e foi trocada no mesmo dia, antes de valer: docs/auditorias/20261231_GRADE.md.
 
+<!-- GRADE_ESTENDIDA_INICIO: gerada por tools/vnc_grade.py, nao editar a mao -->
 | Dia | Hora | Quadro | Vídeo |
 |---|---|---|---|
-| 15/01 sex | 13:01 | Fora do Contexto | 22 “O AMOR TUDO SUPORTA”: ATÉ A INJUSTIÇA? |
-| 16/01 sab | 18:38 | Dores da Vida | 25 CONFIA NO SENHOR |
-| 17/01 dom | 21:44 | Histórias da Bíblia | 11 A RAINHA ESTER |
-| 18/01 seg | 12:01 | Fora do Contexto | 23 O CAMELO E A AGULHA: ERA UMA PORTA? |
-| 19/01 ter | 18:17 | Dores da Vida | 26 BEM-AVENTURADOS OS QUE CHORAM |
-| 20/01 qua | 22:08 | Histórias da Bíblia | 12 O BOM SAMARITANO |
-| 21/01 qui | 13:14 | Fora do Contexto | 24 O QUE O HOMEM SEMEAR: É PRAGA PARA OS OUTROS? |
-| 22/01 sex | 18:46 | Dores da Vida | 27 DEUS AMOU O MUNDO |
-| 23/01 sab | 12:20 | Fora do Contexto | 25 A CARNE É FRACA: É DESCULPA? |
-| 24/01 dom | 21:23 | Histórias da Bíblia | 13 JESUS ACALMA A TEMPESTADE |
-| 25/01 seg | 19:50 | Dores da Vida | 28 NADA NOS SEPARARÁ DO AMOR DE DEUS |
-| 26/01 ter | 11:40 | Fora do Contexto | 26 DEUS ESCREVE CERTO POR LINHAS TORTAS? |
-| 27/01 qua | 21:37 | Histórias da Bíblia | 14 A RESSURREIÇÃO DE LÁZARO |
-| 28/01 qui | 12:26 | Fora do Contexto | 27 DEUS DEU, DEUS TIROU: CALA O LUTO? |
-| 29/01 sex | 19:12 | Dores da Vida | 29 A MINHA GRAÇA TE BASTA |
-| 30/01 sab | 21:20 | Histórias da Bíblia | 15 MOISÉS NO CESTO |
-| 31/01 dom | 12:14 | Fora do Contexto | 28 NÃO TOQUEIS NOS UNGIDOS: QUEM SÃO ELES? |
-| 01/02 seg | 18:34 | Dores da Vida | 30 ELE ENXUGARÁ TODA LÁGRIMA |
-| 02/02 ter | 11:44 | Fora do Contexto | 29 QUEM NÃO VEM PELO AMOR VEM PELA DOR? |
-| 03/02 qua | 22:34 | Histórias da Bíblia | 16 SALOMÃO E AS DUAS MÃES |
-| 04/02 qui | 19:11 | Dores da Vida | 31 QUANDO PASSARES PELAS ÁGUAS |
-| 05/02 sex | 12:26 | Fora do Contexto | 30 NEM SÓ DE PÃO VIVE O HOMEM: E DE QUE MAIS? |
-| 06/02 sab | 21:18 | Histórias da Bíblia | 17 NOEMI E RUTE |
-| 07/02 dom | 11:52 | Fora do Contexto | 31 “ATIRE A PRIMEIRA PEDRA”: E DEPOIS? |
-| 08/02 seg | 18:38 | Dores da Vida | 32 TENDE BOM ÂNIMO |
-| 09/02 ter | 12:53 | Fora do Contexto | 32 “A QUEM MUITO FOI DADO”: É SÓ PARA RICO? |
-| 10/02 qua | 22:04 | Histórias da Bíblia | 18 SAULO NO CAMINHO DE DAMASCO |
-| 11/02 qui | 18:17 | Dores da Vida | 33 EM PAZ ME DEITO |
-| 12/02 sex | 12:22 | Fora do Contexto | 33 “MALDITO O HOMEM QUE CONFIA NO HOMEM”: E OS AMIGOS? |
-| 13/02 sab | 21:44 | Histórias da Bíblia | 19 CINCO PÃES E DOIS PEIXES |
-| 14/02 dom | 19:37 | Dores da Vida | 34 NÃO ME ESQUECEREI DE TI |
-| 15/02 seg | 13:01 | Fora do Contexto | 34 “DEUS AJUDA QUEM CEDO MADRUGA”: E QUEM ESTÁ CANSADO? |
-| 16/02 ter | 21:15 | Histórias da Bíblia | 20 EMAÚS: O ESTRANHO NO CAMINHO |
-| 17/02 qua | 18:31 | Dores da Vida | 35 FIEL E JUSTO PARA PERDOAR |
-| 18/02 qui | 12:24 | Fora do Contexto | 35 “OS ÚLTIMOS SERÃO OS PRIMEIROS”: É REVANCHE? |
+| 15/01 sex | 13:20 | Fora do Contexto | 22 “O AMOR TUDO SUPORTA”: ATÉ A INJUSTIÇA? |
+| 16/01 sab | 19:06 | Dores da Vida | 25 CONFIA NO SENHOR |
+| 17/01 dom | 13:02 | Fora do Contexto | 23 O CAMELO E A AGULHA: ERA UMA PORTA? |
+| 18/01 seg | 22:13 | Histórias da Bíblia | 11 A RAINHA ESTER |
+| 19/01 ter | 19:39 | Dores da Vida | 26 BEM-AVENTURADOS OS QUE CHORAM |
+| 20/01 qua | 12:11 | Fora do Contexto | 24 O QUE O HOMEM SEMEAR: É PRAGA PARA OS OUTROS? |
+| 21/01 qui | 21:20 | Histórias da Bíblia | 12 O BOM SAMARITANO |
+| 22/01 sex | 18:16 | Dores da Vida | 27 DEUS AMOU O MUNDO |
+| 23/01 sab | 12:46 | Fora do Contexto | 25 A CARNE É FRACA: É DESCULPA? |
+| 24/01 dom | 18:33 | Dores da Vida | 28 NADA NOS SEPARARÁ DO AMOR DE DEUS |
+| 25/01 seg | 21:47 | Histórias da Bíblia | 13 JESUS ACALMA A TEMPESTADE |
+| 26/01 ter | 13:17 | Fora do Contexto | 26 DEUS ESCREVE CERTO POR LINHAS TORTAS? |
+| 27/01 qua | 21:34 | Histórias da Bíblia | 14 A RESSURREIÇÃO DE LÁZARO |
+| 28/01 qui | 12:02 | Fora do Contexto | 27 DEUS DEU, DEUS TIROU: CALA O LUTO? |
+| 29/01 sex | 18:11 | Dores da Vida | 29 A MINHA GRAÇA TE BASTA |
+| 30/01 sab | 20:50 | Histórias da Bíblia | 15 MOISÉS NO CESTO |
+| 31/01 dom | 12:39 | Fora do Contexto | 28 NÃO TOQUEIS NOS UNGIDOS: QUEM SÃO ELES? |
+| 01/02 seg | 19:48 | Dores da Vida | 30 ELE ENXUGARÁ TODA LÁGRIMA |
+| 02/02 ter | 13:15 | Fora do Contexto | 29 QUEM NÃO VEM PELO AMOR VEM PELA DOR? |
+| 03/02 qua | 22:24 | Histórias da Bíblia | 16 SALOMÃO E AS DUAS MÃES |
+| 04/02 qui | 18:38 | Dores da Vida | 31 QUANDO PASSARES PELAS ÁGUAS |
+| 05/02 sex | 13:01 | Fora do Contexto | 30 NEM SÓ DE PÃO VIVE O HOMEM: E DE QUE MAIS? |
+| 06/02 sab | 19:46 | Dores da Vida | 32 TENDE BOM ÂNIMO |
+| 07/02 dom | 20:57 | Histórias da Bíblia | 17 NOEMI E RUTE |
+| 08/02 seg | 12:20 | Fora do Contexto | 31 “ATIRE A PRIMEIRA PEDRA”: E DEPOIS? |
+| 09/02 ter | 22:15 | Histórias da Bíblia | 18 SAULO NO CAMINHO DE DAMASCO |
+| 10/02 qua | 11:58 | Fora do Contexto | 32 “A QUEM MUITO FOI DADO”: É SÓ PARA RICO? |
+| 11/02 qui | 18:51 | Dores da Vida | 33 EM PAZ ME DEITO |
+| 12/02 sex | 21:16 | Histórias da Bíblia | 19 CINCO PÃES E DOIS PEIXES |
+| 13/02 sab | 11:46 | Fora do Contexto | 33 “MALDITO O HOMEM QUE CONFIA NO HOMEM”: E OS AMIGOS? |
+| 14/02 dom | 18:26 | Dores da Vida | 34 NÃO ME ESQUECEREI DE TI |
+| 15/02 seg | 12:47 | Fora do Contexto | 34 “DEUS AJUDA QUEM CEDO MADRUGA”: E QUEM ESTÁ CANSADO? |
+| 16/02 ter | 21:44 | Histórias da Bíblia | 20 EMAÚS: O ESTRANHO NO CAMINHO |
+| 17/02 qua | 19:21 | Dores da Vida | 35 FIEL E JUSTO PARA PERDOAR |
+| 18/02 qui | 13:07 | Fora do Contexto | 35 “OS ÚLTIMOS SERÃO OS PRIMEIROS”: É REVANCHE? |
+<!-- GRADE_ESTENDIDA_FIM -->
 
 Janelas: FORA 11:40–13:20, DORES 18:10–19:50, Histórias 20:50–22:40. Sorteio: `python tools/vnc_grade_random.py 2026-12-28 --semente 2812 --um-por-dia`.
 **Como se posta (dono, 24/12 18:46 e 18:51):** nada fica agendado dentro das redes; na hora, o agente posta nas 4 e confere: `docs/23_POSTAGEM_AUTOMATICA.md`. O dono não posta nada.

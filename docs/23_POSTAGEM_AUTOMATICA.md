@@ -26,3 +26,10 @@ PC ligado, Chrome aberto com a extensão e as 4 contas logadas. Login caído, ve
 
 ## Convite com @ na legenda (dono, 25/12 17:05)
 Toda legenda termina com "Siga a gente também no…", e cada rede convida as outras três. O "@" pode abrir a lista de sugestões de perfis em TikTok, Instagram e Facebook: fechar a lista sem escolher ninguém e, antes de publicar, reler a legenda inteira na tela e comparar com o pacote do `ensaio`. Facebook tem texto próprio (não usar o do Instagram).
+
+## Grade até 18/02 (31/12, 12:42 e 12:47)
+- **Liberação:** só até 14/01 (`liberada_ate`). De 15/01 em diante o `ensaio` reprova até o dono liberar. Com a frase dele: `python tools/vnc_grade.py liberar 2027-02-18 "<frase>" "<dia e hora>"`; depois `tarefas` dá nome, hora e id de cada tarefa agendada (no máximo 10 por minuto).
+- **Antes de postar:** `python tools/vnc_grade.py auditar` tem de dar GRADE_OK.
+- **Arquivo sumiu do ambiente:** `python tools/vnc_grade.py buscar <EP>` baixa da hospedagem e só aceita o arquivo aprovado (testado nos 49 em 31/12).
+- **Perdeu o dia:** `python tools/vnc_grade.py remarcar <EP> <data>` empurra este e os seguintes sem mudar a ordem; mostrar ao dono, gravar com `--gravar` e remarcar as tarefas.
+- **Depois de postar:** `python tools/vnc_grade.py pagina <pasta>` e atualizar o calendário do dono (artefato "Grade VERBO NO CHÃO"), mandando só o `dados.json`.

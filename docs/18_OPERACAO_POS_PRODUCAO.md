@@ -18,7 +18,7 @@ Vale a partir de 23/12/2026. Ordem única; a produção em si está em docs/09. 
 1. Liberação explícita do dono (quais episódios e quando). Aprovar vídeo ou grade não basta.
 2. Acesso válido nas 4 redes: logadas no Chrome do PC do dono, ligado e com a extensão. Não usar a API nem os gatilhos `run/instagram.json` e `run/facebook.json`.
 3. Listar o que já está agendado ou publicado (sem duplicar, sem pular número).
-4. Horários: docs/14 (grade). Data já passada = sortear de novo com `tools/vnc_grade_random.py` e mostrar ao dono.
+4. Horários: docs/14 (grade). Data já passada = sortear de novo com `tools/vnc_grade_random.py` e mostrar ao dono (desde 31/12: `tools/vnc_grade.py remarcar`).
 
 > Desde 25/12/2026 a postagem dos Shorts é na hora, por docs/23. Trocar só a capa de um vídeo já guardado: `upload_capa` e depois `vnc-drive.yml` com `so_capa=1` e `episodio`.
 

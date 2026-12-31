@@ -119,3 +119,9 @@ O que ainda pesa: desenhar os quadros (4 a 5 min; só cai dividindo entre máqui
 ## Linhas de docs/01 movidas inteiras em 31/12/2026 10:10
 | Em produção | **Refazer TODOS os não postados em tela cheia (dono, 31/12 05:28).** Já trocados no Drive e na hospedagem: DORES 20 a 23, FORA 17 a 19, HISTÓRIAS 5 a 7. Cada um vai ao dono antes da troca. **Lote 2 montado, à espera do ok:** HISTÓRIAS 8 a 20, FORA 20 a 35, DORES 24 a 35 (todos; planos, som e execuções: `prototipos/motores_em_teste/20261231_tela_cheia/lote2/`) |
 | Marca | logo B nas 4 redes e no motor; no estoque, o DORES 35 e o FORA 17 a 32 têm o logo novo (volta: execução 52379941985, `vnc/dores35-bb63035c55`, `vnc/dores35-capa-a221a60f84`). Os demais do estoque ficam com o antigo |
+
+## Movido de docs/01 em 31/12/2026 (resolvido: textos reenviados ao Drive e conferidos)
+- As LEGENDAS DE POSTAGEM .txt no Drive dos vídeos da grade são a versão sem o convite: vale o texto de `vnc_postar.py ensaio`.
+
+## Movido de docs/01 (seção 4) em 31/12/2026
+1. RESOLVIDO em 29/12 09:24: os três repetidos do YouTube no visual antigo (FORA 15 `ruuUocHa7fg`, DORES 18 `OC82qmJN9RI`, FORA 16 `BNTlD2Hvz-o`; enviados em 23/12, 0 visualizações) foram EXCLUÍDOS para sempre, com confirmação do dono às 09:21. Conferido na lista de Shorts: ficou só a versão nova de cada um, pública. Causa de terem aparecido públicos em 28/12: não verificada.
