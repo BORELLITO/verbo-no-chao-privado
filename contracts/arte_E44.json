@@ -210,6 +210,106 @@
     1,
     0.475
    ]
+  },
+  "E44-incendio": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A_Fire_at_Night_%28Egbert_van_der_Poel%29.jpg",
+   "titulo": "Um incêndio à noite",
+   "autor": "Egbert van der Poel",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ]
+  },
+  "E44-vale": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Laporte_-_Capriccio-Valley_and_river-_Laporte-98523.jpg",
+   "titulo": "Capricho: vale e rio",
+   "autor": "John Laporte",
+   "lic": "Public domain"
+  },
+  "E44-sinai": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aus_der_SinaiWueste_-_Eugen_Bracht.jpg",
+   "titulo": "No deserto do Sinai",
+   "autor": "Eugen Bracht",
+   "lic": "Public domain"
+  },
+  "E44-palacio": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dirck_van_Delen_and_Anthonie_Palamedesz_-_Interior_of_a_Palace_with_Ladies_and_Gentlemen.jpg",
+   "titulo": "Interior de um palácio",
+   "autor": "Dirck van Delen e Anthonie Palamedesz.",
+   "lic": "Public domain",
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  },
+  "E44-celeiro": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ostade%2C_Isaac_van_-_Barn_Interior_-_1645.jpg",
+   "titulo": "Interior de um celeiro",
+   "autor": "Isaac van Ostade",
+   "lic": "Public domain"
+  },
+  "E44-patio": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Francesco_Guardi_-_Capriccio%2C_A_Palace_Courtyard_-_52.91_-_Indianapolis_Museum_of_Art.jpg",
+   "titulo": "Capricho: o pátio de um palácio",
+   "autor": "Francesco Guardi",
+   "lic": "Public domain",
+   "caixa": [
+    0.03,
+    0.02,
+    0.97,
+    0.98
+   ]
+  },
+  "E44-olival": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carlo_Brioschi_-_Olive_Grove_on_Lake_Garda.jpg?width=3000",
+   "titulo": "Olival no lago de Garda",
+   "autor": "Carlo Brioschi",
+   "lic": "Public domain"
+  },
+  "E44-caminho": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/H._A._Brendekilde_-_Jerusalem_from_the_South_East_%281890%29.jpg",
+   "titulo": "Jerusalém vista do sudeste",
+   "autor": "Hans Andersen Brendekilde",
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "E44-lago": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Merced_River%2C_Yosemite_Valley_MET_DT2961.jpg?width=3000",
+   "titulo": "Rio Merced, vale de Yosemite",
+   "autor": "Albert Bierstadt",
+   "lic": "CC0",
+   "caixa": [
+    0.02,
+    0.02,
+    0.98,
+    0.97
+   ]
+  },
+  "E44-armadura": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Theodoor_Boeyermans_-_Still_life_with_armour.jpg?width=3000",
+   "titulo": "Natureza-morta com armadura",
+   "autor": "Theodoor Boeyermans",
+   "lic": "Public domain"
   }
  },
  "cenas": {
@@ -232,6 +332,14 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E44-incendio",
+     "ponto": [
+      0.42,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E44-marte",
@@ -345,6 +453,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E44-vale",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E44-sermao",
      "x": 150,
@@ -403,6 +519,14 @@
     "giro": -1.1
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E44-sinai",
+     "ponto": [
+      0.6,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E44-moises",
@@ -476,6 +600,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E44-palacio",
+     "ponto": [
+      0.55,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E44-salomao",
      "x": 40,
@@ -534,6 +666,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E44-celeiro",
+     "ponto": [
+      0.4,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E44-briga",
      "x": 60,
@@ -583,6 +723,15 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E44-patio",
+     "ponto": [
+      0.5,
+      0.5
+     ],
+     "w": 1900
+    },
+    {
      "e": "foto",
      "obra": "E44-caifas",
      "x": -180,
@@ -623,6 +772,14 @@
     "giro": -1.2
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E44-olival",
+     "ponto": [
+      0.6,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E44-manso",
@@ -692,6 +849,14 @@
     "giro": 0.8
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E44-caminho",
+     "ponto": [
+      0.42,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E44-samaritano",
@@ -769,6 +934,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E44-lago",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E44-moliere",
      "x": 110,
@@ -811,6 +984,14 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E44-armadura",
+     "ponto": [
+      0.6,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E44-elmo",
