@@ -23,39 +23,39 @@
  "tentativas": 0,
  "avisos_previa": 0,
  "modo": "completo",
- "run_id": "52839269750",
+ "run_id": "52939507099",
  "pedido": "e46-ac1",
  "impressao": {
   "roteiro": "008c39747ba134abff7d04be1898ebd8808193f027d410b311175f48b11da6f9",
   "voz": "ab5dfc7b0e83b28a7fda86797578104b8897dbe902346badc40a3b8ff9d506e7",
-  "plano": "f3ca7c7ae989d5757a0ac8c4019c57480e589af5ab5a86142c24b6c93778e299",
-  "capa": "797611103b253fc6d53d0f586c86c48f5020f48cb9c26817a56749696aaee125"
+  "plano": "7446ac2e718a55d47f263efee3bb7f7561f1f3f2e2670100cd9664359ea46ba4",
+  "capa": "82b9f0edda13e6ac7590dc5cbe7f9c69d8c79ef92b6417edddaaf8c8728f1a52"
  },
  "versoes": {
-  "nucleo": 13,
-  "historias_pintura": 17,
+  "nucleo": 14,
+  "historias_pintura": 20,
   "commit": ""
  },
  "etapas": {
   "previa": {
    "ok": true,
-   "run": "52839269750",
-   "quando": "2026-12-30T21:52Z"
+   "run": "52939507099",
+   "quando": "2026-12-31T12:22Z"
   },
   "montagem": {
    "ok": true,
-   "run": "52839269750",
-   "quando": "2026-12-30T21:52Z"
+   "run": "52939507099",
+   "quando": "2026-12-31T12:22Z"
   },
   "conferencia": {
    "ok": true,
-   "run": "52839269750",
-   "quando": "2026-12-30T21:52Z"
+   "run": "52939507099",
+   "quando": "2026-12-31T12:22Z"
   }
  },
- "quando": "2026-12-30T21:52Z",
+ "quando": "2026-12-31T12:22Z",
  "dono_aprovou": true,
- "drive": "pedido",
+ "drive": null,
  "historico": [
   {
    "estado": "PRONTO_PARA_ASSISTIR",
@@ -78,7 +78,15 @@
    "motivos": [
     "versao anterior; trocada pela refeita com ok do dono (aprovado, 30/12 18:52). Volta: vnc/hdb8-92668b335f, vnc/hdb8-capa-b8544fc815, plano em prototipos/melhoria_estoque/originais/"
    ]
+  },
+  {
+   "estado": "PRONTO_PARA_ASSISTIR",
+   "run_id": "52839269750",
+   "quando": "2026-12-30T21:52Z",
+   "motivos": [
+    "versao anterior; trocada pela refeita com ok do dono (31/12/2026 09:17: \"APROVADO, TODOS!\"). Volta: vnc/hdb8-72dbc1b1c7, vnc/hdb8-capa-b8544fc815, plano em prototipos/melhoria_estoque/originais/"
+   ]
   }
  ],
- "aprovacao": "dono, aprovado, 30/12 18:52"
+ "aprovacao": "dono, 31/12/2026 09:17: \"APROVADO, TODOS!\""
 }

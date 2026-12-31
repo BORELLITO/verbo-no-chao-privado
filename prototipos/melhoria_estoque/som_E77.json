@@ -1,0 +1,166 @@
+{
+ "episodio": "E77",
+ "quadro": "HDB",
+ "ideia": "Sai da caçada segura de si, quebra na luz e no silêncio da cegueira, e chega à paz de ser chamado de irmão.",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": "a luz derruba o perseguidor já na primeira frase: golpe firme"
+  },
+  "S02": {
+   "funcao": "firme",
+   "porque": "ele tem certeza de que serve a Deus: música segura, sem ironia"
+  },
+  "S03": {
+   "funcao": "aperto",
+   "porque": "casas invadidas, gente levada para a prisão: o cerco aperta"
+  },
+  "S04": {
+   "funcao": "pulso",
+   "porque": "a estrada para Damasco: passo de marcha no deserto"
+  },
+  "S05": {
+   "funcao": "impacto",
+   "porque": "a luz do céu e a queda: o golpe da abertura volta, agora inteiro"
+  },
+  "S06": {
+   "funcao": "versiculo",
+   "porque": "a voz pergunta por que ele a persegue: o pulso para e só a fala fica"
+  },
+  "S07": {
+   "funcao": "abre",
+   "porque": "'eu sou Jesus' é a virada: a harmonia se abre pela primeira vez"
+  },
+  "S08": {
+   "funcao": "quieto",
+   "porque": "três dias no escuro: quase silêncio, passos guiados pela mão"
+  },
+  "S09": {
+   "funcao": "pulso",
+   "porque": "Ananias sabe do perigo e vai mesmo assim: a história volta a andar"
+  },
+  "S10": {
+   "funcao": "calor",
+   "porque": "a palavra irmão para quem o perseguia: calor de cordas"
+  },
+  "S11": {
+   "funcao": "vitoria",
+   "porque": "quem prendia agora anuncia Jesus: o tema cresce e pousa em Paulo"
+  },
+  "S12": {
+   "funcao": "caminho",
+   "porque": "convite: a estrada continua, agora em paz"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 1117516272,
+  "conjunto": "deserto",
+  "tom": "A",
+  "passo_s": 0.331,
+  "desenho": [
+   0,
+   2,
+   1,
+   2,
+   0,
+   2,
+   3,
+   1
+  ],
+  "motivo": [
+   0,
+   3,
+   4,
+   2,
+   3
+  ],
+  "ritmo": [
+   1,
+   2,
+   2
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "i",
+    "iv"
+   ],
+   "S03": [
+    "i",
+    "bII",
+    "V"
+   ],
+   "S04": [
+    "i"
+   ],
+   "S05": [
+    "i"
+   ],
+   "S06": [
+    "i",
+    "VI",
+    "iv",
+    "V"
+   ],
+   "S07": [
+    "VI",
+    "VII",
+    "III"
+   ],
+   "S08": [
+    "i"
+   ],
+   "S09": [
+    "i"
+   ],
+   "S10": [
+    "III",
+    "VII"
+   ],
+   "S11": [
+    "VI",
+    "VII",
+    "i"
+   ],
+   "S12": [
+    "VI",
+    "VII",
+    "III"
+   ]
+  },
+  "tambor": [
+   2,
+   3,
+   7,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1530,
+   2383
+  ],
+  "tira": [
+   2380,
+   2384,
+   2996
+  ],
+  "caneta": [
+   2376
+  ],
+  "ar": [
+   1474,
+   2607
+  ],
+  "sopro": [
+   1471,
+   1468
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "d23e660de0474f61"
+}

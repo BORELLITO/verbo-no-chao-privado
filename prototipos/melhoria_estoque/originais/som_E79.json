@@ -1,0 +1,163 @@
+{
+ "episodio": "E79",
+ "quadro": "HDB",
+ "ideia": "Sai da tristeza de uma estrada no fim do dia e chega à alegria de reconhecer quem estava ao lado.",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": "o segredo já na primeira frase: Jesus ao lado deles, sem ser reconhecido"
+  },
+  "S02": {
+   "funcao": "quieto",
+   "porque": "a morte dele ainda é recente: quase silêncio"
+  },
+  "S03": {
+   "funcao": "pulso",
+   "porque": "os dois andam e conversam: a música caminha com eles"
+  },
+  "S04": {
+   "funcao": "calor",
+   "porque": "alguém chega perto: a presença dele aquece antes de ser entendida"
+  },
+  "S05": {
+   "funcao": "descida",
+   "porque": "eles param, tristes: a melodia desce com o rosto de Cleopas"
+  },
+  "S06": {
+   "funcao": "recolhe",
+   "porque": "a esperança que parecia ter acabado na cruz: cuidado com quem sofre"
+  },
+  "S07": {
+   "funcao": "quieto",
+   "porque": "o túmulo vazio fica no ar, sem explicação ainda"
+  },
+  "S08": {
+   "funcao": "firme",
+   "porque": "as Escrituras explicadas no caminho: afirmação clara"
+  },
+  "S09": {
+   "funcao": "oracao",
+   "porque": "fica com a gente: um pedido simples, um instrumento só"
+  },
+  "S10": {
+   "funcao": "versiculo",
+   "porque": "ele parte o pão: o pulso para em respeito"
+  },
+  "S11": {
+   "funcao": "vitoria",
+   "porque": "os olhos se abrem, ele está vivo: o ponto mais alto da história"
+  },
+  "S12": {
+   "funcao": "volta",
+   "porque": "o tema da estrada volta em paz, agora com quem ele é revelado"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 1172156122,
+  "conjunto": "noite",
+  "tom": "C",
+  "passo_s": 0.356,
+  "desenho": [
+   0,
+   0,
+   1,
+   2,
+   0,
+   0,
+   2,
+   1
+  ],
+  "motivo": [
+   2,
+   3,
+   4,
+   5,
+   4,
+   5
+  ],
+  "ritmo": [
+   0.5,
+   1,
+   1
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "iv"
+   ],
+   "S03": [
+    "i",
+    "VI"
+   ],
+   "S04": [
+    "III",
+    "VII"
+   ],
+   "S05": [
+    "i"
+   ],
+   "S06": [
+    "iv",
+    "V"
+   ],
+   "S07": [
+    "VI"
+   ],
+   "S08": [
+    "i",
+    "VI"
+   ],
+   "S09": [
+    "i",
+    "VI"
+   ],
+   "S10": [
+    "i",
+    "iv",
+    "V"
+   ],
+   "S11": [
+    "i",
+    "VI",
+    "VII"
+   ],
+   "S12": [
+    "i"
+   ]
+  },
+  "tambor": [
+   3,
+   5,
+   6,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   2383,
+   1104
+  ],
+  "tira": [
+   2384,
+   2380,
+   2389
+  ],
+  "caneta": [
+   2998
+  ],
+  "ar": [
+   2605,
+   1461
+  ],
+  "sopro": [
+   2632,
+   1471
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "44a27f14dcea5de9"
+}

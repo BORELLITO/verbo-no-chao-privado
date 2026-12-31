@@ -1,0 +1,162 @@
+{
+ "episodio": "E71",
+ "quadro": "HDB",
+ "ideia": "Sai do luto de quatro dias e chega à voz que chama Lázaro para fora.",
+ "cenas": {
+  "S01": {
+   "funcao": "descida",
+   "porque": "quatro dias no túmulo: a música entra de luto"
+  },
+  "S02": {
+   "funcao": "calor",
+   "porque": "Jesus amava os três irmãos"
+  },
+  "S03": {
+   "funcao": "caminho",
+   "porque": "o recado sai de Betânia com pressa"
+  },
+  "S04": {
+   "funcao": "quieto",
+   "porque": "ele espera dois dias, e a espera pesa"
+  },
+  "S05": {
+   "funcao": "descida",
+   "porque": "se o Senhor estivesse aqui, diz Marta"
+  },
+  "S06": {
+   "funcao": "abre",
+   "porque": "eu sou a ressurreição e a vida"
+  },
+  "S07": {
+   "funcao": "quieto",
+   "porque": "Jesus chora: quase nada de música"
+  },
+  "S08": {
+   "funcao": "aperto",
+   "porque": "a pedra na frente da gruta"
+  },
+  "S09": {
+   "funcao": "vitoria",
+   "porque": "Lázaro, vem para fora"
+  },
+  "S10": {
+   "funcao": "impacto",
+   "porque": "ele aparece com as faixas"
+  },
+  "S11": {
+   "funcao": "calor",
+   "porque": "desatem e deixem ele ir"
+  },
+  "S12": {
+   "funcao": "volta",
+   "porque": "o tema do começo volta com vida"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 4082274718,
+  "conjunto": "deserto",
+  "tom": "G",
+  "passo_s": 0.323,
+  "desenho": [
+   0,
+   0,
+   0,
+   2,
+   0,
+   0,
+   1,
+   2
+  ],
+  "motivo": [
+   0,
+   1,
+   4,
+   2,
+   3
+  ],
+  "ritmo": [
+   1,
+   2,
+   2,
+   2
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "VI",
+    "VII"
+   ],
+   "S03": [
+    "iv",
+    "VII"
+   ],
+   "S04": [
+    "i"
+   ],
+   "S05": [
+    "i"
+   ],
+   "S06": [
+    "VI",
+    "VII",
+    "III"
+   ],
+   "S07": [
+    "VI"
+   ],
+   "S08": [
+    "VI",
+    "V"
+   ],
+   "S09": [
+    "III",
+    "VII",
+    "i"
+   ],
+   "S10": [
+    "i"
+   ],
+   "S11": [
+    "III",
+    "VI"
+   ],
+   "S12": [
+    "i"
+   ]
+  },
+  "tambor": [
+   1,
+   3,
+   7,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1105,
+   2383
+  ],
+  "tira": [
+   2384,
+   2380,
+   2996
+  ],
+  "caneta": [
+   2369
+  ],
+  "ar": [
+   1474,
+   2607
+  ],
+  "sopro": [
+   2632,
+   2604
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "ea3e3b985d8087cd"
+}

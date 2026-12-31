@@ -1,0 +1,906 @@
+{
+ "episode": "E47",
+ "motor": "fora_mesa",
+ "paleta": "ameixa",
+ "quadro": "FORA DO CONTEXTO",
+ "versiculo": "Se tiverdes fé como um grão de mostarda, direis a este monte: Passa daqui para acolá, e ele passará. Nada vos será impossível.",
+ "frase_final": "FÉ COMO UM GRÃO DE MOSTARDA",
+ "variacao": {
+  "objeto_simbolo": "a montanha que sai da mesa aos 2 s, trocada no fim pela semente na mão do semeador",
+  "abertura": "título inteiro no primeiro quadro, E SE NÃO MOVER? em laranja antes de 1 s e a montanha saindo da mesa para dar lugar a um homem que ora",
+  "transicao": "a camera varre a tempestade, encosta nas costas do caminhante e abre no menino",
+  "virada": "o homem que ora e a pergunta FOI POUCA FÉ caem; entra o semeador com a medida de Jesus"
+ },
+ "estacoes": {
+  "A": [
+   0,
+   3
+  ],
+  "B": [
+   0,
+   2
+  ],
+  "C": [
+   1,
+   2
+  ],
+  "D": [
+   1,
+   1
+  ],
+  "E": [
+   2,
+   1
+  ],
+  "F": [
+   2,
+   0
+  ],
+  "G": [
+   3,
+   0
+  ],
+  "H": [
+   3,
+   1
+  ],
+  "I": [
+   4,
+   1
+  ],
+  "J": [
+   4,
+   2
+  ]
+ },
+ "capa": {
+  "top": "E47-monte"
+ },
+ "capa_motor": {
+  "x": 130,
+  "w": 820,
+  "y": 420,
+  "dx": [
+   0,
+   0,
+   0
+  ],
+  "modelo": "mural"
+ },
+ "obras": {
+  "E47-monte": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert_Bierstadt_-_Matterhorn_%2802%29.jpg?width=3000",
+   "titulo": "Matterhorn",
+   "autor": "Albert Bierstadt",
+   "lic": "Public domain",
+   "caixa": [
+    0.08,
+    0.05,
+    0.92,
+    0.68
+   ]
+  },
+  "E47-mestre": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christus_geneest_een_bezeten_kind%2C_RP-P-OB-46.003.jpg?width=3000",
+   "titulo": "Jesus e o menino (gravura)",
+   "autor": "Jan Luyken",
+   "lic": "CC0",
+   "caixa": [
+    0.4,
+    0.18,
+    0.92,
+    0.8
+   ]
+  },
+  "E47-menino": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Transfiguration-Rubens.JPG?width=3000",
+   "titulo": "A Transfiguração (detalhe)",
+   "autor": "Peter Paul Rubens",
+   "lic": "Public domain",
+   "caixa": [
+    0.46,
+    0.4,
+    0.99,
+    0.96
+   ]
+  },
+  "E47-mostarda": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mustard%2C_Sinapis_-_Bugbee_%26_Brownell%2C_importers_%26_grinders_of_pure_spices%2C_Providence%2C_Rhode_Island_front.jpg?width=3000",
+   "titulo": "Mostarda (cartão ilustrado)",
+   "autor": "autor não identificado",
+   "lic": "Public domain",
+   "caixa": [
+    0.06,
+    0.03,
+    0.95,
+    0.66
+   ]
+  },
+  "E47-mao": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Sower_%28after_Millet%29_-_My_Dream.jpg?width=3000",
+   "titulo": "O semeador, segundo Millet",
+   "autor": "Vincent van Gogh",
+   "lic": "Public domain",
+   "caixa": [
+    0.08,
+    0.1,
+    0.86,
+    0.62
+   ]
+  },
+  "E47-alto": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg?width=3000",
+   "titulo": "Caminhante sobre o mar de névoa",
+   "autor": "Caspar David Friedrich",
+   "lic": "Public domain",
+   "caixa": [
+    0.05,
+    0.18,
+    0.98,
+    0.82
+   ]
+  },
+  "E47-tempestade": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert_Bierstadt_-_A_Storm_in_the_Rocky_Mountains%2C_Mt._Rosalie_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Tempestade nas Montanhas Rochosas",
+   "autor": "Albert Bierstadt",
+   "lic": "Public domain",
+   "caixa": [
+    0.12,
+    0.02,
+    0.95,
+    0.95
+   ]
+  },
+  "E47-paulo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Valentin_de_Boulogne_-_Saint_Paul_Writing_His_Epistles_-_BF.1991.4_-_Museum_of_Fine_Arts.jpg?width=3000",
+   "titulo": "São Paulo escrevendo suas cartas",
+   "autor": "Valentin de Boulogne",
+   "lic": "Public domain",
+   "caixa": [
+    0.12,
+    0.08,
+    0.98,
+    0.86
+   ]
+  },
+  "E47-mae": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elisabeth_Torn%C3%B8e_-_En_moder_v%C3%A5ger_over_sit_syge_barn.png?width=3000",
+   "titulo": "Mãe com filho doente",
+   "autor": "Elisabeth Tornøe",
+   "lic": "Public domain",
+   "caixa": [
+    0.18,
+    0.08,
+    0.95,
+    0.95
+   ]
+  },
+  "E47-medico": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_Havicksz._Steen_-_The_Doctor%27s_Visit_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "A visita do médico",
+   "autor": "Jan Steen",
+   "lic": "Public domain",
+   "caixa": [
+    0.1,
+    0.22,
+    0.92,
+    0.7
+   ]
+  },
+  "E47-semeador": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Egger-Lienz_-_S%C3%A4mann_-_1908.jpg?width=3000",
+   "titulo": "O semeador",
+   "autor": "Albin Egger-Lienz",
+   "lic": "Public domain",
+   "caixa": [
+    0.06,
+    0.03,
+    0.95,
+    0.8
+   ]
+  },
+  "E47-orando": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%27Old_Man_Praying%27%2C_drawing_by_Vincent_van_Gogh.jpg?width=3000",
+   "titulo": "Velho orando (desenho)",
+   "autor": "Vincent van Gogh",
+   "lic": "Public domain",
+   "caixa": [
+    0.31,
+    0.07,
+    0.99,
+    0.51
+   ]
+  }
+ },
+ "cenas": {
+  "S01": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.1,
+     1.1
+    ],
+    "giro": 1,
+    "foco": [
+     {
+      "em": "S01",
+      "x": 540,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.75
+     },
+     {
+      "em": "S01:e-0.4",
+      "x": 540,
+      "y": 830,
+      "z": 1.05,
+      "dur": 3.4
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E47-monte",
+     "x": 150,
+     "y": 398,
+     "w": 780,
+     "rot": -1.0,
+     "em": "S01",
+     "de": "cima",
+     "sai": "S01:e-0.42",
+     "som_sai": 0.75
+    },
+    {
+     "e": "tira",
+     "id": "a1",
+     "texto": "A FÉ MOVE",
+     "y": 716,
+     "em": "S01-0.5",
+     "rot": -1.5,
+     "fs": 96,
+     "sai": "S01:e-0.36",
+     "x": 63
+    },
+    {
+     "e": "tira",
+     "id": "a2",
+     "texto": "MONTANHAS",
+     "y": 832,
+     "em": "S01-0.5",
+     "rot": 1.3,
+     "fs": 100,
+     "sai": "S01:e-0.3",
+     "x": 67
+    },
+    {
+     "e": "tira",
+     "id": "a0",
+     "texto": "E SE NÃO MOVER?",
+     "y": 952,
+     "em": "S01+0.45",
+     "rot": -1.6,
+     "fs": 77,
+     "cor": "laranja",
+     "de": "esq",
+     "sai": "S01:e-0.36",
+     "som": 1.8,
+     "x": 24
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "a0",
+     "em": "S01+1.0",
+     "dur": 0.45,
+     "sai": "S01:e-0.36"
+    },
+    {
+     "e": "foto",
+     "obra": "E47-orando",
+     "x": 150,
+     "y": 398,
+     "w": 780,
+     "rot": 1.3,
+     "em": "S01:e-0.4",
+     "de": "dir",
+     "som": 2.6,
+     "sai": "S12-0.1"
+    },
+    {
+     "e": "tira",
+     "id": "a7",
+     "texto": "E NADA MUDOU?",
+     "y": 952,
+     "em": "S01:nada-0.2",
+     "rot": 1.4,
+     "fs": 84,
+     "cor": "laranja",
+     "sai": "S02:muitos-0.1",
+     "som": 1.5,
+     "x": 26
+    }
+   ]
+  },
+  "S02": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "giro": -0.8
+   },
+   "elementos": [
+    {
+     "e": "tira",
+     "id": "a3",
+     "texto": "FOI POUCA FÉ?",
+     "y": 940,
+     "em": "S02:muitos",
+     "rot": -1.2,
+     "fs": 92,
+     "sai": "S12-0.05",
+     "x": 28
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "a3",
+     "em": "S02:fé",
+     "dur": 0.6,
+     "sai": "S12-0.2"
+    }
+   ]
+  },
+  "S03": {
+   "estacao": "B",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": -0.8
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E47-mestre",
+     "x": 150,
+     "y": 398,
+     "w": 780,
+     "rot": 1.1,
+     "em": "S03-0.4",
+     "de": "cima",
+     "sai": "S03:Se-0.45"
+    },
+    {
+     "e": "etiqueta",
+     "texto": "MATEUS 17:20",
+     "x": 396,
+     "y": 1040,
+     "em": "S03:versículo",
+     "rot": -1.2,
+     "z": 70,
+     "sai": "S03:Se-0.4"
+    },
+    {
+     "e": "pagina",
+     "cena": "S03",
+     "apos": 4,
+     "ref": "MATEUS 17:20",
+     "ref_em": "S03:Se-0.1",
+     "linhas": [
+      3,
+      4,
+      2,
+      4,
+      4,
+      3,
+      3
+     ],
+     "marca": [
+      2,
+      7
+     ],
+     "marca_em": "S03:como",
+     "y": 328,
+     "alt": 900,
+     "fs": 70,
+     "em": "S03:Se-0.4",
+     "de": "cima"
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "caixa": [
+      208,
+      800,
+      395,
+      66
+     ],
+     "em": "S03:monte-0.1",
+     "dur": 0.5
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "caixa": [
+      272,
+      992,
+      280,
+      66
+     ],
+     "em": "S03:passará",
+     "dur": 0.5
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "caixa": [
+      462,
+      1092,
+      350,
+      72
+     ],
+     "em": "S03:impossível-0.15",
+     "dur": 0.55
+    }
+   ]
+  },
+  "S04": {
+   "estacao": "C",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": 0.7,
+    "foco": [
+     {
+      "em": "S04-1.6",
+      "x": 400,
+      "y": 727,
+      "z": 1.42,
+      "dur": 0.1
+     },
+     {
+      "em": "S04:perguntaram-0.35",
+      "x": 540,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.8
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E47-menino",
+     "x": 50,
+     "y": 396,
+     "w": 980,
+     "rot": -0.8,
+     "em": "S04-0.42",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "c2",
+     "texto": "POR QUÊ?",
+     "y": 950,
+     "fs": 128,
+     "em": "S04:perguntaram+0.1",
+     "rot": 1.5,
+     "de": "esq",
+     "som": 1.5,
+     "cor": "laranja"
+    }
+   ]
+  },
+  "S05": {
+   "estacao": "D",
+   "camera": {
+    "zoom": [
+     1.07,
+     1.0
+    ],
+    "giro": -1.1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E47-mostarda",
+     "x": 26,
+     "y": 396,
+     "w": 620,
+     "rot": -1.4,
+     "em": "S05-0.4",
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "d1",
+     "texto": "POUCA FÉ",
+     "y": 560,
+     "fs": 66,
+     "em": "S05:pouca-0.2",
+     "rot": 1.5,
+     "de": "dir",
+     "x": 610
+    },
+    {
+     "e": "tira",
+     "id": "d2",
+     "texto": "UM GRÃO",
+     "y": 972,
+     "fs": 112,
+     "em": "S05:grão-0.4",
+     "rot": -1.3,
+     "de": "baixo",
+     "cor": "laranja",
+     "x": 60
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "d2",
+     "em": "S05:grão+0.25",
+     "dur": 0.5
+    }
+   ]
+  },
+  "S06": {
+   "estacao": "E",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "giro": 0.8
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E47-mao",
+     "x": 60,
+     "y": 610,
+     "w": 960,
+     "rot": 1.0,
+     "em": "S06-0.4",
+     "de": "baixo",
+     "caixa": [
+      0.08,
+      0.1,
+      0.86,
+      0.44
+     ]
+    },
+    {
+     "e": "tira",
+     "id": "e1",
+     "texto": "FÉ GIGANTE",
+     "y": 345,
+     "fs": 86,
+     "em": "S06:fé-0.1",
+     "rot": -1.4,
+     "de": "esq",
+     "x": 50
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": "e1",
+     "em": "S06:gigante+0.2",
+     "dur": 0.4
+    },
+    {
+     "e": "tira",
+     "id": "e2",
+     "texto": "POSTA EM DEUS",
+     "y": 470,
+     "fs": 88,
+     "em": "S06:sim-0.1",
+     "rot": 1.3,
+     "de": "dir",
+     "cor": "laranja",
+     "x": 110
+    }
+   ]
+  },
+  "S07": {
+   "estacao": "F",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": -0.6,
+    "foco": [
+     {
+      "em": "S07:montanhas-0.2",
+      "x": 540,
+      "y": 727,
+      "z": 1.3,
+      "dur": 2.8
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E47-alto",
+     "x": 60,
+     "y": 396,
+     "w": 960,
+     "rot": 0.6,
+     "em": "S07-0.4",
+     "de": "cima"
+    }
+   ]
+  },
+  "S08": {
+   "estacao": "G",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "giro": 0.4,
+    "foco": [
+     {
+      "em": "S08-1.6",
+      "x": 320,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.1
+     },
+     {
+      "em": "S08:quem-0.1",
+      "x": 725,
+      "y": 830,
+      "z": 1.0,
+      "dur": 2.2
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E47-tempestade",
+     "x": -170,
+     "y": 396,
+     "w": 1420,
+     "rot": 0,
+     "em": "S08-0.42",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "g1",
+     "texto": "QUEM MOVE É DEUS",
+     "y": 985,
+     "fs": 64,
+     "em": "S08:deus-0.3",
+     "rot": -1.3,
+     "de": "dir",
+     "som": 1.4,
+     "cor": "laranja",
+     "x": 190
+    }
+   ]
+  },
+  "S09": {
+   "estacao": "H",
+   "camera": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "giro": 1.0
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E47-paulo",
+     "x": 30,
+     "y": 396,
+     "w": 1020,
+     "rot": 1.0,
+     "em": "S09-0.4",
+     "de": "baixo"
+    },
+    {
+     "e": "etiqueta",
+     "texto": "2 CORÍNTIOS 12:8-9",
+     "x": 66,
+     "y": 345,
+     "em": "S09:Paulo",
+     "rot": -1.5,
+     "z": 70
+    },
+    {
+     "e": "tira",
+     "id": "h2",
+     "texto": "GRAÇA",
+     "y": 905,
+     "fs": 170,
+     "em": "S09:graça-0.39",
+     "rot": -2.0,
+     "de": "esq",
+     "som": 1.7,
+     "cor": "laranja"
+    }
+   ]
+  },
+  "S10": {
+   "estacao": "I",
+   "camera": {
+    "zoom": [
+     1.06,
+     1.0
+    ],
+    "giro": -1.2
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E47-mae",
+     "x": 390,
+     "y": 396,
+     "w": 650,
+     "rot": 1.5,
+     "em": "S10-0.4",
+     "de": "dir",
+     "caixa": [
+      0.25,
+      0.08,
+      0.95,
+      0.95
+     ]
+    },
+    {
+     "e": "tira",
+     "id": "i1",
+     "texto": "NÃO",
+     "y": 560,
+     "fs": 92,
+     "em": "S10:não-0.1",
+     "rot": -1.6,
+     "de": "esq",
+     "x": 30
+    },
+    {
+     "e": "tira",
+     "id": "i0",
+     "texto": "CULPE",
+     "y": 690,
+     "fs": 92,
+     "em": "S10:culpe-0.15",
+     "rot": 1.4,
+     "de": "esq",
+     "x": 40
+    },
+    {
+     "e": "tira",
+     "id": "i2",
+     "texto": "QUEM AINDA ESPERA",
+     "y": 1000,
+     "fs": 66,
+     "em": "S10:quem-0.1",
+     "rot": -1.2,
+     "de": "baixo",
+     "cor": "laranja",
+     "x": 30
+    }
+   ]
+  },
+  "S11": {
+   "estacao": "J",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "giro": 0.7
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E47-medico",
+     "x": 70,
+     "y": 396,
+     "w": 940,
+     "rot": -0.8,
+     "em": "S11-0.4",
+     "de": "baixo"
+    },
+    {
+     "e": "tira",
+     "id": "j3",
+     "texto": "PRÓXIMO PASSO",
+     "y": 990,
+     "fs": 84,
+     "em": "S11:próximo-0.25",
+     "rot": 1.2,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 40
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "j3",
+     "em": "S11:passo-0.15",
+     "dur": 0.32
+    }
+   ]
+  },
+  "S12": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.03,
+     0.98
+    ],
+    "giro": 0.8
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E47-semeador",
+     "x": 160,
+     "y": 398,
+     "w": 760,
+     "rot": 1.2,
+     "em": "S12+0.05",
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "a5",
+     "texto": "FÉ COMO UM",
+     "y": 868,
+     "em": "S12:você",
+     "rot": -1.5,
+     "fs": 92,
+     "cor": "laranja",
+     "de": "dir",
+     "x": 55
+    },
+    {
+     "e": "tira",
+     "id": "a6",
+     "texto": "GRÃO DE MOSTARDA",
+     "y": 1000,
+     "em": "S12:quer+0.1",
+     "rot": 1.2,
+     "fs": 67,
+     "cor": "laranja",
+     "de": "dir",
+     "x": 32
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "a6",
+     "em": "S12:hoje@fim",
+     "dur": 0.8
+    }
+   ]
+  }
+ }
+}

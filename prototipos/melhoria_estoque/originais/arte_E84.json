@@ -1,0 +1,899 @@
+{
+ "episode": "E84",
+ "motor": "fora_mesa",
+ "montagem": "mural",
+ "paleta": "papel",
+ "quadro": "FORA DO CONTEXTO",
+ "versiculo": "Àquele a quem muito foi dado, muito lhe será exigido; e àquele a quem muito se confia, muito mais lhe pedirão.",
+ "frase_final": "MUITO SE CONFIA",
+ "variacao": {
+  "objeto_simbolo": "o que está nas mãos: moedas no começo, pão, livro e a mão que cuida",
+  "abertura": "a câmera cai do mural sobre as mãos nas moedas; perto de 2 s o fio leva ao rosto de uma idosa que olha para quem assiste",
+  "transicao": "fio vermelho de foto em foto, em volta: rico, palavra, mordomo, pão, noite, cuidado",
+  "virada": "o fio termina na avó que vela o neto: a tira cai, entra O QUE DEUS CONFIOU? e o mural inteiro aparece ligado, com a pergunta do rico pequena no canto"
+ },
+ "estacoes": {
+  "A": [
+   0,
+   0
+  ],
+  "Z": [
+   1,
+   0
+  ],
+  "B": [
+   2,
+   0
+  ],
+  "C": [
+   2,
+   1
+  ],
+  "D": [
+   1,
+   1
+  ],
+  "E": [
+   0,
+   1
+  ],
+  "F": [
+   0,
+   2
+  ],
+  "G": [
+   1,
+   2
+  ],
+  "H": [
+   2,
+   2
+  ],
+  "I": [
+   2,
+   3
+  ],
+  "J": [
+   1,
+   3
+  ],
+  "K": [
+   0,
+   3
+  ]
+ },
+ "capa": {
+  "top": "E84-moedas"
+ },
+ "capa_motor": {
+  "x": 100,
+  "w": 880,
+  "y": 392,
+  "dx": [
+   0,
+   0,
+   0
+  ],
+  "modelo": "mural"
+ },
+ "obras": {
+  "E84-moedas": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marinus_van_Reymerswaele_%28Follower_of%29_-_The_Money_Changers_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Os cambistas",
+   "autor": "Seguidor de Marinus van Reymerswaele",
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0.22,
+    1,
+    0.92
+   ]
+  },
+  "E84-voce": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_woman_by_L.K.Plakhov_%281830s%2C_Russian_museum%29.jpg?width=3000",
+   "titulo": "Mulher idosa (década de 1830)",
+   "autor": "Lavr Plakhov",
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0.06,
+    1,
+    0.86
+   ]
+  },
+  "E84-rico": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marinus_van_Reymerswale_-_The_Merchant_and_his_Wife_-_KMSsp334_-_Statens_Museum_for_Kunst.jpg?width=3000",
+   "titulo": "O mercador e sua esposa",
+   "autor": "Marinus van Reymerswaele",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ]
+  },
+  "E84-pedro": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1756_Palko_Heiliger_Peter_Kloster_Strahov_Prag_anagoria.jpg?width=3000",
+   "titulo": "São Pedro (1756)",
+   "autor": "Franz Xaver Karl Palko",
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0.12,
+    1,
+    0.81
+   ]
+  },
+  "E84-mordomo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gelijkenis_van_de_getrouwe_huisbezorger%2C_RP-P-OB-46.015.jpg?width=3000",
+   "titulo": "Parábola do mordomo fiel (gravura)",
+   "autor": "Jan Luyken",
+   "lic": "CC0",
+   "caixa": [
+    0.05,
+    0.08,
+    0.72,
+    0.68
+   ]
+  },
+  "E84-pao": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Girl_with_bread%3B_1887_%E2%80%93_Albert_Anker.jpg?width=3000",
+   "titulo": "Menina com pão (1887)",
+   "autor": "Albert Anker",
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0.08,
+    1,
+    0.65
+   ]
+  },
+  "E84-espera": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gelijkenis_van_de_dienstknecht_die_%C2%B4s_nachts_op_zijn_heer_staat_te_wachten%2C_RP-P-OB-46.014.jpg?width=3000",
+   "titulo": "Parábola do servo que espera o senhor à noite (gravura)",
+   "autor": "Jan Luyken",
+   "lic": "CC0",
+   "caixa": [
+    0.1,
+    0.08,
+    0.92,
+    0.7
+   ]
+  },
+  "E84-ocioso": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_idle_servant.png?width=3000",
+   "titulo": "A criada ociosa",
+   "autor": "Nicolaes Maes",
+   "lic": "Public domain",
+   "caixa": [
+    0.3,
+    0.215,
+    1,
+    0.69
+   ]
+  },
+  "E84-leitura": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christian_Th%C3%B8rrestrup_-_S%C3%B8ndag_-_1855.png?width=3000",
+   "titulo": "Domingo (1855)",
+   "autor": "Christian Thørrestrup",
+   "lic": "Public domain",
+   "caixa": [
+    0.15,
+    0.17,
+    0.99,
+    0.95
+   ]
+  },
+  "E84-feixe": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gogh_-_Peasant_woman_carrying_a_sheaf_of_grain%2C_seen_from_the_front%2C_August_1885%2C_NG.K%26H.B.00166.jpg?width=3000",
+   "titulo": "Mulher com feixe de trigo (1885)",
+   "autor": "Vincent van Gogh",
+   "lic": "Public domain",
+   "caixa": [
+    0.05,
+    0.04,
+    0.95,
+    0.63
+   ]
+  },
+  "E84-neto": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kristian_Zahrtmann_-_Bedstemoder_med_sit_barnebarn_-_KMS2031_-_Statens_Museum_for_Kunst.jpg?width=3000",
+   "titulo": "Avó com o neto",
+   "autor": "Kristian Zahrtmann",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.02,
+    0.98,
+    0.94
+   ]
+  }
+ },
+ "cenas": {
+  "S01": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     0.7,
+     0.7
+    ],
+    "giro": 1,
+    "foco": [
+     {
+      "em": "S01",
+      "x": 540,
+      "y": 820,
+      "z": 1.0,
+      "dur": 1.0
+     }
+    ],
+    "vai": [
+     {
+      "em": "S01:vale+0.1",
+      "estacao": "Z",
+      "zoom": [
+       1,
+       1.05
+      ]
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E84-moedas",
+     "x": 100,
+     "y": 396,
+     "w": 880,
+     "rot": -1.0,
+     "em": "S01",
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "a1",
+     "texto": "“A QUEM MUITO",
+     "y": 776,
+     "em": "S01-0.5",
+     "rot": -1.2,
+     "fs": 82,
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "a2",
+     "texto": "FOI DADO”:",
+     "y": 876,
+     "em": "S01-0.5",
+     "rot": 1.2,
+     "fs": 86,
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "a3",
+     "texto": "É SÓ PARA RICO?",
+     "y": 984,
+     "em": "S01+0.45",
+     "rot": -1.0,
+     "fs": 78,
+     "de": "dir",
+     "cor": "laranja",
+     "som": 1.8
+    },
+    {
+     "e": "foto",
+     "obra": "E84-voce",
+     "x": 100,
+     "y": 396,
+     "w": 880,
+     "rot": 1.2,
+     "em": "S01",
+     "de": "dir",
+     "estacao": "Z"
+    },
+    {
+     "e": "tira",
+     "id": "z1",
+     "texto": "PARA VOCÊ?",
+     "y": 884,
+     "em": "S01:você-0.1",
+     "rot": -1.2,
+     "fs": 92,
+     "de": "esq",
+     "estacao": "Z"
+    },
+    {
+     "e": "tira",
+     "id": "z2",
+     "texto": "OU SÓ PARA RICO?",
+     "y": 996,
+     "em": "S01:só-0.15",
+     "rot": 1.2,
+     "fs": 74,
+     "de": "esq",
+     "estacao": "Z",
+     "dx": -14,
+     "cor": "laranja"
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "z2",
+     "em": "S01:rico-0.22",
+     "dur": 0.32,
+     "estacao": "Z",
+     "sai": "S02-0.1"
+    }
+   ]
+  },
+  "S02": {
+   "estacao": "B",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E84-rico",
+     "x": 100,
+     "y": 396,
+     "w": 880,
+     "rot": 1.0,
+     "em": "S02-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "b1",
+     "texto": "SÓ EM QUEM",
+     "y": 880,
+     "em": "S02:só-0.25",
+     "rot": -1.2,
+     "fs": 92,
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "b2",
+     "texto": "É RICO?",
+     "y": 994,
+     "em": "S02:quem-0.33",
+     "rot": 1.2,
+     "fs": 96,
+     "de": "esq",
+     "cor": "laranja"
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": "b2",
+     "em": "S02:rico-0.30",
+     "dur": 0.32,
+     "sai": "S03-0.1"
+    }
+   ]
+  },
+  "S03": {
+   "estacao": "C",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": 0.6,
+    "foco": [
+     {
+      "em": "S03:confia-1.0",
+      "x": 540,
+      "y": 800,
+      "z": 1.06,
+      "dur": 0.9
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "tira",
+     "id": "r1",
+     "texto": "LUCAS",
+     "y": 470,
+     "fs": 180,
+     "em": "S03-0.05",
+     "rot": -2.0,
+     "de": "dir",
+     "sai": "S03:àquele-0.35"
+    },
+    {
+     "e": "tira",
+     "id": "r2",
+     "texto": "12:48",
+     "y": 745,
+     "fs": 190,
+     "em": "S03:doze-0.2",
+     "rot": 1.6,
+     "de": "dir",
+     "sai": "S03:àquele-0.27",
+     "som": 1.6,
+     "cor": "laranja"
+    },
+    {
+     "e": "pagina",
+     "cena": "S03",
+     "apos": 5,
+     "ref": "LUCAS 12:48",
+     "ref_em": "S03:àquele-0.15",
+     "linhas": [
+      4,
+      3,
+      3,
+      4,
+      3,
+      2,
+      2
+     ],
+     "marca": [
+      11,
+      16
+     ],
+     "marca_em": "S03:confia-1.0",
+     "y": 350,
+     "alt": 900,
+     "fs": 74,
+     "em": "S03:àquele-0.45",
+     "de": "dir",
+     "z": 60
+    }
+   ]
+  },
+  "S04": {
+   "estacao": "D",
+   "camera": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E84-pedro",
+     "x": 100,
+     "y": 396,
+     "w": 880,
+     "rot": -1.1,
+     "em": "S04-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "d1",
+     "texto": "É PARA NÓS",
+     "y": 884,
+     "em": "S04:nós-0.45",
+     "rot": -1.2,
+     "fs": 92,
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "d2",
+     "texto": "OU PARA TODOS?",
+     "y": 998,
+     "em": "S04:nós+0.25",
+     "rot": 1.2,
+     "fs": 80,
+     "de": "esq",
+     "cor": "laranja",
+     "som": 1.4
+    }
+   ]
+  },
+  "S05": {
+   "estacao": "E",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "giro": 1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E84-mordomo",
+     "x": 100,
+     "y": 396,
+     "w": 880,
+     "rot": 1.0,
+     "em": "S05-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "e1",
+     "texto": "UM MORDOMO",
+     "y": 900,
+     "em": "S05:mordomo-0.2",
+     "rot": -1.2,
+     "fs": 88,
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "e2",
+     "texto": "ENCARREGADO",
+     "y": 1012,
+     "em": "S05:encarregado-0.15",
+     "rot": 1.2,
+     "fs": 86,
+     "de": "esq",
+     "cor": "laranja"
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "e2",
+     "em": "S05:outros-0.1",
+     "dur": 0.32,
+     "sai": "S06-0.1"
+    }
+   ]
+  },
+  "S06": {
+   "estacao": "F",
+   "camera": {
+    "zoom": [
+     1.05,
+     0.99
+    ],
+    "giro": -0.8
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E84-pao",
+     "x": 180,
+     "y": 396,
+     "w": 720,
+     "rot": -1.0,
+     "em": "S06-0.4",
+     "de": "cima"
+    },
+    {
+     "e": "tira",
+     "id": "f1",
+     "texto": "O SUSTENTO",
+     "y": 936,
+     "em": "S06:sustento-0.2",
+     "rot": -1.2,
+     "fs": 80,
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "f2",
+     "texto": "NA HORA CERTA",
+     "y": 1030,
+     "em": "S06:hora-0.3",
+     "rot": 1.2,
+     "fs": 72,
+     "de": "esq",
+     "cor": "laranja"
+    }
+   ]
+  },
+  "S07": {
+   "estacao": "G",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "giro": 1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E84-espera",
+     "x": 100,
+     "y": 396,
+     "w": 880,
+     "rot": 1.1,
+     "em": "S07-0.4",
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "g1",
+     "texto": "MEU SENHOR DEMORA",
+     "y": 890,
+     "em": "S07:meu-0.1",
+     "rot": -1.0,
+     "fs": 64,
+     "de": "esq",
+     "dx": -30
+    },
+    {
+     "e": "tira",
+     "id": "g2",
+     "texto": "MALTRATAR",
+     "y": 1002,
+     "em": "S07:maltratar-0.3",
+     "rot": 1.4,
+     "fs": 96,
+     "de": "esq",
+     "cor": "laranja",
+     "som": 1.5
+    }
+   ]
+  },
+  "S08": {
+   "estacao": "H",
+   "camera": {
+    "zoom": [
+     1.06,
+     1.0
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E84-ocioso",
+     "x": 160,
+     "y": 396,
+     "w": 760,
+     "rot": -1.2,
+     "em": "S08-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "h1",
+     "texto": "QUEM SABIA",
+     "y": 926,
+     "em": "S08+0.05",
+     "rot": -1.2,
+     "fs": 84,
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "h2",
+     "texto": "E NÃO FEZ",
+     "y": 1024,
+     "em": "S08:queria+0.25",
+     "rot": 1.2,
+     "fs": 80,
+     "de": "esq",
+     "cor": "laranja"
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "h2",
+     "em": "S08:responde-0.1",
+     "dur": 0.32,
+     "sai": "S09-0.1"
+    }
+   ]
+  },
+  "S09": {
+   "estacao": "I",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "giro": 0.8
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E84-leitura",
+     "x": 100,
+     "y": 396,
+     "w": 880,
+     "rot": 1.0,
+     "em": "S09-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "i0",
+     "texto": "ALÉM DOS BENS",
+     "y": 900,
+     "em": "S09:além-0.1",
+     "rot": -1.0,
+     "fs": 80,
+     "de": "esq",
+     "sai": "S09:também-0.1"
+    },
+    {
+     "e": "tira",
+     "id": "i1",
+     "texto": "O QUE VOCÊ SABE",
+     "y": 900,
+     "em": "S09:você-0.15",
+     "rot": -1.2,
+     "fs": 74,
+     "de": "esq",
+     "dx": -14
+    },
+    {
+     "e": "tira",
+     "id": "i2",
+     "texto": "QUEM FOI CONFIADO",
+     "y": 1012,
+     "em": "S09:quem-0.1",
+     "rot": 1.2,
+     "fs": 66,
+     "de": "esq",
+     "dx": -26,
+     "cor": "laranja",
+     "som": 1.6
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "i2",
+     "em": "S09:confiado+0.1",
+     "dur": 0.32,
+     "sai": "S10-0.1"
+    }
+   ]
+  },
+  "S10": {
+   "estacao": "J",
+   "camera": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E84-feixe",
+     "x": 100,
+     "y": 396,
+     "w": 880,
+     "rot": -1.0,
+     "em": "S10-0.4",
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "j1",
+     "texto": "CARREGAR O MUNDO",
+     "y": 884,
+     "em": "S10:carregar-0.15",
+     "rot": -1.2,
+     "fs": 66,
+     "de": "esq",
+     "dx": -26
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": "j1",
+     "em": "S10:mundo+0.15",
+     "dur": 0.32,
+     "sai": "S11-0.1"
+    },
+    {
+     "e": "tira",
+     "id": "j2",
+     "texto": "CUIDAR",
+     "y": 998,
+     "em": "S10:cuidar-0.25",
+     "rot": 1.2,
+     "fs": 98,
+     "de": "esq",
+     "cor": "laranja"
+    }
+   ]
+  },
+  "S11": {
+   "estacao": "K",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "giro": 1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E84-neto",
+     "x": 100,
+     "y": 396,
+     "w": 880,
+     "rot": 1.0,
+     "em": "S11-0.4",
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "k1",
+     "texto": "UM NETO",
+     "y": 900,
+     "em": "S11:neto-0.25",
+     "rot": -1.2,
+     "fs": 94,
+     "de": "esq",
+     "sai": "S12+0.3"
+    },
+    {
+     "e": "tira",
+     "id": "k2",
+     "texto": "UM VIZINHO",
+     "y": 1002,
+     "em": "S11:vizinho-0.3",
+     "rot": 1.2,
+     "fs": 90,
+     "de": "esq",
+     "cor": "laranja",
+     "sai": "S12+0.15"
+    }
+   ]
+  },
+  "S12": {
+   "estacao": "K",
+   "camera": {
+    "zoom": [
+     1.04,
+     1.08
+    ],
+    "giro": 1,
+    "geral": {
+     "em": "S12@fim-1.5",
+     "tira": "l1"
+    }
+   },
+   "elementos": [
+    {
+     "e": "tira",
+     "id": "l1",
+     "texto": "O QUE DEUS CONFIOU?",
+     "y": 1004,
+     "em": "S12:confiou-0.15",
+     "rot": 1.2,
+     "fs": 58,
+     "de": "esq",
+     "cor": "laranja",
+     "som": 1.6,
+     "dx": -14
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "l1",
+     "em": "S12:mãos",
+     "dur": 0.32,
+     "sai": "S12@fim-1.6"
+    }
+   ]
+  }
+ }
+}

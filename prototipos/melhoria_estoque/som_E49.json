@@ -1,0 +1,169 @@
+{
+ "episodio": "E49",
+ "quadro": "HDB",
+ "ideia": "Sai da fuga e do medo no mar e chega à calma de quem recebeu outra chance de obedecer.",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": "fugir de Deus e parar dentro de um peixe: o absurdo entra logo na primeira frase"
+  },
+  "S02": {
+   "funcao": "firme",
+   "porque": "a ordem é clara: Nínive precisa ser avisada"
+  },
+  "S03": {
+   "funcao": "caminho",
+   "porque": "o navio sai para o lado oposto e a música anda com ele, sem saber do que vem"
+  },
+  "S04": {
+   "funcao": "aperto",
+   "porque": "a tempestade quase parte o navio enquanto Jonas dorme"
+  },
+  "S05": {
+   "funcao": "quieto",
+   "porque": "os marinheiros descobrem o motivo e todos olham para ele"
+  },
+  "S06": {
+   "funcao": "pulso",
+   "porque": "remam contra o mar com toda a força e não conseguem"
+  },
+  "S07": {
+   "funcao": "descida",
+   "porque": "Jonas cai na água e a tempestade para: a música também solta"
+  },
+  "S08": {
+   "funcao": "abre",
+   "porque": "o peixe não é castigo, é resgate: a virada da história"
+  },
+  "S09": {
+   "funcao": "quieto",
+   "porque": "três dias no escuro, só a oração"
+  },
+  "S10": {
+   "funcao": "calor",
+   "porque": "terra firme debaixo do corpo de novo"
+  },
+  "S11": {
+   "funcao": "vitoria",
+   "porque": "Nínive ouve, muda e é poupada: o ponto mais alto"
+  },
+  "S12": {
+   "funcao": "volta",
+   "porque": "o tema da abertura volta em paz"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 2240353007,
+  "conjunto": "epico",
+  "tom": "B",
+  "passo_s": 0.318,
+  "desenho": [
+   0,
+   0,
+   0,
+   2,
+   0,
+   0,
+   1,
+   2
+  ],
+  "motivo": [
+   0,
+   1,
+   0,
+   -1
+  ],
+  "ritmo": [
+   0.5,
+   1,
+   1.5,
+   1,
+   1.5
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "i",
+    "VI"
+   ],
+   "S03": [
+    "VI",
+    "VII"
+   ],
+   "S04": [
+    "iv",
+    "V"
+   ],
+   "S05": [
+    "VI"
+   ],
+   "S06": [
+    "i"
+   ],
+   "S07": [
+    "i"
+   ],
+   "S08": [
+    "iv",
+    "VII",
+    "III"
+   ],
+   "S09": [
+    "VI"
+   ],
+   "S10": [
+    "VI",
+    "VII"
+   ],
+   "S11": [
+    "III",
+    "VII",
+    "i"
+   ],
+   "S12": [
+    "i"
+   ]
+  },
+  "tambor": [
+   1,
+   2,
+   3,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1105,
+   2383
+  ],
+  "tira": [
+   2384,
+   2386,
+   2380
+  ],
+  "caneta": [
+   2369
+  ],
+  "ar": [
+   1474,
+   1461
+  ],
+  "sopro": [
+   2604,
+   1468
+  ]
+ },
+ "extras": [],
+ "ambientes": [
+  {
+   "id": 1200,
+   "de": "S04",
+   "ate": "S06",
+   "nivel": -34
+  }
+ ],
+ "assinatura": "4b3d046e12a0bcd1"
+}

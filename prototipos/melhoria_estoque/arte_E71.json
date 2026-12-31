@@ -1,0 +1,696 @@
+{
+ "episode": "E71",
+ "motor": "historias_pintura",
+ "quadro": "HISTÓRIAS DA BÍBLIA",
+ "montagem": "retabulo",
+ "passagem": "João 11:1-45",
+ "passagem_em": "S02:Marta",
+ "variacao": {
+  "objeto_simbolo": "o pano: o lenço de quem chora na abertura, as faixas de Lázaro na virada e a luz sobre ele no fim",
+  "abertura": "uma mulher em pranto com o lenço nas mãos e o nome de Lázaro atrás; na palavra túmulo surge a gruta",
+  "transicao": "retábulo de três painéis: à esquerda as irmãs, à direita Jesus; o centro fica fechado até a pedra sair",
+  "virada": "no chamado, a mão erguida de Jesus; logo depois Lázaro de pé, em faixas"
+ },
+ "capa": {
+  "top": "E71-chora"
+ },
+ "capa_motor": {
+  "linhas": [
+   "a ressurreição"
+  ]
+ },
+ "obras": {
+  "E71-chora": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Santa_llorosa_%28Museo_del_Prado%29.jpg?width=3000",
+   "titulo": "Mulher em pranto",
+   "autor": "Luis Tristán",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ]
+  },
+  "E71-tumulo": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_Lievens_%281607%E2%80%931674%29_The_Raising_of_Lazarus_1631_oil_on_canvas_107x114_cm_%2842.1_%C3%97_44.8_in%29_Art_Gallery_and_Museum_Brighton.jpg?width=3000",
+   "titulo": "A ressurreição de Lázaro (1631)",
+   "autor": "Jan Lievens",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ],
+   "luz": [
+    0.8,
+    0.02,
+    0.85
+   ]
+  },
+  "E71-casa": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JACOPO-TINTORETTO-JACOPO-ROBUSTI_CHRISTUS-BEI-MARIA-UND-MARTHA_CC-BY-SA_BSTGS_4788.jpg?width=3000",
+   "titulo": "Cristo com Marta e Maria",
+   "autor": "Jacopo Tintoretto",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ],
+   "luz": [
+    0.8,
+    0.02,
+    0.85
+   ]
+  },
+  "E71-irmas": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Martha_and_Mary_Magdalene-Caravaggio_%28c.1599%29.jpg?width=3000",
+   "titulo": "Marta e Maria",
+   "autor": "Caravaggio",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ]
+  },
+  "E71-gloria": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Head_of_Christ_MET_DP349352.jpg?width=3000",
+   "titulo": "Cabeça de Cristo",
+   "autor": "Fernando Yáñez de la Almedina",
+   "lic": "CC0",
+   "caixa": [
+    0.06,
+    0.05,
+    0.94,
+    0.93
+   ]
+  },
+  "E71-marta": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christ_in_the_House_of_Martha_and_Mary_1628_Jan_Bruegel2_and_Rubens.jpg?width=3000",
+   "titulo": "Cristo com Marta e Maria (1628)",
+   "autor": "Jan Brueghel, o Jovem, e Rubens",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.7362
+   ]
+  },
+  "E71-vida": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johann_Friedrich_Overbeck_Die_Auferweckung_des_Lazarus.jpg?width=3000",
+   "titulo": "A ressurreição de Lázaro",
+   "autor": "Johann Friedrich Overbeck",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ]
+  },
+  "E71-pranto": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eduard_von_Gebhardt_-_The_Raising_of_Lazarus_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "A ressurreição de Lázaro",
+   "autor": "Eduard von Gebhardt",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.8936
+   ],
+   "luz": [
+    0.85,
+    0.02,
+    0.92
+   ]
+  },
+  "E71-pedra": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Opwekking_van_Lazarus%2C_RP-P-OB-46.032.jpg?width=3000",
+   "titulo": "A ressurreição de Lázaro (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.03,
+    0.04,
+    0.97,
+    0.95
+   ]
+  },
+  "E71-clama": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Harmensz._van_Rijn_-_The_Raising_of_Lazarus_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "A ressurreição de Lázaro",
+   "autor": "Rembrandt",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.8346
+   ],
+   "luz": [
+    0.62,
+    0.02,
+    0.68
+   ]
+  },
+  "E71-sai": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La_resurrecci%C3%B3n_de_L%C3%A1zaro%2C_de_Juan_de_Barroeta_%28Museo_del_Prado%29.jpg?width=3000",
+   "titulo": "A ressurreição de Lázaro",
+   "autor": "Juan de Barroeta",
+   "lic": "Public domain",
+   "caixa": [
+    0.01,
+    0.01,
+    0.985,
+    0.79
+   ],
+   "luz": [
+    0.78,
+    0.03,
+    0.82
+   ]
+  },
+  "E71-desata": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moeyaert_Raising_of_Lazarus.jpg?width=3000",
+   "titulo": "A ressurreição de Lázaro",
+   "autor": "Claes Moeyaert",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ],
+   "luz": [
+    0.75,
+    0.02,
+    0.85
+   ]
+  },
+  "E71-creem": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La_resurrecci%C3%B3n_de_L%C3%A1zaro_%28Museo_del_Prado%29.jpg?width=3000",
+   "titulo": "A ressurreição de Lázaro",
+   "autor": "Juan García Martínez",
+   "lic": "Public domain",
+   "caixa": [
+    0.01,
+    0.02,
+    0.985,
+    0.975
+   ]
+  },
+  "E71-fim": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent_Van_Gogh-_La_R%C3%A9surrection_de_Lazare_%28d%E2%80%99apr%C3%A8s_Rembrandt%29.JPG?width=3000",
+   "titulo": "A ressurreição de Lázaro (segundo Rembrandt)",
+   "autor": "Vincent van Gogh",
+   "lic": "Public domain",
+   "caixa": [
+    0.01,
+    0.015,
+    0.985,
+    0.98
+   ]
+  }
+ },
+ "cenas": {
+  "S01": {
+   "tipo": "revelar",
+   "obra": "E71-chora",
+   "aceso": true,
+   "titulo": "LÁZARO",
+   "corpo": 250,
+   "pontos": [
+    [
+     0.55,
+     0.35,
+     1.1
+    ],
+    [
+     0.55,
+     0.33,
+     1.22
+    ]
+   ],
+   "frente": {
+    "sombra": 0.5,
+    "cheio": true,
+    "perto": [
+     [
+      0.53,
+      0.13
+     ],
+     [
+      0.555,
+      0.085
+     ],
+     [
+      0.58,
+      0.055
+     ],
+     [
+      0.615,
+      0.032
+     ],
+     [
+      0.655,
+      0.02
+     ],
+     [
+      0.69,
+      0.02
+     ],
+     [
+      0.72,
+      0.032
+     ],
+     [
+      0.745,
+      0.055
+     ],
+     [
+      0.762,
+      0.09
+     ],
+     [
+      0.76,
+      0.15
+     ],
+     [
+      0.74,
+      0.23
+     ],
+     [
+      0.71,
+      0.32
+     ],
+     [
+      0.68,
+      0.42
+     ],
+     [
+      0.65,
+      0.52
+     ],
+     [
+      0.615,
+      0.62
+     ],
+     [
+      0.6,
+      0.72
+     ],
+     [
+      0.565,
+      0.8
+     ],
+     [
+      0.545,
+      0.9
+     ],
+     [
+      0.53,
+      0.985
+     ],
+     [
+      0.03,
+      0.985
+     ],
+     [
+      0.06,
+      0.92
+     ],
+     [
+      0.1,
+      0.86
+     ],
+     [
+      0.055,
+      0.82
+     ],
+     [
+      0.055,
+      0.75
+     ],
+     [
+      0.08,
+      0.7
+     ],
+     [
+      0.07,
+      0.63
+     ],
+     [
+      0.1,
+      0.55
+     ],
+     [
+      0.15,
+      0.49
+     ],
+     [
+      0.21,
+      0.47
+     ],
+     [
+      0.27,
+      0.52
+     ],
+     [
+      0.31,
+      0.6
+     ],
+     [
+      0.36,
+      0.7
+     ],
+     [
+      0.375,
+      0.8
+     ],
+     [
+      0.4,
+      0.86
+     ],
+     [
+      0.41,
+      0.76
+     ],
+     [
+      0.45,
+      0.65
+     ],
+     [
+      0.475,
+      0.55
+     ],
+     [
+      0.49,
+      0.47
+     ],
+     [
+      0.5,
+      0.43
+     ],
+     [
+      0.465,
+      0.375
+     ],
+     [
+      0.445,
+      0.33
+     ],
+     [
+      0.455,
+      0.29
+     ],
+     [
+      0.45,
+      0.25
+     ],
+     [
+      0.465,
+      0.21
+     ],
+     [
+      0.455,
+      0.18
+     ],
+     [
+      0.5,
+      0.15
+     ]
+    ],
+    "ancora": [
+     0.6,
+     0.2
+    ],
+    "desfoque": 14,
+    "x0": 625,
+    "x1": 625,
+    "y0": 835,
+    "y1": 835,
+    "z0": 0.78,
+    "z1": 0.85,
+    "passa": 600
+   },
+   "painel": "esq"
+  },
+  "S01b": {
+   "tipo": "passeio",
+   "obra": "E71-tumulo",
+   "pontos": [
+    [
+     0.72,
+     0.45,
+     1.5
+    ],
+    [
+     0.72,
+     0.42,
+     1.9
+    ]
+   ],
+   "em": "S01:túmulo-0.15",
+   "painel": "dir"
+  },
+  "S02": {
+   "tipo": "passeio",
+   "obra": "E71-casa",
+   "pontos": [
+    [
+     0.5,
+     0.38,
+     1.5
+    ],
+    [
+     0.5,
+     0.38,
+     1.2
+    ]
+   ],
+   "painel": "dir"
+  },
+  "S03": {
+   "tipo": "passeio",
+   "obra": "E71-irmas",
+   "pontos": [
+    [
+     0.39,
+     0.4,
+     1.0
+    ],
+    [
+     0.42,
+     0.37,
+     1.12
+    ]
+   ],
+   "painel": "esq"
+  },
+  "S04": {
+   "tipo": "passeio",
+   "obra": "E71-gloria",
+   "pontos": [
+    [
+     0.48,
+     0.42,
+     1.0
+    ],
+    [
+     0.48,
+     0.4,
+     1.2
+    ]
+   ],
+   "painel": "dir"
+  },
+  "S05": {
+   "tipo": "passeio",
+   "obra": "E71-marta",
+   "pontos": [
+    [
+     0.35,
+     0.6351,
+     2.1
+    ],
+    [
+     0.4,
+     0.6757,
+     1.7
+    ]
+   ],
+   "painel": "esq"
+  },
+  "S06": {
+   "tipo": "passeio",
+   "obra": "E71-vida",
+   "pontos": [
+    [
+     0.5,
+     0.33,
+     1.25
+    ],
+    [
+     0.49,
+     0.24,
+     1.8
+    ]
+   ],
+   "painel": "dir"
+  },
+  "S07": {
+   "tipo": "passeio",
+   "obra": "E71-pranto",
+   "pontos": [
+    [
+     0.24,
+     0.5556,
+     2.1
+    ],
+    [
+     0.27,
+     0.5333,
+     2.1
+    ],
+    [
+     0.4,
+     0.3667,
+     2.0
+    ],
+    [
+     0.41,
+     0.3556,
+     2.1
+    ]
+   ],
+   "suave": true,
+   "painel": "esq"
+  },
+  "S08": {
+   "tipo": "passeio",
+   "obra": "E71-pedra",
+   "pontos": [
+    [
+     0.45,
+     0.5,
+     1.4
+    ],
+    [
+     0.78,
+     0.62,
+     1.7
+    ]
+   ],
+   "suave": true,
+   "painel": "centro"
+  },
+  "S09": {
+   "tipo": "passeio",
+   "obra": "E71-clama",
+   "pontos": [
+    [
+     0.39,
+     0.3929,
+     1.25
+    ],
+    [
+     0.37,
+     0.2857,
+     2.0
+    ]
+   ],
+   "painel": "dir"
+  },
+  "S10": {
+   "tipo": "passeio",
+   "obra": "E71-sai",
+   "pontos": [
+    [
+     0.91,
+     0.5625,
+     1.4
+    ],
+    [
+     0.92,
+     0.475,
+     2.1
+    ]
+   ],
+   "painel": "centro"
+  },
+  "S11": {
+   "tipo": "passeio",
+   "obra": "E71-desata",
+   "pontos": [
+    [
+     0.4,
+     0.58,
+     1.5
+    ],
+    [
+     0.27,
+     0.6,
+     1.9
+    ]
+   ],
+   "painel": "centro"
+  },
+  "S11b": {
+   "tipo": "passeio",
+   "obra": "E71-creem",
+   "pontos": [
+    [
+     0.62,
+     0.45,
+     1.9
+    ],
+    [
+     0.68,
+     0.48,
+     1.5
+    ]
+   ],
+   "em": "S11:Muitos-0.3",
+   "painel": "esq"
+  },
+  "S12": {
+   "tipo": "passeio",
+   "obra": "E71-fim",
+   "pontos": [
+    [
+     0.58,
+     0.38,
+     1.5
+    ],
+    [
+     0.52,
+     0.4,
+     1.15
+    ]
+   ],
+   "painel": "centro"
+  }
+ },
+ "tela_cheia": 1
+}

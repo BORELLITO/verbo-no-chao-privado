@@ -219,6 +219,96 @@
     0.98,
     0.94
    ]
+  },
+  "E84-goyen3": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bemberg_Fondation_Toulouse_-_Vue_d%27une_plage%2C_probablement_Egmond-Aan-Zee_%28vers_1652%29_-_Jan_van_Goyen_Inv.1151.jpg?width=3000",
+   "titulo": "Barcos na praia",
+   "autor": "Jan van Goyen",
+   "lic": "Public domain"
+  },
+  "E84-saenredam2": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter_Jansz._Saenredam_009.jpg",
+   "titulo": "A igreja vazia",
+   "autor": "Pieter Saenredam",
+   "lic": "Public domain"
+  },
+  "E84-cole11": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Cole_-_Landscape_Sketch_-_1983.68_-_Indianapolis_Museum_of_Art.jpg?width=3000",
+   "titulo": "Estudo de lago ao pôr do sol",
+   "autor": "Thomas Cole",
+   "lic": "Public domain"
+  },
+  "E84-goyen12": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_van_Goyen_-_Haarlemmer_Meer%2C_1656.jpg",
+   "titulo": "O mar de Haarlem",
+   "autor": "Jan van Goyen",
+   "lic": "Public domain"
+  },
+  "E84-corot8": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beaux-Arts_de_Carcassonne_-_Paysage_-_Jean-Baptiste_Camille_Corot_-_Inv.984.2.1070_35.6x47.7.jpg?width=3000",
+   "titulo": "Encosta com gado",
+   "autor": "Camille Corot",
+   "lic": "Public domain"
+  },
+  "E84-daubigny2": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles-Fran%C3%A7ois_Daubigny_-_Landscape_with_Cattle_by_a_Stream.jpg?width=3000",
+   "titulo": "Gado junto ao riacho",
+   "autor": "Charles-François Daubigny",
+   "lic": "Public domain"
+  },
+  "E84-achenbach2": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andreas_Achenbach_-_Landschaft_mit_Fluss.jpg?width=3000",
+   "titulo": "Rio e cidade ao longe",
+   "autor": "Andreas Achenbach",
+   "lic": "Public domain"
+  },
+  "E84-hammershoi11": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammersh%C3%B8i_-_Interior_with_a_mirror_%28ca.1907%29.jpg",
+   "titulo": "O espelho",
+   "autor": "Vilhelm Hammershøi",
+   "lic": "Public domain"
+  },
+  "E84-saenredam9": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter_Jansz._Saenredam_-_View_of_the_interior_of_the_St._Bavo_Church_in_Haarlem_-_M.Ob.495_MNW_-_National_Museum_in_Warsaw.jpg?width=3000",
+   "titulo": "São Bavo, vista do coro",
+   "autor": "Pieter Saenredam",
+   "lic": "Public domain",
+   "caixa": [
+    0.1,
+    0.08,
+    0.9,
+    0.95
+   ]
+  },
+  "E84-shishkin4": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivan_Ivanovich_Shishkin_-_Forest_distant_views%2C_1884.jpg",
+   "titulo": "Floresta ao longe",
+   "autor": "Ivan Shishkin",
+   "lic": "Public domain"
+  },
+  "E84-courbet1": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Toulouse%29_Paysage_aux_lavandi%C3%A8res_-_Gustave_Courbet_-_Marseille%2C_mus%C3%A9e_des_beaux-art.jpg?width=3000",
+   "titulo": "Aldeia com lavadeiras",
+   "autor": "Gustave Courbet",
+   "lic": "Public domain"
+  },
+  "E84-koekkoek12": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barend_cornelis_koekkoek_a_panoramic_landscape_with_a_view_on_the_midd043522%29.jpg?width=3000",
+   "titulo": "Paisagem com vista ampla",
+   "autor": "Barend Cornelis Koekkoek",
+   "lic": "Public domain"
   }
  },
  "cenas": {
@@ -251,6 +341,23 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E84-koekkoek12",
+     "ponto": [
+      0.5,
+      0.5
+     ],
+     "estacao": "Z"
+    },
+    {
+     "e": "estampa",
+     "obra": "E84-goyen3",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E84-moedas",
@@ -350,6 +457,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E84-saenredam2",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E84-rico",
      "x": 100,
@@ -363,7 +478,7 @@
      "e": "tira",
      "id": "b1",
      "texto": "SÓ EM QUEM",
-     "y": 880,
+     "y": 786,
      "em": "S02:só-0.25",
      "rot": -1.2,
      "fs": 92,
@@ -373,7 +488,7 @@
      "e": "tira",
      "id": "b2",
      "texto": "É RICO?",
-     "y": 994,
+     "y": 900,
      "em": "S02:quem-0.33",
      "rot": 1.2,
      "fs": 96,
@@ -403,12 +518,20 @@
       "em": "S03:confia-1.0",
       "x": 540,
       "y": 800,
-      "z": 1.06,
+      "z": 1.02,
       "dur": 0.9
      }
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E84-cole11",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "tira",
      "id": "r1",
@@ -473,6 +596,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E84-goyen12",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E84-pedro",
      "x": 100,
@@ -486,7 +617,7 @@
      "e": "tira",
      "id": "d1",
      "texto": "É PARA NÓS",
-     "y": 884,
+     "y": 786,
      "em": "S04:nós-0.45",
      "rot": -1.2,
      "fs": 92,
@@ -496,7 +627,7 @@
      "e": "tira",
      "id": "d2",
      "texto": "OU PARA TODOS?",
-     "y": 998,
+     "y": 900,
      "em": "S04:nós+0.25",
      "rot": 1.2,
      "fs": 80,
@@ -517,6 +648,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E84-corot8",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E84-mordomo",
      "x": 100,
@@ -530,7 +669,7 @@
      "e": "tira",
      "id": "e1",
      "texto": "UM MORDOMO",
-     "y": 900,
+     "y": 788,
      "em": "S05:mordomo-0.2",
      "rot": -1.2,
      "fs": 88,
@@ -540,7 +679,7 @@
      "e": "tira",
      "id": "e2",
      "texto": "ENCARREGADO",
-     "y": 1012,
+     "y": 900,
      "em": "S05:encarregado-0.15",
      "rot": 1.2,
      "fs": 86,
@@ -568,6 +707,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E84-daubigny2",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E84-pao",
      "x": 180,
@@ -581,7 +728,7 @@
      "e": "tira",
      "id": "f1",
      "texto": "O SUSTENTO",
-     "y": 936,
+     "y": 806,
      "em": "S06:sustento-0.2",
      "rot": -1.2,
      "fs": 80,
@@ -591,7 +738,7 @@
      "e": "tira",
      "id": "f2",
      "texto": "NA HORA CERTA",
-     "y": 1030,
+     "y": 900,
      "em": "S06:hora-0.3",
      "rot": 1.2,
      "fs": 72,
@@ -611,6 +758,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E84-achenbach2",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E84-espera",
      "x": 100,
@@ -624,7 +779,7 @@
      "e": "tira",
      "id": "g1",
      "texto": "MEU SENHOR DEMORA",
-     "y": 890,
+     "y": 788,
      "em": "S07:meu-0.1",
      "rot": -1.0,
      "fs": 64,
@@ -635,7 +790,7 @@
      "e": "tira",
      "id": "g2",
      "texto": "MALTRATAR",
-     "y": 1002,
+     "y": 900,
      "em": "S07:maltratar-0.3",
      "rot": 1.4,
      "fs": 96,
@@ -656,6 +811,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E84-hammershoi11",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E84-ocioso",
      "x": 160,
@@ -669,7 +832,7 @@
      "e": "tira",
      "id": "h1",
      "texto": "QUEM SABIA",
-     "y": 926,
+     "y": 802,
      "em": "S08+0.05",
      "rot": -1.2,
      "fs": 84,
@@ -679,7 +842,7 @@
      "e": "tira",
      "id": "h2",
      "texto": "E NÃO FEZ",
-     "y": 1024,
+     "y": 900,
      "em": "S08:queria+0.25",
      "rot": 1.2,
      "fs": 80,
@@ -707,6 +870,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E84-saenredam9",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E84-leitura",
      "x": 100,
@@ -731,7 +902,7 @@
      "e": "tira",
      "id": "i1",
      "texto": "O QUE VOCÊ SABE",
-     "y": 900,
+     "y": 788,
      "em": "S09:você-0.15",
      "rot": -1.2,
      "fs": 74,
@@ -742,7 +913,7 @@
      "e": "tira",
      "id": "i2",
      "texto": "QUEM FOI CONFIADO",
-     "y": 1012,
+     "y": 900,
      "em": "S09:quem-0.1",
      "rot": 1.2,
      "fs": 66,
@@ -772,6 +943,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E84-shishkin4",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E84-feixe",
      "x": 100,
@@ -785,7 +964,7 @@
      "e": "tira",
      "id": "j1",
      "texto": "CARREGAR O MUNDO",
-     "y": 884,
+     "y": 786,
      "em": "S10:carregar-0.15",
      "rot": -1.2,
      "fs": 66,
@@ -804,7 +983,7 @@
      "e": "tira",
      "id": "j2",
      "texto": "CUIDAR",
-     "y": 998,
+     "y": 900,
      "em": "S10:cuidar-0.25",
      "rot": 1.2,
      "fs": 98,
@@ -823,6 +1002,14 @@
     "giro": 1
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E84-courbet1",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E84-neto",
@@ -876,7 +1063,7 @@
      "e": "tira",
      "id": "l1",
      "texto": "O QUE DEUS CONFIOU?",
-     "y": 1004,
+     "y": 900,
      "em": "S12:confiou-0.15",
      "rot": 1.2,
      "fs": 58,
@@ -895,5 +1082,6 @@
     }
    ]
   }
- }
+ },
+ "tela_cheia": 1
 }

@@ -1,0 +1,166 @@
+{
+ "episodio": "E54",
+ "quadro": "DORES",
+ "ideia": "Sai da conta que não fecha, no meio da noite, e chega a uma estrada que se vê um passo por vez.",
+ "cenas": {
+  "S01": {
+   "funcao": "descida",
+   "porque": "não entender nada: a melodia entra procurando chão"
+  },
+  "S02": {
+   "funcao": "recolhe",
+   "porque": "a noite refazendo as contas, quase em silêncio"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "confia no Senhor: a voz fica limpa"
+  },
+  "S04": {
+   "funcao": "firme",
+   "porque": "apoiar-se num cajado: um passo firme"
+  },
+  "S05": {
+   "funcao": "pulso",
+   "porque": "pensar continua valendo: a música anda"
+  },
+  "S06": {
+   "funcao": "calor",
+   "porque": "conselho de pai para filho"
+  },
+  "S07": {
+   "funcao": "descida",
+   "porque": "o caminho ainda tem pedra"
+  },
+  "S08": {
+   "funcao": "caminho",
+   "porque": "cada decisão, contando com ele"
+  },
+  "S09": {
+   "funcao": "quieto",
+   "porque": "contar a ele do seu jeito"
+  },
+  "S10": {
+   "funcao": "oracao",
+   "porque": "segura a minha mão: um instrumento só"
+  },
+  "S11": {
+   "funcao": "calor",
+   "porque": "ouvir gente sábia também é cuidado"
+  },
+  "S12": {
+   "funcao": "abre",
+   "porque": "a estrada se abre no próximo passo"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 3602586549,
+  "conjunto": "violoncelo",
+  "tom": "C",
+  "passo_s": 0.481,
+  "desenho": [
+   0,
+   2,
+   1,
+   3,
+   2,
+   4,
+   3,
+   2
+  ],
+  "motivo": [
+   0,
+   3,
+   5,
+   6
+  ],
+  "ritmo": [
+   0.5,
+   1.5,
+   2,
+   1,
+   1
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "iv",
+    "V"
+   ],
+   "S03": [
+    "i",
+    "iv",
+    "V"
+   ],
+   "S04": [
+    "i",
+    "VII"
+   ],
+   "S05": [
+    "i",
+    "iv"
+   ],
+   "S06": [
+    "VI",
+    "III"
+   ],
+   "S07": [
+    "i"
+   ],
+   "S08": [
+    "VI",
+    "VII"
+   ],
+   "S09": [
+    "iv",
+    "i"
+   ],
+   "S10": [
+    "iv",
+    "III"
+   ],
+   "S11": [
+    "III",
+    "VI"
+   ],
+   "S12": [
+    "III",
+    "VII",
+    "IV"
+   ]
+  },
+  "tambor": [
+   2,
+   6,
+   7,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1530,
+   1105
+  ],
+  "tira": [
+   2996,
+   2386,
+   2380
+  ],
+  "caneta": [
+   2367
+  ],
+  "ar": [
+   2605,
+   1474
+  ],
+  "sopro": [
+   1471,
+   2604
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "04fc7d10e381b01a"
+}

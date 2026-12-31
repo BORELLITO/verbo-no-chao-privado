@@ -1,0 +1,699 @@
+{
+ "episode": "E69",
+ "motor": "historias_pintura",
+ "quadro": "HISTÓRIAS DA BÍBLIA",
+ "montagem": "mergulho",
+ "passagem": "Lucas 10:25-37",
+ "passagem_em": "S02:mestre",
+ "variacao": {
+  "objeto_simbolo": "as mãos: a que cuida da ferida na abertura, a que derrama o óleo, a que paga e a que ergue o ferido no fim",
+  "abertura": "o samaritano limpa a testa do ferido, com o nome atrás; na palavra estrada a câmera mergulha no rosto e sai na paisagem",
+  "transicao": "mergulho: entra no rosto do ferido, no do mestre, no de quem passa e no do samaritano",
+  "virada": "em compaixão a câmera para no olhar do samaritano sobre o ferido"
+ },
+ "capa": {
+  "top": "E69-ferido"
+ },
+ "capa_motor": {
+  "linhas": [
+   "samaritano"
+  ],
+  "ajuste": {
+   "titulo": "O BOM",
+   "corpo": 290
+  }
+ },
+ "obras": {
+  "E69-ferido": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Good_Samaritan_%281826%29_-_Guillaume_Bodinier.jpg?width=3000",
+   "titulo": "O bom samaritano (1826)",
+   "autor": "Guillaume Bodinier",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ]
+  },
+  "E69-estrada": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Landscape_with_the_Good_Samaritan_-_Rembrandt.jpg?width=3000",
+   "titulo": "Paisagem com o bom samaritano",
+   "autor": "Rembrandt",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ],
+   "luz": [
+    0.82,
+    0.02,
+    0.88
+   ]
+  },
+  "E69-mestre": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christ_among_the_Pharisees.jpg?width=3000",
+   "titulo": "Cristo entre os fariseus",
+   "autor": "Jacob Jordaens",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ]
+  },
+  "E69-assalto": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Philips_wouwerman_bandits_ambushing_travellers_in_a_wagon%29.jpg?width=3000",
+   "titulo": "Assaltantes atacam viajantes",
+   "autor": "Philips Wouwerman",
+   "lic": "Public domain",
+   "caixa": [
+    0.125,
+    0.155,
+    0.875,
+    0.855
+   ],
+   "luz": [
+    0.8,
+    0.02,
+    0.85
+   ]
+  },
+  "E69-sacerdote": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/De_barmhartige_Samaritaan_Rijksmuseum_SK-A-3468.jpeg?width=3000",
+   "titulo": "O bom samaritano",
+   "autor": "Mestre do Bom Samaritano",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ]
+  },
+  "E69-passam": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Parable_of_the_Good_Samaritan_MET_DP823106.jpg?width=3000",
+   "titulo": "O homem ferido, e dois que passam (gravura)",
+   "autor": "Maarten van Heemskerck",
+   "lic": "CC0",
+   "caixa": [
+    0.03,
+    0.04,
+    0.95,
+    0.93
+   ]
+  },
+  "E69-cavalo": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/De_barmhartige_Samaritaan_betaalt_de_herbergier_Gelijkenis_van_de_barmhartige_Samaritaan_%28serietitel%29%2C_RP-P-2008-68.jpg?width=3000",
+   "titulo": "O samaritano a cavalo (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.18,
+    0.135,
+    0.825,
+    0.755
+   ]
+  },
+  "E69-compaixao": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Francis_Hayman_-_The_Good_Samaritan_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "O bom samaritano",
+   "autor": "Francis Hayman",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ],
+   "luz": [
+    0.62,
+    0.03,
+    0.62
+   ]
+  },
+  "E69-oleo": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Augustin_Hirschvogel%2C_The_Parable_of_the_Good_Samaritan%2C_1549%2C_NGA_39405.jpg?width=3000",
+   "titulo": "O samaritano derrama óleo e vinho (gravura)",
+   "autor": "Augustin Hirschvogel",
+   "lic": "CC0",
+   "caixa": [
+    0.012,
+    0.012,
+    0.985,
+    0.76
+   ],
+   "luz": [
+    1.5,
+    0.0,
+    1.12
+   ]
+  },
+  "E69-faixa": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gelijkenis_van_de_barmhartige_Samaritaan%2C_RP-P-OB-63.490.jpg?width=3000",
+   "titulo": "O bom samaritano (gravura segundo Hogarth)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.055,
+    0.065,
+    0.94,
+    0.835
+   ]
+  },
+  "E69-animal": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Venice%29_The_parable_of_the_Good_Samaritan_by_Domenico_Fetti_-_Gallerie_Accademia.jpg?width=3000",
+   "titulo": "A parábola do bom samaritano",
+   "autor": "Domenico Fetti",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ]
+  },
+  "E69-hospedaria": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/De_barmhartige_Samaritaan%2C_RP-P-1957-306-B.jpg?width=3000",
+   "titulo": "O bom samaritano chega à hospedaria (gravura)",
+   "autor": "Rembrandt",
+   "lic": "CC0",
+   "caixa": [
+    0.03,
+    0.025,
+    0.965,
+    0.975
+   ]
+  },
+  "E69-paga": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barmhartige_Samaritaan_betaalt_de_herbergier_Parabel_van_de_Barmhartige_Samaritaan_%28serietitel%29%2C_RP-P-OB-2652.jpg?width=3000",
+   "titulo": "O samaritano paga o hospedeiro (gravura)",
+   "autor": "Heinrich Aldegrever",
+   "lic": "CC0",
+   "caixa": [
+    0.055,
+    0.05,
+    0.955,
+    0.9
+   ]
+  },
+  "E69-responde": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antoon_van_Dyck_Cristo_della_moneta.jpg?width=3000",
+   "titulo": "Cristo e o homem que o interroga",
+   "autor": "Anthony van Dyck",
+   "lic": "Public domain",
+   "caixa": [
+    0.05,
+    0.03,
+    0.95,
+    0.96
+   ],
+   "luz": [
+    0.8,
+    0.03,
+    0.85
+   ]
+  },
+  "E69-fim": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_Baptist_Lodewijk_Maes_%281794-1856%29_-_De_barmhartige_Samaritaan_-_Sint-Willibrordusbasiliek_-_Hulst_-_18-06-2012_16-08-15.jpg?width=3000",
+   "titulo": "O bom samaritano",
+   "autor": "Jan Baptist Lodewijk Maes",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ],
+   "luz": [
+    0.7,
+    0.03,
+    0.72
+   ]
+  }
+ },
+ "cenas": {
+  "S01": {
+   "tipo": "revelar",
+   "obra": "E69-ferido",
+   "aceso": true,
+   "titulo": "O BOM",
+   "corpo": 285,
+   "pontos": [
+    [
+     0.68,
+     0.4,
+     1.3
+    ],
+    [
+     0.69,
+     0.4,
+     1.45
+    ]
+   ],
+   "olho": [
+    0.7,
+    0.36
+   ],
+   "frente": {
+    "sombra": 0.5,
+    "cheio": true,
+    "perto": [
+     [
+      0.6,
+      0.115
+     ],
+     [
+      0.62,
+      0.085
+     ],
+     [
+      0.665,
+      0.07
+     ],
+     [
+      0.705,
+      0.085
+     ],
+     [
+      0.724,
+      0.125
+     ],
+     [
+      0.722,
+      0.16
+     ],
+     [
+      0.706,
+      0.19
+     ],
+     [
+      0.703,
+      0.225
+     ],
+     [
+      0.713,
+      0.25
+     ],
+     [
+      0.74,
+      0.255
+     ],
+     [
+      0.752,
+      0.275
+     ],
+     [
+      0.765,
+      0.33
+     ],
+     [
+      0.79,
+      0.38
+     ],
+     [
+      0.795,
+      0.45
+     ],
+     [
+      0.775,
+      0.52
+     ],
+     [
+      0.76,
+      0.6
+     ],
+     [
+      0.745,
+      0.69
+     ],
+     [
+      0.7,
+      0.76
+     ],
+     [
+      0.62,
+      0.76
+     ],
+     [
+      0.48,
+      0.72
+     ],
+     [
+      0.465,
+      0.64
+     ],
+     [
+      0.485,
+      0.55
+     ],
+     [
+      0.495,
+      0.45
+     ],
+     [
+      0.505,
+      0.38
+     ],
+     [
+      0.51,
+      0.29
+     ],
+     [
+      0.545,
+      0.215
+     ],
+     [
+      0.6,
+      0.18
+     ],
+     [
+      0.605,
+      0.15
+     ]
+    ],
+    "ancora": [
+     0.66,
+     0.2
+    ],
+    "desfoque": 14,
+    "x0": 540,
+    "x1": 540,
+    "y0": 765,
+    "y1": 765,
+    "z0": 0.8,
+    "z1": 0.88,
+    "passa": 540
+   }
+  },
+  "S01b": {
+   "tipo": "passeio",
+   "obra": "E69-estrada",
+   "pontos": [
+    [
+     0.32,
+     0.62,
+     1.9
+    ],
+    [
+     0.5,
+     0.6,
+     1.45
+    ]
+   ],
+   "em": "S01:estrada-0.1",
+   "olho": [
+    0.6,
+    0.75
+   ]
+  },
+  "S02": {
+   "tipo": "passeio",
+   "obra": "E69-mestre",
+   "pontos": [
+    [
+     0.17,
+     0.36,
+     1.75
+    ],
+    [
+     0.49,
+     0.38,
+     1.6
+    ]
+   ],
+   "suave": true,
+   "olho": [
+    0.5,
+    0.31
+   ]
+  },
+  "S03": {
+   "tipo": "passeio",
+   "obra": "E69-assalto",
+   "pontos": [
+    [
+     0.53,
+     0.58,
+     2.0
+    ],
+    [
+     0.52,
+     0.55,
+     1.35
+    ]
+   ],
+   "olho": [
+    0.55,
+    0.6
+   ]
+  },
+  "S04": {
+   "tipo": "passeio",
+   "obra": "E69-sacerdote",
+   "pontos": [
+    [
+     0.95,
+     0.6,
+     2.0
+    ],
+    [
+     0.93,
+     0.65,
+     2.7
+    ]
+   ],
+   "olho": [
+    0.93,
+    0.68
+   ]
+  },
+  "S05": {
+   "tipo": "passeio",
+   "obra": "E69-passam",
+   "pontos": [
+    [
+     0.17,
+     0.29,
+     1.9
+    ],
+    [
+     0.18,
+     0.29,
+     2.3
+    ]
+   ],
+   "olho": [
+    0.15,
+    0.27
+   ]
+  },
+  "S06": {
+   "tipo": "passeio",
+   "obra": "E69-cavalo",
+   "pontos": [
+    [
+     0.6,
+     0.42,
+     1.05
+    ],
+    [
+     0.61,
+     0.21,
+     1.55
+    ]
+   ],
+   "olho": [
+    0.61,
+    0.22
+   ]
+  },
+  "S07": {
+   "tipo": "passeio",
+   "obra": "E69-compaixao",
+   "pontos": [
+    [
+     0.62,
+     0.52,
+     1.15
+    ],
+    [
+     0.65,
+     0.47,
+     1.9
+    ]
+   ],
+   "olho": [
+    0.66,
+    0.45
+   ]
+  },
+  "S08": {
+   "tipo": "passeio",
+   "obra": "E69-oleo",
+   "pontos": [
+    [
+     0.75,
+     0.35,
+     1.75
+    ],
+    [
+     0.77,
+     0.34,
+     1.45
+    ]
+   ],
+   "olho": [
+    0.72,
+    0.34
+   ]
+  },
+  "S08b": {
+   "tipo": "passeio",
+   "obra": "E69-faixa",
+   "pontos": [
+    [
+     0.45,
+     0.55,
+     1.9
+    ],
+    [
+     0.46,
+     0.55,
+     2.3
+    ]
+   ],
+   "em": "S08:enfaixou-0.35",
+   "olho": [
+    0.44,
+    0.52
+   ]
+  },
+  "S09": {
+   "tipo": "passeio",
+   "obra": "E69-animal",
+   "pontos": [
+    [
+     0.55,
+     0.55,
+     1.2
+    ],
+    [
+     0.55,
+     0.5,
+     1.8
+    ]
+   ],
+   "olho": [
+    0.56,
+    0.47
+   ]
+  },
+  "S09b": {
+   "tipo": "passeio",
+   "obra": "E69-hospedaria",
+   "pontos": [
+    [
+     0.45,
+     0.55,
+     1.0
+    ],
+    [
+     0.4,
+     0.42,
+     1.6
+    ]
+   ],
+   "em": "S09:hospedaria-0.35",
+   "olho": [
+    0.3,
+    0.3
+   ]
+  },
+  "S10": {
+   "tipo": "passeio",
+   "obra": "E69-paga",
+   "pontos": [
+    [
+     0.3,
+     0.42,
+     1.35
+    ],
+    [
+     0.24,
+     0.36,
+     1.8
+    ]
+   ],
+   "olho": [
+    0.25,
+    0.42
+   ]
+  },
+  "S11": {
+   "tipo": "passeio",
+   "obra": "E69-responde",
+   "pontos": [
+    [
+     0.36,
+     0.25,
+     1.5
+    ],
+    [
+     0.37,
+     0.26,
+     1.6
+    ],
+    [
+     0.72,
+     0.28,
+     1.6
+    ],
+    [
+     0.7,
+     0.28,
+     1.45
+    ]
+   ],
+   "suave": true,
+   "olho": [
+    0.72,
+    0.34
+   ]
+  },
+  "S12": {
+   "tipo": "passeio",
+   "obra": "E69-fim",
+   "pontos": [
+    [
+     0.45,
+     0.25,
+     1.65
+    ],
+    [
+     0.44,
+     0.3,
+     1.25
+    ]
+   ]
+  }
+ }
+}

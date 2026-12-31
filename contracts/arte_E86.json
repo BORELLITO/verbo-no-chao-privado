@@ -191,6 +191,110 @@
     0.97,
     0.95
    ]
+  },
+  "E86-daubigny10": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Fran%C3%A7ois_Daubigny_-_Landscape%2C_Evening_-_UMMA.jpg",
+   "titulo": "Anoitecer na margem",
+   "autor": "Charles-François Daubigny",
+   "lic": "Public domain",
+   "caixa": [
+    0.03,
+    0.03,
+    0.97,
+    0.96
+   ]
+  },
+  "E86-goyen4": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_van_Goyen_004b.jpg",
+   "titulo": "As dunas",
+   "autor": "Jan van Goyen",
+   "lic": "Public domain"
+  },
+  "E86-moran7": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Moran_-_Salvator_Rosa_Sketching_the_Banditti.jpg",
+   "titulo": "Rochedos junto ao riacho",
+   "autor": "Thomas Moran",
+   "lic": "Public domain"
+  },
+  "E86-inness11": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Inness_-_Landscape_with_a_Stream_%281885%29.jpg?width=3000",
+   "titulo": "O riacho no bosque",
+   "autor": "George Inness",
+   "lic": "Public domain"
+  },
+  "E86-achenbach12": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andreas_Achenbach_-_Trollh%C3%A4ttan-F%C3%A4lle.jpg",
+   "titulo": "As quedas de Trollhättan",
+   "autor": "Andreas Achenbach",
+   "lic": "Public domain"
+  },
+  "E86-goyen11": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_van_Goyen_017.jpg",
+   "titulo": "Rio congelado",
+   "autor": "Jan van Goyen",
+   "lic": "Public domain"
+  },
+  "E86-corot1": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Augustins_-_L%27Etoile_du_Berger_-_Camille_Corot_Ro60_1864.jpg?width=3000",
+   "titulo": "A estrela do pastor",
+   "autor": "Camille Corot",
+   "lic": "Public domain"
+  },
+  "E86-achenbach8": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andreas_Achenbach_003.jpg",
+   "titulo": "Pescadores no gelo",
+   "autor": "Andreas Achenbach",
+   "lic": "Public domain"
+  },
+  "E86-daubigny5": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles-Fran%C3%A7ois_Daubigny_-_Landschap.JPG",
+   "titulo": "O pomar",
+   "autor": "Charles-François Daubigny",
+   "lic": "Public domain"
+  },
+  "E86-hammershoi9": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammersh%C3%B8i_-_Interior_with_the_Artist%27s_Easel_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "O cavalete",
+   "autor": "Vilhelm Hammershøi",
+   "lic": "Public domain"
+  },
+  "E86-rousseau10": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Th%C3%A9odore_Rousseau_-_La_mare.jpg?width=3000",
+   "titulo": "A lagoa",
+   "autor": "Théodore Rousseau",
+   "lic": "Public domain"
+  },
+  "E86-corot7": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille_Corot_-_Landschaft_-_ca1860.jpeg?width=3000",
+   "titulo": "Clareira",
+   "autor": "Camille Corot",
+   "lic": "Public domain"
+  },
+  "E86-shishkin2": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pine_Forest_%28Ivan_Shishkin%29.jpg",
+   "titulo": "Pinheiros na estrada",
+   "autor": "Ivan Shishkin",
+   "lic": "Public domain"
+  },
+  "E86-inness4": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Inness_-_Landscape_%28c._1882-83%29_-_Brooklyn_Museum.jpg",
+   "titulo": "Pasto com gado",
+   "autor": "George Inness",
+   "lic": "Public domain"
   }
  },
  "cenas": {
@@ -223,6 +327,23 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E86-shishkin2",
+     "ponto": [
+      0.5,
+      0.5
+     ],
+     "estacao": "Z"
+    },
+    {
+     "e": "estampa",
+     "obra": "E86-daubigny10",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E86-ida",
@@ -318,6 +439,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E86-goyen4",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E86-ditados",
      "x": 30,
@@ -350,6 +479,14 @@
     "giro": 0.7
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E86-moran7",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "quebra",
      "cena": "S03",
@@ -399,6 +536,14 @@
     "giro": -1
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E86-inness11",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E86-cochilo",
@@ -458,6 +603,14 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E86-achenbach12",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E86-torre",
@@ -522,6 +675,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E86-goyen11",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E86-carga",
      "x": 410,
@@ -582,6 +743,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E86-corot1",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E86-ora",
      "x": 70,
@@ -629,6 +798,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E86-achenbach8",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E86-barco",
      "x": 30,
@@ -672,6 +849,23 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E86-inness4",
+     "ponto": [
+      0.5,
+      0.5
+     ],
+     "estacao": "J"
+    },
+    {
+     "e": "estampa",
+     "obra": "E86-daubigny5",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E86-campo",
@@ -727,6 +921,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E86-hammershoi9",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E86-cansada",
      "x": 70,
@@ -748,6 +950,14 @@
     "giro": 0.9
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E86-rousseau10",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E86-sesta",
@@ -782,6 +992,14 @@
     "giro": -0.7
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E86-corot7",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E86-maos",
@@ -832,5 +1050,6 @@
    0
   ],
   "modelo": "quebracabeca"
- }
+ },
+ "tela_cheia": 1
 }

@@ -231,6 +231,90 @@
     0.97,
     0.82
    ]
+  },
+  "E62-hammershoi5": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammersh%C3%B8i_Interior_with_a_Table%2C_Bookcase_and_Windsor_Chair_Strandgade_25.jpg?width=3000",
+   "titulo": "Estante e mesa",
+   "autor": "Vilhelm Hammershøi",
+   "lic": "CC0"
+  },
+  "E62-goyen10": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_van_Goyen_-_Peasants_and_horsemen_at_Inn_%281632%29.jpg?width=3000",
+   "titulo": "Viajantes na estalagem",
+   "autor": "Jan van Goyen",
+   "lic": "Public domain"
+  },
+  "E62-church1": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederic_Edwin_Church_-_Aurora_Borealis_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Aurora boreal",
+   "autor": "Frederic Edwin Church",
+   "lic": "Public domain"
+  },
+  "E62-aqueduto": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hubert_Robert_-_Aqueduct_in_Ruins.jpg",
+   "titulo": "Aqueduto em ruínas",
+   "autor": "Hubert Robert",
+   "lic": "Public domain"
+  },
+  "E62-shishkin3": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pine_Forest_02_%28Ivan_Shishkin%29.jpg?width=3000",
+   "titulo": "Estrada no pinhal",
+   "autor": "Ivan Shishkin",
+   "lic": "Public domain"
+  },
+  "E62-moran1": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Moran_-_Grand_Canyon_of_the_Yellowstone_-_Smithsonian.jpg?width=3000",
+   "titulo": "O grande cânion de Yellowstone",
+   "autor": "Thomas Moran",
+   "lic": "Public domain"
+  },
+  "E62-panini3": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Roman_Ruins_with_Figures_by_Giovanni_Paolo_Panini.jpg?width=3000",
+   "titulo": "Pirâmide entre ruínas",
+   "autor": "Giovanni Paolo Panini",
+   "lic": "Public domain"
+  },
+  "E62-tendas": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Frederick_Lewis_-_A_Frank_Encampment_in_the_Desert_of_Mount_Sinai._1842_-_The_Convent_of_St._Catherine_in_the_Distance_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Acampamento no deserto",
+   "autor": "John Frederick Lewis",
+   "lic": "Public domain"
+  },
+  "E62-achenbach4": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andreas_Achenbach_-_Die_M%C3%BChle.jpg",
+   "titulo": "A serraria",
+   "autor": "Andreas Achenbach",
+   "lic": "Public domain"
+  },
+  "E62-daubigny12": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles-Fran%C3%A7ois_Daubigny_-_The_Garden_Wall.jpg?width=3000",
+   "titulo": "O muro do jardim",
+   "autor": "Charles-François Daubigny",
+   "lic": "Public domain"
+  },
+  "E62-corot6": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste-Camille_Corot_-_Landscape_with_Bridge_-_Walters_37152.jpg",
+   "titulo": "A ponte",
+   "autor": "Camille Corot",
+   "lic": "Public domain"
+  },
+  "E62-levitan10": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/LevitanII_OsennPzh1880TVER.jpg",
+   "titulo": "Outono na alameda",
+   "autor": "Isaac Levitan",
+   "lic": "Public domain"
   }
  },
  "cenas": {
@@ -260,6 +344,14 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E62-hammershoi5",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E62-pena",
@@ -361,6 +453,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E62-goyen10",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E62-parou",
      "x": 90,
@@ -374,7 +474,7 @@
      "e": "tira",
      "id": "b2",
      "texto": "DITADO POPULAR",
-     "y": 990,
+     "y": 900,
      "fs": 80,
      "em": "S02:ditado-0.25",
      "rot": -1.3,
@@ -397,12 +497,20 @@
       "em": "S03:caminhos-0.5",
       "x": 540,
       "y": 800,
-      "z": 1.08,
+      "z": 1.02,
       "dur": 0.9
      }
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E62-church1",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "tira",
      "id": "r1",
@@ -484,6 +592,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E62-aqueduto",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E62-paulo",
      "x": 70,
@@ -497,7 +613,7 @@
      "e": "tira",
      "id": "d2",
      "texto": "LOUVOR",
-     "y": 945,
+     "y": 880,
      "fs": 132,
      "em": "S04:louvando-0.3",
      "rot": -1.4,
@@ -540,6 +656,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E62-shishkin3",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E62-estrada",
      "x": -130,
@@ -559,7 +683,7 @@
      "e": "tira",
      "id": "e2",
      "texto": "JUSTO E RETO",
-     "y": 985,
+     "y": 900,
      "fs": 94,
      "em": "S05:justo-0.2",
      "rot": 1.2,
@@ -586,6 +710,14 @@
     "giro": -0.8
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E62-moran1",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E62-venda",
@@ -654,6 +786,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E62-panini3",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E62-abraco",
      "x": 50,
@@ -667,7 +807,7 @@
      "e": "tira",
      "id": "g2",
      "texto": "VIROU BEM",
-     "y": 950,
+     "y": 880,
      "fs": 118,
      "em": "S07:bem-0.58",
      "rot": 1.4,
@@ -694,6 +834,14 @@
     "giro": 1.1
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E62-tendas",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E62-moedas",
@@ -736,7 +884,7 @@
      "e": "tira",
      "id": "h2",
      "texto": "CULPA DOS IRMÃOS",
-     "y": 995,
+     "y": 900,
      "fs": 72,
      "em": "S08:culpa-0.2",
      "rot": 1.2,
@@ -757,6 +905,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E62-achenbach4",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E62-gorro",
      "x": 110,
@@ -776,7 +932,7 @@
      "e": "tira",
      "id": "i1",
      "texto": "DESCULPA",
-     "y": 990,
+     "y": 900,
      "fs": 104,
      "em": "S09:desculpa-0.35",
      "rot": -1.5,
@@ -813,6 +969,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E62-daubigny12",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E62-dor",
      "x": 90,
@@ -834,6 +998,14 @@
     "giro": -1.1
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E62-corot6",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E62-leitura",
@@ -870,7 +1042,7 @@
      "e": "tira",
      "id": "k2",
      "texto": "CONFIAR",
-     "y": 950,
+     "y": 880,
      "fs": 124,
      "em": "S11:confiar-0.3",
      "rot": -1.3,
@@ -897,6 +1069,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E62-levitan10",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E62-folha",
      "x": 110,
@@ -917,7 +1097,7 @@
      "e": "tira",
      "id": "l1",
      "texto": "OS SEUS CAMINHOS",
-     "y": 978,
+     "y": 900,
      "em": "S12:vida-0.1",
      "rot": 1.2,
      "fs": 69,
@@ -935,5 +1115,6 @@
     }
    ]
   }
- }
+ },
+ "tela_cheia": 1
 }

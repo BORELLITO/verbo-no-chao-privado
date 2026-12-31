@@ -1,0 +1,163 @@
+{
+ "episodio": "E66",
+ "quadro": "FORA",
+ "ideia": "Começa na mesa cheia com a frase pela metade, atravessa o deserto com fome de verdade e termina no caminho, sem atalho.",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": "o pão grande na mesa e a frase pela metade"
+  },
+  "S02": {
+   "funcao": "pulso",
+   "porque": "a festa anda e as respostas fáceis são riscadas"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "Mateus completa a frase com o pulso parado"
+  },
+  "S04": {
+   "funcao": "recolhe",
+   "porque": "Jesus no deserto, quarenta dias com fome"
+  },
+  "S05": {
+   "funcao": "aperto",
+   "porque": "o tentador aperta: pedras em pães"
+  },
+  "S06": {
+   "funcao": "quieto",
+   "porque": "o rosto de Jesus com fome de verdade, quase silêncio"
+  },
+  "S07": {
+   "funcao": "firme",
+   "porque": "as palavras de Moisés são repetidas com firmeza"
+  },
+  "S08": {
+   "funcao": "calor",
+   "porque": "o maná cai e o povo é sustentado dia após dia"
+  },
+  "S09": {
+   "funcao": "descida",
+   "porque": "negar comida é riscado e cai"
+  },
+  "S10": {
+   "funcao": "abre",
+   "porque": "a virada: compaixão e pão para a multidão"
+  },
+  "S11": {
+   "funcao": "oracao",
+   "porque": "depender de Deus na falta, um instrumento só"
+  },
+  "S12": {
+   "funcao": "volta",
+   "porque": "a mesa do começo dá lugar ao caminho"
+  }
+ },
+ "final": "aberto",
+ "sorteio": {
+  "semente": 159648556,
+  "conjunto": "fagote",
+  "tom": "C",
+  "passo_s": 0.307,
+  "desenho": [
+   0,
+   0,
+   0,
+   2,
+   0,
+   0,
+   1,
+   2
+  ],
+  "motivo": [
+   4,
+   3,
+   2,
+   1
+  ],
+  "ritmo": [
+   0.5,
+   1,
+   1
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "i",
+    "iv"
+   ],
+   "S03": [
+    "i",
+    "iv",
+    "V"
+   ],
+   "S04": [
+    "iv",
+    "V"
+   ],
+   "S05": [
+    "i",
+    "bII",
+    "V"
+   ],
+   "S06": [
+    "iv"
+   ],
+   "S07": [
+    "i",
+    "iv"
+   ],
+   "S08": [
+    "III",
+    "VI"
+   ],
+   "S09": [
+    "i"
+   ],
+   "S10": [
+    "III",
+    "VII",
+    "IV"
+   ],
+   "S11": [
+    "VI",
+    "III"
+   ],
+   "S12": [
+    "i"
+   ]
+  },
+  "tambor": [
+   4,
+   6,
+   7,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1104,
+   1105
+  ],
+  "tira": [
+   2996,
+   2384,
+   2389
+  ],
+  "caneta": [
+   2376
+  ],
+  "ar": [
+   1490,
+   1461
+  ],
+  "sopro": [
+   1471,
+   2632
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "cdfc7f64074b2782"
+}

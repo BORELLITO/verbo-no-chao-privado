@@ -190,6 +190,96 @@
     0.94,
     0.98
    ]
+  },
+  "E87-koekkoek11": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barend_Cornelis_Koekkoek_-_Winterlandschap_-_1412_%28OK%29_-_Museum_Boijmans_Van_Beuningen.jpg",
+   "titulo": "Casas à beira do gelo",
+   "autor": "Barend Cornelis Koekkoek",
+   "lic": "Public domain"
+  },
+  "E87-ruisdael11": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob_van_Ruisdael_-_Landscape_with_a_Waterfall.jpg",
+   "titulo": "Queda d'água entre rochas",
+   "autor": "Jacob van Ruisdael",
+   "lic": "Public domain"
+  },
+  "E87-church8": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederic_Edwin_Church_-_South_American_Landscape_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Paisagem da América do Sul",
+   "autor": "Frederic Edwin Church",
+   "lic": "Public domain",
+   "caixa": [
+    0.04,
+    0.06,
+    0.95,
+    0.92
+   ]
+  },
+  "E87-ruisdael4": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob_van_Ruisdael_-_Mountain_landscape_by_a_river.jpg",
+   "titulo": "Montanha junto ao rio",
+   "autor": "Jacob van Ruisdael",
+   "lic": "Public domain"
+  },
+  "E87-corot3": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste-Camille_Corot_007.jpg",
+   "titulo": "Bosque com castelo ao fundo",
+   "autor": "Camille Corot",
+   "lic": "Public domain"
+  },
+  "E87-videiras": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark%C3%B3%2C_K%C3%A1roly_-_Landscape_at_Tivoli%2C_with_a_Scene_from_the_Grape_Harvest_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Tívoli na colheita das uvas",
+   "autor": "Károly Markó",
+   "lic": "Public domain"
+  },
+  "E87-achenbach10": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andreas_Achenbach_-_Landschaft_mit_Runenstein_-_14599_-_Bavarian_State_Painting_Collections.jpg",
+   "titulo": "A pedra antiga na colina",
+   "autor": "Andreas Achenbach",
+   "lic": "Public domain"
+  },
+  "E87-moran9": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Moran_-_Conway_Castle.jpg?width=3000",
+   "titulo": "O castelo de Conway",
+   "autor": "Thomas Moran",
+   "lic": "Public domain"
+  },
+  "E87-koekkoek8": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barend_Cornelis_Koekkoek_-_Italiaans_landschap.jpg",
+   "titulo": "Pastor na estrada italiana",
+   "autor": "Barend Cornelis Koekkoek",
+   "lic": "Public domain"
+  },
+  "E87-church5": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederic_Edwin_Church_-_Tropical_Landscape.jpg",
+   "titulo": "O rio tropical",
+   "autor": "Frederic Edwin Church",
+   "lic": "Public domain"
+  },
+  "E87-cole9": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Cole_-_Landscape_-_39.581_-_Detroit_Institute_of_Arts.jpg",
+   "titulo": "Campo dourado",
+   "autor": "Thomas Cole",
+   "lic": "Public domain"
+  },
+  "E87-daubigny4": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles-Fran%C3%A7ois_Daubigny-Paysage.jpg",
+   "titulo": "Margem do rio ao meio-dia",
+   "autor": "Charles-François Daubigny",
+   "lic": "Public domain"
   }
  },
  "cenas": {
@@ -222,6 +312,14 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E87-koekkoek11",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E87-fila",
@@ -288,6 +386,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E87-ruisdael11",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E87-roda",
      "x": 26,
@@ -334,6 +440,14 @@
     "foco": []
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E87-church8",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "tira",
      "id": "r1",
@@ -404,6 +518,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E87-ruisdael4",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E87-conta",
      "x": 110,
@@ -441,6 +563,14 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E87-corot3",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E87-chama",
@@ -496,6 +626,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E87-videiras",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E87-colheita",
      "x": 20,
@@ -529,6 +667,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E87-achenbach10",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E87-paga",
      "x": 40,
@@ -561,6 +707,14 @@
     "giro": 0.9
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E87-moran9",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E87-cansado",
@@ -629,6 +783,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E87-koekkoek8",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E87-dono",
      "x": 30,
@@ -671,6 +833,14 @@
     "giro": 0.9
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E87-church5",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E87-bondade",
@@ -724,6 +894,14 @@
     "giro": -0.8
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E87-cole9",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E87-uvas",
@@ -787,6 +965,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E87-daubigny4",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E87-alegria",
      "x": 70,
@@ -836,5 +1022,6 @@
    0
   ],
   "modelo": "dossie"
- }
+ },
+ "tela_cheia": 1
 }

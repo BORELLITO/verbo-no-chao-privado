@@ -223,6 +223,76 @@
     0.95,
     0.9
    ]
+  },
+  "E53-inness7": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Inness_-_Landscape_-_AL.15_-_Museum_of_Fine_Arts.jpg?width=3000",
+   "titulo": "Bosque ao entardecer",
+   "autor": "George Inness",
+   "lic": "Public domain"
+  },
+  "E53-panini4": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruins_-_a_fragment_by_Giovanni_Paolo_Panini.jpg?width=3000",
+   "titulo": "Muralha em ruínas",
+   "autor": "Giovanni Paolo Panini",
+   "lic": "Public domain"
+  },
+  "E53-saenredam6": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saenredam%2C_Pieter_Jansz._-_The_Interior_of_St._Bavo%2C_Haarlem_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "São Bavo, o transepto",
+   "autor": "Pieter Saenredam",
+   "lic": "Public domain"
+  },
+  "E53-church6": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mountain_Landscape_by_Frederic_Edwin_Church.jpg",
+   "titulo": "Montanha ao anoitecer",
+   "autor": "Frederic Edwin Church",
+   "lic": "Public domain"
+  },
+  "E53-witte8": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emanuel_de_Witte_-_Interior_of_a_Church_-_1907-G_-_Museum_of_Fine_Arts_Ghent_%28MSK%29.jpg?width=3000",
+   "titulo": "O sermão na igreja clara",
+   "autor": "Emanuel de Witte",
+   "lic": "Public domain"
+  },
+  "E53-koekkoek7": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barend_Cornelis_Koekkoek_-_Bosgezicht.jpg",
+   "titulo": "O grande carvalho",
+   "autor": "Barend Cornelis Koekkoek",
+   "lic": "Public domain"
+  },
+  "E53-shishkin11": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Forest_in_Mordvinovo_by_Ivan_Shishkin_%281891%29.jpg",
+   "titulo": "A mata de Mordvinovo",
+   "autor": "Ivan Shishkin",
+   "lic": "Public domain"
+  },
+  "E53-koekkoek6": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barend_Cornelis_Koekkoek_%281803-62%29_-_Morning_Landscape_-_RCIN_403681_-_Royal_Collection.jpg",
+   "titulo": "Manhã de vento nas colinas",
+   "autor": "Barend Cornelis Koekkoek",
+   "lic": "Public domain"
+  },
+  "E53-levitan6": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac_Levitan-Petite_gare-Mus%C3%A9e_Levitan.jpg?width=3000",
+   "titulo": "A pequena estação",
+   "autor": "Isaac Levitan",
+   "lic": "Public domain"
+  },
+  "E53-hammershoi12": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammersh%C3%B8i%2C_Interi%C3%B8r_fra_Strandgade_30%2C_1900.jpg",
+   "titulo": "Leitora ao lado da janela",
+   "autor": "Vilhelm Hammershøi",
+   "lic": "Public domain"
   }
  },
  "cenas": {
@@ -252,6 +322,14 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E53-inness7",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E53-dama",
@@ -390,6 +468,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E53-panini4",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E53-paulo",
      "x": 110,
@@ -412,7 +498,7 @@
      "e": "tira",
      "id": "b2",
      "texto": "TUDO SUPORTA",
-     "y": 975,
+     "y": 900,
      "fs": 92,
      "em": "S03:suporta-0.25",
      "rot": 1.3,
@@ -432,6 +518,14 @@
     "giro": 1.1
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E53-saenredam6",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E53-paulo2",
@@ -487,12 +581,20 @@
       "em": "S05:injustiça-0.4",
       "x": 540,
       "y": 760,
-      "z": 1.1,
+      "z": 1.02,
       "dur": 0.9
      }
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E53-church6",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "pagina",
      "cena": "S05",
@@ -545,6 +647,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E53-witte8",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E53-briga",
      "x": -120,
@@ -558,7 +668,7 @@
      "e": "tira",
      "id": "e2",
      "texto": "ORGULHO E BRIGAS",
-     "y": 990,
+     "y": 900,
      "fs": 70,
      "em": "S06:orgulho-0.15",
      "rot": -1.3,
@@ -579,6 +689,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E53-koekkoek7",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E53-peso",
      "x": 40,
@@ -592,7 +710,7 @@
      "e": "tira",
      "id": "f1",
      "texto": "NÃO DESISTIR",
-     "y": 985,
+     "y": 900,
      "fs": 98,
      "em": "S07:não-0.15",
      "rot": -1.4,
@@ -629,6 +747,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E53-shishkin11",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E53-calada",
      "x": 80,
@@ -650,6 +776,14 @@
     "giro": 1.1
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E53-koekkoek6",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E53-justica",
@@ -681,7 +815,7 @@
      "e": "tira",
      "id": "h2",
      "texto": "DO LADO DA VERDADE",
-     "y": 1000,
+     "y": 900,
      "fs": 64,
      "em": "S09:lado-0.2",
      "rot": -1.2,
@@ -708,6 +842,14 @@
     "giro": -0.7
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E53-levitan6",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E53-amparo",
@@ -767,6 +909,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E53-hammershoi12",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E53-amigas",
      "x": 60,
@@ -780,7 +930,7 @@
      "e": "tira",
      "id": "j2",
      "texto": "LIGUE 180",
-     "y": 945,
+     "y": 880,
      "fs": 134,
      "em": "S11:ligue-0.2",
      "rot": -1.4,
@@ -862,5 +1012,6 @@
     }
    ]
   }
- }
+ },
+ "tela_cheia": 1
 }

@@ -1,0 +1,166 @@
+{
+ "episodio": "E47",
+ "quadro": "FORA",
+ "ideia": "Começa com a montanha caindo e a dúvida de quem orou, desce até um grão de semente e termina em paz com Deus no comando.",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": "a montanha sai da mesa e sobra o velho que ora sem resposta"
+  },
+  "S02": {
+   "funcao": "recolhe",
+   "porque": "ouvir que a fé foi pouca dói: a música recolhe"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "Mateus é lido limpo, do grão até o impossível"
+  },
+  "S04": {
+   "funcao": "aperto",
+   "porque": "os discípulos falharam com o menino e a pergunta aperta"
+  },
+  "S05": {
+   "funcao": "quieto",
+   "porque": "um grão de mostarda, coisa pequena, quase silêncio"
+  },
+  "S06": {
+   "funcao": "firme",
+   "porque": "não é fé gigante, é fé posta em Deus"
+  },
+  "S07": {
+   "funcao": "pulso",
+   "porque": "diante da névoa a caminhada segue rumo ao impossível"
+  },
+  "S08": {
+   "funcao": "abre",
+   "porque": "a virada na tempestade: quem move é Deus"
+  },
+  "S09": {
+   "funcao": "calor",
+   "porque": "Paulo não teve a dor tirada, mas recebeu graça"
+  },
+  "S10": {
+   "funcao": "recolhe",
+   "porque": "a mãe com o filho doente: não culpe quem espera"
+  },
+  "S11": {
+   "funcao": "caminho",
+   "porque": "ore, procure ajuda, dê o próximo passo"
+  },
+  "S12": {
+   "funcao": "volta",
+   "porque": "a montanha do começo vira semente na mão do semeador"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 1995177108,
+  "conjunto": "madeira",
+  "tom": "G",
+  "passo_s": 0.318,
+  "desenho": [
+   0,
+   2,
+   1,
+   2,
+   0,
+   2,
+   3,
+   1
+  ],
+  "motivo": [
+   0,
+   -1,
+   0,
+   -1,
+   1
+  ],
+  "ritmo": [
+   1,
+   1,
+   2,
+   0.5
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "i",
+    "v"
+   ],
+   "S03": [
+    "i",
+    "VII",
+    "VI",
+    "V"
+   ],
+   "S04": [
+    "bII",
+    "V"
+   ],
+   "S05": [
+    "VI"
+   ],
+   "S06": [
+    "i",
+    "VI"
+   ],
+   "S07": [
+    "i"
+   ],
+   "S08": [
+    "III",
+    "VII",
+    "IV"
+   ],
+   "S09": [
+    "VI",
+    "III"
+   ],
+   "S10": [
+    "i",
+    "v"
+   ],
+   "S11": [
+    "VI",
+    "VII",
+    "III"
+   ],
+   "S12": [
+    "i"
+   ]
+  },
+  "tambor": [
+   1,
+   5,
+   7,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1105,
+   2383
+  ],
+  "tira": [
+   2380,
+   2389,
+   2386
+  ],
+  "caneta": [
+   2998
+  ],
+  "ar": [
+   2607,
+   1490
+  ],
+  "sopro": [
+   1471,
+   1468
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "d895120db968cb09"
+}

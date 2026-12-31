@@ -8,7 +8,7 @@
 
 | Montagem | Situação | Vídeos não postados |
 |---|---|---|
-| Dentro da pintura | na roda | 3 |
+| Dentro da pintura | na roda | 2 |
 | Galeria | na roda | 3 |
 | Teatro | na roda | 2 |
 | Retábulo | na roda | 3 |
@@ -18,7 +18,6 @@
 
 | Nº | Vídeo | Montagem | Estado |
 |---|---|---|---|
-| 5 | DAVI E GOLIAS | Dentro da pintura | pronto no acabamento novo |
 | 6 | A ARCA DE NOÉ | Mergulho | pronto no acabamento novo |
 | 7 | MOISÉS E O MAR | Galeria | pronto no acabamento novo |
 | 8 | DANIEL NA COVA DOS LEÕES | Profundidade | pronto no acabamento novo |
@@ -41,20 +40,20 @@
 |---|---|---|
 | Cena a cena | na roda | 3 |
 | Caminhada | na roda | 3 |
-| Uma pintura só | na roda | 1 |
+| Uma pintura só | na roda | 0 |
 | A porta | na roda | 4 |
 | Vitral | na roda | 3 |
-| De costas | na roda | 2 |
+| De costas | na roda | 3 |
 
 | Nº | Vídeo | Montagem | Estado |
 |---|---|---|---|
 | 20 | O SENHOR É O MEU PASTOR | A porta | pronto no acabamento novo |
 | 21 | SE DEUS É POR NÓS | Caminhada | pronto no acabamento novo |
 | 22 | NÃO SE PREOCUPE COM O AMANHÃ | De costas | pronto no acabamento novo |
-| 23 | DARÁ ORDEM AOS SEUS ANJOS | Cena a cena | na fila para refazer |
+| 23 | DARÁ ORDEM AOS SEUS ANJOS | Cena a cena | pronto no acabamento novo |
 | 24 | O SENHOR É A MINHA LUZ | Vitral | na fila para refazer |
-| 25 | CONFIA NO SENHOR | Uma pintura só | na fila para refazer |
-| 26 | BEM-AVENTURADOS OS QUE CHORAM | Caminhada | na fila para refazer |
+| 25 | CONFIA NO SENHOR | Caminhada | na fila para refazer |
+| 26 | BEM-AVENTURADOS OS QUE CHORAM | De costas | na fila para refazer |
 | 27 | DEUS AMOU O MUNDO | A porta | na fila para refazer |
 | 28 | NADA NOS SEPARARÁ DO AMOR DE DEUS | Cena a cena | na fila para refazer |
 | 29 | A MINHA GRAÇA TE BASTA | Vitral | na fila para refazer |

@@ -33,39 +33,39 @@
  "tentativas": 0,
  "avisos_previa": 0,
  "modo": "completo",
- "run_id": "52823264139",
+ "run_id": "52950101761",
  "pedido": "h16-3",
  "impressao": {
   "roteiro": "d657c4c709ef29d97481ba07b5df313c8873054d1a880eb7a7db94ae379952d3",
   "voz": "2014997fac9f669fa92c7b8ecdc5e493152b0e260b5a6e831a3d42cacafce819",
-  "plano": "c737d3807174248b2effff322d33fd70d08efb072f5fd7a7bdb44ded2121c702",
+  "plano": "1de2074d28bd4bc61e8e770247eda895bb3189a4b5c2837a32f57f25e0a68cd2",
   "capa": "7af81ec08c6d5624c07c763a5b6e63f1cf03e6748bcba422054871aed24df959"
  },
  "versoes": {
-  "nucleo": 13,
-  "historias_pintura": 17,
+  "nucleo": 14,
+  "historias_pintura": 20,
   "commit": ""
  },
  "etapas": {
   "previa": {
    "ok": true,
-   "run": "52823264139",
-   "quando": "2026-12-30T20:20Z"
+   "run": "52950101761",
+   "quando": "2026-12-31T12:22Z"
   },
   "montagem": {
    "ok": true,
-   "run": "52823264139",
-   "quando": "2026-12-30T20:20Z"
+   "run": "52950101761",
+   "quando": "2026-12-31T12:22Z"
   },
   "conferencia": {
    "ok": true,
-   "run": "52823264139",
-   "quando": "2026-12-30T20:20Z"
+   "run": "52950101761",
+   "quando": "2026-12-31T12:22Z"
   }
  },
- "quando": "2026-12-30T20:20Z",
+ "quando": "2026-12-31T12:22Z",
  "dono_aprovou": true,
- "drive": "pedido",
+ "drive": null,
  "historico": [
   {
    "estado": "PRONTO_PARA_ASSISTIR",
@@ -88,7 +88,15 @@
    "motivos": [
     "versao anterior; trocada pela refeita com ok do dono (aprovado, 30/12 17:19). Volta: vnc/hdb16-70bc6a22af, vnc/hdb16-capa-7712a33026, plano em prototipos/melhoria_estoque/originais/"
    ]
+  },
+  {
+   "estado": "PRONTO_PARA_ASSISTIR",
+   "run_id": "52823264139",
+   "quando": "2026-12-30T20:20Z",
+   "motivos": [
+    "versao anterior; trocada pela refeita com ok do dono (31/12/2026 09:17: \"APROVADO, TODOS!\"). Volta: vnc/hdb16-a747f2e161, vnc/hdb16-capa-eb30dca024, plano em prototipos/melhoria_estoque/originais/"
+   ]
   }
  ],
- "aprovacao": "dono, aprovado, 30/12 17:19"
+ "aprovacao": "dono, 31/12/2026 09:17: \"APROVADO, TODOS!\""
 }

@@ -21,90 +21,19 @@
   "ajuste": {
    "titulo": "DANIEL",
    "corpo": 235,
-   "frente": {
-    "desfoque": 26,
-    "cheio": true,
-    "perto": [
-     [
-      0.3,
-      0.3
-     ],
-     [
-      0.33,
-      0.21
-     ],
-     [
-      0.42,
-      0.15
-     ],
-     [
-      0.55,
-      0.115
-     ],
-     [
-      0.7,
-      0.12
-     ],
-     [
-      0.84,
-      0.19
-     ],
-     [
-      0.95,
-      0.32
-     ],
-     [
-      1,
-      0.45
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      0.36,
-      1
-     ],
-     [
-      0.35,
-      0.86
-     ],
-     [
-      0.24,
-      0.73
-     ],
-     [
-      0.2,
-      0.68
-     ],
-     [
-      0.15,
-      0.6
-     ],
-     [
-      0.145,
-      0.55
-     ],
-     [
-      0.2,
-      0.47
-     ],
-     [
-      0.26,
-      0.38
-     ]
-    ],
-    "ancora": [
+   "frente": null,
+   "pontos": [
+    [
+     0.5,
      0.45,
-     0.45
+     1.0
     ],
-    "x0": 620,
-    "x1": 625,
-    "y0": 928,
-    "y1": 928,
-    "z0": 0.8,
-    "z1": 0.84
-   }
+    [
+     0.5,
+     0.45,
+     1.03
+    ]
+   ]
   }
  },
  "obras": {
@@ -166,7 +95,13 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Harmensz._van_Rijn_(Dutch_-_Daniel_and_Cyrus_before_the_Idol_Bel_-_Google_Art_Project.jpg?width=3000",
    "titulo": "Daniel e o rei",
    "autor": "Rembrandt van Rijn",
-   "lic": "Public domain"
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0.0,
+    1,
+    0.756
+   ]
   },
   "E46-cova": {
    "fonte": "Wikimedia Commons",
@@ -225,7 +160,13 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Briton_Riviere_-_Daniel's_Answer_to_the_King_(Manchester_Art_Gallery).jpg?width=3000",
    "titulo": "A resposta de Daniel ao rei",
    "autor": "Briton Rivière",
-   "lic": "Public domain"
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.87
+   ]
   },
   "E46-retrato": {
    "fonte": "Wikimedia Commons",
@@ -265,7 +206,13 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Washington_Allston_-_Belshazzar%27s_Feast_-_55.515_-_Detroit_Institute_of_Arts.jpg",
    "titulo": "O banquete de Belsazar",
    "autor": "Washington Allston",
-   "lic": "Public domain"
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.88
+   ]
   },
   "E46-salao": {
    "fonte": "commons",
@@ -870,12 +817,12 @@
    "pontos": [
     [
      0.45,
-     0.45,
+     0.5114,
      1.4
     ],
     [
      0.5,
-     0.5,
+     0.5682,
      1.0
     ]
    ],
@@ -942,12 +889,12 @@
    "pontos": [
     [
      0.42,
-     0.38,
+     0.5026,
      1.35
     ],
     [
      0.42,
-     0.37,
+     0.4894,
      1.7
     ]
    ]
@@ -990,13 +937,13 @@
    "pontos": [
     [
      0.62,
-     0.5,
+     0.5747,
      1.35
     ],
     [
      0.26,
-     0.31,
-     1.95
+     0.325,
+     1.85
     ]
    ]
   },
@@ -1096,5 +1043,6 @@
    ]
   }
  },
- "montagem": "profundidade"
+ "montagem": "profundidade",
+ "tela_cheia": 1
 }

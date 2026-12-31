@@ -240,6 +240,89 @@
     0.82,
     0.62
    ]
+  },
+  "E60-goyen8": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_van_Goyen_006.jpg?width=3000",
+   "titulo": "Dois carvalhos",
+   "autor": "Jan van Goyen",
+   "lic": "Public domain"
+  },
+  "E60-achenbach5": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Achenbach%2C_Andreas_-_Westf%C3%A4lische_Wasserm%C3%BChle.jpg",
+   "titulo": "Moinho de água na Vestefália",
+   "autor": "Andreas Achenbach",
+   "lic": "Public domain"
+  },
+  "E60-oliveiras": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Olive_Trees_MET_DT1946.jpg?width=3000",
+   "titulo": "Oliveiras",
+   "autor": "Vincent van Gogh",
+   "lic": "CC0"
+  },
+  "E60-saenredam7": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter_Jansz._Saenredam_-_Interior_of_the_Buurkerk%2C_Utrecht_-_Google_Art_Project.jpg",
+   "titulo": "A igreja azulada",
+   "autor": "Pieter Saenredam",
+   "lic": "Public domain"
+  },
+  "E60-luafloresta": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Le_Roux_-_A_moonlit_night_in_the_forest.jpg?width=3000",
+   "titulo": "Noite de lua na floresta",
+   "autor": "Charles Le Roux",
+   "lic": "Public domain"
+  },
+  "E60-luafloresta2": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Julius_von_Klever_-_A_moonlit_night_in_the_forest.jpg?width=3000",
+   "titulo": "Noite de luar na floresta",
+   "autor": "Julius von Klever",
+   "lic": "Public domain"
+  },
+  "E60-koekkoek9": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barend_cornelis_koekkoek_a_winter_landscape_with_figures_near_a_villag044558%29.jpg?width=3000",
+   "titulo": "Castelo no inverno",
+   "autor": "Barend Cornelis Koekkoek",
+   "lic": "Public domain",
+   "caixa": [
+    0.04,
+    0.05,
+    0.96,
+    0.95
+   ]
+  },
+  "E60-rousseau2": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Th%C3%A9odore_Rousseau_-_Landscape_-_1894.1065_-_Art_Institute_of_Chicago.jpg",
+   "titulo": "Árvores contra o céu",
+   "autor": "Théodore Rousseau",
+   "lic": "Public domain"
+  },
+  "E60-achenbach6": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andreas_Achenbach_-_Clearing_Up%E2%80%94Coast_of_Sicily_-_Walters_37116.jpg",
+   "titulo": "O tempo abre na Sicília",
+   "autor": "Andreas Achenbach",
+   "lic": "Public domain"
+  },
+  "E60-levitan3": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac_Levitan-Paysage_de_Crim%C3%A9e-Mus%C3%A9e_Levitan.jpg?width=3000",
+   "titulo": "Praia da Crimeia",
+   "autor": "Isaac Levitan",
+   "lic": "Public domain"
+  },
+  "E60-ruisdael8": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Landscape_with_a_Windmill%2C_oil_on_wood_painting_by_Jacob_van_Ruisdael%2C_1646.JPG",
+   "titulo": "O moinho ao entardecer",
+   "autor": "Jacob van Ruisdael",
+   "lic": "CC0"
   }
  },
  "cenas": {
@@ -269,6 +352,14 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E60-goyen8",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E60-pedro",
@@ -374,6 +465,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E60-achenbach5",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "recorte",
      "obra": "E60-riso",
      "x": 190,
@@ -387,7 +486,7 @@
      "e": "tira",
      "id": "b1",
      "texto": "DESCULPA",
-     "y": 950,
+     "y": 880,
      "fs": 122,
      "em": "S02:desculpa-0.35",
      "rot": -1.5,
@@ -409,12 +508,20 @@
       "em": "S03:orai-0.2",
       "x": 540,
       "y": 790,
-      "z": 1.08,
+      "z": 1.02,
       "dur": 0.9
      }
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E60-oliveiras",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "tira",
      "id": "r1",
@@ -477,6 +584,14 @@
     "giro": -1.1
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E60-saenredam7",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E60-ora",
@@ -546,6 +661,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E60-luafloresta",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E60-jesus",
      "x": 50,
@@ -559,7 +682,7 @@
      "e": "tira",
      "id": "e2",
      "texto": "TRISTE",
-     "y": 940,
+     "y": 790,
      "fs": 132,
      "em": "S05:triste-0.55",
      "rot": 1.4,
@@ -578,6 +701,14 @@
     "giro": -0.8
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E60-luafloresta2",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E60-sono",
@@ -629,6 +760,14 @@
     "giro": 0.9
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E60-koekkoek9",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E60-negou",
@@ -682,6 +821,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E60-rousseau2",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E60-aviso",
      "x": 430,
@@ -723,7 +870,7 @@
      "e": "tira",
      "id": "h2",
      "texto": "AVISOU ANTES",
-     "y": 985,
+     "y": 900,
      "fs": 96,
      "em": "S08:avisou-0.2",
      "rot": -1.2,
@@ -760,6 +907,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E60-achenbach6",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E60-ajuda",
      "x": -120,
@@ -773,7 +928,7 @@
      "e": "tira",
      "id": "i2",
      "texto": "PEDIR AJUDA",
-     "y": 985,
+     "y": 900,
      "fs": 94,
      "em": "S09:pedir-0.2",
      "rot": 1.2,
@@ -801,6 +956,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E60-levitan3",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E60-choro",
      "x": 70,
@@ -825,7 +988,7 @@
      "e": "tira",
      "id": "j1",
      "texto": "RECOMEÇAR",
-     "y": 985,
+     "y": 900,
      "fs": 98,
      "em": "S10:recomeçar-0.3",
      "rot": 1.3,
@@ -861,6 +1024,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E60-ruisdael8",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E60-cochilo",
      "x": 40,
@@ -874,7 +1045,7 @@
      "e": "tira",
      "id": "k2",
      "texto": "ORE ANTES",
-     "y": 945,
+     "y": 880,
      "fs": 116,
      "em": "S11:ore-0.25",
      "rot": -1.4,
@@ -950,5 +1121,6 @@
     }
    ]
   }
- }
+ },
+ "tela_cheia": 1
 }

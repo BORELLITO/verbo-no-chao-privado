@@ -1,0 +1,162 @@
+{
+ "episodio": "E72",
+ "quadro": "HDB",
+ "ideia": "Sai do medo de uma mãe que esconde o filho e chega ao colo que o devolve para ela.",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": "uma mãe põe o filho no rio para salvar a vida dele"
+  },
+  "S02": {
+   "funcao": "firme",
+   "porque": "o faraó tem medo e manda no Egito inteiro"
+  },
+  "S03": {
+   "funcao": "aperto",
+   "porque": "a ordem contra os meninos hebreus"
+  },
+  "S04": {
+   "funcao": "quieto",
+   "porque": "três meses escondido, sem fazer barulho"
+  },
+  "S05": {
+   "funcao": "pulso",
+   "porque": "o cesto vedado às pressas"
+  },
+  "S06": {
+   "funcao": "descida",
+   "porque": "ela deixa o menino e vai embora"
+  },
+  "S07": {
+   "funcao": "quieto",
+   "porque": "a irmã vigia de longe"
+  },
+  "S08": {
+   "funcao": "caminho",
+   "porque": "a filha do faraó desce ao rio"
+  },
+  "S09": {
+   "funcao": "abre",
+   "porque": "ele chora e ela tem compaixão: tudo muda"
+  },
+  "S10": {
+   "funcao": "calor",
+   "porque": "a própria mãe é chamada para criar o menino"
+  },
+  "S11": {
+   "funcao": "vitoria",
+   "porque": "ele recebe o nome de Moisés"
+  },
+  "S12": {
+   "funcao": "volta",
+   "porque": "o tema do rio volta em paz"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 566133300,
+  "conjunto": "casa",
+  "tom": "B",
+  "passo_s": 0.296,
+  "desenho": [
+   0,
+   1,
+   2,
+   1,
+   3,
+   1,
+   2,
+   1
+  ],
+  "motivo": [
+   2,
+   3,
+   4,
+   3,
+   5
+  ],
+  "ritmo": [
+   2,
+   2,
+   2
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "i",
+    "iv"
+   ],
+   "S03": [
+    "iv",
+    "V"
+   ],
+   "S04": [
+    "i"
+   ],
+   "S05": [
+    "i",
+    "iv"
+   ],
+   "S06": [
+    "i"
+   ],
+   "S07": [
+    "VI"
+   ],
+   "S08": [
+    "iv",
+    "VII"
+   ],
+   "S09": [
+    "III",
+    "VII",
+    "IV"
+   ],
+   "S10": [
+    "VI",
+    "III"
+   ],
+   "S11": [
+    "VI",
+    "VII",
+    "i"
+   ],
+   "S12": [
+    "i"
+   ]
+  },
+  "tambor": [
+   2,
+   4,
+   7,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1530,
+   1104
+  ],
+  "tira": [
+   2389,
+   2996,
+   2380
+  ],
+  "caneta": [
+   2376
+  ],
+  "ar": [
+   2607,
+   1461
+  ],
+  "sopro": [
+   2632,
+   1468
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "e3a6bf8e175e994d"
+}

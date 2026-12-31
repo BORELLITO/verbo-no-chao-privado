@@ -42,39 +42,39 @@
  "tentativas": 0,
  "avisos_previa": 0,
  "modo": "completo",
- "run_id": "52581983395",
+ "run_id": "52945465638",
  "pedido": "e63-2",
  "impressao": {
   "roteiro": "48239fa9396e15dd0e2cb94b3e913553243170eedcb49751bbc974800cd1ca5b",
   "voz": "c6c002b4ccbbeb452b6259a6d9caedc1dd4cff28d317e052dde38a700adc640d",
-  "plano": "62923da46153eba1e3bd8d7e0788df039d3c59324cdcec5ae97d24187791d04d",
+  "plano": "df9189af3eb34ae8794a429e79a5087f60d50602dcdff75bd9edb2385b2f0a9c",
   "capa": "8afd3449987ea045d767821d682c9a29f5a6ad0b1b06de36cfbe79a289a5a5dd"
  },
  "versoes": {
-  "nucleo": 13,
-  "fora_mesa": 11,
-  "commit": "52581983395"
+  "nucleo": 14,
+  "fora_mesa": 20,
+  "commit": ""
  },
  "etapas": {
   "previa": {
    "ok": true,
-   "run": "52581983395",
-   "quando": "2026-12-29T18:50Z"
+   "run": "52945465638",
+   "quando": "2026-12-31T12:22Z"
   },
   "montagem": {
    "ok": true,
-   "run": "52581983395",
-   "quando": "2026-12-29T18:50Z"
+   "run": "52945465638",
+   "quando": "2026-12-31T12:22Z"
   },
   "conferencia": {
    "ok": true,
-   "run": "52581983395",
-   "quando": "2026-12-29T18:50Z"
+   "run": "52945465638",
+   "quando": "2026-12-31T12:22Z"
   }
  },
- "quando": "2026-12-29T18:50Z",
+ "quando": "2026-12-31T12:22Z",
  "dono_aprovou": true,
- "drive": "pedido",
+ "drive": null,
  "historico": [
   {
    "estado": "PRONTO_PARA_ASSISTIR",
@@ -91,6 +91,15 @@
    "motivos": [
     "so a capa trocada (APROVADO (30/12 11:18)). Volta: vnc/fora29-capa-8a448826e2"
    ]
+  },
+  {
+   "estado": "PRONTO_PARA_ASSISTIR",
+   "run_id": "52581983395",
+   "quando": "2026-12-29T18:50Z",
+   "motivos": [
+    "versao anterior; trocada pela refeita com ok do dono (31/12/2026 09:17: \"APROVADO, TODOS!\"). Volta: vnc/fora29-8838e3f95b, vnc/fora29-capa-911c8730c6, plano em prototipos/melhoria_estoque/originais/"
+   ]
   }
- ]
+ ],
+ "aprovacao": "dono, 31/12/2026 09:17: \"APROVADO, TODOS!\""
 }

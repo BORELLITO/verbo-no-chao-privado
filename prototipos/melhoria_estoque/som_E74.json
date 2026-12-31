@@ -1,0 +1,169 @@
+{
+ "episodio": "E74",
+ "quadro": "DORES",
+ "ideia": "A música começa sozinha e baixa, como a água subindo; só se abre quando Deus diz 'eu serei contigo' e termina acompanhada, serena, sem prometer que o problema acabou.",
+ "cenas": {
+  "S01": {
+   "funcao": "recolhe",
+   "porque": "a água sobe por dentro: um instrumento só, em tom menor, sem susto"
+  },
+  "S02": {
+   "funcao": "quieto",
+   "porque": "conta, doença, briga: quase silêncio, a pessoa parada com o peso"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "o versículo é lido limpo, com cordas longas e sem pulso"
+  },
+  "S04": {
+   "funcao": "calor",
+   "porque": "Deus fala com um povo longe de casa: entra calor"
+  },
+  "S05": {
+   "funcao": "recolhe",
+   "porque": "a palavra 'quando' pesa: a música se recolhe para a pessoa perceber"
+  },
+  "S06": {
+   "funcao": "abre",
+   "porque": "a virada: 'eu serei contigo'; a harmonia se abre"
+  },
+  "S07": {
+   "funcao": "pulso",
+   "porque": "o caminho no mar: a história anda, arpejo como água passando"
+  },
+  "S08": {
+   "funcao": "calor",
+   "porque": "Jesus promete estar todos os dias: presença, acolhimento"
+  },
+  "S09": {
+   "funcao": "quieto",
+   "porque": "não precisa resolver tudo: espaço para respirar"
+  },
+  "S10": {
+   "funcao": "oracao",
+   "porque": "oração curta, um instrumento falando com Deus"
+  },
+  "S11": {
+   "funcao": "recolhe",
+   "porque": "cuidado com quem carrega demais: a música baixa e acompanha"
+  },
+  "S12": {
+   "funcao": "caminho",
+   "porque": "a água demora, mas há companhia: esperança calma, sem euforia"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 1287912574,
+  "conjunto": "harpa",
+  "tom": "D",
+  "passo_s": 0.467,
+  "desenho": [
+   0,
+   3,
+   2,
+   4
+  ],
+  "motivo": [
+   4,
+   3,
+   4,
+   5,
+   3
+  ],
+  "ritmo": [
+   2,
+   1,
+   1.5
+  ],
+  "harmonia": {
+   "S01": [
+    "i",
+    "v"
+   ],
+   "S02": [
+    "VI"
+   ],
+   "S03": [
+    "VI",
+    "III",
+    "VII"
+   ],
+   "S04": [
+    "III",
+    "VI"
+   ],
+   "S05": [
+    "i",
+    "v"
+   ],
+   "S06": [
+    "III",
+    "VII",
+    "IV"
+   ],
+   "S07": [
+    "i",
+    "VI"
+   ],
+   "S08": [
+    "III",
+    "VII"
+   ],
+   "S09": [
+    "iv",
+    "i"
+   ],
+   "S10": [
+    "iv",
+    "III"
+   ],
+   "S11": [
+    "VI",
+    "iv"
+   ],
+   "S12": [
+    "VI",
+    "VII",
+    "III"
+   ]
+  },
+  "tambor": [
+   4,
+   5,
+   7,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   2383,
+   1105
+  ],
+  "tira": [
+   2384,
+   2380,
+   2386
+  ],
+  "caneta": [
+   2998
+  ],
+  "ar": [
+   1474,
+   1490
+  ],
+  "sopro": [
+   2604,
+   1471
+  ]
+ },
+ "extras": [],
+ "ambientes": [
+  {
+   "id": 1189,
+   "de": "S01",
+   "nivel": -41
+  }
+ ],
+ "assinatura": "bb7510af4b449b6c"
+}

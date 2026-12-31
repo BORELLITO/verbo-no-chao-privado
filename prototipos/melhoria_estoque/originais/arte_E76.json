@@ -1,0 +1,792 @@
+{
+ "episode": "E76",
+ "motor": "historias_pintura",
+ "quadro": "HISTÓRIAS DA BÍBLIA",
+ "montagem": "mergulho",
+ "passagem": "Rute 1-4",
+ "passagem_em": "S02:Belém",
+ "variacao": {
+  "objeto_simbolo": "as mãos: vazias no luto, dadas na promessa, cheias de espigas e, no fim, com o menino no colo",
+  "abertura": "Noemi, já velha, com o nome aceso atrás; em os dois filhos a câmera mergulha no rosto dela e sai no luto da viúva",
+  "transicao": "mergulho: a câmera entra no olho ou no cabelo de quem vai falar e sai dentro da cena seguinte",
+  "virada": "a promessa de Rute: a câmera sai do rosto de Noemi e atravessa até o rosto de quem ficou"
+ },
+ "capa": {
+  "top": "E76-noemi"
+ },
+ "capa_motor": {
+  "linhas": [
+   "e Rute"
+  ],
+  "ajuste": {
+   "frente": {
+    "sombra": 0.5,
+    "perto": [
+     [
+      0.163,
+      0.36
+     ],
+     [
+      0.172,
+      0.285
+     ],
+     [
+      0.191,
+      0.282
+     ],
+     [
+      0.21,
+      0.313
+     ],
+     [
+      0.226,
+      0.352
+     ],
+     [
+      0.237,
+      0.403
+     ],
+     [
+      0.243,
+      0.407
+     ],
+     [
+      0.259,
+      0.373
+     ],
+     [
+      0.286,
+      0.352
+     ],
+     [
+      0.319,
+      0.328
+     ],
+     [
+      0.34,
+      0.283
+     ],
+     [
+      0.369,
+      0.239
+     ],
+     [
+      0.41,
+      0.205
+     ],
+     [
+      0.459,
+      0.196
+     ],
+     [
+      0.501,
+      0.21
+     ],
+     [
+      0.538,
+      0.247
+     ],
+     [
+      0.55,
+      0.292
+     ],
+     [
+      0.545,
+      0.343
+     ],
+     [
+      0.534,
+      0.394
+     ],
+     [
+      0.524,
+      0.454
+     ],
+     [
+      0.519,
+      0.522
+     ],
+     [
+      0.534,
+      0.573
+     ],
+     [
+      0.569,
+      0.586
+     ],
+     [
+      0.603,
+      0.599
+     ],
+     [
+      0.603,
+      0.659
+     ],
+     [
+      0.576,
+      0.701
+     ],
+     [
+      0.624,
+      0.812
+     ],
+     [
+      0.666,
+      0.915
+     ],
+     [
+      0.667,
+      1.0
+     ],
+     [
+      0.121,
+      1.0
+     ],
+     [
+      0.122,
+      0.829
+     ],
+     [
+      0.148,
+      0.744
+     ],
+     [
+      0.21,
+      0.629
+     ],
+     [
+      0.169,
+      0.573
+     ],
+     [
+      0.169,
+      0.488
+     ],
+     [
+      0.181,
+      0.428
+     ]
+    ],
+    "ancora": [
+     0.479,
+     0.309
+    ],
+    "desfoque": 14,
+    "x0": 540,
+    "x1": 540,
+    "y0": 900,
+    "y1": 900,
+    "z0": 0.85,
+    "z1": 0.85
+   }
+  }
+ },
+ "obras": {
+  "E76-noemi": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Victors_Ruth_swearing_her_allegiance_to_Naomi.jpg?width=3000",
+   "titulo": "Rute jura lealdade a Noemi",
+   "autor": "Jan Victors",
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  "E76-viuva": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Horowitz_-_Portret_Jadwigi_z_Zamoyskich_Sapie%C5%BCyny_1882.jpg?width=3000",
+   "titulo": "Retrato de Jadwiga Sapieha, viúva (1882)",
+   "autor": "Leopold Horovitz",
+   "lic": "Public domain",
+   "caixa": [
+    0.0259,
+    0.0212,
+    0.9715,
+    0.7148
+   ],
+   "luz": [
+    0.72,
+    0.02,
+    0.85
+   ]
+  },
+  "E76-viagem": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Travellers_in_the_Roman_Campagna_%281870%29%2C_by_Theodor_Christoph_Sch%C3%BCz.jpg?width=3000",
+   "titulo": "Viajantes na campanha romana (1870)",
+   "autor": "Theodor Christoph Schüz",
+   "lic": "Public domain",
+   "caixa": [
+    0.0262,
+    0.1077,
+    0.9786,
+    0.7519
+   ]
+  },
+  "E76-tres": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Nelson_O%27Neil_%281817-80%29_-_Naomi_with_her_Daughters-in-Law_-_RCIN_403650_-_Royal_Collection.jpg?width=3000",
+   "titulo": "Noemi com as noras",
+   "autor": "Henry Nelson O'Neil",
+   "lic": "Public domain",
+   "caixa": [
+    0.0294,
+    0.0077,
+    0.9733,
+    0.8385
+   ]
+  },
+  "E76-volta": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_Baptist_Weenix_Ruth_und_Naomi.jpg?width=3000",
+   "titulo": "Rute e Noemi",
+   "autor": "Jan Baptist Weenix",
+   "lic": "Public domain",
+   "caixa": [
+    0.025,
+    0.0326,
+    0.8479,
+    0.7716
+   ]
+  },
+  "E76-adeus": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob_Symonsz_Pynas_Ruth_beschliesst_mit_Naomi_nach_Bethlehem_zu_ziehen.jpg?width=3000",
+   "titulo": "Rute decide ir com Noemi para Belém",
+   "autor": "Jacob Pynas",
+   "lic": "Public domain",
+   "caixa": [
+    0.0125,
+    0.3527,
+    0.8154,
+    0.913
+   ]
+  },
+  "E76-promessa": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruth_et_No%C3%A9mi_-_Ary_Scheffer_-_Mus%C3%A9e_du_Louvre_Peintures_RF_2013_4.jpg?width=3000",
+   "titulo": "Rute e Noemi",
+   "autor": "Ary Scheffer",
+   "lic": "Public domain",
+   "caixa": [
+    0.0234,
+    0.1448,
+    0.9792,
+    0.971
+   ],
+   "luz": [
+    0.85,
+    0.01,
+    0.9
+   ]
+  },
+  "E76-mara": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ercole_de%27_Roberti_-_Head_of_a_Mourning_Woman_-_Walters_371707.jpg?width=3000",
+   "titulo": "Cabeça de mulher em luto",
+   "autor": "Attributed to Ercole de' Roberti",
+   "lic": "Public domain",
+   "caixa": [
+    0.0529,
+    0.0734,
+    0.9471,
+    0.8456
+   ]
+  },
+  "E76-espigas": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Julius_Schnorr_von_Carolsfeld-_Ruth_im_Feld_des_Boaz.jpg?width=3000",
+   "titulo": "Rute no campo de Boaz",
+   "autor": "Julius Schnorr von Carolsfeld",
+   "lic": "Public domain",
+   "caixa": [
+    0.4186,
+    0.017,
+    0.9911,
+    0.7707
+   ]
+  },
+  "E76-boaz": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eduard_Carl_Friedrich_Holbein_-_Ruth_and_Boaz%2C_1830.jpg?width=3000",
+   "titulo": "Rute e Boaz (1830)",
+   "autor": "Eduard Holbein (German, 1807-1875)",
+   "lic": "Public domain",
+   "caixa": [
+    0.2688,
+    0.0523,
+    0.991,
+    0.9841
+   ]
+  },
+  "E76-casam": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dante_Gabriel_Rossetti_-_Ruth_and_Boaz.jpg?width=3000",
+   "titulo": "Rute e Boaz",
+   "autor": "Dante Gabriel Rossetti",
+   "lic": "Public domain",
+   "caixa": [
+    0.0177,
+    0.0058,
+    0.9858,
+    0.7726
+   ]
+  },
+  "E76-obede": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Naomi_and_the_Child_Obed_%28Dalziels%27_Bible_Gallery%29_MET_DP835620.jpg?width=3000",
+   "titulo": "Noemi e o menino Obede (gravura)",
+   "autor": "Simeon Solomon / Irmãos Dalziel",
+   "lic": "CC0",
+   "caixa": [
+    0.0338,
+    0.0308,
+    0.9614,
+    0.7919
+   ],
+   "luz": [
+    1.3,
+    0,
+    1.05
+   ]
+  },
+  "E76-campo": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Anton_Koch_-_Landschaft_mit_Ruth_und_Boas_%281823-1825%29.jpg?width=3000",
+   "titulo": "Paisagem com Rute e Boaz",
+   "autor": "Joseph Anton Koch",
+   "lic": "Public domain",
+   "caixa": [
+    0.0072,
+    0.0093,
+    0.9928,
+    0.9768
+   ]
+  }
+ },
+ "cenas": {
+  "S01": {
+   "tipo": "revelar",
+   "obra": "E76-noemi",
+   "aceso": true,
+   "titulo": "NOEMI",
+   "corpo": 300,
+   "pontos": [
+    [
+     0.466,
+     0.352,
+     1.1
+    ],
+    [
+     0.476,
+     0.343,
+     1.35
+    ]
+   ],
+   "olho": [
+    0.49,
+    0.279
+   ],
+   "frente": {
+    "sombra": 0.5,
+    "perto": [
+     [
+      0.163,
+      0.36
+     ],
+     [
+      0.172,
+      0.285
+     ],
+     [
+      0.191,
+      0.282
+     ],
+     [
+      0.21,
+      0.313
+     ],
+     [
+      0.226,
+      0.352
+     ],
+     [
+      0.237,
+      0.403
+     ],
+     [
+      0.243,
+      0.407
+     ],
+     [
+      0.259,
+      0.373
+     ],
+     [
+      0.286,
+      0.352
+     ],
+     [
+      0.319,
+      0.328
+     ],
+     [
+      0.34,
+      0.283
+     ],
+     [
+      0.369,
+      0.239
+     ],
+     [
+      0.41,
+      0.205
+     ],
+     [
+      0.459,
+      0.196
+     ],
+     [
+      0.501,
+      0.21
+     ],
+     [
+      0.538,
+      0.247
+     ],
+     [
+      0.55,
+      0.292
+     ],
+     [
+      0.545,
+      0.343
+     ],
+     [
+      0.534,
+      0.394
+     ],
+     [
+      0.524,
+      0.454
+     ],
+     [
+      0.519,
+      0.522
+     ],
+     [
+      0.534,
+      0.573
+     ],
+     [
+      0.569,
+      0.586
+     ],
+     [
+      0.603,
+      0.599
+     ],
+     [
+      0.603,
+      0.659
+     ],
+     [
+      0.576,
+      0.701
+     ],
+     [
+      0.624,
+      0.812
+     ],
+     [
+      0.666,
+      0.915
+     ],
+     [
+      0.667,
+      1.0
+     ],
+     [
+      0.121,
+      1.0
+     ],
+     [
+      0.122,
+      0.829
+     ],
+     [
+      0.148,
+      0.744
+     ],
+     [
+      0.21,
+      0.629
+     ],
+     [
+      0.169,
+      0.573
+     ],
+     [
+      0.169,
+      0.488
+     ],
+     [
+      0.181,
+      0.428
+     ]
+    ],
+    "ancora": [
+     0.479,
+     0.309
+    ],
+    "desfoque": 14,
+    "x0": 540,
+    "x1": 540,
+    "y0": 930,
+    "y1": 930,
+    "z0": 0.85,
+    "z1": 1.0
+   }
+  },
+  "S01b": {
+   "tipo": "passeio",
+   "obra": "E76-viuva",
+   "pontos": [
+    [
+     0.493,
+     0.417,
+     1.1
+    ],
+    [
+     0.493,
+     0.306,
+     1.6
+    ]
+   ],
+   "em": "S01:dois-0.05",
+   "olho": [
+    0.493,
+    0.222
+   ]
+  },
+  "S02": {
+   "tipo": "passeio",
+   "obra": "E76-viagem",
+   "pontos": [
+    [
+     0.375,
+     0.522,
+     1.5
+    ],
+    [
+     0.588,
+     0.484,
+     1.8
+    ]
+   ],
+   "olho": [
+    0.58,
+    0.507
+   ]
+  },
+  "S03": {
+   "tipo": "passeio",
+   "obra": "E76-tres",
+   "pontos": [
+    [
+     0.476,
+     0.456,
+     1.2
+    ],
+    [
+     0.482,
+     0.333,
+     1.7
+    ]
+   ],
+   "olho": [
+    0.476,
+    0.312
+   ]
+  },
+  "S04": {
+   "tipo": "passeio",
+   "obra": "E76-volta",
+   "pontos": [
+    [
+     0.467,
+     0.558,
+     1.45
+    ],
+    [
+     0.613,
+     0.442,
+     2.05
+    ]
+   ],
+   "olho": [
+    0.602,
+    0.457
+   ]
+  },
+  "S05": {
+   "tipo": "passeio",
+   "obra": "E76-adeus",
+   "pontos": [
+    [
+     0.42,
+     0.612,
+     1.4
+    ],
+    [
+     0.402,
+     0.647,
+     2.2
+    ]
+   ],
+   "olho": [
+    0.379,
+    0.573
+   ]
+  },
+  "S06": {
+   "tipo": "passeio",
+   "obra": "E76-promessa",
+   "pontos": [
+    [
+     0.758,
+     0.217,
+     1.5
+    ],
+    [
+     0.391,
+     0.206,
+     1.6
+    ]
+   ],
+   "olho": [
+    0.364,
+    0.182
+   ]
+  },
+  "S07": {
+   "tipo": "passeio",
+   "obra": "E76-mara",
+   "pontos": [
+    [
+     0.662,
+     0.367,
+     1.55
+    ],
+    [
+     0.634,
+     0.425,
+     1.08
+    ]
+   ],
+   "olho": [
+    0.69,
+    0.287
+   ]
+  },
+  "S08": {
+   "tipo": "passeio",
+   "obra": "E76-espigas",
+   "pontos": [
+    [
+     0.516,
+     0.437,
+     1.15
+    ],
+    [
+     0.506,
+     0.33,
+     1.7
+    ]
+   ],
+   "olho": [
+    0.494,
+    0.318
+   ]
+  },
+  "S09": {
+   "tipo": "passeio",
+   "obra": "E76-boaz",
+   "pontos": [
+    [
+     0.385,
+     0.341,
+     1.3
+    ],
+    [
+     0.72,
+     0.341,
+     1.5
+    ]
+   ],
+   "olho": [
+    0.695,
+    0.256
+   ]
+  },
+  "S10": {
+   "tipo": "passeio",
+   "obra": "E76-casam",
+   "pontos": [
+    [
+     0.63,
+     0.251,
+     1.8
+    ],
+    [
+     0.619,
+     0.276,
+     1.6
+    ]
+   ],
+   "olho": [
+    0.421,
+    0.196
+   ]
+  },
+  "S11": {
+   "tipo": "passeio",
+   "obra": "E76-obede",
+   "pontos": [
+    [
+     0.354,
+     0.405,
+     1.8
+    ],
+    [
+     0.438,
+     0.354,
+     1.35
+    ]
+   ],
+   "olho": [
+    0.536,
+    0.392
+   ]
+  },
+  "S12": {
+   "tipo": "passeio",
+   "obra": "E76-campo",
+   "pontos": [
+    [
+     0.49,
+     0.76,
+     2.0
+    ],
+    [
+     0.49,
+     0.52,
+     1.0
+    ]
+   ]
+  }
+ }
+}

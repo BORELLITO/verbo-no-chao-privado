@@ -53,6 +53,14 @@
    "motivos": [
     "so a capa trocada (APROVADO (30/12 11:18)). Volta: vnc/fora28-capa-319dddde1b"
    ]
+  },
+  {
+   "estado": "PRONTO_PARA_ASSISTIR",
+   "run_id": "52546367948",
+   "quando": "2026-12-29T15:05Z",
+   "motivos": [
+    "versao anterior; trocada pela refeita com ok do dono (31/12/2026 09:17: \"APROVADO, TODOS!\"). Volta: vnc/fora28-199b295fad, vnc/fora28-capa-5d2cd5fd15, plano em prototipos/melhoria_estoque/originais/"
+   ]
   }
  ],
  "nome": "FORA DO CONTEXTO 28 — NÃO TOQUEIS NOS UNGIDOS: QUEM SÃO ELES?",
@@ -60,36 +68,37 @@
  "motivos": [],
  "avisos_previa": 0,
  "modo": "completo",
- "run_id": "52546367948",
+ "run_id": "52945432437",
  "pedido": "e64-1",
  "impressao": {
   "roteiro": "7896588adc574ebe796746e42b1e19e861acb5155e1f3794c298f081ab063086",
   "voz": "d71d7617bc14b5dcd0bac268498fa2167205ed123654118d456220e11c4bed31",
-  "plano": "1c9b0c2f4de98a584d16a85494fc36dc0bee331573a82e6bba8d687094de9b36",
+  "plano": "e909e9a3f79c84dc2075e537f0a7fe0934556aa5efea03e5d01f6e089c0b0bb0",
   "capa": "a3e3b70de4ff1cbf896fd398b8fbafee08e78e0d44a15aa672f8a89f266cc708"
  },
  "versoes": {
-  "nucleo": 13,
-  "fora_mesa": 11,
-  "commit": "d025ae9"
+  "nucleo": 14,
+  "fora_mesa": 20,
+  "commit": ""
  },
  "etapas": {
   "previa": {
    "ok": true,
-   "run": "52545972700",
-   "quando": "2026-12-29T15:05Z"
+   "run": "52945432437",
+   "quando": "2026-12-31T12:22Z"
   },
   "montagem": {
    "ok": true,
-   "run": "52546367948",
-   "quando": "2026-12-29T15:05Z"
+   "run": "52945432437",
+   "quando": "2026-12-31T12:22Z"
   },
   "conferencia": {
    "ok": true,
-   "run": "52546367948",
-   "quando": "2026-12-29T15:05Z"
+   "run": "52945432437",
+   "quando": "2026-12-31T12:22Z"
   }
  },
- "quando": "2026-12-29T15:05Z",
- "drive": "pedido"
+ "quando": "2026-12-31T12:22Z",
+ "drive": null,
+ "aprovacao": "dono, 31/12/2026 09:17: \"APROVADO, TODOS!\""
 }

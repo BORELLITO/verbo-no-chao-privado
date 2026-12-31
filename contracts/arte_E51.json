@@ -8,17 +8,21 @@
  ],
  "amanhecer_dur": 3.2,
  "variacao": {
-  "objeto_simbolo": "a chama pequena que passa de mão em mão: vela, lanterna, janela e, no fim, o sol dentro da casa",
+  "objeto_simbolo": "a janela de vidro que se abre no versículo",
   "abertura": "homem de olhos arregalados com a vela na mão; quando a voz diz que a luz se apaga, o mundo escurece e sobra uma única chama, no mesmo lugar da tela",
-  "transicao": "a luz some de verdade na abertura e só volta inteira no fim, com um clarão; o mar da guerra e do clamor deixa o ponto dourado mais fraco",
-  "virada": "da noite de quem vela sozinho para a casa que amanhece com o sol no chão"
+  "transicao": "os vidros da janela trocam de imagem um a um",
+  "virada": "a janela se abre inteira quando o Senhor é chamado de luz e fortaleza"
  },
  "capa": {
   "top": "E51-davi"
  },
  "capa_motor": {
   "cena": "S03",
-  "modelo": "vitral"
+  "modelo": "cenas",
+  "ajuste": {
+   "z0": 1,
+   "z1": 1
+  }
  },
  "obras": {
   "E51-homem": {
@@ -54,20 +58,6 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivan_Aivazovsky_Segelschiff_auf_hoher_See_bei_Mondschein_1840er.jpg?width=3000",
    "titulo": "Veleiro em mar alto, ao luar",
    "autor": "Ivan Aivazovsky",
-   "lic": "Public domain"
-  },
-  "E51-leitor": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stom_-_A_Young_Man_Reading_at_Candlelight_reversed.jpg?width=3000",
-   "titulo": "Jovem lendo à luz de vela",
-   "autor": "Matthias Stom",
-   "lic": "Public domain"
-  },
-  "E51-lanterna": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marianne_Stokes_%281855-1927%29_-_Lantern_Light_-_PEZPH%2C_2011.51_-_Penlee_House_Museum_and_Gallery.jpg?width=3000",
-   "titulo": "Luz de lanterna",
-   "autor": "Marianne Stokes",
    "lic": "Public domain"
   },
   "E51-abraco": {
@@ -110,6 +100,27 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter_Ilsted_-_Morgensol_-_1913_-_Statens_Museum_for_Kunst_-2020903_KKS9024_%28cropped%29.jpg?width=3000",
    "titulo": "Sol da manhã (1913)",
    "autor": "Peter Ilsted",
+   "lic": "Public domain"
+  },
+  "E51-castelo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert_de_Marees_-_Coast_at_Night_with_Lighthouse.jpg?width=3000",
+   "titulo": "Costa à noite com farol",
+   "autor": "Albert de Marees",
+   "lic": "Public domain"
+  },
+  "E51-farol": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Rebell_-_Leuchtturm_im_Hafen_von_Neapel_bei_Mondschein_-_6217_-_%C3%96sterreichische_Galerie_Belvedere.jpg?width=3000",
+   "titulo": "Farol no porto de Nápoles ao luar",
+   "autor": "Josef Rebell",
+   "lic": "Public domain"
+  },
+  "E51-escreve": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Godfried_Schalcken_%281643-1706%29_%28after%29_-_An_Old_Man_Writing_a_Book_by_Candlelight_-_290274_-_National_Trust.jpg",
+   "titulo": "Velho que escreve à luz da chama",
+   "autor": "segundo Godfried Schalcken",
    "lic": "Public domain"
   }
  },
@@ -214,38 +225,27 @@
   },
   "S01b": {
    "tipo": "janela",
-   "obra": "E51-leitor",
+   "obra": "E51-escreve",
    "ponto": [
-    0.7288,
-    0.5789
+    0.735,
+    0.41
    ],
-   "larg": 1.15,
+   "larg": 1.75,
    "z0": 1.0,
    "z1": 1.1,
-   "caixa": [
-    0.005,
-    0.005,
-    0.995,
-    0.99
-   ],
-   "margem": [
-    0.1,
-    0.32,
-    0.25,
-    0.25
-   ],
-   "fonte": [
-    0.6988,
-    0.5045,
-    0.7587,
-    0.6274
-   ],
-   "corte": 90,
    "base": 1,
-   "gama": 0.8,
+   "em": "S01:quando-0.12",
    "aceso": true,
-   "entra": "piscar",
-   "em": "S01:quando-0.12"
+   "gama": 1.7,
+   "recuo": 0.45,
+   "fonte": [
+    0.723,
+    0.39599999999999996,
+    0.747,
+    0.424
+   ],
+   "halo": 1,
+   "corte": 150
   },
   "S02": {
    "tipo": "paisagem",
@@ -410,6 +410,36 @@
    "gama": 0.85,
    "prof": 1.25,
    "macio": true
+  },
+  "S03b": {
+   "tipo": "janela",
+   "obra": "E51-castelo",
+   "ponto": [
+    0.625,
+    0.47
+   ],
+   "larg": 1.9,
+   "z0": 1.0,
+   "z1": 1.08,
+   "base": 1,
+   "em": "S03:fortaleza-0.3",
+   "aberta": true,
+   "gama": 0.85,
+   "recuo": 0.2,
+   "caixa": [
+    0.01,
+    0.01,
+    0.99,
+    0.98
+   ],
+   "fonte": [
+    0.613,
+    0.45599999999999996,
+    0.637,
+    0.484
+   ],
+   "halo": 1,
+   "corte": 150
   },
   "S04": {
    "tipo": "paisagem",
@@ -595,35 +625,31 @@
   },
   "S07": {
    "tipo": "janela",
-   "obra": "E51-lanterna",
+   "obra": "E51-farol",
    "ponto": [
-    0.6529,
-    0.5541
+    0.59,
+    0.3
    ],
-   "larg": 1.299074074074074,
+   "larg": 2.45,
    "z0": 1.0,
-   "z1": 1.07,
+   "z1": 1.08,
+   "base": 1,
+   "gama": 0.85,
+   "recuo": 0.3,
    "caixa": [
     0.01,
     0.01,
     0.99,
-    0.985
-   ],
-   "margem": [
-    0.22,
-    0.3,
-    0,
-    0.13
+    0.98
    ],
    "fonte": [
-    0.5818,
-    0.6401,
-    0.7324,
-    0.7692
+    0.578,
+    0.286,
+    0.602,
+    0.314
    ],
-   "corte": 80,
-   "base": 1,
-   "gama": 0.5
+   "halo": 1,
+   "corte": 150
   },
   "S08": {
    "tipo": "paisagem",
@@ -721,7 +747,8 @@
     190,
     182,
     176
-   ]
+   ],
+   "aberta": true
   },
   "S09": {
    "tipo": "paisagem",
@@ -746,7 +773,8 @@
     0
    ],
    "base": 1,
-   "gama": 0.8
+   "gama": 0.8,
+   "aberta": true
   },
   "S10": {
    "tipo": "paisagem",
@@ -890,9 +918,15 @@
    ],
    "corte": 60,
    "base": 1,
-   "entra": "clarao",
    "raios": 1,
    "gama": 0.75
   }
+ },
+ "tela_cheia": 1,
+ "montagem": "vitral",
+ "vitral": {
+  "forma": "reta",
+  "colunas": 2,
+  "linhas": 2
  }
 }

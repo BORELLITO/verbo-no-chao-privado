@@ -223,6 +223,88 @@
     0.99,
     0.51
    ]
+  },
+  "E47-pico": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar_David_Friedrich_-_Berggipfel_mit_ziehenden_Wolken_%281835%29.jpg?width=3000",
+   "titulo": "Pico com nuvens passando",
+   "autor": "Caspar David Friedrich",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.02,
+    0.97,
+    0.97
+   ]
+  },
+  "E47-serra": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar_David_Friedrich_-_Sonnenblick_im_Riesengebirge_%281835%29.jpg",
+   "titulo": "Clarão de sol na serra",
+   "autor": "Caspar David Friedrich",
+   "lic": "Public domain"
+  },
+  "E47-estrada": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christoffer_Wilhelm_Eckersberg_-_Situation_ved_Rhinstr%C3%B8mmen_-_1810.png?width=3000",
+   "titulo": "Estrada junto ao rio",
+   "autor": "Christoffer Wilhelm Eckersberg",
+   "lic": "Public domain"
+  },
+  "E47-trigo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Field_of_Wheat_Shocks_%28c.1875%29%2C_by_Giuseppe_De_Nittis.jpg?width=3000",
+   "titulo": "Campo de trigo",
+   "autor": "Giuseppe De Nittis",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.02,
+    0.97,
+    0.97
+   ]
+  },
+  "E47-trilha": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_Path_in_the_Wheat_Fields_at_Pourville.jpg?width=3000",
+   "titulo": "Caminho entre os trigais",
+   "autor": "Claude Monet",
+   "lic": "Public domain"
+  },
+  "E47-elbrus": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/0843Ha._Kuindzhi_A.I._Elbrus._Moonlit_Night%2C_1890-1895.jpg?width=3000",
+   "titulo": "Monte Elbrus ao luar",
+   "autor": "Arkhip Kuindzhi",
+   "lic": "Public domain"
+  },
+  "E47-nuvens": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Constable_-_Clouds_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Nuvens",
+   "autor": "John Constable",
+   "lic": "Public domain"
+  },
+  "E47-noite": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_der_Neer_-_Moonlit_Landscape_with_Bridge.jpg?width=3000",
+   "titulo": "Paisagem ao luar com ponte",
+   "autor": "Aert van der Neer",
+   "lic": "Public domain"
+  },
+  "E47-capela": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albin_Egger-Lienz_-_Karfreitag_-_2919_-_Kunsthistorisches_Museum.jpg?width=3000",
+   "titulo": "Sexta-feira santa",
+   "autor": "Albin Egger-Lienz",
+   "lic": "Public domain"
+  },
+  "E47-vila": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A_Country_Road_MET_DP143152.jpg?width=3000",
+   "titulo": "Estrada no campo",
+   "autor": "Salomon van Ruysdael",
+   "lic": "CC0"
   }
  },
  "cenas": {
@@ -252,6 +334,14 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E47-pico",
+     "ponto": [
+      0.6,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E47-monte",
@@ -377,6 +467,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E47-serra",
+     "ponto": [
+      0.45,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E47-mestre",
      "x": 150,
@@ -488,6 +586,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E47-estrada",
+     "ponto": [
+      0.55,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E47-menino",
      "x": 50,
@@ -501,7 +607,7 @@
      "e": "tira",
      "id": "c2",
      "texto": "POR QUÊ?",
-     "y": 950,
+     "y": 880,
      "fs": 128,
      "em": "S04:perguntaram+0.1",
      "rot": 1.5,
@@ -522,6 +628,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E47-trigo",
+     "ponto": [
+      0.45,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E47-mostarda",
      "x": 26,
@@ -540,13 +654,13 @@
      "em": "S05:pouca-0.2",
      "rot": 1.5,
      "de": "dir",
-     "x": 610
+     "x": 580
     },
     {
      "e": "tira",
      "id": "d2",
      "texto": "UM GRÃO",
-     "y": 972,
+     "y": 895,
      "fs": 112,
      "em": "S05:grão-0.4",
      "rot": -1.3,
@@ -573,6 +687,14 @@
     "giro": 0.8
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E47-trilha",
+     "ponto": [
+      0.55,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E47-mao",
@@ -641,6 +763,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E47-elbrus",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E47-alto",
      "x": 60,
@@ -679,6 +809,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E47-nuvens",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E47-tempestade",
      "x": -170,
@@ -692,7 +830,7 @@
      "e": "tira",
      "id": "g1",
      "texto": "QUEM MOVE É DEUS",
-     "y": 985,
+     "y": 930,
      "fs": 64,
      "em": "S08:deus-0.3",
      "rot": -1.3,
@@ -713,6 +851,14 @@
     "giro": 1.0
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E47-noite",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E47-paulo",
@@ -757,6 +903,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E47-capela",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E47-mae",
      "x": 390,
@@ -798,7 +952,7 @@
      "e": "tira",
      "id": "i2",
      "texto": "QUEM AINDA ESPERA",
-     "y": 1000,
+     "y": 900,
      "fs": 66,
      "em": "S10:quem-0.1",
      "rot": -1.2,
@@ -819,6 +973,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E47-vila",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E47-medico",
      "x": 70,
@@ -832,7 +994,7 @@
      "e": "tira",
      "id": "j3",
      "texto": "PRÓXIMO PASSO",
-     "y": 990,
+     "y": 900,
      "fs": 84,
      "em": "S11:próximo-0.25",
      "rot": 1.2,
@@ -902,5 +1064,6 @@
     }
    ]
   }
- }
+ },
+ "tela_cheia": 1
 }

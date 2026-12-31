@@ -203,6 +203,110 @@
     0.98,
     0.95
    ]
+  },
+  "E73-rousseau5": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Th%C3%A9odore_Rousseau_-_Landscape_with_a_clump_of_trees_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "O grupo de árvores",
+   "autor": "Théodore Rousseau",
+   "lic": "Public domain"
+  },
+  "E73-goyen6": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_van_Goyen_-_Landscape_with_Oak_-_WGA10180.jpg",
+   "titulo": "O carvalho e a cabana",
+   "autor": "Jan van Goyen",
+   "lic": "Public domain"
+  },
+  "E73-ruisdael6": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob_Isaacksz._van_Ruisdael_-_Landscape_with_Waterfall_-_WGA20507.jpg",
+   "titulo": "A cachoeira",
+   "autor": "Jacob van Ruisdael",
+   "lic": "Public domain"
+  },
+  "E73-witte7": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emanuel_de_Witte_-_Interior_of_an_Imaginary_Catholic_Church_-_473_-_Mauritshuis.jpg?width=3000",
+   "titulo": "O templo imaginário",
+   "autor": "Emanuel de Witte",
+   "lic": "Public domain"
+  },
+  "E73-achenbach3": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andreas_Achenbach_-_Felsige_K%C3%BCste.jpg",
+   "titulo": "Costa rochosa",
+   "autor": "Andreas Achenbach",
+   "lic": "Public domain"
+  },
+  "E73-corot9": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Baptiste_Camille_Corot_-_Landscape_-_1894.1041_-_Art_Institute_of_Chicago.jpg",
+   "titulo": "Lago sob as árvores",
+   "autor": "Camille Corot",
+   "lic": "Public domain"
+  },
+  "E73-levitan7": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac_Levitan_-_Golden_autumn._Slobodka_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Aldeia no outono",
+   "autor": "Isaac Levitan",
+   "lic": "Public domain"
+  },
+  "E73-ruisdael12": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob_Isaacksz._van_Ruisdael_-_Landscape_with_a_House_in_the_Grove_-_WGA20472.jpg",
+   "titulo": "Caminho entre os carvalhos",
+   "autor": "Jacob van Ruisdael",
+   "lic": "Public domain"
+  },
+  "E73-rousseau11": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Th%C3%A9odore_Rousseau_-_Landscape_-_551-1957_-_Saint_Louis_Art_Museum.jpg?width=3000",
+   "titulo": "O charco depois da chuva",
+   "autor": "Théodore Rousseau",
+   "lic": "Public domain"
+  },
+  "E73-shishkin12": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Teutoburg_Forest_%28Shishkin%29.jpg",
+   "titulo": "As faias",
+   "autor": "Ivan Shishkin",
+   "lic": "Public domain"
+  },
+  "E73-inness8": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Landscape_MET_DP276951.jpg?width=3000",
+   "titulo": "Colinas em silêncio",
+   "autor": "George Inness",
+   "lic": "CC0",
+   "caixa": [
+    0.03,
+    0.03,
+    0.97,
+    0.97
+   ]
+  },
+  "E73-levitan4": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac_Levitan-Petite_mare-Mus%C3%A9e_Levitan.jpg?width=3000",
+   "titulo": "O charco",
+   "autor": "Isaac Levitan",
+   "lic": "Public domain"
+  },
+  "E73-goyen5": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_van_Goyen_-_Landscape_with_Two_Oaks_-_WGA10186.jpg",
+   "titulo": "Carvalhos ao vento",
+   "autor": "Jan van Goyen",
+   "lic": "Public domain"
+  },
+  "E73-levitan11": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Issak_Levitan_-_The_Oak.jpg",
+   "titulo": "O carvalho",
+   "autor": "Isaac Levitan",
+   "lic": "Public domain"
   }
  },
  "cenas": {
@@ -243,6 +347,32 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E73-goyen5",
+     "ponto": [
+      0.5,
+      0.5
+     ],
+     "estacao": "Z"
+    },
+    {
+     "e": "estampa",
+     "obra": "E73-levitan4",
+     "ponto": [
+      0.5,
+      0.5
+     ],
+     "estacao": "T"
+    },
+    {
+     "e": "estampa",
+     "obra": "E73-rousseau5",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E73-pedra",
@@ -349,6 +479,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E73-goyen6",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E73-conversa",
      "x": 100,
@@ -362,7 +500,7 @@
      "e": "tira",
      "id": "b1",
      "texto": "PARA AÍ",
-     "y": 866,
+     "y": 785,
      "em": "S02:para-0.1",
      "rot": -1.2,
      "fs": 96,
@@ -373,7 +511,7 @@
      "e": "tira",
      "id": "b2",
      "texto": "ENCERRAR?",
-     "y": 982,
+     "y": 901,
      "em": "S02:encerrar-0.2",
      "rot": 1.2,
      "fs": 94,
@@ -401,6 +539,14 @@
     "giro": 0.8
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E73-ruisdael6",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "pagina",
      "cena": "S03",
@@ -439,6 +585,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E73-witte7",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E73-levam",
      "x": 100,
@@ -452,7 +606,7 @@
      "e": "tira",
      "id": "d1",
      "texto": "A MULHER",
-     "y": 866,
+     "y": 785,
      "em": "S04:mulher-0.25",
      "rot": -1.2,
      "fs": 96,
@@ -463,7 +617,7 @@
      "e": "tira",
      "id": "d2",
      "texto": "E O HOMEM?",
-     "y": 984,
+     "y": 903,
      "em": "S04:homem-0.3",
      "rot": 1.2,
      "fs": 92,
@@ -492,10 +646,18 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E73-achenbach3",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "tira",
      "id": "e1",
      "texto": "ERA UMA",
-     "y": 850,
+     "y": 785,
      "em": "S05-0.1",
      "rot": -1.2,
      "fs": 90,
@@ -506,7 +668,7 @@
      "e": "tira",
      "id": "e2",
      "texto": "ARMADILHA",
-     "y": 975,
+     "y": 910,
      "em": "S05:armadilha-0.3",
      "rot": 1.2,
      "fs": 96,
@@ -535,6 +697,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E73-corot9",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E73-escreve",
      "x": 100,
@@ -548,7 +718,7 @@
      "e": "tira",
      "id": "f2",
      "texto": "ESCREVEU NA TERRA",
-     "y": 990,
+     "y": 900,
      "em": "S06:escreveu-0.2",
      "rot": 1.2,
      "fs": 65,
@@ -569,6 +739,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E73-levitan7",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E73-velho",
      "x": 150,
@@ -582,7 +760,7 @@
      "e": "tira",
      "id": "g1",
      "texto": "SEM PECADO?",
-     "y": 850,
+     "y": 785,
      "em": "S07:resposta-0.2",
      "rot": -1.2,
      "fs": 86,
@@ -601,7 +779,7 @@
      "e": "tira",
      "id": "g2",
      "texto": "UM POR UM",
-     "y": 975,
+     "y": 910,
      "em": "S07:um-0.1",
      "rot": 1.2,
      "fs": 96,
@@ -622,6 +800,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E73-ruisdael12",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E73-sos",
      "x": 100,
@@ -635,7 +821,7 @@
      "e": "tira",
      "id": "h1",
      "texto": "SÓ JESUS E ELA",
-     "y": 866,
+     "y": 787,
      "em": "S08:só-0.1",
      "rot": -1.2,
      "fs": 80,
@@ -646,7 +832,7 @@
      "e": "tira",
      "id": "h2",
      "texto": "SEM PEDRA",
-     "y": 979,
+     "y": 900,
      "em": "S08:atirou-0.3",
      "rot": 1.2,
      "fs": 96,
@@ -666,6 +852,14 @@
     "giro": 0.9
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E73-rousseau11",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E73-diz",
@@ -687,7 +881,7 @@
      "e": "tira",
      "id": "i2",
      "texto": "NÃO PEQUES MAIS",
-     "y": 990,
+     "y": 900,
      "em": "S09:vai+0.1",
      "rot": 1.2,
      "fs": 75,
@@ -708,10 +902,18 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E73-shishkin12",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "tira",
      "id": "j1",
      "texto": "ERRO NÃO É CERTO",
-     "y": 850,
+     "y": 785,
      "em": "S10+0.15",
      "rot": -1.2,
      "fs": 71,
@@ -722,7 +924,7 @@
      "e": "tira",
      "id": "j2",
      "texto": "NÃO A ENTREGOU",
-     "y": 975,
+     "y": 910,
      "em": "S10:entregou-0.2",
      "rot": 1.2,
      "fs": 77,
@@ -751,6 +953,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E73-inness8",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E73-chora",
      "x": 100,
@@ -764,7 +974,7 @@
      "e": "tira",
      "id": "k1",
      "texto": "CALAR",
-     "y": 866,
+     "y": 785,
      "em": "S11:calar-0.25",
      "rot": -1.2,
      "fs": 98,
@@ -775,7 +985,7 @@
      "e": "tira",
      "id": "k2",
      "texto": "QUEM FOI FERIDO",
-     "y": 984,
+     "y": 903,
      "em": "S11:quem-0.2",
      "rot": 1.2,
      "fs": 76,
@@ -813,6 +1023,15 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E73-levitan11",
+     "ponto": [
+      0.5,
+      0.5
+     ],
+     "estacao": "L"
+    },
     {
      "e": "tira",
      "id": "l1",
@@ -860,5 +1079,6 @@
     }
    ]
   }
- }
+ },
+ "tela_cheia": 1
 }

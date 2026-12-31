@@ -227,6 +227,83 @@
     0.97,
     0.84
    ]
+  },
+  "E56-jerusalem": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eduard_Hildebrandt_-_Jerusalem_vom_%C3%96lberg_aus_%281852%29.jpg",
+   "titulo": "Jerusalém vista do monte das Oliveiras",
+   "autor": "Eduard Hildebrandt",
+   "lic": "Public domain"
+  },
+  "E56-cavaleiros": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Riders_Crossing_The_Desert_%281870%29_HQ.jpg?width=3000",
+   "titulo": "Cavaleiros atravessando o deserto",
+   "autor": "Jean-Léon Gérôme",
+   "lic": "Public domain"
+  },
+  "E56-moran4": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_moran_grand_canyon_colorado_river082843%29.jpg",
+   "titulo": "O cânion do Colorado",
+   "autor": "Thomas Moran",
+   "lic": "Public domain"
+  },
+  "E56-saenredam3": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saenredam%2C_Pieter_-_Church_Interior_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "A capela gótica",
+   "autor": "Pieter Saenredam",
+   "lic": "Public domain"
+  },
+  "E56-moran10": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Moran_-_The_Golden_Hour_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "A hora dourada",
+   "autor": "Thomas Moran",
+   "lic": "Public domain"
+  },
+  "E56-ruisdael3": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob_van_Ruisdael_-_Landscape_with_Cornfield.jpg",
+   "titulo": "O trigal sob as nuvens",
+   "autor": "Jacob van Ruisdael",
+   "lic": "Public domain"
+  },
+  "E56-corot12": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Italian_Landscape_by_Jean-Baptiste-Camille_Corot%2C_c._1835%2C_Getty_Center.JPG",
+   "titulo": "Vista da Itália com gado",
+   "autor": "Camille Corot",
+   "lic": "Public domain"
+  },
+  "E56-saenredam10": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter_Jansz._Saenredam_003.jpg",
+   "titulo": "As portas vermelhas",
+   "autor": "Pieter Saenredam",
+   "lic": "Public domain"
+  },
+  "E56-church2": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederic_Edwin_Church_-_Rainy_Season_in_the_Tropics_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Chuva nos trópicos",
+   "autor": "Frederic Edwin Church",
+   "lic": "Public domain"
+  },
+  "E56-cole12": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Cole_-_The_Past_-_1838.jpg?width=3000",
+   "titulo": "O passado",
+   "autor": "Thomas Cole",
+   "lic": "Public domain"
+  },
+  "E56-inness2": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Inness_-_Landscape_%281889%29.jpg",
+   "titulo": "Sol baixo",
+   "autor": "George Inness",
+   "lic": "Public domain"
   }
  },
  "cenas": {
@@ -256,6 +333,14 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E56-jerusalem",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "recorte",
      "obra": "E56-cabeca",
@@ -336,6 +421,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E56-cavaleiros",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E56-carga",
      "x": 60,
@@ -349,7 +442,7 @@
      "e": "tira",
      "id": "b1",
      "texto": "AJOELHADO?",
-     "y": 955,
+     "y": 880,
      "fs": 106,
      "em": "S02:ajoelhado-0.3",
      "rot": 1.4,
@@ -373,12 +466,20 @@
       "em": "S03:fundo-0.2",
       "x": 540,
       "y": 760,
-      "z": 1.1,
+      "z": 1.02,
       "dur": 0.9
      }
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E56-moran4",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "tira",
      "id": "r1",
@@ -442,6 +543,14 @@
     "giro": 0.7
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E56-saenredam3",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E56-monge",
@@ -517,6 +626,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E56-moran10",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E56-agulha",
      "x": 130,
@@ -530,7 +647,7 @@
      "e": "tira",
      "id": "e1",
      "texto": "AGULHA MESMO",
-     "y": 990,
+     "y": 900,
      "fs": 84,
      "em": "S05:maior+0.1",
      "rot": 1.2,
@@ -556,6 +673,14 @@
     "giro": 1.0
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E56-ruisdael3",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E56-moco",
@@ -591,6 +716,14 @@
     "giro": -1.2
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E56-corot12",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E56-discipulo",
@@ -670,6 +803,15 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E56-saenredam10",
+     "ponto": [
+      0.4,
+      0.62
+     ],
+     "w": 2000
+    },
+    {
      "e": "foto",
      "obra": "E56-rua",
      "x": 30,
@@ -692,6 +834,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E56-church2",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E56-jesus",
      "x": 40,
@@ -705,7 +855,7 @@
      "e": "tira",
      "id": "i1",
      "texto": "IMPOSSÍVEL",
-     "y": 840,
+     "y": 770,
      "fs": 84,
      "em": "S09:impossível-0.2",
      "rot": 1.3,
@@ -723,7 +873,7 @@
      "e": "tira",
      "id": "i2",
      "texto": "POSSÍVEL",
-     "y": 950,
+     "y": 880,
      "fs": 130,
      "em": "S09:tudo+0.05",
      "rot": -1.4,
@@ -760,6 +910,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E56-cole12",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E56-rico",
      "x": 100,
@@ -773,7 +931,7 @@
      "e": "tira",
      "id": "j2",
      "texto": "NEM TODO RICO",
-     "y": 985,
+     "y": 900,
      "fs": 86,
      "em": "S10:nem+0.05",
      "rot": 1.2,
@@ -793,6 +951,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E56-inness2",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E56-graca",
      "x": 70,
@@ -806,7 +972,7 @@
      "e": "tira",
      "id": "k2",
      "texto": "VEM DE DEUS",
-     "y": 985,
+     "y": 900,
      "fs": 98,
      "em": "S11:vem-0.1",
      "rot": -1.3,
@@ -877,5 +1043,6 @@
     }
    ]
   }
- }
+ },
+ "tela_cheia": 1
 }

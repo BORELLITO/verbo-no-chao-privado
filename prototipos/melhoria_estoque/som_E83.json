@@ -1,0 +1,186 @@
+{
+ "episodio": "E83",
+ "quadro": "DORES",
+ "ideia": "Sai do peso de uma culpa antiga, que curva as costas, e chega ao descanso de quem contou a verdade a Deus e foi perdoado.",
+ "cenas": {
+  "S01": {
+   "funcao": "descida",
+   "porque": "a porta fechada com a culpa antiga atrás: a melodia desce degrau por degrau"
+  },
+  "S02": {
+   "funcao": "recolhe",
+   "porque": "o rosto de Pedro na mão, depois de atravessar a porta: cuidado, sem peso"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "o amanhecer e a água que cai enquanto a promessa é lida: o pulso para"
+  },
+  "S04": {
+   "funcao": "firme",
+   "porque": "João escreve a quem já crê: chão firme"
+  },
+  "S05": {
+   "funcao": "calor",
+   "porque": "a mulher de cabeça baixa, em oração: contar a verdade sem medo"
+  },
+  "S06": {
+   "funcao": "abre",
+   "porque": "a virada: o perdão se apoia em Deus, que é fiel; o rosto de Cristo aparece"
+  },
+  "S07": {
+   "funcao": "caminho",
+   "porque": "toda injustiça: a água corre e leva"
+  },
+  "S08": {
+   "funcao": "calor",
+   "porque": "Pedro em lágrimas e depois erguido pela mão de Jesus"
+  },
+  "S09": {
+   "funcao": "quieto",
+   "porque": "a mulher que costura o que rasgou e a idosa que foi ferida: a frase precisa ser ouvida inteira"
+  },
+  "S10": {
+   "funcao": "oracao",
+   "porque": "as mulheres orando no átrio: a confissão com um instrumento só"
+  },
+  "S11": {
+   "funcao": "recolhe",
+   "porque": "o pastor à mesa da família: ajuda perto"
+  },
+  "S12": {
+   "funcao": "caminho",
+   "porque": "a mesma porta do começo, agora com a manhã do outro lado"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 1094658343,
+  "conjunto": "harpa",
+  "tom": "G",
+  "passo_s": 0.507,
+  "desenho": [
+   0,
+   4,
+   2,
+   3
+  ],
+  "motivo": [
+   2,
+   3,
+   2,
+   4
+  ],
+  "ritmo": [
+   2,
+   1.5,
+   2
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "VI",
+    "iv"
+   ],
+   "S03": [
+    "i",
+    "iv",
+    "V"
+   ],
+   "S04": [
+    "i",
+    "iv"
+   ],
+   "S05": [
+    "III",
+    "VI"
+   ],
+   "S06": [
+    "VI",
+    "VII",
+    "III"
+   ],
+   "S07": [
+    "VI",
+    "VII",
+    "III"
+   ],
+   "S08": [
+    "VI",
+    "VII"
+   ],
+   "S09": [
+    "iv"
+   ],
+   "S10": [
+    "iv",
+    "III"
+   ],
+   "S11": [
+    "iv",
+    "V"
+   ],
+   "S12": [
+    "VI",
+    "VII"
+   ]
+  },
+  "tambor": [
+   1,
+   5,
+   7,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1104,
+   1105
+  ],
+  "tira": [
+   2996,
+   2386,
+   2389
+  ],
+  "caneta": [
+   2369
+  ],
+  "ar": [
+   2607,
+   1461
+  ],
+  "sopro": [
+   2632,
+   1468
+  ]
+ },
+ "extras": [],
+ "ambientes": [
+  {
+   "id": 1789,
+   "de": "S01",
+   "ate": "S01",
+   "nivel": -37
+  },
+  {
+   "id": 2454,
+   "de": "S03",
+   "ate": "S03",
+   "nivel": -37
+  },
+  {
+   "id": 2452,
+   "de": "S07",
+   "ate": "S07",
+   "nivel": -37
+  },
+  {
+   "id": 1210,
+   "de": "S12",
+   "ate": "S12",
+   "nivel": -36
+  }
+ ],
+ "assinatura": "07fe38d80a656d7e"
+}

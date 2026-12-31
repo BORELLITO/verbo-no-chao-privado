@@ -58,3 +58,4 @@
 - v18 (2026-12-30): Capa mural: terceira foto mais baixa, sem tapar rosto
 - v19 (2026-12-30): mesa forrada: pintura impressa na cor da mesa ocupa o video todo, video e capa (dono, 30/12/2026 23:07)
 - FORA 18 e 19 refeitos com a mesa forrada: APROVADOS pelo dono em 31/12 05:28; padrão para o FORA 20 a 35.
+- v20 (2026-12-31): Uma pintura so: a mesa atras da gravura tambem e forrada (ok do dono, 31/12/2026 09:17)

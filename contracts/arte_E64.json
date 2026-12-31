@@ -231,6 +231,90 @@
     0.98,
     0.72
    ]
+  },
+  "E64-witte2": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Church_Interior_by_Emanuel_de_Witte%2C_Seattle_Art_Museum.jpg?width=3000",
+   "titulo": "Fiéis entre as colunas",
+   "autor": "Emanuel de Witte",
+   "lic": "Public domain"
+  },
+  "E64-saenredam1": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter_Jansz._Saenredam_-_The_Interior_of_St_Bavo%27s_Church%2C_Haarlem_%28the_%27Grote_Kerk%27%29_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "São Bavo, a nave",
+   "autor": "Pieter Saenredam",
+   "lic": "Public domain"
+  },
+  "E64-church11": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederic_Edwin_Church_-_South_American_landscape.jpg",
+   "titulo": "O vulcão e a palmeira",
+   "autor": "Frederic Edwin Church",
+   "lic": "Public domain"
+  },
+  "E64-corot5": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Landscape_near_Ville_d%E2%80%99Avray_by_Jean-Baptiste_Camille_Corot.jpg",
+   "titulo": "Homem na estrada de Ville d'Avray",
+   "autor": "Camille Corot",
+   "lic": "Public domain"
+  },
+  "E64-moran3": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Moran_-_The_Three_Tetons.jpg",
+   "titulo": "Os três Tetons",
+   "autor": "Thomas Moran",
+   "lic": "Public domain"
+  },
+  "E64-goyen1": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bemberg_Fondation_Toulouse_-_Vue_du_port_de_Nim%C3%A8gue_-_Jan_Van_Goyen_-_%281638-1653%29_Inv.1088.jpg?width=3000",
+   "titulo": "O porto de Nimega",
+   "autor": "Jan van Goyen",
+   "lic": "Public domain"
+  },
+  "E64-patio": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Walcot_-_Doge%27s_Palace_courtyard%2C_Chapel_and_Scala_dei_Giganti_-_8943.jpg",
+   "titulo": "Pátio do palácio dos Doges",
+   "autor": "William Walcot",
+   "lic": "Public domain"
+  },
+  "E64-panini9": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni_Paolo_Panini_%281691-1765%29_%28style_of%29_-_Roman_Ruins_-_LEEAG.PA.1948.0022.0067_-_Temple_Newsam.jpg",
+   "titulo": "Obelisco romano",
+   "autor": "Giovanni Paolo Panini",
+   "lic": "Public domain"
+  },
+  "E64-hammershoi2": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammersh%C3%B8i_Interior_Music_Room.jpg?width=3000",
+   "titulo": "A sala de música",
+   "autor": "Vilhelm Hammershøi",
+   "lic": "CC0"
+  },
+  "E64-levitan1": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac_Levitan-Volga-Mus%C3%A9e_Levitan.jpg?width=3000",
+   "titulo": "Barcaças no Volga",
+   "autor": "Isaac Levitan",
+   "lic": "Public domain"
+  },
+  "E64-inness12": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Inness_-_Summer_Landscape_%281876%29.jpg?width=3000",
+   "titulo": "Sombra de verão",
+   "autor": "George Inness",
+   "lic": "Public domain"
+  },
+  "E64-hammershoi8": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammersh%C3%B8i_-_Interior_from_the_Home_of_the_Artist_-_A_III_2058_-_Finnish_National_Gallery.jpg?width=3000",
+   "titulo": "A porta branca",
+   "autor": "Vilhelm Hammershøi",
+   "lic": "Public domain"
   }
  },
  "cenas": {
@@ -260,6 +344,14 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E64-witte2",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E64-pulpito",
@@ -370,6 +462,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E64-saenredam1",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E64-cala",
      "x": 110,
@@ -400,12 +500,20 @@
       "em": "S03:nem-0.2",
       "x": 540,
       "y": 800,
-      "z": 1.11,
+      "z": 1.02,
       "dur": 0.9
      }
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E64-church11",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "tira",
      "id": "r1",
@@ -468,6 +576,14 @@
     "giro": -1.2
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E64-corot5",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E64-abraao",
@@ -547,6 +663,15 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E64-moran3",
+     "ponto": [
+      0.5,
+      0.5
+     ],
+     "w": 2300
+    },
+    {
      "e": "foto",
      "obra": "E64-viagem",
      "x": -160,
@@ -597,6 +722,14 @@
     "giro": -0.9
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E64-goyen1",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E64-rei",
@@ -650,6 +783,14 @@
     "giro": 0.7
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E64-patio",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E64-conversa",
@@ -725,6 +866,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E64-panini9",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E64-paulopedro",
      "x": 40,
@@ -745,7 +894,7 @@
      "id": "h1",
      "texto": "PAULO CORRIGIU",
      "x": 40,
-     "y": 880,
+     "y": 786,
      "fs": 78,
      "em": "S08:paulo-0.05",
      "rot": -1.2,
@@ -756,7 +905,7 @@
      "id": "h2",
      "texto": "PEDRO",
      "x": 420,
-     "y": 994,
+     "y": 900,
      "fs": 100,
      "em": "S08:pedro-0.25",
      "rot": 1.4,
@@ -792,6 +941,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E64-hammershoi2",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E64-leitura",
      "x": 50,
@@ -826,6 +983,14 @@
     "giro": -1.1
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E64-levitan1",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E64-fiel",
@@ -870,7 +1035,7 @@
      "id": "j3",
      "texto": "OFENDER",
      "x": 150,
-     "y": 960,
+     "y": 900,
      "fs": 100,
      "em": "S10:ofender-0.35",
      "rot": -1.4,
@@ -896,6 +1061,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E64-inness12",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E64-ouve",
      "x": 230,
@@ -910,7 +1083,7 @@
      "id": "k1",
      "texto": "PODE FALAR",
      "x": 40,
-     "y": 868,
+     "y": 776,
      "fs": 88,
      "em": "S11:pode-0.2",
      "rot": -1.2,
@@ -921,7 +1094,7 @@
      "id": "k2",
      "texto": "E PROCURAR AJUDA",
      "x": 64,
-     "y": 992,
+     "y": 900,
      "fs": 68,
      "em": "S11:procurar-0.25",
      "rot": 1.2,
@@ -940,6 +1113,14 @@
     "giro": -0.8
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E64-hammershoi8",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E64-moca",
@@ -961,7 +1142,7 @@
      "e": "tira",
      "id": "l1",
      "texto": "NEM MALTRATEIS",
-     "y": 978,
+     "y": 900,
      "em": "S12:tem-0.1",
      "rot": -1.2,
      "fs": 79,
@@ -979,5 +1160,6 @@
     }
    ]
   }
- }
+ },
+ "tela_cheia": 1
 }

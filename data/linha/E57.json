@@ -6,40 +6,40 @@
  "motivos": [],
  "tentativas": 0,
  "avisos_previa": 0,
- "modo": "so_capa",
- "run_id": "52105203458",
+ "modo": "completo",
+ "run_id": "52949990810",
  "pedido": null,
  "impressao": {
   "roteiro": "5ec6d1c2d2e203a0d31c6559201a0b0a72e3371ef37fef82b55cf858824ed0ba",
   "voz": "588bbdb37545200a0dfd79a4e82d6992ba488f40776935d74e9710412d71bab6",
-  "plano": "6bd954e1ca138930bef5c791c8618d8347299966e3c0a88d151f3393b893cdec",
-  "capa": "34db8d9da9ab32e47682f8bf107772bd2eb6c6fe60bdc17103822144fe0f87de"
+  "plano": "313b45a0a7f8a87a98a47a32ff8146404d4f4c99e849f7daaf65db99bf7123ae",
+  "capa": "6e8730e79c6fab3114696aefb6179e98d037f0f8116ef51a3f27d9d3b26f1535"
  },
  "versoes": {
-  "nucleo": 11,
-  "dores_luz": 14,
-  "commit": "6fe127c26af6"
+  "nucleo": 14,
+  "dores_luz": 21,
+  "commit": ""
  },
  "etapas": {
   "previa": {
    "ok": true,
-   "run": "51873520898",
-   "quando": "2026-12-26T01:09Z"
+   "run": "52949990810",
+   "quando": "2026-12-31T12:22Z"
   },
   "montagem": {
    "ok": true,
-   "run": "52105203458",
-   "quando": "2026-12-26T01:09Z"
+   "run": "52949990810",
+   "quando": "2026-12-31T12:22Z"
   },
   "conferencia": {
    "ok": true,
-   "run": "52105203458",
-   "quando": "2026-12-27T12:03Z"
+   "run": "52949990810",
+   "quando": "2026-12-31T12:22Z"
   }
  },
- "quando": "2026-12-27T12:03Z",
+ "quando": "2026-12-31T12:22Z",
  "dono_aprovou": true,
- "drive": "pedido",
+ "drive": null,
  "historico": [
   {
    "estado": "PRONTO_PARA_ASSISTIR",
@@ -54,6 +54,15 @@
    "motivos": [
     "so a capa trocada (APROVADO (30/12 10:42)). Volta: vnc/dores26-capa-802ee1a86a"
    ]
+  },
+  {
+   "estado": "PRONTO_PARA_ASSISTIR",
+   "run_id": "52105203458",
+   "quando": "2026-12-27T12:03Z",
+   "motivos": [
+    "versao anterior; trocada pela refeita com ok do dono (31/12/2026 09:17: \"APROVADO, TODOS!\"). Volta: vnc/dores26-617deb25af, vnc/dores26-capa-da5bdc0094, plano em prototipos/melhoria_estoque/originais/"
+   ]
   }
- ]
+ ],
+ "aprovacao": "dono, 31/12/2026 09:17: \"APROVADO, TODOS!\""
 }

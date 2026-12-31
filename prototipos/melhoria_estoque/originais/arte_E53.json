@@ -1,0 +1,866 @@
+{
+ "episode": "E53",
+ "motor": "fora_mesa",
+ "paleta": "vinho",
+ "quadro": "FORA DO CONTEXTO",
+ "versiculo": "O amor (...) não se alegra com a injustiça, mas regozija-se com a verdade; tudo sofre, tudo crê, tudo espera, tudo suporta.",
+ "frase_final": "NÃO SE ALEGRA COM A INJUSTIÇA",
+ "variacao": {
+  "objeto_simbolo": "o rosto de uma mulher calada na abertura, que no fim vira uma mulher lendo em paz na porta aberta",
+  "abertura": "gravura de uma mulher triste com o título inteiro; aos 2 s ela sai e entra outra, de rosto escondido, com CALAR A DOR?",
+  "transicao": "a camera varre a briga, encosta no rosto calado e abre no abraco",
+  "virada": "o pai que expulsa e o ACEITAR SER FERIDO caem; no lugar entra o versículo que quase ninguém cita, o de antes"
+ },
+ "estacoes": {
+  "A": [
+   0,
+   0
+  ],
+  "B": [
+   0,
+   1
+  ],
+  "C": [
+   1,
+   1
+  ],
+  "D": [
+   1,
+   2
+  ],
+  "E": [
+   0,
+   2
+  ],
+  "F": [
+   0,
+   3
+  ],
+  "G": [
+   1,
+   3
+  ],
+  "H": [
+   2,
+   2
+  ],
+  "I": [
+   2,
+   1
+  ],
+  "J": [
+   1,
+   0
+  ]
+ },
+ "capa": {
+  "top": "E53-dama"
+ },
+ "capa_motor": {
+  "x": 110,
+  "w": 860,
+  "y": 420,
+  "dx": [
+   0,
+   0,
+   0
+  ],
+  "modelo": "julgamento"
+ },
+ "obras": {
+  "E53-dama": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Radierung_-_Traurige_Dame_-_H_Barthelme%C3%9F_-_1915.jpg?width=3000",
+   "titulo": "Mulher triste (gravura)",
+   "autor": "Hans Barthelmeß",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.01,
+    0.98,
+    0.8
+   ]
+  },
+  "E53-dor": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carlton_Alfred_Smith%2C_1888_-_Recalling_the_Past.jpg?width=3000",
+   "titulo": "Lembrando o passado",
+   "autor": "Carlton Alfred Smith",
+   "lic": "Public domain",
+   "caixa": [
+    0.2,
+    0.3,
+    0.98,
+    0.8
+   ]
+  },
+  "E53-pai": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Outcast_%281851%29_-_Richard_Redgrave.jpg?width=3000",
+   "titulo": "A expulsa",
+   "autor": "Richard Redgrave",
+   "lic": "Public domain",
+   "caixa": [
+    0.38,
+    0.12,
+    0.98,
+    0.78
+   ]
+  },
+  "E53-paulo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fernando-gallego-san_pablo.jpg?width=3000",
+   "titulo": "São Paulo",
+   "autor": "Fernando Gallego",
+   "lic": "Public domain",
+   "caixa": [
+    0.05,
+    0.08,
+    0.98,
+    0.8
+   ]
+  },
+  "E53-paulo2": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1756_Palko_Heiliger_Paul_Kloster_Strahov_Prag_anagoria.jpg?width=3000",
+   "titulo": "São Paulo",
+   "autor": "Franz Xavier Karl Palko",
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0.14,
+    1,
+    0.84
+   ]
+  },
+  "E53-briga": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Steen_Argument_over_a_Card_Game.jpg?width=3000",
+   "titulo": "Discussão no jogo de cartas",
+   "autor": "Jan Steen",
+   "lic": "Public domain",
+   "caixa": [
+    0.2,
+    0.05,
+    0.99,
+    0.78
+   ]
+  },
+  "E53-peso": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Study_for_Breadwinners%2C_by_Walter_Langley.jpg?width=3000",
+   "titulo": "As que sustentam a casa (estudo)",
+   "autor": "Walter Langley",
+   "lic": "Public domain",
+   "caixa": [
+    0.06,
+    0.05,
+    0.74,
+    0.8
+   ]
+  },
+  "E53-calada": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%27Melancholie%27%2C_SK-A-2606.jpg?width=3000",
+   "titulo": "Melancolia",
+   "autor": "Jozef Israëls",
+   "lic": "CC0",
+   "caixa": [
+    0.1,
+    0.1,
+    0.98,
+    0.72
+   ]
+  },
+  "E53-justica": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PPN785803688_%28Iustitia%29_%28Die_sieben_Tugenden%29_%281593%29.jpg?width=3000",
+   "titulo": "Justiça (gravura)",
+   "autor": "Hendrick Goltzius; Jacob Matham",
+   "lic": "Public domain",
+   "caixa": [
+    0.03,
+    0.05,
+    0.97,
+    0.5
+   ]
+  },
+  "E53-amparo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%CE%92%CF%81%CF%85%CE%B6%CE%AC%CE%BA%CE%B7%CF%82%2C_%CE%98%CE%B5%CF%8C%CE%B4%CF%89%CF%81%CE%BF%CF%82_-_%CE%A0%CE%B1%CF%81%CE%B1%CE%BC%CF%85%CE%B8%CE%AF%CE%B1%2C_1847.jpg?width=3000",
+   "titulo": "Consolo",
+   "autor": "Theodoros Vryzakis",
+   "lic": "Public domain",
+   "caixa": [
+    0.18,
+    0.1,
+    0.78,
+    0.72
+   ]
+  },
+  "E53-amigas": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%27The_First_Grief%27_by_Daniel_Ridgway_Knight%2C_1892.jpg?width=3000",
+   "titulo": "A primeira dor",
+   "autor": "Daniel Ridgway Knight",
+   "lic": "Public domain",
+   "caixa": [
+    0.03,
+    0.16,
+    0.97,
+    0.7
+   ]
+  },
+  "E53-porta": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter_Ilsted_-_I_Haved%C3%B8ren.png?width=3000",
+   "titulo": "Na porta do jardim",
+   "autor": "Peter Ilsted",
+   "lic": "Public domain",
+   "caixa": [
+    0.05,
+    0.33,
+    0.95,
+    0.9
+   ]
+  }
+ },
+ "cenas": {
+  "S01": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.1,
+     1.1
+    ],
+    "giro": -1,
+    "foco": [
+     {
+      "em": "S01",
+      "x": 540,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.75
+     },
+     {
+      "em": "S01:já-0.4",
+      "x": 540,
+      "y": 830,
+      "z": 1.05,
+      "dur": 3.0
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E53-dama",
+     "x": 140,
+     "y": 400,
+     "w": 800,
+     "rot": 1.0,
+     "em": "S01",
+     "de": "dir",
+     "sai": "S01:já-0.42",
+     "som_sai": 0.75
+    },
+    {
+     "e": "tira",
+     "id": "a1",
+     "texto": "O AMOR TUDO",
+     "y": 792,
+     "em": "S01-0.5",
+     "rot": 1.4,
+     "fs": 84,
+     "sai": "S01:já-0.36",
+     "x": 51
+    },
+    {
+     "e": "tira",
+     "id": "a2",
+     "texto": "SUPORTA",
+     "y": 886,
+     "em": "S01-0.5",
+     "rot": -1.3,
+     "fs": 84,
+     "sai": "S01:já-0.3",
+     "x": 257
+    },
+    {
+     "e": "tira",
+     "id": "a0",
+     "texto": "ATÉ A INJUSTIÇA?",
+     "y": 1004,
+     "em": "S01+0.45",
+     "rot": 1.3,
+     "fs": 76,
+     "cor": "laranja",
+     "de": "esq",
+     "sai": "S01:já-0.36",
+     "som": 1.8,
+     "x": 26
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "a0",
+     "em": "S01+0.95",
+     "dur": 0.5,
+     "sai": "S01:já-0.38"
+    },
+    {
+     "e": "foto",
+     "obra": "E53-dor",
+     "x": 130,
+     "y": 400,
+     "w": 820,
+     "rot": -1.2,
+     "em": "S01:já-0.4",
+     "de": "esq",
+     "som": 2.6,
+     "sai": "S02-0.1"
+    },
+    {
+     "e": "tira",
+     "id": "a3",
+     "texto": "CALAR A DOR?",
+     "y": 964,
+     "em": "S01:calar-0.15",
+     "rot": -1.4,
+     "fs": 92,
+     "cor": "laranja",
+     "sai": "S02-0.05",
+     "som": 1.5,
+     "x": 43
+    }
+   ]
+  },
+  "S02": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "giro": 0.9
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E53-pai",
+     "x": 100,
+     "y": 402,
+     "w": 880,
+     "rot": 1.1,
+     "em": "S02-0.15",
+     "de": "cima",
+     "som": 1.6,
+     "sai": "S12-0.1"
+    },
+    {
+     "e": "tira",
+     "id": "a4",
+     "texto": "ACEITAR SER FERIDO",
+     "y": 986,
+     "em": "S02:aceite-0.2",
+     "rot": 1.3,
+     "fs": 66,
+     "sai": "S12-0.05",
+     "de": "dir",
+     "x": 26
+    },
+    {
+     "e": "caneta",
+     "forma": "x",
+     "alvo": "a4",
+     "em": "S02:ferido-0.09",
+     "dur": 0.32,
+     "sai": "S12-0.2"
+    }
+   ]
+  },
+  "S03": {
+   "estacao": "B",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "giro": -0.8
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E53-paulo",
+     "x": 110,
+     "y": 396,
+     "w": 860,
+     "rot": -1.0,
+     "em": "S03-0.4",
+     "de": "baixo"
+    },
+    {
+     "e": "etiqueta",
+     "texto": "1 CORÍNTIOS 13:7",
+     "x": 560,
+     "y": 430,
+     "em": "S03:versículo",
+     "rot": -1.3,
+     "z": 70
+    },
+    {
+     "e": "tira",
+     "id": "b2",
+     "texto": "TUDO SUPORTA",
+     "y": 975,
+     "fs": 92,
+     "em": "S03:suporta-0.25",
+     "rot": 1.3,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 50
+    }
+   ]
+  },
+  "S04": {
+   "estacao": "C",
+   "camera": {
+    "zoom": [
+     1.07,
+     1.0
+    ],
+    "giro": 1.1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E53-paulo2",
+     "x": 390,
+     "y": 396,
+     "w": 660,
+     "rot": 1.4,
+     "em": "S04-0.4",
+     "de": "dir",
+     "caixa": [
+      0.05,
+      0.14,
+      0.85,
+      0.84
+     ]
+    },
+    {
+     "e": "tira",
+     "id": "c1",
+     "texto": "UM VERSO",
+     "y": 560,
+     "fs": 70,
+     "em": "S04:um-0.1",
+     "rot": -1.6,
+     "de": "esq",
+     "x": 26
+    },
+    {
+     "e": "tira",
+     "id": "c2",
+     "texto": "ANTES",
+     "y": 860,
+     "fs": 170,
+     "em": "S04:antes-0.25",
+     "rot": -2.0,
+     "de": "esq",
+     "som": 1.6,
+     "cor": "laranja",
+     "x": 40
+    }
+   ]
+  },
+  "S05": {
+   "estacao": "D",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": 0.6,
+    "foco": [
+     {
+      "em": "S05:injustiça-0.4",
+      "x": 540,
+      "y": 760,
+      "z": 1.1,
+      "dur": 0.9
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "pagina",
+     "cena": "S05",
+     "apos": 0,
+     "ref": "1 CORÍNTIOS 13:6",
+     "ref_em": "S05-0.1",
+     "linhas": [
+      3,
+      3,
+      2,
+      3
+     ],
+     "marca": [
+      0,
+      5
+     ],
+     "marca_em": "S05:injustiça",
+     "y": 340,
+     "alt": 860,
+     "fs": 100,
+     "em": "S05-0.4",
+     "de": "baixo"
+    }
+   ]
+  },
+  "S06": {
+   "estacao": "E",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "giro": 0.4,
+    "foco": [
+     {
+      "em": "S06-1.6",
+      "x": 340,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.1
+     },
+     {
+      "em": "S06:igreja-0.2",
+      "x": 720,
+      "y": 830,
+      "z": 1.0,
+      "dur": 2.6
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E53-briga",
+     "x": -120,
+     "y": 396,
+     "w": 1320,
+     "rot": 0,
+     "em": "S06-0.42",
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "e2",
+     "texto": "ORGULHO E BRIGAS",
+     "y": 990,
+     "fs": 70,
+     "em": "S06:orgulho-0.15",
+     "rot": -1.3,
+     "de": "dir",
+     "cor": "laranja",
+     "x": 220
+    }
+   ]
+  },
+  "S07": {
+   "estacao": "F",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "giro": -0.9
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E53-peso",
+     "x": 40,
+     "y": 396,
+     "w": 1000,
+     "rot": 0.8,
+     "em": "S07-0.4",
+     "de": "baixo"
+    },
+    {
+     "e": "tira",
+     "id": "f1",
+     "texto": "NÃO DESISTIR",
+     "y": 985,
+     "fs": 98,
+     "em": "S07:não-0.15",
+     "rot": -1.4,
+     "de": "dir",
+     "cor": "laranja",
+     "x": 50
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "f1",
+     "em": "S07:amar",
+     "dur": 0.45
+    }
+   ]
+  },
+  "S08": {
+   "estacao": "G",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": 0.6,
+    "foco": [
+     {
+      "em": "S08:esconder-0.4",
+      "x": 520,
+      "y": 700,
+      "z": 1.34,
+      "dur": 1.6
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E53-calada",
+     "x": 80,
+     "y": 396,
+     "w": 920,
+     "rot": -0.6,
+     "em": "S08-0.4",
+     "de": "dir"
+    }
+   ]
+  },
+  "S09": {
+   "estacao": "H",
+   "camera": {
+    "zoom": [
+     1.06,
+     1.0
+    ],
+    "giro": 1.1
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E53-justica",
+     "x": 26,
+     "y": 396,
+     "w": 640,
+     "rot": -1.4,
+     "em": "S09-0.4",
+     "de": "esq",
+     "caixa": [
+      0.05,
+      0.05,
+      0.8,
+      0.5
+     ]
+    },
+    {
+     "e": "tira",
+     "id": "h1",
+     "texto": "PACIENTE",
+     "y": 560,
+     "fs": 66,
+     "em": "S09:paciente-0.2",
+     "rot": 1.4,
+     "de": "dir",
+     "x": 600
+    },
+    {
+     "e": "tira",
+     "id": "h2",
+     "texto": "DO LADO DA VERDADE",
+     "y": 1000,
+     "fs": 64,
+     "em": "S09:lado-0.2",
+     "rot": -1.2,
+     "de": "baixo",
+     "cor": "laranja",
+     "x": 30
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "h2",
+     "em": "S09:verdade-0.18",
+     "dur": 0.32
+    }
+   ]
+  },
+  "S10": {
+   "estacao": "I",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "giro": -0.7
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E53-amparo",
+     "x": 50,
+     "y": 610,
+     "w": 980,
+     "rot": 1.0,
+     "em": "S10-0.4",
+     "de": "baixo",
+     "caixa": [
+      0.18,
+      0.1,
+      0.78,
+      0.5
+     ]
+    },
+    {
+     "e": "tira",
+     "id": "i1",
+     "texto": "PEDIR AJUDA",
+     "y": 345,
+     "fs": 100,
+     "em": "S10:pedir-0.2",
+     "rot": -1.4,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 50
+    },
+    {
+     "e": "tira",
+     "id": "i2",
+     "texto": "FALTA DE AMOR",
+     "y": 475,
+     "fs": 80,
+     "em": "S10:isso-0.1",
+     "rot": 1.3,
+     "de": "dir",
+     "x": 120
+    },
+    {
+     "e": "caneta",
+     "forma": "x",
+     "alvo": "i2",
+     "em": "S10:falta",
+     "dur": 0.5
+    }
+   ]
+  },
+  "S11": {
+   "estacao": "J",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "giro": 0.8
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E53-amigas",
+     "x": 60,
+     "y": 396,
+     "w": 960,
+     "rot": 0.8,
+     "em": "S11-0.4",
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "j2",
+     "texto": "LIGUE 180",
+     "y": 945,
+     "fs": 134,
+     "em": "S11:ligue-0.2",
+     "rot": -1.4,
+     "de": "esq",
+     "som": 1.6,
+     "cor": "laranja",
+     "x": 60
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "j2",
+     "em": "S11:atende",
+     "dur": 0.6
+    }
+   ]
+  },
+  "S12": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.03,
+     0.98
+    ],
+    "giro": -0.8
+   },
+   "elementos": [
+    {
+     "e": "foto",
+     "obra": "E53-porta",
+     "x": 110,
+     "y": 398,
+     "w": 860,
+     "rot": 1.0,
+     "em": "S12+0.05",
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "a5",
+     "texto": "O AMOR",
+     "y": 812,
+     "em": "S12:você",
+     "rot": -1.3,
+     "fs": 78,
+     "de": "dir",
+     "x": 64
+    },
+    {
+     "e": "tira",
+     "id": "a6",
+     "texto": "NÃO SE ALEGRA",
+     "y": 904,
+     "em": "S12:que",
+     "rot": 1.2,
+     "fs": 82,
+     "de": "esq",
+     "x": 44
+    },
+    {
+     "e": "tira",
+     "id": "a7",
+     "texto": "COM A INJUSTIÇA",
+     "y": 1000,
+     "em": "S12:nunca-0.3",
+     "rot": -1.1,
+     "fs": 78,
+     "cor": "laranja",
+     "de": "dir",
+     "som": 1.6,
+     "x": 25
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "a7",
+     "em": "S12:deveria",
+     "dur": 0.6
+    }
+   ]
+  }
+ }
+}

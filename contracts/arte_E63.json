@@ -231,6 +231,90 @@
     0.99,
     0.96
    ]
+  },
+  "E63-hammershoi1": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%27Interior%27%2C_painting_by_Vilhelm_Hammersh%C3%B8i%2C_1890.jpg?width=3000",
+   "titulo": "O quarto",
+   "autor": "Vilhelm Hammershøi",
+   "lic": "Public domain"
+  },
+  "E63-hammershoi10": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammersh%C3%B8i_-_Interior_with_the_Artist%27s_Wife_-_NG.M.03352_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+   "titulo": "Mulher junto ao sofá",
+   "autor": "Vilhelm Hammershøi",
+   "lic": "Public domain"
+  },
+  "E63-levitan9": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac_Levitan_-_Au-dessus_du_repos_%C3%A9ternel.jpg",
+   "titulo": "Sobre a paz eterna",
+   "autor": "Isaac Levitan",
+   "lic": "Public domain"
+  },
+  "E63-cole4": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cole_Thomas_The_Course_of_Empire_The_Savage_State_1836.jpg?width=3000",
+   "titulo": "O estado selvagem",
+   "autor": "Thomas Cole",
+   "lic": "Public domain"
+  },
+  "E63-church4": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Twilight_in_the_Wilderness_by_Frederic_Edwin_Church_%283%29.jpg?width=3000",
+   "titulo": "Crepúsculo no ermo",
+   "autor": "Frederic Edwin Church",
+   "lic": "Public domain"
+  },
+  "E63-rousseau3": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Th%C3%A9odore_Rousseau_-_Landscape_-_1975.668_-_Art_Institute_of_Chicago.jpg",
+   "titulo": "O morro escuro",
+   "autor": "Théodore Rousseau",
+   "lic": "Public domain"
+  },
+  "E63-rousseau12": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Th%C3%A9odore_Rousseau_006.jpg",
+   "titulo": "A charneca vermelha",
+   "autor": "Théodore Rousseau",
+   "lic": "Public domain"
+  },
+  "E63-ruisdael9": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob_van_Ruisdael_-_Winter_Landscape_Mauritshuis.jpg",
+   "titulo": "Casas no inverno",
+   "autor": "Jacob van Ruisdael",
+   "lic": "Public domain"
+  },
+  "E63-achenbach7": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andreas_Achenbach_-_Norwegische_Landschaft_%281837%29.jpg?width=3000",
+   "titulo": "Costa da Noruega",
+   "autor": "Andreas Achenbach",
+   "lic": "Public domain"
+  },
+  "E63-witte12": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emanuel_de_Witte_-_Kerkinterieur_-_BR0001_%28R462%29_-_Rijksmuseum_Twenthe.jpg",
+   "titulo": "O templo ao cair da tarde",
+   "autor": "Emanuel de Witte",
+   "lic": "Public domain"
+  },
+  "E63-koekkoek2": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barend_Cornelis_Koekkoek_001.jpg",
+   "titulo": "Estrada coberta de neve",
+   "autor": "Barend Cornelis Koekkoek",
+   "lic": "Public domain"
+  },
+  "E63-hammershoi3": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammersh%C3%B8i_Sunny_Interior.jpg?width=3000",
+   "titulo": "O sofá ao sol",
+   "autor": "Vilhelm Hammershøi",
+   "lic": "CC0"
   }
  },
  "cenas": {
@@ -260,6 +344,14 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E63-hammershoi1",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E63-chora",
@@ -361,6 +453,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E63-hammershoi10",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E63-viuva",
      "x": 430,
@@ -396,7 +496,7 @@
      "e": "tira",
      "id": "b2",
      "texto": "NÃO CHORE",
-     "y": 965,
+     "y": 880,
      "fs": 110,
      "em": "S02:não-0.23",
      "rot": -1.2,
@@ -418,12 +518,20 @@
       "em": "S03:deu-0.5",
       "x": 540,
       "y": 780,
-      "z": 1.07,
+      "z": 1.02,
       "dur": 0.9
      }
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E63-levitan9",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "tira",
      "id": "r1",
@@ -504,6 +612,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E63-cole4",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E63-noticia",
      "x": -130,
@@ -523,7 +639,7 @@
      "e": "tira",
      "id": "d2",
      "texto": "PERDEU OS FILHOS",
-     "y": 995,
+     "y": 900,
      "fs": 72,
      "em": "S04:perdeu-0.2",
      "rot": 1.2,
@@ -543,6 +659,14 @@
     "giro": -0.7
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E63-church4",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E63-adorou",
@@ -576,6 +700,14 @@
     "giro": 1.0
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E63-rousseau3",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E63-fe",
@@ -618,7 +750,7 @@
      "e": "tira",
      "id": "f2",
      "texto": "NO MESMO HOMEM",
-     "y": 1000,
+     "y": 900,
      "fs": 74,
      "em": "S06:mesmo-0.25",
      "rot": 1.2,
@@ -638,6 +770,14 @@
     "giro": -0.6
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E63-rousseau12",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E63-amigos",
@@ -706,6 +846,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E63-ruisdael9",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E63-lamento",
      "x": 50,
@@ -719,7 +867,7 @@
      "e": "tira",
      "id": "h1",
      "texto": "LAMENTOU",
-     "y": 955,
+     "y": 880,
      "fs": 106,
      "em": "S08:muito+0.05",
      "rot": -1.3,
@@ -740,6 +888,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E63-achenbach7",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E63-culpa",
      "x": 40,
@@ -753,7 +909,7 @@
      "e": "tira",
      "id": "i1",
      "texto": "A CULPA ERA DELE",
-     "y": 995,
+     "y": 900,
      "fs": 74,
      "em": "S09:culpa-0.3",
      "rot": 1.2,
@@ -781,6 +937,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E63-witte12",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E63-veu",
      "x": 120,
@@ -794,7 +958,7 @@
      "e": "tira",
      "id": "j1",
      "texto": "É ORAÇÃO",
-     "y": 950,
+     "y": 880,
      "fs": 122,
      "em": "S10:oração-0.3",
      "rot": -1.2,
@@ -837,6 +1001,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E63-koekkoek2",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E63-vizinhas",
      "x": -130,
@@ -865,6 +1037,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E63-hammershoi3",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E63-companhia",
      "x": 100,
@@ -885,7 +1065,7 @@
      "e": "tira",
      "id": "l1",
      "texto": "O NOME DO SENHOR",
-     "y": 978,
+     "y": 900,
      "em": "S12:não-0.1",
      "rot": -1.2,
      "fs": 68,
@@ -903,5 +1083,6 @@
     }
    ]
   }
- }
+ },
+ "tela_cheia": 1
 }
