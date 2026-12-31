@@ -1,6 +1,6 @@
 // MOTOR HISTORIAS DA BIBLIA - "Dentro da pintura". Cor plena; luz abre no rosto; titulo atras da figura; a camera atravessa a figura e entra na proxima cena; foco troca de personagem.
 let CE=[],VS=[],MO,MU;const OURO='#f3cf8e';
-window.montar=p=>{const pl=$('palco');pl.innerHTML='';MO=MONT[p.montagem||'dentro'];if(!MO)throw Error('montagem desconhecida: '+p.montagem);MU=pl;AL=p.montagem=='profundidade'||MO==MONT.dentro&&!p.capa_texto?1920:1330;if(MO!=MONT.dentro){pl.innerHTML='<div class=f id=mundo></div>';MU=$('mundo')}const ks=Object.keys(p.cenas);
+window.montar=p=>{const pl=$('palco');pl.innerHTML='';MO=MONT[p.montagem||'dentro'];if(!MO)throw Error('montagem desconhecida: '+p.montagem);MU=pl;AL=p.montagem=='profundidade'||MO==MONT.dentro?1920:1330;if(MO!=MONT.dentro){pl.innerHTML='<div class=f id=mundo></div>';MU=$('mundo')}const ks=Object.keys(p.cenas);
  ks.forEach((s,i)=>{const c=p.cenas[s],b2=/^(S\d\d)b$/.exec(s),k0=CENA[b2?b2[1]:s],k={ini:b2?ref(c.em):k0.ini,fim:p.cenas[s+'b']?ref(p.cenas[s+'b'].em):k0.fim},d=document.createElement('div');d.className='cena';d.style.zIndex=100-i;const tr=c.saida||'fusao';if(!['fusao','atravessar','vela'].includes(tr))throw Error('saida desconhecida: '+tr);
   if(!['revelar','foco','passeio'].includes(c.tipo))throw Error('tipo de cena desconhecido: '+c.tipo);if(tr=='atravessar'&&!c.frente)throw Error(s+': atravessar exige frente (figura recortada)');
   d.innerHTML=`<img class=bg src=${c.arqs.f}>`+(c.titulo?`<div class=tit style="top:335px;font-size:${c.corpo||350}px;line-height:1">${c.titulo}</div>`:'')+(c.frente?`<img class=fg src=${c.arqs.r}>`:'')+(c.tipo=='revelar'?'<div class="f lz"></div>':'')+(c.fogo?'<div class=fogo></div>':'');
@@ -33,7 +33,7 @@ window.quadro=t=>{const fl=1+.05*Math.sin(t*9)+.04*Math.sin(t*5.3);
  if(MO.q)MO.q(t);
  const kv=CE.reduce((m,o)=>o.tr=='vela'&&o.i<o.n-1?Math.max(m,R(t,o.b-.7,o.b-.05)*(1-R(t,o.b+.08,o.b+1))):m,0);$('ve').style.background=kv>0?`radial-gradient(circle at 50% 32%,#0000 ${L(95,-8,kv)}%,#070302 ${L(140,0,kv)}%)`:'none';
  const p0=P.cenas.S01b?CE[1]:CE[0];$('sel').style.opacity=R(t,.3,1)*(1-R(t,Math.min(p0.b-.6,ref(P.selo_ate||p0.b-.6)),Math.min(p0.b-.2,ref(P.selo_ate||p0.b-.6)+.4)));const pa=P.passagem_em?ref(P.passagem_em):1e9;$('pas').style.opacity=R(t,pa,pa+.6)*(1-R(t,pa+3.4,pa+4));
- $('veu').style.opacity=.85*(1-R(t,FIM-2.95,FIM-2.6));legenda(t,{cor:OURO,verso:VS,mudo:P.selo_ate?[[0,ref(P.selo_ate)]]:[]});poeira(t,'#ffcf8a',.7*R(t,.6,2.5));grao(t,.34)};
+ $('veu').style.opacity=P.capa_texto?.85:.85*R(t,.75,1.6)*(1-R(t,FIM-2.95,FIM-2.6));legenda(t,{cor:OURO,verso:VS,mudo:P.selo_ate?[[0,ref(P.selo_ate)]]:[]});poeira(t,'#ffcf8a',.7*R(t,.6,2.5));grao(t,.34)};
 
 // ---------- MONTAGENS (dono, 26/12/2026): o estilo e um so, a estrutura muda. 'dentro' e a original e nao passa por nada daqui.
 const add=(p,h)=>p.insertAdjacentHTML('beforeend',h),passos=(t,l)=>{let v=l[0].slice(2);for(let i=1;i<l.length;i++){const [a,b,...q]=l[i],k=R(t,a,b);v=v.map((x,j)=>x+(q[j]-x)*k)}return v},HV=1250;   // HV: altura da pintura que aparece (abaixo dela fica a legenda)

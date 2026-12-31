@@ -29,7 +29,7 @@
 ## HISTÓRIAS DA BÍBLIA: "Dentro da pintura"
 ![modelo](img/modelo_HISTORIAS.jpg)
 
-- **Motor:** `historias_pintura` v18. Aprovado: 30/12/2026 21:33, HISTÓRIAS 5: "esses fade cobrindo boa área do video não está aprovado, isso deve sair dos motores, a pintura deve ocupar o vídeo todo, como você fez agora nos últimos vídeos". Episódio-modelo: `contracts/arte_E39.json`.
+- **Motor:** `historias_pintura` v19. Aprovado: 30/12/2026 21:33, HISTÓRIAS 5: "esses fade cobrindo boa área do video não está aprovado, isso deve sair dos motores, a pintura deve ocupar o vídeo todo, como você fez agora nos últimos vídeos". Episódio-modelo: `contracts/arte_E39.json`.
 - **Sempre igual:** pintura em cor plena ou gravura da própria história; câmera que entra na pintura (atravessa a figura na montagem original); nome grande dourado atrás da figura na abertura; legenda branca, palavra falada em dourado; história em terceira pessoa.
 - **Muda a cada episódio:** montagem (6, sempre sorteada, nunca igual às 3 últimas): dentro da pintura, galeria, teatro, retábulo, mergulho, profundidade (aprovada em 30/12/2026 no lugar do mosaico, aposentado); figura da abertura e a segunda pintura em que a câmera cai; caminho da câmera; travessias e saídas; sons ligados à cena; trilha.
 - **Nunca:** preto e branco com ponto dourado (é do DORES); papel e tiras (é do FORA); personagem de outra história com o nome trocado; faixa escura no alto por causa da logo (dono, 29/12/2026 21:06).
