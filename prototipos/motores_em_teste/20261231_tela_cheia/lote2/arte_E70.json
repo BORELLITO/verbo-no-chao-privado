@@ -1,0 +1,769 @@
+{
+ "episode": "E70",
+ "motor": "historias_pintura",
+ "quadro": "HISTÓRIAS DA BÍBLIA",
+ "passagem": "Marcos 4:35-41",
+ "passagem_em": "S02:discípulos",
+ "variacao": {
+  "objeto_simbolo": "o barco: cheio de água na abertura, virado pelas ondas no meio e parado no lago calmo no fim",
+  "abertura": "o barco com Jesus dormindo, com o nome dele atrás; na palavra tempestade a onda toma a tela",
+  "transicao": "galeria: a câmera anda pela parede do museu e entra em cada quadro",
+  "virada": "depois de Emudece a imagem passa da onda para o lago liso, sem ninguém"
+ },
+ "capa": {
+  "top": "E70-fala"
+ },
+ "capa_motor": {
+  "cena": "S09",
+  "linhas": [
+   "acalma a",
+   "tempestade"
+  ],
+  "ajuste": {
+   "titulo": "JESUS",
+   "corpo": 300,
+   "pontos": [
+    [
+     0.43,
+     0.25,
+     1.1
+    ],
+    [
+     0.42,
+     0.17,
+     1.85
+    ]
+   ],
+   "frente": {
+    "sombra": 0.5,
+    "cheio": true,
+    "desfoque": 14,
+    "perto": [
+     [
+      0.35,
+      0.24
+     ],
+     [
+      0.3,
+      0.21
+     ],
+     [
+      0.27,
+      0.17
+     ],
+     [
+      0.265,
+      0.12
+     ],
+     [
+      0.245,
+      0.085
+     ],
+     [
+      0.27,
+      0.08
+     ],
+     [
+      0.295,
+      0.12
+     ],
+     [
+      0.31,
+      0.18
+     ],
+     [
+      0.355,
+      0.2
+     ],
+     [
+      0.385,
+      0.195
+     ],
+     [
+      0.375,
+      0.16
+     ],
+     [
+      0.385,
+      0.125
+     ],
+     [
+      0.42,
+      0.11
+     ],
+     [
+      0.455,
+      0.125
+     ],
+     [
+      0.465,
+      0.16
+     ],
+     [
+      0.455,
+      0.195
+     ],
+     [
+      0.5,
+      0.21
+     ],
+     [
+      0.555,
+      0.2
+     ],
+     [
+      0.585,
+      0.17
+     ],
+     [
+      0.605,
+      0.135
+     ],
+     [
+      0.625,
+      0.15
+     ],
+     [
+      0.62,
+      0.19
+     ],
+     [
+      0.59,
+      0.235
+     ],
+     [
+      0.53,
+      0.255
+     ],
+     [
+      0.5,
+      0.26
+     ],
+     [
+      0.51,
+      0.34
+     ],
+     [
+      0.54,
+      0.42
+     ],
+     [
+      0.55,
+      0.5
+     ],
+     [
+      0.36,
+      0.5
+     ],
+     [
+      0.37,
+      0.4
+     ],
+     [
+      0.385,
+      0.32
+     ],
+     [
+      0.375,
+      0.26
+     ]
+    ],
+    "ancora": [
+     0.42,
+     0.17
+    ],
+    "x0": 540,
+    "x1": 540,
+    "y0": 800,
+    "y1": 800,
+    "z0": 1.5,
+    "z1": 1.5,
+    "passa": 540
+   }
+  }
+ },
+ "obras": {
+  "E70-dorme": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne_Delacroix_-_Christ_on_the_Sea_of_Galilee_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Cristo no mar da Galileia",
+   "autor": "Eugène Delacroix",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ]
+  },
+  "E70-temporal": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Backhuysen%2C_Ludolf%2C_I_-_Christ_in_the_Storm_on_the_Sea_of_Galilee_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Cristo na tempestade no mar da Galileia",
+   "autor": "Ludolf Bakhuizen",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ],
+   "luz": [
+    0.8,
+    0.02,
+    0.85
+   ]
+  },
+  "E70-margem": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christus_stilt_de_storm_op_het_meer%2C_RP-P-OB-28.122.jpg?width=3000",
+   "titulo": "Jesus e os discípulos junto ao barco (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.185,
+    0.18,
+    0.815,
+    0.785
+   ]
+  },
+  "E70-lago": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Town_of_Tiberias_looking_towards_Lebanon._David_Roberts._1855.jpg?width=3000",
+   "titulo": "Tiberíades (litografia)",
+   "autor": "David Roberts",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.02,
+    0.96,
+    0.96
+   ]
+  },
+  "E70-vento": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brueghel%2C_Jan_I_-_Christ_in_the_Storm_on_the_Sea_of_Galilee_-_1596.jpg?width=3000",
+   "titulo": "Cristo na tempestade no mar da Galileia (1596)",
+   "autor": "Jan Brueghel, o Velho",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ]
+  },
+  "E70-ondas": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Simon_de_Vlieger_-_Calming_the_storm.jpg?width=3000",
+   "titulo": "Jesus acalma a tempestade",
+   "autor": "Simon de Vlieger",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ],
+   "luz": [
+    0.75,
+    0.02,
+    0.8
+   ]
+  },
+  "E70-medo": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Simon_de_Vos_-_Christ_on_the_sea_of_Galilee.jpg?width=3000",
+   "titulo": "Cristo no mar da Galileia",
+   "autor": "Simon de Vos",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ]
+  },
+  "E70-popa": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne_Delacroix_-_Christ_Endormi_pendant_la_Temp%C3%AAte.jpg?width=3000",
+   "titulo": "Cristo dorme durante a tempestade",
+   "autor": "Eugène Delacroix",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ]
+  },
+  "E70-acorda": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Storm_op_het_meer_van_Galilea_Domine_salva_nos_perimvs_%28titel_op_object%29%2C_RP-P-1926-630.jpg?width=3000",
+   "titulo": "Senhor, salva-nos (gravura)",
+   "autor": "Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.02,
+    0.045,
+    0.985,
+    0.925
+   ]
+  },
+  "E70-fala": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jarnefelt_Eero_Altarpiece_in_Raahe_1926.JPG?width=3000",
+   "titulo": "Jesus acalma a tempestade (retábulo de Raahe, 1926)",
+   "autor": "Eero Järnefelt",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ]
+  },
+  "E70-calmo": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_Ci%C4%85gli%C5%84ski_-_Lake_Tiberias._From_the_journey_to_Palestine_-_MP_1567_MNW_-_National_Museum_in_Warsaw.jpg?width=3000",
+   "titulo": "O lago de Tiberíades",
+   "autor": "Jan Ciągliński",
+   "lic": "Public domain",
+   "caixa": [
+    0.04,
+    0.06,
+    0.94,
+    0.94
+   ]
+  },
+  "E70-pergunta": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Head_of_Christ_MET_DP145916.jpg?width=3000",
+   "titulo": "Cabeça de Cristo",
+   "autor": "Oficina de Rembrandt",
+   "lic": "CC0",
+   "caixa": [
+    0.07,
+    0.08,
+    0.92,
+    0.89
+   ],
+   "luz": [
+    0.8,
+    0.02,
+    0.8
+   ]
+  },
+  "E70-quem": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Konrad_Witz._Der_Wunderbare_Fischzug_%281444%29.jpg?width=3000",
+   "titulo": "Jesus e os discípulos no lago (1444)",
+   "autor": "Konrad Witz",
+   "lic": "Public domain",
+   "caixa": [
+    0.07,
+    0.07,
+    0.94,
+    0.94
+   ]
+  },
+  "E70-fim": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edmund_von_W%C3%B6rndle_Stadt_und_See_Tiberias_1869.jpg?width=3000",
+   "titulo": "A cidade e o lago de Tiberíades (1869)",
+   "autor": "Edmund von Wörndle",
+   "lic": "Public domain",
+   "caixa": [
+    0.008,
+    0.008,
+    0.992,
+    0.992
+   ]
+  }
+ },
+ "cenas": {
+  "S01": {
+   "tipo": "revelar",
+   "obra": "E70-dorme",
+   "aceso": true,
+   "titulo": "JESUS",
+   "corpo": 300,
+   "pontos": [
+    [
+     0.42,
+     0.38,
+     1.2
+    ],
+    [
+     0.4,
+     0.36,
+     1.32
+    ]
+   ],
+   "frente": {
+    "sombra": 0.55,
+    "cheio": true,
+    "perto": [
+     [
+      0.07,
+      0.24
+     ],
+     [
+      0.13,
+      0.2
+     ],
+     [
+      0.13,
+      0.13
+     ],
+     [
+      0.2,
+      0.1
+     ],
+     [
+      0.3,
+      0.13
+     ],
+     [
+      0.36,
+      0.19
+     ],
+     [
+      0.41,
+      0.23
+     ],
+     [
+      0.41,
+      0.17
+     ],
+     [
+      0.45,
+      0.1
+     ],
+     [
+      0.49,
+      0.12
+     ],
+     [
+      0.53,
+      0.21
+     ],
+     [
+      0.56,
+      0.29
+     ],
+     [
+      0.6,
+      0.27
+     ],
+     [
+      0.6,
+      0.17
+     ],
+     [
+      0.625,
+      0.08
+     ],
+     [
+      0.65,
+      0.14
+     ],
+     [
+      0.69,
+      0.19
+     ],
+     [
+      0.68,
+      0.27
+     ],
+     [
+      0.66,
+      0.33
+     ],
+     [
+      0.67,
+      0.42
+     ],
+     [
+      0.7,
+      0.5
+     ],
+     [
+      0.8,
+      0.53
+     ],
+     [
+      0.895,
+      0.56
+     ],
+     [
+      0.88,
+      0.65
+     ],
+     [
+      0.83,
+      0.735
+     ],
+     [
+      0.76,
+      0.76
+     ],
+     [
+      0.68,
+      0.745
+     ],
+     [
+      0.55,
+      0.71
+     ],
+     [
+      0.42,
+      0.67
+     ],
+     [
+      0.3,
+      0.6
+     ],
+     [
+      0.22,
+      0.52
+     ],
+     [
+      0.13,
+      0.42
+     ],
+     [
+      0.08,
+      0.33
+     ]
+    ],
+    "ancora": [
+     0.45,
+     0.42
+    ],
+    "desfoque": 12,
+    "x0": 590,
+    "x1": 585,
+    "y0": 1035,
+    "y1": 1035,
+    "z0": 0.64,
+    "z1": 0.69,
+    "passa": 400
+   }
+  },
+  "S01b": {
+   "tipo": "passeio",
+   "obra": "E70-temporal",
+   "pontos": [
+    [
+     0.42,
+     0.72,
+     2.0
+    ],
+    [
+     0.42,
+     0.68,
+     1.5
+    ]
+   ],
+   "em": "S01:tempestade-0.1"
+  },
+  "S02": {
+   "tipo": "passeio",
+   "obra": "E70-margem",
+   "pontos": [
+    [
+     0.6,
+     0.42,
+     1.25
+    ],
+    [
+     0.63,
+     0.31,
+     1.7
+    ]
+   ]
+  },
+  "S03": {
+   "tipo": "passeio",
+   "obra": "E70-lago",
+   "pontos": [
+    [
+     0.45,
+     0.58,
+     1.7
+    ],
+    [
+     0.6,
+     0.52,
+     1.6
+    ]
+   ]
+  },
+  "S04": {
+   "tipo": "passeio",
+   "obra": "E70-vento",
+   "pontos": [
+    [
+     0.7,
+     0.45,
+     1.3
+    ],
+    [
+     0.3,
+     0.55,
+     1.55
+    ]
+   ],
+   "suave": true
+  },
+  "S05": {
+   "tipo": "passeio",
+   "obra": "E70-ondas",
+   "pontos": [
+    [
+     0.4,
+     0.68,
+     2.0
+    ],
+    [
+     0.45,
+     0.62,
+     1.4
+    ]
+   ]
+  },
+  "S06": {
+   "tipo": "passeio",
+   "obra": "E70-medo",
+   "pontos": [
+    [
+     0.26,
+     0.5,
+     1.7
+    ],
+    [
+     0.27,
+     0.5,
+     2.3
+    ]
+   ]
+  },
+  "S07": {
+   "tipo": "passeio",
+   "obra": "E70-popa",
+   "pontos": [
+    [
+     0.34,
+     0.44,
+     1.4
+    ],
+    [
+     0.27,
+     0.4,
+     2.2
+    ]
+   ]
+  },
+  "S08": {
+   "tipo": "passeio",
+   "obra": "E70-acorda",
+   "pontos": [
+    [
+     0.42,
+     0.47,
+     1.7
+    ],
+    [
+     0.7,
+     0.5,
+     1.8
+    ]
+   ],
+   "suave": true
+  },
+  "S09": {
+   "tipo": "passeio",
+   "obra": "E70-fala",
+   "pontos": [
+    [
+     0.44,
+     0.12,
+     2.2
+    ],
+    [
+     0.42,
+     0.12,
+     2.65
+    ]
+   ]
+  },
+  "S10": {
+   "tipo": "passeio",
+   "obra": "E70-calmo",
+   "pontos": [
+    [
+     0.35,
+     0.5,
+     1.5
+    ],
+    [
+     0.6,
+     0.5,
+     1.25
+    ]
+   ]
+  },
+  "S11": {
+   "tipo": "passeio",
+   "obra": "E70-pergunta",
+   "pontos": [
+    [
+     0.5,
+     0.42,
+     1.0
+    ],
+    [
+     0.54,
+     0.4,
+     1.25
+    ]
+   ]
+  },
+  "S11b": {
+   "tipo": "passeio",
+   "obra": "E70-quem",
+   "pontos": [
+    [
+     0.4,
+     0.52,
+     1.6
+    ],
+    [
+     0.6,
+     0.55,
+     1.7
+    ]
+   ],
+   "em": "S11:diziam-0.4"
+  },
+  "S12": {
+   "tipo": "passeio",
+   "obra": "E70-fim",
+   "pontos": [
+    [
+     0.75,
+     0.5,
+     1.6
+    ],
+    [
+     0.6,
+     0.5,
+     1.2
+    ]
+   ]
+  }
+ },
+ "montagem": "galeria",
+ "tela_cheia": 1
+}

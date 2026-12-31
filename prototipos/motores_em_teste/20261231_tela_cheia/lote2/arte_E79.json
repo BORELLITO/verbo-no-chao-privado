@@ -1,0 +1,815 @@
+{
+ "episode": "E79",
+ "motor": "historias_pintura",
+ "quadro": "HISTÓRIAS DA BÍBLIA",
+ "montagem": "dentro",
+ "passagem": "Lucas 24:13-35",
+ "passagem_em": "S02:terceiro",
+ "variacao": {
+  "objeto_simbolo": "o rosto de Jesus: ao lado deles sem ser reconhecido na abertura, reconhecido à mesa no fim",
+  "abertura": "Jesus entre dois rostos na sombra, com EMAÚS aceso atrás; a câmera o atravessa e encontra os dois discípulos ao lado dele",
+  "transicao": "dentro da pintura: atravessa Jesus na abertura; a luz fecha depois da cruz, quando a noite chega e quando ele desaparece",
+  "virada": "o pão partido: a câmera vai das mãos ao rosto, e o rosto toma a tela quando os olhos se abrem"
+ },
+ "capa": {
+  "top": "E79-explica"
+ },
+ "capa_motor": {
+  "linhas": [
+   "o estranho",
+   "no caminho"
+  ],
+  "ajuste": {
+   "frente": {
+    "sombra": 0.5,
+    "cheio": true,
+    "desfoque": 14,
+    "perto": [
+     [
+      0.42,
+      0.288
+     ],
+     [
+      0.443,
+      0.213
+     ],
+     [
+      0.451,
+      0.158
+     ],
+     [
+      0.457,
+      0.094
+     ],
+     [
+      0.48,
+      0.054
+     ],
+     [
+      0.525,
+      0.032
+     ],
+     [
+      0.576,
+      0.034
+     ],
+     [
+      0.606,
+      0.063
+     ],
+     [
+      0.623,
+      0.107
+     ],
+     [
+      0.633,
+      0.171
+     ],
+     [
+      0.639,
+      0.221
+     ],
+     [
+      0.653,
+      0.274
+     ],
+     [
+      0.735,
+      0.296
+     ],
+     [
+      0.831,
+      0.407
+     ],
+     [
+      0.872,
+      0.539
+     ],
+     [
+      0.888,
+      0.693
+     ],
+     [
+      0.888,
+      1.002
+     ],
+     [
+      0.214,
+      1.002
+     ],
+     [
+      0.235,
+      0.803
+     ],
+     [
+      0.163,
+      0.649
+     ],
+     [
+      0.108,
+      0.561
+     ],
+     [
+      0.118,
+      0.44
+     ],
+     [
+      0.173,
+      0.396
+     ],
+     [
+      0.173,
+      0.208
+     ],
+     [
+      0.21,
+      0.094
+     ],
+     [
+      0.249,
+      0.208
+     ],
+     [
+      0.235,
+      0.407
+     ],
+     [
+      0.296,
+      0.363
+     ],
+     [
+      0.382,
+      0.327
+     ]
+    ],
+    "ancora": [
+     0.541,
+     0.164
+    ],
+    "x0": 540,
+    "x1": 540,
+    "y0": 790,
+    "y1": 790,
+    "z0": 1.0,
+    "z1": 1.0,
+    "passa": 540
+   }
+  }
+ },
+ "obras": {
+  "E79-lauder": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Scott_Lauder_%281803-1869%29_-_Christ_and_the_Two_Disciples_on_the_Way_to_Emmaus_-_50-1912_-_Dundee_Art_Galleries_and_Museums.jpg?width=3000",
+   "titulo": "Cristo e os dois discípulos a caminho de Emaús",
+   "autor": "Robert Scott Lauder",
+   "lic": "Public domain",
+   "caixa": [
+    0.0045,
+    0.0037,
+    0.9955,
+    0.7556
+   ],
+   "luz": [
+    0.68,
+    0.01,
+    0.92
+   ]
+  },
+  "E79-melone": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Altobello_Melone_-_The_Road_to_Emmaus_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "O caminho de Emaús",
+   "autor": "Altobello Melone",
+   "lic": "Public domain",
+   "caixa": [
+    0.0142,
+    0.0148,
+    0.9823,
+    0.7481
+   ]
+  },
+  "E79-morte": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Willem_van_Herp_%28Atr.%29_-_The_entombment_of_Christ.jpg?width=3000",
+   "titulo": "O sepultamento de Cristo",
+   "autor": "Atribuído a Willem van Herp",
+   "lic": "Public domain",
+   "caixa": [
+    0.0103,
+    0.014,
+    0.9897,
+    0.8326
+   ],
+   "luz": [
+    0.9,
+    0.01,
+    0.9
+   ]
+  },
+  "E79-estrada": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Bril_-_Italienische_Gebirgslandschaft_mit_Gang_nach_Emmaus_-_4824_-_Bavarian_State_Painting_Collections.jpg?width=3000",
+   "titulo": "Paisagem de montanha com o caminho de Emaús",
+   "autor": "Paul Bril",
+   "lic": "Public domain",
+   "caixa": [
+    0.0103,
+    0.0136,
+    0.9897,
+    0.9864
+   ],
+   "luz": [
+    0.95,
+    0.01,
+    0.95
+   ]
+  },
+  "E79-chega": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christ_on_the_Road_to_Emmaus_G-001552-20120605.jpg?width=3000",
+   "titulo": "Cristo a caminho de Emaús",
+   "autor": "Pintor não identificado, Estados Unidos, século 18",
+   "lic": "Public domain",
+   "caixa": [
+    0.0103,
+    0.0417,
+    0.9897,
+    0.7125
+   ]
+  },
+  "E79-cleopas": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alonso_Cano_-_Christ_and_Two_Followers_on_the_Road_to_Emmaus_-_Walters_372770.jpg?width=3000",
+   "titulo": "Cristo e dois discípulos a caminho de Emaús",
+   "autor": "Alonso Cano",
+   "lic": "Public domain",
+   "caixa": [
+    0.0103,
+    0.0133,
+    0.9828,
+    0.7289
+   ],
+   "luz": [
+    0.75,
+    0.01,
+    0.95
+   ]
+  },
+  "E79-esperava": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Master_of_the_Prodigal_Son_Christ_and_his_disciples.jpg?width=3000",
+   "titulo": "Cristo e os discípulos no caminho",
+   "autor": "Mestre do Filho Pródigo",
+   "lic": "Public domain",
+   "caixa": [
+    0.0103,
+    0.0145,
+    0.9897,
+    0.8647
+   ],
+   "luz": [
+    0.85,
+    0.01,
+    0.9
+   ]
+  },
+  "E79-cruzes": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Inness_-_The_Triumph_at_Calvary_-_2010.38_-_Minneapolis_Institute_of_Arts.jpg?width=3000",
+   "titulo": "O triunfo no Calvário",
+   "autor": "George Inness",
+   "lic": "Public domain",
+   "caixa": [
+    0.0241,
+    0.0359,
+    0.9759,
+    0.9641
+   ],
+   "luz": [
+    0.8,
+    0.01,
+    0.85
+   ]
+  },
+  "E79-tumulo": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hubert_van_Eyck_or_Jan_van_Eyck_or_both_-_The_Three_Marys_at_the_Tomb_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "As três Marias no túmulo",
+   "autor": "Atribuído a Jan van Eyck",
+   "lic": "Public domain",
+   "caixa": [
+    0.0103,
+    0.013,
+    0.9897,
+    0.8217
+   ],
+   "luz": [
+    0.85,
+    0.01,
+    0.9
+   ]
+  },
+  "E79-explica": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Italian_School_-_Christ_and_the_Two_Disciples_at_Emmaus_-_1298335_-_National_Trust.jpg?width=3000",
+   "titulo": "Cristo e os dois discípulos em Emaús",
+   "autor": "Escola italiana",
+   "lic": "Public domain",
+   "caixa": [
+    0.0103,
+    0.0112,
+    0.9897,
+    0.9888
+   ],
+   "luz": [
+    0.75,
+    0.01,
+    0.95
+   ]
+  },
+  "E79-tarde": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%27Landscape_%28Christ_on_the_Road_to_Emmaus%29%27_by_Roelant_Roghman%2C_The_Hermitage.JPG?width=3000",
+   "titulo": "Paisagem com Cristo no caminho de Emaús",
+   "autor": "Roelant Roghman",
+   "lic": "Public domain",
+   "caixa": [
+    0.0103,
+    0.0125,
+    0.9897,
+    0.9875
+   ],
+   "luz": [
+    0.9,
+    0.01,
+    0.9
+   ]
+  },
+  "E79-pao": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_Repas_d%27Emma%C3%BCs.jpg?width=3000",
+   "titulo": "A ceia em Emaús",
+   "autor": "Matthias Stom",
+   "lic": "Public domain",
+   "caixa": [
+    0.1034,
+    0.1897,
+    0.9759,
+    0.8879
+   ],
+   "luz": [
+    0.75,
+    0.01,
+    0.95
+   ]
+  },
+  "E79-mesa": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rudolf_Julius_H%C3%BCbner_-_Chrystus_z_uczniami_w_Emaus_1881.jpg?width=3000",
+   "titulo": "Cristo com os discípulos em Emaús",
+   "autor": "Julius Hübner",
+   "lic": "Public domain",
+   "caixa": [
+    0.1897,
+    0.03,
+    0.8103,
+    0.6517
+   ]
+  },
+  "E79-volta": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_Wildens_Landscape_with_Christ_and_his_Disciples_on_the_Road_to_Emmaus.jpg?width=3000",
+   "titulo": "Paisagem com Cristo e os discípulos no caminho de Emaús",
+   "autor": "Jan Wildens",
+   "lic": "Public domain",
+   "caixa": [
+    0.7,
+    0.0142,
+    0.9897,
+    0.9763
+   ],
+   "luz": [
+    0.9,
+    0.01,
+    0.95
+   ]
+  },
+  "E79-fim": {
+   "fonte": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob_Andries_Beschey_-_Christ_and_his_Disciples_in_Emmaus.jpg?width=3000",
+   "titulo": "Cristo e os discípulos em Emaús",
+   "autor": "Jacob Andries Beschey",
+   "lic": "Public domain",
+   "caixa": [
+    0.0103,
+    0.0131,
+    0.9897,
+    0.917
+   ],
+   "luz": [
+    0.8,
+    0.01,
+    0.92
+   ]
+  }
+ },
+ "cenas": {
+  "S01": {
+   "tipo": "revelar",
+   "obra": "E79-explica",
+   "aceso": true,
+   "titulo": "EMAÚS",
+   "corpo": 290,
+   "pontos": [
+    [
+     0.541,
+     0.296,
+     1.05
+    ],
+    [
+     0.541,
+     0.252,
+     1.3
+    ]
+   ],
+   "saida": "atravessar",
+   "frente": {
+    "sombra": 0.5,
+    "cheio": true,
+    "desfoque": 14,
+    "perto": [
+     [
+      0.42,
+      0.288
+     ],
+     [
+      0.443,
+      0.213
+     ],
+     [
+      0.451,
+      0.158
+     ],
+     [
+      0.457,
+      0.094
+     ],
+     [
+      0.48,
+      0.054
+     ],
+     [
+      0.525,
+      0.032
+     ],
+     [
+      0.576,
+      0.034
+     ],
+     [
+      0.606,
+      0.063
+     ],
+     [
+      0.623,
+      0.107
+     ],
+     [
+      0.633,
+      0.171
+     ],
+     [
+      0.639,
+      0.221
+     ],
+     [
+      0.653,
+      0.274
+     ],
+     [
+      0.735,
+      0.296
+     ],
+     [
+      0.831,
+      0.407
+     ],
+     [
+      0.872,
+      0.539
+     ],
+     [
+      0.888,
+      0.693
+     ],
+     [
+      0.888,
+      1.002
+     ],
+     [
+      0.214,
+      1.002
+     ],
+     [
+      0.235,
+      0.803
+     ],
+     [
+      0.163,
+      0.649
+     ],
+     [
+      0.108,
+      0.561
+     ],
+     [
+      0.118,
+      0.44
+     ],
+     [
+      0.173,
+      0.396
+     ],
+     [
+      0.173,
+      0.208
+     ],
+     [
+      0.21,
+      0.094
+     ],
+     [
+      0.249,
+      0.208
+     ],
+     [
+      0.235,
+      0.407
+     ],
+     [
+      0.296,
+      0.363
+     ],
+     [
+      0.382,
+      0.327
+     ]
+    ],
+    "ancora": [
+     0.541,
+     0.164
+    ],
+    "x0": 540,
+    "x1": 540,
+    "y0": 800,
+    "y1": 800,
+    "z0": 1.0,
+    "z1": 1.12,
+    "passa": 540
+   }
+  },
+  "S01b": {
+   "tipo": "passeio",
+   "obra": "E79-melone",
+   "pontos": [
+    [
+     0.85,
+     0.278,
+     1.7
+    ],
+    [
+     0.429,
+     0.253,
+     1.35
+    ]
+   ],
+   "em": "S01:discípulos-0.1",
+   "saida": "fusao"
+  },
+  "S02": {
+   "tipo": "passeio",
+   "obra": "E79-morte",
+   "pontos": [
+    [
+     0.465,
+     0.46,
+     2.0
+    ],
+    [
+     0.482,
+     0.432,
+     1.05
+    ]
+   ],
+   "saida": "vela"
+  },
+  "S03": {
+   "tipo": "passeio",
+   "obra": "E79-estrada",
+   "pontos": [
+    [
+     0.271,
+     0.33,
+     1.5
+    ],
+    [
+     0.835,
+     0.749,
+     1.5
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S04": {
+   "tipo": "passeio",
+   "obra": "E79-chega",
+   "pontos": [
+    [
+     0.447,
+     0.398,
+     1.1
+    ],
+    [
+     0.423,
+     0.348,
+     1.9
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S05": {
+   "tipo": "passeio",
+   "obra": "E79-cleopas",
+   "pontos": [
+    [
+     0.663,
+     0.379,
+     1.35
+    ],
+    [
+     0.518,
+     0.379,
+     1.95
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S06": {
+   "tipo": "passeio",
+   "obra": "E79-esperava",
+   "pontos": [
+    [
+     0.412,
+     0.733,
+     2.5
+    ],
+    [
+     0.447,
+     0.574,
+     1.1
+    ]
+   ],
+   "saida": "vela"
+  },
+  "S06b": {
+   "tipo": "passeio",
+   "obra": "E79-cruzes",
+   "pontos": [
+    [
+     0.554,
+     0.536,
+     1.1
+    ],
+    [
+     0.58,
+     0.58,
+     2.1
+    ]
+   ],
+   "em": "S06:Mas-0.15",
+   "saida": "fusao"
+  },
+  "S07": {
+   "tipo": "passeio",
+   "obra": "E79-tumulo",
+   "pontos": [
+    [
+     0.225,
+     0.425,
+     1.45
+    ],
+    [
+     0.535,
+     0.446,
+     1.45
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S08": {
+   "tipo": "passeio",
+   "obra": "E79-lauder",
+   "pontos": [
+    [
+     0.532,
+     0.488,
+     1.8
+    ],
+    [
+     0.509,
+     0.532,
+     1.02
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S09": {
+   "tipo": "passeio",
+   "obra": "E79-tarde",
+   "pontos": [
+    [
+     0.5,
+     0.688,
+     2.1
+    ],
+    [
+     0.5,
+     0.496,
+     1.05
+    ]
+   ],
+   "saida": "vela",
+   "suave": true
+  },
+  "S10": {
+   "tipo": "passeio",
+   "obra": "E79-pao",
+   "pontos": [
+    [
+     0.514,
+     0.71,
+     2.0
+    ],
+    [
+     0.731,
+     0.259,
+     1.8
+    ]
+   ],
+   "saida": "fusao"
+  },
+  "S11": {
+   "tipo": "passeio",
+   "obra": "E79-mesa",
+   "pontos": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.434,
+     1.5
+    ]
+   ],
+   "saida": "vela"
+  },
+  "S11b": {
+   "tipo": "passeio",
+   "obra": "E79-volta",
+   "pontos": [
+    [
+     0.5,
+     0.793,
+     1.7
+    ],
+    [
+     0.5,
+     0.498,
+     1.02
+    ]
+   ],
+   "em": "S11:desapareceu-0.3",
+   "saida": "fusao"
+  },
+  "S12": {
+   "tipo": "passeio",
+   "obra": "E79-fim",
+   "pontos": [
+    [
+     0.588,
+     0.56,
+     1.05
+    ],
+    [
+     0.799,
+     0.401,
+     1.7
+    ]
+   ],
+   "saida": "fusao"
+  }
+ },
+ "tela_cheia": 1
+}

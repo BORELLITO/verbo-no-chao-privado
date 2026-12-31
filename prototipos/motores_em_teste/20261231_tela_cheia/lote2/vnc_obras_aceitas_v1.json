@@ -1,0 +1,542 @@
+{
+ "_": "Pares que a trava de obra repetida (tools/vnc_obras_repetidas.py) deixa passar. repetida=true so existe para videos feitos antes de 27/12/2026: nunca acrescentar outro.",
+ "pares": [
+  {
+   "obras": [
+    "E33-durer-maos",
+    "E50-maos"
+   ],
+   "repetida": true,
+   "motivo": "mesma pintura em dois videos ja aprovados pelo dono; achada na auditoria de 27/12/2026, videos mantidos"
+  },
+  {
+   "obras": [
+    "E33-gogh-sofrimento",
+    "E59-velho"
+   ],
+   "repetida": true,
+   "motivo": "mesma pintura em dois videos ja aprovados pelo dono; achada na auditoria de 27/12/2026, videos mantidos"
+  },
+  {
+   "obras": [
+    "E33-prodigo-rembrandt",
+    "E52-irmao"
+   ],
+   "repetida": true,
+   "motivo": "mesma pintura em dois videos ja aprovados pelo dono; achada na auditoria de 27/12/2026, videos mantidos"
+  },
+  {
+   "obras": [
+    "E34-honthorst-davi",
+    "E51-davi"
+   ],
+   "repetida": true,
+   "motivo": "mesma pintura em dois videos ja aprovados pelo dono; achada na auditoria de 27/12/2026, videos mantidos"
+  },
+  {
+   "obras": [
+    "E34-maes-oracao",
+    "E50-ora"
+   ],
+   "repetida": true,
+   "motivo": "mesma pintura em dois videos ja aprovados pelo dono; achada na auditoria de 27/12/2026, videos mantidos"
+  },
+  {
+   "obras": [
+    "E51-prece",
+    "E59-prece"
+   ],
+   "repetida": true,
+   "motivo": "mesma pintura em dois videos ja aprovados pelo dono; achada na auditoria de 27/12/2026, videos mantidos"
+  },
+  {
+   "obras": [
+    "E52-porcos",
+    "E65-porcos"
+   ],
+   "repetida": true,
+   "motivo": "mesma pintura em dois videos ja aprovados pelo dono; achada na auditoria de 27/12/2026, videos mantidos"
+  },
+  {
+   "obras": [
+    "E57-lenco",
+    "E63-chora"
+   ],
+   "repetida": true,
+   "motivo": "mesma pintura em dois videos ja aprovados pelo dono; achada na auditoria de 27/12/2026, videos mantidos; a capa do DORES 26 foi trocada em 27/12/2026 para nao repetir a do FORA 27"
+  },
+  {
+   "obras": [
+    "E61-viuva",
+    "E63-viuva"
+   ],
+   "repetida": true,
+   "motivo": "mesma pintura em dois videos ja aprovados pelo dono; achada na auditoria de 27/12/2026, videos mantidos"
+  },
+  {
+   "obras": [
+    "E32-champaigne-jb",
+    "E36-pastor"
+   ],
+   "repetida": false,
+   "motivo": "autores diferentes (Champaigne e Millet) com o mesmo primeiro nome; conferido pela ficha em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E33-hammershoi-costas",
+    "E42-portas"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E34-friedrich-lua",
+    "E42-mar"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E34-maes-oracao",
+    "E51-prece"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E34-maes-oracao",
+    "E59-prece"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E36-noite",
+    "E45-luar"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E38-byu",
+    "E59-cristo"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E38-byu",
+    "E70-pergunta"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E39-gigante",
+    "E43-medo"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E44-samaritano",
+    "E69-estrada"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E44-samaritano",
+    "E69-hospedaria"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E48-tentacao",
+    "E57-cristo"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E58-planta",
+    "E62-dor"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E59-cristo",
+    "E70-pergunta"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E59-lider",
+    "E62-pena"
+   ],
+   "repetida": false,
+   "motivo": "obras diferentes do mesmo autor ou tema; as duas foram olhadas em 27/12/2026"
+  },
+  {
+   "obras": [
+    "E35-hammershoi-portas30",
+    "E83-porta"
+   ],
+   "repetida": false,
+   "motivo": "quadros diferentes do mesmo autor: Strandgade 30, 1899 (Ordrupgaard) e Strandgade 25, 1913; conferido por data, endereco e arquivo do Commons em 28/12/2026"
+  },
+  {
+   "obras": [
+    "E53-paulo2",
+    "E84-pedro"
+   ],
+   "repetida": false,
+   "motivo": "par de quadros de Palko no mosteiro de Strahov: um e Paulo, outro e Pedro; pinturas diferentes"
+  },
+  {
+   "obras": [
+    "E53-inness7",
+    "E58-inness6"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E56-corot12",
+    "E58-corot4"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E53-witte4",
+    "E60-witte1"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E56-corot12",
+    "E62-corot6"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E58-corot4",
+    "E62-corot6"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E58-shishkin5",
+    "E62-shishkin3"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E60-rousseau2",
+    "E63-rousseau3"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E53-saenredam6",
+    "E64-saenredam1"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E53-witte4",
+    "E64-witte2"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E56-saenredam3",
+    "E64-saenredam1"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E58-corot4",
+    "E64-corot5"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E60-witte1",
+    "E64-witte2"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E62-corot6",
+    "E64-corot5"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E62-panini3",
+    "E64-panini9"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E63-ruisdael9",
+    "E65-ruisdael10"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E63-cole4",
+    "E66-cole6"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E53-witte8",
+    "E64-witte2"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E37-nave",
+    "E64-witte2"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes: uma no museu de Cleveland (c. 1680), a outra no museu de Seattle"
+  },
+  {
+   "obras": [
+    "E53-koekkoek6",
+    "E65-koekkoek5"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E53-saenredam6",
+    "E84-saenredam9"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E56-saenredam3",
+    "E84-saenredam9"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E58-corot4",
+    "E84-corot8"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E60-saenredam7",
+    "E84-saenredam2"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E64-goyen1",
+    "E84-goyen3"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E64-saenredam1",
+    "E84-saenredam9"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E65-achenbach1",
+    "E84-achenbach2"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E63-hammershoi10",
+    "E86-hammershoi9"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E64-hammershoi8",
+    "E86-hammershoi9"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E56-corot12",
+    "E87-corot3"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E58-corot4",
+    "E87-corot3"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E62-corot6",
+    "E87-corot3"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E64-church11",
+    "E87-church8"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E64-corot5",
+    "E87-corot3"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E65-achenbach1",
+    "E87-achenbach10"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E73-corot9",
+    "E87-corot3"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E73-ruisdael6",
+    "E87-ruisdael11"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E84-achenbach2",
+    "E87-achenbach10"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E84-corot8",
+    "E87-corot3"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E56-corot12",
+    "E73-corot9"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E58-corot4",
+    "E73-corot9"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E62-corot6",
+    "E73-corot9"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E64-corot5",
+    "E73-corot9"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E64-witte2",
+    "E73-witte7"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E53-hammershoi12",
+    "E83-porta"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes: Strandgade 30 (1900), leitora ao lado da janela; Strandgade 25 (1913), portas brancas"
+  },
+  {
+   "obras": [
+    "E53-levitan6",
+    "E73-levitan4"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E58-shishkin5",
+    "E86-shishkin2"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  },
+  {
+   "obras": [
+    "E62-shishkin3",
+    "E86-shishkin2"
+   ],
+   "motivo": "mesmo autor, pinturas diferentes; as duas vistas lado a lado na prancha de 31/12/2026"
+  }
+ ]
+}

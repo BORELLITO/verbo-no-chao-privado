@@ -1,0 +1,168 @@
+{
+ "episodio": "E53",
+ "quadro": "FORA",
+ "ideia": "Começa com a dor calada em nome do amor, devolve o versículo de antes e termina com a pessoa segura, lendo em paz.",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": "o rosto triste e a frase batem juntos: até a injustiça?"
+  },
+  "S02": {
+   "funcao": "aperto",
+   "porque": "o pai que expulsa aperta: aceitar ser ferido"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "Paulo lê o que o amor suporta e o pulso para"
+  },
+  "S04": {
+   "funcao": "pulso",
+   "porque": "a leitura volta um versículo e a história anda"
+  },
+  "S05": {
+   "funcao": "versiculo",
+   "porque": "não se alegra com a injustiça, lido sem pulso"
+  },
+  "S06": {
+   "funcao": "descida",
+   "porque": "a briga na mesa mostra a igreja caindo em orgulho"
+  },
+  "S07": {
+   "funcao": "calor",
+   "porque": "carregar junto: não desistir de amar"
+  },
+  "S08": {
+   "funcao": "quieto",
+   "porque": "a mulher calada, quase silêncio, sem esconder a violência"
+  },
+  "S09": {
+   "funcao": "abre",
+   "porque": "a virada: o amor fica do lado da verdade"
+  },
+  "S10": {
+   "funcao": "recolhe",
+   "porque": "quem foi ferido é amparado e pode pedir ajuda"
+  },
+  "S11": {
+   "funcao": "caminho",
+   "porque": "alguém de confiança e o Ligue 180: há saída"
+  },
+  "S12": {
+   "funcao": "volta",
+   "porque": "o rosto do começo volta lendo em paz na porta"
+  }
+ },
+ "final": "menor",
+ "sorteio": {
+  "semente": 496791625,
+  "conjunto": "cordas",
+  "tom": "F#",
+  "passo_s": 0.322,
+  "desenho": [
+   0,
+   1,
+   2,
+   1,
+   3,
+   1,
+   2,
+   1
+  ],
+  "motivo": [
+   2,
+   4,
+   5,
+   7,
+   5,
+   6
+  ],
+  "ritmo": [
+   2,
+   0.5,
+   0.5,
+   1,
+   1
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "i",
+    "bII",
+    "V"
+   ],
+   "S03": [
+    "i",
+    "iv",
+    "V"
+   ],
+   "S04": [
+    "i"
+   ],
+   "S05": [
+    "i",
+    "VI",
+    "iv",
+    "V"
+   ],
+   "S06": [
+    "i"
+   ],
+   "S07": [
+    "III",
+    "VI"
+   ],
+   "S08": [
+    "VI"
+   ],
+   "S09": [
+    "iv",
+    "VII",
+    "III"
+   ],
+   "S10": [
+    "iv",
+    "i"
+   ],
+   "S11": [
+    "VI",
+    "VII"
+   ],
+   "S12": [
+    "i"
+   ]
+  },
+  "tambor": [
+   1,
+   5,
+   6,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1530,
+   1104
+  ],
+  "tira": [
+   2386,
+   2384,
+   2389
+  ],
+  "caneta": [
+   2369
+  ],
+  "ar": [
+   2605,
+   1461
+  ],
+  "sopro": [
+   1471,
+   2632
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "b62c174283a50074"
+}

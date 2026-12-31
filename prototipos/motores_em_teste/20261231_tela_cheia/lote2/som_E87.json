@@ -1,0 +1,166 @@
+{
+ "episodio": "E87",
+ "quadro": "FORA",
+ "ideia": "Começa com a raiva de quem foi passado para trás, trabalha o dia inteiro na vinha e termina alegre com o bem do outro.",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": "alguém passa na frente e a frase sai com raiva"
+  },
+  "S02": {
+   "funcao": "aperto",
+   "porque": "a revanche aperta: um dia a fila vira"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "Mateus é lido limpo e sem pulso"
+  },
+  "S04": {
+   "funcao": "firme",
+   "porque": "Jesus disse isso no fim de uma história"
+  },
+  "S05": {
+   "funcao": "pulso",
+   "porque": "a madrugada começa na vinha, passo de trabalho"
+  },
+  "S06": {
+   "funcao": "caminho",
+   "porque": "o dono volta e chama mais gente até a tarde"
+  },
+  "S07": {
+   "funcao": "quieto",
+   "porque": "a moeda igual na mão de todos, quase silêncio"
+  },
+  "S08": {
+   "funcao": "descida",
+   "porque": "a reclamação de quem chegou primeiro"
+  },
+  "S09": {
+   "funcao": "recolhe",
+   "porque": "a pergunta do dono, dita sem gritar"
+  },
+  "S10": {
+   "funcao": "abre",
+   "porque": "a virada: não é revanche, é a bondade de Deus"
+  },
+  "S11": {
+   "funcao": "calor",
+   "porque": "quem chegou tarde é recebido e ninguém perde"
+  },
+  "S12": {
+   "funcao": "volta",
+   "porque": "a fila do começo volta, agora sem inveja"
+  }
+ },
+ "final": "aberto",
+ "sorteio": {
+  "semente": 3985209094,
+  "conjunto": "pizzicato",
+  "tom": "G",
+  "passo_s": 0.29,
+  "desenho": [
+   0,
+   2,
+   0,
+   1,
+   0,
+   2,
+   3,
+   2
+  ],
+  "motivo": [
+   0,
+   2,
+   3,
+   4,
+   6
+  ],
+  "ritmo": [
+   0.5,
+   2,
+   0.5,
+   2,
+   1.5
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "bII",
+    "V"
+   ],
+   "S03": [
+    "i",
+    "VII",
+    "VI",
+    "V"
+   ],
+   "S04": [
+    "i",
+    "VII"
+   ],
+   "S05": [
+    "i",
+    "VII"
+   ],
+   "S06": [
+    "iv",
+    "VII"
+   ],
+   "S07": [
+    "i"
+   ],
+   "S08": [
+    "i"
+   ],
+   "S09": [
+    "iv",
+    "i"
+   ],
+   "S10": [
+    "III",
+    "VII",
+    "IV"
+   ],
+   "S11": [
+    "VI",
+    "III"
+   ],
+   "S12": [
+    "i"
+   ]
+  },
+  "tambor": [
+   1,
+   4,
+   5,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1105,
+   2383
+  ],
+  "tira": [
+   2384,
+   2386,
+   2389
+  ],
+  "caneta": [
+   2998
+  ],
+  "ar": [
+   2605,
+   1461
+  ],
+  "sopro": [
+   1471,
+   2604
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "ccec6a18cac29fde"
+}

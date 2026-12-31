@@ -1,0 +1,166 @@
+{
+ "episodio": "E78",
+ "quadro": "HDB",
+ "ideia": "Começa pequena, como a comida do menino, passa pela dúvida de quem faz contas e se abre quando Jesus dá graças.",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": "o contraste entre cinco pães e a multidão: abre firme e largo"
+  },
+  "S02": {
+   "funcao": "pulso",
+   "porque": "o povo caminha atrás de Jesus: a história anda"
+  },
+  "S03": {
+   "funcao": "calor",
+   "porque": "o monte e a beira do mar da Galileia: o lugar se abre, quente"
+  },
+  "S04": {
+   "funcao": "quieto",
+   "porque": "a pergunta a Filipe: a música espera a resposta"
+  },
+  "S05": {
+   "funcao": "descida",
+   "porque": "as contas não fecham: a melodia desce degrau por degrau"
+  },
+  "S06": {
+   "funcao": "calor",
+   "porque": "o menino e a sua comida: tema pequeno, terno"
+  },
+  "S07": {
+   "funcao": "quieto",
+   "porque": "a dúvida de André fica no ar"
+  },
+  "S08": {
+   "funcao": "firme",
+   "porque": "cinco mil homens na relva: o tamanho da cena"
+  },
+  "S09": {
+   "funcao": "versiculo",
+   "porque": "Jesus toma o pão e dá graças: o pulso para em respeito"
+  },
+  "S10": {
+   "funcao": "abre",
+   "porque": "todos comem: a virada, a harmonia se abre"
+  },
+  "S11": {
+   "funcao": "vitoria",
+   "porque": "doze cestos de sobra: o tema do menino volta grande"
+  },
+  "S12": {
+   "funcao": "caminho",
+   "porque": "convite: segue em paz, com o balanço do mar"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 940583884,
+  "conjunto": "mar",
+  "tom": "D",
+  "passo_s": 0.306,
+  "desenho": [
+   0,
+   1,
+   0,
+   2,
+   0,
+   1,
+   3
+  ],
+  "motivo": [
+   4,
+   6,
+   7,
+   6,
+   4
+  ],
+  "ritmo": [
+   1.5,
+   0.5,
+   1,
+   2,
+   2
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "i",
+    "VII"
+   ],
+   "S03": [
+    "VI",
+    "VII"
+   ],
+   "S04": [
+    "iv"
+   ],
+   "S05": [
+    "i"
+   ],
+   "S06": [
+    "III",
+    "VII"
+   ],
+   "S07": [
+    "i"
+   ],
+   "S08": [
+    "i",
+    "VI"
+   ],
+   "S09": [
+    "VI",
+    "III",
+    "VII"
+   ],
+   "S10": [
+    "iv",
+    "VII",
+    "III"
+   ],
+   "S11": [
+    "VI",
+    "VII",
+    "i"
+   ],
+   "S12": [
+    "VI",
+    "VII",
+    "III"
+   ]
+  },
+  "tambor": [
+   2,
+   5,
+   6,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1104,
+   1105
+  ],
+  "tira": [
+   2386,
+   2389,
+   2996
+  ],
+  "caneta": [
+   2367
+  ],
+  "ar": [
+   2605,
+   1490
+  ],
+  "sopro": [
+   2604,
+   1471
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "8a802814aadfb200"
+}

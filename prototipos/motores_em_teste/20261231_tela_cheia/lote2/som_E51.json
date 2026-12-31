@@ -1,0 +1,164 @@
+{
+ "episodio": "E51",
+ "quadro": "DORES",
+ "ideia": "Sai do quarto escuro de quem tem medo e chega a uma luz que não depende da lâmpada da casa.",
+ "cenas": {
+  "S01": {
+   "funcao": "descida",
+   "porque": "a luz se apaga e o medo aparece: a melodia entra descendo"
+  },
+  "S02": {
+   "funcao": "recolhe",
+   "porque": "a noite é por dentro: quase nada de música"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "o Senhor é a minha luz: a voz fica limpa"
+  },
+  "S04": {
+   "funcao": "firme",
+   "porque": "o salmo fala de inimigos e de guerra, sem enfeitar"
+  },
+  "S05": {
+   "funcao": "recolhe",
+   "porque": "Davi clama: só um fio de som"
+  },
+  "S06": {
+   "funcao": "abre",
+   "porque": "não é deixar de sentir medo, é saber a quem chamar"
+  },
+  "S07": {
+   "funcao": "caminho",
+   "porque": "a luz mostra onde pisar, um passo de cada vez"
+  },
+  "S08": {
+   "funcao": "calor",
+   "porque": "se pai e mãe deixarem, ele acolhe"
+  },
+  "S09": {
+   "funcao": "oracao",
+   "porque": "fica perto de mim: um instrumento só"
+  },
+  "S10": {
+   "funcao": "calor",
+   "porque": "contar a alguém também é cuidado"
+  },
+  "S11": {
+   "funcao": "caminho",
+   "porque": "um dia de cada vez"
+  },
+  "S12": {
+   "funcao": "abre",
+   "porque": "a luz do Senhor continua acesa"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 3764969504,
+  "conjunto": "orgao",
+  "tom": "F",
+  "passo_s": 0.465,
+  "desenho": [
+   0,
+   3,
+   2,
+   4
+  ],
+  "motivo": [
+   0,
+   -1,
+   0,
+   1
+  ],
+  "ritmo": [
+   2,
+   0.5,
+   1
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "VI",
+    "iv"
+   ],
+   "S03": [
+    "i",
+    "VI",
+    "iv",
+    "V"
+   ],
+   "S04": [
+    "i",
+    "VII"
+   ],
+   "S05": [
+    "i",
+    "v"
+   ],
+   "S06": [
+    "III",
+    "VII",
+    "IV"
+   ],
+   "S07": [
+    "VI",
+    "VII",
+    "III"
+   ],
+   "S08": [
+    "VI",
+    "VII"
+   ],
+   "S09": [
+    "VI",
+    "III"
+   ],
+   "S10": [
+    "III",
+    "VII"
+   ],
+   "S11": [
+    "iv",
+    "VII"
+   ],
+   "S12": [
+    "iv",
+    "VII",
+    "III"
+   ]
+  },
+  "tambor": [
+   1,
+   4,
+   6,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1104,
+   1530
+  ],
+  "tira": [
+   2389,
+   2386,
+   2384
+  ],
+  "caneta": [
+   2376
+  ],
+  "ar": [
+   1461,
+   2605
+  ],
+  "sopro": [
+   2604,
+   2632
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "d4080074ca1bba0b"
+}

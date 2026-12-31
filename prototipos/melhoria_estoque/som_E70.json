@@ -1,0 +1,165 @@
+{
+ "episodio": "E70",
+ "quadro": "HDB",
+ "ideia": "Sai do pânico no barco que enche de água e chega ao espanto de um mar parado por uma palavra.",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": "Jesus dorme enquanto o barco enche: o susto abre o vídeo"
+  },
+  "S02": {
+   "funcao": "caminho",
+   "porque": "a travessia começa tranquila"
+  },
+  "S03": {
+   "funcao": "caminho",
+   "porque": "deixam a multidão e entram no mar"
+  },
+  "S04": {
+   "funcao": "aperto",
+   "porque": "o temporal levanta de repente"
+  },
+  "S05": {
+   "funcao": "pulso",
+   "porque": "as ondas batem e a água sobe"
+  },
+  "S06": {
+   "funcao": "aperto",
+   "porque": "até os pescadores têm medo"
+  },
+  "S07": {
+   "funcao": "quieto",
+   "porque": "no meio de tudo, ele dorme num travesseiro"
+  },
+  "S08": {
+   "funcao": "descida",
+   "porque": "não te importa que a gente morra"
+  },
+  "S09": {
+   "funcao": "vitoria",
+   "porque": "ele repreende o vento e o mar"
+  },
+  "S10": {
+   "funcao": "quieto",
+   "porque": "o vento para: a música também"
+  },
+  "S11": {
+   "funcao": "firme",
+   "porque": "por que vocês têm medo"
+  },
+  "S12": {
+   "funcao": "volta",
+   "porque": "o tema volta em mar calmo"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 609842011,
+  "conjunto": "epico",
+  "tom": "F",
+  "passo_s": 0.294,
+  "desenho": [
+   0,
+   2,
+   0,
+   1,
+   0,
+   2,
+   3,
+   2
+  ],
+  "motivo": [
+   4,
+   3,
+   5,
+   3,
+   2
+  ],
+  "ritmo": [
+   0.5,
+   1,
+   0.5,
+   2,
+   1.5
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "iv",
+    "VII"
+   ],
+   "S03": [
+    "VI",
+    "VII",
+    "III"
+   ],
+   "S04": [
+    "i",
+    "bII",
+    "V"
+   ],
+   "S05": [
+    "i"
+   ],
+   "S06": [
+    "i",
+    "bII",
+    "V"
+   ],
+   "S07": [
+    "iv"
+   ],
+   "S08": [
+    "i"
+   ],
+   "S09": [
+    "i",
+    "VI",
+    "VII"
+   ],
+   "S10": [
+    "iv"
+   ],
+   "S11": [
+    "i",
+    "iv"
+   ],
+   "S12": [
+    "i"
+   ]
+  },
+  "tambor": [
+   2,
+   5,
+   7,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1105,
+   1530
+  ],
+  "tira": [
+   2380,
+   2996,
+   2389
+  ],
+  "caneta": [
+   2376
+  ],
+  "ar": [
+   1490,
+   1474
+  ],
+  "sopro": [
+   2604,
+   1468
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "7bd1f41e505cdf59"
+}

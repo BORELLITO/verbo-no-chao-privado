@@ -1,0 +1,188 @@
+{
+ "episodio": "E82",
+ "quadro": "DORES",
+ "ideia": "Sai do dia comprido de quem não recebe ligação e chega à casa com gente dentro, porque há um amor que não esquece.",
+ "cenas": {
+  "S01": {
+   "funcao": "descida",
+   "porque": "a pergunta feita a quem está só: a melodia desce devagar, com o vento do campo por baixo"
+  },
+  "S02": {
+   "funcao": "quieto",
+   "porque": "o telefone que não toca e o dia comprido: quase silêncio"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "a mãe que beija o filho e, no \"Mas\", o mar que amanhece: o pulso para e a promessa fica limpa"
+  },
+  "S04": {
+   "funcao": "firme",
+   "porque": "o povo reunido a quem a palavra foi dita: chão firme de história"
+  },
+  "S05": {
+   "funcao": "recolhe",
+   "porque": "Jeremias chorando pela cidade: acolhe a queixa, sem peso extra"
+  },
+  "S06": {
+   "funcao": "calor",
+   "porque": "a mãe com o filho perto da janela: presença"
+  },
+  "S07": {
+   "funcao": "abre",
+   "porque": "a virada: mesmo se faltasse o maior amor humano, Deus não esquece; o vale se abre"
+  },
+  "S08": {
+   "funcao": "calor",
+   "porque": "a mão aberta: a lembrança gravada na palma"
+  },
+  "S09": {
+   "funcao": "firme",
+   "porque": "a idosa sorrindo: o valor dela não depende de quem foi embora"
+  },
+  "S10": {
+   "funcao": "oracao",
+   "porque": "o pedido de companhia junto da janela: um instrumento só"
+  },
+  "S11": {
+   "funcao": "quieto",
+   "porque": "o abraço, a carta lida ao casal e o número do CVV, que precisa ser ouvido com toda a clareza"
+  },
+  "S12": {
+   "funcao": "caminho",
+   "porque": "o homem que lê sozinho e depois a casa cheia, com a avó de braços abertos: saída e esperança"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 4195603826,
+  "conjunto": "vibrafone",
+  "tom": "E",
+  "passo_s": 0.558,
+  "desenho": [
+   0,
+   2,
+   4,
+   3
+  ],
+  "motivo": [
+   2,
+   5,
+   7,
+   8,
+   7
+  ],
+  "ritmo": [
+   0.5,
+   2,
+   1,
+   2
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "i"
+   ],
+   "S03": [
+    "i",
+    "VI",
+    "iv",
+    "V"
+   ],
+   "S04": [
+    "i",
+    "VI"
+   ],
+   "S05": [
+    "iv",
+    "V"
+   ],
+   "S06": [
+    "III",
+    "VI"
+   ],
+   "S07": [
+    "iv",
+    "VII",
+    "III"
+   ],
+   "S08": [
+    "III",
+    "VII"
+   ],
+   "S09": [
+    "i",
+    "iv"
+   ],
+   "S10": [
+    "iv",
+    "III"
+   ],
+   "S11": [
+    "VI"
+   ],
+   "S12": [
+    "VI",
+    "VII",
+    "III"
+   ]
+  },
+  "tambor": [
+   3,
+   4,
+   7,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1105,
+   2383
+  ],
+  "tira": [
+   2380,
+   2996,
+   2389
+  ],
+  "caneta": [
+   2998
+  ],
+  "ar": [
+   1490,
+   1474
+  ],
+  "sopro": [
+   2604,
+   1468
+  ]
+ },
+ "extras": [],
+ "ambientes": [
+  {
+   "id": 2658,
+   "de": "S01",
+   "ate": "S01",
+   "nivel": -36
+  },
+  {
+   "id": 1189,
+   "de": "S03",
+   "ate": "S03",
+   "nivel": -40
+  },
+  {
+   "id": 1267,
+   "de": "S07",
+   "ate": "S07",
+   "nivel": -39
+  },
+  {
+   "id": 1330,
+   "de": "S12",
+   "ate": "S12",
+   "nivel": -38
+  }
+ ],
+ "assinatura": "8f0a6f82aa3dd25e"
+}

@@ -1,0 +1,196 @@
+{
+ "episodio": "E80",
+ "quadro": "DORES",
+ "ideia": "Sai do cansaço de um problema atrás do outro e chega à paz de saber que Jesus já estava no meio de quem sofre.",
+ "cenas": {
+  "S01": {
+   "funcao": "descida",
+   "porque": "dois naufrágios seguidos: a melodia desce degrau por degrau, com o mar de verdade por baixo"
+  },
+  "S02": {
+   "funcao": "recolhe",
+   "porque": "a mulher que carrega lenha na neve e o homem que cochila na cadeira: o violoncelo quase sussurra"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "as palavras de Jesus: o pulso para e a leitura fica limpa"
+  },
+  "S04": {
+   "funcao": "calor",
+   "porque": "a última noite com os discípulos: presença perto"
+  },
+  "S05": {
+   "funcao": "quieto",
+   "porque": "Jesus com os discípulos e depois sozinho no horto: quase silêncio, sem suspense"
+  },
+  "S06": {
+   "funcao": "calor",
+   "porque": "tirar a culpa de quem sofre: a harmonia aquece"
+  },
+  "S07": {
+   "funcao": "abre",
+   "porque": "a paz está em Jesus: é aqui que a música se abre"
+  },
+  "S08": {
+   "funcao": "firme",
+   "porque": "a coragem que vem da vitória dele: afirmação mansa"
+  },
+  "S09": {
+   "funcao": "recolhe",
+   "porque": "ele sabia da fuga e mesmo assim falou de paz: ternura"
+  },
+  "S10": {
+   "funcao": "oracao",
+   "porque": "um pedido curto: um instrumento só"
+  },
+  "S11": {
+   "funcao": "quieto",
+   "porque": "o conselho de buscar ajuda precisa ser ouvido com clareza"
+  },
+  "S12": {
+   "funcao": "caminho",
+   "porque": "a estrada depois da chuva e o povo andando ao amanhecer: segue em paz, em tom maior"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 3756801766,
+  "conjunto": "violoncelo",
+  "tom": "C",
+  "passo_s": 0.533,
+  "desenho": [
+   0,
+   2,
+   3,
+   5,
+   4,
+   2
+  ],
+  "motivo": [
+   4,
+   5,
+   6,
+   7,
+   6,
+   4
+  ],
+  "ritmo": [
+   0.5,
+   1,
+   0.5
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "i",
+    "v"
+   ],
+   "S03": [
+    "i",
+    "VII",
+    "VI",
+    "V"
+   ],
+   "S04": [
+    "VI",
+    "III"
+   ],
+   "S05": [
+    "i"
+   ],
+   "S06": [
+    "III",
+    "VI"
+   ],
+   "S07": [
+    "III",
+    "VII",
+    "IV"
+   ],
+   "S08": [
+    "i",
+    "VI"
+   ],
+   "S09": [
+    "iv",
+    "i"
+   ],
+   "S10": [
+    "VI",
+    "III"
+   ],
+   "S11": [
+    "VI"
+   ],
+   "S12": [
+    "VI",
+    "VII",
+    "III"
+   ]
+  },
+  "tambor": [
+   3,
+   5,
+   6,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1104,
+   2383
+  ],
+  "tira": [
+   2389,
+   2384,
+   2380
+  ],
+  "caneta": [
+   2367
+  ],
+  "ar": [
+   1461,
+   1490
+  ],
+  "sopro": [
+   1468,
+   2632
+  ]
+ },
+ "extras": [
+  {
+   "id": 2395,
+   "em": "S01:já-0.2",
+   "nivel": -30
+  }
+ ],
+ "ambientes": [
+  {
+   "id": 1200,
+   "de": "S01",
+   "ate": "S01",
+   "nivel": -33
+  },
+  {
+   "id": 1189,
+   "de": "S07",
+   "ate": "S07",
+   "nivel": -38
+  },
+  {
+   "id": 1789,
+   "de": "S04",
+   "ate": "S04",
+   "nivel": -40
+  },
+  {
+   "id": 1210,
+   "de": "S12",
+   "ate": "S12",
+   "nivel": -37
+  }
+ ],
+ "assinatura": "c7ef761323e25708"
+}

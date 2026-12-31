@@ -1,0 +1,649 @@
+{
+ "episode": "E85",
+ "motor": "fora_mesa",
+ "montagem": "pintura",
+ "paleta": "grafite",
+ "versiculo": "Maldito o homem que confia no homem, faz da carne mortal o seu braço e aparta o seu coração do Senhor!",
+ "frase_final": "APARTA O SEU CORAÇÃO DO SENHOR",
+ "quadro": "FORA DO CONTEXTO",
+ "estacoes": {
+  "A": {
+   "ponto": [
+    0.54,
+    0.77
+   ],
+   "zoom": 2.9
+  },
+  "Z": {
+   "ponto": [
+    0.17,
+    0.25
+   ],
+   "zoom": 3.0
+  },
+  "B": {
+   "ponto": [
+    0.42,
+    0.22
+   ],
+   "zoom": 3.0
+  },
+  "C": {
+   "ponto": [
+    0.3,
+    0.15
+   ],
+   "zoom": 3.0
+  },
+  "D": {
+   "ponto": [
+    0.9,
+    0.17
+   ],
+   "zoom": 3.0
+  },
+  "E": {
+   "ponto": [
+    0.66,
+    0.24
+   ],
+   "zoom": 3.0
+  },
+  "F": {
+   "ponto": [
+    0.53,
+    0.25
+   ],
+   "zoom": 2.7
+  },
+  "G": {
+   "ponto": [
+    0.56,
+    0.782
+   ],
+   "zoom": 3.0
+  },
+  "H": {
+   "ponto": [
+    0.83,
+    0.3
+   ],
+   "zoom": 3.0
+  },
+  "I": {
+   "ponto": [
+    0.55,
+    0.782
+   ],
+   "zoom": 2.8
+  },
+  "J": {
+   "ponto": [
+    0.45,
+    0.4
+   ],
+   "zoom": 3.0
+  },
+  "K": {
+   "ponto": [
+    0.68,
+    0.36
+   ],
+   "zoom": 2.9
+  },
+  "L": {
+   "ponto": [
+    0.5,
+    0.585
+   ],
+   "zoom": 1.0
+  }
+ },
+ "obras": {
+  "E85-poco": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeremia_wordt_uit_de_put_gehaald_Geschiedenis_van_Jeremia_%28serietitel%29_Theatrum_biblicum_%28..%29_%28serietitel%29%2C_RP-P-1904-3421.jpg?width=3000",
+   "titulo": "Jeremias é tirado da cisterna (gravura)",
+   "autor": "gravador flamengo, Rijksmuseum",
+   "lic": "CC0",
+   "caixa": [
+    0.066,
+    0.084,
+    0.932,
+    0.884
+   ]
+  }
+ },
+ "cenas": {
+  "S01": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.16,
+     1.0
+    ],
+    "giro": 1,
+    "foco": [],
+    "vai": [
+     {
+      "em": "S01:pensou-0.5",
+      "estacao": "Z",
+      "zoom": [
+       1.33,
+       1.38
+      ]
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "tela",
+     "obra": "E85-poco"
+    },
+    {
+     "e": "tira",
+     "id": "a1",
+     "texto": "MALDITO O HOMEM",
+     "y": 385,
+     "fs": 86,
+     "em": "S01-0.5",
+     "rot": -1.2
+    },
+    {
+     "e": "tira",
+     "id": "a2",
+     "texto": "QUE CONFIA",
+     "y": 495,
+     "fs": 92,
+     "em": "S01-0.5",
+     "rot": 1.2,
+     "cor": "laranja"
+    },
+    {
+     "e": "tira",
+     "id": "a3",
+     "texto": "CONFIA NO HOMEM?",
+     "y": 500,
+     "fs": 54,
+     "em": "S01:confia-0.3",
+     "rot": -1.4,
+     "de": "esq",
+     "estacao": "Z",
+     "cor": "laranja"
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "em": "S01:confia+0.35",
+     "dur": 0.4,
+     "alvo": "a3",
+     "estacao": "Z",
+     "sai": "S02-0.45"
+    }
+   ]
+  },
+  "S02": {
+   "estacao": "B",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "giro": -1,
+    "foco": [
+     {
+      "em": "S02-1.6",
+      "x": 540,
+      "y": 885,
+      "z": 1.35,
+      "dur": 0.1
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "tira",
+     "id": "b2",
+     "texto": "NINGUÉM",
+     "y": 915,
+     "fs": 98,
+     "em": "S02:ninguém-0.35",
+     "rot": 1.3,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 205
+    }
+   ]
+  },
+  "S03": {
+   "estacao": "C",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": 0.6,
+    "foco": []
+   },
+   "elementos": [
+    {
+     "e": "tira",
+     "id": "r1",
+     "texto": "JEREMIAS",
+     "y": 470,
+     "fs": 140,
+     "em": "S03-0.4",
+     "rot": -2.0,
+     "de": "esq",
+     "sai": "S03:maldito-0.3"
+    },
+    {
+     "e": "tira",
+     "id": "r2",
+     "texto": "17:5",
+     "y": 745,
+     "fs": 190,
+     "em": "S03:cinco-0.3",
+     "rot": 1.6,
+     "de": "dir",
+     "sai": "S03:maldito-0.22",
+     "som": 1.6,
+     "cor": "laranja"
+    },
+    {
+     "e": "pagina",
+     "fs": 68,
+     "alt": 880,
+     "cena": "S03",
+     "apos": 4,
+     "linhas": [
+      4,
+      4,
+      4,
+      4,
+      5
+     ],
+     "marca": [
+      15,
+      20
+     ],
+     "marca_em": "S03:aparta-0.3",
+     "ref": "JEREMIAS 17:5",
+     "em": "S03:maldito-0.4",
+     "ref_em": "S03:maldito-0.1",
+     "y": 350,
+     "de": "dir",
+     "z": 60
+    }
+   ]
+  },
+  "S04": {
+   "estacao": "D",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": 0.9,
+    "foco": [
+     {
+      "em": "S04-1.6",
+      "x": 430,
+      "y": 1040,
+      "z": 1.5,
+      "dur": 0.1
+     },
+     {
+      "em": "S04:aparta-0.4",
+      "x": 560,
+      "y": 1000,
+      "z": 1.3,
+      "dur": 2.4
+     }
+    ]
+   },
+   "elementos": []
+  },
+  "S05": {
+   "estacao": "E",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "giro": -0.9,
+    "foco": [
+     {
+      "em": "S05-1.6",
+      "x": 540,
+      "y": 860,
+      "z": 1.38,
+      "dur": 0.1
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "tira",
+     "id": "e2",
+     "texto": "LONGE DE DEUS",
+     "y": 550,
+     "fs": 66,
+     "em": "S05:afastou-0.25",
+     "rot": -1.2,
+     "de": "dir",
+     "cor": "laranja"
+    }
+   ]
+  },
+  "S06": {
+   "estacao": "F",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": 0.8,
+    "foco": [
+     {
+      "em": "S06-1.6",
+      "x": 560,
+      "y": 870,
+      "z": 1.55,
+      "dur": 0.1
+     },
+     {
+      "em": "S06:colocar-0.3",
+      "x": 540,
+      "y": 870,
+      "z": 1.5,
+      "dur": 1.4
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "tira",
+     "id": "f2",
+     "texto": "LUGAR DE DEUS",
+     "y": 917,
+     "fs": 54,
+     "em": "S06:lugar-0.3",
+     "rot": 1.2,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 227
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "em": "S06:deus+0.1",
+     "dur": 0.4,
+     "alvo": "f2",
+     "sai": "S07-0.45"
+    }
+   ]
+  },
+  "S07": {
+   "estacao": "G",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "giro": -1,
+    "foco": [],
+    "vai": [
+     {
+      "em": "S07:quem-0.1",
+      "estacao": "H",
+      "zoom": [
+       1.2,
+       1.24
+      ]
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "tira",
+     "id": "g1",
+     "texto": "NUMA CISTERNA",
+     "y": 484,
+     "fs": 82,
+     "em": "S07-0.2",
+     "rot": -1.2,
+     "de": "esq",
+     "sai": "S07:quem-0.45"
+    },
+    {
+     "e": "tira",
+     "id": "g2",
+     "texto": "UM HOMEM",
+     "y": 935,
+     "fs": 100,
+     "em": "S07:um-0.25",
+     "rot": 1.3,
+     "de": "esq",
+     "estacao": "H",
+     "som": 1.6,
+     "cor": "laranja"
+    }
+   ]
+  },
+  "S08": {
+   "estacao": "I",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "giro": 0.9
+   },
+   "elementos": [
+    {
+     "e": "tira",
+     "id": "h1",
+     "texto": "CORDAS E PANOS",
+     "y": 476,
+     "fs": 90,
+     "em": "S08-0.2",
+     "rot": -1.3,
+     "de": "esq",
+     "cor": "laranja"
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "em": "S08:panos",
+     "dur": 0.6,
+     "detalhe": [
+      0.46,
+      0.7,
+      0.64,
+      0.98
+     ]
+    },
+    {
+     "e": "etiqueta",
+     "texto": "JEREMIAS 38:11-13",
+     "x": 90,
+     "y": 1015,
+     "em": "S08:panos",
+     "rot": 1.5,
+     "z": 70
+    }
+   ]
+  },
+  "S09": {
+   "estacao": "D",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "giro": -0.9,
+    "foco": [
+     {
+      "em": "S09-1.6",
+      "x": 345,
+      "y": 785,
+      "z": 1.0,
+      "dur": 0.1
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "tira",
+     "id": "i1",
+     "texto": "BENDITO",
+     "y": 392,
+     "fs": 128,
+     "em": "S09:bendito-0.35",
+     "rot": -1.3,
+     "de": "esq",
+     "som": 1.6,
+     "cor": "laranja",
+     "x": 10
+    }
+   ]
+  },
+  "S10": {
+   "estacao": "J",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": 0.9,
+    "foco": [
+     {
+      "em": "S10-1.6",
+      "x": 430,
+      "y": 670,
+      "z": 1.42,
+      "dur": 0.1
+     },
+     {
+      "em": "S10:não-0.2",
+      "x": 680,
+      "y": 670,
+      "z": 1.42,
+      "dur": 2.0
+     }
+    ]
+   },
+   "elementos": []
+  },
+  "S11": {
+   "estacao": "Z",
+   "camera": {
+    "zoom": [
+     1.33,
+     1.38
+    ],
+    "giro": -1,
+    "foco": [],
+    "vai": [
+     {
+      "em": "S11:mas-0.05",
+      "estacao": "K",
+      "zoom": [
+       1.12,
+       1.16
+      ]
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "tira",
+     "id": "k2",
+     "texto": "SOZINHO",
+     "y": 942,
+     "fs": 108,
+     "em": "S11:sozinho-0.6",
+     "rot": -1.2,
+     "de": "esq",
+     "estacao": "K",
+     "cor": "laranja"
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "em": "S11:sozinho-0.05",
+     "dur": 0.35,
+     "alvo": "k2",
+     "estacao": "K",
+     "sai": "S12-0.45"
+    }
+   ]
+  },
+  "S12": {
+   "estacao": "L",
+   "camera": {
+    "zoom": [
+     1.08,
+     1.0
+    ],
+    "giro": 0.6
+   },
+   "elementos": [
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "em": "S12:deus-0.1",
+     "dur": 0.6,
+     "detalhe": [
+      0.46,
+      0.66,
+      0.68,
+      1.0
+     ]
+    },
+    {
+     "e": "tira",
+     "id": "l1",
+     "texto": "QUEM DEUS JÁ USOU?",
+     "y": 1026,
+     "fs": 64,
+     "em": "S12:usou-0.35",
+     "rot": -1.0,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 24
+    }
+   ]
+  }
+ },
+ "variacao": {
+  "objeto_simbolo": "a corda: no começo só se vê o rosto de Jeremias no buraco; no fim se vê quem segura a corda",
+  "abertura": "rosto de Jeremias no fundo da cisterna, com o título; perto de 2 s a câmera corre para os dois homens que cochicham de longe",
+  "transicao": "uma gravura só: a câmera anda de rosto em rosto na beira da cisterna, sem mostrar a cena inteira",
+  "virada": "a câmera desce de quem olha para quem puxa a corda; no fim a gravura inteira aparece e a corda é circulada"
+ },
+ "capa": {
+  "top": "E85-poco"
+ },
+ "capa_motor": {
+  "x": 100,
+  "w": 880,
+  "y": 392,
+  "dx": [
+   0,
+   0,
+   0
+  ],
+  "caixa": [
+   0.42,
+   0.25,
+   0.86,
+   0.66
+  ],
+  "modelo": "pintura"
+ },
+ "repete": {
+  "E85-poco": "montagem de uma pintura so: cada cena mostra um detalhe diferente da mesma gravura, que e a cena contada em Jeremias 38"
+ }
+}
