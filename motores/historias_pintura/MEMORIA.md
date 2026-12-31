@@ -50,3 +50,4 @@
 - v15 (2026-12-30): Profundidade: so gravura sem cor ganha sepia; luz da troca mais leve (teste)
 - v16 (2026-12-30): Capa do mosaico aposentado usa a original (teste)
 - v17 (2026-12-30): Profundidade: pintura ate o fim da tela e figura sai inteira com borda macia (aprovado 30/12 17:19)
+- v18 (2026-12-30): pintura ate o fim da tela em todas as montagens (dono, 30/12 21:29)
