@@ -56,20 +56,6 @@
    "autor": "Ivan Aivazovsky",
    "lic": "Public domain"
   },
-  "E51-leitor": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stom_-_A_Young_Man_Reading_at_Candlelight_reversed.jpg?width=3000",
-   "titulo": "Jovem lendo à luz de vela",
-   "autor": "Matthias Stom",
-   "lic": "Public domain"
-  },
-  "E51-lanterna": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marianne_Stokes_%281855-1927%29_-_Lantern_Light_-_PEZPH%2C_2011.51_-_Penlee_House_Museum_and_Gallery.jpg?width=3000",
-   "titulo": "Luz de lanterna",
-   "autor": "Marianne Stokes",
-   "lic": "Public domain"
-  },
   "E51-abraco": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Albi%29_Maternit%C3%A9_-_Eug%C3%A8ne_Carri%C3%A8re_1892_Pastel_et_fusain_sur_papier.jpg?width=3000",
@@ -124,6 +110,13 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Rebell_-_Leuchtturm_im_Hafen_von_Neapel_bei_Mondschein_-_6217_-_%C3%96sterreichische_Galerie_Belvedere.jpg?width=3000",
    "titulo": "Farol no porto de Nápoles ao luar",
    "autor": "Josef Rebell",
+   "lic": "Public domain"
+  },
+  "E51-escreve": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Godfried_Schalcken_%281643-1706%29_%28after%29_-_An_Old_Man_Writing_a_Book_by_Candlelight_-_290274_-_National_Trust.jpg",
+   "titulo": "Velho que escreve à luz da chama",
+   "autor": "segundo Godfried Schalcken",
    "lic": "Public domain"
   }
  },
@@ -228,37 +221,26 @@
   },
   "S01b": {
    "tipo": "janela",
-   "obra": "E51-leitor",
+   "obra": "E51-escreve",
    "ponto": [
-    0.7288,
-    0.5789
+    0.735,
+    0.41
    ],
-   "larg": 1.15,
+   "larg": 1.75,
    "z0": 1.0,
    "z1": 1.1,
-   "caixa": [
-    0.005,
-    0.005,
-    0.995,
-    0.99
-   ],
-   "margem": [
-    0.1,
-    0.32,
-    0.25,
-    0.25
-   ],
-   "fonte": [
-    0.6988,
-    0.5045,
-    0.7587,
-    0.6274
-   ],
-   "corte": 90,
    "base": 1,
-   "gama": 0.8,
+   "em": "S01:quando-0.12",
    "aceso": true,
-   "em": "S01:quando-0.12"
+   "gama": 0.8,
+   "fonte": [
+    0.723,
+    0.39599999999999996,
+    0.747,
+    0.424
+   ],
+   "halo": 1,
+   "corte": 150
   },
   "S02": {
    "tipo": "paisagem",
@@ -638,38 +620,6 @@
   },
   "S07": {
    "tipo": "janela",
-   "obra": "E51-lanterna",
-   "ponto": [
-    0.6529,
-    0.5541
-   ],
-   "larg": 1.299074074074074,
-   "z0": 1.0,
-   "z1": 1.07,
-   "caixa": [
-    0.01,
-    0.01,
-    0.99,
-    0.985
-   ],
-   "margem": [
-    0.22,
-    0.3,
-    0,
-    0.13
-   ],
-   "fonte": [
-    0.5818,
-    0.6401,
-    0.7324,
-    0.7692
-   ],
-   "corte": 80,
-   "base": 1,
-   "gama": 0.5
-  },
-  "S07b": {
-   "tipo": "janela",
    "obra": "E51-farol",
    "ponto": [
     0.59,
@@ -677,9 +627,8 @@
    ],
    "larg": 2.45,
    "z0": 1.0,
-   "z1": 1.06,
+   "z1": 1.08,
    "base": 1,
-   "em": "S07:Mostra-0.15",
    "gama": 0.85,
    "recuo": 0.3,
    "caixa": [
