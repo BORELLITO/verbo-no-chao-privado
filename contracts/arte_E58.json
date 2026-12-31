@@ -227,6 +227,89 @@
     0.93,
     0.74
    ]
+  },
+  "E58-daubigny9": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles-Fran%C3%A7ois_Daubigny_-_Harvest%2C_1851.jpg?width=3000",
+   "titulo": "Charles-François Daubigny - Harvest, 1851",
+   "autor": "Charles-François Daubigny",
+   "lic": "Public domain"
+  },
+  "E58-ruisdael7": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob_Isaaksz._van_Ruisdael_-_Eine_umfangreiche_Landschaft_mit_Ruinen.jpg?width=3000",
+   "titulo": "Jacob Isaaksz. van Ruisdael - Eine umfangreiche Landschaft mit Ruinen",
+   "autor": "Jacob van Ruisdael",
+   "lic": "Public domain"
+  },
+  "E58-levitan12": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Levitan_A_clear_day_in_autumn_gtg.jpg",
+   "titulo": "Levitan A clear day in autumn gtg",
+   "autor": "Isaac Levitan",
+   "lic": "Public domain"
+  },
+  "E58-daubigny7": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles-Fran%C3%A7ois_Daubigny_-_Summer_Landscape_-_A_I_523_-_Finnish_National_Gallery.jpg?width=3000",
+   "titulo": "Charles-François Daubigny - Summer Landscape - A I 523 - Finnish National Galler",
+   "autor": "Charles-François Daubigny",
+   "lic": "Public domain"
+  },
+  "E58-corot4": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste-Camille_Corot_-_Landschap.jpg",
+   "titulo": "Jean-Baptiste-Camille Corot - Landschap",
+   "autor": "Camille Corot",
+   "lic": "Public domain"
+  },
+  "E58-shishkin5": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%27At_the_Edge_of_the_Pine_Forest%27_by_Ivan_Shishkin%2C_1898.jpg",
+   "titulo": "'At the Edge of the Pine Forest' by Ivan Shishkin, 1898",
+   "autor": "Ivan Shishkin",
+   "lic": "Public domain"
+  },
+  "E58-cole7": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cole_Thomas_Landscape_with_Dead_Tree_1828.jpg",
+   "titulo": "Cole Thomas Landscape with Dead Tree 1828",
+   "autor": "Thomas Cole",
+   "lic": "Public domain"
+  },
+  "E58-inness1": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Inness_-_Landscape_%281868%29.jpg?width=3000",
+   "titulo": "George Inness - Landscape (1868)",
+   "autor": "George Inness",
+   "lic": "Public domain"
+  },
+  "E58-rousseau8": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Th%C3%A9odore_Rousseau_001.jpg",
+   "titulo": "Théodore Rousseau 001",
+   "autor": "Théodore Rousseau",
+   "lic": "Public domain"
+  },
+  "E58-levitan2": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaak_Levitan_-_Landscape_with_a_haystack_-_M.Ob.1187_MNW_-_National_Museum_in_Warsaw.jpg?width=3000",
+   "titulo": "Isaak Levitan - Landscape with a haystack - M.Ob.1187 MNW - National Museum in W",
+   "autor": "Isaac Levitan",
+   "lic": "Public domain",
+   "caixa": [
+    0.05,
+    0.07,
+    0.95,
+    0.93
+   ]
+  },
+  "E58-inness6": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Inness_-_Landscape_-_74.258_-_Museum_of_Fine_Arts.jpg?width=3000",
+   "titulo": "George Inness - Landscape - 74.258 - Museum of Fine Arts",
+   "autor": "George Inness",
+   "lic": "Public domain"
   }
  },
  "cenas": {
@@ -256,6 +339,14 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E58-daubigny9",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "recorte",
      "obra": "E58-colera",
@@ -377,6 +468,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E58-ruisdael7",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E58-dedos",
      "x": 70,
@@ -390,7 +489,7 @@
      "e": "tira",
      "id": "b1",
      "texto": "COMO PRAGA",
-     "y": 960,
+     "y": 900,
      "fs": 102,
      "em": "S02:praga+0.05",
      "rot": -1.3,
@@ -413,12 +512,20 @@
       "em": "S03:enganeis-0.3",
       "x": 540,
       "y": 800,
-      "z": 1.06,
+      "z": 1.02,
       "dur": 0.9
      }
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E58-levitan12",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "tira",
      "id": "r1",
@@ -483,6 +590,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E58-daubigny7",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E58-foice",
      "x": 26,
@@ -524,7 +639,7 @@
      "e": "tira",
      "id": "d2",
      "texto": "COMEÇA POR QUEM LÊ",
-     "y": 1003,
+     "y": 900,
      "fs": 61,
      "em": "S04:começa-0.2",
      "rot": 1.2,
@@ -552,6 +667,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E58-corot4",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E58-brandura",
      "x": 60,
@@ -565,7 +688,7 @@
      "e": "tira",
      "id": "e2",
      "texto": "BRANDURA",
-     "y": 960,
+     "y": 880,
      "fs": 114,
      "em": "S05:brandura-0.45",
      "rot": -1.4,
@@ -586,6 +709,14 @@
     "giro": -0.7
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E58-shishkin5",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "foto",
      "obra": "E58-carga",
@@ -638,6 +769,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E58-cole7",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E58-caveira",
      "x": 400,
@@ -679,7 +818,7 @@
      "e": "tira",
      "id": "g2",
      "texto": "CORRUPÇÃO",
-     "y": 972,
+     "y": 880,
      "fs": 108,
      "em": "S07:corrupção-0.36",
      "rot": -1.3,
@@ -700,6 +839,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E58-inness1",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E58-oracao",
      "x": 90,
@@ -713,7 +860,7 @@
      "e": "tira",
      "id": "h2",
      "texto": "VIDA ETERNA",
-     "y": 975,
+     "y": 900,
      "fs": 102,
      "em": "S08:vida-0.25",
      "rot": 1.2,
@@ -757,6 +904,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E58-rousseau8",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E58-jo",
      "x": 60,
@@ -770,7 +925,7 @@
      "e": "tira",
      "id": "i2",
      "texto": "LEMBRE DE JÓ",
-     "y": 980,
+     "y": 900,
      "fs": 96,
      "em": "S09:lembre-0.28",
      "rot": -1.2,
@@ -799,6 +954,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E58-levitan2",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E58-cansada",
      "x": 90,
@@ -821,6 +984,14 @@
    },
    "elementos": [
     {
+     "e": "estampa",
+     "obra": "E58-inness6",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
+    {
      "e": "foto",
      "obra": "E58-planta",
      "x": 30,
@@ -834,7 +1005,7 @@
      "e": "tira",
      "id": "k0",
      "texto": "A SUA",
-     "y": 850,
+     "y": 768,
      "fs": 86,
      "em": "S11:sua-0.15",
      "rot": -1.4,
@@ -845,7 +1016,7 @@
      "e": "tira",
      "id": "k2",
      "texto": "SEMENTE",
-     "y": 962,
+     "y": 880,
      "fs": 118,
      "em": "S11:semente-0.39",
      "rot": 1.3,
@@ -923,5 +1094,6 @@
     }
    ]
   }
- }
+ },
+ "tela_cheia": 1
 }
