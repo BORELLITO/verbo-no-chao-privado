@@ -1,0 +1,166 @@
+{
+ "episodio": "E48",
+ "quadro": "DORES",
+ "ideia": "Começa na estrada de quem anda com medo e chega ao caminho em que alguém anda ao lado.",
+ "cenas": {
+  "S01": {
+   "funcao": "descida",
+   "porque": "quem cuida de você quando ninguém está por perto: a pergunta desce sozinha"
+  },
+  "S02": {
+   "funcao": "recolhe",
+   "porque": "o caminho feito com medo: quase nada de música"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "aos seus anjos dará ordens a teu respeito: a voz fica limpa e a luz nasce"
+  },
+  "S04": {
+   "funcao": "firme",
+   "porque": "quem dá a ordem é Deus: a música se apoia no chão"
+  },
+  "S05": {
+   "funcao": "abre",
+   "porque": "a confiança está em Deus, que envia: a harmonia se abre"
+  },
+  "S06": {
+   "funcao": "calor",
+   "porque": "Deus promete estar com quem o chama: cordas de abraço"
+  },
+  "S07": {
+   "funcao": "recolhe",
+   "porque": "a dor continua doendo, e a música não finge que não"
+  },
+  "S08": {
+   "funcao": "firme",
+   "porque": "Jesus disse não ao tentador: firme, sem susto"
+  },
+  "S09": {
+   "funcao": "caminho",
+   "porque": "siga com cuidado e peça ajuda: passo tranquilo"
+  },
+  "S10": {
+   "funcao": "oracao",
+   "porque": "guarda o meu caminho hoje: um instrumento só"
+  },
+  "S11": {
+   "funcao": "caminho",
+   "porque": "a porta de casa se abre e o trajeto começa"
+  },
+  "S12": {
+   "funcao": "calor",
+   "porque": "Deus vê você: a melodia da abertura volta acompanhada"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 2719460614,
+  "conjunto": "piano",
+  "tom": "D",
+  "passo_s": 0.447,
+  "desenho": [
+   0,
+   2,
+   3,
+   4,
+   3,
+   2
+  ],
+  "motivo": [
+   4,
+   2,
+   1,
+   0,
+   2,
+   1
+  ],
+  "ritmo": [
+   0.5,
+   1,
+   1.5,
+   0.5
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "VI",
+    "iv"
+   ],
+   "S03": [
+    "VI",
+    "III",
+    "VII"
+   ],
+   "S04": [
+    "i",
+    "VI"
+   ],
+   "S05": [
+    "III",
+    "VII",
+    "IV"
+   ],
+   "S06": [
+    "VI",
+    "III"
+   ],
+   "S07": [
+    "iv",
+    "V"
+   ],
+   "S08": [
+    "i",
+    "VI"
+   ],
+   "S09": [
+    "iv",
+    "VII"
+   ],
+   "S10": [
+    "i",
+    "VI"
+   ],
+   "S11": [
+    "VI",
+    "VII"
+   ],
+   "S12": [
+    "VI",
+    "III"
+   ]
+  },
+  "tambor": [
+   3,
+   4,
+   7,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   2383,
+   1104
+  ],
+  "tira": [
+   2996,
+   2380,
+   2386
+  ],
+  "caneta": [
+   2367
+  ],
+  "ar": [
+   1490,
+   2607
+  ],
+  "sopro": [
+   1471,
+   2604
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "3a134e57ba998d8c"
+}

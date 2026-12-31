@@ -68,7 +68,7 @@ def _montar(plano, obra_path, d, validar=True):
 class Pagina:
     def __init__(s, d, plano, tempos):
         from playwright.sync_api import sync_playwright
-        s.pw = sync_playwright().start(); s.b = s.pw.chromium.launch(executable_path=_chrome(), args=["--allow-file-access-from-files", "--force-color-profile=srgb"]); s.g = s.b.new_page(viewport={"width": 1080, "height": 1920}); s.err = []
+        s.pw = sync_playwright().start(); s.b = s.pw.chromium.launch(executable_path=_chrome(), args=["--allow-file-access-from-files", "--force-color-profile=srgb"]); s.g = s.b.new_page(viewport={"width": 1080, "height": 1920}); s.g.set_default_timeout(240000); s.err = []
         s.g.on("pageerror", lambda e: s.err.append(str(e))); s.g.goto((d / "index.html").as_uri()); s.g.wait_for_load_state("load"); s.g.evaluate("document.fonts.ready")
         s.ev = s.g.evaluate("([p,t])=>iniciar(p,t)", [plano, tempos]); s.g.wait_for_timeout(700); s.checar()
         s.g.evaluate("async()=>{await Promise.all([...document.images].map(i=>i.decode().catch(()=>{throw Error('imagem ausente: '+i.src)})));await document.fonts.ready}")
