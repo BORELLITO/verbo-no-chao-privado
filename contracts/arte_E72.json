@@ -17,7 +17,23 @@
  "capa_motor": {
   "linhas": [
    "no cesto"
-  ]
+  ],
+  "ajuste": {
+   "corpo": 200,
+   "frente": null,
+   "pontos": [
+    [
+     0.55,
+     0.3,
+     1.1
+    ],
+    [
+     0.55,
+     0.3,
+     1.1
+    ]
+   ]
+  }
  },
  "obras": {
   "E72-mae": {
