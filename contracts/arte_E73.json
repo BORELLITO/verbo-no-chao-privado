@@ -286,6 +286,20 @@
     0.97,
     0.97
    ]
+  },
+  "E73-levitan4": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac_Levitan-Petite_mare-Mus%C3%A9e_Levitan.jpg?width=3000",
+   "titulo": "O charco",
+   "autor": "Isaac Levitan",
+   "lic": "Public domain"
+  },
+  "E73-levitan11": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Issak_Levitan_-_The_Oak.jpg",
+   "titulo": "O carvalho",
+   "autor": "Isaac Levitan",
+   "lic": "Public domain"
   }
  },
  "cenas": {
@@ -326,6 +340,15 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E73-levitan4",
+     "ponto": [
+      0.5,
+      0.5
+     ],
+     "estacao": "T"
+    },
     {
      "e": "estampa",
      "obra": "E73-rousseau5",
@@ -984,6 +1007,15 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E73-levitan11",
+     "ponto": [
+      0.5,
+      0.5
+     ],
+     "estacao": "L"
+    },
     {
      "e": "tira",
      "id": "l1",

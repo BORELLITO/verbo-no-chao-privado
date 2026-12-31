@@ -281,6 +281,20 @@
    "titulo": "Clareira",
    "autor": "Camille Corot",
    "lic": "Public domain"
+  },
+  "E86-shishkin2": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pine_Forest_%28Ivan_Shishkin%29.jpg",
+   "titulo": "Pinheiros na estrada",
+   "autor": "Ivan Shishkin",
+   "lic": "Public domain"
+  },
+  "E86-inness4": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Inness_-_Landscape_%28c._1882-83%29_-_Brooklyn_Museum.jpg",
+   "titulo": "Pasto com gado",
+   "autor": "George Inness",
+   "lic": "Public domain"
   }
  },
  "cenas": {
@@ -313,6 +327,15 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E86-shishkin2",
+     "ponto": [
+      0.5,
+      0.5
+     ],
+     "estacao": "Z"
+    },
     {
      "e": "estampa",
      "obra": "E86-daubigny10",
@@ -826,6 +849,15 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E86-inness4",
+     "ponto": [
+      0.5,
+      0.5
+     ],
+     "estacao": "J"
+    },
     {
      "e": "estampa",
      "obra": "E86-daubigny5",
