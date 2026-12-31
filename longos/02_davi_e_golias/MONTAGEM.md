@@ -24,3 +24,13 @@ Pendente: decidir o FUGEL no encontro (bloco 7) ou só na abertura; 15 a 20 obra
 - Voz: 54 tomadas (6 linhas, 3 intensidades, 3 cada), workflow `hnc-voz-tomadas` no repo do vídeo longo, run 53042606834, ramo `voz-ep02v3-abertura`. Escolhidas: L1_C2, L2_B1, L3_A1, L4_B1, L5_C0, L6_C1 (Whisper médio ouviu todas as palavras certas; timbre entre 93 e 111 Hz). Texto selado sem mudar palavra.
 - v3: 41 s; legendas no tempo da fala; "a queda" dita junto com o tombo; pernas de Davi articuladas; estalo de fogo alto demais (v2, 3,8 s) corrigido. Voz 11,5 dB acima da música; -16,1 LUFS, pico -1,9.
 - Estado: v3 TESTADA por máquina e vista quadro a quadro; NÃO aprovada pelo dono ainda. Scripts em `amostra_estilo/abertura_v3/`.
+
+## Abertura v4, acabamento (31/12/2026, pedido do dono às 19:21: "Gostei, só falta refinar acabamento, harmonia, sincronia, montagem")
+Virou o padrão técnico do vídeo inteiro, se ele aprovar:
+- SINCRONIA: tudo na grade de 0,3 s da trilha (cortes, passos do gigante a cada 0,9 s, corrida a cada 0,3 s, tombo em 21,60 s com a batida e o tremor de câmera).
+- HARMONIA: trilha em ré menor; o tímpano gravado soa em dó sustenido (138,3 Hz) e estava meio tom fora. Reafinado para ré; graves dos efeitos em ré (73,4 e 36,7 Hz). Voz ganhou ambiente curto.
+- COR: uma paleta só (sombra fria, luz âmbar); as brasas vermelhas viraram âmbar.
+- PASSAGENS: clarão quente, chicote com borrão dos dois lados do corte, fusões; prato que cresce até o corte.
+- NITIDEZ: FUGEL (886 px) e a mão no riacho ampliadas 4x com Real-ESRGAN (BSD-3, workflow `hnc-nitidez` do repo do vídeo longo, ramo `ep02-nitidez`), mescladas com o original para não mudar feições.
+- MONTAGEM: rosto de Davi em dois planos (corta para o olhar em "correu para onde ninguém"); Davi parado contra o sol no lugar do campo vazio; título com Davi pequeno e o gigante no horizonte.
+- Medidas: -16,1 LUFS, pico -1,8, voz 11,5 dB acima da música. NÃO aprovada pelo dono ainda.
