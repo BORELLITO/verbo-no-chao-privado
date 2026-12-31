@@ -1,10 +1,10 @@
 {
  "episodio": "E36",
  "estado": "PRONTO_PARA_ASSISTIR",
- "run_id": "52662882366",
+ "run_id": "52888221557",
  "fonte": "docs/01_ESTADO_ATUAL.md em 24/12/2026",
  "dono_aprovou": true,
- "aprovacao": "dono, 29/12/2026 23:39: Aprovado",
+ "aprovacao": "dono, 31/12 05:28: Aprovado",
  "parou_em": null,
  "motivos": [],
  "avisos_previa": 0,
@@ -12,33 +12,33 @@
  "impressao": {
   "roteiro": "7c74967e4f3eccffef11df5f9862ad888706f6b46255de067c404b4a65d4a0ef",
   "voz": "336889feda308313e60573f83d88ddf5c93400698b7bee223ffd56a12ba67462",
-  "plano": "75563974685095bf1129dfbf329d3451bc30d4604cc7102c96d7450a0599f8c8",
-  "capa": "6e0685733fc3c5f495ffb8b868e1e648fb80675b60f0eee65bae7cd4e4b0dbf2"
+  "plano": "f58fff5bce95f329c7c136396107e81304a7c9b6e1afb2f4e2985c01f08fcf4e",
+  "capa": "7bfd2744b2c9e24a2f2c94b512783096110b8dfbb516fe410bf32942fc0fca22"
  },
  "versoes": {
-  "nucleo": 13,
-  "dores_luz": 16,
+  "nucleo": 14,
+  "dores_luz": 20,
   "commit": ""
  },
  "etapas": {
   "previa": {
    "ok": true,
-   "run": "52662882366",
-   "quando": "2026-12-30T02:40Z"
+   "run": "52888221557",
+   "quando": "2026-12-31T08:30Z"
   },
   "montagem": {
    "ok": true,
-   "run": "52662882366",
-   "quando": "2026-12-30T02:40Z"
+   "run": "52888221557",
+   "quando": "2026-12-31T08:30Z"
   },
   "conferencia": {
    "ok": true,
-   "run": "52662882366",
-   "quando": "2026-12-30T02:40Z"
+   "run": "52888221557",
+   "quando": "2026-12-31T08:30Z"
   }
  },
- "quando": "2026-12-30T02:40Z",
- "drive": "pedido",
+ "quando": "2026-12-31T08:30Z",
+ "drive": null,
  "historico": [
   {
    "estado": "FEITO_ANTES_DA_LINHA",
@@ -54,6 +54,14 @@
    "quando": "2026-12-30T14:00Z",
    "motivos": [
     "so a capa trocada (APROVADO (30/12 10:42)). Volta: vnc/dores20-capa-17e1c16ad7"
+   ]
+  },
+  {
+   "estado": "PRONTO_PARA_ASSISTIR",
+   "run_id": "52662882366",
+   "quando": "2026-12-30T02:40Z",
+   "motivos": [
+    "versao anterior; trocada pela refeita com ok do dono (31/12 05:28: Aprovado). Volta: vnc/dores20-06b729994a, vnc/dores20-capa-73f41f04a3, plano em prototipos/melhoria_estoque/originais/"
    ]
   }
  ],
