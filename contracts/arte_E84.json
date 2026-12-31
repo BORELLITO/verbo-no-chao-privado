@@ -302,6 +302,13 @@
    "titulo": "Aldeia com lavadeiras",
    "autor": "Gustave Courbet",
    "lic": "Public domain"
+  },
+  "E84-koekkoek12": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barend_cornelis_koekkoek_a_panoramic_landscape_with_a_view_on_the_midd043522%29.jpg?width=3000",
+   "titulo": "Paisagem com vista ampla",
+   "autor": "Barend Cornelis Koekkoek",
+   "lic": "Public domain"
   }
  },
  "cenas": {
@@ -334,6 +341,15 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E84-koekkoek12",
+     "ponto": [
+      0.5,
+      0.5
+     ],
+     "estacao": "Z"
+    },
     {
      "e": "estampa",
      "obra": "E84-goyen3",

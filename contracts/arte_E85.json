@@ -31,14 +31,14 @@
   "C": {
    "ponto": [
     0.3,
-    0.15
+    0.27
    ],
    "zoom": 3.0
   },
   "D": {
    "ponto": [
-    0.9,
-    0.17
+    0.84,
+    0.2
    ],
    "zoom": 3.0
   },
@@ -112,6 +112,13 @@
     0.932,
     0.884
    ]
+  },
+  "E85-jerusalem": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_Lear_-_Jerusalem_from_the_Mount_of_Olives_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Jerusalém vista do Monte das Oliveiras",
+   "autor": "Edward Lear",
+   "lic": "Public domain"
   }
  },
  "cenas": {
@@ -136,6 +143,14 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E85-jerusalem",
+     "ponto": [
+      0.5,
+      0.5
+     ]
+    },
     {
      "e": "tela",
      "obra": "E85-poco"
@@ -645,5 +660,6 @@
  },
  "repete": {
   "E85-poco": "montagem de uma pintura so: cada cena mostra um detalhe diferente da mesma gravura, que e a cena contada em Jeremias 38"
- }
+ },
+ "tela_cheia": 1
 }
