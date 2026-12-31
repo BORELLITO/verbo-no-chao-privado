@@ -62,4 +62,3 @@
 - v17 (2026-12-30): Capas por montagem (teste)
 - v18 (2026-12-30): Capa: letra medida depois de carregar; deslocar figura (teste)
 - v19 (2026-12-30): Cena a cena: pintura ate o fim da tela, crescendo em volta da luz (dono, 30/12 21:26, DORES 23)
-- v20 (2026-12-31): TESTE: pintura na tela inteira nas seis montagens, sem escurecer o pe do quadro
