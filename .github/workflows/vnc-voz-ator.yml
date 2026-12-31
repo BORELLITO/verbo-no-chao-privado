@@ -25,16 +25,22 @@ jobs:
           GEMINI_API_KEY_VNC: ${{ secrets.GEMINI_API_KEY_VNC }}
           VNC_CENAS: voz_ator_cenas.json
         run: python3 tools/vnc_gemini_estilo.py
-      - run: |
-          pip install -q faster-whisper
+      - name: Salva o audio antes de qualquer conferencia
+        run: |
           cp -n /tmp/prev/out/* out/ 2>/dev/null || true
+          git config user.name vnc-voz-ator; git config user.email vnc-voz-ator@users.noreply.github.com
+          git checkout -q --orphan voz-ator; git rm -rfq --cached . || true; git add -f out; git commit -qm "voz de ator (amostras, nao aprovadas)"; git push -qf origin voz-ator
+      - name: Transcreve com tempo por palavra
+        run: |
+          pip install -q faster-whisper
           python3 - <<'PY'
-          import glob, json
+          import glob, json, wave, numpy as np
           from faster_whisper import WhisperModel
           m = WhisperModel("medium", device="cpu", compute_type="int8"); r = {}
           for f in sorted(glob.glob("out/estilo_*.wav")):
-              s = list(m.transcribe(f, language="pt", word_timestamps=True)[0]); r[f[4:-4]] = [[w.word.strip(), round(w.start, 2), round(w.end, 2), round(w.probability, 2)] for x in s for w in x.words]
+              w = wave.open(f); x = np.frombuffer(w.readframes(w.getnframes()), "<i2").astype("float32").reshape(-1, w.getnchannels()).mean(1) / 32768; sr = w.getframerate()
+              x = np.interp(np.arange(0, len(x) / sr, 1 / 16000), np.arange(len(x)) / sr, x).astype("float32")
+              s = list(m.transcribe(x, language="pt", word_timestamps=True)[0]); r[f[4:-4]] = [[q.word.strip(), round(q.start, 2), round(q.end, 2), round(q.probability, 2)] for y in s for q in y.words]
           json.dump(r, open("out/palavras.json", "w", encoding="utf8"), ensure_ascii=False)
           PY
-          git config user.name vnc-voz-ator; git config user.email vnc-voz-ator@users.noreply.github.com
-          git checkout -q --orphan voz-ator; git rm -rfq --cached . || true; git add -f out; git commit -qm "voz de ator (amostras, nao aprovadas)"; git push -qf origin voz-ator
+          git add -f out; git commit -qm "palavras"; git push -qf origin voz-ator
