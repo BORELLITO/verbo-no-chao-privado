@@ -1,0 +1,161 @@
+{
+ "episodio": "E39",
+ "quadro": "HDB",
+ "ideia": "Começa no peso de um gigante que ninguém enfrenta e termina no grito de um povo que voltou a ter coragem.",
+ "cenas": {
+  "S01": {
+   "funcao": "impacto",
+   "porque": "quarenta dias de ameaça: o gigante entra pesado na primeira frase"
+  },
+  "S02": {
+   "funcao": "recolhe",
+   "porque": "aparece quem ninguém esperava: a música abre espaço para o menino"
+  },
+  "S03": {
+   "funcao": "caminho",
+   "porque": "Davi só veio trazer comida: passo simples de pastor"
+  },
+  "S04": {
+   "funcao": "firme",
+   "porque": "ele ouve o desafio e se oferece: a música fica de pé com ele"
+  },
+  "S05": {
+   "funcao": "aperto",
+   "porque": "a armadura do rei pesa e não é dele"
+  },
+  "S06": {
+   "funcao": "quieto",
+   "porque": "ele tenta andar e para: quase nada de música"
+  },
+  "S07": {
+   "funcao": "descida",
+   "porque": "cinco pedras e a água do riacho: tudo fica pequeno e claro"
+  },
+  "S08": {
+   "funcao": "pulso",
+   "porque": "Golias zomba, e o tambor volta"
+  },
+  "S09": {
+   "funcao": "abre",
+   "porque": "em nome do Senhor: a harmonia se abre antes da luta"
+  },
+  "S10": {
+   "funcao": "impacto",
+   "porque": "o gigante cai: o golpe mais forte do vídeo"
+  },
+  "S11": {
+   "funcao": "vitoria",
+   "porque": "Israel, que recuava, agora grita: ponto mais alto"
+  },
+  "S12": {
+   "funcao": "volta",
+   "porque": "o tema da abertura volta manso para o convite"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 262037941,
+  "conjunto": "palacio",
+  "tom": "F",
+  "passo_s": 0.357,
+  "desenho": [
+   0,
+   0,
+   0,
+   2,
+   0,
+   0,
+   1,
+   2
+  ],
+  "motivo": [
+   0,
+   1,
+   -1,
+   2
+  ],
+  "ritmo": [
+   2,
+   1,
+   1,
+   1
+  ],
+  "harmonia": {
+   "S01": [
+    "i"
+   ],
+   "S02": [
+    "iv",
+    "i"
+   ],
+   "S03": [
+    "VI",
+    "VII"
+   ],
+   "S04": [
+    "i",
+    "iv"
+   ],
+   "S05": [
+    "VI",
+    "V"
+   ],
+   "S06": [
+    "i"
+   ],
+   "S07": [
+    "i"
+   ],
+   "S08": [
+    "i"
+   ],
+   "S09": [
+    "VI",
+    "VII",
+    "III"
+   ],
+   "S10": [
+    "i"
+   ],
+   "S11": [
+    "i",
+    "VI",
+    "VII"
+   ],
+   "S12": [
+    "i"
+   ]
+  },
+  "tambor": [
+   2,
+   4,
+   6,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1530,
+   1104
+  ],
+  "tira": [
+   2384,
+   2380,
+   2386
+  ],
+  "caneta": [
+   2369
+  ],
+  "ar": [
+   2607,
+   1474
+  ],
+  "sopro": [
+   1468,
+   2632
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "554501b4b679aeff"
+}

@@ -1,0 +1,1106 @@
+{
+ "episode": "E37",
+ "motor": "fora_mesa",
+ "quadro": "FORA DO CONTEXTO",
+ "versiculo": "Porque o amor do dinheiro é raiz de todos os males",
+ "frase_final": "O AMOR DO DINHEIRO É RAIZ DE TODOS OS MALES",
+ "variacao": {
+  "objeto_simbolo": "a frase popular em papel rasgado",
+  "abertura": "casal contando moedas com a frase montada pela fala",
+  "transicao": "a camera chega nas moedas, abre em Judas e caminha com as respigadeiras",
+  "virada": "a palavra que faltava (O AMOR DO) entra na frase e o texto fica igual ao versículo"
+ },
+ "estacoes": {
+  "A": [
+   0,
+   0
+  ],
+  "B": [
+   1,
+   0
+  ],
+  "C": [
+   1,
+   1
+  ],
+  "D": [
+   2,
+   1
+  ],
+  "E": [
+   2,
+   0
+  ],
+  "F": [
+   3,
+   0
+  ],
+  "G": [
+   3,
+   1
+  ],
+  "H": [
+   4,
+   1
+  ],
+  "I": [
+   4,
+   0
+  ],
+  "J": [
+   5,
+   0
+  ]
+ },
+ "capa": {
+  "top": "E37-balanca"
+ },
+ "obras": {
+  "E37-cambista": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marinus_van_Reymerswale-el_cambista_y_su_mujer-prado-p2567.jpg?width=3000",
+   "titulo": "O cambista e sua mulher",
+   "autor": "Marinus van Reymerswaele",
+   "lic": "Public domain",
+   "caixa": [
+    0.15,
+    0.02,
+    1,
+    0.78
+   ]
+  },
+  "E37-paulo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint_Paul,_Rembrandt_van_Rijn_(and_Workshop%3F),_c._1657.jpg?width=3000",
+   "titulo": "O apóstolo Paulo",
+   "autor": "Rembrandt van Rijn (e oficina)",
+   "lic": "Public domain",
+   "caixa": [
+    0.15,
+    0.15,
+    0.85,
+    0.6
+   ]
+  },
+  "E37-pao": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Fran%C3%A7ois_Millet_(II)_005.jpg?width=3000",
+   "titulo": "Mulher assando pão",
+   "autor": "Jean-François Millet",
+   "lic": "Public domain",
+   "caixa": [
+    0.04,
+    0.17,
+    0.96,
+    0.57
+   ]
+  },
+  "E37-trapaca": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caravaggio_(Michelangelo_Merisi)_-_The_Cardsharps_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Os trapaceiros",
+   "autor": "Caravaggio",
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  "E37-judas": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judas_returning_the_thirty_pieces_of_silver,_by_Rembrandt.jpg?width=3000",
+   "titulo": "Judas devolve as moedas",
+   "autor": "Rembrandt van Rijn",
+   "lic": "Public domain",
+   "caixa": [
+    0.08,
+    0.2,
+    0.9,
+    0.84
+   ],
+   "gama": 0.65
+  },
+  "E37-pesador": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goudweger_(Salomon_Koninck)_1654.jpg?width=3000",
+   "titulo": "O pesador de ouro",
+   "autor": "Salomon Koninck",
+   "lic": "Public domain"
+  },
+  "E37-vagao": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Third-Class_Carriage_MET_DT2142.jpg?width=3000",
+   "titulo": "O vagão de terceira classe",
+   "autor": "Honoré Daumier",
+   "lic": "CC0",
+   "caixa": [
+    0.28,
+    0.2,
+    0.66,
+    0.76
+   ],
+   "gama": 0.7
+  },
+  "E37-gracas": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste_Sim%C3%A9on_Chardin_003.jpg?width=3000",
+   "titulo": "Le Bénédicité (A oração antes da refeição), c. 1740",
+   "autor": "Jean-Baptiste Siméon Chardin",
+   "lic": "Public domain"
+  },
+  "E37-respigas": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "As respigadeiras",
+   "autor": "Jean-François Millet",
+   "lic": "Public domain"
+  },
+  "E37-esmola": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beggars_Receiving_Alms_at_the_Door_of_a_House_MET_DP814728.jpg?width=3000",
+   "titulo": "Esmola à porta",
+   "autor": "Rembrandt van Rijn",
+   "lic": "CC0",
+   "caixa": [
+    0.3,
+    0.22,
+    0.9,
+    0.55
+   ],
+   "apagar": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0.42,
+      0
+     ],
+     [
+      0.42,
+      0.14
+     ],
+     [
+      0.3,
+      0.19
+     ],
+     [
+      0.12,
+      0.3
+     ],
+     [
+      0.06,
+      0.36
+     ],
+     [
+      0.06,
+      0.62
+     ],
+     [
+      0,
+      0.62
+     ]
+    ]
+   ]
+  },
+  "E37-balanca": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes_Vermeer_-_Woman_Holding_a_Balance_-_Google_Art_Project.jpg?width=3000",
+   "titulo": "Mulher segurando uma balança",
+   "autor": "Johannes Vermeer",
+   "lic": "Public domain",
+   "caixa": [
+    0.42,
+    0.12,
+    0.98,
+    0.68
+   ]
+  },
+  "E37-galhos": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/St_Jacob%27s_church%2C_Winterswijk%2C_by_Piet_Mondriaan.jpg",
+   "titulo": "Igreja de São Tiago, Winterswijk (árvore)",
+   "autor": "Piet Mondrian",
+   "lic": "Public domain"
+  },
+  "E37-nave": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%27Interior_of_a_Church%27%2C_oil_on_canvas_painting_by_Emanuel_de_Witte%2C_c._1680%2C_Cleveland_Museum_of_Art.JPG",
+   "titulo": "Interior de uma igreja",
+   "autor": "Emanuel de Witte",
+   "lic": "Public domain"
+  },
+  "E37-feira": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Old_Fish_Market%2C_Exeter.jpg",
+   "titulo": "O velho mercado de peixe, Exeter",
+   "autor": "Autor desconhecido",
+   "lic": "Public domain"
+  },
+  "E37-dados": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/De_dobbelaars_Rijksmuseum_SK-C-300.jpeg?width=3000",
+   "titulo": "Os jogadores de dados",
+   "autor": "David Teniers, o Jovem",
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.64
+   ]
+  },
+  "E37-naufragio": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Matthieu_van_Plattenberg_-_A_Dutch_Ship_Running_on_to_a_Rocky_Coast.jpg",
+   "titulo": "Navio contra a costa rochosa",
+   "autor": "Matthieu van Plattenberg",
+   "lic": "Public domain"
+  },
+  "E37-porto": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Merchants_in_a_Southern_Port_by_Thomas_Wyck_c1660.jpg?width=3000",
+   "titulo": "Mercadores num porto do sul",
+   "autor": "Thomas Wijck",
+   "lic": "Public domain",
+   "caixa": [
+    0,
+    0,
+    1,
+    0.6
+   ]
+  },
+  "E37-mesa": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haarlem-17th_Century_Dutch_-_A_Still_Life_of_a_Roemer%2C_plate%2C_lemon_and_bread_on_a_table_-_1628_-_1032015T161331.jpg",
+   "titulo": "Natureza-morta com pão, limão e taça",
+   "autor": "Monogramista DVH",
+   "lic": "Public domain",
+   "caixa": [
+    0.03,
+    0.03,
+    0.97,
+    0.96
+   ]
+  },
+  "E37-trigo": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Weizenfeld_hinter_dem_Hospital_Saint-Paul_%28Die_Ernte%29.jpeg?width=3000",
+   "titulo": "Campo de trigo atrás do hospital Saint-Paul",
+   "autor": "Vincent van Gogh",
+   "lic": "Public domain"
+  },
+  "E37-sopa": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laurits_Andersen_Ring_-_Interi%C3%B8r_fra_Landsbyen_Ring_-_1882.png?width=3000",
+   "titulo": "Interior na aldeia de Ring",
+   "autor": "Laurits Andersen Ring",
+   "lic": "Public domain"
+  },
+  "E37-porta": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammersh%C3%B8i%2C_Interi%C3%B8r_Den_gamle_bil%C3%A6ggerovn_Albertines_Lyst%2C_Lyngby%2C_1888%2C_KMS7246%2C_Statens_Museum_for_Kunst.jpg?width=3000",
+   "titulo": "Interior com o velho fogão, Lyngby",
+   "autor": "Vilhelm Hammershøi",
+   "lic": "Public domain",
+   "caixa": [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ]
+  }
+ },
+ "cenas": {
+  "S01": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.1,
+     1.1
+    ],
+    "giro": -1.2,
+    "foco": [
+     {
+      "em": "S01",
+      "x": 540,
+      "y": 820,
+      "z": 1.0,
+      "dur": 0.75
+     },
+     {
+      "em": "S01:você-0.25",
+      "x": 540,
+      "y": 816,
+      "z": 1.08,
+      "dur": 0.7
+     }
+    ]
+   },
+   "sem_legenda": [
+    [
+     "S01",
+     "S01:mal"
+    ]
+   ],
+   "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E37-galhos"
+    },
+    {
+     "e": "recorte",
+     "obra": "E37-cambista",
+     "x": 203,
+     "y": 345,
+     "w": 674,
+     "rot": -1
+    },
+    {
+     "e": "tira",
+     "id": "t1",
+     "texto": "DINHEIRO É",
+     "y": 764,
+     "em": "S01-0.5",
+     "rot": -2.4,
+     "desce": {
+      "em": "S04+0.65",
+      "dy": 104
+     },
+     "x": 187,
+     "fs": 86
+    },
+    {
+     "e": "tira",
+     "id": "t2",
+     "texto": "A RAIZ DE",
+     "y": 868,
+     "em": "S01-0.5",
+     "rot": 1.8,
+     "sai": "S04+0.35",
+     "x": 318,
+     "fs": 86
+    },
+    {
+     "e": "tira",
+     "id": "t3",
+     "texto": "TODO MAL",
+     "y": 972,
+     "em": "S01-0.5",
+     "rot": -1.4,
+     "sai": "S04+0.5",
+     "x": 207,
+     "fs": 86
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "t3",
+     "em": "S01:raiz-0.2",
+     "sai": "S02-0.1"
+    }
+   ]
+  },
+  "S02": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": -0.6,
+    "foco": [
+     {
+      "em": "S02-1.6",
+      "x": 540,
+      "y": 760,
+      "z": 1.08,
+      "dur": 0.1
+     },
+     {
+      "em": "S02-0.1",
+      "x": 540,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.6
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": [
+      "t1",
+      "t2",
+      "t3"
+     ],
+     "em": "S02:não",
+     "dur": 0.95,
+     "sai": "S04"
+    }
+   ]
+  },
+  "S03": {
+   "estacao": "B",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": 0.6,
+    "foco": [
+     {
+      "em": "S03:amor-0.2",
+      "x": 540,
+      "y": 700,
+      "z": 1.08,
+      "dur": 0.9
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E37-nave",
+     "ponto": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "e": "tira",
+     "id": "r1",
+     "texto": "1 TIMÓTEO",
+     "y": 470,
+     "fs": 124,
+     "em": "S03-0.4",
+     "rot": -2.0,
+     "de": "esq",
+     "sai": "S03:porque-0.30"
+    },
+    {
+     "e": "tira",
+     "id": "r2",
+     "texto": "6:10",
+     "y": 745,
+     "fs": 190,
+     "em": "S03:seis-0.2",
+     "rot": 1.6,
+     "de": "dir",
+     "sai": "S03:porque-0.22",
+     "som": 1.6,
+     "cor": "laranja"
+    },
+    {
+     "e": "pagina",
+     "cena": "S03",
+     "apos": 5,
+     "ref": "1 TIMÓTEO 6:10",
+     "ref_em": "S03:porque-0.10",
+     "linhas": [
+      1,
+      3,
+      1,
+      3,
+      3
+     ],
+     "marca": [
+      1,
+      3
+     ],
+     "marca_em": "S03:amor-0.2",
+     "y": 350,
+     "em": "S03:porque-0.4",
+     "de": "dir",
+     "z": 60,
+     "alt": 900
+    },
+    {
+     "e": "recorte",
+     "obra": "E37-paulo",
+     "x": 592,
+     "y": 590,
+     "w": 392,
+     "em": "S03:dinheiro",
+     "rot": 2,
+     "z": 61
+    }
+   ]
+  },
+  "S04": {
+   "estacao": "A",
+   "camera": {
+    "zoom": [
+     0.98,
+     1.05
+    ],
+    "giro": 1.0
+   },
+   "elementos": [
+    {
+     "e": "tira",
+     "id": "t5",
+     "texto": "RAIZ DE TODOS OS MALES",
+     "y": 985,
+     "em": "S04:está",
+     "fs": 53,
+     "rot": 0.8,
+     "x": 37
+    },
+    {
+     "e": "tira",
+     "id": "t4",
+     "texto": "O AMOR DO",
+     "y": 748,
+     "em": "S04:amor",
+     "cor": "laranja",
+     "fs": 92,
+     "rot": -2.6,
+     "de": "dir",
+     "x": 194
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "t4",
+     "em": "S04:apego",
+     "dur": 0.85
+    }
+   ]
+  },
+  "S05": {
+   "estacao": "C",
+   "camera": {
+    "zoom": [
+     1.06,
+     1.0
+    ],
+    "giro": 1.0
+   },
+   "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E37-feira",
+     "ponto": [
+      0.45,
+      0.5
+     ]
+    },
+    {
+     "e": "foto",
+     "obra": "E37-pao",
+     "x": 30,
+     "y": 396,
+     "w": 1020,
+     "rot": -1.0,
+     "em": "S05-0.4",
+     "de": "baixo"
+    },
+    {
+     "e": "tira",
+     "id": "u3",
+     "texto": "AJUDAR ALGUÉM",
+     "y": 960,
+     "fs": 86,
+     "em": "S05:ajudar-0.22",
+     "rot": -1.2,
+     "de": "esq",
+     "cor": "laranja",
+     "x": 40
+    },
+    {
+     "e": "caneta",
+     "forma": "sublinhado",
+     "alvo": "u3",
+     "em": "S05:alguém-0.18",
+     "dur": 0.32
+    }
+   ]
+  },
+  "S06": {
+   "estacao": "D",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "giro": -1
+   },
+   "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E37-dados",
+     "ponto": [
+      0.45,
+      0.5
+     ]
+    },
+    {
+     "e": "etiqueta",
+     "texto": "1 TIMÓTEO 6:9",
+     "x": 66,
+     "y": 372,
+     "em": "S06:carta",
+     "rot": -1.5,
+     "z": 70
+    },
+    {
+     "e": "recorte",
+     "obra": "E37-trapaca",
+     "x": 120,
+     "y": 425,
+     "w": 800,
+     "em": "S06-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "v2",
+     "texto": "TENTAÇÃO",
+     "y": 835,
+     "fs": 76,
+     "em": "S06:tentação-0.2",
+     "rot": -2.0,
+     "de": "esq",
+     "x": 40
+    },
+    {
+     "e": "tira",
+     "id": "v3",
+     "texto": "ARMADILHAS",
+     "y": 940,
+     "fs": 92,
+     "em": "S06:armadilhas-0.20",
+     "rot": 1.4,
+     "de": "dir",
+     "cor": "laranja",
+     "x": 150
+    }
+   ]
+  },
+  "S07": {
+   "estacao": "E",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "giro": 0.8,
+    "foco": [
+     {
+      "em": "S07-1.6",
+      "x": 760,
+      "y": 727,
+      "z": 1.45,
+      "dur": 0.1
+     },
+     {
+      "em": "S07:afastaram-0.3",
+      "x": 540,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.8
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E37-naufragio",
+     "ponto": [
+      0.3,
+      0.5
+     ]
+    },
+    {
+     "e": "foto",
+     "obra": "E37-judas",
+     "x": 40,
+     "y": 396,
+     "w": 1000,
+     "rot": 0.8,
+     "em": "S07-0.42",
+     "de": "cima"
+    },
+    {
+     "e": "tira",
+     "id": "w2",
+     "texto": "DORES",
+     "y": 930,
+     "fs": 150,
+     "em": "S07:dores-0.43",
+     "rot": -2.0,
+     "de": "esq",
+     "som": 1.6,
+     "cor": "laranja",
+     "x": 60
+    }
+   ]
+  },
+  "S08": {
+   "estacao": "F",
+   "camera": {
+    "zoom": [
+     0.96,
+     1.03
+    ]
+   },
+   "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E37-porto",
+     "ponto": [
+      0.42,
+      0.5
+     ]
+    },
+    {
+     "e": "recorte",
+     "obra": "E37-pesador",
+     "x": 60,
+     "y": 378,
+     "w": 463,
+     "em": "S08-0.4",
+     "rot": -2,
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "x1",
+     "texto": "MUITO",
+     "y": 700,
+     "em": "S08:muito",
+     "rot": -3,
+     "x": 86,
+     "fs": 76
+    },
+    {
+     "e": "recorte",
+     "obra": "E37-vagao",
+     "x": 560,
+     "y": 500,
+     "w": 400,
+     "em": "S08:ou",
+     "rot": 2.2
+    },
+    {
+     "e": "tira",
+     "id": "x2",
+     "texto": "POUCO",
+     "y": 868,
+     "em": "S08:pouco",
+     "rot": 2,
+     "x": 498,
+     "fs": 76
+    },
+    {
+     "e": "tira",
+     "id": "x3",
+     "texto": "O APEGO PODE MANDAR",
+     "y": 990,
+     "em": "S08:apego",
+     "fs": 57,
+     "rot": -1,
+     "cor": "laranja",
+     "x": 40
+    }
+   ]
+  },
+  "S09": {
+   "estacao": "G",
+   "camera": {
+    "zoom": [
+     1.07,
+     1.0
+    ],
+    "giro": -1.1
+   },
+   "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E37-mesa",
+     "ponto": [
+      0.36,
+      0.5
+     ]
+    },
+    {
+     "e": "etiqueta",
+     "texto": "1 TIMÓTEO 6:6",
+     "x": 66,
+     "y": 372,
+     "em": "S09:carta",
+     "rot": -1.5,
+     "z": 70
+    },
+    {
+     "e": "recorte",
+     "obra": "E37-gracas",
+     "x": 30,
+     "y": 440,
+     "w": 480,
+     "em": "S09-0.4",
+     "de": "esq"
+    },
+    {
+     "e": "tira",
+     "id": "y1",
+     "texto": "PIEDADE",
+     "y": 540,
+     "fs": 72,
+     "em": "S09:piedade-0.2",
+     "rot": -1.6,
+     "de": "dir",
+     "x": 590
+    },
+    {
+     "e": "tira",
+     "id": "y2",
+     "texto": "CONTENTAMENTO",
+     "y": 660,
+     "fs": 48,
+     "em": "S09:contentamento-0.2",
+     "rot": 1.4,
+     "de": "dir",
+     "x": 478
+    },
+    {
+     "e": "tira",
+     "id": "y3",
+     "texto": "GRANDE GANHO",
+     "y": 970,
+     "fs": 92,
+     "em": "S09:grande-0.15",
+     "rot": -1.4,
+     "de": "baixo",
+     "cor": "laranja",
+     "x": 40
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "y3",
+     "em": "S09:ganho-0.17",
+     "dur": 0.32
+    }
+   ]
+  },
+  "S10": {
+   "estacao": "H",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "giro": 0.4,
+    "foco": [
+     {
+      "em": "S10-1.6",
+      "x": 330,
+      "y": 830,
+      "z": 1.0,
+      "dur": 0.1
+     },
+     {
+      "em": "S10:desistir-0.2",
+      "x": 700,
+      "y": 830,
+      "z": 1.0,
+      "dur": 2.4
+     }
+    ]
+   },
+   "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E37-trigo",
+     "ponto": [
+      0.6,
+      0.5
+     ],
+     "w": 1760
+    },
+    {
+     "e": "foto",
+     "obra": "E37-respigas",
+     "x": -130,
+     "y": 396,
+     "w": 1290,
+     "caixa": [
+      0,
+      0,
+      1,
+      0.84
+     ],
+     "rot": 0,
+     "em": "S10-0.42",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "z2",
+     "texto": "A FALTA NÃO MANDA",
+     "y": 990,
+     "fs": 66,
+     "em": "S10:falta-0.15",
+     "rot": 1.2,
+     "de": "dir",
+     "cor": "laranja",
+     "x": 206
+    }
+   ]
+  },
+  "S11": {
+   "estacao": "I",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.07
+    ],
+    "giro": -0.8
+   },
+   "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E37-sopa",
+     "ponto": [
+      0.62,
+      0.5
+     ]
+    },
+    {
+     "e": "etiqueta",
+     "texto": "1 TIMÓTEO 6:17-18",
+     "x": 66,
+     "y": 372,
+     "em": "S11:carta",
+     "rot": -1.5,
+     "z": 70
+    },
+    {
+     "e": "recorte",
+     "obra": "E37-esmola",
+     "x": 130,
+     "y": 425,
+     "w": 800,
+     "em": "S11-0.4",
+     "de": "cima"
+    },
+    {
+     "e": "tira",
+     "id": "k3",
+     "texto": "REPARTAM",
+     "y": 950,
+     "fs": 130,
+     "em": "S11:repartam-0.28",
+     "rot": -1.8,
+     "de": "esq",
+     "som": 1.5,
+     "cor": "laranja",
+     "x": 60
+    }
+   ]
+  },
+  "S12": {
+   "estacao": "J",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.07
+    ],
+    "giro": 1.0
+   },
+   "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E37-porta",
+     "ponto": [
+      0.6,
+      0.5
+     ]
+    },
+    {
+     "e": "recorte",
+     "obra": "E37-balanca",
+     "x": 560,
+     "y": 372,
+     "w": 480,
+     "em": "S12-0.4",
+     "de": "dir"
+    },
+    {
+     "e": "tira",
+     "id": "m1",
+     "texto": "QUANTO",
+     "y": 560,
+     "fs": 84,
+     "em": "S12:quanto-0.15",
+     "rot": -1.6,
+     "de": "esq",
+     "x": 40
+    },
+    {
+     "e": "tira",
+     "id": "m4",
+     "texto": "VOCÊ TEM?",
+     "y": 675,
+     "fs": 72,
+     "em": "S12:você-0.1",
+     "rot": 1.2,
+     "de": "esq",
+     "x": 26
+    },
+    {
+     "e": "caneta",
+     "forma": "risco",
+     "alvo": [
+      "m1",
+      "m4"
+     ],
+     "em": "S12:tem@fim",
+     "dur": 0.5
+    },
+    {
+     "e": "tira",
+     "id": "m2",
+     "texto": "QUEM ESTÁ",
+     "y": 860,
+     "fs": 84,
+     "em": "S12:está-0.2",
+     "rot": 1.4,
+     "de": "esq",
+     "x": 60
+    },
+    {
+     "e": "tira",
+     "id": "m3",
+     "texto": "NO COMANDO?",
+     "y": 985,
+     "fs": 94,
+     "em": "S12:comando-0.1",
+     "rot": -1.4,
+     "de": "baixo",
+     "cor": "laranja",
+     "x": 40
+    },
+    {
+     "e": "caneta",
+     "forma": "circulo",
+     "alvo": "m3",
+     "em": "S12:comando@fim",
+     "dur": 0.7
+    }
+   ]
+  }
+ },
+ "capa_motor": {
+  "x": 95,
+  "w": 890,
+  "modelo": "mesa"
+ },
+ "paleta": "petroleo"
+}

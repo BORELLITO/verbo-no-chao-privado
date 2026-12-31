@@ -23,37 +23,37 @@
  "tentativas": 0,
  "avisos_previa": 0,
  "modo": "completo",
- "run_id": "52653286221",
+ "run_id": "52876033697",
  "pedido": "1798153838",
  "impressao": {
   "roteiro": "4ae596674f015996f8fafbddf70a78fd349e7a4163bb24851ebdc24090785137",
   "voz": "dba8ff0b26b58142fc5f880e61b9bde55578762c6aa355443389e55a1e7d85c4",
-  "plano": "ae92abf2ce2928fbfad0b4f6c8ba2165168a2272c0fed9b4d03f08948ca56ba1",
+  "plano": "7b7a9c8688c19ef128ee568311e4e57d2712181db26b5cd2ac25933701ae2c3b",
   "capa": "2aee5d1705dc554aae847f02c49e91ee89ed3732314c1efb89e2329a68736056"
  },
  "versoes": {
-  "nucleo": 13,
-  "historias_pintura": 10,
-  "commit": "10257a5b6957"
+  "nucleo": 14,
+  "historias_pintura": 19,
+  "commit": ""
  },
  "etapas": {
   "previa": {
    "ok": true,
-   "run": "52653286221",
-   "quando": "2026-12-30T01:34Z"
+   "run": "52876033697",
+   "quando": "2026-12-31T01:20Z"
   },
   "montagem": {
    "ok": true,
-   "run": "52653286221",
-   "quando": "2026-12-30T01:34Z"
+   "run": "52876033697",
+   "quando": "2026-12-31T01:20Z"
   },
   "conferencia": {
    "ok": true,
-   "run": "52653286221",
-   "quando": "2026-12-30T01:34Z"
+   "run": "52876033697",
+   "quando": "2026-12-31T01:20Z"
   }
  },
- "quando": "2026-12-30T01:34Z",
+ "quando": "2026-12-31T01:20Z",
  "dono_aprovou": true,
  "drive": "pedido",
  "historico": [
@@ -78,11 +78,20 @@
    "motivos": [
     "versao original; trocada pela de abertura nova com ok do dono (29/12/2026 22:34). Volta: vnc/hdb5-fa3ad4cf88, vnc/hdb5-capa-1b8113ec09, plano em prototipos/historias_5_plano_aprovado_24dez.json"
    ]
+  },
+  {
+   "estado": "PRONTO_PARA_ASSISTIR",
+   "run_id": "52653286221",
+   "quando": "2026-12-30T01:34Z",
+   "motivos": [
+    "versao anterior; trocada pela refeita com ok do dono (Aprovado, 30/12/2026 22:20). Volta: vnc/hdb5-a92dd6f93b, vnc/hdb5-capa-00574acadb, plano em prototipos/melhoria_estoque/originais/"
+   ]
   }
  ],
  "capa_trocada": {
   "quando": "2026-12-27T13:16Z",
   "frase": "Pode seguir, eu aprovo",
   "motivo": "a anterior mostrava pes e borrao; video igual"
- }
+ },
+ "aprovacao": "dono, Aprovado, 30/12/2026 22:20"
 }
