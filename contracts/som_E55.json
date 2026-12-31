@@ -9,7 +9,7 @@
   },
   "S02": {
    "funcao": "caminho",
-   "porque": "a órfã que virou rainha"
+   "porque": "a órfã criada pelo primo vira rainha da Pérsia"
   },
   "S03": {
    "funcao": "quieto",
@@ -21,15 +21,15 @@
   },
   "S05": {
    "funcao": "firme",
-   "porque": "para uma hora como esta"
+   "porque": "quem sabe foi para uma hora como esta: decisão firme"
   },
   "S06": {
    "funcao": "recolhe",
-   "porque": "três dias de jejum"
+   "porque": "três dias de jejum: a música quase some"
   },
   "S07": {
    "funcao": "pulso",
-   "porque": "ela se veste e entra"
+   "porque": "ela se veste de rainha e entra na sala"
   },
   "S08": {
    "funcao": "abre",
@@ -37,15 +37,15 @@
   },
   "S09": {
    "funcao": "aperto",
-   "porque": "o banquete e a acusação"
+   "porque": "o banquete vira acusação contra Hamã"
   },
   "S10": {
    "funcao": "descida",
-   "porque": "Hamã cai"
+   "porque": "Hamã cai e a ordem muda"
   },
   "S11": {
    "funcao": "vitoria",
-   "porque": "o povo sobreviveu"
+   "porque": "o povo sobreviveu, mesmo sem o nome de Deus no texto"
   },
   "S12": {
    "funcao": "volta",
@@ -54,38 +54,35 @@
  },
  "final": "maior",
  "sorteio": {
-  "semente": 2486270979,
-  "conjunto": "casa",
-  "tom": "E",
-  "passo_s": 0.345,
+  "semente": 2217424198,
+  "conjunto": "noite",
+  "tom": "D",
+  "passo_s": 0.308,
   "desenho": [
    0,
    1,
+   0,
    2,
+   0,
    1,
-   3,
-   1,
-   2,
-   1
+   3
   ],
   "motivo": [
-   0,
    2,
    0,
-   -1,
-   0,
-   -1
+   2,
+   3,
+   4
   ],
   "ritmo": [
    2,
-   1,
-   1.5,
-   1,
+   2,
+   2,
    0.5
   ],
   "harmonia": {
    "S01": [
-    "bII",
+    "iv",
     "V"
    ],
    "S02": [
@@ -93,29 +90,28 @@
     "VII"
    ],
    "S03": [
-    "iv"
+    "i"
    ],
    "S04": [
-    "i",
     "bII",
     "V"
    ],
    "S05": [
     "i",
-    "VI"
+    "VII"
    ],
    "S06": [
     "iv",
-    "V"
+    "i"
    ],
    "S07": [
     "i",
     "VI"
    ],
    "S08": [
-    "III",
+    "iv",
     "VII",
-    "IV"
+    "III"
    ],
    "S09": [
     "i",
@@ -126,7 +122,7 @@
     "i"
    ],
    "S11": [
-    "III",
+    "VI",
     "VII",
     "i"
    ],
@@ -136,34 +132,34 @@
   },
   "tambor": [
    2,
-   3,
+   4,
    6,
    0
   ]
  },
  "efeitos": {
   "folha": [
-   1530,
-   2383
+   1105,
+   1530
   ],
   "tira": [
-   2389,
-   2384,
-   2996
+   2996,
+   2386,
+   2384
   ],
   "caneta": [
-   2376
+   2998
   ],
   "ar": [
-   1461,
-   2607
+   2607,
+   2605
   ],
   "sopro": [
    2604,
-   1468
+   2632
   ]
  },
  "extras": [],
  "ambientes": [],
- "assinatura": "288c3e32bc00f121"
+ "assinatura": "0404d544dca1687f"
 }
