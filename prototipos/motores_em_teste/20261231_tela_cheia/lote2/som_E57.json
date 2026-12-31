@@ -1,0 +1,165 @@
+{
+ "episodio": "E57",
+ "quadro": "DORES",
+ "ideia": "Sai do choro escondido no banho e no ônibus e chega a um Deus que viu cada lágrima.",
+ "cenas": {
+  "S01": {
+   "funcao": "recolhe",
+   "porque": "ninguém percebeu: quase nada de música"
+  },
+  "S02": {
+   "funcao": "descida",
+   "porque": "o choro que vem no meio do dia"
+  },
+  "S03": {
+   "funcao": "versiculo",
+   "porque": "bem-aventurados os que choram: a voz fica limpa"
+  },
+  "S04": {
+   "funcao": "quieto",
+   "porque": "ele não disse que chorar é bom"
+  },
+  "S05": {
+   "funcao": "descida",
+   "porque": "quem chora pelo pecado e quem chora de dor"
+  },
+  "S06": {
+   "funcao": "firme",
+   "porque": "ele promete consolo, sem prometer pressa"
+  },
+  "S07": {
+   "funcao": "recolhe",
+   "porque": "o próprio Jesus chorou"
+  },
+  "S08": {
+   "funcao": "calor",
+   "porque": "quem ama também chora"
+  },
+  "S09": {
+   "funcao": "quieto",
+   "porque": "a espera do consolo que ainda não chegou"
+  },
+  "S10": {
+   "funcao": "oracao",
+   "porque": "tu viste o que eu chorei: um instrumento só"
+  },
+  "S11": {
+   "funcao": "caminho",
+   "porque": "falar com alguém também é cuidado"
+  },
+  "S12": {
+   "funcao": "abre",
+   "porque": "Deus vê, e a ajuda chega perto"
+  }
+ },
+ "final": "maior",
+ "sorteio": {
+  "semente": 94964608,
+  "conjunto": "piano",
+  "tom": "F",
+  "passo_s": 0.546,
+  "desenho": [
+   0,
+   2,
+   3,
+   5,
+   4,
+   2
+  ],
+  "motivo": [
+   2,
+   4,
+   5,
+   3,
+   2,
+   4
+  ],
+  "ritmo": [
+   1,
+   1.5,
+   1,
+   2
+  ],
+  "harmonia": {
+   "S01": [
+    "iv",
+    "V"
+   ],
+   "S02": [
+    "i"
+   ],
+   "S03": [
+    "i",
+    "iv",
+    "V"
+   ],
+   "S04": [
+    "iv",
+    "i"
+   ],
+   "S05": [
+    "i"
+   ],
+   "S06": [
+    "i",
+    "VII"
+   ],
+   "S07": [
+    "iv",
+    "i"
+   ],
+   "S08": [
+    "III",
+    "VII"
+   ],
+   "S09": [
+    "iv",
+    "i"
+   ],
+   "S10": [
+    "iv",
+    "III"
+   ],
+   "S11": [
+    "VI",
+    "VII"
+   ],
+   "S12": [
+    "VI",
+    "VII",
+    "III"
+   ]
+  },
+  "tambor": [
+   2,
+   3,
+   4,
+   0
+  ]
+ },
+ "efeitos": {
+  "folha": [
+   1104,
+   2383
+  ],
+  "tira": [
+   2384,
+   2389,
+   2996
+  ],
+  "caneta": [
+   2376
+  ],
+  "ar": [
+   2605,
+   1461
+  ],
+  "sopro": [
+   1471,
+   1468
+  ]
+ },
+ "extras": [],
+ "ambientes": [],
+ "assinatura": "7e52432b6a6ff796"
+}

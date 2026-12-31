@@ -112,6 +112,13 @@
     0.932,
     0.884
    ]
+  },
+  "E85-cidade": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cole_Thomas_The_Course_of_Empire_Desolation_1836.jpg?width=3000",
+   "titulo": "A cidade em ruínas (O curso do império)",
+   "autor": "Thomas Cole",
+   "lic": "Public domain"
   }
  },
  "cenas": {
@@ -136,6 +143,15 @@
     ]
    },
    "elementos": [
+    {
+     "e": "estampa",
+     "obra": "E85-cidade",
+     "ponto": [
+      0.5,
+      0.5
+     ],
+     "forca": 0.85
+    },
     {
      "e": "tela",
      "obra": "E85-poco"
@@ -644,6 +660,8 @@
   "modelo": "pintura"
  },
  "repete": {
-  "E85-poco": "montagem de uma pintura so: cada cena mostra um detalhe diferente da mesma gravura, que e a cena contada em Jeremias 38"
- }
+  "E85-poco": "montagem de uma pintura so: cada cena mostra um detalhe diferente da mesma gravura, que e a cena contada em Jeremias 38",
+  "E85-cidade": "é a mesa forrada atrás da gravura única: a cidade em ruínas é a Judá de Jeremias, e fica no mesmo lugar o vídeo todo"
+ },
+ "tela_cheia": 1
 }
