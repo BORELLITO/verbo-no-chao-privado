@@ -80,7 +80,7 @@ class Regras(unittest.TestCase):
             if not p.get("motor"): continue
             e, p["episode"] = p["episode"], "E999"; r = T.imagem_repetida(p); self.assertFalse(any("None" in x for x in r), e)
             if r: rep[e] = p["motor"]
-        self.assertEqual(rep, {"E39": "historias_pintura", "E45": "dores_luz", "E68": "dores_luz"})   # HISTORIAS 5 (duas cenas seguidas), DORES 22 e 30 (montagem costas: a mesma pessoa acompanha o video, de proposito) repetem de verdade; anteriores a regra
+        self.assertEqual(rep, {"E39": "historias_pintura", "E45": "dores_luz", "E57": "dores_luz", "E68": "dores_luz"})   # HISTORIAS 5 (duas cenas seguidas), DORES 22, 26 e 30 (montagem costas: a mesma pessoa acompanha o video, de proposito) repetem de verdade; anteriores a regra
 
     def test_logo_trocado_reprova(self):
         from agents import vnc_style as ST

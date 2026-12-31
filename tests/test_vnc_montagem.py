@@ -109,7 +109,7 @@ for n in [n for n in dir(G.Fumaca) if n.startswith("test_")]: setattr(DoresDesen
 
 
 class HistoriasSorteioERegras(unittest.TestCase):   # dono, 26/12/2026 20:34
-    MO = "historias_pintura"; N = list(V.regra(motor=MO)["montagens"]); B = ler(R / "contracts/arte_E52.json"); P = staticmethod(lambda m: V.exemplo(HistoriasSorteioERegras.B, m))
+    MO = "historias_pintura"; N = list(V.regra(motor=MO)["montagens"]); B = ler(R / "prototipos/melhoria_estoque/originais/arte_E52.json"); P = staticmethod(lambda m: V.exemplo(HistoriasSorteioERegras.B, m))
     def test_nunca_repete_as_tres_ultimas_e_usa_todas(self):
         h = []
         for n in range(67, 167): m = V.escolher(f"E{n}", hist=h, motor=self.MO)["nome"]; self.assertNotIn(m, [x for _, x in h[:3]]); h.insert(0, (f"E{n}", m))
