@@ -57,7 +57,7 @@ O que ainda pesa: ver docs/arquivo/ESTADO_HISTORICO_ATE_20261228.md (fim).
 
 ## 6. Parado, sem urgência
 - HISTÓRIA NO CHÃO EP02 (Davi e Golias, longo): piloto das cenas 1 e 2 entregue em 21/12, não aprovado (docs/10 e 11).
-- 31/12: HISTÓRIA NO CHÃO 2 ganhou roteiro novo e curto (cerca de 8:55, só YouTube), versão master revisada, e 7 quadros de amostra do estilo; AGUARDA leitura do dono. Sem voz nem arte. Tudo em `longos/02_davi_e_golias/`.
+- 31/12: HISTÓRIA NO CHÃO 2 ganhou roteiro novo e curto (cerca de 8:55, só YouTube), reescrito do zero com uma pergunta só, e quadros de amostra do estilo; AGUARDA leitura do dono. Sem voz nem arte. Tudo em `longos/02_davi_e_golias/`.
 - Limpeza do GitHub: PR #4 (já está no main) e ramos antigos. Fechar e apagar exige ok do dono.
 - HISTÓRIAS 4: o canto do galo exige crédito na postagem (já nas legendas).
 - Ordem conferida nas 4 redes em 29/12 (lista inteira de cada uma): DORES 1 a 18, FORA 1 a 16 e HISTÓRIAS 1 a 4 completos, sem repetição e em ordem crescente. Diferenças antigas, só no ORANDO (quadro encerrado; não corrigir): o 4 só está no YouTube (falta no TikTok, Instagram e Facebook); o 5 falta no Instagram; no Facebook, 1, 3 e 5 aparecem em posição diferente das outras redes.

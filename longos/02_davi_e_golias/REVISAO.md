@@ -20,3 +20,9 @@
 - Mapa de obras refeito vendo cada uma em folha: 48 -> 33 aproveitadas + 3 novas = 36; 15 retiradas com motivo (V1 preservada). Faltam 15 a 20, coloridas de preferência.
 - Amostra: 7 quadros (entrou a tela da pergunta). A frase da tela 1 e da 3 passou a seguir o roteiro; o rolo de Isaías ao fundo ganhou aviso.
 - Selo da MASTER: APROVADO, sha256 b16a61485912eb90c0bd09cdc05174230b4873aaf1ff9eea06921f455531b373.
+- 31/12, 16:4x: roteiro REESCRITO DO ZERO a pedido do dono (nível premium, retenção). A versão em lista ficou em ROTEIRO_V3_LISTA_20261231.md. Novo arco, uma pergunta só: por que Davi correu na direção de quem um exército fugia (1 Samuel 17:24, 48 e 52). Elanã saiu: vira ideia de vídeo próprio.
+- Estudo: guia de roteiro do vidIQ (grátis), 1 busca, 2 transcrições (Sansão, canal A Odisseia; Jó, Pr. Antônio Júnior) e estrutura da fala de Gladwell sobre Davi e Golias. Nada copiado. Gastos 25 dos 46 créditos inclusos do vidIQ (sem dinheiro); restam 21 até 15/01.
+- Título: nota 84 no vidIQ (outra opção: 80). Nota é só orientação.
+- Revisor em dois papéis (bíblico e editor de retenção): 3 rodadas, ajustes aplicados.
+- Pendente: dono confirmar que lê os comentários ("Eu quero ler"). Amostras 1, 6 e 7 eram do roteiro em lista e precisam ser refeitas; mapa de obras precisa ser redistribuído pelos blocos novos.
+- Selo do roteiro novo: APROVADO, sha256 1ba160ce99c648406ae2df2fd9b25f8ccb17790a956f7e5e18b4d7a31c9256e6 (cerca de 8:50 com cartão).
