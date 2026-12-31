@@ -34,3 +34,10 @@ Virou o padrão técnico do vídeo inteiro, se ele aprovar:
 - NITIDEZ: FUGEL (886 px) e a mão no riacho ampliadas 4x com Real-ESRGAN (BSD-3, workflow `hnc-nitidez` do repo do vídeo longo, ramo `ep02-nitidez`), mescladas com o original para não mudar feições.
 - MONTAGEM: rosto de Davi em dois planos (corta para o olhar em "correu para onde ninguém"); Davi parado contra o sol no lugar do campo vazio; título com Davi pequeno e o gigante no horizonte.
 - Medidas: -16,1 LUFS, pico -1,8, voz 11,5 dB acima da música. NÃO aprovada pelo dono ainda.
+
+## Abertura v5: a queda refeita (31/12/2026, dono às 19:52 reprovou a queda e o preto da v4)
+- REGRA DO DONO para este vídeo: nada de tela preta nem de música que para e volta do nada. Toda virada de cena tem ponte de imagem e de som.
+- O dono pediu queda suave e realista. Golias agora é boneco articulado: a pedra acerta (20,7 s), ele cambaleia, os joelhos cedem, o corpo tomba como pêndulo e assenta (22,8 s); a lança cai à parte. Queda de rosto em terra (1 Sm 17:49).
+- Ponte: a poeira do tombo sobe, clareia o quadro e o rosto de Davi nasce de dentro dela (fusão de 1,7 s).
+- Som: cordas em ré menor atravessam a queda até depois da pergunta; tombo com ataque macio, bronze abafado, terra assentando e cauda longa. Entre 17 e 36 s o som nunca some.
+- Duração 42,5 s. NÃO aprovada pelo dono ainda.

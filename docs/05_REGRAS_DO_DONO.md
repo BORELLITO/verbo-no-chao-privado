@@ -62,3 +62,4 @@ Gasto zero de dinheiro; créditos de voz (Johnes Bittar): DORES e FORA têm auto
 ## Histórico curto (o texto integral está no git)
 - 14/12: só HISTÓRIAS a cada 48 h. 22/12: volta de DORES/FORA em gravuras e pinturas. 23/12: motores por quadro.
 - 31/12/2026 18:38: vídeo longo Davi e Golias pode misturar filmagem de licença livre com pinturas e gravuras em camadas (estilo aprovado; substitui, só neste vídeo, o "só gravuras" de 09/12). Os Shorts não mudam.
+- 31/12/2026 19:52 (vídeo longo Davi e Golias): sem tela preta no meio e sem a música parar e voltar do nada; toda passagem de cena tem fade e harmonia de imagem e som.
