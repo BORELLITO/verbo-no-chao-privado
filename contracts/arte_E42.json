@@ -14,7 +14,7 @@
   "virada": "o mar da ameaça amanhece no versículo e a figura sozinha vira três pessoas juntas na pedra"
  },
  "capa": {
-  "top": "E42-mar"
+  "top": "E42-nascente"
  },
  "capa_motor": {
   "cena": "S03"
@@ -32,13 +32,6 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hammershoi%2C_Interieur.jpg?width=3000",
    "titulo": "Interior com mulher de costas e portas fechadas",
    "autor": "Vilhelm Hammershøi",
-   "lic": "Public domain"
-  },
-  "E42-mar": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar_David_Friedrich_-_Mondaufgang_%C3%BCber_dem_Meer_%281821%29.jpg?width=3000",
-   "titulo": "Nascer da lua sobre o mar (1821)",
-   "autor": "Caspar David Friedrich",
    "lic": "Public domain"
   },
   "E42-naufragio": {
@@ -97,13 +90,6 @@
    "autor": "Émile Renouf",
    "lic": "Public domain"
   },
-  "E42-pedra": {
-   "fonte": "commons",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar_David_Friedrich_-_Moonrise_by_the_Sea_-_WGA08266.jpg?width=3000",
-   "titulo": "A lua nasce sobre o mar (1822)",
-   "autor": "Caspar David Friedrich",
-   "lic": "Public domain"
-  },
   "E42-vagalhao": {
    "fonte": "commons",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Raden_Sarief_Bustaman_Saleh_-_Dutch_ship_in_storm_%281836%29.jpg?width=3000",
@@ -158,6 +144,20 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Storm_tossed_frigate.jpg?width=3000",
    "titulo": "Fragata na tempestade",
    "autor": "Thomas Chambers",
+   "lic": "Public domain"
+  },
+  "E42-casal": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P_S_Kr%C3%B8yer_1899_-_Sommeraften_ved_Skagens_strand._Kunstneren_og_hans_hustru.jpg?width=3000",
+   "titulo": "Noite de verão na praia de Skagen: o artista e sua mulher",
+   "autor": "Peder Severin Krøyer",
+   "lic": "Public domain"
+  },
+  "E42-nascente": {
+   "fonte": "commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grigorij_Ivanovich_Kapustin_-_Moonlit_Night_Over_a_Coastal_Landscape.jpg?width=3000",
+   "titulo": "Noite de luar sobre a costa",
+   "autor": "Grigóri Kapustin",
    "lic": "Public domain"
   }
  },
@@ -442,36 +442,25 @@
   },
   "S03": {
    "tipo": "paisagem",
-   "obra": "E42-mar",
+   "obra": "E42-nascente",
    "ponto": [
-    0.4469,
-    0.451
+    0.585,
+    0.42
    ],
-   "larg": 2.35,
+   "larg": 3.3,
    "z0": 1.0,
    "z1": 1.09,
    "caixa": [
-    0.01,
-    0.01,
-    0.99,
-    0.98
-   ],
-   "margem": [
-    0,
-    0,
-    0,
-    0.12
+    0.02,
+    0.02,
+    0.97,
+    0.97
    ],
    "raios": 1,
    "verso": "S03:Se",
-   "gama": 2.3,
-   "claro": [
-    182,
-    170,
-    164
-   ],
    "base": 1,
-   "rumo": "sobe"
+   "rumo": "sobe",
+   "gama": 1.1
   },
   "S03b": {
    "tipo": "janela",
@@ -1352,108 +1341,34 @@
    "recuo": 0.3
   },
   "S12b": {
-   "tipo": "paisagem",
-   "obra": "E42-pedra",
+   "tipo": "janela",
+   "obra": "E42-casal",
    "ponto": [
-    0.3571,
-    0.4377
+    0.57,
+    0.36
    ],
-   "larg": 2.6,
+   "larg": 2.4,
    "z0": 1.0,
-   "z1": 1.09,
+   "z1": 1.05,
+   "base": 1,
+   "gama": 0.95,
    "caixa": [
     0.01,
     0.01,
     0.99,
-    0.98
-   ],
-   "margem": [
-    0,
-    0,
-    0,
-    0.06
+    0.83
    ],
    "raios": 1,
-   "base": 1,
-   "gama": 2.2,
-   "claro": [
-    190,
-    178,
-    172
+   "fonte": [
+    0.56,
+    0.35,
+    0.58,
+    0.37
    ],
+   "halo": 1,
+   "corte": 150,
    "rumo": "sobe",
-   "em": "S12:Nenhuma-0.3",
-   "perto": [
-    [
-     0.4235,
-     0.5446
-    ],
-    [
-     0.4286,
-     0.4279
-    ],
-    [
-     0.449,
-     0.3793
-    ],
-    [
-     0.4847,
-     0.3793
-    ],
-    [
-     0.5,
-     0.4474
-    ],
-    [
-     0.5204,
-     0.4377
-    ],
-    [
-     0.5306,
-     0.3988
-    ],
-    [
-     0.5816,
-     0.3988
-    ],
-    [
-     0.6122,
-     0.5349
-    ],
-    [
-     0.7551,
-     0.5933
-    ],
-    [
-     1.0102,
-     0.6711
-    ],
-    [
-     1.0102,
-     0.9434
-    ],
-    [
-     -0.0102,
-     0.9434
-    ],
-    [
-     -0.0102,
-     0.7586
-    ],
-    [
-     0.1735,
-     0.7003
-    ],
-    [
-     0.2143,
-     0.603
-    ],
-    [
-     0.2959,
-     0.5641
-    ]
-   ],
-   "prof": 1.35
+   "em": "S12:Nenhuma-0.3"
   }
  },
  "montagem": "caminhada"
