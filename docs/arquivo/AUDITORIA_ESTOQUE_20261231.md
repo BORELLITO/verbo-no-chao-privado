@@ -9,3 +9,6 @@
 - RESSALVA: FORA 17 a 30 usam todos a montagem mesa (14 seguidos). A regra de nunca repetir as 3 últimas só é cumprida do 31 em diante. Decisão do dono.
 - Áudio medido por máquina; ouvido por pessoa: NÃO VERIFICADO.
 - Antigos na hospedagem: 209 itens, nenhum em uso. Exclusão espera o sim do dono.
+
+## Exclusão (31/12/2026, 11:36)
+Sim do dono às 11:34. Apagados 209 itens (82 vídeos e 127 capas antigos). Conferido depois: 206 itens na hospedagem, 50 vídeos e 50 capas novos presentes, nenhum em uso faltando.
