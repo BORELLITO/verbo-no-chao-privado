@@ -114,3 +114,8 @@ O que ainda pesa: desenhar os quadros (4 a 5 min; só cai dividindo entre máqui
 
 (movido do painel em 31/12/2026)
 | Em produção | **REFEITOS em tela cheia (31/12, madrugada), ESPERAM O OK DO DONO para trocar:** DORES 20, 21 e 22, FORA 18 e 19, HISTÓRIAS 6 e 7 (HISTÓRIAS 8 ainda montando). Planos, som, motores candidatos e execuções: `prototipos/motores_em_teste/20261231_tela_cheia/`. No `main` segue o aprovado. Depois: HISTÓRIAS 9, DORES 24, HISTÓRIAS 10 e os de fora da grade |
+
+
+## Linhas de docs/01 movidas inteiras em 31/12/2026 10:10
+| Em produção | **Refazer TODOS os não postados em tela cheia (dono, 31/12 05:28).** Já trocados no Drive e na hospedagem: DORES 20 a 23, FORA 17 a 19, HISTÓRIAS 5 a 7. Cada um vai ao dono antes da troca. **Lote 2 montado, à espera do ok:** HISTÓRIAS 8 a 20, FORA 20 a 35, DORES 24 a 35 (todos; planos, som e execuções: `prototipos/motores_em_teste/20261231_tela_cheia/lote2/`) |
+| Marca | logo B nas 4 redes e no motor; no estoque, o DORES 35 e o FORA 17 a 32 têm o logo novo (volta: execução 52379941985, `vnc/dores35-bb63035c55`, `vnc/dores35-capa-a221a60f84`). Os demais do estoque ficam com o antigo |
