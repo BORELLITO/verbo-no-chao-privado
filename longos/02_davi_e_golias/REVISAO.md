@@ -8,3 +8,4 @@
 - Para a voz: pequena pausa antes de "feriu" (bloco 7).
 - Para comentários: há estudiosos que atribuem a vitória originalmente a Elanã (hipótese séria, fora do vídeo).
 - Arte: mapa_obras.json (48 obras; a página 27r da Bíblia Morgan saiu porque já está em HISTÓRIAS DA BÍBLIA 5). Falta reforçar os blocos 4 e 7.
+- Rodada 3 (redação final): APROVADO, sha256 6f323a98891e7258ed976c20139578a7afbdb02f2f19dcd7abf99f6ee5a6d0e3 (igual ao arquivo no repositório). Qualquer mudança de texto pede nova leitura.
