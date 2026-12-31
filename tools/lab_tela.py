@@ -28,7 +28,7 @@ else:
     from tools.vnc_motor_previa import tempos; tp = tempos(ep)
 d = Path("/tmp/lab_d"); d.mkdir(exist_ok=True)
 pl = M.montar(p, ob, d); pg = M.Pagina(d, pl, tp); print("LIMITES", pg.limites(tp))
-ce = pg.g.evaluate("CE.map(o=>[o.s,o.a,o.b])"); print("CE", ce)
+ce = pg.g.evaluate("typeof CE!='undefined'?CE.map(o=>[o.s,o.a,o.b]):Object.keys(P.cenas).map(s=>[s,CENA[s].ini,CENA[s].fim])"); print("CE", ce)
 for s, a, b in ce:
     for n, t in [("m1", a + (b - a) * .3), ("m2", a + (b - a) * .7)] + ([(f"t{k}", a + x) for k, x in enumerate((-.3, -.15, 0, .15, .3))] if a else []): (o / f"{s}_{n}.jpg").write_bytes(pg.foto(t, 90, True))
 if "antes" in sys.argv:   # a mesma cena como esta hoje
