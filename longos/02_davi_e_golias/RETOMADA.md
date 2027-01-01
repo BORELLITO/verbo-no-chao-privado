@@ -19,3 +19,4 @@ Figura recortada sobre filmagem; tela preta no meio; música que para e volta; v
 
 ## Arquivo só na máquina de trabalho
 O vídeo da v6 foi enviado ao dono no chat; não está no Drive.
+- 01/01/2027: o fluxo `vnc-voz-ator` passou a só leitura (trava de segurança da suíte). O áudio novo sai no artefato `voz-ator` da execução, válido por 3 dias: baixar no mesmo dia. Alteração não executada ainda (só testes).

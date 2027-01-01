@@ -1,11 +1,11 @@
 name: VNC voz de ator (Gemini gratuito, isolado)
-# Entrada: run/voz_ator.json. Le tools/voz_ator_cenas.json. Nivel gratuito, sem faturamento. Grava SO na branch voz-ator. Nao publica, nao gasta.
+# Entrada: run/voz_ator.json. Le tools/voz_ator_cenas.json. Nivel gratuito, sem faturamento. So leitura no repo: o audio sai no artefato voz-ator (3 dias); os anteriores sao lidos da branch voz-ator. Nao publica, nao gasta.
 on:
   push:
     branches: ["main"]
     paths: ["run/voz_ator.json"]
 permissions:
-  contents: write
+  contents: read
 concurrency:
   group: vnc-voz-ator
   cancel-in-progress: false
@@ -28,8 +28,12 @@ jobs:
       - name: Salva o audio antes de qualquer conferencia
         run: |
           cp -n /tmp/prev/out/* out/ 2>/dev/null || true
-          git config user.name vnc-voz-ator; git config user.email vnc-voz-ator@users.noreply.github.com
-          git checkout -q --orphan voz-ator; git rm -rfq --cached . || true; git add -f out; git commit -qm "voz de ator (amostras, nao aprovadas)"; git push -qf origin voz-ator
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: voz-ator
+          path: out/
+          retention-days: 3
       - name: Transcreve com tempo por palavra
         run: |
           pip install -q faster-whisper
@@ -43,4 +47,9 @@ jobs:
               s = list(m.transcribe(x, language="pt", word_timestamps=True)[0]); r[f[4:-4]] = [[q.word.strip(), round(q.start, 2), round(q.end, 2), round(q.probability, 2)] for y in s for q in y.words]
           json.dump(r, open("out/palavras.json", "w", encoding="utf8"), ensure_ascii=False)
           PY
-          git add -f out; git commit -qm "palavras"; git push -qf origin voz-ator
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: voz-ator-palavras
+          path: out/
+          retention-days: 3
