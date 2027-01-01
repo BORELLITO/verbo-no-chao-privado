@@ -41,3 +41,11 @@ Virou o padrão técnico do vídeo inteiro, se ele aprovar:
 - Ponte: a poeira do tombo sobe, clareia o quadro e o rosto de Davi nasce de dentro dela (fusão de 1,7 s).
 - Som: cordas em ré menor atravessam a queda até depois da pergunta; tombo com ataque macio, bronze abafado, terra assentando e cauda longa. Entre 17 e 36 s o som nunca some.
 - Duração 42,5 s. NÃO aprovada pelo dono ainda.
+
+## Abertura v6: refeita do zero (31/12/2026, dono às 20:32: "nível amador", "narração horrível, de I.A.")
+- ABANDONADO (não repetir): figura recortada colada sobre filmagem, silhueta e boneco articulado (v2 a v5). Causa do aspecto amador.
+- NOVO ESTILO, em teste: obra inteira em alta, com relevo estimado (Depth Anything V2, ramo `ep02-relevo`); câmera 3D e luz andam dentro da pintura; objetos reais de museu; nenhuma figura recortada. Cada obra aparece uma vez.
+- Planos: elmo coríntio (Cleveland, CC0), Schindler, Goya "O Colosso", Fugel, relevo de Laquis com fundeiros (CC0), Michelangelo na Sistina, Tanzio da Varallo (foto CC BY 3.0: CRÉDITO OBRIGATÓRIO na descrição), Elizabeth Gardner "David the Shepherd", horizonte filmado (Mixkit 1944). Fontes em `amostra_estilo/abertura_v6/obras.json`.
+- O elmo é grego e o Colosso não é Golias: uso ilustrativo, não dizer que são.
+- Voz: Gemini 3.8 Flash TTS gratuito, voz Enceladus, com direção de ator (workflow `vnc-voz-ator`, ramo `voz-ator`). Gravação inteira, só os silêncios entre blocos cresceram; respiração realçada. Limite de 10 pedidos por dia. Alternativa paga com créditos já existentes: Johnes Bittar, 148 créditos estimados nesta abertura (saldo 2.570 em 31/12), só com ok do dono.
+- 40,2 s, -16,1 LUFS, pico -1,7. NÃO aprovada pelo dono ainda.
