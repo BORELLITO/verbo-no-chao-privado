@@ -49,3 +49,7 @@ Virou o padrão técnico do vídeo inteiro, se ele aprovar:
 - O elmo é grego e o Colosso não é Golias: uso ilustrativo, não dizer que são.
 - Voz: Gemini 3.8 Flash TTS gratuito, voz Enceladus, com direção de ator (workflow `vnc-voz-ator`, ramo `voz-ator`). Gravação inteira, só os silêncios entre blocos cresceram; respiração realçada. Limite de 10 pedidos por dia. Alternativa paga com créditos já existentes: Johnes Bittar, 148 créditos estimados nesta abertura (saldo 2.570 em 31/12), só com ok do dono.
 - 40,2 s, -16,1 LUFS, pico -1,7. NÃO aprovada pelo dono ainda.
+
+## ABERTURA v6 APROVADA PELO DONO (31/12/2026 21:21, "Aprovado")
+- Vira o padrão do vídeo: obras inteiras com relevo, câmera e luz dentro da pintura, sem recorte; voz Enceladus com direção de ator. Lido como aprovação da abertura com esta voz; os 148 créditos do ElevenLabs NÃO foram gastos.
+- Pronto e NÃO disparado: direção de voz dos blocos 2 a 9 (`voz_direcao.py` gera `tools/voz_ator_cenas.json`; 8 pedidos, cabem nos 10 por dia). Disparo: novo nonce em `run/voz_ator.json`, depois das 5h (cota renova) e com o ok do dono.

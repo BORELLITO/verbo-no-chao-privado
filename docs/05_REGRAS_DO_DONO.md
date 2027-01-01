@@ -64,3 +64,4 @@ Gasto zero de dinheiro; créditos de voz (Johnes Bittar): DORES e FORA têm auto
 - 31/12/2026 18:38: vídeo longo Davi e Golias pode misturar filmagem de licença livre com pinturas e gravuras em camadas (estilo aprovado; substitui, só neste vídeo, o "só gravuras" de 09/12). Os Shorts não mudam.
 - 31/12/2026 19:52 (vídeo longo Davi e Golias): sem tela preta no meio e sem a música parar e voltar do nada; toda passagem de cena tem fade e harmonia de imagem e som.
 - 31/12/2026 20:32 (vídeo longo Davi e Golias): reprovou a montagem com figuras recortadas ("nível amador") e a narração com cara de IA; quer narração humana, com respiração, tempo, entonação e emoção.
+- 31/12/2026 21:21: APROVOU a abertura v6 do Davi e Golias (obras inteiras em 3D, sem recorte, voz nova com direção de ator); é o padrão do vídeo longo.
